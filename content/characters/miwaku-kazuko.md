@@ -6,287 +6,200 @@ Miwaku Kazuko grandit dans un clan subordonné aux Hattori, où les arts du dive
 
 [[viz:eras]]
 
-Les ères ci-dessous suivent la chronologie narrative reconstruite à partir des âges de flashback, des événements et des liens explicites entre sujets. Les RPs d’une même période ne sont pas nécessairement datés au jour près.
+### La jeunesse à Kumo et la recherche d'une liberté (vers les ans -13 à -6)
 
-### I. Refuser la condition imposée (ans -13 à -6 (probable))
+#### Les anciens, l'art et les premières amitiés
 
-Enfance, art, formation, Soma, Law, Hidemi et visions.
+À douze ans, Kazuko supporte déjà mal la manière dont les anciens Miwaku entendent corriger son comportement et déterminer sa place dans le clan. Ses promenades lui offrent des occasions de s'éloigner de leur surveillance. La rencontre avec la doyenne Asae, autour des sucreries et de leur fabrication, révèle cependant qu'elle ne rejette pas indistinctement les traditions. Elle veut pouvoir distinguer les pratiques qu'elle apprécie de celles auxquelles on la soumet. [Une promenade anodine](#rp-1576)
 
-#### Une promenade anodine
+Plus âgée, elle retrouve ce sentiment de liberté dans les rues de Kumo. Lorsqu'elle fuit de nouveau les anciens et rencontre Uzumaki Soma au marché, elle apprécie sa compagnie loin du quartier qu'elle associe à la misère et aux mauvais traitements. Elle refuse néanmoins qu'il la suive lorsqu'elle doit retourner assumer les conséquences de ses actes : la lutte contre les anciens est, à ses yeux, la sienne.
 
-À douze ans, Kazuko conteste déjà la condition des Miwaku et l'autorité des anciens qui veulent corriger son comportement. Sa promenade et sa rencontre avec la doyenne Asae lui offrent une parenthèse de curiosité, notamment autour des sucreries et de leur fabrication. Elle ne s'oppose pas à toutes les traditions : elle veut distinguer les pratiques qu'elle peut aimer de celles qui l'enferment. L'insolence dont on lui fait grief constitue une forme primitive de résistance, avant qu'elle dispose d'une fonction politique pour défendre ses convictions. [Une promenade anodine](#rp-1576)
+Leur relation se poursuit à l'occasion de l'Awa Odori. Kazuko participe au spectacle malgré la chaleur et le poids des vêtements traditionnels. Elle s'exerce ensuite au lancer de kunai avec Soma. L'idée de le prendre directement pour cible l'inquiète ; elle lui demande de ne plus renouveler cette expérience. Les sentiments qu'elle commence à éprouver pour lui n'effacent pas ses obligations auprès de Kohana, qu'elle doit retrouver à l'issue de la fête. [Retour au marché](#rp-1654) [C'est la fête au village !](#rp-1724)
 
-#### Retour au marché
+#### Les premiers pas dans la formation martiale
 
-Fuyant de nouveau les anciens dans le marché de Kumo, Kazuko rencontre Uzumaki Soma. Leur conversation et leurs activités lui offrent un répit loin du quartier qu'elle associe à la misère et aux mauvais traitements. Elle apprécie sa compagnie mais refuse qu'il la suive lorsqu'elle doit retourner assumer les conséquences de ses actes. Elle lui explique que cette lutte est la sienne. L'échange distingue l'indépendance qu'elle revendique de son désir d'établir des liens librement choisis. [Retour au marché](#rp-1654)
+Kazuko souhaite acquérir des compétences auxquelles les coutumes de son clan ne lui donnent pas naturellement accès. À sa majorité, elle sollicite Miwaku Genichi, persuadée que les Hattori n'accepteraient probablement pas de la former. Elle observe ses démonstrations et met en pratique les bases qu'il lui enseigne. Genichi envisage qu'elle puisse représenter un espoir pour l'avenir du clan. L'apprentissage martial constitue pour Kazuko un moyen de ne plus laisser son statut déterminer ses possibilités d'existence. [Entre Miwaku](#rp-2449)
 
-#### C'est la fête au village !
+#### Les geôles et la rencontre avec Hidemi
 
-Lors de l'Awa Odori, Kazuko participe au spectacle malgré la chaleur et le poids des vêtements traditionnels. Elle retrouve Soma et partage avec lui un entraînement au lancer de kunai. Lorsqu'il lui demande de le prendre pour cible, elle craint de le blesser et lui demande de ne plus renouveler l'expérience. Son plaisir d'apprendre une discipline martiale ne lui fait pas oublier les dangers qu'elle représente. Elle éprouve des sentiments naissants pour lui mais repart vers Kohana, dont elle doit s'occuper. L'art, l'affection, l'apprentissage et le devoir familial coexistent encore dans une même journée. [C'est la fête au village !](#rp-1724)
+La violence du système de Kumo se manifeste notamment dans les tâches auxquelles les anciens contraignent Kazuko lorsqu'ils veulent la punir. Chargée de récupérer les plateaux des détenus dans les geôles, elle rencontre Minashigo Arekushi et Hidemi. Son sarcasme et sa curiosité lui permettent de répondre à certains propos menaçants, mais elle quitte les lieux lorsqu'elle réalise que les gardiens pourraient à leur tour s'en prendre à elle. Elle découvre ainsi d'autres formes de domination que celles auxquelles les Miwaku sont directement soumis. [Hotel et spa 5 étoiles.](#rp-1500)
 
-#### Entre Miwaku
+Elle retrouve véritablement Hattori Hidemi à l'occasion d'un spectacle. Kazuko lui confie son rejet de coutumes qu'elle estime injustes et son désir de s'en affranchir. La danse lui permet d'exprimer quelque chose qui lui appartient, malgré les contraintes de son métier. L'intérêt que lui témoigne Hidemi contredit la représentation uniforme qu'elle pouvait avoir des Hattori. Elles discutent des possibilités de devenir kunoïchi, de la disparition de l'ancienne doyenne et de l'avenir des Miwaku.
 
-À sa majorité, Kazuko demande à Miwaku Genichi de lui montrer les bases du combat, estimant que les Hattori n'accepteraient probablement pas de la former. Elle observe puis met en pratique ce qu'il lui a appris. Genichi envisage qu'elle puisse représenter un espoir pour l'avenir du clan. Cet épisode établit que son ambition martiale précède l'accès au pouvoir : elle ne veut plus que son statut détermine les compétences auxquelles elle peut prétendre. Son intérêt pour le combat demeure toutefois subordonné à la recherche d'une autonomie. [Entre Miwaku](#rp-2449)
+Une vision de sang et de guerre conduit Kazuko à évoquer les prémonitions des femmes de son clan. Elle les considère comme des avertissements dont les conséquences peuvent être modifiées, plutôt que comme des futurs inéluctables. Souhaitant contribuer au rétablissement de la paix, elle prête serment de servir les Hattori et demande à Hidemi de devenir son sensei. Elle cherche ainsi à conquérir une autonomie personnelle en s'engageant auprès d'une représentante du pouvoir dont dépend son peuple. [Représentation transcendante](#rp-1488)
 
-#### Hotel et spa 5 étoiles
+La reconnaissance d'Hidemi se prolonge au-delà de leur première conversation. Kazuko se rend à l'adresse que lui a indiquée son sensei et rencontre Hattori Riku dans des circonstances imprévues. L'entraînement et les échanges domestiques lui permettent d'observer les habitudes de cette famille. Elle remercie Hidemi de l'avoir prise sous son aile. Pour la première fois, la possibilité d'une relation bienveillante avec certains Hattori prend une forme quotidienne, sans pour autant effacer la différence de statut. [Coucou, moi c'est Riku.](#rp-2259)
 
-Chargée de récupérer les plateaux des détenus en guise de punition, Kazuko rencontre notamment Minashigo Arekushi et Hidemi dans les geôles. Elle répond à des propos menaçants par le sarcasme et une curiosité parfois provocatrice. Le pouvoir des gardiens lui impose néanmoins une limite : elle quitte les lieux lorsqu'elle comprend qu'elle risque de devenir à son tour une victime. Le décor carcéral est une première mise en évidence de la violence institutionnelle de Kumo, qu'elle ne perçoit pas uniquement à travers sa condition de Miwaku. [Hotel et spa 5 étoiles.](#rp-1500)
+#### Les prémonitions et les limites de son corps
 
-#### Représentation transcendante
+Kazuko poursuit ses exercices dans des lieux discrets. Elle parle à Shinayaka Ayaki de la possibilité de devenir combattante au service de leurs maîtres, de la formation promise par Hidemi et du sentiment que leurs destins sont liés. Une vision de cris et de sang la frappe soudainement, accompagnée d'une douleur qui lui fait perdre connaissance. À son réveil à l'hôpital, elle ne se souvient pas précisément de ce qui s'est passé. Elle remercie les personnes qui l'ont aidée, s'excuse d'avoir dérangé autrui et retient la nécessité de ne pas pousser son corps au-delà de ses limites. La cause médicale exacte de son malaise et l'identité de la personne qui l'a transportée restent incertaines. [Entrainement banal](#rp-1621) [Dans les vapes](#rp-1661)
 
-À l'occasion d'un spectacle, Kazuko rencontre véritablement Hattori Hidemi. Elle lui confie son rejet de coutumes qu'elle estime injustes et son désir de s'en affranchir. La danse lui offre un langage qui lui appartient, même lorsqu'elle est exercée au service d'une clientèle imposée. L'attitude d'Hidemi contredit l'image uniforme que Kazuko pouvait se faire des Hattori. Elle s'intéresse aux possibilités de devenir kunoïchi, à la mort de l'ancienne doyenne et aux perspectives de son peuple. Une vision de sang et de guerre la conduit à exposer à Hidemi la particularité des femmes Miwaku : elles perçoivent des futurs susceptibles d'être évités ou amplifiés. Elle interprète cette vision comme un avertissement et non une fatalité absolue. Elle fait le serment de servir les Hattori et de contribuer à rétablir la paix, puis demande à appeler Hidemi sensei. Ce serment est une stratégie d'émancipation autant qu'un attachement personnel, et crée une tension durable entre obéissance à l'Empire et volonté de réformer le clan. [Représentation transcendante](#rp-1488)
+Cette difficulté se retrouve dans ses entraînements ordinaires. Après une journée de travail, Kazuko se débarrasse d'un kimono et d'une perruque encombrants avant de croiser Miwaku Nobuhisa. Malgré un incident physique, elle souhaite poursuivre l'exercice. Elle finit pourtant par reconnaître la justesse de son conseil de se reposer. La honte qu'elle éprouve à l'égard de son environnement misérable coexiste avec le plaisir de trouver une personne capable de lui témoigner de la considération en dehors du rôle qu'elle joue sur scène. [Et c'est la chute !](#rp-2248)
 
-#### Entrainement banal
+#### Les enfants du clan et la condition des détenus
 
-Kazuko s'entraîne dans un lieu discret et échange avec Shinayaka Ayaki sur la possibilité de devenir combattante au service de leurs maîtres. Elle évoque la formation promise par Hidemi et le sentiment que leurs destins sont liés. Une vision violente, accompagnée de cris, de sang et d'une douleur importante, interrompt l'entraînement. Elle perd connaissance. L'épisode révèle que la prémonition constitue une épreuve physique et psychologique, non un pouvoir dont elle maîtrise toujours l'apparition ou les effets. [Entrainement banal](#rp-1621)
+Kazuko conserve une attention particulière envers ceux que le système maintient à l'écart de la vie ordinaire. Elle rend visite aux jeunes Kaguya Yohiko et Yahiko, détenus et associés aux gladiateurs. Elle introduit un jeu dans leurs échanges et promet au gagnant un cadeau, dans la mesure de ses moyens. Elle ne peut mettre fin à leur captivité mais tente de les considérer autrement que comme de simples prisonniers. [Les mystérieux gladiateurs](#rp-1553)
 
-#### Dans les vapes
+Dans la zone industrielle, dont elle connaît la violence et les trafics, elle rencontre le jeune Miwaku Law. Elle apprécie sa débrouillardise, partage un repas avec lui et conteste l'idée selon laquelle certaines activités devraient être réservées aux filles. Elle lui propose d'autres apprentissages. Lorsqu'ils se retrouvent pour s'entraîner secrètement, Kazuko l'encourage à exprimer ses émotions dans son style de combat. Elle s'inquiète aussi des dangers que les futurs changements du clan pourraient faire peser sur ceux qui refuseraient une transformation des pratiques anciennes. Elle doit toutefois interrompre leur séance pour rejoindre Kohana. La transmission à Law constitue une prolongation de la protection qu'elle exerce déjà auprès de sa sœur. [Un drôle de petit garçon](#rp-1623) [Un petit ange](#rp-2070)
 
-Elle reprend conscience à l'hôpital sans se souvenir exactement de ce qui s'est produit. Elle remercie les personnes qui l'ont aidée et retient l'idée de ne pas pousser son corps au-delà de ses limites. Sa manière de s'excuser d'avoir dérangé autrui témoigne d'habitudes de déférence qui coexistent avec son insubordination. La cause médicale complète de l'évanouissement et l'identité de la personne qui l'a transportée ne sont pas clairement établies. [Dans les vapes](#rp-1661)
+### Le travail au O Bar'hik et la protection de Kohana (vers les ans -6 à -5)
 
-#### Les mystérieux gladiateurs
+#### La charge de l'aînée
 
-Kazuko rend visite à deux jeunes Kaguya, Yohiko et Yahiko, détenus et associés aux gladiateurs. Elle introduit une dimension de jeu et promet au gagnant un cadeau dans les limites du possible. Son échange avec les prisonniers ne supprime pas leur enfermement, mais lui permet d'établir avec eux un rapport qui ne se réduit pas aux catégories de captif et de servante. La scène met déjà en évidence son aisance à divertir et à négocier avec des personnes exclues de la vie ordinaire. [Les mystérieux gladiateurs](#rp-1553)
+Les rapports de Kazuko avec Kohana ne se résument pas aux sacrifices qu'elle consent pour elle. La cadette insiste parfois pour l'accompagner alors que Kazuko voudrait disposer d'un peu de liberté. L'aînée se plaint de ses caprices et lui rappelle qu'elle n'est pas sa mère, tout en assumant une responsabilité éducative qui la conduit finalement à la garder près d'elle.
 
-#### Un drôle de petit garçon
+Cette difficulté apparaît également lorsqu'elle réunit Kohana et Law. Elle souhaite partager avec eux un moment familial, mais leurs disputes l'obligent à jouer les arbitres. Elle remarque un changement de comportement chez sa sœur, s'en excuse auprès de Law et souhaite lui parler en privé. La proximité des deux sœurs ne lui donne pas toujours les moyens de comprendre ce que ressent la plus jeune. [Enfant capricieuse...](#rp-1714) [Un moment en "famille"](#rp-2303)
 
-Dans la zone industrielle qu'elle associe à la violence et aux trafics, Kazuko rencontre Miwaku Law. Elle s'intéresse à sa débrouillardise, conteste l'idée que certaines activités soient réservées aux filles et lui propose de découvrir d'autres savoir-faire. La rencontre se déroule autour d'activités ordinaires et d'un repas. Law devient un lien avec la nouvelle génération du clan : elle ne souhaite pas seulement la protéger, mais l'encourager à développer des capacités propres. [Un drôle de petit garçon](#rp-1623)
+#### Une protection accordée par Kuraso
 
-#### Un petit ange
+Hattori Kuraso, qui recherche Kohana, rencontre Kazuko. La situation débouche sur une nouvelle possibilité d'existence pour les sœurs autour de son établissement. Reconnaissante de l'aide obtenue, Kazuko explique à Kohana qu'elles doivent néanmoins respecter une identité et un rôle convenus afin d'éviter de nouveaux ennuis. Leur situation matérielle s'améliore, mais cette protection reste conditionnelle. [A la recherche de l’irresponsable!](#rp-1732)
 
-Kazuko retrouve Law au cours de ses entraînements secrets. Elle l'encourage à exprimer ses émotions dans son style de combat et envisage de poursuivre régulièrement les exercices. Elle pense également aux dangers que les futurs bouleversements du clan pourraient faire peser sur ceux qui refuseraient une transformation de ses pratiques. Elle interrompt la séance pour retrouver Kohana. La transmission martiale est donc une extension de son rôle protecteur, mais reste limitée par ses responsabilités quotidiennes. [Un petit ange](#rp-2070)
+Alors que la présence de gardes dans le quartier inquiète Kazuko, Hidemi vient lui parler. Elle profite de cette rencontre pour mieux connaître son futur sensei, s'efforçant de rester respectueuse et s'excusant lorsqu'elle craint d'avoir posé une question indiscrète. La conversation prépare notamment une mission à l'extérieur de Kumo. Kazuko reprend ensuite ses activités avec Kohana au bar de Kuraso.
 
-#### Et c'est la chute !
+Lors de l'ouverture du O Bar'hik, elle accueille et sert les invités, dont Nori, Yūhei et Nobuhisa. Sa maîtrise des codes de service lui permet de circuler entre le bar et la table du Baron. L'établissement devient un lieu de contact entre les Miwaku et les Hattori, où Kazuko peut observer des relations qui lui étaient jusque-là moins accessibles. [Misérable quartier](#rp-1743) [Ouverture O Bar’hik [ouvert à tous]](#rp-1721)
 
-Après une journée de travail et le retrait d'un kimono et d'une perruque encombrants, Kazuko croise Miwaku Nobuhisa. Elle souhaite continuer à s'entraîner malgré un incident physique, puis reconnaît la justesse de son conseil de se reposer plutôt que de se blesser inutilement. Elle éprouve aussi une honte liée à la misère de son environnement. La rencontre révèle un besoin de reconnaissance en dehors de la scène où elle joue son rôle de danseuse, ainsi qu'une capacité à accepter l'aide d'autrui lorsqu'elle ne se sent pas jugée. [Et c'est la chute !](#rp-2248)
+#### Le refus de l'exploitation
 
-#### Coucou, moi c'est Riku
+Kazuko n'oublie pas la situation des autres membres du clan alors même que la sienne s'améliore. De nouveau envoyée aux geôles, elle rencontre Kaguya Genji et l'encourage à conserver l'espoir d'un meilleur traitement tant qu'il est vivant. Elle doit toutefois poursuivre ses tâches sous le regard d'un gardien et ne peut prolonger leur entretien. [Nouveau prisonnier](#rp-1701)
 
-Kazuko se rend à l'adresse que lui a donnée Hidemi après une rencontre durant laquelle sa volonté de partir avait été prise en considération. Hattori Riku la reçoit dans des circonstances imprévues, et la visite devient une occasion d'observer les habitudes de personnes qu'elle connaît mal. Elle remercie Hidemi de l'avoir prise sous son aile. Les échanges et l'entraînement prennent par moments la forme d'une scène de vie ordinaire. Kazuko découvre une bienveillance possible au sein du groupe dominant sans que la différence de statut disparaisse pour autant. [Coucou, moi c'est Riku.](#rp-2259)
+Lorsque Miwaku Azamuku vient la trouver au sujet du départ des deux sœurs, Kazuko explique qu'elle ne veut pas que Kohana reçoive une éducation qui réduise les arts du clan à la disponibilité sexuelle. Elle distingue le divertissement fondé sur un savoir-faire de celui qui repose sur l'exploitation. Elle reconnaît le changement apporté par Kuraso, sans assimiler un traitement moins violent à une véritable égalité entre Miwaku et Hattori. Azamuku ne cherche finalement pas à les ramener de force. [Discussion de raison.](#rp-1911)
 
-### II. Protéger Kohana (ans -6 à -5 (probable))
+La rencontre avec Miwaku Raiko précise cette opposition. Kazuko met en cause la manière dont il a obtenu sa position et ses richesses, qu'elle associe au proxénétisme et aux rapports d'emprise. Elle refuse de considérer la possibilité pour un Miwaku de gravir les échelons en exploitant les autres comme une amélioration de la condition collective. Elle prend congé pour retrouver sa sœur. Ce désaccord annonce les difficultés auxquelles elle sera confrontée lorsqu'elle-même disposera d'une autorité clanique. [Rencontre inattendu, nouvelle aire](#rp-1709)
 
-Travail, protection familiale, critique du système et des anciens.
+### Le voyage à Tsuyo et l'accession à l'Okasan (vers l'an -5)
 
-#### Nouveau prisonnier
+#### La découverte du monde extérieur
 
-De nouveau envoyée aux geôles par les anciens, Kazuko échange avec Kaguya Genji. Elle ne lui promet pas un avenir qu'elle ne contrôle pas mais l'encourage à espérer une amélioration de son traitement tant qu'il est vivant. Elle doit poursuivre ses tâches sous la surveillance d'un gardien et n'a pas le loisir de prolonger l'entretien. Son rôle de servante lui permet de voir certaines formes de domination de près, tout en la maintenant dans une position où elle peut rarement modifier directement leur issue. [Nouveau prisonnier](#rp-1701)
+Kazuko quitte Kumo pour la première fois avec Hidemi, Asae et leur escorte. Elle a préparé ses affaires avec Kohana et se réjouit de découvrir d'autres terres, tout en s'inquiétant de l'attitude de l'ancienne cheffe du clan. Une nouvelle vision la frappe durant le déplacement. Elle pressent des difficultés sans parvenir à en identifier précisément les causes.
 
-#### Enfant capricieuse
+Le trajet lui offre l'occasion de parler à Hidemi de sa condition de danseuse, de Raiko et des divisions entre les Miwaku. Elle observe les divergences au sein de l'escorte, s'agace de certains comportements d'Asae et préfère demeurer près de son sensei. Sa critique des anciens devient progressivement une interrogation sur la capacité de l'Okasan à représenter les siens. [Un petit matin bucolique](#rp-1775) [Voyager, mais avec confort !](#rp-1785)
 
-La relation entre les sœurs apparaît dans toute sa banalité lorsque Kohana insiste pour accompagner Kazuko. L'aînée souhaite un moment de liberté et se plaint des caprices de sa cadette. Elle lui rappelle qu'elle n'est pas sa mère tout en adoptant une attitude éducative et parfois autoritaire. Elle finit par la garder auprès d'elle. Il importe de conserver cette dimension quotidienne : la protection de Kohana ne signifie pas une relation idyllique, et l'affection s'exprime aussi à travers une responsabilité que Kazuko trouve lourde. [Enfant capricieuse...](#rp-1714)
+À l'auberge, Kazuko exprime sa volonté de faire évoluer le clan avec ou sans l'aide d'Asae, dont elle redoute que les décisions compromettent leur place auprès des Hattori. La conversation avec Hidemi s'apaise autour d'un jeu d'éventails, le Tosenkyo, dont elle lui transmet les gestes. Elle remarque la gêne de son sensei et tente de lui venir en aide. Lorsque le comportement d'Asae perturbe les clients, Kazuko propose de réparer l'incident en dansant gratuitement pour l'établissement. Les compétences que les anciens souhaitaient lui imposer deviennent ainsi des moyens de négocier et d'apaiser un conflit. [Repas à l'auberge](#rp-1932)
 
-#### A la recherche de l’irresponsable!
+#### La crise diplomatique et la succession
 
-Hattori Kuraso recherche Kohana et rencontre Kazuko. Le rapport qui s'installe conduit les deux sœurs à trouver une nouvelle situation autour de son établissement. Kazuko exprime sa reconnaissance et explique à Kohana qu'elle devra respecter une identité et un rôle convenus afin d'éviter de nouveaux ennuis. La protection accordée par un maître Hattori demeure conditionnelle et exige de cacher certains éléments de leur situation. Le passage est une amélioration concrète de leurs conditions de vie, non une abolition de leur dépendance. [A la recherche de l’irresponsable!](#rp-1732)
+À la citadelle de Tsuyo, Hidemi demande à Kazuko d'accompagner Asae auprès de Borodari. La jeune femme découvre les divergences entre les intérêts du Gouverneur et ceux de l'Empire, ainsi que les enjeux d'un traité dont la remise en question pourrait avoir des conséquences graves pour son peuple. Ses visions lui font craindre pour Hidemi ; elle tente de prévenir un danger qu'elle comprend encore mal. Lorsque l'entretien bascule dans la confrontation, elle cherche à éviter que les actes d'Asae ne provoquent une réaction de l'Impératrice contre tous les Miwaku.
 
-#### Misérable quartier
+Après une nuit d'insomnie et de méditation, elle retrouve Borodari pour discuter des accusations et des compromis possibles. Elle demande que certains projets attendent la présence d'Hidemi et insiste sur la nécessité de préserver les innocents. La différence de statut entre eux demeure manifeste, mais Kazuko se trouve désormais en mesure de présenter des arguments plutôt que de simplement recevoir des ordres. [Situation tendue à la citadelle](#rp-1997) [Accusations et compromis](#rp-2099)
 
-Des gardes occupent les rues, ce qui inquiète Kazuko. Hidemi vient lui parler et la jeune femme profite de la rencontre pour mieux connaître celle qu'elle souhaite avoir pour sensei. Elle cherche à rester respectueuse et s'excuse lorsqu'elle pense poser une question trop personnelle. La conversation prépare notamment une mission à l'extérieur. Elle reprend ensuite ses activités au bar de Kuraso avec Kohana. Le désir de partir au-delà de Kumo se développe à l'intérieur d'un quotidien où les obligations économiques et familiales restent omniprésentes. [Misérable quartier](#rp-1743)
+La succession à la tête des Miwaku se dessine dans ce contexte. Kazuko cherche à sauver Asae malgré ce qu'elle lui reproche, redoutant que son sort n'entraîne des représailles contre l'ensemble du clan. Elle demande qu'on lui permette d'apprendre auprès de l'ancienne Okasan les coutumes nécessaires à sa future fonction : elle ne se sent pas préparée à diriger. Le souvenir de Dame Chihiro lui offre un autre repère. Elle propose à Borodari l'accès aux visions de son peuple comme contrepartie, se dit prête à subir elle-même des sanctions et cherche à préserver les relations commerciales tout en comprenant le projet de prison.
 
-#### Ouverture O Bar’hik [ouvert à tous]
+Auprès d'Hidemi, Kazuko exprime sa reconnaissance et son désir de devenir une femme aussi réfléchie qu'elle. Son accession à la direction du clan ne résulte donc pas seulement de l'ambition qui animait sa jeunesse : elle naît d'une crise qui l'oblige à protéger les autres tout en apprenant une fonction qu'elle ne maîtrise pas encore. [Une fin précipitée](#rp-2193)
 
-Lors de l'ouverture du O Bar'hik, Kazuko sert les invités de Kuraso, parmi lesquels Nori, Yūhei et Nobuhisa. Son unique contribution à ce sujet montre la maîtrise des codes de service, la politesse, le déplacement entre le bar et la table du Baron. Il ne faut pas attribuer à Kazuko les décisions politiques discutées par les autres invités. La scène est néanmoins importante pour comprendre le rôle de l'établissement dans les relations entre Miwaku et Hattori. [Ouverture O Bar’hik [ouvert à tous]](#rp-1721)
+#### Les nouvelles responsabilités et les visions
 
-#### Discussion de raison
+Les cauchemars de Kazuko continuent de perturber son repos. Une nuit, un paysage d'abord agréable prend une tournure violente ; elle se réveille en sursaut, en sueur, tremblante et en larmes, avec le pressentiment que le véritable cauchemar reste à venir. La capacité à percevoir certains futurs, désormais susceptible de constituer un enjeu politique, demeure une source de souffrance personnelle. [Terreur nocturne [FB]](#rp-2645)
 
-Miwaku Azamuku vient la trouver au sujet de leur départ du quartier. Kazuko explique qu'elle veut protéger Kohana d'une éducation qui réduirait l'art à la disponibilité sexuelle et reproduirait les abus qu'elle dénonce. Elle oppose une conception du divertissement fondée sur le savoir-faire à une conception fondée sur l'exploitation. Elle reconnaît que Kuraso leur a offert une amélioration de leur situation, mais rappelle qu'un traitement moins violent ne crée pas une égalité réelle avec les Hattori. Azamuku ne cherche finalement pas à les ramener de force. Cette scène expose directement les motifs de son combat politique avant qu'elle ne devienne Okasan. [Discussion de raison.](#rp-1911)
+Dans les geôles de Borodari, Kazuko s'entretient avec le Gouverneur, Uzumaki Kimino et d'autres interlocuteurs. Consciente de sa connaissance limitée du Yuukan, elle recherche des informations susceptibles d'éclairer ses visions, notamment au sujet des Kenketsu. Elle souhaite juger les personnes sur leurs actes plutôt que sur leurs seules paroles.
 
-#### Un moment en "famille"
+Les échanges avec Kimino se prolongent dans un cadre moins tendu. Ils partagent un jeu et une conversation, avant de se séparer pour reprendre leurs obligations respectives. Kazuko lui conseille avec humour de ne pas se faire emprisonner de nouveau. Cette proximité personnelle ne supprime pas les réserves qui accompagnent les discussions politiques avec le Gouverneur. [Entre deux geôles...](#rp-2324) [Relâcher les tensions](#rp-2691)
 
-Kazuko réunit Kohana et Law dans un moment qui ressemble à une vie familiale, mais les disputes entre les jeunes gens l'obligent à jouer le rôle d'arbitre. Elle observe un changement de comportement chez sa sœur, s'en excuse auprès de Law et souhaite parler à Kohana seule à seule. Elle n'a pas une compréhension complète de ce qui se passe dans l'esprit de sa cadette. La scène montre les limites de la protection : assumer une responsabilité affective ne garantit pas de connaître tous les besoins de l'autre. [Un moment en "famille"](#rp-2303)
+### La réforme du clan et l'exercice de l'autorité (vers les ans -4 à -2)
 
-#### Rencontre inattendu, nouvelle aire
+#### Le retour à Kumo et la rupture avec les moires
 
-Kazuko rencontre Miwaku Raiko, dont la position et la richesse lui paraissent liées à l'emprise du proxénétisme. Elle questionne la manière dont il utilise les rapports de domination pour gravir les échelons et impressionner les autres. Le dialogue ne conduit pas à une adhésion à son modèle. Elle prend congé pour retrouver sa sœur. Raiko représente une possibilité d'ascension sociale que Kazuko refuse moralement : obtenir une position dominante dans un système ne signifie pas libérer ceux qui y restent soumis. [Rencontre inattendu, nouvelle aire](#rp-1709)
+Kazuko quitte la citadelle accompagnée de gardes. Elle prend conscience du poids du rôle qu'Asae avait autrefois assumé et refuse de s'isoler de son peuple. Elle souhaite que les Miwaku puissent compter sur elle autant qu'elle devra compter sur eux. À l'approche des portes de Kumo, elle retrouve Nobuhisa et lui transmet un message à l'aide de son Futon et d'un crayon, sans interrompre son déplacement. Les liens personnels qu'elle avait noués avant son départ subsistent derrière ses nouvelles obligations. [Ramener l'Okasan à la maison !](#rp-2778) [Enfin à la maison...](#rp-2789)
 
-### III. L’accession à l’Okasan (an -5 (probable))
+L'Okasan se confronte ensuite aux trois moires. Elle considère que les règles d'hier ne peuvent plus gouverner le monde présent et exige qu'elles quittent leurs fonctions ou leur position. Les trois femmes cherchent aussitôt une audience auprès de l'Impératrice. La contestation de Kazuko, autrefois dirigée contre les anciens qui contrôlaient sa jeunesse, devient une décision institutionnelle susceptible de provoquer une réaction du pouvoir impérial.
 
-Voyage, crise diplomatique, Asae, Borodari et nouvelles responsabilités.
+Pour poursuivre ses réformes, elle cherche des soutiens parmi les Miwaku. Elle organise un rendez-vous discret avec Soshi, en utilisant le O Bar'hik et des messages codés. Elle lui explique qu'elle a besoin de la participation du clan. Soshi devient une interlocutrice importante dans une entreprise qui ne peut plus reposer sur les seuls efforts de l'Okasan. [Les moires du clan mineur](#rp-2859) [Message codé !](#rp-2892)
 
-#### Un petit matin bucolique
+#### Les prémonitions portées devant les autorités impériales
 
-Kazuko quitte Kumo pour la première fois en compagnie d'Hidemi, d'Asae et de leur escorte. Elle est curieuse de découvrir le monde extérieur, a préparé ses affaires avec Kohana et s'inquiète du sort de l'ancienne cheffe du clan. Une nouvelle vision la frappe au cours du déplacement. Elle pressent des ennuis sans être capable d'en préciser toutes les causes. La sortie de Kumo, qui devrait signifier une ouverture, devient également une exposition directe aux rapports de force du Yuukan. [Un petit matin bucolique](#rp-1775)
+En l'an -4, Kazuko expose ses prémonitions à Hattori Masashi et Shizuka, en présence d'une femme encapuchonnée. Plusieurs Miwaku ont reçu des visions différentes dont les messages semblent se rejoindre. Kazuko évoque la possibilité d'un appel de détresse, alors que d'autres interprétations peuvent faire de ces manifestations une menace. Masashi prend l'information au sérieux tandis que Shizuka exprime des réserves. Kazuko observe leurs divergences sans pouvoir les résoudre. Le don des femmes Miwaku ne relève plus uniquement de l'intimité de celles qui en font l'expérience : il intéresse désormais les autorités impériales. [Information & complication](#rp-2908)
 
-#### Voyager, mais avec confort !
+#### Les menaces contre les Miwaku et la recherche de justice
 
-Durant le trajet, Kazuko parle de son activité de danseuse, des conditions de vie des Miwaku et de Raiko avec Hidemi. Elle observe les divergences au sein de l'escorte et se montre agacée par certains comportements d'Asae. Elle préfère marcher près de son sensei, dont elle recherche à la fois la protection et l'exemple. Le voyage prépare une transformation de son regard sur la dirigeante clanique : la critique qui était d'abord dirigée contre les anciens devient une interrogation sur la capacité d'Asae à représenter les siens. [Voyager, mais avec confort !](#rp-1785)
+Law, que Kazuko avait autrefois accompagné dans ses premiers entraînements, lui transmet une nouvelle inquiétante. Elle cherche à comprendre les événements et veut éviter que d'autres Miwaku ne se rapprochent d'une personne dont elle craint l'influence. Elle prévoit de retrouver les membres de son clan lors d'une réunion. [Une terrible nouvelle](#rp-3006)
 
-#### Repas à l'auberge
+La précarité de sa propre situation demeure visible malgré son titre. Après avoir pris soin de la petite Chizue et lui avoir raconté une histoire clanique, elle sort pendant la nuit et croise notamment Hattori Ashura et Gareki. Elle refuse une invitation insistante. L'incertitude concernant les personnes qui la surveillent ou prétendent la protéger lui rappelle combien son autorité reste fragile. [Insomnie...](#rp-3031)
 
-À l'auberge, Kazuko s'inquiète du devenir politique des Miwaku si leur place auprès des Hattori se dégrade. Elle explique à Hidemi vouloir faire évoluer les choses avec ou sans l'Okasan. Leur conversation se détend autour d'un jeu d'éventails, le Tosenkyo, dont Kazuko enseigne les gestes à Hidemi. Elle remarque chez cette dernière une gêne qu'elle interprète notamment comme un malaise physique et tente de l'aider. Lorsque le comportement d'Asae perturbe les clients, Kazuko propose de réparer l'incident en dansant gratuitement pour l'établissement. L'épisode conjugue une proximité affective naissante avec Hidemi et un mode de résolution des conflits où l'art, la négociation et le service remplacent momentanément la violence. [Repas à l'auberge](#rp-1932)
+Elle reçoit ensuite Soshi en privé. Kazuko veut prendre en charge une négociation dont elle considère que la responsabilité lui revient et lui demande de ne pas entreprendre d'intervention isolée. Elle entend rester derrière les membres de son clan, même si cela l'expose personnellement. Elle continue de s'occuper de Chizue après leur entretien. [Sous le soleil de midi](#rp-3075)
 
-#### Situation tendue à la citadelle
+Les agissements attribués à Ashura et les menaces touchant les biens liés à l'ancien maître de Kazuko la conduisent à intervenir avec des gardes. Elle lui demande de cesser les persécutions et lui propose de se rendre avant d'ordonner son arrestation. Elle refuse de le tuer sur-le-champ : les familles qui réclament justice doivent pouvoir obtenir une réponse. Ashura est conduit dans les geôles, sous l'effet de l'alcool utilisé par l'Okasan. Elle demande qu'il soit séparé des autres détenus, tout comme son reptile, et affirme disposer de témoignages et de preuves. Le jugement définitif appartient néanmoins aux autorités impériales. La jeune femme autrefois contrainte de travailler dans les geôles s'y retrouve ainsi dans une position nouvelle, sans que la justice échappe pour autant au groupe dominant. [Négociation ou menaces ?](#rp-3065) [Un séjour indéterminé](#rp-3092)
 
-À la citadelle de Tsuyo, Kazuko accompagne Asae auprès de Borodari sur instruction d'Hidemi. Elle découvre les enjeux du traité, les divergences entre les intérêts du Gouverneur et ceux de l'Empire et la menace que représente une crise diplomatique. Ses visions lui font craindre pour Hidemi ; elle tente de prévenir un danger qu'elle ne comprend pas complètement. L'entretien bascule dans la confrontation et elle se trouve placée face aux conséquences des actes d'Asae. Elle cherche à éviter que l'affaire parvienne à l'Impératrice et menace l'ensemble des Miwaku. Le passage du statut de servante à celui d'interlocutrice politique s'effectue dans l'urgence, bien avant qu'elle ait reçu une préparation suffisante. [Situation tendue à la citadelle](#rp-1997)
+#### La liberté d'Aïko et le secours aux victimes
 
-#### Accusations et compromis
+La demande de liberté formulée par Hattori Aïko amène Kazuko à considérer les formes de dépendance qui existent aussi chez les Hattori. Elle s'intéresse à sa situation et propose de l'accompagner, notamment pour la protéger de son frère, lorsqu'une affaire urgente interrompt la discussion.
 
-Après une nuit d'insomnie et de méditation, Kazuko rencontre Borodari pour discuter des accusations et des compromis possibles. Elle estime que certains projets doivent attendre la présence d'Hidemi et insiste sur la nécessité de préserver les innocents. La différence de statut demeure manifeste, mais la discussion lui permet de présenter des arguments plutôt que de se contenter d'exécuter un ordre. Elle se trouve engagée dans des responsabilités qui dépassent largement le rôle qu'on lui avait attribué au sein de Kumo. [Accusations et compromis](#rp-2099)
+À la suite d'un message transmis par le O Bar'hik, Kazuko retrouve Hiroo, Law et Aïko. Elle demande des renforts, organise un rendez-vous et sollicite la confiance d'Aïko. Les informations disponibles sont encore fragmentaires mais la situation exige une coordination rapide.
 
-#### Une fin précipitée
+Kazuko découvre des victimes qu'elle associe aux agissements d'Ashura. Elle organise leur évacuation avec Hiroo, Soshi, Law et les autres participants, soutient les blessés et encourage une jeune victime à tenir bon. La colère qu'elle éprouve envers le responsable n'efface pas la priorité qu'elle donne à la sécurité des personnes menacées. La fonction qu'elle avait obtenue au cours de la crise de Tsuyo devient ainsi un moyen d'intervenir concrètement auprès de ceux qu'elle souhaitait protéger. [Demande de liberté](#rp-3175) [Prise de contact](#rp-3167) [Un sauvetage périlleux](#rp-3216)
 
-Kazuko cherche à sauver Asae malgré ce qu'elle lui reproche, car la mort ou le traitement de l'ancienne Okasan pourrait provoquer une réaction contre l'ensemble du clan. Elle demande que l'on permette à Asae de lui transmettre les coutumes nécessaires à sa future fonction : elle ne se croit pas suffisamment préparée pour assumer la direction. Le souvenir de Dame Chihiro lui sert de repère. Elle propose à Borodari l'accès aux visions de son clan comme contrepartie possible et accepte de subir elle-même des sanctions plutôt que de voir les siens frappés à cause d'elle. Elle veut aussi préserver les relations commerciales et comprendre le projet de prison. Face à Hidemi, elle exprime sa reconnaissance et l'ambition de devenir une femme aussi réfléchie qu'elle. Cette transition n'est donc ni une accession sereine au pouvoir ni un simple renversement de l'ancienne cheffe : elle repose sur un compromis, la peur de représailles collectives et le besoin de transmission. [Une fin précipitée](#rp-2193)
+#### La vie intérieure de l'Okasan
 
-#### Terreur nocturne [FB]
+À vingt-trois ans, Kazuko recherche encore des moments de solitude. Sous les cerisiers, près de l'eau, elle prend longuement le temps d'écrire. Le calme et les pétales contrastent avec la pression des entretiens, des obligations claniques et des visions. Cette pratique lui offre un espace qui ne dépend ni de son autorité ni du rôle qu'elle doit tenir devant les autres. [À l'écoute des mots](#rp-3343)
 
-Une vision nocturne commence dans un paysage agréable puis prend une tournure violente et inquiétante. Kazuko se réveille en sursaut, en sueur, tremblante et en larmes. Le récit présente son pressentiment que le véritable cauchemar reste à venir. L'épisode s'inscrit dans une série de manifestations qui donnent aux visions une place croissante dans sa vie. Elles ne sont pas seulement une ressource diplomatique : elles altèrent le sommeil, la sécurité intérieure et la possibilité de mener une vie ordinaire. [Terreur nocturne [FB]](#rp-2645)
+### La mission à Konoha et les retrouvailles familiales (vers les ans -1 à 0)
 
-#### Entre deux geôles
+#### Une ambassade entre confiance et méfiance
 
-Dans les geôles de Borodari, Kazuko s'entretient avec le Gouverneur, Uzumaki Kimino et d'autres interlocuteurs. Elle reconnaît mal connaître le Yuukan et cherche des éléments susceptibles d'expliquer ses visions, notamment en relation avec les Kenketsu. Elle ne veut pas considérer chaque parole comme une preuve et entend évaluer les actes. Sa nouvelle fonction lui donne accès à des discussions plus larges que les affaires du clan. Elle demeure néanmoins une interlocutrice exposée à des intérêts politiques dont les objectifs ne sont pas tous identiques. [Entre deux geôles...](#rp-2324)
+Kazuko rassemble Genichi, Shina et Aïko aux portes de Kumo. Elle leur demande d'accepter les conditions de leur voyage vers Konoha et leur laisse la possibilité de s'opposer à ces engagements avant le départ. Malgré ses pressentiments, elle ne partage pas toutes ses inquiétudes avec l'escorte.
 
-#### Relâcher les tensions
+À l'approche de Konoha, elle est confrontée aux gestes de méfiance de certains shinobis. Elle contient son irritation et invite ses compagnons à demeurer calmes afin de préserver les conditions de la négociation. L'accueil proposé par Nami, qui souhaite que les armes soient rangées, offre une possibilité de dialogue. Kazuko accepte l'hospitalité du village.
 
-Après les échanges avec Borodari, Kazuko passe un moment plus détendu avec Kimino. Ils jouent et discutent, puis se séparent pour accomplir leurs obligations respectives. Elle lui recommande avec humour de ne pas se faire emprisonner de nouveau. La relation diplomatique prend ici une dimension personnelle sans qu'il soit nécessaire de lui attribuer une alliance définitive. La capacité de Kazuko à installer une atmosphère de confiance ne supprime pas les réserves qu'elle exprime ailleurs au sujet des intérêts du Gouverneur. [Relâcher les tensions](#rp-2691)
+Auprès de Kimino, elle aborde les compromis liés aux intérêts des deux villages et revient sur ses visions. Le déplacement possède toutefois une finalité personnelle qui complique son rôle diplomatique : Kazuko souhaite retrouver Kohana, dont la séparation demeure douloureuse. Elle ne sait pas comment sa sœur accueillera une démarche aussi étroitement liée aux intérêts impériaux. [Il est temps de partir](#rp-3213) [Nous y sommes presque !](#rp-3281) [Compromis et difficultés](#rp-3298)
 
-### IV. Réformer de l’intérieur (ans -4 à -2 (probable))
+#### Le retour impossible de Kohana
 
-Retour, confrontation aux moires, justice, Soshi, Law, visions et sauvetage.
+Par l'intermédiaire de Seishiro et sous surveillance, Kazuko retrouve sa sœur. Elle rappelle que celle-ci est considérée comme déserteuse à Kumo et lui présente la possibilité de revenir afin d'éviter une sanction mortelle. Elle tente de lui faire comprendre les évolutions survenues depuis son départ, notamment après la mort de Raiko. Kohana n'a cependant pas vécu ces transformations auprès d'elle et ne partage pas nécessairement sa conception de la protection. Celle qui avait autrefois voulu préserver la liberté de sa cadette lui demande désormais de revenir dans un cadre défini par l'autorité impériale. L'amertume de leurs retrouvailles révèle la distance entre leurs expériences. [Les soeurs se retrouvent](#rp-3317)
 
-#### Ramener l'Okasan à la maison !
+#### La clé d'or et l'affaiblissement
 
-Kazuko quitte la citadelle pour revenir à Kumo, accompagnée de gardes. Elle réfléchit au poids de son nouveau rôle, qu'elle rapproche des difficultés autrefois vécues par Asae. Elle affirme vouloir éviter de s'isoler de son peuple et compte sur une responsabilité partagée : les membres du clan doivent pouvoir compter sur elle et elle sur eux. La scène constitue un seuil entre l'ambition de devenir une autre Miwaku et l'obligation de gouverner concrètement les siens. [Ramener l'Okasan à la maison !](#rp-2778)
+Au cours d'une nuit passée à Konoha, Kazuko rencontre notamment Miwaku Kaori, Kenshin et Utsuro. Une nouvelle vision l'amène à proposer de partager directement ce qu'elle a perçu, une explication ordinaire lui paraissant trop longue face à l'urgence. Elle aperçoit des figures dont elle ne comprend pas précisément le rôle. La possibilité de transmettre une vision ne lui donne pas pour autant la maîtrise de sa signification.
 
-#### Enfin à la maison
+Prise en charge à l'hôpital sous escorte des ANBU, elle reçoit la visite de Nami. La nourriture et leurs échanges sur leurs responsabilités respectives permettent d'établir une certaine proximité. Kazuko lui confie les avertissements qui l'inquiètent, et la Kitto souhaite retourner auprès de son clan. [Une nuit à Konoha [OUVERT]](#rp-3332) [Une nuit très agitée... [LIBRE]](#rp-3344)
 
-À son arrivée près des portes de Kumo, elle retrouve un environnement familier qu'elle aborde désormais avec des responsabilités nouvelles. Elle aperçoit Nobuhisa et lui transmet un message à l'aide de son Futon et d'un crayon, sans interrompre son déplacement. Ce bref échange rappelle la persistance de liens personnels au milieu des obligations politiques. Il illustre aussi un usage du chakra au service de la communication plutôt que du combat. [Enfin à la maison...](#rp-2789)
+Kenshin, Utsuro et Eikichi viennent également la voir. Kazuko leur parle de ses craintes concernant le Gouverneur, des créatures nocturnes et d'une femme dont elle met en doute les intentions. Elle évoque la clé d'or qu'elle recherche et le sentiment d'avoir échoué à protéger son peuple et sa sœur. Son état physique et psychologique se dégrade jusqu'à la chute hors de son lit. Les visions qui devaient lui permettre de prévenir les catastrophes contribuent désormais à l'épuiser. [Visite à la Okasan](#rp-3353)
 
-#### Les moires du clan mineur
+Après une autre vision, dans laquelle figurent une cage dorée et un oiseau, elle retrouve Hattori Shizuka. Elle décrit un lieu qu'elle associe à un puits sacré, à des offrandes et à une source d'énergie importante. Elle accepte de rejoindre l'Impératrice selon ses indications. L'entretien s'achève sur une utilisation de Genjutsu et d'éventails : malgré les inquiétudes accumulées, Kazuko recourt encore aux formes d'expression qui caractérisaient sa jeunesse. [La mort dans la peau](#rp-3371)
 
-L'Okasan se confronte aux trois moires, figures des pratiques anciennes du clan. Elle conteste la possibilité de gouverner le monde présent avec les règles d'hier et exige qu'elles quittent leurs fonctions ou leur position. Les trois femmes cherchent aussitôt à obtenir une audience auprès de l'Impératrice. La scène révèle une rupture institutionnelle : la critique morale de l'exploitation des Miwaku devient un exercice concret du pouvoir, avec le risque de provoquer une réaction des autorités impériales. Elle montre également que Kazuko peut recourir à des mesures autoritaires pour combattre une autorité qu'elle estime injuste. [Les moires du clan mineur](#rp-2859)
+### La Prêtresse et le Kakusei (an 0)
 
-#### Message codé !
+#### Une promesse de lumière
 
-Après avoir affronté les moires, Kazuko cherche des soutiens et organise un rendez-vous discret avec Miwaku Soshi. Le O Bar'hik, les messages codés et les lieux de rencontre inattendus appartiennent à une manière d'agir adaptée aux dangers du milieu. Elle explique avoir besoin de la participation de tous pour faire évoluer le clan. La confiance n'est plus seulement une relation interpersonnelle : elle devient une condition d'organisation collective. Soshi prend une place importante dans ce réseau. [Message codé !](#rp-2892)
+Alors qu'elle prépare notamment celle qui pourrait lui succéder, Kazuko est contactée par la Prêtresse. Leur échange donne une nouvelle orientation à des prémonitions jusque-là vécues comme des avertissements. La Prêtresse évoque un Dieu qui veillait jadis à l'équilibre du monde, les Miwaku et les Kitto en tant que visionnaires, les ruines dorées du désert et le poids que Kazuko devra abandonner.
 
-#### Information & complication
+Kazuko croit percevoir une présence retenue dans un autre monde. Elle associe cette silhouette lumineuse à une clé de la liberté et retrouve dans ses paroles le souvenir des avertissements d'Asae sur la nécessité de gouverner avec les siens. Persuadée que cet entretien lui a ouvert les yeux, elle remercie la Prêtresse et déclare savoir quelle voie emprunter, au risque de sa vie. Elle interprète alors cette lumière comme une révélation ; les événements qui suivront transformeront profondément cette conviction. [Corbeau de destinée: Appel de la lumière](#rp-3473)
 
-Kazuko présente ses prémonitions à Hattori Masashi et Shizuka en présence d'une femme encapuchonnée. Plusieurs femmes du clan ont connu des visions différentes mais porteuses d'un message voisin. Masashi paraît prendre l'information au sérieux tandis que Shizuka exprime des réserves. Kazuko évoque la possibilité d'un appel de détresse plutôt que d'une menace délibérée. Elle observe ensuite la divergence entre les figures impériales sans prétendre en résoudre le conflit. Son pouvoir devient un enjeu politique collectif : les visions peuvent être communiquées, interprétées et exploitées par des autorités qui n'en partagent pas nécessairement la finalité. [Information & complication](#rp-2908)
+#### La préparation du départ et les obligations du clan
 
-#### Une terrible nouvelle
+Kazuko continue d'assumer ses responsabilités auprès des Miwaku. Elle rend visite à Eiji, prend connaissance de ses besoins médicaux et lui annonce une réunion du conseil. Après leur entretien, elle dissimule sa tristesse et retrouve le sourire de l'Okasan face aux personnes qui viennent à sa rencontre. Elle souhaite leur offrir de l'espoir même lorsqu'elle ne dispose pas de réponse.
 
-Miwaku Law transmet une nouvelle inquiétante après la période durant laquelle Kazuko a quitté leur ancien foyer. Elle s'informe de la situation et affirme vouloir éviter que d'autres membres du clan se rapprochent d'une personne dont elle craint l'influence. Elle prévoit de retrouver les siens dans une réunion. La relation avec Law, autrefois centrée sur des activités et un entraînement, devient également un échange d'informations concernant la sécurité du groupe. Les accusations et les craintes formulées ne sont pas en elles-mêmes des preuves suffisantes de toutes les intentions attribuées à autrui. [Une terrible nouvelle](#rp-3006)
+À l'approche d'une réunion clanique, elle accepte une requête de Shina tout en rappelant que son prochain voyage diplomatique risque de la rendre indisponible. Elle perçoit une atmosphère inquiétante et espère trouver une interlocutrice digne de confiance. La perspective de son départ donne une importance nouvelle aux personnes qui devront exercer les responsabilités du clan pendant son absence. [Médecine et allergie](#rp-3522) [L'heure de la réunion clanique](#rp-3547)
 
-#### Insomnie
+#### L'appel durant la catastrophe
 
-Kazuko s'occupe de la petite Chizue et lui raconte une histoire clanique avant de sortir au cours de la nuit. Elle rencontre notamment Hattori Ashura et Gareki. Elle refuse une invitation insistante et ressent une vulnérabilité accrue face à l'incertitude entourant ceux qui la surveillent ou la protègent. La scène rappelle qu'un titre politique ne supprime pas la précarité du corps et des libertés d'une femme Miwaku. Elle ne peut pas toujours savoir si un individu qui l'approche veut réellement la défendre ou exercer un contrôle sur elle. [Insomnie...](#rp-3031)
+Au moment où la Prêtresse expose à Shizuka sa conception de l'origine des veines d'énergie, du rôle de Genichi et des objectifs divergents de Borodari, elle annonce l'arrivée prochaine de Kazuko. L'Okasan est en route, répondant à une voix qu'elle attribue à la Prêtresse. Vêtue de son kimono et munie de ses éventails, elle accélère son déplacement au moyen d'une bulle de vent. Elle pressent qu'un événement terrible approche. Les circonstances de son intervention dans la catastrophe seront ensuite éclairées par les fragments de mémoire qu'elle retrouve après le Kakusei. [L'Extinction et la renaissance](#rp-3578)
 
-#### Sous le soleil de midi
+### Les conséquences du Kakusei et le dernier héritage de Masashi (an 8)
 
-Kazuko reçoit Soshi en privé. Elle prend personnellement en charge une négociation dont elle considère que la responsabilité lui incombe et lui demande de ne pas entreprendre d'intervention isolée ou imprudente. Elle lui promet de rester derrière les membres du clan. Leur confiance est concrète : Soshi peut apporter des informations, mais Kazuko entend assumer les risques liés à sa fonction. L'attention qu'elle porte encore à Chizue à l'issue de l'entretien souligne la coexistence des responsabilités privées et politiques. [Sous le soleil de midi](#rp-3075)
+#### Le retour parmi les Miwaku
 
-#### Négociation ou menaces ?
+Huit ans après le Kakusei, Kazuko traverse discrètement le quartier des lanternes. Elle constate avec amertume que les Miwaku restent associés au plaisir, malgré les transformations du monde. Elle répond à une sollicitation qui ressemble aux messages auxquels elle était habituée, puis suit une servante jusqu'au lieu de rencontre. N'étant pas invitée au dîner de Chizue et Borodari, elle préfère rechercher des informations dans le quartier plutôt que forcer l'entrée. Le souvenir de Kohana, qu'elle considère comme une personne aimée et trahie, accompagne cette redécouverte de la condition de son clan. [Le quartier des lanternes](#rp-3610)
 
-Informée des agissements attribués à Ashura et de menaces touchant les biens liés à son ancien maître, Kazuko se présente accompagnée de gardes. Elle demande qu'il cesse de persécuter les siens et lui offre la possibilité de se rendre avant d'ordonner son arrestation. Elle refuse de le tuer immédiatement, considérant que les familles qui réclament justice ont droit à une procédure et à une réponse. Le conflit est important parce qu'elle n'agit plus comme une personne contrainte de subir les décisions des Hattori : elle mobilise une autorité pour protéger les Miwaku, tout en limitant la vengeance immédiate. [Négociation ou menaces ?](#rp-3065)
+#### Les souvenirs fragmentés de la catastrophe
 
-#### Un séjour indéterminé
+Kazuko retrouve Kyoko dans une pièce à l'écart. Leur échange sur la Prêtresse et le Kakusei réveille des fragments de mémoire : elle se revoit suspendue au-dessus du sol, incapable de bouger, et se considère comme l'une des clés de l'événement. Elle affirme avoir été amenée malgré elle à exaucer le vœu de celle qu'elle décrit comme une forme de divinité. À ses yeux, l'intervention de Masashi et des shinobis présents a empêché la disparition presque totale de l'énergie spirituelle. Kyoko lui répond qu'elle ne cherche pas de coupable et considère que le cataclysme devait tôt ou tard survenir.
 
-Ashura est conduit dans les geôles, sous l'effet de l'alcool utilisé par Kazuko et avec des mesures de surveillance particulières. Elle demande qu'il soit séparé des autres détenus, et son reptile est également isolé. Elle affirme disposer de témoignages et de preuves, mais laisse aux autorités impériales la décision concernant leur sort. Ce retour aux geôles inverse symboliquement sa position initiale de servante punie. Il pose aussi la question de sa dépendance persistante à la justice du groupe dominant. [Un séjour indéterminé](#rp-3092)
+Kazuko ne comprend pas encore l'ensemble des intentions de son interlocutrice et conserve une partie de ce qu'elle sait au sujet de la Prêtresse, d'autant que ses propres souvenirs demeurent incomplets. Elle apprend que Masashi est revenu, mais qu'il n'est plus exactement celui qu'elle avait connu. Malgré ses réserves, elle remercie Kyoko d'avoir pris soin de Kohana et lui remet quelque chose qui pourrait lui être utile à Kumo. L'échange lui permet d'envisager la situation de sa sœur autrement qu'à travers son propre échec à la protéger. [Artisans du monde](#rp-3611)
 
-#### Demande de liberté
+#### Agir en son propre nom
 
-Hattori Aïko rencontre Kazuko pour une demande de liberté. L'Okasan tente de comprendre sa situation et lui propose de l'accompagner lorsqu'une affaire urgente interrompt leur échange. Elle envisage cette démarche comme une possibilité de la protéger, notamment de son frère. Son écoute s'étend donc au-delà des Miwaku et reconnaît les formes de dépendance qui existent également à l'intérieur du clan Hattori. L'urgence empêche toutefois de résoudre toutes les demandes à cet instant. [Demande de liberté](#rp-3175)
+Lorsqu'elle retrouve Masashi, Kazuko perçoit les marques physiques et psychologiques laissées par ses épreuves. Elle lui offre une présence attentive, lui masse les épaules et écoute les reproches qu'il lui adresse au sujet de sa passivité. Elle reconnaît une inertie qui dure depuis le Kakusei, voire depuis une période antérieure.
 
-#### Prise de contact
+L'ancien empereur lui remet un parchemin qu'elle reçoit comme un dernier appel à agir. Elle veut désormais le faire pour Hidemi, pour ceux qu'elle aime et pour elle-même, en traçant sa propre voie en tant que Kazuko plutôt qu'uniquement en tant qu'Okasan. Le saké qu'elle prépare pour Masashi évoque chez lui l'ancienne Okasan qui l'avait élevé. Il lui témoigne sa reconnaissance et estime que cet héritage se trouve entre de bonnes mains. Le lien avec l'homme qu'elle avait autrefois servi prend ainsi la forme d'une transmission dont elle devra choisir elle-même les conséquences. [Le dernier fardeau](#rp-3614)
 
-À la suite d'un message transmis par le O Bar'hik, Kazuko retrouve Hiroo, Law et Aïko. Elle demande des renforts et coordonne un rendez-vous dans une situation qu'elle considère urgente. Elle sollicite explicitement la confiance d'Aïko. L'importance de la scène tient à la transformation de la protection en opération collective : elle doit relier des personnes de statuts différents et agir malgré des informations encore fragmentaires. La confiance personnelle ne suffit pas à elle seule ; elle doit se traduire en coopération. [Prise de contact](#rp-3167)
+### La recherche de Kagero et la nouvelle quête
 
-#### Un sauvetage périlleux
+#### Soshi et les traces du passé
 
-Kazuko découvre des victimes qu'elle associe aux agissements d'Ashura et organise leur évacuation avec Hiroo, Soshi, Law et les autres participants. Elle soutient les blessés, encourage une jeune victime à tenir bon et donne des instructions pour mettre les autres à l'abri. Sa colère contre le responsable ne doit pas retarder la protection des personnes en danger. Le récit donne un contenu concret à sa fonction d'Okasan : elle ne se limite pas à représenter le clan lors d'audiences, mais participe directement à l'assistance aux personnes persécutées. [Un sauvetage périlleux](#rp-3216)
+Soshi retrouve Kazuko alors que celle-ci médite dans ses appartements. La disparition de Kagero, les interrogations autour d'une pupille et les souvenirs manquants amènent les deux femmes à envisager un nouveau départ. Kazuko décrit ce qu'elle a perçu comme une résonance dans le temps plutôt que comme une simple image. Elle prépare des protections et avertit Soshi que l'expérience pourrait la transformer. Avant de partir, elle lui demande si son cœur est prêt.
 
-#### À l'écoute des mots
+Au cours de leur voyage, Soshi est prise d'une fièvre inquiétante. Kazuko craint que l'Empire cherche à s'approprier une capacité liée à Kagero et veut atteindre rapidement Hirui-Shima, tout en redoutant l'aggravation de l'état de sa compagne. L'ancienne volonté de protéger les autres doit de nouveau composer avec l'urgence d'une recherche dont elle ne maîtrise pas toutes les implications. [Le poids des années](#rp-3632) [Arrivée dans la brume](#rp-3658)
 
-Dans une scène solitaire située à vingt-trois ans, Kazuko s'isole sous les cerisiers pour écrire longuement. L'eau, le calme et les pétales contrastent avec la pression des déplacements, des entretiens et des visions. Le texte témoigne d'une pratique de l'écriture et d'un besoin de recueillement. Il serait réducteur de considérer chaque scène paisible comme un simple intermède : la discipline intérieure et l'attention aux détails participent à la manière dont elle se construit face à un environnement contraignant. [À l'écoute des mots](#rp-3343)
+L'épuisement de Soshi oblige finalement Kazuko à la porter. Elle poursuit le déplacement malgré sa propre fatigue et aperçoit une apparition qu'elle craint de perdre de vue. Kagero, Daiki et Hinae interviennent également dans cette quête, dont chacun possède une perception différente. Le dernier appel de Kazuko reste sans résolution dans cette scène. La recherche demeure ouverte, de même que les interrogations sur la nature de l'apparition et les capacités que les deux femmes souhaitent comprendre. [Clarté dérobée](#rp-3646)
 
-### V. Retrouver sa sœur et comprendre les présages (ans -1 à 0 (probable))
-
-Diplomatie à Konoha, conflit familial, clé d’or et affaiblissement.
-
-#### Il est temps de partir
-
-Aux portes de Kumo, Kazuko réunit Genichi, Shina et Aïko avant leur voyage vers Konoha. Elle demande que chacun s'engage à respecter les conditions de leur déplacement et laisse la possibilité de formuler une opposition avant de partir. Elle s'inquiète des événements à venir mais ne partage pas toutes ses craintes. Cette scène associe sa fonction diplomatique à son rôle de responsable d'une escorte dont les membres n'ont pas nécessairement les mêmes intérêts. Les prémonitions ne lui dispensent pas de préparer l'action collective. [Il est temps de partir](#rp-3213)
-
-#### Nous y sommes presque !
-
-À l'approche de Konoha, Kazuko et sa suite sont accueillies par des shinobis du village, parmi lesquels Nami. La tension s'exprime dans les gestes de méfiance et les comportements qu'elle estime irrespectueux. Elle accepte l'hospitalité et demande à ses compagnons de rester tranquilles, tout en contenant son irritation. Le maintien d'une posture neutre permet de préserver la négociation, mais le récit révèle le coût émotionnel de cette maîtrise. La relation avec Nami offre un contrepoint : celle-ci cherche à instaurer la confiance par le désarmement et l'accueil. [Nous y sommes presque !](#rp-3281)
-
-#### Compromis et difficultés
-
-Kazuko rencontre Kimino à Konoha et rappelle l'importance de ses visions dans la discussion. Elle aborde des compromis concernant les intérêts respectifs des villages et les difficultés de son propre déplacement. Elle souhaite surtout retrouver Kohana, dont la séparation constitue une blessure ancienne. Le souvenir de leurs rapports passés rend ces retrouvailles inquiétantes. Sa fonction diplomatique et son désir de réparer un lien familial se superposent, ce qui rend particulièrement difficile la distinction entre la mission confiée et le choix personnel. [Compromis et difficultés](#rp-3298)
-
-#### Les soeurs se retrouvent
-
-Kazuko retrouve Kohana sous la surveillance et avec l'intermédiaire de Seishiro. Elle rappelle que sa sœur est considérée comme déserteuse à Kumo et présente la possibilité d'un retour comme une manière d'éviter une sanction mortelle. Elle tente de lui expliquer les changements survenus depuis son départ, notamment après la mort de Raiko. Kohana ne partage pas nécessairement cette lecture du clan ni de la protection que lui propose sa sœur. Le dialogue confronte l'Okasan à une contradiction : elle veut libérer les Miwaku de certaines coutumes mais participe aussi à une demande de retour formulée par l'autorité impériale. L'affection de l'aînée ne lui donne pas le droit de décider à la place de Kohana ; le récit ne doit pas effacer l'amertume de cette rencontre. [Les soeurs se retrouvent](#rp-3317)
-
-#### Une nuit à Konoha [OUVERT]
-
-Lors d'une nuit à Konoha, Kazuko rencontre notamment Miwaku Kaori, Kenshin et Utsuro. Une nouvelle vision la conduit à proposer de transmettre ce qu'elle a vu, car une explication ordinaire prendrait trop de temps. Elle remarque notamment la présence de figures dont elle ne comprend pas le rôle. La possibilité de partager une perception avec d'autres personnes permet de transformer un avertissement individuel en information collective, mais ne résout pas la question de son interprétation. L'urgence qu'elle ressent s'accroît à mesure que le séjour à Konoha avance. [Une nuit à Konoha [OUVERT]](#rp-3332)
-
-#### Une nuit très agitée... [LIBRE]
-
-Kazuko est prise en charge à l'hôpital sous escorte des ANBU. Nami vient lui rendre visite et un échange relativement chaleureux se noue, notamment autour de la nourriture et de leurs responsabilités respectives. Les visions de l'Okasan l'amènent à prévenir Nami d'événements qu'elle redoute. Cette dernière veut retourner auprès de son clan. Le pouvoir de Kazuko influence ainsi les choix d'autres personnages, mais il faut distinguer la transmission de son pressentiment de la réalisation des événements annoncés. [Une nuit très agitée... [LIBRE]](#rp-3344)
-
-#### Visite à la Okasan
-
-Lors d'une visite impliquant Kenshin, Utsuro et Eikichi, Kazuko avertit ses interlocuteurs de ce qu'elle redoute au sujet du Gouverneur, de créatures nocturnes et d'une femme dont elle juge les intentions douteuses. Elle évoque sa quête de la clé d'or et le sentiment d'avoir échoué à protéger son clan et sa sœur. Son état physique et psychologique se dégrade jusqu'à la chute hors de son lit. Cette scène rompt avec l'image de maîtrise que l'Okasan s'efforce d'afficher : l'accumulation des informations, des menaces et des responsabilités devient insoutenable. L'identité exacte des figures aperçues et les conséquences de la vision ne doivent pas être fixées arbitrairement. [Visite à la Okasan](#rp-3353)
-
-#### La mort dans la peau
-
-Kazuko rencontre Hattori Shizuka après une vision où apparaissent notamment une cage dorée et un oiseau. Elle décrit un lieu qu'elle associe à un puits sacré, à des offrandes et à une source d'énergie importante. Elle accepte de retrouver l'Impératrice selon ses indications. La scène se termine par un usage de Genjutsu et d'éventails qui réintroduit la grâce du spectacle dans un entretien lourd d'incertitudes. Le caractère symbolique des images ne permet pas de déduire leur signification définitive, mais leur récurrence justifie de les conserver dans l'analyse de son rapport à la transcendance. [La mort dans la peau](#rp-3371)
-
-### VI. La lumière et le Kakusei (an 0 (probable))
-
-Appel de la Prêtresse, succession, préparation et catastrophe.
-
-#### Corbeau de destinée: Appel de la lumière
-
-La Prêtresse contacte Kazuko alors que celle-ci travaille notamment à la préparation de la future Okasan. Leur échange transforme sa compréhension du rôle qu'elle pourrait jouer dans les événements à venir. Kazuko remercie la Prêtresse de lui avoir ouvert les yeux et affirme désormais savoir quelle direction prendre, même au risque de sa vie. La lumière prend dans le récit une signification de révélation plutôt que de simple phénomène physique. Il convient néanmoins de distinguer la conviction de Kazuko de la véracité de toutes les explications qui lui ont été données. Cet entretien marque un déplacement majeur : la prémonition, longtemps subie et mobilisée pour la protection clanique, devient un appel à agir sur un horizon plus vaste. La Prêtresse évoque explicitement un Dieu qui veillait jadis à l’équilibre du monde, les Miwaku et les Kitto comme visionnaires, le poids que Kazuko devra abandonner et les ruines dorées du désert. Kazuko perçoit une présence qu’elle croit bloquée dans un autre monde. Elle associe la silhouette lumineuse à la clé de la liberté et reprend le souvenir des avertissements d’Asae sur la nécessité de gouverner avec les siens. Ces affirmations appartiennent aux points de vue des deux personnages. [Corbeau de destinée: Appel de la lumière](#rp-3473)
-
-#### Médecine et allergie
-
-Kazuko se rend auprès de Miwaku Eiji, dont la situation médicale et les besoins appellent son attention. Elle annonce une réunion du conseil et assure avoir entendu sa demande. En repartant, elle dissimule sa tristesse et reprend le visage souriant de l'Okasan auprès des habitants qui l'interpellent. Le contraste entre son état intérieur et l'attitude publique est explicitement formulé comme un masque. Elle souhaite offrir de l'espoir même lorsqu'elle ne dispose pas de solution à toutes les difficultés. [Médecine et allergie](#rp-3522)
-
-#### L'heure de la réunion clanique
-
-À l'approche d'une réunion clanique, Kazuko appréhende les sujets qu'elle doit aborder. Elle échange avec Hattori Shina et accepte sa requête, tout en précisant que son prochain voyage diplomatique risque de la rendre indisponible. Elle reconnaît ne pas être la seule à ressentir une atmosphère inquiétante et espère trouver une interlocutrice de confiance. La perspective d'un départ renforce l'importance de la préparation de la succession et des relais au sein de Kumo. [L'heure de la réunion clanique](#rp-3547)
-
-#### L'Extinction et la renaissance
-
-Au cours de L'Extinction et la renaissance, la Prêtresse évoque auprès de Shizuka l'origine des veines d'énergie, le rôle de Genichi et les objectifs divergents de Borodari. Elle indique que Kazuko devrait bientôt arriver. Le seul message de Kazuko dans ce sujet la montre en route, répondant à un appel qu'elle attribue à la voix de la Prêtresse. Elle accélère son déplacement à l'aide d'une bulle de vent, vêtue de son kimono et munie de ses éventails. Elle sent qu'un événement terrible approche. Il est essentiel de ne pas lui attribuer les combats de Shizuka, Emi, Reika, Yuhei ou des autres participants. Les souvenirs ultérieurs de Kazuko éclairent les événements qui suivent. [L'Extinction et la renaissance](#rp-3578)
-
-### VII. Les fragments de mémoire (an 8)
-
-Condition des Miwaku, Kyoko, culpabilité et dernier héritage de Masashi.
-
-#### Le quartier des lanternes
-
-Dans le monde post-Kakusei, Kazuko traverse le quartier des lanternes sous couvert de discrétion. Elle constate avec amertume que les Miwaku restent associés au plaisir et répond à une sollicitation qui ressemble aux messages reçus au fil des années. Le contraste entre la catastrophe et la persistance de cette condition est particulièrement important : le changement du monde n'a pas automatiquement réalisé le projet d'émancipation qui justifiait sa jeunesse. Elle suit une servante jusqu'au lieu de rencontre, dans un environnement dont elle observe les usages et les non-dits. Elle n’est pas invitée au dîner de Chizue et Borodari et choisit de rechercher des informations dans le quartier plutôt que de forcer l’entrée. Le souvenir de Kohana apparaît comme celui d’une personne aimée et trahie. [Le quartier des lanternes](#rp-3610)
-
-#### Artisans du monde
-
-Kazuko rencontre Kyoko dans une pièce à l'écart, lors d'un échange qui porte sur le Kakusei et sur la Prêtresse. La mention de la catastrophe réveille des fragments de mémoire : elle se revoit suspendue au-dessus du sol, incapable de bouger, et se décrit intérieurement comme une clé de cet événement. Son esprit est présenté comme défragmenté, avec des souvenirs incomplets. Elle veut comprendre les motifs de Kyoko, dont elle ne partage pas toutes les intentions. Elle apprend que Masashi est de retour mais qu'elle ne retrouvera pas exactement l'homme qu'elle a connu. Malgré cette méfiance, elle remercie Kyoko pour les soins apportés à Kohana et lui remet quelque chose qui pourrait lui être utile à Kumo. Elle choisit de ne pas tout dévoiler au sujet de la Prêtresse, notamment parce qu'elle ne maîtrise plus tous ses propres souvenirs. La scène établit une relation d'échange et de dette, non une confiance absolue. Elle atteste l'importance du Kakusei dans son histoire sans établir à elle seule la nature exacte d'une éventuelle fonction divine. Kazuko affirme que la Prêtresse incarne une forme de divinité. Elle se souvient d’avoir été amenée malgré elle à exaucer son vœu, et estime que l’intervention de Masashi et des shinobis présents a empêché un monde presque dépourvu d’énergie spirituelle. Kyoko lui répond qu’elle ne cherche pas de coupable et que la catastrophe était, à ses yeux, vouée à se produire tôt ou tard. La clémence de Kyoko ne constitue pas une confirmation indépendante de tous les souvenirs de Kazuko. [Artisans du monde](#rp-3611)
-
-#### Le dernier fardeau
-
-Kazuko retrouve Masashi et perçoit les marques physiques et psychologiques des épreuves qu'il a traversées. Elle lui offre d'abord une présence attentive, notamment en lui massant les épaules, puis l'écoute lorsqu'il lui reproche sa passivité. Cette critique atteint directement l'image qu'elle a d'elle-même : elle reconnaît une inertie qui dure depuis le Kakusei, voire auparavant. Elle dit vouloir agir pour Hidemi, pour ceux qu'elle aime et pour elle-même, et tracer sa propre voie. Elle affirme vouloir le faire en tant que Kazuko, et non uniquement en tant qu'Okasan. Le parchemin que Masashi lui remet est perçu comme un dernier appel à l'action. Le rapport à l'ancien empereur passe ainsi de la déférence envers le titre à la transmission d'un héritage personnel, dont elle doit décider elle-même ce qu'elle fera. Le dernier message de Masashi, distinct de la contribution de Kazuko, le montre goûtant le saké qu’elle lui a préparé et l’appelant Okasan. Il associe cette attention à l’ancienne Okasan qui l’avait élevé et à la continuité d’un héritage qu’il estime désormais entre de bonnes mains. La scène se clôt sur cette reconnaissance, non sur un départ explicitement raconté. [Le dernier fardeau](#rp-3614)
-
-### VIII. Tracer sa propre voie
-
-Soshi, Kagero, pupille, quête et danger de l’Empire.
-
-#### Le poids des années
-
-Soshi vient trouver Kazuko, qui médite dans ses appartements. La disparition de Kagero et les questions concernant une pupille, les souvenirs manquants et l'origine du danger conduisent les deux femmes à envisager un nouveau départ. Kazuko décrit ce qu'elle a perçu non comme une simple image mais comme une résonance dans le temps. Elle prépare des protections et avertit Soshi que cette expérience pourrait la transformer. Le ton maternel n'efface pas l'importance du consentement : elle lui demande si son cœur est prêt avant de partir. Cette scène prolonge leur ancienne confiance politique dans un contexte où l'incertitude concerne désormais la mémoire, l'identité et la nature même de leurs pouvoirs. [Le poids des années](#rp-3632)
-
-#### Arrivée dans la brume
-
-Soshi est prise d'une fièvre inquiétante. Kazuko tente de comprendre ce qu'il est advenu de Kagero et craint que l'Empire cherche à s'approprier une capacité. Elle insiste sur la nécessité de rejoindre rapidement Hirui-Shima, tout en s'inquiétant de l'aggravation possible de l'état de sa compagne de voyage. La scène remet en tension l'urgence de la quête et la protection concrète de l'autre, qui fut déjà au cœur de son rapport à Kohana. Les hypothèses concernant Kagero et l'Empire sont présentées comme telles, non comme un résultat acquis. [Arrivée dans la brume](#rp-3658)
-
-#### Clarté dérobée
-
-Kazuko porte Soshi, dont la fièvre et l'épuisement ralentissent leur déplacement. Elle poursuit sa route malgré la fatigue et aperçoit une apparition qu'elle craint de perdre de vue. Son dernier appel demeure sans résolution dans sa propre contribution au sujet. Les autres participants, notamment Kagero, Daiki et Hinae, disposent de points de vue distincts qu'il faut conserver. La scène montre la continuité d'une Kazuko prête à se déplacer et à protéger une personne vulnérable, alors même que son expérience des phénomènes énergétiques dépasse ce qu'elle comprend. L'issue de la recherche et la nature de l'apparition ne doivent pas être inventées. [Clarté dérobée](#rp-3646)
 
 ## Personnalité
 
