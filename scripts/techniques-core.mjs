@@ -76,7 +76,7 @@ export function collectArchives(archives){
  return {version:1,observations:[...observations.values()],review:[...unresolved.values()]};
 }
 const baseAffinities=['doton','futon','katon','raiton','suiton'];
-const rareAffinities=['yoton','hyoton','mokuton','ranton','jiton','bakuton','shakuton','futton','kinton','onkyoton','hikariton','sumiton','kamiton','garasuton','koton','deiton','shigaisenton'];
+const rareAffinities=['yoton','hyoton','mokuton','ranton','jiton','bakuton','shakuton','futton','kinton','onkyoton','hikariton','sumiton','kamiton','garasuton','koton','deiton','shigaisenton','meiton','kijiton'];
 export function classifyTechnique(t,clans=[]){
  const raw=key(t.category).replace(/[-_]+/g,' ').replace(/\s+/g,' '),name=key(t.name).replace(/[-_]+/g,' ');
  const variant=raw==='katon hito'?'Hito':raw==='katon shiro'||/^\[u\]\s*katon shiro$|^katon shiro$/.test(name)?'Shiro':raw==='katon'?'Classique':null;
@@ -91,8 +91,8 @@ export function groupFor(category,clans=[]){
  if(baseAffinities.includes(k)||['katon hito','katon shiro'].includes(k))return 'Affinités de base';
  if(rareAffinities.includes(k))return 'Affinités rares ou héréditaires';
  if(['taijutsu','kenjutsu','kyujutsu'].includes(k))return 'Techniques martiales';
- if(k==='dojutsu'||clans.some(x=>key(x)===k))return 'Capacités héréditaires';
- if(['genjutsu','senseur','talent','talents','ninjutsu','iryojutsu','irou jutsu','fuinjutsu','kuchiyose','specialisation'].includes(k))return 'Techniques spécialisées';
+ if(k==='dojutsu'||['abura','gaikotsu','hattori','kaguya','kirishitan','kitto','chikara','miwaku','rihatsu','minashigo','kuromoku'].includes(k)||clans.some(x=>key(x)===k))return 'Capacités héréditaires';
+ if(['genjutsu','senseur','talent','talents','ninjutsu','iryojutsu','irou jutsu','fuinjutsu','kuchiyose','kugutsu','specialisation'].includes(k))return 'Techniques spécialisées';
  return 'Autres catégories';
 }
 export function validateEvidence(rows){
