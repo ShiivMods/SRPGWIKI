@@ -1,4 +1,160 @@
 {
-  "scores": {},
-  "psychology": []
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9.2,
+    "Évolution idéologique": 9,
+    "Profondeur psychologique": 9.4,
+    "Qualité des relations": 9.5,
+    "Complexité morale": 9.5,
+    "Originalité": 9.2,
+    "Symbolisme": 9.4,
+    "Qualité d’écriture": 8.7,
+    "Intégration au lore": 9,
+    "Impact narratif": 9,
+    "Construction de l’arc narratif à ce jour": 9.2
+  },
+  "scoreProvenance": "Nouvelle appréciation provisoire sur les scènes examinées.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'enfance à Kumo",
+      "period": "Avant la fuite",
+      "description": "Kazuko, Bendy, Kuraso, Nobuhisa et Law."
+    },
+    {
+      "id": "II",
+      "label": "L'errance",
+      "period": "Avant l'arrivée à Konoha",
+      "description": "Fuite, Zanshi, marécages et découverte par la Racine."
+    },
+    {
+      "id": "III",
+      "label": "Le masque",
+      "period": "Konoha",
+      "description": "Choix proposé par Heiwa et opérations de la Racine."
+    },
+    {
+      "id": "IV",
+      "label": "La liberté sous surveillance",
+      "period": "Jusqu'à l'époque de l'an -4 et au-delà",
+      "description": "Hospitalisation, Uzume, Hegi, Jiken et académie."
+    },
+    {
+      "id": "V",
+      "label": "La rupture familiale",
+      "period": "Avant l'an 0",
+      "description": "Kazuko, Kimino et révélation des parents biologiques."
+    },
+    {
+      "id": "VI",
+      "label": "La liberté auprès des déserteuses",
+      "period": "An 0",
+      "description": "Départ de Konoha, Kyoko et Miyuka."
+    },
+    {
+      "id": "VII",
+      "label": "Les ailes d'une nouvelle famille",
+      "period": "An 6",
+      "description": "Empire, Shirona et Sora, Furaingusōdo."
+    },
+    {
+      "id": "VIII",
+      "label": "La fidélité à l'épreuve",
+      "period": "À partir de l'an 7",
+      "description": "Mission personnelle de Kyoko et recherche de Shimazu."
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Méfiance": 6,
+        "Goût de la violence": 7,
+        "Attachement choisi": 3
+      }
+    },
+    {
+      "era": "II",
+      "values": {
+        "Besoin de reconnaissance": 8,
+        "Méfiance": 8,
+        "Goût de la violence": 7,
+        "Attachement choisi": 3
+      }
+    },
+    {
+      "era": "III",
+      "values": {
+        "Besoin de reconnaissance": 8,
+        "Méfiance": 9,
+        "Goût de la violence": 9,
+        "Attachement choisi": 2
+      }
+    },
+    {
+      "era": "IV",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Méfiance": 10,
+        "Goût de la violence": 9,
+        "Attachement choisi": 4
+      }
+    },
+    {
+      "era": "V",
+      "values": {
+        "Besoin de reconnaissance": 10,
+        "Méfiance": 10,
+        "Goût de la violence": 9,
+        "Attachement choisi": 2
+      }
+    },
+    {
+      "era": "VI",
+      "values": {
+        "Besoin de reconnaissance": 8,
+        "Méfiance": 8,
+        "Goût de la violence": 9,
+        "Attachement choisi": 7
+      }
+    },
+    {
+      "era": "VII",
+      "values": {
+        "Besoin de reconnaissance": 6,
+        "Méfiance": 7,
+        "Goût de la violence": 8,
+        "Attachement choisi": 10
+      }
+    },
+    {
+      "era": "VIII",
+      "values": {
+        "Besoin de reconnaissance": 6,
+        "Méfiance": 8,
+        "Goût de la violence": 9,
+        "Attachement choisi": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "heritage": {
+      "type": "flow",
+      "items": [
+        [
+          "Miwaku Kazuko",
+          "Sororité de naissance et rivalité"
+        ],
+        [
+          "Miwaku Kohana",
+          "Recherche d'une appartenance choisie"
+        ],
+        [
+          "Kitto Kyoko",
+          "Sororité, transmission de Furaingusōdo et fidélité"
+        ]
+      ]
+    }
+  }
 }

@@ -2,6 +2,7 @@
   "id": "miwaku-kohana",
   "name": "Miwaku Kohana",
   "aliases": [],
-  "rpsStudied": null,
-  "status": "pending"
+  "clan": "Miwaku",
+  "rpsStudied": 31,
+  "status": "review"
 }

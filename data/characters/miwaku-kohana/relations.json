@@ -1,4 +1,232 @@
 {
-  "links": [],
-  "timeline": []
+  "links": [
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "description": "Sœur aînée et rivale",
+      "importance": 10
+    },
+    {
+      "target": "miwaku-kaori",
+      "name": "Miwaku Kaori",
+      "description": "Mère biologique",
+      "importance": 9
+    },
+    {
+      "target": "uzumaki-eikichi",
+      "name": "Uzumaki Eikichi",
+      "description": "Père biologique",
+      "importance": 9
+    },
+    {
+      "target": "miwaku-law",
+      "name": "Miwaku Law",
+      "description": "Rivalité affective d'enfance",
+      "importance": 7.5
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "description": "Maîtresse, sœur de cœur et héritage",
+      "importance": 10
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "name": "Uzumaki Miyuka",
+      "description": "Amie et compagne d'errance",
+      "importance": 8.5
+    },
+    {
+      "target": "hattori-kuraso",
+      "name": "Hattori Kuraso",
+      "description": "Employeur et mentor envisagé",
+      "importance": 8
+    },
+    {
+      "target": "kitto-uzume",
+      "name": "Kitto Uzume",
+      "description": "Interlocuteur et tentative d'intégration",
+      "importance": 9
+    },
+    {
+      "target": "kitto-hegi",
+      "name": "Kitto Hegi",
+      "description": "Évaluation et accompagnement",
+      "importance": 7.5
+    },
+    {
+      "target": "kitto-jiken",
+      "name": "Kitto Jiken",
+      "description": "Adversaire d'entraînement et demande d'aide",
+      "importance": 8
+    },
+    {
+      "target": "tcheri",
+      "name": "Tcheri",
+      "description": "Instructeur et surveillant",
+      "importance": 9
+    },
+    {
+      "target": "uzumaki-universa",
+      "name": "Uzumaki Universa",
+      "description": "Accueil et Racine",
+      "importance": 8
+    },
+    {
+      "target": "kirishitan-utsuro",
+      "name": "Kirishitan Utsuro",
+      "description": "Protection et Racine",
+      "importance": 7
+    },
+    {
+      "target": "chikara-heiwa",
+      "name": "Chikara Heiwa",
+      "description": "Choix du masque",
+      "importance": 8
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "description": "Entretien sur son avenir",
+      "importance": 8
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa",
+      "description": "Compagnon de jeu à Kumo",
+      "importance": 7
+    },
+    {
+      "target": "gaikotsu-zanshi",
+      "name": "Gaikotsu Zanshi",
+      "description": "Compagne de fuite",
+      "importance": 7
+    },
+    {
+      "target": "kenketsu-doryakura",
+      "name": "Kenketsu Doryakura",
+      "description": "Rencontre pendant l'errance",
+      "importance": 6
+    },
+    {
+      "target": "chikara-shirona",
+      "name": "Chikara Shirona",
+      "description": "Confrontation sous l'Empire",
+      "importance": 7.5
+    },
+    {
+      "target": "chikara-sora",
+      "name": "Chikara Sora",
+      "description": "Confrontation sous l'Empire",
+      "importance": 7
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille de naissance",
+      "targets": [
+        "miwaku-kazuko",
+        "miwaku-kaori",
+        "uzumaki-eikichi",
+        "miwaku-law"
+      ]
+    },
+    {
+      "label": "Famille choisie",
+      "targets": [
+        "kitto-kyoko",
+        "uzumaki-miyuka"
+      ]
+    },
+    {
+      "label": "Figures d'autorité",
+      "targets": [
+        "hattori-kuraso",
+        "kitto-uzume",
+        "kitto-hegi",
+        "kitto-jiken",
+        "tcheri",
+        "uzumaki-universa",
+        "kirishitan-utsuro",
+        "chikara-heiwa",
+        "uzumaki-kimino"
+      ]
+    },
+    {
+      "label": "Compagnons et confrontations",
+      "targets": [
+        "miwaku-nobuhisa",
+        "gaikotsu-zanshi",
+        "kenketsu-doryakura",
+        "chikara-shirona",
+        "chikara-sora"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "miwaku-kaori",
+      "label": "Kaori",
+      "category": "Fondateur",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "uzumaki-eikichi",
+      "label": "Eikichi",
+      "category": "Fondateur",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "kitto-kyoko",
+      "label": "Kyoko",
+      "category": "Affectif",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "label": "Miyuka",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "kitto-uzume",
+      "label": "Uzume",
+      "category": "Affectif",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "tcheri",
+      "label": "Tcheri",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "hattori-kuraso",
+      "label": "Kuraso",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "miwaku-law",
+      "label": "Law",
+      "category": "Fondateur",
+      "x": 520,
+      "y": 490
+    }
+  ]
 }
