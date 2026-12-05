@@ -32,7 +32,7 @@ La scène ne permet pas de réduire sa prise de parole à une simple ambition pr
 
 #### L'accession à l'intendance
 
-Shirona se présente auprès de Kimino après cette altercation. Elle lui offre des chocolats et manifeste son respect pour sa fonction. Elle explique que le départ de son ancien sensei, Shinji, a rendu sa vie professionnelle monotone et qu'elle regrette de ne plus pouvoir exercer ses anciennes méthodes d'interrogatoire psychologique.
+Shirona se présente auprès de Kimino après cette altercation. Elle lui offre des chocolats et manifeste son respect pour sa fonction. Elle explique que le départ de son ancien sensei, Kitto Shinji, a rendu sa vie professionnelle monotone et qu'elle regrette de ne plus pouvoir exercer ses anciennes méthodes d'interrogatoire psychologique.
 
 Kimino lui propose de devenir son intendante. Elle accepte, tout en exigeant un bureau plus spacieux et une vue sur le village. La demande révèle la place concrète du confort et du prestige dans son rapport au travail. Elle affirme ne pas rechercher seulement un grade, mais souhaite aussi que la fonction corresponde au niveau de reconnaissance qu'elle estime mériter.
 
@@ -338,7 +338,7 @@ Le nouvel ordre lui permet de poursuivre une ambition personnelle qui subsiste m
 
 **Chikara Shisuta et Chikara Miya.** Sœurs aînées de Shirona. Leur relation combine concurrence, solidarité familiale et liberté de parole. Elles partagent une éducation privilégiée et une mémoire commune des tensions claniques.
 
-**Shinji.** Ancien Hokage et sensei de Shirona. Elle se réfère à ses ambitions républicaines et considère son départ comme un tournant de sa vie professionnelle. Son souvenir contribue à sa conception de la légitimité du gouvernement.
+**Kitto Shinji.** Ancien Hokage et sensei de Shirona. Elle se réfère à ses ambitions républicaines et considère son départ comme un tournant de sa vie professionnelle. Son souvenir contribue à sa conception de la légitimité du gouvernement.
 
 ### Pouvoir et politique
 
