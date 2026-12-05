@@ -160,3 +160,17 @@ test('le calendrier et les corrections chronologiques sont présents dans le sit
  const masashi=readFileSync(new URL('../dist/personnages/hattori-masashi/index.html',import.meta.url),'utf8');
  assert.match(masashi,/Index : an -37/);
 });
+
+test('les personnages à venir sont accessibles sans analyse ni statut de lecture',()=>{
+ const index=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');
+ const manjiro=readFileSync(new URL('../dist/personnages/chikara-manjiro/index.html',import.meta.url),'utf8');
+ for(const id of ['chikara-jundo','chikara-tensai','byakuren-renzo']){
+  const url='/personnages/'+id+'/';
+  assert.ok(index.includes('href="'+url+'"'),id);
+  assert.ok(manjiro.includes('href="'+url+'"'),id);
+  assert.ok(!index.includes('data-reading-entry="'+id+'"'),id);
+  const html=readFileSync(new URL('../dist/personnages/'+id+'/index.html',import.meta.url),'utf8');
+  assert.match(html,/À venir\./);
+  assert.doesNotMatch(html,/chart-data|Note narrative générale|data-read-id=|id="capacites-connues"/);
+ }
+});
