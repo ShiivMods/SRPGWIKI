@@ -192,7 +192,7 @@ En l'an -1, la lutte contre les Infidèles atteint une étape décisive dans les
 
 Les interventions de Rissandora révèlent une histoire plus complexe que la simple figure ennemie présentée par Doryakura. Elle porte le souvenir de sa sœur Anna, des violences qu'elle a causées et d'une existence dont elle ne souhaite plus la prolongation. Emi est confrontée à des capacités qui dépassent ses attentes et subit des blessures importantes. Sayuri intervient à ses côtés.
 
-La confrontation s'achève par la disparition de Rissandora et la défaite de sa faction. Emi reçoit des soins et attribue explicitement sa survie à l'intervention de Sayuri lorsqu'elles se retrouvent. L'issue de cette guerre renforce sa position auprès des Kenketsu, mais ne garantit ni leur survie à long terme ni leur fidélité à son projet. [La guerre des Immortels](#rp-3283), [Le choix d'un avenir](#rp-3462)
+Emi parvient à vaincre Rissandora, dont la mort entraîne également la disparition des manifestations de son passé. L'effondrement de la glace précipite Emi dans une chute que Sayuri amortit à l'aide de sa maîtrise du papier. Emi reçoit ensuite des soins et attribue explicitement sa survie à l'intervention de Sayuri lorsqu'elles se retrouvent. L'issue de cette guerre renforce sa position auprès des Kenketsu, mais ne garantit ni leur survie à long terme ni leur fidélité à son projet. [La guerre des Immortels](#rp-3283), [Le choix d'un avenir](#rp-3462)
 
 #### L'allégeance et la question de l'immortalité
 
@@ -214,7 +214,7 @@ Cet épisode constitue une rupture particulièrement nette avec son refus initia
 
 Au printemps de l'an 0, Emi rend visite à Sayuri à Cha. Elle la remercie de l'avoir sauvée durant la guerre des Immortels et lui présente les problèmes qui menacent la suite de son projet. Miyamoto a quitté leur coalition avec une partie de ses forces ; la disparition du Prince semble également compromettre l'avenir des Kenketsu.
 
-Emi souhaite retrouver Miyamoto et empêcher sa défection de fragiliser son autorité. Elle demande à Sayuri de rechercher les informations relatives au Prince et à son éventuel frère, avec l'assistance de Doryakura si elle le juge utile. Le délai qui les sépare de l'offensive contre Kumo est limité. Elle lui révèle par ailleurs le passage de Sakkaku à Cha et le sort qu'elle lui a réservé.
+Emi souhaite retrouver Miyamoto et empêcher sa défection de fragiliser son autorité. Elle demande à Sayuri de rechercher les informations relatives au Prince et à son éventuel frère, avec l'assistance de Doryakura si elle le juge utile. Le délai qui les sépare de l'offensive contre Kumo est limité. Sayuri lui avoue par ailleurs avoir révélé sa localisation à Sakkaku quatre ans auparavant, lorsque celui-ci menaçait Yû et le chien Koba. Emi lui assure que son frère ne représente plus une menace, sans lui révéler les détails du châtiment qu'elle lui a réservé. Sa narration confirme rétrospectivement sa mort.
 
 La conversation s'achève par une promesse différente de ses précédentes ambitions : lorsque leur entreprise sera terminée, elles récupéreront Yû et trouveront un foyer où elles pourront vivre en paix. Emi s'interroge cependant sur sa capacité à se satisfaire d'une existence ordinaire après avoir consacré tant d'années à démontrer sa valeur. [Le choix d'un avenir](#rp-3462)
 
@@ -228,7 +228,7 @@ Emi parcourt le Yuukan à la recherche de Miyamoto. Elle apprend que sa légion 
 
 À l'été, les forces dirigées par Emi pénètrent dans les territoires de l'Empire de Kumo. Elle reçoit des rapports sur les opérations, les prisonniers et la progression des troupes. Son armée s'est déjà emparée de positions frontalières. Emi voit la bataille comme une occasion de démontrer que l'Empire n'est pas invulnérable, même si sa propre coalition n'est pas certaine de pouvoir le renverser.
 
-Elle s'adresse aux prisonniers et ordonne la reprise de l'offensive. La vie des Kenketsu, dont l'immortalité est menacée, occupe une place particulière dans les motivations de leur participation. Elle confie à Sayuri la responsabilité de l'arrière-garde, tout en lui demandant de ne pas risquer inutilement sa vie. D'autres figures sont engagées dans la guerre, dont Kaguya Gin, Hattori Hidemi, Gaikotsu Kioko et Miwaku Nobuhisa. [Sang d'aube et cendres du crépuscule](#rp-3561)
+Les prisonniers civils sont destinés à nourrir les vampires ; les Kaguya capturés sont placés devant le choix de rejoindre ses rangs ou d'être exécutés. Emi ordonne la reprise de l'offensive. Ces décisions illustrent l'écart entre le projet d'émancipation du clan et les moyens coercitifs employés pour le réaliser. La vie des Kenketsu, dont l'immortalité est menacée, occupe une place particulière dans les motivations de leur participation. Elle confie à Sayuri la responsabilité de l'arrière-garde, tout en lui demandant de ne pas risquer inutilement sa vie. D'autres figures sont engagées dans la guerre, dont Kaguya Gin, Hattori Hidemi, Gaikotsu Kioko et Miwaku Nobuhisa. [Sang d'aube et cendres du crépuscule](#rp-3561)
 
 #### L'extinction et la renaissance
 
@@ -236,13 +236,13 @@ Les deux armées se rencontrent aux environs de la tour d'argile blanc. Emi mobi
 
 Hattori Shizuka et la Prêtresse interviennent de leur côté dans un contexte où le lieu du combat possède une importance spirituelle. La Prêtresse explique notamment que la veine d'énergie est susceptible d'absorber une partie de l'énergie déployée. Elle poursuit des objectifs propres, qui ne se réduisent pas à la victoire militaire sur Emi. Miwaku Kazuko est appelée vers les événements, tandis que d'autres affrontements opposent les combattants de Kumo aux Kenketsu.
 
-Emi se retrouve confrontée à Hattori Yūhei et reconnaît dans l'affrontement une occasion de mettre son pouvoir à l'épreuve face aux Hattori, qu'elle craignait autrefois. Les techniques de glace et les autres interventions empêchent la lave de produire tous les effets qu'elle attendait. Ce récit fait apparaître la convergence de plusieurs entreprises politiques et spirituelles sur un même lieu. Il ne faut toutefois pas assimiler cette bataille à une victoire définitivement acquise par Emi ni lui attribuer à elle seule les causes du Kakusei. [L'Extinction et la renaissance](#rp-3578)
+Emi se retrouve confrontée à Hattori Reika, l'une des jumelles de glace de Kumo. Celle-ci a perdu sa sœur et puise notamment dans un cœur de glace associé à sa mémoire. Emi reconnaît dans l'affrontement une occasion de mettre son pouvoir à l'épreuve face aux Hattori, qu'elle craignait autrefois. Les techniques de glace et les autres interventions empêchent la lave de produire tous les effets qu'elle attendait. Ce récit fait apparaître la convergence de plusieurs entreprises politiques et spirituelles sur un même lieu. Il ne faut toutefois pas assimiler cette bataille à une victoire définitivement acquise par Emi ni lui attribuer à elle seule les causes du Kakusei. [L'Extinction et la renaissance](#rp-3578)
 
 ### La vie retirée après le Kakusei (ans 0 à 8)
 
 Après les bouleversements du monde, Emi renonce à poursuivre la guerre et s'installe à l'écart du continent. Sayuri et Yû vivent avec elle dans la crique de Kagenami. Kaiya les rejoint pendant une partie de cette période, puis choisit de suivre sa propre voie. Chikara Manjiro intègre également leur foyer et devient l'élève d'Emi.
 
-Cette période dure huit années selon le récit de l'an 8. Elle ne signifie pas qu'Emi renonce à tout entraînement : elle transmet notamment ses connaissances à Manjiro. Elle fait en revanche le choix d'une existence familiale loin des grandes luttes de pouvoir. La vie de Kagenami se caractérise par la pêche, les déplacements entre les îles, les entraînements et une relative protection contre les autorités continentales. [Sombre Présage](#rp-3635)
+Cette période dure huit années selon le récit de l'an 8. Le Kakusei a aussi changé un aspect essentiel de son existence : sa peau ne brûle plus constamment. Emi considère cette transformation comme une véritable libération, qui lui permet de connaître une proximité physique longtemps compromise par le Yōton. Sayuri et Emi forment un couple ; Yû reconnaît également Emi comme sa mère. Elle ne signifie pas qu'Emi renonce à tout entraînement : elle transmet notamment ses connaissances à Manjiro. Elle fait en revanche le choix d'une existence familiale loin des grandes luttes de pouvoir. La vie de Kagenami se caractérise par la pêche, les déplacements entre les îles, les entraînements et une relative protection contre les autorités continentales. [Sombre Présage](#rp-3635)
 
 ### Kaguyajima et les nouvelles menaces (an 8)
 
@@ -266,7 +266,7 @@ Au cœur de l'île, Emi retrouve une manifestation de Nowaki, accompagné d'Etsu
 
 Il évoque les origines communes de certains peuples, dont les Kaguya, Tama et Gaikotsu, ainsi que l'histoire d'êtres qu'il désigne comme des dieux. Selon ses explications, Konohanasakuya aurait renoncé à son enveloppe corporelle pour préserver le continent. Le Kakusei ne constituerait pas la fin des dangers auxquels ce monde est exposé ; les éclipses et l'épuisement du sacrifice antérieur indiqueraient une menace plus profonde.
 
-Emi accueille ces révélations avec son scepticisme habituel à l'égard des prophéties et des divinités. Elle s'intéresse cependant à leurs conséquences : si Konohanasakuya est parvenue à modifier les conditions d'existence du continent, elle se demande si cette action pourrait être renouvelée. Nowaki lui parle aussi des anciennes méthodes de récupération de l'énergie spirituelle durant les nuits prolongées et de l'éventuel usage de sa technique Kōkarushiumukesshō no Jutsu dans ce contexte. Il ne présente pas cette piste comme une expérience déjà vérifiée.
+Emi accueille ces révélations avec son scepticisme habituel à l'égard des prophéties et des divinités. Elle s'intéresse cependant à leurs conséquences : si Konohanasakuya est parvenue à modifier les conditions d'existence du continent, elle se demande si cette action pourrait être renouvelée. Nowaki lui transmet également des connaissances par le contact, puis lui parle des anciennes méthodes de récupération de l'énergie spirituelle durant les nuits prolongées et de l'éventuel usage de sa technique Kōkarushiumukesshō no Jutsu dans ce contexte. Il ne présente pas cette piste comme une expérience déjà vérifiée.
 
 Emi reconnaît le poids du sacrifice de Nowaki, tout en refusant d'abandonner ceux qui vivent encore sur le continent. Elle se déclare prête à chercher une autre solution, y compris à réveiller une divinité si cela devenait nécessaire. Ces informations demeurent celles rapportées par Nowaki et ne suffisent pas à établir une connaissance exhaustive de la cosmologie du monde. [L'Héritage des Kaguya](#rp-3639)
 
@@ -274,7 +274,7 @@ Emi reconnaît le poids du sacrifice de Nowaki, tout en refusant d'abandonner ce
 
 Après les épreuves, Emi propose à Manjiro de mêler son sang au sien et de devenir son frère de sang. Elle déclare son apprentissage achevé et lui reconnaît le droit de choisir sa propre voie. Elle lui présente ensuite le danger qui menacerait le continent et sollicite son aide, sans lui imposer de la suivre.
 
-Manjiro accepte d'agir selon ses propres motivations, notamment la perspective de rencontrer de nouveaux adversaires et de découvrir le monde. Emi et lui quittent l'île pour Kagenami. La Kaguya appréhende déjà la réaction de Sayuri, à qui elle devra expliquer qu'elle envisage de reprendre une vie qu'elles avaient abandonnée ensemble. [L'Héritage des Kaguya](#rp-3639)
+Manjiro accepte d'agir selon ses propres motivations, notamment la perspective de rencontrer de nouveaux adversaires et de découvrir le monde. Son objectif lié aux Tensaï demeure distinct du projet d'Emi, qui propose néanmoins de l'aider. Emi et lui quittent l'île pour Kagenami. La Kaguya appréhende déjà la réaction de Sayuri, à qui elle devra expliquer qu'elle envisage de reprendre une vie qu'elles avaient abandonnée ensemble. [L'Héritage des Kaguya](#rp-3639)
 
 #### La promesse brisée
 
@@ -282,7 +282,7 @@ Lors du repas familial suivant leur retour, Emi annonce à Sayuri et Yû ce qu'e
 
 Sayuri lui rappelle leur promesse de mener une existence paisible et remet en question sa tendance à reprendre des entreprises dangereuses. Yû, désormais plus âgée, exprime son propre désir de participer et sa frustration face à la protection qui lui est imposée. Manjiro accepte pour sa part de retourner sur le continent et évoque la recherche d'anciens responsables claniques.
 
-Emi admet qu'elle pourrait être incapable de mener une existence normale et que la crise représente peut-être une occasion qu'elle attendait inconsciemment. Elle maintient cependant que sa motivation actuelle n'est pas l'acquisition d'un pouvoir. Elle demande à Sayuri d'accompagner Manjiro afin qu'ils puissent se protéger mutuellement et recueillir des informations. Elle leur confie un point de rendez-vous dans leur ancienne planque près de Kusa. À la fin de la scène, le groupe commence à se séparer pour reprendre ses recherches. Leur réussite et les conséquences de cette décision restent inconnues. [Promesse brisée, avenir à sauver](#rp-3657)
+Emi admet qu'elle pourrait être incapable de mener une existence normale et que la crise représente peut-être une occasion qu'elle attendait inconsciemment. Elle maintient cependant que sa motivation actuelle n'est pas l'acquisition d'un pouvoir. Elle demande à Sayuri d'accompagner Manjiro afin qu'ils puissent se protéger mutuellement et recueillir des informations. Elle leur confie un point de rendez-vous dans leur ancienne planque près de Kusa. Sayuri et Manjiro prennent la route ensemble, tandis qu'Emi prévoit de voyager avec Yû, qui se réjouit de pouvoir enfin l'accompagner. À la fin de la scène, le groupe commence à se séparer pour reprendre ses recherches. Leur réussite et les conséquences de cette décision restent inconnues. [Promesse brisée, avenir à sauver](#rp-3657)
 
 ## Personnalité
 
@@ -380,7 +380,7 @@ En l'an 8, sa discussion avec Nowaki prolonge cette démarche à l'échelle des 
 
 **Uzumaki Miyuka.** Déserteuse rencontrée pendant l'errance. Leurs discussions confrontent les critiques qu'elles portent sur leurs villages respectifs et leurs conceptions de la liberté. Emi lui confie certaines de ses ambitions passées et s'inquiète de sa haine des Chikara.
 
-**Hattori Yūhei et Hattori Shizuka.** Figures de Kumo opposées à son offensive. La confrontation avec les Hattori marque le passage de la crainte de jeunesse à un affrontement assumé, sans établir une supériorité absolue de l'un des protagonistes.
+**Hattori Reika et Hattori Shizuka.** Figures de Kumo opposées à son offensive, la première affrontant directement Emi tandis que la seconde intervient dans la conduite de la bataille. La confrontation avec les Hattori marque le passage de la crainte de jeunesse à un affrontement assumé, sans établir une supériorité absolue de l'un des protagonistes.
 
 [[viz:relation-importance]]
 
@@ -471,11 +471,11 @@ La force de cet arc réside dans cette ambiguïté. Emi a effectivement changé 
 
 ### Le Yōton comme véritable élément de construction
 
-Peu de choses me paraissent aussi révélatrices de son écriture que les conséquences intimes de son pouvoir. Le Yōton permet à Emi de se soustraire aux coups de son père, de négocier avec des interlocuteurs qui la considèrent comme une arme et d'affronter des individus qu'elle craignait auparavant. Il lui permet en même temps difficilement de toucher un être aimé. Le pouvoir qui la libère contribue ainsi à l'isoler.
+Peu de choses me paraissent aussi révélatrices de son écriture que les conséquences intimes de son pouvoir. Le Yōton permet à Emi de se soustraire aux coups de son père, de négocier avec des interlocuteurs qui la considèrent comme une arme et d'affronter des individus qu'elle craignait auparavant. Mais cette même affinité l'empêche longtemps de toucher un être aimé. Le pouvoir qui la libère contribue ainsi à l'isoler.
 
 L'épisode d'Izumi ne représente pas un détour anecdotique : il rappelle qu'Emi possède des désirs indépendants de son ambition politique. Sa volonté de se convaincre de la futilité des sentiments prend un sens particulier si l'on considère la manière dont sa jeunesse a associé affection, interdit et douleur. Cette lecture ne suppose pas que tous ses choix découlent du Yōton, mais que l'affinité a été intégrée à sa vie plutôt que simplement ajoutée à ses compétences.
 
-Le contraste avec son foyer de Kagenami est alors d'autant plus fort. La femme qui pensait qu'une vie familiale n'était pas faite pour elle parvient à en construire une qui ne dépend ni de la maternité biologique ni de la conformité aux exigences du clan.
+Le contraste avec son foyer de Kagenami est alors d'autant plus fort. La disparition de la brûlure permanente de sa peau après le Kakusei matérialise cette possibilité nouvelle, sans effacer les conséquences de ses années d'isolement. La femme qui pensait qu'une vie familiale n'était pas faite pour elle parvient à en construire une qui ne dépend ni de la maternité biologique ni de la conformité aux exigences du clan.
 
 ### Sayuri, Yû et Manjiro : l'avenir cesse d'être abstrait
 

@@ -109,9 +109,9 @@
       "importance": 8.5
     },
     {
-      "target": "hattori-yuhei",
-      "name": "Hattori Yūhei",
-      "description": "Adversaire de l'an 0",
+      "target": "hattori-reika",
+      "name": "Hattori Reika",
+      "description": "Adversaire directe lors de la bataille de l'an 0",
       "importance": 8
     },
     {
@@ -168,7 +168,7 @@
       "targets": [
         "kenketsu-chujitsu",
         "rissandora",
-        "hattori-yuhei",
+        "hattori-reika",
         "hattori-shizuka"
       ]
     }
