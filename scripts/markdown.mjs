@@ -21,9 +21,10 @@ export function markdown(source,characters=[],self=''){
   const lines=source.replace(/\r\n?/g,'\n').split('\n');let out='',i=0;
   const cells=s=>s.trim().replace(/^\||\|$/g,'').split('|').map(x=>x.trim());
   const isTable=(a,b)=>a?.includes('|')&&b&&cells(b).every(x=>/^:?-{3,}:?$/.test(x));
-  const start=(l,next)=>!l.trim()||/^#{1,6}\s|^\s*[-*+]\s|^\s*\d+\.\s|^>|^```|^---\s*$/.test(l)||isTable(l,next);
+  const start=(l,next)=>!l.trim()||/^\[\[viz:[a-z-]+\]\]$/.test(l)||/^#{1,6}\s|^\s*[-*+]\s|^\s*\d+\.\s|^>|^```|^---\s*$/.test(l)||isTable(l,next);
   while(i<lines.length){
     const l=lines[i];if(!l.trim()){i++;continue;}
+    const viz=l.match(/^\[\[viz:([a-z-]+)\]\]$/);if(viz){out+='<div data-viz="'+viz[1]+'"></div>';i++;continue;}
     const h=l.match(/^(#{1,6})\s+(.+)$/);
     if(h){let id=slug(h[2])||'section',n=2;const base=id;while(ids.has(id))id=base+'-'+n++;ids.add(id);const level=Math.max(2,h[1].length);toc.push({id,label:h[2],level});out+='<h'+level+' id="'+id+'">'+inline(h[2])+'</h'+level+'>';i++;continue;}
     if(l.startsWith('```')){i++;const block=[];while(i<lines.length&&!lines[i].startsWith('```'))block.push(lines[i++]);i++;out+='<pre><code>'+esc(block.join('\n'))+'</code></pre>';continue;}

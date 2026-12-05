@@ -13,7 +13,116 @@
     "Impact narratif": 9.8,
     "Construction de l’arc narratif à ce jour": 9.6
   },
-  "psychology": [],
+  "psychology": [
+    {
+      "year": -16,
+      "values": {
+        "Culpabilité": 2,
+        "Ouverture affective": 9,
+        "Obsession du devoir": 5,
+        "Espoir personnel": 9
+      }
+    },
+    {
+      "year": -12,
+      "values": {
+        "Culpabilité": 3,
+        "Ouverture affective": 6,
+        "Obsession du devoir": 7,
+        "Espoir personnel": 8
+      }
+    },
+    {
+      "year": -10,
+      "values": {
+        "Culpabilité": 7,
+        "Ouverture affective": 7,
+        "Obsession du devoir": 8,
+        "Espoir personnel": 6
+      }
+    },
+    {
+      "year": -7,
+      "values": {
+        "Culpabilité": 4,
+        "Ouverture affective": 9,
+        "Obsession du devoir": 8,
+        "Espoir personnel": 9
+      }
+    },
+    {
+      "year": -5,
+      "values": {
+        "Culpabilité": 6,
+        "Ouverture affective": 9,
+        "Obsession du devoir": 9,
+        "Espoir personnel": 8
+      }
+    },
+    {
+      "year": -4,
+      "values": {
+        "Culpabilité": 8,
+        "Ouverture affective": 7,
+        "Obsession du devoir": 8,
+        "Espoir personnel": 7
+      }
+    },
+    {
+      "year": -3,
+      "values": {
+        "Culpabilité": 10,
+        "Ouverture affective": 4,
+        "Obsession du devoir": 9,
+        "Espoir personnel": 4
+      }
+    },
+    {
+      "year": -1,
+      "values": {
+        "Culpabilité": 10,
+        "Ouverture affective": 3,
+        "Obsession du devoir": 10,
+        "Espoir personnel": 2
+      }
+    },
+    {
+      "year": 0,
+      "values": {
+        "Culpabilité": 9,
+        "Ouverture affective": 3,
+        "Obsession du devoir": 10,
+        "Espoir personnel": 3
+      }
+    },
+    {
+      "year": 6,
+      "values": {
+        "Culpabilité": 8,
+        "Ouverture affective": 4,
+        "Obsession du devoir": 9,
+        "Espoir personnel": 3
+      }
+    },
+    {
+      "year": 7,
+      "values": {
+        "Culpabilité": 8,
+        "Ouverture affective": 4,
+        "Obsession du devoir": 9,
+        "Espoir personnel": 3
+      }
+    },
+    {
+      "year": 8,
+      "values": {
+        "Culpabilité": 10,
+        "Ouverture affective": 5,
+        "Obsession du devoir": 10,
+        "Espoir personnel": 2
+      }
+    }
+  ],
   "corpus": {
     "rps": 83,
     "indexedRps": 83,
@@ -30,50 +139,281 @@
       "id": "I",
       "label": "L’héritière",
       "period": "An -16 à -10",
-      "rps": 4
+      "rps": 4,
+      "description": "Construction familiale, serment et premiers traumatismes."
     },
     {
       "id": "II",
       "label": "La kunoïchi modèle",
       "period": "An -7 à -5",
-      "rps": 27
+      "rps": 27,
+      "description": "Ambition martiale, loyauté et premiers doutes."
     },
     {
       "id": "III",
       "label": "L’éveil de la conscience",
       "period": "An -4 · Konoha",
-      "rps": 14
+      "rps": 14,
+      "description": "Confrontation entre devoir, vérité et liberté."
     },
     {
       "id": "IV",
       "label": "L’errante",
       "period": "An -4 à -1",
-      "rps": 15
+      "rps": 15,
+      "description": "Désertion, Koya, deuils et découverte du monde."
     },
     {
       "id": "V",
       "label": "La révolutionnaire",
       "period": "An 0",
-      "rps": 11
+      "rps": 11,
+      "description": "Rejet du système ninja et découverte d'un problème plus vaste."
     },
     {
       "id": "VI",
       "label": "L’exécutrice impériale",
       "period": "An 6 à 7",
-      "rps": 4
+      "rps": 4,
+      "description": "Institutionnalisation de son idéologie et transmission."
     },
     {
       "id": "VII",
       "label": "La prisonnière de son idéal",
       "period": "An 8",
-      "rps": 8
+      "rps": 8,
+      "description": "Remise en question, héritage du Kakusei et choix métaphysique."
     }
   ],
   "missingCharts": [
-    "Répartition annuelle des RPs",
-    "Loyauté envers Konoha / recherche de puissance / remise en question du système",
-    "Évolution psychologique",
-    "Évolution des huit axes idéologiques",
+    "Répartition annuelle des RPs (section technique retirée)",
     "Évaluation narrative par ère"
-  ]
+  ],
+  "early": [
+    {
+      "year": -16,
+      "values": {
+        "Loyauté envers Konoha": 10,
+        "Recherche de puissance": 5,
+        "Remise en question du système": 0
+      }
+    },
+    {
+      "year": -12,
+      "values": {
+        "Loyauté envers Konoha": 9,
+        "Recherche de puissance": 8,
+        "Remise en question du système": 0
+      }
+    },
+    {
+      "year": -10,
+      "values": {
+        "Loyauté envers Konoha": 8,
+        "Recherche de puissance": 8,
+        "Remise en question du système": 3
+      }
+    },
+    {
+      "year": -7,
+      "values": {
+        "Loyauté envers Konoha": 9,
+        "Recherche de puissance": 8,
+        "Remise en question du système": 3
+      }
+    },
+    {
+      "year": -5,
+      "values": {
+        "Loyauté envers Konoha": 9,
+        "Recherche de puissance": 10,
+        "Remise en question du système": 5
+      }
+    },
+    {
+      "year": -4,
+      "values": {
+        "Loyauté envers Konoha": 2,
+        "Recherche de puissance": 9,
+        "Remise en question du système": 9
+      }
+    }
+  ],
+  "chartSource": "Valeurs entières retranscrites visuellement depuis les captures originales fournies ; les séries superposées sont lues en tenant compte des points visibles.",
+  "diagrams": {
+    "identity": {
+      "type": "flow",
+      "items": [
+        [
+          "Amour et admiration du père"
+        ],
+        [
+          "Acceptation du serment familial"
+        ],
+        [
+          "Protection des autres"
+        ],
+        [
+          "Recherche de puissance"
+        ],
+        [
+          "Valeur personnelle conditionnée par son utilité"
+        ]
+      ]
+    },
+    "guilt": {
+      "type": "cycle",
+      "center": [
+        "Peur de faire",
+        "souffrir les autres"
+      ],
+      "items": [
+        [
+          "Attachement",
+          "à une personne"
+        ],
+        [
+          "Danger",
+          "ou séparation"
+        ],
+        [
+          "Culpabilité",
+          "personnelle"
+        ],
+        [
+          "Durcissement",
+          "des convictions"
+        ],
+        [
+          "Prise de risque",
+          "et éloignement"
+        ]
+      ]
+    },
+    "trio": {
+      "type": "triangle",
+      "items": [
+        [
+          "Kyoko",
+          "L’idéal",
+          "kitto-kyoko"
+        ],
+        [
+          "Miyuka",
+          "Le pragmatisme",
+          "uzumaki-miyuka"
+        ],
+        [
+          "Kohana",
+          "L’émancipation",
+          "miwaku-kohana"
+        ]
+      ],
+      "edges": [
+        "Confrontation idéologique",
+        "Transmission et protection"
+      ],
+      "center": "Rejet du système"
+    },
+    "transmission": {
+      "type": "flow",
+      "items": [
+        [
+          "Le père de Kyoko",
+          "Transmission par le sang et le devoir"
+        ],
+        [
+          "Kitto Kyoko",
+          "Transformation et remise en question de l'héritage"
+        ],
+        [
+          "Miwaku Kohana",
+          "Transmission par le choix et la confiance"
+        ]
+      ]
+    },
+    "writing": {
+      "type": "compare",
+      "items": [
+        [
+          "Ancienne Kyoko",
+          "Écriture expansive",
+          "Dialogues spontanés, exclamations, plaisanteries, interactions nombreuses et préoccupations quotidiennes."
+        ],
+        [
+          "Kyoko adulte",
+          "Écriture introspective",
+          "Dialogues plus mesurés, questions rhétoriques, silences, réflexions morales et décalage entre pensées et paroles."
+        ]
+      ]
+    },
+    "lore": {
+      "type": "flow",
+      "items": [
+        [
+          "Échelle personnelle",
+          "Famille, enfance, amour et liberté"
+        ],
+        [
+          "Échelle sociale",
+          "Clans, condition des ninjas et des civils"
+        ],
+        [
+          "Échelle politique",
+          "Konoha, Kumo et Empire"
+        ],
+        [
+          "Échelle historique",
+          "Kakusei et disparition de l'ancien monde"
+        ],
+        [
+          "Échelle métaphysique",
+          "Chakra, divinités et cycle de l'humanité"
+        ]
+      ]
+    },
+    "paths": {
+      "type": "branch",
+      "center": "Découverte des origines du cycle",
+      "items": [
+        [
+          "Préserver",
+          "Accepter l'existence du chakra"
+        ],
+        [
+          "Éradiquer",
+          "Supprimer son influence"
+        ],
+        [
+          "Réinventer",
+          "Créer sa propre voie"
+        ]
+      ]
+    },
+    "reproduction": {
+      "type": "compare",
+      "items": [
+        [
+          "Kyoko, an -3",
+          "La fugitive",
+          [
+            "Recherchée pour désertion.",
+            "Refuse l'autorité de Konoha.",
+            "Dénonce le conditionnement.",
+            "Réclame le libre arbitre."
+          ]
+        ],
+        [
+          "Kyoko, an 6",
+          "L'exécutrice",
+          [
+            "Pourchasse les anciens ninjas.",
+            "Exige leur loyauté.",
+            "Applique les lois impériales.",
+            "Limite leur libre arbitre."
+          ]
+        ]
+      ]
+    }
+  }
 }

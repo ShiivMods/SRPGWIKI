@@ -3,6 +3,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {mean,annual,validateData,isScore} from './model.mjs';
 import {markdown,esc} from './markdown.mjs';
+import {editorialSource,renderEditorial,relationsHeader} from './editorial.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const dir=path.join(root,'data','characters'), dist=path.join(root,'dist');
 const read=async p=>JSON.parse(await fs.readFile(p,'utf8'));
@@ -18,7 +19,8 @@ for(const entry of await fs.readdir(dir,{withFileTypes:true})){
  const content=path.join(root,'content','characters',p.id+'.md'), hasContent=await exists(content);
  if(p.status==='validated'&&(!hasContent||mean(n.scores,method.criteria)===null||p.rpsStudied===null))throw new Error(p.name+': validation incomplète');
  let avatar=null;for(const ext of ['webp','png','jpg','jpeg'])if(await exists(path.join(root,'assets','avatars',p.id+'.'+ext))){avatar='/assets/avatars/'+p.id+'.'+ext;break;}
- characters.push({...p,n,i,r,refs,avatar,hasContent,content,score:mean(n.scores,method.criteria)});
+ const miniAvatars={};for(const g of r.groups||[])for(const id of g.targets){if(!/^[a-z0-9-]+$/.test(id))continue;for(const ext of ['webp','png','jpg','jpeg'])if(await exists(path.join(root,'assets','mini-avatars',id+'.'+ext))){miniAvatars[id]='/assets/mini-avatars/'+id+'.'+ext;break;}}
+ characters.push({...p,n,i,r,refs,avatar,miniAvatars,hasContent,content,score:mean(n.scores,method.criteria)});
 }
 characters.sort((a,b)=>a.name.localeCompare(b.name,'fr'));
 const statuses={pending:'Analyse à intégrer',review:'Analyse en cours de validation',validated:'Analyse validée'};
@@ -34,7 +36,8 @@ const list=arr=>'<ol>'+arr.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>';
 pages.set('methodologie/index.html',layout('Méthodologie','<article class="reading"><h1>Méthodologie des analyses</h1><h2>Rigueur narrative</h2><p>Les faits établis dans les RPs, les perceptions des personnages, les interprétations, les hypothèses et les incertitudes sont distingués. Les projets d’épilogue sont exclus du corpus publié. Aucune conclusion n’est présumée. Le rôle de chaque personnage est apprécié selon le contexte réel, sans centrage systématique ni anonymisation.</p><h2>Axes idéologiques</h2>'+list(method.axes)+'<p>Chaque axe est noté sur 10. Les années sans observation reprennent la dernière valeur connue, sans inventer une année pour une ère non datée. Une valeur reportée est une convention graphique, non une affirmation narrative.</p><h2>Critères narratifs</h2>'+list(method.criteria)+'<p>Moyenne arithmétique non pondérée des douze critères, arrondie au dixième. Une note incomplète ne produit pas de moyenne. Le nombre de RPs, la puissance, le statut politique et l’absence de conclusion ne sont pas des avantages ni des pénalités.</p><h2>Organisation des analyses</h2>'+list(method.sections)+'</article>','/methodologie/'));
 const template=await fs.readFile(path.join(root,'content','character-template.md'),'utf8');
 for(const p of characters){
- const md=await (p.hasContent?fs.readFile(p.content,'utf8'):Promise.resolve(template));
+ const md=editorialSource(await (p.hasContent?fs.readFile(p.content,'utf8'):Promise.resolve(template)),p);
+ const inlineVisuals=md.includes('[[viz:');
  // The editorial summary is placed before the visualizations, immediately after identity.
  const summaryHeading=/^#{1,6}\s+Résumé\s*$/im;
  const source=summaryHeading.test(md)?md:'## Résumé\n\n*Résumé à intégrer.*\n\n'+md;
@@ -45,16 +48,17 @@ for(const p of characters){
  const start=article.html.indexOf('<h'+summary.level+' id="resume">');
  const end=following?article.html.indexOf('<h'+following.level+' id="'+following.id+'">',start):article.html.length;
  const summaryHtml=article.html.slice(start,end);
- const restHtml=article.html.slice(0,start)+article.html.slice(end);
+ const restHtml=renderEditorial(article.html.slice(0,start)+article.html.slice(end),p,characters);
  const summaryIds=new Set([summary.id,...article.toc.slice(summaryIndex+1,following?article.toc.indexOf(following):undefined).map(h=>h.id)]);
  const linkHeading=h=>'<a class="depth-'+h.level+'" href="#'+h.id+'">'+esc(h.label)+'</a>';
- const toc='<nav class="toc" aria-label="Sommaire de la fiche"><h2>Sommaire</h2><a href="#identite">Identité</a>'+article.toc.filter(h=>summaryIds.has(h.id)).map(linkHeading).join('')+'<a href="#visualisations">Visualisations</a>'+article.toc.filter(h=>!summaryIds.has(h.id)).map(linkHeading).join('')+(p.refs.length?'<a href="#references">Références RP</a>':'')+'</nav>';
+ const toc='<nav class="toc" aria-label="Sommaire de la fiche"><h2>Sommaire</h2><a href="#identite">Identité</a>'+article.toc.filter(h=>summaryIds.has(h.id)).map(linkHeading).join('')+(inlineVisuals||!p.hasContent?'':'<a href="#visualisations">Visualisations</a>')+article.toc.filter(h=>!summaryIds.has(h.id)).map(linkHeading).join('')+(p.refs.length?'<a href="#references">Références RP</a>':'')+'</nav>';
  const keys=rows=>[...new Set(rows.flatMap(x=>Object.keys(x.values)))];
- const chartData={corpus:p.n.corpus??null,eraCounts:p.n.eras??[],relationImportance:p.r.links.filter(x=>isScore(x.importance)).map(x=>({label:x.name||x.target,value:x.importance})),currentYear:p.i.currentYear??null,criteria:method.criteria.map(k=>({label:k,value:p.n.scores[k]??null})),axes:method.axes,current:p.i.current,ideology:annual(p.i.timeline,method.axes),psychology:annual(p.n.psychology,keys(p.n.psychology)),relations:annual(p.r.timeline,keys(p.r.timeline)),eras:{ideology:p.i.timeline.filter(x=>!Number.isInteger(x.year)),psychology:p.n.psychology.filter(x=>!Number.isInteger(x.year)),relations:p.r.timeline.filter(x=>!Number.isInteger(x.year))}};
+ const observed=rows=>rows.filter(x=>Number.isInteger(x.year)).map(x=>({...x,carried:[]}));
+ const chartData={inlineVisuals,early:observed(p.n.early||[]),psychologyObserved:observed(p.n.psychology),ideologyObserved:observed(p.i.timeline),relationDetails:p.r.links,corpus:null,eraCounts:p.n.eras??[],relationImportance:p.r.links.filter(x=>isScore(x.importance)).map(x=>({label:x.name||x.target,value:x.importance})),currentYear:p.i.currentYear??null,criteria:method.criteria.map(k=>({label:k,value:p.n.scores[k]??null})),axes:method.axes,current:p.i.current,ideology:annual(p.i.timeline,method.axes),psychology:annual(p.n.psychology,keys(p.n.psychology)),relations:annual(p.r.timeline,keys(p.r.timeline)),eras:{ideology:p.i.timeline.filter(x=>!Number.isInteger(x.year)),psychology:p.n.psychology.filter(x=>!Number.isInteger(x.year)),relations:p.r.timeline.filter(x=>!Number.isInteger(x.year))}};
  const json=JSON.stringify(chartData).replace(/</g,'\\u003c').replace(/&/g,'\\u0026');
  const refs=p.refs.length?'<section id="references"><h2>Références RP</h2><ol>'+p.refs.map(x=>'<li><a href="'+esc(x.url)+'">'+esc(x.title)+'</a>'+(Number.isInteger(x.year)?' · An '+x.year:'')+(x.era?' · '+esc(x.era):'')+'</li>').join('')+'</ol></section>':'';
- const relations=p.r.links.length?'<section><h2>Relations indexées</h2><ul>'+p.r.links.map(x=>{const target=characters.find(y=>y.id===x.target);return '<li>'+(target?'<a href="/personnages/'+target.id+'/">'+esc(target.name)+'</a>':esc(x.name||x.target))+' : '+esc(x.description||'')+'</li>';}).join('')+'</ul></section>':'';
- pages.set('personnages/'+p.id+'/index.html',layout(p.name,'<div class="crumb"><a href="/personnages/">Personnages</a> / '+esc(p.name)+'</div><div class="profile-layout"><aside class="profile-side">'+toc+'</aside><article class="reading"><h1>'+esc(p.name)+'</h1><div id="identite" class="identity">'+avatar(p)+'<div><p class="status">'+esc(statuses[p.status])+'</p><dl><dt>Surnom(s)</dt><dd>'+esc(p.aliases.join(', ')||'Non renseigné')+'</dd><dt>Note narrative générale</dt><dd class="score">'+score(p)+'</dd><dt>RPs étudiés</dt><dd>'+esc(p.rpsStudied??'Non renseigné')+'</dd></dl></div></div>'+(p.hasContent?'':'<p class="notice">Fiche préparatoire : aucune analyse originale intégrée. Les notes et graphiques ne sont pas estimés.</p>')+summaryHtml+'<section id="visualisations"><h2>Visualisations</h2><div id="charts"></div><script type="application/json" id="chart-data">'+json+'</script></section>'+restHtml+relations+refs+'</article></div>','/personnages/'));
+ const relations=p.r.links.length&&!inlineVisuals?'<section><h2>Relations indexées</h2><ul>'+p.r.links.map(x=>{const target=characters.find(y=>y.id===x.target);return '<li>'+(target?'<a href="/personnages/'+target.id+'/">'+esc(target.name)+'</a>':esc(x.name||x.target))+' : '+esc(x.description||'')+'</li>';}).join('')+'</ul></section>':'';
+ pages.set('personnages/'+p.id+'/index.html',layout(p.name,'<div class="crumb"><a href="/personnages/">Personnages</a> / '+esc(p.name)+'</div><div class="profile-layout"><aside class="profile-side">'+toc+'</aside><article class="reading"><h1>'+esc(p.name)+'</h1><div id="identite" class="identity"><div class="identity-main">'+avatar(p)+'<div><p class="status">'+esc(statuses[p.status])+'</p><dl><dt>Surnom(s)</dt><dd>'+esc(p.aliases.join(', ')||'Non renseigné')+'</dd><dt>Note narrative générale</dt><dd class="score">'+score(p)+'</dd><dt>RPs étudiés</dt><dd>'+esc(p.rpsStudied??'Non renseigné')+'</dd></dl></div></div>'+relationsHeader(p,characters)+'</div>'+(p.hasContent?'':'<p class="notice">Fiche préparatoire : aucune analyse originale intégrée. Les notes et graphiques ne sont pas estimés.</p>')+summaryHtml+(p.hasContent&&!inlineVisuals?'<section id="visualisations"><h2>Visualisations</h2><div id="charts"></div></section>':'')+restHtml+'<script type="application/json" id="chart-data">'+json+'</script>'+relations+refs+'</article></div>','/personnages/'));
 }
 // Build only after validating data. Existing archives are never copied.
 await fs.rm(dist,{recursive:true,force:true});await fs.mkdir(dist,{recursive:true});

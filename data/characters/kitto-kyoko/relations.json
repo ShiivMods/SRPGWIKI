@@ -115,5 +115,135 @@
       "description": "Convergence stratégique et recherche des vérités du Kakusei."
     }
   ],
-  "timeline": []
+  "timeline": [],
+  "groups": [
+    {
+      "label": "Famille",
+      "targets": [
+        "kitto-hegi",
+        "kitto-eiko",
+        "kitto-pere",
+        "kitto-wattan"
+      ]
+    },
+    {
+      "label": "Amour",
+      "targets": [
+        "rihatsu-minori"
+      ]
+    },
+    {
+      "label": "Rivalité",
+      "targets": [
+        "chikara-hikaru"
+      ]
+    },
+    {
+      "label": "Transmission",
+      "targets": [
+        "hattori-masashi",
+        "miwaku-kohana"
+      ]
+    },
+    {
+      "label": "Compagnonnage",
+      "targets": [
+        "uzumaki-miyuka",
+        "uzumaki-sayuri",
+        "uzumaki-tetsuko",
+        "kitto-mamoru",
+        "rihatsu-itsuki",
+        "chikara-saori"
+      ]
+    },
+    {
+      "label": "Relations idéologiques et politiques",
+      "targets": [
+        "hidetakadan-borodari",
+        "miwaku-kazuko",
+        "chikara-heiwa",
+        "uzumaki-kimino",
+        "kitto-kotaro"
+      ]
+    }
+  ],
+  "network": [
+    {
+      "target": "kitto-pere",
+      "label": "Père",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 65
+    },
+    {
+      "target": "kitto-hegi",
+      "label": "Hegi",
+      "category": "Affectif",
+      "x": 105,
+      "y": 135
+    },
+    {
+      "target": "kitto-wattan",
+      "label": "Wattan",
+      "category": "Affectif",
+      "x": 515,
+      "y": 135
+    },
+    {
+      "target": "kitto-eiko",
+      "label": "Eiko",
+      "category": "Affectif",
+      "x": 105,
+      "y": 250
+    },
+    {
+      "target": "rihatsu-minori",
+      "label": "Minori",
+      "category": "Affectif",
+      "x": 515,
+      "y": 250
+    },
+    {
+      "target": "chikara-hikaru",
+      "label": "Hikaru",
+      "category": "Compagnonnage",
+      "x": 105,
+      "y": 380
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Idéologique",
+      "x": 515,
+      "y": 380
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "label": "Miyuka",
+      "category": "Compagnonnage",
+      "x": 105,
+      "y": 495
+    },
+    {
+      "target": "miwaku-kohana",
+      "label": "Kohana",
+      "category": "Compagnonnage",
+      "x": 515,
+      "y": 495
+    },
+    {
+      "target": "chikara-saori",
+      "label": "Saori",
+      "category": "Compagnonnage",
+      "x": 215,
+      "y": 570
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "label": "Borodari",
+      "category": "Idéologique",
+      "x": 405,
+      "y": 570
+    }
+  ]
 }

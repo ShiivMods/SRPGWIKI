@@ -17,7 +17,11 @@ test('la compilation produit la fiche complète de Kyoko et son résumé',()=>{
   assert.match(html,/9,6 \/ 10/);
   assert.match(html,/83<\/dd>/);
   assert.match(html,/Kitto Kyoko grandit/);
-  assert.match(html,/sous ces réserves\./);
-  assert.ok(html.indexOf('id="resume"')<html.indexOf('id="visualisations"'));
+  assert.match(html,/sans parvenir à se libérer du sien/);
+  assert.ok(html.indexOf('id="resume"')<html.indexOf('class="era-timeline"'));
+  assert.doesNotMatch(html,/Vérification du corpus|État de validation de l'analyse/);
+  assert.match(html,/class="relationship-header"/);
+  assert.match(html,/data-viz="psychology"/);
+  assert.match(html,/Cartographie des relations/);
   assert.doesNotMatch(html,/Fiche préparatoire : aucune analyse originale intégrée/);
 });
