@@ -1,0 +1,205 @@
+{
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9.3,
+    "Évolution idéologique": 9.6,
+    "Profondeur psychologique": 9.5,
+    "Qualité des relations": 9.3,
+    "Complexité morale": 9.7,
+    "Originalité": 9.1,
+    "Symbolisme": 9.5,
+    "Qualité d’écriture": 9,
+    "Intégration au lore": 9.5,
+    "Impact narratif": 9.2,
+    "Construction de l’arc narratif à ce jour": 9.1
+  },
+  "scoreProvenance": "Évaluation provisoire sur les 39 RPs disponibles, selon les douze critères du Wiki ; aucune pénalisation pour absence de conclusion.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'enfant de Kiri : apprendre et mériter",
+      "period": "7 à 12 ans",
+      "description": "Formation, médecine, échec, héritage de Faust et quête de reconnaissance.",
+      "rps": 6
+    },
+    {
+      "id": "II",
+      "label": "L'héritage des chasseurs",
+      "period": "14 ans",
+      "description": "Promotion, frère, sacrifice, transformation de Kitaï et opposition à Kumo.",
+      "rps": 5
+    },
+    {
+      "id": "III",
+      "label": "Le prix de l'aventure",
+      "period": "14 ans",
+      "description": "Désertion, Jin, Hinae, Yuki et première victoire meurtrière.",
+      "rps": 5
+    },
+    {
+      "id": "IV",
+      "label": "L'exception à la règle",
+      "period": "15 à 16 ans",
+      "description": "Deuil, disciples, débat avec Shiro, traque et dilemme Hinae.",
+      "rps": 4
+    },
+    {
+      "id": "V",
+      "label": "Revenir à Kiri",
+      "period": "16 ans",
+      "description": "Serment, surveillance, équipe Kitsune, stratégie et liens claniques.",
+      "rps": 14
+    },
+    {
+      "id": "VI",
+      "label": "La défaite et la servitude",
+      "period": "19 ans",
+      "description": "Capture après la guerre, observation et survie.",
+      "rps": 1
+    },
+    {
+      "id": "VII",
+      "label": "Le Prince et la victoire impossible",
+      "period": "21 ans",
+      "description": "Cha, chute du Prince, perte du sens et retrouvailles avec Jin.",
+      "rps": 3
+    },
+    {
+      "id": "VIII",
+      "label": "Le spectre du passé",
+      "period": "28 ans",
+      "description": "Retour auprès de Nowaki, remise en question de la légitimité de sa quête.",
+      "rps": 1
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "values": {
+        "Obsession de la quête": 8,
+        "Besoin de maîtrise": 8,
+        "Attachement aux proches": 8,
+        "Culpabilité": 5,
+        "Doute moral": 3
+      }
+    },
+    {
+      "era": "II",
+      "values": {
+        "Obsession de la quête": 9,
+        "Besoin de maîtrise": 9,
+        "Attachement aux proches": 8,
+        "Culpabilité": 4,
+        "Doute moral": 3
+      }
+    },
+    {
+      "era": "III",
+      "values": {
+        "Obsession de la quête": 10,
+        "Besoin de maîtrise": 8,
+        "Attachement aux proches": 9,
+        "Culpabilité": 9,
+        "Doute moral": 5
+      }
+    },
+    {
+      "era": "IV",
+      "values": {
+        "Obsession de la quête": 9,
+        "Besoin de maîtrise": 9,
+        "Attachement aux proches": 9,
+        "Culpabilité": 9,
+        "Doute moral": 7
+      }
+    },
+    {
+      "era": "V",
+      "values": {
+        "Obsession de la quête": 8,
+        "Besoin de maîtrise": 8,
+        "Attachement aux proches": 8,
+        "Culpabilité": 7,
+        "Doute moral": 6
+      }
+    },
+    {
+      "era": "VI",
+      "values": {
+        "Obsession de la quête": 9,
+        "Besoin de maîtrise": 8,
+        "Attachement aux proches": 7,
+        "Culpabilité": 8,
+        "Doute moral": 6
+      }
+    },
+    {
+      "era": "VII",
+      "values": {
+        "Obsession de la quête": 10,
+        "Besoin de maîtrise": 7,
+        "Attachement aux proches": 8,
+        "Culpabilité": 10,
+        "Doute moral": 8
+      }
+    },
+    {
+      "era": "VIII",
+      "values": {
+        "Obsession de la quête": 7,
+        "Besoin de maîtrise": 8,
+        "Attachement aux proches": 8,
+        "Culpabilité": 8,
+        "Doute moral": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "quest": {
+      "type": "flow",
+      "items": [
+        [
+          "Héritage Gaikotsu",
+          "Faire disparaître les Kenketsu"
+        ],
+        [
+          "Hinae",
+          "Sauver une amie au prix d'une transgression"
+        ],
+        [
+          "Le Prince",
+          "Espérer une solution collective"
+        ],
+        [
+          "L’ivrogne",
+          "Survivance des vampires et perte du but"
+        ],
+        [
+          "Nowaki",
+          "Interrogation sur la légitimité des sacrifices"
+        ]
+      ]
+    },
+    "recognition": {
+      "type": "flow",
+      "items": [
+        [
+          "Ichiro",
+          "Prouver sa force"
+        ],
+        [
+          "Etsu",
+          "Échec du soin et désir de maîtrise"
+        ],
+        [
+          "Jin",
+          "Le jugement d'autrui derrière la provocation"
+        ],
+        [
+          "Bakura",
+          "Douter de son propre rôle de juge"
+        ]
+      ]
+    }
+  }
+}

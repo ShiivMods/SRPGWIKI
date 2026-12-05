@@ -1,0 +1,323 @@
+{
+  "links": [
+    {
+      "target": "gaikotsu-ichiro",
+      "name": "Gaikotsu Ichiro",
+      "description": "Frère, mentor et repère de reconnaissance",
+      "importance": 10
+    },
+    {
+      "target": "gaikotsu-kiseki",
+      "name": "Gaikotsu Kiseki",
+      "description": "Frère, retrouvailles et surveillance clanique",
+      "importance": 8
+    },
+    {
+      "target": "red-monkey",
+      "name": "Red Monkey (Gaikotsu Kitaï)",
+      "description": "Ancien coéquipier transformé ; contradiction fondatrice et quête de retrouvailles",
+      "importance": 10
+    },
+    {
+      "target": "chikara-hinae",
+      "name": "Chikara Hinae",
+      "description": "Amie, coéquipière, vampire épargnée et dilemme moral",
+      "importance": 10
+    },
+    {
+      "target": "uzumaki-jin",
+      "name": "Uzumaki Jin",
+      "description": "Compagnon de fuite, rupture et miroir de l'échec",
+      "importance": 9.8
+    },
+    {
+      "target": "kaguya-etsu",
+      "name": "Kaguya Etsu",
+      "description": "Sensei, formation médicale, culpabilité et retour à Kiri",
+      "importance": 9.7
+    },
+    {
+      "target": "kaguya-nowaki",
+      "name": "Kaguya Nowaki",
+      "description": "Allié, interlocuteur politique et miroir des sacrifices",
+      "importance": 9.4
+    },
+    {
+      "target": "kaguya-gochiro",
+      "name": "Kaguya Gochiro",
+      "description": "Mizukage, réintégration sous contrôle et stratégie de guerre",
+      "importance": 9
+    },
+    {
+      "target": "kaguya-sani",
+      "name": "Kaguya Sani",
+      "description": "Accueil, hébergement, soutien au retour",
+      "importance": 8
+    },
+    {
+      "target": "gaikotsu-iriya",
+      "name": "Gaikotsu Iriya (Illyasviel dans le récit)",
+      "description": "Élite Gaikotsu et proposition de sacrifice de Kitaï ; dénomination à vérifier",
+      "importance": 8.5
+    },
+    {
+      "target": "gaikotsu-yukiko",
+      "name": "Gaikotsu Yukiko",
+      "description": "Archiviste et questionnement de la légende de Faust",
+      "importance": 8.5
+    },
+    {
+      "target": "kaguya-aohime",
+      "name": "Kaguya Aohime",
+      "description": "Coéquipière et rivale, reconnaissance par le duel",
+      "importance": 8
+    },
+    {
+      "target": "gaikotsu-genji",
+      "name": "Gaikotsu Genji",
+      "description": "Épreuve d'accès à l'élite",
+      "importance": 7.5
+    },
+    {
+      "target": "gaikotsu-tokikane",
+      "name": "Gaikotsu Tokikane",
+      "description": "Figure de l'élite recherchée lors du test",
+      "importance": 6
+    },
+    {
+      "target": "kaguya-ozu",
+      "name": "Kaguya Ozu",
+      "description": "Chef de mission, préjugés et autonomie",
+      "importance": 6.5
+    },
+    {
+      "target": "kaguya-katakuna",
+      "name": "Kaguya Katakuna",
+      "description": "Entraînement et comparaison des techniques",
+      "importance": 7
+    },
+    {
+      "target": "gaikotsu-heitai",
+      "name": "Gaikotsu Heitai",
+      "description": "Duel conditionnant un entraînement et observation de Bokyoku",
+      "importance": 6.5
+    },
+    {
+      "target": "kaguya-kitsune",
+      "name": "Kaguya Kitsune",
+      "description": "Sensei et relation de surveillance",
+      "importance": 7.5
+    },
+    {
+      "target": "uzumaki-bokyoku",
+      "name": "Uzumaki Bokyoku",
+      "description": "Coéquipier novice dont elle questionne la motivation",
+      "importance": 7
+    },
+    {
+      "target": "kitto-kasu",
+      "name": "Kitto Kasu",
+      "description": "Compagnon de voyage et départ de Jin",
+      "importance": 7.5
+    },
+    {
+      "target": "uzumaki-sai",
+      "name": "Uzumaki Sai",
+      "description": "Disciple et allié face aux Kenketsu",
+      "importance": 8
+    },
+    {
+      "target": "uzumaki-sugishi",
+      "name": "Uzumaki Sugishi",
+      "description": "Disciple, illusion et révélation de la nature vampirique",
+      "importance": 8.5
+    },
+    {
+      "target": "chikara-shiro",
+      "name": "Chikara Shiro",
+      "description": "Interlocuteur pacifiste, expérience contradictoire du dialogue",
+      "importance": 8.5
+    },
+    {
+      "target": "prince-kenketsu",
+      "name": "Prince Kenketsu",
+      "description": "Antagoniste central et espoir de résolution de la quête",
+      "importance": 10
+    },
+    {
+      "target": "kenketsu-jio",
+      "name": "Kenketsu Jio",
+      "description": "Première victoire revendiquée, blessure de Hinae",
+      "importance": 9
+    },
+    {
+      "target": "kenketsu-nemoka",
+      "name": "Kenketsu Nemoka",
+      "description": "Transformation de Hinae consentie par Bakura",
+      "importance": 9
+    },
+    {
+      "target": "kenketsu-hatsuharu",
+      "name": "Kenketsu Hatsuharu",
+      "description": "Adversaire de la traque et désaccord avec Hinae",
+      "importance": 8
+    },
+    {
+      "target": "kenketsu-natsumi",
+      "name": "Kenketsu Natsumi",
+      "description": "Participant à la traque",
+      "importance": 6
+    },
+    {
+      "target": "kenketsu-natsuko",
+      "name": "Kenketsu Natsuko",
+      "description": "Participant à la traque",
+      "importance": 6
+    },
+    {
+      "target": "gaikotsu-masaru",
+      "name": "Gaikotsu Masaru",
+      "description": "Cible de sa recherche après avoir quitté Kiri",
+      "importance": 7.5
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "description": "Participant à Cha, actions contestées",
+      "importance": 7.5
+    },
+    {
+      "target": "kitto-masao",
+      "name": "Kitto Masao",
+      "description": "Intervention espérée du pouvoir Kitto à Cha",
+      "importance": 7
+    },
+    {
+      "target": "kaguya-inoiya",
+      "name": "Kaguya Inoiya",
+      "description": "Ancien Kirijin impliqué à Cha",
+      "importance": 6.5
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille",
+      "targets": [
+        "gaikotsu-ichiro",
+        "gaikotsu-kiseki",
+        "gaikotsu-iriya",
+        "gaikotsu-yukiko",
+        "gaikotsu-genji",
+        "gaikotsu-tokikane",
+        "gaikotsu-heitai"
+      ]
+    },
+    {
+      "label": "Quête et antagonismes",
+      "targets": [
+        "red-monkey",
+        "prince-kenketsu",
+        "kenketsu-jio",
+        "kenketsu-nemoka",
+        "kenketsu-hatsuharu",
+        "kenketsu-natsumi",
+        "kenketsu-natsuko",
+        "gaikotsu-masaru",
+        "miwaku-genichi",
+        "kitto-masao"
+      ]
+    },
+    {
+      "label": "Compagnons et liens affectifs",
+      "targets": [
+        "chikara-hinae",
+        "uzumaki-jin",
+        "kitto-kasu",
+        "uzumaki-sai",
+        "uzumaki-sugishi",
+        "chikara-shiro"
+      ]
+    },
+    {
+      "label": "Kiri",
+      "targets": [
+        "kaguya-etsu",
+        "kaguya-nowaki",
+        "kaguya-gochiro",
+        "kaguya-sani",
+        "kaguya-aohime",
+        "kaguya-ozu",
+        "kaguya-katakuna",
+        "kaguya-kitsune",
+        "uzumaki-bokyoku",
+        "kaguya-inoiya"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "gaikotsu-ichiro",
+      "label": "Ichiro",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "chikara-hinae",
+      "label": "Hinae",
+      "category": "Affectif",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "red-monkey",
+      "label": "Kitaï / Red",
+      "category": "Affectif",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "uzumaki-jin",
+      "label": "Jin",
+      "category": "Affectif",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "kaguya-etsu",
+      "label": "Etsu",
+      "category": "Fondateur",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "kaguya-nowaki",
+      "label": "Nowaki",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "prince-kenketsu",
+      "label": "Prince",
+      "category": "Antagonisme",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "kaguya-gochiro",
+      "label": "Gochiro",
+      "category": "Idéologique",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "chikara-shiro",
+      "label": "Shiro",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 490
+    }
+  ]
+}
