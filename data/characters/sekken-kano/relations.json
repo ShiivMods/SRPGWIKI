@@ -1,0 +1,150 @@
+{
+  "links": [
+    {
+      "target": "sekken-shonin",
+      "name": "Sekken Shōnin",
+      "description": "Co-fondatrice, partenaire de l’exode et fille adoptive au sens affectif",
+      "importance": 10
+    },
+    {
+      "target": "chikara-liya",
+      "name": "Chikara Liya",
+      "description": "Élève, protégée et fille adoptive au sens affectif ; autonomie et retour",
+      "importance": 10
+    },
+    {
+      "target": "sekken-akira",
+      "name": "Sekken Akira",
+      "description": "Père, mémoire de Kiri et perte lors de la destruction d’Awa Heiwa",
+      "importance": 10
+    },
+    {
+      "target": "sekken-satoshi",
+      "name": "Sekken Satoshi",
+      "description": "Survivant accueilli, défenseur et compagnon de fuite",
+      "importance": 9
+    },
+    {
+      "target": "sekken-mia",
+      "name": "Sekken Mia",
+      "description": "Enfant accueillie avec Satoshi",
+      "importance": 7.5
+    },
+    {
+      "target": "sekken-tsu",
+      "name": "Sekken Tsu",
+      "description": "Jeune père issu de l’ancien hameau ; naissance de Kiseki",
+      "importance": 7
+    },
+    {
+      "target": "sekken-hana",
+      "name": "Sekken Hana",
+      "description": "Mère de Kiseki et membre de la communauté",
+      "importance": 7
+    },
+    {
+      "target": "sekken-kiseki",
+      "name": "Sekken Kiseki",
+      "description": "Première enfant née à Awa Heiwa, symbole de la nouvelle génération",
+      "importance": 8
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "description": "Visiteuse à Awa Heiwa, épreuve des conditions d’accueil",
+      "importance": 7
+    }
+  ],
+  "groups": [
+    {
+      "label": "Communauté",
+      "targets": [
+        "sekken-shonin",
+        "chikara-liya",
+        "sekken-satoshi",
+        "sekken-mia",
+        "sekken-tsu",
+        "sekken-hana",
+        "sekken-kiseki"
+      ]
+    },
+    {
+      "label": "Famille",
+      "targets": [
+        "sekken-akira"
+      ]
+    },
+    {
+      "label": "Rencontres",
+      "targets": [
+        "kitto-kyoko"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "sekken-shonin",
+      "label": "Shōnin",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "chikara-liya",
+      "label": "Liya",
+      "category": "Affectif",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "sekken-akira",
+      "label": "Akira",
+      "category": "Affectif",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "sekken-satoshi",
+      "label": "Satoshi",
+      "category": "Affectif",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "sekken-kiseki",
+      "label": "Kiseki",
+      "category": "Affectif",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "sekken-mia",
+      "label": "Mia",
+      "category": "Affectif",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "sekken-tsu",
+      "label": "Tsu",
+      "category": "Affectif",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "sekken-hana",
+      "label": "Hana",
+      "category": "Affectif",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "kitto-kyoko",
+      "label": "Kyoko",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 490
+    }
+  ]
+}

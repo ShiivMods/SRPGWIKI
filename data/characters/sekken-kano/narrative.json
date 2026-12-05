@@ -1,0 +1,149 @@
+{
+  "scores": {
+    "Construction du personnage": 9.2,
+    "Cohérence psychologique": 9.5,
+    "Évolution idéologique": 8.7,
+    "Profondeur psychologique": 9.0,
+    "Qualité des relations": 9.3,
+    "Complexité morale": 8.6,
+    "Originalité": 9.4,
+    "Symbolisme": 9.4,
+    "Qualité d’écriture": 8.8,
+    "Intégration au lore": 9.2,
+    "Impact narratif": 8.9,
+    "Construction de l’arc narratif à ce jour": 9.2
+  },
+  "scoreProvenance": "Appréciation provisoire des douze critères communs, indépendante du nombre de RPs ou de l’absence de conclusion. Relecture approfondie des scènes décisives et synthèse par sujet, à valider.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "La communauté cachée",
+      "period": "35–36 ans",
+      "description": "Survie dans les plaines de Hana, rencontre de Satoshi et naissance du projet.",
+      "rps": 2
+    },
+    {
+      "id": "II",
+      "label": "Apprendre à vivre autrement",
+      "period": "37 ans",
+      "description": "Transmission à Liya, voyage, séparation et respect de son autonomie.",
+      "rps": 3
+    },
+    {
+      "id": "III",
+      "label": "La recherche d’une terre",
+      "period": "38 ans",
+      "description": "Rencontre avec Shōnin, choix du site, rassemblement et exode.",
+      "rps": 6
+    },
+    {
+      "id": "IV",
+      "label": "Awa Heiwa",
+      "period": "39 ans",
+      "description": "Construction d’un foyer, naissance de Kiseki, accueil et sécurité.",
+      "rps": 3
+    },
+    {
+      "id": "V",
+      "label": "Le refuge détruit",
+      "period": "40 ans en flashback",
+      "description": "Cataclysme, mort du père, évacuation et avenir de la communauté.",
+      "rps": 1
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "values": {
+        "Attachement communautaire": 10,
+        "Confiance dans le projet": 5,
+        "Besoin de protection": 8,
+        "Deuil et peur": 6
+      }
+    },
+    {
+      "era": "II",
+      "values": {
+        "Attachement communautaire": 9,
+        "Confiance dans le projet": 7,
+        "Besoin de protection": 8,
+        "Deuil et peur": 4
+      }
+    },
+    {
+      "era": "III",
+      "values": {
+        "Attachement communautaire": 10,
+        "Confiance dans le projet": 9,
+        "Besoin de protection": 9,
+        "Deuil et peur": 3
+      }
+    },
+    {
+      "era": "IV",
+      "values": {
+        "Attachement communautaire": 10,
+        "Confiance dans le projet": 10,
+        "Besoin de protection": 9,
+        "Deuil et peur": 3
+      }
+    },
+    {
+      "era": "V",
+      "values": {
+        "Attachement communautaire": 10,
+        "Confiance dans le projet": 5,
+        "Besoin de protection": 10,
+        "Deuil et peur": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "trajectory": {
+      "type": "flow",
+      "items": [
+        [
+          "La communauté cachée",
+          "Survie dans les plaines de Hana, rencontre de Satoshi et naissance du projet."
+        ],
+        [
+          "Apprendre à vivre autrement",
+          "Transmission à Liya, voyage, séparation et respect de son autonomie."
+        ],
+        [
+          "La recherche d’une terre",
+          "Rencontre avec Shōnin, choix du site, rassemblement et exode."
+        ],
+        [
+          "Awa Heiwa",
+          "Construction d’un foyer, naissance de Kiseki, accueil et sécurité."
+        ],
+        [
+          "Le refuge détruit",
+          "Cataclysme, mort du père, évacuation et avenir de la communauté."
+        ]
+      ]
+    },
+    "tensions": {
+      "type": "flow",
+      "items": [
+        [
+          "Attachement communautaire",
+          "10/10 au départ ; 10/10 à la dernière ère attestée"
+        ],
+        [
+          "Confiance dans le projet",
+          "5/10 au départ ; 5/10 à la dernière ère attestée"
+        ],
+        [
+          "Besoin de protection",
+          "8/10 au départ ; 10/10 à la dernière ère attestée"
+        ],
+        [
+          "Deuil et peur",
+          "6/10 au départ ; 10/10 à la dernière ère attestée"
+        ]
+      ]
+    }
+  }
+}
