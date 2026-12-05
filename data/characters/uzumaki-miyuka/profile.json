@@ -4,5 +4,29 @@
   "aliases": [],
   "clan": "Uzumaki (ascendance biologique Uzumaki et Chikara)",
   "rpsStudied": 30,
-  "status": "review"
+  "status": "review",
+  "sex": "Féminin",
+  "age": "40 ans",
+  "height": "177 cm",
+  "weight": "66 kg",
+  "affiliation": "Konoha · Déserteuse · Rébellion",
+  "nindo": "Il n'est rien que l'argent ne puisse acheter.",
+  "capabilities": [
+    [
+      "Kenjutsu",
+      "Maniement du sabre depuis l’enfance."
+    ],
+    [
+      "Genjutsu",
+      "Techniques d’illusion, dont Ai no Genjutsu."
+    ],
+    [
+      "Capacité unique",
+      "Transfert de chakra à une personne blessée au prix de sa propre intégrité physique."
+    ],
+    [
+      "Limite attestée",
+      "Incapacité à maîtriser le fūinjutsu clanique Uzumaki."
+    ]
+  ]
 }

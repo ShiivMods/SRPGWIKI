@@ -4,5 +4,25 @@
   "aliases": [],
   "clan": "Chikara",
   "rpsStudied": 21,
-  "status": "review"
+  "status": "review",
+  "sex": "Masculin",
+  "age": "25 ans",
+  "height": "181 cm",
+  "weight": "72 kg",
+  "affiliation": "Konoha · Indépendant",
+  "nindo": "Chacun sa place",
+  "capabilities": [
+    [
+      "Taijutsu",
+      "Combat rapproché, entraînement physique, endurance."
+    ],
+    [
+      "Bukijutsu",
+      "Geta renforcés, tonfas et armes courtes."
+    ],
+    [
+      "Techniques particulières",
+      "Gouketsu no Jutsu et formes condensées d’énergie."
+    ]
+  ]
 }

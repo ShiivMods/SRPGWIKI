@@ -2,7 +2,30 @@
   "id": "kitto-jiken",
   "name": "Kitto Jiken",
   "aliases": [],
+  "clan": "Kitto",
   "rpsStudied": 24,
   "status": "review",
-  "clan": "Kitto"
+  "sex": "Masculin",
+  "age": "28 ans",
+  "height": "176 cm",
+  "weight": "63 kg",
+  "affiliation": "Konoha · Rébellion",
+  "capabilities": [
+    [
+      "Affinités",
+      "Katon."
+    ],
+    [
+      "Dōjutsu",
+      "Kyanserugan."
+    ],
+    [
+      "Bukijutsu",
+      "Armes de jet, kunai et shuriken."
+    ],
+    [
+      "Taijutsu",
+      "Combat rapproché, entraînement auprès de Chikara Ishizu."
+    ]
+  ]
 }

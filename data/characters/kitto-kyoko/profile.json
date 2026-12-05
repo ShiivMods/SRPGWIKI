@@ -13,5 +13,23 @@
   "role": "Exécutrice de l’Empire",
   "nindo": "Tic Toc, make the clock",
   "rpsStudied": 83,
-  "status": "review"
+  "status": "review",
+  "capabilities": [
+    [
+      "Affinités",
+      "Raiton et Katon (flammes blanches attestées)."
+    ],
+    [
+      "Dōjutsu",
+      "Pupille héréditaire permettant notamment de neutraliser une capacité héréditaire adverse par le regard."
+    ],
+    [
+      "Kenjutsu",
+      "Maîtrise du sabre, notamment du double sabre."
+    ],
+    [
+      "Ninjutsu",
+      "Réalisation de techniques à une main et exploitation du chakra adverse."
+    ]
+  ]
 }

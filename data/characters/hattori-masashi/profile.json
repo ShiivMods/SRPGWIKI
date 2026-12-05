@@ -7,5 +7,27 @@
   ],
   "clan": "Hattori",
   "rpsStudied": 83,
-  "status": "review"
+  "status": "review",
+  "capabilities": [
+    [
+      "Affinités",
+      "Raiton et Katon."
+    ],
+    [
+      "Capacité héréditaire",
+      "Poison des Hattori."
+    ],
+    [
+      "Kenjutsu",
+      "Maniement du sabre."
+    ],
+    [
+      "Taijutsu",
+      "Combat rapproché."
+    ],
+    [
+      "Sensorialité",
+      "Perception des présences et des propriétés énergétiques."
+    ]
+  ]
 }

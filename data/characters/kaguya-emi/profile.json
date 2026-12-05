@@ -10,5 +10,15 @@
   "affiliation": "Kiri · Déserteuse · Indépendante",
   "nindo": "Laisser flétrir la haine, cueillir l'amour",
   "rpsStudied": 43,
-  "status": "review"
+  "status": "review",
+  "capabilities": [
+    [
+      "Affinités avancées",
+      "Yōton (lave et roche volcanique)."
+    ],
+    [
+      "Particularité physique",
+      "Température corporelle anormalement élevée, contacts physiques potentiellement brûlants."
+    ]
+  ]
 }

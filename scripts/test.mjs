@@ -44,3 +44,18 @@ test('la fiche de Kyoko restitue la chronologie corrigée et la note harmonisée
  assert.equal(mean(n.scores,method.criteria),9.6);
  assert.equal(Math.round(Object.values(n.scores).reduce((a,b)=>a+b,0)*10)/10,114.9);
 });
+
+test('navigation, tri et capacités connues sont présents dans le site généré',()=>{
+ const index=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');
+ assert.match(index,/id="character-sort"/);
+ for(const value of ['name-asc','name-desc','age-asc','age-desc','score-asc','score-desc'])assert.ok(index.includes('value="'+value+'"'));
+ assert.match(index,/data-sort-name="Kitto Eiko" data-age="27" data-score="/);
+ const fsDir=new URL('../dist/personnages/',import.meta.url);
+ for(const id of ['chikara-manjiro','kitto-eiko','miwaku-kohana','red-monkey','uzumaki-miyuka','gaikotsu-mai','hidetakadan-borodari','kitto-jiken','chikara-shirona','hattori-masashi','kitto-kyoko','kaguya-emi']){
+  const html=readFileSync(new URL(id+'/index.html',fsDir),'utf8');
+  assert.match(html,/href="#capacites-connues"/);
+  assert.match(html,/id="capacites-connues"/);
+ }
+ const eiko=readFileSync(new URL('kitto-eiko/index.html',fsDir),'utf8');
+ assert.match(eiko,/Primum non nocere/);assert.match(eiko,/Kijiton/);
+});

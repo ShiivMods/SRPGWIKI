@@ -2,7 +2,31 @@
   "id": "kitto-eiko",
   "name": "Kitto Eiko",
   "aliases": [],
+  "clan": "Kitto",
   "rpsStudied": 35,
   "status": "review",
-  "clan": "Kitto"
+  "sex": "Féminin",
+  "age": "27 ans",
+  "height": "158 cm",
+  "weight": "46 kg",
+  "affiliation": "Konoha · Rébellion",
+  "nindo": "Primum non nocere",
+  "capabilities": [
+    [
+      "Affinités",
+      "Kijiton (manipulation du tissu)."
+    ],
+    [
+      "Iryō ninjutsu",
+      "Soins, chirurgie, utilisation médicale du chakra."
+    ],
+    [
+      "Capacité unique",
+      "Modification de la structure des tissus organiques par le chakra."
+    ],
+    [
+      "Autres talents",
+      "Couture, recherche médicale et enseignement."
+    ]
+  ]
 }

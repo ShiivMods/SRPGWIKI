@@ -8,5 +8,25 @@
   ],
   "clan": "Gaikotsu",
   "rpsStudied": 72,
-  "status": "review"
+  "status": "review",
+  "sex": "Masculin",
+  "age": "35 ans",
+  "height": "170 cm",
+  "weight": "55 kg",
+  "affiliation": "Kiri · Kumo (équipe spéciale) · Survivants de Kiri · Indépendant / Civil",
+  "capabilities": [
+    [
+      "Capacités acquises",
+      "Vampirisme et immortalité Kenketsu."
+    ],
+    [
+      "Fūinjutsu / capacité acquise",
+      "Sceau reçu d’Usagi régulant le sang Kenketsu, transmissible d’après les RPs."
+    ],
+    [
+      "Autres talents",
+      "Opérations clandestines et coordination au sein de l’équipe spéciale de Kumo."
+    ]
+  ],
+  "affiliationNote": "Parcours principal attesté ; une mention de son passé à Konoha demeure à situer chronologiquement."
 }

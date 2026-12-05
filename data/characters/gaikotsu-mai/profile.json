@@ -4,5 +4,25 @@
   "aliases": [],
   "clan": "Gaikotsu",
   "rpsStudied": 56,
-  "status": "review"
+  "status": "review",
+  "sex": "Féminin",
+  "age": "28 ans",
+  "height": "190 cm",
+  "weight": "70 kg",
+  "affiliation": "Konoha · Empire",
+  "nindo": "Rien de mieux qu'un agréable son pour méditer.",
+  "capabilities": [
+    [
+      "Affinités",
+      "Suiton et Meiton."
+    ],
+    [
+      "Bukijutsu",
+      "Archerie."
+    ],
+    [
+      "Capacités liées au Meiton",
+      "Orientation dans les ténèbres, dissimulation et franchissement de certains obstacles."
+    ]
+  ]
 }

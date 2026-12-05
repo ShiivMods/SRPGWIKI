@@ -4,5 +4,33 @@
   "aliases": [],
   "clan": "Miwaku",
   "rpsStudied": 31,
-  "status": "review"
+  "status": "review",
+  "sex": "Féminin",
+  "age": "23 ans",
+  "height": "170 cm",
+  "weight": "48 kg",
+  "affiliation": "Kumo · Déserteuse · Konoha · Déserteuse · Empire",
+  "nindo": "La pitié, c'est pour les faibles. Ça tombe bien, je ne le suis pas.",
+  "capabilities": [
+    [
+      "Affinités",
+      "Fūton."
+    ],
+    [
+      "Taijutsu",
+      "Combat rapproché et feintes."
+    ],
+    [
+      "Bukijutsu",
+      "Fils ninjas et armes de jet."
+    ],
+    [
+      "Kenjutsu",
+      "Apprentissage du sabre auprès de Kyoko."
+    ],
+    [
+      "Autres talents",
+      "Comédie, dissimulation, expérience du spectacle et des marionnettes."
+    ]
+  ]
 }

@@ -4,7 +4,31 @@
   "aliases": [
     "La Sirène"
   ],
+  "clan": "Chikara",
   "rpsStudied": 32,
   "status": "review",
-  "clan": "Chikara"
+  "sex": "Féminin",
+  "age": "34 ans",
+  "height": "175 cm",
+  "weight": "70 kg",
+  "affiliation": "Konoha · Indépendante · Empire",
+  "nindo": "Pourquoi se contenter du nécessaire ?",
+  "capabilities": [
+    [
+      "Affinités",
+      "Doton (manipulation de la terre)."
+    ],
+    [
+      "Dōjutsu",
+      "Genseigan."
+    ],
+    [
+      "Genjutsu",
+      "Illusions, manipulation de la perception et de la mémoire. L’étendue exacte des techniques mémorielles décrites par Shirona reste à confirmer."
+    ],
+    [
+      "Autres talents",
+      "Interrogatoire et enseignement du genjutsu."
+    ]
+  ]
 }

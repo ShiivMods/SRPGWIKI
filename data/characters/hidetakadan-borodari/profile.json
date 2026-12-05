@@ -6,5 +6,20 @@
   ],
   "role": "Empereur de Teikoku",
   "rpsStudied": 18,
-  "status": "review"
+  "status": "review",
+  "sex": "Masculin",
+  "age": "78 ans",
+  "height": "176 cm",
+  "weight": "71 kg",
+  "affiliation": "Civil · Empire",
+  "capabilities": [
+    [
+      "Autres talents",
+      "Diplomatie, stratégie politique, planification et organisation militaire."
+    ],
+    [
+      "Connaissances",
+      "Recherche sur le chakra, régulation de l’énergie et exploitation de connaissances anciennes. Aucune affinité personnelle confirmée dans la biographie."
+    ]
+  ]
 }
