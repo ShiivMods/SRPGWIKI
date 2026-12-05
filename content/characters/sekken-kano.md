@@ -6,87 +6,64 @@ Sekken Kano est un cultivateur issu d’une communauté qui survit dans les plai
 
 [[viz:eras]]
 
-Les ères ci-dessous suivent la chronologie narrative reconstruite à partir des âges de flashback, des événements et des liens explicites entre sujets. Les RPs d’une même période ne sont pas nécessairement datés au jour près.
+### L'enfance de fermier et la vie clandestine des Sekken (vers les ans -4 à -3)
 
-### I. La communauté cachée
+Kano grandit comme fils de fermier au sein d'une communauté Sekken contrainte de vivre cachée dans les plaines de Hana. Le souvenir des persécutions, la fuite de Kiri et les nouvelles guerres entre les grands clans nourrissent sa méfiance envers un monde où les arts ninjas constituent un moyen de domination. Le travail de la terre lui permet de subsister avec les siens, mais il refuse de considérer la peur et la dissimulation comme les seules conditions possibles de leur existence.
 
-Survie dans les plaines de Hana, rencontre de Satoshi et naissance du projet.
+Il rêve depuis longtemps d'un lieu où les Sekken pourraient vivre sans se cacher. Ses proches avaient initialement accueilli ce projet par des rires, le considérant comme un idéaliste. Les nécessités de la survie retardent sa réalisation, sans lui faire abandonner son ambition.
 
-#### Vivre dans la peur
+Après une journée de travail, Kano découvre lors d'une promenade une ferme isolée où vivent Sekken Satoshi et Mia. Il leur propose de partager le travail et la sécurité de son hameau, y compris en les aidant à transporter leurs biens. Il reconnaît toutefois que leur retour auprès des Sekken doit relever de leur propre choix. Cette rencontre lui permet de concrétiser son désir de réunir les survivants et participe à sa décision d'entreprendre un voyage plus vaste. [Vivre dans la peur](#rp-3210) [Une ferme plus isolée que les autres](#rp-3223)
 
-Dans les plaines de Hana, Kano décrit le travail agricole quotidien d'une communauté Sekken qui vit dans la crainte d'être découverte. Le souvenir des persécutions, la fuite de Kiri et les nouvelles guerres entre clans majeurs nourrissent son refus de reproduire un modèle de domination par les arts ninjas. Il ne présente pas la dissimulation comme un idéal mais comme une réponse temporaire. Son projet de trouver une terre où les siens pourront vivre sans peur est déjà ancien, longtemps différé par la nécessité de survivre. La scène est le point de départ politique de son arc : le village qu'il veut fonder n'est pas d'abord un instrument de prestige, mais une réponse à la vulnérabilité d'un peuple. Kano indique qu’il a grandi comme fils de fermier et que les siens ont initialement ri de son projet, le prenant pour un idéaliste. La persistance de cette ambition donne à la réussite ultérieure une dimension collective et intime. [Vivre dans la peur](#rp-3210)
+### La transmission à Chikara Liya (vers l'an -2)
 
-#### Une ferme plus isolée que les autres
+Sur les routes, Kano rencontre Chikara Liya. Il entreprend de lui transmettre des savoir-faire de survie et le maniement du katana. Il explique qu'une arme représente pour lui un moyen de protéger, et non une marque de supériorité. Sa préférence pour le Kenjutsu plutôt que pour les arts destructeurs n'implique pas qu'il renonce à toute possibilité de se défendre. Le fait que Liya appartienne à un autre clan ne constitue pas un obstacle à leur relation.
 
-Au cours d'une promenade après les travaux, il découvre une ferme isolée où vivent Sekken Satoshi et Mia. La reconnaissance d'une origine commune ne le conduit pas à leur imposer un retour ; il leur propose de partager la sécurité et le travail de son hameau, y compris le transport des biens. Il anticipe ce que leur arrivée peut apporter aux autres survivants, mais reconnaît qu'il revient à Satoshi de choisir. Il leur souhaite la bienvenue en leur tendant la main. Cette rencontre fait passer son désir de réunification de la mémoire clanique à une action concrète ; elle participe à sa décision d'entreprendre un voyage plus vaste. [Une ferme plus isolée que les autres](#rp-3223)
+Leur apprentissage se poursuit en altitude, où le climat impose des efforts autant que la connaissance des gestes ordinaires nécessaires au repos et à la subsistance. Ils partagent du thé et de la nourriture. Lorsque Liya se réveille après un mauvais rêve, Kano lui offre la possibilité de s'en ouvrir à lui sans exiger de confidence. La formation qu'il lui propose concerne aussi bien les moyens de se protéger que la possibilité de faire face à ses propres inquiétudes. [Rencontre salvatrice](#rp-3321) [Apprentissage en altitude](#rp-3476)
 
-### II. Apprendre à vivre autrement
+À Tekunoroji, des rumeurs incitent Liya à emprunter un autre itinéraire. Kano craint qu'elle risque sa vie pour des informations incertaines, mais il sait qu'il ne peut la retenir. Il souhaite préparer avec elle les conditions de son voyage, malgré la peine que lui cause cette séparation soudaine. La responsabilité qu'il avait acceptée en devenant son instructeur ne lui donne pas le droit de décider de son avenir. [Rumeurs engageantes](#rp-3488)
 
-Transmission à Liya, voyage, séparation et respect de son autonomie.
+### Shōnin et l'exode Sekken (vers l'an -1)
 
-#### Rencontre salvatrice
+#### La recherche d'une terre habitable
 
-Sur les routes, Kano rencontre Chikara Liya. Il entreprend de lui transmettre des savoir-faire de survie et explique pourquoi il porte un katana : une arme n'est pas un symbole de puissance, mais un moyen de protection dont l'apprentissage exige du temps. Sa préférence déclarée pour le Kenjutsu plutôt que pour les arts destructeurs ne revient pas à refuser toute défense. La relation commence en dehors de son clan et repose sur une transmission pratique. Il ne demande pas à Liya de partager l'identité Sekken pour bénéficier de son aide ; l'accueil de personnes étrangères à sa communauté annonce une dimension plus large de son projet. [Rencontre salvatrice](#rp-3321)
+Après une longue période de voyage sur un continent marqué par les guerres, Kano rencontre Sekken Shōnin. Leur origine commune leur permet d'échanger sur les anciennes pratiques de leur clan et sur les possibilités de réunir ses membres dispersés. Kano lui explique qu'il a choisi de ne pas employer certains pouvoirs, tout en se disant prêt à la défendre. Il lui propose de participer à la recherche d'une terre où les familles Sekken n'auraient plus à dissimuler leur présence.
 
-#### Apprentissage en altitude
+L'exploration leur révèle les limites d'un projet fondé sur le seul éloignement des conflits. La désolation de certaines régions, les conditions climatiques et l'accès aux ressources peuvent rendre un refuge inhabitable. Kano et Shōnin envisagent une région suffisamment éloignée des zones dangereuses, mais qui leur permettrait de conserver un lien avec un village accueillant. Il reconnaît explicitement la contribution de sa compagne de voyage à ce qu'il espère devenir une renaissance du clan.
 
-Pendant leur apprentissage en altitude, la rudesse du climat et les gestes ordinaires (repos, thé, nourriture) font partie de la formation. Quand Liya se réveille après un mauvais rêve, il lui offre la possibilité d'en parler sans la contraindre. Il reconnaît ainsi que l'autonomie qu'il cherche à lui transmettre comprend également la gestion de sa peur. L'intérêt de la scène tient à sa modestie : sa protection ne prend pas seulement la forme d'un combat ou d'une décision politique. [Apprentissage en altitude](#rp-3476)
+De retour dans la toundra, ils examinent plus précisément la possibilité d'y installer leur communauté. Ils parlent des survivants de l'ancien Kiri, de leur avenir et des démarches nécessaires pour leur annoncer leur découverte. Kano mesure le travail qu'il reste à accomplir : il ne suffit pas d'identifier une terre, il faut aussi convaincre les familles de partir et rendre possible leur déplacement. Le temps passé à converser et à se reposer avec Shōnin donne également à leur collaboration une dimension affective. [Un périple aux milles surprises](#rp-3338) [Désolation ?](#rp-3350) [Renaissance](#rp-3352)
 
-#### Rumeurs engageantes
+#### Le rassemblement des familles
 
-À Tekunoroji, des rumeurs donnent à Liya une raison de poursuivre un autre itinéraire. Kano voudrait éviter qu'elle risque sa vie pour une information incertaine ; il admet néanmoins qu'il ne peut la retenir. Il souhaite préparer avec elle le voyage, même si son départ soudain le peine. La relation pédagogique n'a donc pas pour fin de rendre l'élève dépendante. Le contraste entre désir de protéger et respect du choix est central dans sa manière d'exercer une autorité. [Rumeurs engageantes](#rp-3488)
+Deux mois après la découverte du site, Kano et Shōnin commencent à réunir les personnes qui pourraient les accompagner. Le village de l'Aumône constitue un relais dans leurs déplacements. Kano accepte d'étendre l'invitation à des personnes de l'entourage de Shōnin et lui laisse une part de la négociation, reconnaissant qu'elle les connaît mieux que lui.
 
-### III. La recherche d’une terre
+Les préparatifs les conduisent à retourner vers son ancien lieu de vie. Il lui laisse le temps de régler ses affaires et de faire ses adieux. Ses propres possessions tiennent essentiellement dans un sac. Les rendez-vous fixés avec les autres membres du groupe permettent d'organiser un départ qui engage désormais les familles dans une entreprise matérielle, et non plus seulement dans l'espoir d'une vie différente.
 
-Rencontre avec Shōnin, choix du site, rassemblement et exode.
+Le convoi quitte finalement les plaines de Hana. Les difficultés de la route exigent une gestion collective des ressources et une capacité d'adaptation aux imprévus. Kano remercie publiquement Shōnin pour sa présence et rappelle aux voyageurs que leur avenir dépend de leur capacité à atteindre ensemble leur destination. Après avoir obtenu de nouvelles provisions, il les encourage à poursuivre vers Awa Heiwa, également nommée Hawa Heiwa dans un passage. La communauté accepte ainsi les risques d'un déplacement collectif pour sortir de la dissimulation. [Invitation au voyage](#rp-3360) [Vers un nouveau départ](#rp-3389) [L'Exode Sekken](#rp-3443)
 
-#### Un périple aux milles surprises
+### La fondation d'Awa Heiwa (an 0)
 
-Après une longue période à parcourir un continent marqué par les guerres, Kano rencontre Sekken Shōnin. L'origine commune permet un échange sur l'histoire des Sekken, leurs pratiques et la possibilité de réunir des survivants. Il lui propose de participer à sa recherche plutôt que de lui dicter un itinéraire. Il explique avoir choisi de ne pas se servir de certains pouvoirs et se dit néanmoins prêt à la défendre. Shōnin devient une partenaire du projet, et non une simple personne recueillie. La fin de la scène présente déjà le rêve de terres où enfants et adultes n'auront plus à se cacher. [Un périple aux milles surprises](#rp-3338)
+#### Une communauté construite autour de la vie quotidienne
 
-#### Désolation ?
+La terre promise prend progressivement la forme d'un village. Après presque un an, la communauté compte moins de cent personnes et a traversé son premier hiver sans perte humaine. Kano mesure sa réussite à la possibilité pour les habitants de travailler, de discuter sur la place commune et de vivre ensemble dans un cadre moins menaçant que celui qu'ils ont quitté. Il revient avec Shōnin sur les efforts qu'ils ont fournis et les difficultés qui subsistent, notamment l'insuffisance des défenses.
 
-L'exploration avec Shōnin confronte le projet à la réalité physique des terres : climat, désolation, accès aux ressources et distance des foyers de conflit. Kano reconnaît qu'un lieu isolé n'est pas nécessairement habitable. Il revient vers une région qui pourrait permettre de rester éloigné des zones dangereuses tout en maintenant un lien avec un village accueillant. Il attribue explicitement à Shōnin un rôle dans la renaissance du clan. Le choix du lieu est une décision partagée, pas la réalisation arbitraire d'une vision solitaire. [Désolation ?](#rp-3350)
+Nommé chef à l'unanimité, Kano met en place des réunions hebdomadaires durant lesquelles chacun peut s'exprimer. Il tranche lorsqu'un désaccord demeure, sans réserver pour autant la discussion à une élite. Le puits, la salle commune qui sert également d'école, les champs, le troc et les haïkus organisent la vie du village. La naissance de Sekken Kiseki, fille de Tsu et Hana, donne une forme particulièrement concrète à l'avenir qu'il souhaitait offrir aux siens : elle est la première enfant née à Awa Heiwa.
 
-#### Renaissance
+La réussite du projet a aussi une dimension personnelle. Kano considère Shōnin et Liya comme ses filles adoptives au sens affectif. La famille qu'il s'est construite ne repose donc pas exclusivement sur les liens du sang ou sur l'appartenance aux Sekken. [Awa Heiwa, La terre promise](#rp-3503)
 
-De retour dans la toundra, les deux voyageurs examinent plus précisément la possibilité d'y installer leur communauté. Ils discutent de leur village futur, de leurs vies, des survivants capables de témoigner de l'ancien Kiri et des démarches pour leur annoncer cette découverte. Kano n'idéalise pas entièrement le projet : il faudra organiser les départs, obtenir l'adhésion des intéressés et faire face aux difficultés matérielles. Les moments de repos et de conversation font de Shōnin une interlocutrice intime du projet collectif. [Renaissance](#rp-3352)
+#### Les retrouvailles avec Liya et les limites de l'hospitalité
 
-#### Invitation au voyage
+Au village de l'Aumône, Kano retrouve Liya après leur séparation. Il constate qu'elle possède encore son katana, s'intéresse aux progrès accomplis et lui propose de l'accompagner à Awa Heiwa, notamment à l'approche de l'hiver. Il est fier de l'autonomie qu'elle semble avoir acquise. Le village qu'il a fondé peut désormais offrir un foyer à une personne qui ne relève pas de son clan.
 
-Deux mois après la découverte du site, Kano et Shōnin entreprennent les démarches de rassemblement. Le village de l'Aumône constitue un relais et les échanges avec les proches permettent de préparer le déplacement des Sekken. Kano accueille l'idée d'élargir l'invitation à des personnes liées à Shōnin et reconnaît qu'elle connaît mieux que lui son ancien entourage. Il lui confie donc une part de la négociation. Cette délégation concrète montre la différence entre conduire un exode et exercer un pouvoir absolu. [Invitation au voyage](#rp-3360)
+L'arrivée de Kitto Kyoko à Awa Heiwa éprouve cependant les conditions de cet accueil. Kano envisage de lui accorder l'hospitalité, mais souhaite connaître son identité et maintenir les sabres sous contrôle. Shōnin et Liya participent à cette rencontre. Il demande aux habitants de reprendre leurs occupations et observe les réactions de son ancienne élève. Il ne souhaite pas transformer son village en une communauté fermée, mais la liberté de recevoir des étrangers ne peut se faire au détriment de la sécurité des familles qu'il s'est engagé à protéger. [La silhouette de l'homme au sabre](#rp-3552) [Vestige d'un monde](#rp-3570)
 
-#### Vers un nouveau départ
+### La destruction du refuge et la fuite des survivants (vers l'an 1)
 
-Le retour vers le lieu de vie de Shōnin puis la préparation du départ font entrer le projet dans une phase irréversible. Kano lui laisse le temps de faire ses adieux et de régler ses affaires ; ses propres possessions sont réduites à un sac. Les rendez-vous fixés avec les autres membres du groupe permettent d'organiser l'exode. La simplicité de ses biens contraste avec l'importance qu'il accorde à l'établissement d'un foyer commun. La renaissance devient un engagement matériel, non plus une seule promesse. [Vers un nouveau départ](#rp-3389)
+Près de deux ans après l'installation dans les terres d'Ame, le cataclysme endommage Awa Heiwa et provoque deux morts. Après plusieurs semaines de répit, deux créatures s'attaquent au village. Kano ordonne aux habitants d'abandonner leurs biens et de fuir au plus vite. Le lieu qu'il avait passé tant d'années à chercher et à construire ne peut plus garantir leur sécurité.
 
-#### L'Exode Sekken
+Avec Satoshi, Liya et cinq fermiers, il tente de couvrir l'évacuation. Les cinq fermiers périssent et le groupe ne parvient qu'à blesser l'une des créatures. Kano continue de protéger la fuite des deux derniers rescapés du groupe, puis aperçoit parmi les morts son père, Sekken Akira.
 
-Le convoi quitte les plaines de Hana, ancien refuge. Les difficultés de la route obligent le groupe à organiser les ressources et à réagir aux imprévus. Kano remercie Shōnin pour sa présence et dit publiquement que leur avenir dépend de leur capacité à arriver ensemble. Après l'obtention de nouvelles provisions, il encourage le groupe à poursuivre vers Awa Heiwa (également orthographié Hawa Heiwa dans un passage). Le déplacement collectif est l'épreuve du projet : il expose les habitants à des risques qu'ils acceptent pour sortir de la dissimulation. [L'Exode Sekken](#rp-3443)
+La disparition de son père lui inspire le désir de faire payer les responsables. Il sait toutefois que cette vengeance pourrait lui coûter la vie et le priver de la possibilité de rejoindre Shōnin, Liya, Satoshi et les autres survivants. Il choisit finalement de fuir. La destruction d'Awa Heiwa le contraint ainsi à abandonner le territoire qui incarnait le rêve de sa vie, sans abandonner pour autant les personnes pour lesquelles il l'avait fondé. Le sort de l'ensemble des habitants et la possibilité d'une nouvelle reconstruction demeurent inconnus. [Après l'apocalypse](#rp-3644)
 
-### IV. Awa Heiwa
-
-Construction d’un foyer, naissance de Kiseki, accueil et sécurité.
-
-#### Awa Heiwa, La terre promise
-
-Le village désormais habité donne à Kano l'occasion de mesurer les résultats de l'entreprise. La vie sur la place commune, le travail partagé et les visages heureux constituent pour lui la réussite recherchée. Il discute avec Shōnin de leurs efforts et de l'avenir de leur communauté. La scène ne doit pas être réduite à un simple succès logistique : elle donne une forme visible à l'idée de paix qu'il poursuivait depuis les plaines de Hana. L'inquiétude qui demeure dans le dernier échange empêche toutefois d'y voir une garantie de sécurité permanente. Après presque un an, la communauté de moins de cent personnes a passé son premier hiver sans perte humaine. Kano est nommé chef à l’unanimité : les réunions hebdomadaires réunissent tous les habitants, chacun peut s’exprimer, et il tranche en cas de désaccord. Le puits, la salle commune qui sert aussi d’école, les champs, le troc et les haïkus organisent la vie du village. Les défenses sont encore insuffisantes. La naissance de Kiseki, fille de Tsu et Hana, première enfant née à Awa, incarne pour lui la réussite du projet. Il considère Shōnin et Liya comme ses filles adoptives, sans qu’il s’agisse d’une filiation légale attestée. [Awa Heiwa, La terre promise](#rp-3503)
-
-#### La silhouette de l'homme au sabre
-
-Au village de l'Aumône, Kano retrouve Liya, dont il s'était séparé pour lui permettre de poursuivre sa route. Il constate qu'elle possède encore son katana, s'intéresse aux progrès accomplis et lui propose de l'accompagner à Awa Heiwa, notamment à l'approche de l'hiver. Sa fierté n'est pas liée à une obéissance retrouvée mais à l'autonomie qu'elle semble avoir acquise. Le village devient une possibilité d'accueil pour une personne qui ne relève pas des Sekken. [La silhouette de l'homme au sabre](#rp-3552)
-
-#### Vestige d'un monde
-
-L'arrivée de Kyoko à Awa Heiwa place Kano dans une situation délicate. Il accepte d'envisager son hébergement, mais demande qu'elle se présente et exige que les sabres restent sous contrôle. Shōnin et Liya participent à une rencontre dont il cherche à préserver le calme. Il demande aux habitants de reprendre leurs occupations et observe la réaction de son ancienne élève. Il ne s'agit ni d'une hospitalité sans conditions ni d'une fermeture systématique : la sécurité des habitants limite les concessions qu'il peut faire à une étrangère. La scène met à l'épreuve sa conception d'un refuge dans un monde encore dangereux. [Vestige d'un monde](#rp-3570)
-
-### V. Le refuge détruit
-
-Cataclysme, mort du père, évacuation et avenir de la communauté.
-
-#### Après l'apocalypse
-
-Près de deux ans après l'installation dans les terres d'Ame, des créatures s'en prennent au village. Kano ordonne aux habitants d'abandonner leurs biens et de fuir au plus vite. Le récit le montre partagé entre l'envie de faire payer les responsables et la nécessité de rester vivant pour Shōnin, Liya, Satoshi et les autres survivants. Awa est décrit comme détruit ; il refuse pourtant de confondre la perte du lieu avec la fin de la communauté. La dernière scène ne donne ni bilan humain exhaustif ni solution à la reconstruction. Elle révèle la cohérence du projet originel : l'existence des personnes vaut davantage que la possession d'un territoire, même lorsque ce territoire incarnait le rêve d'une vie entière. Le cataclysme initial provoque des dégâts et deux morts ; après plusieurs semaines de répit, deux créatures attaquent le village. Kano, Satoshi, Liya et cinq fermiers couvrent l’évacuation. Les cinq fermiers périssent et le groupe ne parvient qu’à blesser l’une des créatures. Kano couvre la fuite des deux derniers rescapés, aperçoit son père Sekken Akira parmi les morts, puis choisit de fuir. Son texte ne fixe pas le sort de chaque habitant. [Après l'apocalypse](#rp-3644)
 
 ## Personnalité
 

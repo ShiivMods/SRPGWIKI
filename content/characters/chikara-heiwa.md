@@ -6,175 +6,116 @@ Chikara Heiwa devient Hokage dans une période où Konoha doit dépasser ses div
 
 [[viz:eras]]
 
-Les ères ci-dessous suivent la chronologie narrative reconstruite à partir des âges de flashback, des événements et des liens explicites entre sujets. Les RPs d’une même période ne sont pas nécessairement datés au jour près.
+### L'accession au pouvoir et le projet d'un village uni (an -5)
 
-### I. La promesse d’un village uni
+#### La succession d'Azukiyo
 
-Succession, consultation et transmission du pouvoir.
+Lorsque Chikara Azukiyo reçoit Heiwa en vue de la succession politique, celle-ci envisage de maintenir une organisation fondée sur un Kage unique. Elle considère toutefois que les tensions entre les clans constituent le véritable problème de Konoha. Avant les élections, elle souhaite rencontrer les futurs réfugiés, comprendre leurs inquiétudes et leur présenter sa vision de l'avenir. [Le début d'une longue histoire...](#rp-2225)
 
-#### Le début d'une longue histoire
+Elle s'intéresse aux projets des nouveaux représentants claniques. Le discours de Takumi, nouveau Chikaradôno, lui inspire l'espoir et lui donne un exemple de parole rassembleuse. Elle écoute également le Kirishitandôno et envisage des échanges directs avec lui. Les discussions qu'elle poursuit avec sa compagne lui permettent de réfléchir à la manière dont elle devra elle-même s'adresser aux habitants. Lors du discours de Kitto Kazumori, elle retient notamment le projet d'une école de médecine, susceptible de bénéficier à l'ensemble du village. Son impatience avant l'élection s'accompagne d'une inquiétude : elle ne sait pas encore si elle sera à la hauteur des attentes que les différents clans placent dans leur futur gouvernement. [Le Chikara Dono s'exprime](#rp-2287) [Un souffle d’espoir.](#rp-2294) [Discours du nouveau Kitto-dono](#rp-2283)
 
-Azukiyo reçoit Heiwa en vue de la succession politique. Elle souhaite maintenir une organisation à un seul Kage, mais identifie les tensions entre clans comme le véritable problème de Konoha. Elle veut rencontrer les futurs réfugiés avant les élections pour entendre leurs craintes et exposer sa vision. L'autorité qu'elle envisage repose déjà sur deux piliers : une structure administrative lisible et un travail de rapprochement social. [Le début d'une longue histoire...](#rp-2225)
+La transmission symbolique du pouvoir donne une expression publique à ces aspirations. Heiwa présente l'unité et la paix de Konoha comme un rêve partagé par ses habitants, au-delà de leurs origines. L'épée et les gestes de la guerrière accompagnent son engagement envers les enfants et la population. La responsabilité politique acquiert ainsi une dimension personnelle : elle ne souhaite pas seulement administrer le village, mais tenir la promesse qu'elle vient de lui faire. [Transmission par la symbolique](#rp-2321)
 
-#### Le Chikara Dono s'exprime
+### Le gouvernement de Konoha (an -5)
 
-Elle assiste au discours de Takumi, nouveau Chikaradôno, et se réjouit de l'espoir qu'il suscite. Elle partage ensuite ses impressions avec sa compagne, puis réfléchit à son propre futur discours. Takumi représente un modèle de parole rassembleuse. Heiwa ne considère pas l'élection comme une simple formalité : elle redoute de ne pas être à la hauteur des attentes. [Le Chikara Dono s'exprime](#rp-2287)
+#### L'autorité, les représentants et les services du village
 
-#### Un souffle d’espoir
+Les premières responsabilités d'Heiwa mettent rapidement à l'épreuve sa patience. Alertée par les plaintes concernant Uzumaki Hoshi, elle lui offre la possibilité de répondre de son comportement avant de choisir l'emprisonnement, estimant qu'il ne mesure pas suffisamment la portée de ses actes. Elle devient particulièrement ferme lorsqu'elle considère l'ordre public menacé. [Sors de ta grotte.](#rp-2345)
 
-Le discours du Kirishitandôno lui permet d'écouter les attentes d'un autre clan et d'envisager des échanges directs avec son représentant. Elle revient auprès de sa compagne pour discuter des projets entendus. La démarche complète celle entreprise auprès de Takumi : une future Hokage doit connaître plusieurs intérêts claniques, plutôt que privilégier mécaniquement le sien. [Un souffle d’espoir.](#rp-2294)
+Elle doit en parallèle assurer la continuité des institutions. La disparition d'une figure du clan Kirishitan la conduit à proposer sa succession à Fumika. Elle lui témoigne sa confiance et lui demande de préparer un discours qui saura mobiliser les siens. Les deuils des habitants prennent désormais pour Heiwa une dimension personnelle, liée à la responsabilité qu'elle pense avoir contractée envers eux. [Nomination](#rp-2399)
 
-#### Discours du nouveau Kitto-dono
+Les projets de Kazumori concernant le centre de recherche montrent les difficultés concrètes de la coopération interclanique. Heiwa comprend la réticence du représentant Uzumaki et choisit une progression prudente : elle ne souhaite pas imposer une collaboration que les divisions récentes rendent encore fragile. Elle reçoit également Universa pour entendre sa demande concernant son unité. Plus tard, après la perte du chef de la police, elle propose le poste à Chikara Shirona tout en lui laissant la responsabilité de sa section de torture. La volonté de maintenir un village pacifié coexiste ainsi avec le recours à des structures coercitives qu'elle considère nécessaires à sa sécurité. [Demande sur le centre de recherche](#rp-2391) [Je peux avoir mon unité et des ticket restau](#rp-2516) [Convocation tant attendu](#rp-2593)
 
-Le discours de Kitto Kazumori retient notamment son attention sur l'idée d'une école de médecine. Heiwa note les propositions susceptibles d'être utiles à l'ensemble du village. Son impatience et son anxiété avant l'élection coexistent avec la volonté d'apprendre de ces représentants. La scène montre l'origine consultative de son projet de gouvernement. [Discours du nouveau Kitto-dono](#rp-2283)
+#### Azukiyo et l'héritage des anciens protecteurs
 
-#### Transmission par la symbolique
+L'attachement d'Heiwa à Azukiyo ne disparaît pas avec son accession à la fonction de Hokage. Lorsque l'expédition destinée à combattre le démon se prépare à partir, elle vient saluer l'ancien dirigeant et les autres participants. Elle espère qu'ils retrouveront un village meilleur à leur retour. La fierté qu'elle éprouve à l'égard d'Azukiyo rappelle celle d'une fille pour son père. Alors que ses prédécesseurs et leurs compagnons continuent de s'exposer sur le terrain, elle doit assumer une autre forme de responsabilité en demeurant auprès des habitants. [Grand Départ](#rp-2393)
 
-Lors de la transmission symbolique du pouvoir, elle s'adresse à tous les clans et présente un village uni et pacifié comme un rêve commun. La gestuelle de guerrière, l'épée et le titre de Hokage relient le devoir de protéger à l'honneur personnel. Elle s'engage publiquement à agir pour les enfants et les habitants, promesse qui donnera une portée morale à ses décisions ultérieures. Sa conception initiale de l'ordre n'est pas celle d'une domination clanique : l'unité doit dépasser les origines. [Transmission par la symbolique](#rp-2321)
+#### Les forces secrètes et la transmission du sabre
 
-### II. Gouverner par la discipline
+La jeune Miwaku Kohana est détenue par la Racine lorsque Heiwa lui propose une nouvelle existence sous le masque de Mijuna. Elle lui offre une issue à sa situation, mais cette proposition intervient alors que l'enfant se trouve captive et dépend de l'autorité qui lui présente cette alternative. L'intégration de Kohana à une institution secrète illustre la manière dont Heiwa conçoit alors la protection : elle peut donner à un individu une place dans le village tout en restreignant les conditions de son autonomie. [Le choix des ténèbres ou de la lumières.](#rp-2420)
 
-Ordre, ANBU, formation, tensions et vie privée.
+Sa relation avec Kitto Kyoko prend une forme différente. Elle convoque la jeune combattante afin d'éprouver ses capacités au sabre, reconnaît son potentiel lors de leur duel et accepte de devenir son mentor. Elle envisage de l'entraîner régulièrement. Cette transmission personnelle vient s'ajouter à la relation hiérarchique qui unit une Hokage aux shinobis de son village. Lorsque Kyoko et Tetsuko viennent ultérieurement lui remettre un rapport, Heiwa les écoute avant de leur demander de disposer. La relation avec sa disciple demeure également inscrite dans le fonctionnement institutionnel de Konoha. [Croiser les lames](#rp-2464) [Au rapport !](#rp-2722)
 
-#### Sors de ta grotte
+#### Le respect des règles et la place de l'individu
 
-Les plaintes contre Uzumaki Hoshi poussent Heiwa à intervenir directement. Elle lui offre une possibilité de répondre de son comportement avant de choisir l'emprisonnement lorsqu'elle juge qu'il n'a pas pris conscience de ses actes. La colère inhabituelle de la dirigeante révèle la limite de sa patience lorsque l'ordre public est menacé. La scène expose aussi le risque de confondre jugement moral et décision disciplinaire. [Sors de ta grotte.](#rp-2345)
+Heiwa reconnaît aux personnes qui ont servi Konoha la possibilité de renoncer à leurs responsabilités. Lorsque Kitto Kotaro souhaite démissionner, elle accepte sa décision, lui conserve son rang de jônin et lui témoigne la reconnaissance du village. Elle se montre en revanche beaucoup moins tolérante face aux demandes qu'elle juge contraires à la protection des habitants, notamment la vente d'alcool aux jeunes.
 
-#### Nomination
+Le départ anticipé souhaité par Kuromoku Tomohiko la confronte à une autre difficulté. Elle comprend sa frustration mais refuse de contourner les règles sans précautions. Elle propose un compromis et lui souhaite de progresser vers le rang de chûnin. Sa confiance dans les autorités claniques reste forte, même lorsque celles-ci limitent la liberté d'un individu. [La démission](#rp-2572) [Un départ anticipé](#rp-2578)
 
-La disparition d'une figure du clan Kirishitan conduit Heiwa à rencontrer Fumika pour sa nomination. Elle lui demande de préparer un discours motivant les siens et lui témoigne sa confiance. La mort d'un habitant a pour elle une dimension personnelle depuis son élection : elle se considère responsable de la communauté. Fumika devient une interlocutrice institutionnelle et une partenaire possible de la reconstruction. [Nomination](#rp-2399)
+Le marathon ninja révèle plus nettement encore son besoin de prévisibilité. Certains effets de cette manifestation publique n'ayant pas été autorisés, elle quitte son travail administratif, intervient en tenue de combat et recherche le responsable. Elle convoque ensuite Kazumori au sujet des lumières lancées dans le ciel. Dans le contexte des tensions avec Kumo, elle redoute qu'un signal incontrôlé soit interprété comme un événement militaire ou politique. La chaîne de responsabilité constitue pour elle un moyen de prévenir ce danger, alors même que les participants n'associent pas nécessairement leurs initiatives à de telles conséquences. [Marathon Ninja ! [RP SOLO/LIBRE]](#rp-2527) [La Punition](#rp-2596)
 
-#### Grand Départ
+#### La vie avec Ren
 
-Au départ de l'expédition destinée à combattre le démon, Heiwa vient saluer Azukiyo et les autres participants. Elle exprime son espoir de les voir revenir dans un village meilleur. Elle éprouve envers l'ancien Hokage une fierté qui ressemble à celle d'une fille pour son père. Cette scène distingue la responsabilité politique exercée à Konoha de celle des personnes qui s'exposent sur le terrain ; elle révèle aussi son attachement à la génération qui l'a précédée. [Grand Départ](#rp-2393)
+Les fonctions d'Heiwa empiètent progressivement sur son existence privée. Le jour de son anniversaire, elle envisage de poursuivre son travail malgré les préparatifs de ses proches. Elle accepte finalement de reporter ses obligations pour retrouver sa compagne Ren. Ces moments de douceur lui permettent de conserver une vie qui ne se définit pas entièrement par ses responsabilités de Hokage. [[ Nous te souhaitons un joyeux anniversaire ]](#rp-2582)
 
-#### Demande sur le centre de recherche
+### Les réformes, l'intégration et les menaces extérieures (vers l'an -4)
 
-Kazumori propose une organisation du centre de recherche qui impliquerait plusieurs clans. Heiwa comprend la réticence du représentant Uzumaki et estime qu'une collaboration ne se décrète pas après les divisions récentes. Elle ne rejette pas l'ouverture par principe, mais choisit une progression prudente. Cette tension entre ambition de réforme et protection des équilibres institutionnels revient dans toute sa gouvernance. [Demande sur le centre de recherche](#rp-2391)
+#### Une place pour les civils et les clans minoritaires
 
-#### Je peux avoir mon unité et des ticket restau
+Après un hiver de préparation, le ministère présente de nouvelles dispositions aux habitants. Heiwa rappelle le travail accompli sur les dossiers et les plaintes, puis se tient disponible pour répondre aux questions de la population.
 
-Elle reçoit Uzumaki Universa dans son bureau et lui permet d'exposer sa demande concernant son unité. Le seul message personnel disponible établit l'accueil et le cadre administratif, pas l'intégralité de la décision. L'entretien montre néanmoins l'importance des demandes de moyens et de fonctions dans son quotidien de Hokage, au-delà des discours publics. [Je peux avoir mon unité et des ticket restau](#rp-2516)
+Les réformes prévoient de sanctionner les discriminations raciales, sexuelles, claniques, de genre et religieuses, ainsi que de sensibiliser les élèves de l'académie à ces problèmes. L'alcool, la nicotine et les jeux d'argent sont interdits avant vingt et un ans ; la consommation médicinale des adultes relève d'une prescription. Le droit de vote est étendu aux civils à partir de dix-huit ans. L'enseignement devient obligatoire jusqu'à seize ans dans le domaine choisi par l'élève, avec la création d'une section d'études civiles. Heiwa cherche ainsi à donner aux personnes qui ne suivent pas une carrière militaire des droits et des possibilités propres. [Nouvelles Lois, Nouvelle Vie](#rp-2739)
 
-#### Le choix des ténèbres ou de la lumières
+Cette volonté d'intégration prend une forme concrète lorsqu'elle rencontre Chikara Hinae au sujet des Gaikotsu. Les jeunes membres du clan doivent pouvoir choisir entre la carrière shinobi et la poursuite d'une formation civile. Kaito, Akiko et Mai sont ensuite convoqués afin de connaître les possibilités qui s'offrent à eux. Heiwa écoute leurs inquiétudes et inscrit ceux qui souhaitent devenir ninjas. Elle ne considère pas leur origine étrangère comme une raison suffisante pour les exclure du village, ni leur intégration comme une obligation de devenir combattants. [Une Promotion Digne](#rp-2740) [Un Avenir Radieux](#rp-2759)
 
-Une jeune orpheline, Miwaku Kohana, est détenue par la Racine. Heiwa lui propose une alternative à la situation où elle se trouve et organise son intégration sous le masque de Mijuna. La scène est ambivalente : elle ouvre une possibilité d'existence à l'enfant, mais le choix est formulé depuis une position de pouvoir et dans un contexte de captivité. L'institution absorbe ainsi une personne vulnérable en lui attribuant une identité secrète. Il ne faut pas effacer cette coercition au nom du résultat présenté comme salvateur. [Le choix des ténèbres ou de la lumières.](#rp-2420)
+#### Les successions au sein de l'ANBU
 
-#### Croiser les lames
+Les forces spéciales connaissent également des changements. Avec Tako, Heiwa prépare un masque destiné à une nouvelle identité au sein de l'ANBU. Chikara Kotaro, dont le dossier et les aptitudes ont retenu l'attention, est convoqué discrètement.
 
-Heiwa convoque Kitto Kyoko pour éprouver ses capacités à l'épée. Leur duel révèle son expérience du Kenjutsu et sa capacité à reconnaître le potentiel d'une jeune combattante. Elle accepte de devenir son mentor et envisage un entraînement régulier. Cette relation ne se réduit pas au lien hiérarchique d'une Hokage avec un shinobi ; elle engage une transmission personnelle qui éclairera la mission confiée plus tard par Nami. [Croiser les lames](#rp-2464)
+Lorsque Okami annonce son retrait après plusieurs années de service, Heiwa reconnaît la valeur de son engagement et son droit au repos. La fonction du Loup revient à une nouvelle personne. Le masque et l'identité secrète peuvent ainsi être transmis indépendamment de leurs porteurs successifs. Le changement de personnel doit préserver la continuité de l'institution tout en permettant à ses membres de quitter leurs responsabilités. [La Naissance du Chat](#rp-2791) [Un Nouveau Loup se Lève](#rp-2790)
 
-#### La démission
+#### Le retour de Kimino et la recherche de connaissances
 
-Kitto Kotaro souhaite quitter ses responsabilités. Heiwa accepte sa démission, le maintient au rang de jônin et lui témoigne la reconnaissance du village pour ses années de service. Le respect du retrait individuel est important : elle ne traite pas la carrière militaire comme une obligation irréversible. Le contraste entre sa colère contre une demande de vente d'alcool aux jeunes et son accueil de Kotaro montre qu'elle distingue les demandes qu'elle juge légitimes. [La démission](#rp-2572)
+L'arrivée de l'ancien Hokage Uzumaki Kimino rappelle à Heiwa l'histoire de la fonction qu'elle exerce. Elle le reçoit avec respect, demande qu'un médecin s'occupe de lui et lui souhaite de retrouver son village. Son retour n'entraîne pas pour autant une restitution automatique du pouvoir. [Le retour du Hokage](#rp-2728)
 
-#### Un départ anticipé
+La manière dont Heiwa envisage les menaces évolue. Lorsqu'elle rassemble des ANBU pour une mission concernant les savoirs Uzumaki, elle accepte de s'appuyer sur Shimazu et d'inclure Tetsuko malgré son jeune âge. Les connaissances, les artefacts et le renseignement prennent une importance croissante dans son appréciation des rapports de force. Elle ne peut plus penser la sécurité de Konoha uniquement à partir de la capacité de ses combattants à défendre le territoire. [Résurgence](#rp-3080)
 
-Kuromoku Tomohiko sollicite un départ anticipé. Heiwa comprend sa frustration mais refuse de passer au-dessus des règles sans précautions ; elle propose un compromis et lui souhaite de progresser vers le rang de chûnin. Sa confiance envers les autorités claniques reste forte. Le dialogue illustre une gouvernance où la règle est un instrument de sécurité, même lorsque l'individu voudrait davantage de liberté. [Un départ anticipé](#rp-2578)
+Les informations transmises par Uzumaki Gokoro renforcent cette inquiétude. Malgré la réputation de témérité qu'elle lui attribue, elle écoute son témoignage sur le Gouverneur et le monde extérieur. Elle estime que des sources fiables indiquent l'existence d'un projet visant à mettre fin à l'ère ninja. Elle envisage que le Gouverneur puisse devenir une cible si toute coopération se révèle impossible, sans que cela débouche alors sur un ordre d'exécution. La menace qu'elle perçoit excède désormais les rivalités traditionnelles entre villages. [Une vérité difficile à entendre](#rp-3117)
 
-#### Marathon Ninja ! [RP SOLO/LIBRE]
+#### Le foyer familial derrière les responsabilités
 
-Le marathon ninja expose Heiwa à une initiative publique dont elle n'a pas autorisé certains effets. Elle quitte la routine administrative, intervient en tenue de combat et recherche le responsable. L'événement festif devient pour elle un problème de responsabilité et de prévisibilité. La scène révèle le décalage entre les intentions ordinaires des habitants et la lecture sécuritaire d'une dirigeante soumise à une forte pression. [Marathon Ninja ! [RP SOLO/LIBRE]](#rp-2527)
+Dans le cadre familial, Heiwa retrouve notamment ses parents et sa sœur Tsubomi. Sa mère utilise désormais un fauteuil roulant. Elle parle avec humour de son quotidien, des dossiers et des doléances qui rythment ses journées, avant de partager un repas avec les siens. La dirigeante conserve, auprès de sa famille et de Ren, des liens dont la valeur ne dépend pas de son rang. [Réunion de famille](#rp-2941)
 
-#### Convocation tant attendu
+### La fin du mandat et la mission de pardon (an 0)
 
-À la suite de la perte du chef de la police, Heiwa convoque Shirona et lui propose cette responsabilité tout en lui laissant sa section de torture. Elle recherche une continuité institutionnelle et sollicite les conseils de la Chikara. Le maintien de cette section souligne un angle moral important : son projet de paix coexiste avec des moyens coercitifs qu'elle considère utiles à la sécurité. [Convocation tant attendu](#rp-2593)
+#### Une ancienne Hokage encore engagée envers Konoha
 
-#### [ Nous te souhaitons un joyeux anniversaire ]
+Après sa démission et l'élection de Nami, Heiwa espère retrouver une existence plus tranquille auprès de Ren. Elle continue cependant d'être sollicitée pour certaines affaires du village. Son entretien avec Abura Yuko concerne notamment Uzumaki Universa, considéré comme traître et père des enfants de Yuko. Heiwa rappelle que chacun, civil ou militaire, doit contribuer à la protection de la communauté et que l'appartenance clanique ne justifie pas une exemption. Elle souhaite que l'individu recherché soit ramené à Konoha, tout en envisageant une arrestation définitive si cette démarche échoue. La disparition de son titre n'efface pas immédiatement la conception de la sécurité qu'elle avait défendue durant son mandat. [L'importance de l'un](#rp-3506)
 
-Le jour de son anniversaire, Heiwa envisage d'abord de travailler malgré la fête préparée par ses proches. Elle accepte finalement de reporter ses tâches et retrouve un moment de douceur auprès de sa compagne. L'épisode révèle l'envahissement de la vie privée par sa fonction et le rôle de ses proches comme contrepoids à cette logique de devoir permanent. [[ Nous te souhaitons un joyeux anniversaire ]](#rp-2582)
+#### Retrouver Kyoko
 
-#### La Punition
+Nami confie à Heiwa une mission qui ne peut être rendue publique : retrouver Kyoko et lui permettre de revenir avant qu'une opération officielle ne conduise à sa neutralisation. Heiwa reconnaît qu'elle aurait dû s'occuper plus tôt du sort de son ancienne disciple. Elle propose une limite temporelle pour son intervention et demande à la Hokage de retarder autant que possible les autres missions susceptibles d'être engagées contre elle.
 
-Heiwa convoque Kazumori après les lumières lancées dans le ciel pendant le marathon. Elle lui reproche d'avoir organisé un événement sans autorisation alors que Konoha entretient des tensions avec Kumo. Elle exige une explication et rappelle la chaîne de responsabilité. Le problème n'est pas uniquement le geste spectaculaire : elle considère qu'un signal incontrôlé peut avoir une signification politique ou militaire. Sa réaction montre aussi combien la discipline limite sa tolérance aux initiatives non prévues. [La Punition](#rp-2596)
+Au Lac des Prières, elle retrouve Kyoko en présence de Chikara Liya. Elle s'adresse à son ancienne élève avec une familiarité qui rappelle leur relation passée et demande à Liya de retourner auprès des siens. Elle doit désormais tenter d'accorder un pardon que les procédures habituelles auraient pu rendre inaccessible. Le lien pédagogique noué autrefois au sabre devient ainsi une question de responsabilité personnelle et politique. Les conséquences de cette confrontation sont connues notamment par ce qu'Heiwa en racontera dans le monde post-Kakusei. [Yōkai : Préquel](#rp-3529) [Le Lac des Prières](#rp-3642)
 
-#### Au rapport !
+### La survivante et la remise en question de ses principes (an 7)
 
-Kyoko et Tetsuko viennent faire un rapport à la Hokage. Heiwa reçoit les informations, puis leur demande de disposer sans développer devant elles sa réaction. La brièveté de sa contribution ne permet pas de fixer toutes les décisions prises à la suite du rapport. Elle témoigne cependant du lien institutionnel entre les jeunes shinobis et la dirigeante, distinct de la relation d'entraînement avec Kyoko. [Au rapport !](#rp-2722)
+#### La perte du bras, le décès de Ren et le retour auprès de Miyuka
 
-### III. Réformer et protéger
+Après le Kakusei, Heiwa rejoint le groupe de Kimino, à la suite notamment de l'insistance d'Eiko. Elle ne se considère plus comme une combattante. Son affrontement avec Kyoko lui a coûté un bras, et Ren a péri lors de la catastrophe. Ces pertes la privent de ce qu'elle décrit comme son moteur.
 
-Droits civils, intégration, renseignement, retour de Kimino et menace du Gouverneur.
+Lorsqu'elle retrouve Uzumaki Miyuka, elle revient sur les décisions qui avaient altéré leur amitié. Selon son témoignage, Kyoko a cessé de combattre dès qu'elle lui a fait perdre son bras. Heiwa se demande si elle aurait pu sauver Ren en écoutant son ancienne disciple. Elle reconnaît avoir été aveuglée par ses principes et avoir échoué comme dirigeante, comme mentor et comme compagne. Ce jugement constitue le regard qu'elle porte désormais sur ses décisions, sans établir qu'une autre conduite aurait nécessairement empêché la catastrophe.
 
-#### Nouvelles Lois, Nouvelle Vie
+Elle confie également à Miyuka les résultats d'une enquête qu'elle avait menée lorsqu'elle était Hokage. Les personnes que celle-ci considérait comme ses parents ne seraient pas ses parents biologiques : son père était Uzumaki et sa mère Chikara. Heiwa associe cette filiation à l'absence de capacité héréditaire Uzumaki chez son amie. La disparition de Konoha lui permet de transmettre des informations qu'elle n'avait pas pu partager auparavant.
 
-Après un hiver de préparation, le ministère annonce des réformes devant les habitants. Heiwa présente le travail accompli sur les dossiers et les plaintes, puis se tient disponible pour les questions. L'idée de rendre les nouvelles règles intelligibles au peuple complète son souci de les faire respecter. Les mesures doivent être lues dans le discours lui-même ; elles ne peuvent être résumées à une réforme unique. Les mesures sont précises : sanction des discriminations raciales, sexuelles, claniques, de genre et religieuses ; sensibilisation à l’académie ; interdiction de l’alcool, de la nicotine et des jeux d’argent avant 21 ans ; consommation médicinale sous prescription pour les adultes ; droit de vote aux civils à partir de 18 ans et scolarité obligatoire jusqu’à 16 ans dans le domaine de leur choix, avec une section d’étude civile. Il s’agit d’une politique d’inclusion autant que de réglementation. [Nouvelles Lois, Nouvelle Vie](#rp-2739)
+Heiwa ne rejette pas entièrement la discipline qui avait guidé sa carrière. Elle reconnaît néanmoins que le respect de la loi n'avait pas suffi à préserver les personnes auxquelles elle tenait. La fidélité à ses anciens devoirs doit désormais prendre une forme différente, hors des institutions qu'elle avait servies. [Les anciens liens du nouveau monde](#rp-3633)
 
-#### Une Promotion Digne
+### La rébellion et la recherche d'un avenir commun
 
-Elle rencontre Hinae au sujet de l'intégration et de la promotion des Gaikotsu. Elle accepte que les enfants choisissent entre une carrière militaire et la poursuite d'une formation civile. Cette concession est particulièrement significative : la protection du village ne doit pas nécessairement transformer chaque jeune survivant en combattant. L'accord introduit un espace de liberté au sein d'une politique d'intégration. [Une Promotion Digne](#rp-2740)
+#### La mission vers Hirui-Shima
 
-#### Un Avenir Radieux
+Heiwa quitte le camp rebelle avec Daiki afin de rejoindre Hirui-Shima. Les contraintes du trajet témoignent des difficultés de déplacement dans le nouveau monde. Elle estime qu'une guerre ouverte contre l'Empire ou les Hattori serait vouée à l'échec et cherche des partenaires plutôt que de s'appuyer sur les rapports de force militaires auxquels elle était habituée. [En route pour Hirui-Shima](#rp-3626)
 
-Les jeunes Gaikotsu, dont Kaito, Akiko et Mai, sont convoqués et informés des possibilités qui s'ouvrent à eux. Heiwa écoute leurs inquiétudes et inscrit ceux qui choisissent la voie shinobi. Il s'agit de reconnaître leur place dans Konoha, plutôt que de les réduire à leur origine étrangère. La scène prolonge le compromis établi avec Hinae et matérialise la promesse interclanique de son discours d'investiture. [Un Avenir Radieux](#rp-2759)
+Les négociations avec les familles insulaires l'obligent à examiner la légitimité de ses interlocuteurs. Akihiro se présente comme héritier de sa famille, tandis que Shion et Kaito ne disposent pas du même mandat. Les intérêts des familles et ceux de la population peuvent diverger. Elle accorde deux semaines pour la convaincre, refusant de considérer la promesse de sécurité comme une garantie suffisante de la valeur d'une alliance.
 
-#### La Naissance du Chat
+Depuis le manoir Sōmu, elle apprend que la situation sur le continent exige un retour rapide. Elle envisage de transmettre les propositions des insulaires à Kimino et comprend qu'une alliance pourrait provoquer une guerre, même si le conflit lui semble désormais difficile à éviter. Elle souhaite avant tout trouver un lieu sûr pour les rebelles. [Sōyaumei](#rp-3630) [Un acte de guerre](#rp-3654)
 
-Heiwa et Tako préparent un masque destiné à une nouvelle identité au sein des forces spéciales. Chikara Kotaro est convoqué discrètement ; son dossier et ses aptitudes ont attiré l'attention de l'unité. La scène montre que les identités de l'ANBU sont aussi des fonctions transmissibles, administrées et évaluées. La confidentialité est ici volontairement intégrée au fonctionnement du pouvoir. [La Naissance du Chat](#rp-2791)
+#### Les conséquences de l'attaque de la capitale
 
-#### Un Nouveau Loup se Lève
+De retour auprès de Kimino et de ses compagnons après l'attaque de la capitale, Heiwa les informe de la multiplication des affiches de recherche. Elle redoute que les primes encouragent les anciens shinobis à s'entretuer. Elle apprend que l'opération visait notamment à secourir Miyuka, en présence d'Eiko, et exprime sa surprise face aux conséquences de cette décision.
 
-Okami annonce son retrait après des années de service. Heiwa reconnaît son droit au repos et la valeur de son engagement ; la succession par une nouvelle figure du Loup assure la continuité de la fonction. Il ne faut pas confondre Chikara Hikaru ou les porteurs successifs avec le masque lui-même. Cette scène fait écho au départ de Kitto Kotaro tout en montrant le fonctionnement particulier des forces secrètes. [Un Nouveau Loup se Lève](#rp-2790)
+Elle expose les enjeux de l'Archipel et accorde à Kimino une confiance prudente. Le regroupement des rebelles peut offrir une protection, mais elle mesure le prix qu'une nouvelle erreur pourrait faire payer aux survivants. Elle s'enquiert aussi du sort de Daiki et de la lettre de Hinae, et suggère d'envoyer une escouade. L'avenir de leur alliance demeure incertain : l'ancien village n'existe plus pour garantir la sécurité commune, et Heiwa doit désormais participer à la construction d'une autre forme de protection. [Des choix décisifs](#rp-3661)
 
-#### Le retour du Hokage
-
-L'ancien Hokage Uzumaki Kimino revient à Konoha. Heiwa le reçoit avec respect, demande qu'un médecin s'occupe de lui et lui souhaite de retrouver le village. La reconnaissance de son ancien titre ne signifie pas une restitution automatique du pouvoir. Cette attitude rend plus complexe leur relation ultérieure, lorsqu'elle critiquera les décisions du passé et devra de nouveau lui accorder une confiance conditionnelle. [Le retour du Hokage](#rp-2728)
-
-#### Résurgence
-
-Dans Résurgence, Heiwa rassemble des ANBU pour une mission liée aux savoirs Uzumaki. Le récit indique explicitement que sa manière de considérer le pouvoir a changé. Elle accepte de faire confiance à Shimazu et d'inclure Tetsuko, malgré les interrogations que son jeune âge pourrait susciter. La décision reflète un déplacement vers le renseignement, les artefacts et les connaissances dont la maîtrise n'est plus uniquement militaire. [Résurgence](#rp-3080)
-
-#### Une vérité difficile à entendre
-
-Uzumaki Gokoro lui apporte des informations inquiétantes sur le Gouverneur et le monde extérieur. Heiwa l'écoute malgré la réputation de témérité qu'elle lui attribue. Elle estime que des sources fiables indiquent un projet de mettre fin à l'ère ninja. Elle envisage que le Gouverneur devienne une cible si la coopération est impossible, sans que la phrase inachevée établisse un ordre d'exécution. Sa lucidité sur la pression de la fonction marque un tournant : l'ordre existant peut être menacé par une force qui dépasse les villages. [Une vérité difficile à entendre](#rp-3117)
-
-#### Réunion de famille
-
-Dans le cadre familial, Heiwa retrouve notamment sa sœur Tsubomi et ses parents. La mère utilise désormais un fauteuil roulant. Elle décrit avec humour son quotidien de dossiers et de doléances et partage un repas familial. Le rôle de Hokage ne l'a pas détachée de son origine ni de ses proches ; la scène introduit une vulnérabilité qui contraste avec l'image publique de la guerrière. [Réunion de famille](#rp-2941)
-
-### IV. La loi et le pardon
-
-Démission, nukenin et mission officieuse confiée par Nami.
-
-#### L'importance de l'un
-
-Après sa démission et l'élection de Nami, Heiwa s'entretient avec Abura Yuko au sujet des obligations des habitants et de la recherche d'un individu qu'il faudrait ramener à Konoha. Elle insiste sur une contribution de chacun, civil ou militaire, et ne considère pas la différence de clan comme une raison d'exemption. Elle avertit que, si le retour échoue, l'arrestation définitive pourrait devenir nécessaire. L'ancienne Hokage conserve donc une lecture disciplinaire de la sécurité malgré son changement de fonction. L’entretien concerne notamment Uzumaki Universa, considéré comme traître, dont Yuko est la mère des enfants. Heiwa ne conteste pas l’élection de Nami et souhaite à ce stade vivre tranquillement avec Ren. [L'importance de l'un](#rp-3506)
-
-#### Yōkai : Préquel
-
-Nami confie à Heiwa une mission officieuse : retrouver Kyoko et lui permettre de revenir avant qu'une équipe officielle ne soit chargée de la neutraliser. Heiwa accepte en reconnaissant qu'elle aurait dû s'en occuper plus tôt et propose une limite temporelle. Elle demande à Nami de retarder d'autres missions autant que possible. Le lien ancien entre mentor et élève acquiert une dimension politique : la possibilité d'un pardon repose sur une initiative qui échappe partiellement aux procédures habituelles. [Yōkai : Préquel](#rp-3529)
-
-#### Le Lac des Prières
-
-Au Lac des Prières, Heiwa retrouve Kyoko en présence de Liya. L'ordre de Nami est rappelé par la narration : lui offrir le pardon malgré ses actes. Elle s'adresse à Kyoko avec une familiarité qui rappelle leur ancienne relation et demande à Liya de retourner auprès des siens. Les autres protagonistes poursuivent le récit ; cette seule contribution ne permet pas de fixer l'issue de la mission. La scène est antérieure aux derniers épisodes de la rébellion d'après l'âge de flashback. [Le Lac des Prières](#rp-3642)
-
-### V. Le coût de la fidélité
-
-Perte du bras et de Ren, révélation à Miyuka, remise en cause des règles.
-
-#### Les anciens liens du nouveau monde
-
-Après avoir rejoint le groupe de Kimino dans le monde post-Kakusei, Heiwa retrouve Uzumaki Miyuka. Elle revient sur les choix anciens et sur les informations qu'elle n'avait pas pu lui communiquer. Le bras manquant devient le rappel concret de son erreur : faire respecter la loi ne suffisait pas à empêcher le chaos. Elle ne renonce pourtant pas à la discipline. C'est l'idée que les règles seraient capables, à elles seules, de préserver les personnes qui est remise en question. Sa fidélité doit désormais s'exercer hors des institutions qu'elle avait servies. Heiwa explique qu’Eiko a insisté pour qu’elle rejoigne les rebelles et que la perte de son bras puis le décès de Ren l’ont privée de son moteur. Selon son témoignage, Kyoko a cessé de combattre dès qu’elle lui a fait perdre son bras ; Heiwa se demande si elle aurait pu sauver Ren en l’écoutant. Elle révèle à Miyuka que ses parents officiels n’étaient pas ses parents biologiques : son père était Uzumaki et sa mère Chikara, expliquant selon elle l’absence de capacité clanique Uzumaki. Ce témoignage précise le rôle d’une enquête menée quand elle était Hokage. Elle reconnaît avoir été aveuglée par ses principes et avoir échoué à diriger, à guider sa disciple et à sauver sa compagne. [Les anciens liens du nouveau monde](#rp-3633)
-
-### VI. Un nouveau départ incertain
-
-Mission insulaire, choix d’alliance et responsabilités de la rébellion.
-
-#### En route pour Hirui-Shima
-
-Heiwa et Daiki quittent le camp rebelle pour une mission vers Hirui-Shima. Les étapes du trajet font apparaître les contraintes de déplacement dans le nouveau monde. Heiwa estime qu'une guerre ouverte contre l'Empire ou les Hattori serait vouée à l'échec. Elle cherche donc des partenaires plutôt que de compter sur le rapport de force traditionnel des ninjas. Le voyage donne une forme concrète à son adaptation stratégique. [En route pour Hirui-Shima](#rp-3626)
-
-#### Sōyaumei
-
-Sur les îles, elle négocie avec des interlocuteurs dont la représentativité politique doit être examinée. Akihiro se présente comme héritier de sa famille, tandis que Shion et Kaito ne disposent pas du même mandat. Les intérêts des familles et ceux du peuple ne se confondent pas nécessairement. Heiwa accorde deux semaines pour la convaincre. Elle ne rejette pas la proposition d'alliance mais refuse de l'accepter sur la seule foi de la promesse de sécurité. [Sōyaumei](#rp-3630)
-
-#### Un acte de guerre
-
-Depuis le manoir Sōmu, elle apprend que les affaires du continent exigent un retour rapide. Elle envisage de transmettre à Kimino la proposition des insulaires et admet qu'une alliance pourrait entraîner guerre et chaos, même si le conflit paraît inévitable avec ou sans les rebelles. Elle privilégie la recherche d'un lieu sûr pour les siens. Cette position diffère de sa confiance initiale dans Konoha : l'institution protectrice est désormais à construire. [Un acte de guerre](#rp-3654)
-
-#### Des choix décisifs
-
-Après l'attaque de la capitale, Heiwa rapporte à Kimino et à ses compagnons les affiches de recherche, dont la multiplication l'inquiète car elles risquent d'inciter les anciens shinobis à s'entre-tuer. Elle apprend que l'opération visait notamment à secourir Miyuka, en présence d'Eiko, et ne masque pas sa surprise devant les conséquences de ce choix. Elle expose les enjeux de l'Archipel et accorde à Kimino une confiance prudente : le regroupement peut protéger les rebelles, mais une erreur ne peut plus être réparée par l'administration de Konoha. Elle demande aussi ce qu'il advient de Daiki et de la lettre de Hinae, et suggère d'envoyer une escouade. L'avenir de leur alliance demeure ouvert. [Des choix décisifs](#rp-3661)
 
 ## Personnalité
 
