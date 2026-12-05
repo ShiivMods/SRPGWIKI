@@ -10,43 +10,56 @@ export async function loadTechniques(root){
  const rows=(published?.observations??[]).map(({techniqueId,...e})=>({...e,technique:definitions.get(String(techniqueId))}));
  return validateEvidence([...rows,...(manual??[]),...(extra?.observations??[]),...(extraManual??[])]);
 }
-const notice='<p class="notice">Corpus expérimental, non exhaustif. Seules les utilisations déclarées ou attestées dans les RPs archivés sont recensées. Une déclaration peut aussi être une maîtrise, un équipement ou un talent ; elle ne prouve pas la réussite d’une action. Aucune fiche technique de joueur consultée.</p>';
-const link=(url,label)=>'<a href="'+esc(url)+'">'+esc(label)+'</a>';
-const rp=e=>link(e.url,'Message '+e.message)+(Number.isInteger(e.year)?' (an '+e.year+')':'');
-const label=e=>e.kind==='usage-rp'?'Déclarée dans le RP':e.kind==='usage-texte'?'Usage attesté par le texte':'Connaissance attestée';
-const actorFor=(actor,characters)=>characters.find(p=>[p.name,...(p.aliases??[])].some(n=>key(n)===key(actor.name))&&(!actor.profileId||!p.profileUrl||p.profileUrl.match(/\/profil(?:\/|-)(\d+)/)?.[1]===String(actor.profileId)));
-function grouped(rows){const m=new Map();for(const e of rows){const t=e.technique;if(!m.has(t.id))m.set(t.id,{t,rows:[]});m.get(t.id).rows.push(e);}return [...m.values()].sort((a,b)=>a.t.name.localeCompare(b.t.name,'fr'));}
 export function techniquePages(rows,characters,layout,pages){
  const base='/techniques/',clans=[...new Set(characters.map(p=>p.clan).filter(Boolean))];
- const put=(url,title,body)=>pages.set(url.slice(1)+'index.html',layout(title,'<article class="reading secondary-profile">'+body+'</article>',base));
- const used=rows.filter(e=>e.kind!=='connaissance'),groups=new Map(),routes=new Map(),allById=new Map(grouped(rows).map(x=>[x.t.id,x.rows]));
- for(const x of grouped(used)){const g=groupFor(x.t.category,clans);if(!groups.has(g))groups.set(g,new Map());const cats=groups.get(g),c=x.t.category;if(!cats.has(c))cats.set(c,[]);cats.get(c).push(x);routes.set(x.t.id,base+slug(g)+'/'+slug(c)+'/'+x.t.id+'/');}
- const sort=a=>a.sort((x,y)=>x[0].localeCompare(y[0],'fr'));
- let home='<h1>Encyclopédie des techniques</h1>'+notice+'<p>'+routes.size+' techniques attestées · '+new Set(used.map(e=>e.actor.profileId??key(e.actor.name))).size+' utilisateurs · '+used.length+' preuves RP.</p><p>Le classement reflète uniquement le corpus actuellement importé.</p>';
- for(const [g,cats] of sort([...groups])){
-  const gu=base+slug(g)+'/',list='<ul>'+sort([...cats]).map(([c,v])=>'<li>'+link(gu+slug(c)+'/',c)+' · '+v.length+'</li>').join('')+'</ul>';home+='<h2>'+esc(g)+'</h2>'+list;
-  put(gu,g,'<p>'+link(base,'Encyclopédie')+'</p><h1>'+esc(g)+'</h1>'+list);
+ const link=(url,label)=>`<a href="${esc(url)}">${esc(label)}</a>`;
+ const num=n=>Number(n).toLocaleString('fr-FR');
+ const plural=(n,s,p=s+'s')=>`${num(n)} ${n===1?s:p}`;
+ const rank=t=>t.rank||'Rang non établi';
+ const note='<details class="tx-method"><summary>À propos du corpus et des preuves</summary><p>Corpus expérimental, non exhaustif. Seules les utilisations déclarées ou attestées dans les RPs archivés sont recensées. Une déclaration peut aussi être une maîtrise, un équipement ou un talent ; elle ne prouve pas la réussite d’une action. Aucune fiche technique de joueur consultée. Les connaissances attestées sont exclues des compteurs d’utilisation.</p></details>';
+ const icons={katon:'♨',suiton:'≋',doton:'◆',raiton:'ϟ',futon:'〰',hyoton:'❄',mokuton:'✳',yoton:'♨',genjutsu:'◉',dojutsu:'◉',taijutsu:'✊',kenjutsu:'⚔',kyujutsu:'➶',senseur:'◎',fuinjutsu:'▣',iryojutsu:'✚',kuchiyose:'✦'};
+ const tone=c=>({katon:'fire',raiton:'storm',suiton:'water',doton:'earth',futon:'wind',hyoton:'ice',mokuton:'wind',yoton:'fire',genjutsu:'storm',dojutsu:'storm'})[key(c)]||'neutral';
+ const symbol=c=>`<span class="tx-symbol tx-${tone(c)}" aria-hidden="true">${icons[key(c)]||'✦'}</span>`;
+ const actorFor=a=>characters.find(p=>[p.name,...(p.aliases??[])].some(n=>key(n)===key(a.name))&&(!a.profileId||!p.profileUrl||p.profileUrl.match(/\/profil(?:\/|-)(\d+)/)?.[1]===String(a.profileId)));
+ const actorLink=a=>{const p=actorFor(a);return p?link('/personnages/'+p.id+'/techniques/',a.name):esc(a.name);};
+ const portrait=(name,p)=>p?.miniAvatar||p?.avatar?`<img class="tx-avatar" src="${esc(p.miniAvatar||p.avatar)}" alt="" loading="lazy" decoding="async">`:`<span class="tx-avatar tx-initial" aria-hidden="true">${esc(name.split(/\s+/).slice(0,2).map(s=>s[0]).join('').toUpperCase())}</span>`;
+ const groupRows=rs=>{const m=new Map();for(const e of rs){const t=e.technique;if(!m.has(t.id))m.set(t.id,{t,rows:[]});m.get(t.id).rows.push(e);}return [...m.values()].sort((a,b)=>a.t.name.localeCompare(b.t.name,'fr'));};
+ const used=rows.filter(e=>e.kind!=='connaissance'),groups=new Map(),routes=new Map(),allById=new Map(groupRows(rows).map(x=>[x.t.id,x.rows]));
+ const entries=groupRows(used).map(x=>{const g=groupFor(x.t.category,clans),c=x.t.category;const users=associatedUsers(allById.get(x.t.id)),active=users.filter(u=>u.count>0);const item={...x,g,c,users,active,count:active.reduce((a,u)=>a+u.count,0),description:x.rows.find(e=>e.technique.description)?.technique.description||''};if(!groups.has(g))groups.set(g,new Map());const cats=groups.get(g);if(!cats.has(c))cats.set(c,[]);cats.get(c).push(item);routes.set(x.t.id,base+slug(g)+'/'+slug(c)+'/'+x.t.id+'/');return item;});
+ const ordered=m=>[...m].sort((a,b)=>a[0].localeCompare(b[0],'fr'));
+ const put=(url,title,body)=>pages.set(url.slice(1)+'index.html',layout(title,`<div class="tx">${body}</div>`,base).replace('</head>','<link rel="stylesheet" href="/assets/techniques.css"><script defer src="/assets/techniques.js"></script></head>'));
+ const crumbs=(...items)=>`<nav class="tx-crumb" aria-label="Fil d’Ariane">${link(base,'Encyclopédie')}${items.map(([url,label])=>`<span aria-hidden="true">/</span>${url?link(url,label):`<span aria-current="page">${esc(label)}</span>`}`).join('')}</nav>`;
+ const stat=(n,label)=>`<div class="tx-stat"><strong>${num(n)}</strong><span>${esc(label)}</span></div>`;
+ const section=(title,body,id='')=>`<section class="tx-section"${id?` id="${id}"`:''}><h2>${esc(title)}</h2>${body}</section>`;
+ const header=(eyebrow,title,description,stats='',ico='')=>`<div class="tx-hero"><div>${ico}<div class="tx-kicker">${esc(eyebrow)}</div><h1>${esc(title)}</h1><p>${esc(description)}</p></div>${stats?`<div class="tx-stats">${stats}</div>`:''}</div>`;
+ const categoryCards=(cats,g)=>`<div class="tx-categories">${ordered(cats).map(([c,v])=>`<a class="tx-category" href="${base+slug(g)+'/'+slug(c)}/">${symbol(c)}<span><strong>${esc(c)}</strong><small>${plural(v.length,'technique')}</small></span><span aria-hidden="true">›</span></a>`).join('')}</div>`;
+ const card=x=>`<a class="tx-card" href="${routes.get(x.t.id)}" data-name="${esc(x.t.name)}" data-group="${esc(x.g)}" data-category="${esc(x.c)}" data-rank="${esc(rank(x.t))}" data-users="${x.active.length}" data-count="${x.count}" data-search="${esc([x.t.name,x.c,x.g,rank(x.t),...x.active.map(u=>u.actor.name)].join(' '))}"><div class="tx-card-top">${symbol(x.c)}<span class="tx-rank">${esc(rank(x.t))}</span></div><small>${esc(x.c)}</small><h3>${esc(x.t.name)}</h3>${x.description?`<p>${esc(x.description)}</p>`:'<p class="tx-muted">Description non renseignée dans le corpus.</p>'}<div class="tx-card-foot"><span>${plural(x.active.length,'utilisateur')}</span><span>${plural(x.count,'usage')}</span><span aria-hidden="true">↗</span></div></a>`;
+ const opts=(arr,all)=>`<option value="">${all}</option>${[...new Set(arr)].sort((a,b)=>a.localeCompare(b,'fr')).map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('')}`;
+ const catalog=list=>`<section class="tx-section tx-catalog" data-tx-catalog id="catalogue"><div class="tx-section-head"><h2>Catalogue des techniques</h2><span class="tx-muted">${plural(list.length,'technique')}</span></div><div class="tx-controls" hidden><label class="tx-search-label">Recherche<input type="search" data-tx-search placeholder="Technique, catégorie, personnage…" autocomplete="off"></label><label>Famille<select data-tx-group>${opts(list.map(x=>x.g),'Toutes')}</select></label><label>Catégorie<select data-tx-category>${opts(list.map(x=>x.c),'Toutes')}</select></label><label>Rang<select data-tx-rank>${opts(list.map(x=>rank(x.t)),'Tous')}</select></label><label>Trier par<select data-tx-sort><option value="name">Nom (A-Z)</option><option value="uses">Usages attestés</option><option value="users">Utilisateurs associés</option></select></label></div><div class="tx-results" hidden><span data-tx-status role="status"></span><button type="button" data-tx-reset>Réinitialiser</button></div><div class="tx-grid" data-tx-grid>${list.map(card).join('')}</div><p data-tx-empty hidden>Aucune technique ne correspond à ces filtres.</p><div class="tx-pagination" data-tx-pagination hidden><button type="button" data-tx-prev>← Précédent</button><span data-tx-page></span><button type="button" data-tx-next>Suivant →</button></div>${!list.length?'<p class="tx-muted">Aucune archive importée pour le moment.</p>':''}</section>`;
+ const refs=es=>`<details class="tx-references"><summary>${plural(es.length,'référence RP')}</summary><ul>${es.map(e=>`<li>${link(e.url,'Message '+e.message)}${Number.isInteger(e.year)?` · An ${e.year}`:''}<small>${e.kind==='usage-rp'?'Déclarée dans le RP':e.kind==='usage-texte'?'Usage attesté par le texte':'Connaissance attestée'}</small>${e.note?`<p>${esc(e.note)}</p>`:''}</li>`).join('')}</ul></details>`;
+ const usersList=(us,knowledge=false)=>`<div class="tx-users">${us.map((u,i)=>`<div class="tx-user">${knowledge?'':`<span class="tx-place">${i+1}</span>`}${portrait(u.actor.name,actorFor(u.actor))}<div class="tx-user-main"><strong>${actorLink(u.actor)}</strong>${knowledge?'':`<div class="tx-meter" aria-hidden="true"><i style="width:${Math.round(100*u.count/Math.max(1,us[0].count))}%"></i></div>`}${refs(knowledge?u.knowledge:u.uses)}</div>${knowledge?'':`<strong class="tx-user-count">${num(u.count)}<small>usage${u.count===1?'':'s'}</small></strong>`}</div>`).join('')}</div>`;
+ const actorCards=characters.map(p=>{const own=rows.filter(e=>actorFor(e.actor)?.id===p.id);return {p,n:groupRows(own.filter(e=>e.kind!=='connaissance')).length};}).sort((a,b)=>b.n-a.n||a.p.name.localeCompare(b.p.name,'fr'));
+ let home=header('Archives du Yuukan · Techniques','Encyclopédie des techniques','Explorez les capacités attestées en RP, leurs catégories et les personnages qui les ont utilisées.',stat(entries.length,'Techniques attestées')+stat(new Set(used.map(e=>e.actor.profileId??key(e.actor.name))).size,'Utilisateurs recensés')+stat(entries.reduce((s,x)=>s+x.count,0),'Usages attestés'));
+ home+=`<nav class="tx-jumps" aria-label="Explorer"><a href="#familles">Familles et catégories</a><a href="#catalogue">Toutes les techniques</a><a href="#personnages-techniques">Fiches individuelles</a></nav>`;
+ home+=section('Familles et catégories',`<div class="tx-families">${ordered(groups).map(([g,cats])=>`<div class="tx-family"><div class="tx-family-head"><h3>${link(base+slug(g)+'/',g)}</h3><span>${plural([...cats.values()].flat().length,'technique')}</span></div>${categoryCards(cats,g)}</div>`).join('')}</div>`,'familles');
+ home+=catalog(entries)+section('Fiches techniques individuelles',`<div class="tx-characters">${actorCards.map(({p,n})=>`<a href="/personnages/${esc(p.id)}/techniques/">${portrait(p.name,p)}<span><strong>${esc(p.name)}</strong><small>${plural(n,'technique attestée','techniques attestées')}</small></span><span aria-hidden="true">›</span></a>`).join('')}</div>`,'personnages-techniques')+note;
+ put(base,'Techniques',home);
+ for(const [g,cats] of ordered(groups)){
+  const gu=base+slug(g)+'/',list=[...cats.values()].flat();
+  put(gu,g,crumbs([null,g])+header('Famille de techniques',g,'Parcourez les catégories et les usages attestés.',stat(list.length,'Techniques')+stat(cats.size,'Catégories'))+section('Catégories',categoryCards(cats,g))+catalog(list)+note);
   for(const [c,items] of cats){
-   const cu=gu+slug(c)+'/';put(cu,c,'<p>'+link(base,'Encyclopédie')+' / '+link(gu,g)+'</p><h1>'+esc(c)+'</h1><ul>'+items.map(x=>'<li>'+link(routes.get(x.t.id),x.t.name)+' · '+esc(x.t.rank??'Rang non établi')+' · '+associatedUsers(x.rows).length+' utilisateur(s)</li>').join('')+'</ul>');
-   for(const {t,rows:ev} of items){
-    const users=associatedUsers(allById.get(t.id)),description=ev.find(e=>e.technique.description)?.technique.description;
-    const actorLink=a=>{const p=actorFor(a,characters);return p?link('/personnages/'+p.id+'/techniques/',a.name):esc(a.name);};
-    const references=es=>'<details><summary>Références RP ('+es.length+')</summary><ul>'+es.map(e=>'<li>'+rp(e)+' · '+esc(label(e))+(e.note?' : '+esc(e.note):'')+'</li>').join('')+'</ul></details>';
-    const userTable='<table><thead><tr><th>Rang</th><th>Personnage</th><th>Utilisations attestées</th><th>Sources</th></tr></thead><tbody>'+users.filter(u=>u.count>0).map((u,i)=>'<tr><td>'+(i+1)+'</td><td>'+actorLink(u.actor)+'</td><td>'+u.count+'</td><td>'+references(u.uses)+'</td></tr>').join('')+'</tbody></table>';
-    const known=users.filter(u=>u.knowledge.length);
-    put(routes.get(t.id),t.name,'<p>'+link(base,'Encyclopédie')+' / '+link(cu,c)+'</p><h1>'+esc(t.name)+'</h1><p>'+esc(c)+' · '+esc(t.rank??'Rang non établi')+'</p>'+(description?'<h2>Description issue du RP</h2><p>'+esc(description)+'</p>':'')+'<h2>Utilisateurs associés</h2><p>Tri décroissant par interventions RP distinctes. Les copies et les preuves textuelles du même usage ne sont comptées qu’une fois.</p>'+userTable+(known.length?'<h3>Connaissances attestées (hors compteur)</h3><ul>'+known.map(u=>'<li>'+actorLink(u.actor)+references(u.knowledge)+'</li>').join('')+'</ul>':''));
+   const cu=gu+slug(c)+'/';
+   put(cu,c,crumbs([gu,g],[null,c])+header(g,c,'Techniques répertoriées dans les archives RP.',stat(items.length,'Techniques')+stat(items.reduce((s,x)=>s+x.count,0),'Usages attestés'),symbol(c))+catalog(items)+note);
+   for(const x of items){
+    const t=x.t,known=x.users.filter(u=>u.knowledge.length);
+    put(routes.get(t.id),t.name,crumbs([gu,g],[cu,c],[null,t.name])+header(c,t.name,rank(t),stat(x.active.length,'Utilisateurs associés')+stat(x.count,'Usages attestés'),symbol(c))+
+      `<div class="tx-detail-layout"><div>${section('Description issue du RP',x.description?`<div class="tx-description">${esc(x.description)}</div>`:'<p class="tx-muted">Aucune description renseignée dans les archives.</p>')}${section('Utilisateurs associés','<p class="tx-muted">Classement par nombre d’interventions RP distinctes. Les copies et preuves d’un même usage ne sont comptées qu’une fois.</p>'+usersList(x.active))}${known.length?section('Connaissances attestées (hors compteur)',usersList(known,true)):''}</div><aside class="tx-related"><h2>Dans la même catégorie</h2>${items.filter(y=>y!==x).sort((a,b)=>b.count-a.count).slice(0,6).map(y=>`<a href="${routes.get(y.t.id)}">${symbol(c)}<span>${esc(y.t.name)}<small>${plural(y.count,'usage')}</small></span></a>`).join('')||'<p class="tx-muted">Aucune autre technique répertoriée.</p>'}<a class="tx-back" href="${cu}">Voir toute la catégorie →</a></aside></div>`+note);
    }
   }
  }
- home+='<h2>Fiches techniques individuelles</h2><ul>'+characters.map(p=>'<li>'+link('/personnages/'+p.id+'/techniques/',p.name)+'</li>').join('')+'</ul>';
- if(!rows.length)home+='<p>Aucune archive importée pour le moment.</p>';
- put(base,'Techniques',home);
- for(const p of characters){
-  const own=rows.filter(e=>actorFor(e.actor,characters)?.id===p.id);
-  let body='<p>'+link('/personnages/'+p.id+'/',p.name)+' / '+link(base,'Encyclopédie')+'</p><h1>Fiche technique : '+esc(p.name)+'</h1>'+notice;
-  for(const [title,filter] of [['Capacités utilisées en RP',e=>e.kind!=='connaissance'],['Connaissances attestées par le texte',e=>e.kind==='connaissance']]){
-   const list=grouped(own.filter(filter));body+='<h2>'+title+'</h2>'+(list.length?'<ul>'+list.map(({t,rows:ev})=>'<li><strong>'+(routes.has(t.id)?link(routes.get(t.id),t.name):esc(t.name))+'</strong> · '+esc(t.category)+' · '+esc(t.rank??'Rang non établi')+(title.startsWith('Capacités')?' · '+new Set(ev.map(e=>e.message)).size+' intervention(s)':'')+'<ul>'+ev.map(e=>'<li>'+esc(label(e))+' · '+rp(e)+(e.note?' : '+esc(e.note):'')+'</li>').join('')+'</ul></li>').join('')+'</ul>':'<p>Aucune preuve intégrée pour cette rubrique.</p>');
-  }
-  put('/personnages/'+p.id+'/techniques/','Fiche technique : '+p.name,body);
+ for(const {p} of actorCards){
+  const own=rows.filter(e=>actorFor(e.actor)?.id===p.id),uses=groupRows(own.filter(e=>e.kind!=='connaissance')),known=groupRows(own.filter(e=>e.kind==='connaissance'));
+  const personal=list=>list.length?`<div class="tx-personal-grid">${list.map(({t,rows:ev})=>`<div class="tx-personal-card"><div class="tx-card-top">${symbol(t.category)}<span class="tx-rank">${esc(rank(t))}</span></div><small>${esc(t.category)}</small><h3>${routes.has(t.id)?link(routes.get(t.id),t.name):esc(t.name)}</h3>${refs(ev)}</div>`).join('')}</div>`:'<p class="tx-muted">Aucune preuve intégrée pour cette rubrique.</p>';
+  put('/personnages/'+p.id+'/techniques/','Fiche technique : '+p.name,crumbs(['/personnages/'+p.id+'/',p.name])+header('Fiche technique individuelle',p.name,'Capacités et connaissances attestées dans les archives RP.',stat(uses.length,'Techniques utilisées')+stat(known.length,'Connaissances attestées'),portrait(p.name,p))+section('Capacités utilisées en RP',personal(uses))+section('Connaissances attestées par le texte',personal(known))+note);
  }
 }
