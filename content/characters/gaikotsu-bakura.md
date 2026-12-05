@@ -186,6 +186,8 @@ Son monologue intérieur revient sur les visages des Kenketsu pourchassés. Pour
 
 ## Personnalité
 
+[[viz:psychology]]
+
 Bakura est ambitieuse, compétitive, provocatrice et extrêmement exigeante envers elle-même. Enfant, elle désire obtenir de l'élite la preuve qu'elle n'a pas besoin de protection. Son humour, ses surnoms, sa gourmandise et ses plaisanteries coexistent avec un mépris pour ce qu'elle perçoit comme de la faiblesse. La rivalité avec Aohime, l'entraînement d'Heitai et ses rapports avec Jin montrent qu'elle valorise une reconnaissance obtenue par l'effort plutôt que par la flatterie.
 
 Le besoin de contrôle est une réponse récurrente à l'incertitude. Elle s'impose en chef face à Kitaï, organise les exercices de Sai et Sugishi, analyse les signatures de chakra et cherche à obtenir des garanties de Gochiro. La force est aussi une protection identitaire : elle redoute de dépendre d'autrui ou de ne pas être capable de protéger ceux qui lui font confiance. La mort du patient, puis celle qu'elle croit imminente de Hinae, mettent à nu la peur et la culpabilité qui se cachent derrière l'assurance.
@@ -195,6 +197,12 @@ Sa cruauté n'est pas entièrement une conséquence tardive de la guerre. Les je
 Le rapport au jugement d'autrui est particulièrement révélateur. Ichiro, Etsu, Hinae et Jin possèdent une capacité différente à atteindre son estime d'elle-même. Elle aimerait prétendre que le regard d'un autre n'a aucune importance ; sa réaction à Jin démontre le contraire. Le dernier RP montre une évolution vers un questionnement moins défensif, sans établir qu'elle ait renoncé à toutes ses convictions.
 
 ## Idéologie et philosophie
+
+[[viz:radar]]
+
+[[viz:ideology-values]]
+
+[[viz:ideology-methods]]
 
 Les évaluations sont des lectures des comportements et paroles attestés, non des mesures objectives. Elles portent sur les ères documentées ; les périodes absentes ne sont pas extrapolées.
 
@@ -218,6 +226,8 @@ Le conflit entre la valeur du but et celle des moyens reste ouvert. Bakura parta
 ## Relations
 
 [[viz:network]]
+
+[[viz:relation-importance]]
 
 **Gaikotsu Ichiro et Kiseki.** Ichiro transmet des compétences, freine la précipitation de sa sœur et représente un regard dont elle recherche l'approbation. Kiseki matérialise la persistance des liens au retour à Kiri. Le destin du père constitue, indépendamment de ces liens, une source de traumatisme et d'identification au clan.
 
@@ -294,6 +304,8 @@ Bakura est un personnage dont la trajectoire oppose constamment l'ambition d'acc
 
 ## Évaluation narrative
 
+[[viz:scores]]
+
 La notation est provisoire et indépendante du volume de RPs ou de l'absence de fin. Les 12 critères sont appréciés sur les éléments disponibles.
 
 | Critère | Note | Justification |
@@ -311,6 +323,6 @@ La notation est provisoire et indépendante du volume de RPs ou de l'absence de 
 | Impact narratif | 9,2 | Participation au sacrifice de Kitaï, à la guerre et aux dilemmes du vampirisme, sans lui attribuer les actes des autres. |
 | Construction de l’arc narratif à ce jour | 9,1 | Les étapes se répondent et ouvrent une interrogation cohérente ; les transitions peu documentées sont signalées sans assimiler absence de fin à défaut narratif. |
 
-## Références
+## Couverture et limites des sources
 
 L'index fourni comporte 39 sujets et l'export contient les 39 sujets, 103 pages et 1 116 entrées, dont 354 messages attribués à Gaikotsu Bakura. Les entrées techniques ont été recoupées à partir des blocs HTML. Le fichier indique 22 demandes de pages supplémentaires en erreur et complete=false ; certaines peuvent correspondre à des fins de pagination, mais elles ne sont pas présumées sans contrôle. Les dates proposées sont indicatives, déduites des âges de flashback et de l'âge de 36 ans en l'an 8. Les intitulés anciens des flashbacks sont conservés sans double conversion. Les 39 RPs sont référencés et traités dans la biographie. Les 39 ancres de l'index sont présentes dans les messages exportés ; aucune interruption interne de la pagination n'a été détectée. Les 22 erreurs concernent des demandes de pages postérieures à la dernière page obtenue, ce qui ne permet toutefois pas de certifier la totalité des fins de sujet. Les lacunes, ambiguïtés et différences de point de vue ne sont pas comblées par des événements inventés.
