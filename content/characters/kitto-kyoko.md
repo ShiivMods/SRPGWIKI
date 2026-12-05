@@ -208,12 +208,6 @@ Kyoko réside à Tsuyo, où elle partage ses activités avec Uzumaki Miyuka. Ell
 
 Kyoko soupçonne rapidement leur identité et leur lien avec un espion connu sous le nom de Hazeka. Elle choisit d'entretenir l'incertitude sur les informations qu'elle détient, puis de les retrouver dans la cachette concernée. La discussion avec Kotaro se prolonge autour de leurs visions respectives du village, de la paix et des moyens de transformer le monde. Elle ne cherche plus à lui prouver qu'elle reste loyale à Konoha : puisqu'il la considère comme une ennemie, elle accepte désormais cette opposition. [Deux marchands à Tsuyo](#rp-3482), [Vérité subjective](#rp-3527)
 
-#### Les anomalies du désert
-
-Lors d'une expédition de Konohajins consacrée aux bouleversements du désert, Kyoko observe une partie des événements avec Miyuka. Elles assistent à un affrontement particulièrement meurtrier impliquant notamment Chikara Hikaru, Chikara Oni, Uzumaki Tetsuko, Uzumaki Kimino et des Kirishitan.
-
-Malgré son opposition à Konoha, Kyoko refuse de profiter de cette situation pour s'en prendre à Hikaru et Tetsuko. Elle les considère encore comme des personnes dont elle souhaiterait améliorer l'avenir, tandis que Miyuka ne partage pas nécessairement cette retenue. Elles quittent les environs pour retrouver Kohana. [Énigmes du Désert](#rp-3426)
-
 #### La rencontre de Miwaku Kohana
 
 Kyoko participe à une opération dans le nord de la forêt, autour d'une mine et de ses environs. Une équipe de Konoha composée notamment de Chikara Karasu, Chikara Shirokuma et Miwaku Kohana est chargée d'intercepter un groupe de bandits. La rencontre débouche sur une confrontation avec Kyoko.
@@ -223,6 +217,12 @@ La jeune Miwaku, élevée en partie à Konoha, suscite l'intérêt de Kyoko. Cel
 Kyoko rejoint ensuite Miyuka avec sa nouvelle compagne. L'association des trois femmes se construit autour d'un rejet commun des contraintes imposées par le monde ninja, mais leurs motivations restent distinctes. Kyoko ne présente pas immédiatement leurs relations comme des liens de confiance absolue. Elle reconnaît néanmoins que chacune peut protéger les autres tant que leurs intérêts convergent. [Psychopathe, hédoniste et meurtrière](#rp-3478)
 
 Dans leur demeure de Tsuyo, équipée d'un dojo souterrain, Kyoko évoque plus explicitement la dette qu'elle estime avoir envers Miyuka. Sans elle, affirme-t-elle, elle serait morte. Miyuka trouve dans son projet la perspective d'une existence plus libre et plus riche, tandis que Kyoko refuse de fonder leur coopération sur une loyauté qu'elle considère comme incertaine. [Un banal échange](#rp-3548)
+
+#### Les anomalies du désert
+
+Lors d'une expédition de Konohajins consacrée aux bouleversements du désert, Kyoko observe une partie des événements avec Miyuka. Elles assistent à un affrontement particulièrement meurtrier impliquant notamment Chikara Hikaru, Chikara Oni, Uzumaki Tetsuko, Uzumaki Kimino et des Kirishitan.
+
+Malgré son opposition à Konoha, Kyoko refuse de profiter de cette situation pour s'en prendre à Hikaru et Tetsuko. Elle les considère encore comme des personnes dont elle souhaiterait améliorer l'avenir, tandis que Miyuka ne partage pas nécessairement cette retenue. Elles quittent les environs pour retrouver Kohana. [Énigmes du Désert](#rp-3426)
 
 #### Chikara Saori et les victimes des Minashigo
 
@@ -503,3 +503,51 @@ Elle relie ces domaines par son itinéraire, sans en être l'unique protagoniste
 À la dernière étape connue de son parcours, Kyoko revient vers Kinchū avec l'épée de Wattan. Elle n'a pas encore révélé comment elle compte exploiter les découvertes de son périple. Son interrogation sur le cube d'or et sur la création d'une voie propre demeure ouverte.
 
 Les recherches relatives à la Prêtresse, aux conséquences du Kakusei et au rôle des pierres d'énergie ne sont pas closes. Les relations de Kyoko avec Kazuko et Kohana continuent de soulever la question de leurs objectifs respectifs. Le déplacement de Mai vers le sud introduit une nouvelle interrogation concernant l'action de l'Empire.
+
+## Conclusion
+
+*Analyse critique du personnage et de son parcours à ce jour.*
+
+### Une émancipation qui ne s'achève jamais
+
+À mon sens, la principale réussite de Kitto Kyoko tient à la continuité d'un personnage dont les convictions, les appartenances et les méthodes se transforment pourtant profondément. La jeune fille qui reçoit le sabre de Shizure et l'exécutrice qui s'interroge sur la possibilité de remodeler le monde ne défendent plus le même ordre, mais elles partagent une même exigence : leur existence doit permettre à d'autres de vivre. Kyoko change de réponse sans jamais véritablement abandonner cette question.
+
+Son enfance est essentielle à cette lecture. Elle ne commence pas son histoire comme une révolutionnaire ni comme une combattante désabusée. Elle admire son père, souhaite rendre sa mère fière, s'intéresse aux autres habitants de Konoha et cherche à offrir un avenir à sa sœur. Ses ambitions martiales lui donnent le sentiment de pouvoir agir sur le monde. Cette dimension quotidienne rend son évolution ultérieure crédible : ses convictions ne surgissent pas d'une révélation isolée, mais d'une succession d'expériences qui rendent de plus en plus difficile la conciliation de ses valeurs avec les institutions auxquelles elle appartient.
+
+L'originalité de sa désertion réside moins dans la rupture avec Konoha que dans sa volonté initiale de vérifier ce qu'elle ignore. Elle ne quitte pas immédiatement le village pour le détruire. Elle cherche d'abord à comprendre pourquoi les populations extérieures portent sur lui un regard si différent du sien. Ses rencontres avec Tsuyoshi, les habitants de Koya et Masashi déplacent progressivement le problème : de la politique d'un village à l'organisation des clans, puis de l'organisation des clans aux propriétés mêmes du chakra. Cette progression donne à son ambition métaphysique des racines humaines et historiques.
+
+### Le poids des pertes et l'impossibilité de s'autoriser une autre vie
+
+Le paradoxe psychologique le plus intéressant de Kyoko est qu'elle revendique la liberté tout en s'accordant très peu le droit de disposer de sa propre existence. La promesse faite à Shizure inscrit le devoir au cœur de son identité. Le sacrifice qu'elle attribue à Wattan, puis les morts de Sayuri et de Minori, lui donnent d'autres raisons de considérer l'abandon de sa quête comme une faute. Elle peut remettre en question le contenu de ses obligations sans parvenir à renoncer à l'idée qu'elle doit en avoir une.
+
+La conversation avec Itsuki dans [Question d'avenir](#rp-3439) est, de ce point de vue, l'une des scènes les plus révélatrices. Il ne lui propose ni un nouvel ordre politique ni une solution au problème du chakra : il lui propose simplement de vivre. Kyoko ne paraît plus capable d'envisager cette possibilité indépendamment de ce qu'elle a perdu. Il serait néanmoins réducteur d'expliquer chacune de ses décisions par la culpabilité. Sa curiosité, son intelligence et son expérience lui fournissent également de véritables raisons de poursuivre ses recherches. La force du personnage réside dans l'imbrication de ces motivations, plutôt que dans une cause psychologique unique.
+
+### La contradiction morale de l'exécutrice
+
+Kyoko devient particulièrement intéressante lorsque son ambition cesse d'être uniquement un discours contestataire et se heurte aux responsabilités du pouvoir. Dans [Les dures Lois de l'Empire](#rp-3596), elle demande à d'anciennes kunoïchi une soumission qu'elle avait refusée pour elle-même lors de sa désertion. Ce rapprochement ne signifie pas que les deux situations sont identiques, ni que Kyoko a simplement renié ses convictions. Elle considère les restrictions impériales comme un moyen de protéger la population contre les conséquences du chakra. Cependant, son intention ne suffit pas à effacer la contrainte exercée sur celles qu'elle poursuit.
+
+C'est précisément cette tension qui me paraît donner de la profondeur à sa complexité morale. Kyoko n'est ni une héroïne dont chaque acte serait justifié par la noblesse du but, ni une antagoniste dont les convictions ne seraient qu'un prétexte à la violence. Elle est capable de sincérité, de discernement et de sollicitude, mais aussi de faire primer une conception du bien collectif sur l'autonomie d'autres individus. Son engagement dans l'Empire rend visible le danger propre à son idéal : vouloir libérer l'humanité peut conduire à décider pour elle de ce que la liberté doit signifier.
+
+### Des relations qui empêchent l'idéal de devenir abstrait
+
+Les liens personnels donnent à cette contradiction une dimension concrète. Wattan représente une protection qui a eu un prix ; Eiko rappelle à Kyoko qu'une existence utile ne passe pas nécessairement par la puissance ; Hikaru et Aïma incarnent des possibilités de vie qui ne se confondent pas avec son projet. Miyuka lui oppose des intérêts et des méthodes distincts, tandis que Masashi enrichit sa compréhension du monde sans pouvoir décider à sa place de l'usage qu'elle en fera.
+
+Kohana constitue à mes yeux l'une des réponses les plus intéressantes de Kyoko à son propre héritage. Lorsqu'elle lui offre Furaingusōdo dans [Héritage familial](#rp-3638), elle reconnaît une famille fondée sur le choix plutôt que sur la seule filiation. La scène fait écho à la transmission du sabre par Shizure, tout en transformant son sens. Il ne faut toutefois pas idéaliser leur relation : Kyoko reste une supérieure, une enseignante et une personne dont les décisions exposent Kohana à des responsabilités et à des risques. Cette coexistence de l'affection et de l'autorité est plus riche qu'une simple opposition entre le passé et le présent.
+
+### Une ambition métaphysique qui met ses principes à l'épreuve
+
+La confrontation avec le corps de Wattan et les révélations de [La fin du périple](#rp-3643) réunissent plusieurs dimensions de son histoire. La mémoire familiale, la violence du chakra, les connaissances acquises auprès de Masashi et la question du déterminisme se rejoignent dans une même situation. Ce qui était autrefois le refus d'un avenir décidé par son clan devient le refus d'un avenir décidé par les puissances qui auraient façonné le monde.
+
+À mon avis, la question la plus forte posée par cet arc n'est pas de savoir si Kyoko possède la puissance nécessaire pour créer un autre monde. Elle est de savoir si sa conception de la liberté résisterait à la possibilité d'imposer elle-même une nouvelle organisation de l'existence. Si elle en venait à reproduire le geste des êtres dont elle conteste l'autorité, le conflit ne serait plus seulement extérieur : il opposerait les deux principes les plus importants de son propre parcours. Le récit actuel pose cette question sans en établir la réponse.
+
+### Appréciation générale
+
+Je considère Kyoko comme un personnage particulièrement abouti dans l'articulation entre trajectoire intime, convictions politiques et interrogation philosophique. Ses changements successifs de position restent compréhensibles parce que les scènes ordinaires de sa jeunesse, ses échecs, les personnes qu'elle rencontre et les conséquences de ses actes conservent une influence perceptible sur ses choix. Le récit ne se contente pas de lui attribuer des idées complexes : il la place régulièrement dans des situations où ces idées deviennent difficiles à appliquer.
+
+Sa construction présente aussi des limites. L'ellipse entre l'an 0 et les premières scènes impériales laisse une partie de sa transformation institutionnelle moins directement observable que sa désertion. Certaines découvertes métaphysiques demandent également d'être confrontées à d'autres points de vue avant d'être considérées comme des vérités sur le monde. Enfin, la densité de ses enjeux philosophiques gagne à rester ancrée dans les liens et les expériences humaines qui leur ont donné naissance.
+
+La réussite narrative de Kyoko ne dépend donc ni de son rang ni de l'ampleur de ses pouvoirs. Elle tient à une contradiction maintenue au fil de son histoire : une femme qui souhaite que les autres puissent choisir leur vie, mais qui peine à concevoir la sienne autrement que comme une responsabilité envers eux. C'est cette tension, et non une issue que le récit n'a pas encore établie, qui fonde mon appréciation du personnage.
+
+## Évaluation narrative
+
+[[viz:scores]]

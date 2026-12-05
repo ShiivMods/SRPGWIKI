@@ -30,3 +30,17 @@ test('le site compile et les fiches du catalogue existent',()=>{
  assert.match(html,/id="resume"/);
  assert.match(html,/Kitto Kyoko/);
 });
+
+test('la fiche de Kyoko restitue la chronologie corrigée et la note harmonisée',()=>{
+ const html=readFileSync(new URL('../dist/personnages/kitto-kyoko/index.html',import.meta.url),'utf8');
+ const kohana=html.indexOf('id="la-rencontre-de-miwaku-kohana"'),desert=html.indexOf('id="les-anomalies-du-desert"');
+ assert.ok(kohana>=0 && desert>kohana);
+ assert.match(html,/<dt>Note narrative générale<\/dt><dd class="score">9,6 \/ 10<\/dd>/);
+ assert.ok(html.indexOf('id="conclusion"')>=0 && html.indexOf('id="evaluation-narrative"')>html.indexOf('id="conclusion"'));
+ assert.match(html,/data-viz="scores"/);
+ assert.doesNotMatch(html,/Vérification du corpus|RPs étudiés/);
+ const n=JSON.parse(readFileSync(new URL('../data/characters/kitto-kyoko/narrative.json',import.meta.url),'utf8'));
+ const method=JSON.parse(readFileSync(new URL('../data/methodology.json',import.meta.url),'utf8'));
+ assert.equal(mean(n.scores,method.criteria),9.6);
+ assert.equal(Math.round(Object.values(n.scores).reduce((a,b)=>a+b,0)*10)/10,114.9);
+});

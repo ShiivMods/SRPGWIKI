@@ -1,5 +1,18 @@
 {
-  "scores": {},
+  "scores": {
+    "Construction du personnage": 9.6,
+    "Cohérence psychologique": 9.4,
+    "Évolution idéologique": 9.8,
+    "Profondeur psychologique": 9.7,
+    "Qualité des relations": 9.4,
+    "Complexité morale": 9.8,
+    "Originalité": 9.2,
+    "Symbolisme": 9.7,
+    "Qualité d’écriture": 9.2,
+    "Intégration au lore": 9.7,
+    "Impact narratif": 9.8,
+    "Construction de l’arc narratif à ce jour": 9.6
+  },
   "psychology": [],
   "eras": [
     {
@@ -99,5 +112,6 @@
         ]
       ]
     }
-  }
+  },
+  "scoreProvenance": "Évaluation harmonisée fournie par l’utilisateur, réintégrée à sa demande. Pas une nouvelle notation exhaustive."
 }

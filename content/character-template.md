@@ -40,6 +40,10 @@
 
 ## Intrigues en cours
 
+## Conclusion
+
+*Analyse critique et appréciation du parcours à ce jour, distinctes des faits biographiques. Ne pas présumer de son dénouement.*
+
 ## Évaluation narrative
 
 [[viz:scores]]
