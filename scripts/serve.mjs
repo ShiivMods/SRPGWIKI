@@ -5,6 +5,7 @@ import {fileURLToPath} from 'node:url';
 import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
 const project=fileURLToPath(new URL('../',import.meta.url));
+const local=true;
 const root=path.resolve(project,'dist');
 const run=promisify(execFile);
 const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.jpg':'image/jpeg','.jpeg':'image/jpeg'};
@@ -18,6 +19,7 @@ async function fingerprint(){
    }
  }
  for(const folder of ['data','content','assets','scripts'])await walk(path.join(project,folder));
+ if(local){for(const name of ['observations.json','connaissances.json']){const f=path.join(project,'.local-techniques',name),st=await fs.stat(f).catch(()=>null);if(st)entries.push([f,st.mtimeMs,st.size]);}}
  return JSON.stringify(entries);
 }
 let built=null, queue=Promise.resolve();
