@@ -88,6 +88,23 @@
       "added": 420,
       "newTechniques": 74,
       "conflicts": 0
+    },
+    {
+      "name": "Gaikotsu Bakura",
+      "mode": "Archives RP indexées (blocs HTML avec techniques)",
+      "exportedAt": "2026-12-05T15:57:09.870Z",
+      "topics": 39,
+      "pages": 103,
+      "exportComplete": false,
+      "exportErrors": 22,
+      "expected": 131,
+      "received": 131,
+      "parsed": 131,
+      "unreadable": 0,
+      "observations": 214,
+      "added": 136,
+      "newTechniques": 21,
+      "conflicts": 0
     }
   ],
   "techniques": [
@@ -120,6 +137,13 @@
       "description": "D'un simple geste, l'utilisateur peut ordonner à son propre sang de se solidifier pour le protéger. De part son immédiateté, cette technique n'est pas une protection de renom, mais elle permet aisément de bloquer des projectiles de petites tailles."
     },
     {
+      "id": "16",
+      "category": "Kenketsu",
+      "name": "Kihou no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur s'enferme dans une bulle protectrice formée de son sang, ici il est coupé du monde et dispose d'une réserve d'oxygène. Il peut rester méditer plusieurs heures et régénérer une partie de son chakra. Cependant, il est possible de briser la bulle depuis l'extérieur."
+    },
+    {
       "id": "17",
       "category": "Kenketsu",
       "name": "Yubi no Jutsu",
@@ -132,6 +156,13 @@
       "name": "Kyouki no Jutsu",
       "rank": "Rang B",
       "description": "Après plusieurs signes incantatoires, l'utilisateur est capable de démultiplier son propre sang afin de créer une masse importante. Suite à ça, cette quantité énorme de liquide se solidifie pour finir par s'écraser sur l'adversaire. Le liquide rougeâtre perd ensuite en volume pour reprendre la quantité avant la démultiplication."
+    },
+    {
+      "id": "19",
+      "category": "Kenketsu",
+      "name": "Hiryuu no Jutsu",
+      "rank": "Rang A",
+      "description": "Cette technique est sûrement la plus coûteuse en terme de ressource du clan Kenketsu. En usant d'énormément de sang et de Chakra, l'utilisateur est capable de créer plusieurs dragons de sang (3 au maximum). Chacun est totalement indépendant et attaque automatiquement chaque chose réellement vivante dans le secteur (Un Kenketsu ne l'étant plus vraiment). La chose est capable de durcir ou non des parties de son corps. Ce jutsu exige de nombreuses incantations."
     },
     {
       "id": "20",
@@ -183,11 +214,25 @@
       "description": "L'utilisateur fait jaillir, de part et d'autre, de son corps des pointes osseuses. L'utilisateur dispose de bien plus de pointes que le Mai no Jutsu. L'attaquer au Taijutsu devient difficile."
     },
     {
+      "id": "36",
+      "category": "Kaguya",
+      "name": "Omotai no Jutsu",
+      "rank": "Rang B",
+      "description": "Arme très lourde du clan Kaguya. Les rumeurs disent qu'elle pourrait détruire n'importe quel bouclier."
+    },
+    {
       "id": "39",
       "category": "Kaguya",
       "name": "Mai no Jutsu",
       "rank": "Rang C",
       "description": "L'utilisateur fait jaillir, de son corps, des pointes osseuses."
+    },
+    {
+      "id": "40",
+      "category": "Kaguya",
+      "name": "Zou no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur fait pousser des \"cornes\" sur son dos. Le but est d'essayer d'empaler l'adversaire."
     },
     {
       "id": "41",
@@ -197,11 +242,25 @@
       "description": "Suite à ce jutsu, l'utilisateur ne sent plus vraiment la douleur pendant une heure. C'est un avantage comme un désavantage. Il est en incapacité de connaître ses limites."
     },
     {
+      "id": "44",
+      "category": "Kaguya",
+      "name": "Kaguhatsu no Jutsu",
+      "rank": "Rang C",
+      "description": "Après l'exécution d'une technique Kaguya, l'utilisateur décide d'exploser les os \"crées\", ceci permet, par la même occasion de limiter la vision de l'adversaire. Celle-ci ne dure qu'un court instant."
+    },
+    {
       "id": "45",
       "category": "Kaguya",
       "name": "Kaguya Bunshin no Jutsu",
       "rank": "Rang B",
       "description": "L'utilisateur double son squelette. Le \"clone\" osseux ne possède donc pas l'apparence de l'utilisateur. Un clone max simultanément. Le clone ne peut qu'utiliser des techniques du clan, de rang C maximum. Un clone ne sait pas parler."
+    },
+    {
+      "id": "46",
+      "category": "Kenketsu",
+      "name": "Chihasaki no Jutsu",
+      "rank": "Rang C",
+      "description": "Suite à quelques mudras, l'utilisateur forme, à l'aide de son sang, une lame courbée particulièrement tranchante. Cette arme découpe, avec une grande aisance, bien des matières (impossible de couper du métal !)."
     },
     {
       "id": "47",
@@ -302,6 +361,13 @@
       "description": "Cette technique crée un clone fait de boue. Comme il est fait de boue, il peut continuer à se reformer et à reprendre sa forme originale. Il est donc nécessaire de le détruire en son intégralité pour le vaincre. Le clone ne sait pas parler. Il est doté d'une intelligence propre, il n'est donc pas contrôlé. En termes de capacité physique, le clone n'est pas un génie, il va tenter d'étreindre son adversaire afin de l'immobiliser. Il est possible de faire jusqu'à 4 clones de boue, mais ils ne peuvent malheureusement pas user du Ninjutsu."
     },
     {
+      "id": "71",
+      "category": "Doton",
+      "name": "Pikishi no Jutsu",
+      "rank": "Rang C",
+      "description": "Le principe est d'extraire des piques de roches et de les envoyer en direction de l'adversaire. Ceux-ci ne peuvent causer que des saignements."
+    },
+    {
       "id": "72",
       "category": "Doton",
       "name": "Daunishi no Jutsu",
@@ -351,6 +417,13 @@
       "description": "Après avoir posé la main sur le sol, des piques sortent du sol en direction de l'adversaire. Ils sont nombreux et plutôt larges. Malheureusement, l'attaque reste prévisible."
     },
     {
+      "id": "84",
+      "category": "Doton",
+      "name": "Chiirou no Jutsu",
+      "rank": "Rang B",
+      "description": "L'utilisateur compose des mudras pour provoquer un glissement de terrain. Que le terrain soit en montée ou en descente, ce jutsu peut fonctionner via le Chakra de l'utilisateur. Cette technique ne possède pas l'objectif de tuer l'adversaire, mais plutôt de l'éloigner... Attention, celui-ci ne fonctionnera pas deux fois sur le même ennemi, il comprendra bien vite qu'il peut vous atteindre avec un bon niveau en Taijutsu ou via un Ninjutsu."
+    },
+    {
       "id": "85",
       "category": "Doton",
       "name": "Kemuri no Jutsu",
@@ -370,6 +443,13 @@
       "name": "Anaakeki no Jutsu",
       "rank": "Rang C",
       "description": "Cette technique permet de créer un trou plutôt profond. Selon le chakra dépensé, l'attaque est plus ou moins prévisible."
+    },
+    {
+      "id": "90",
+      "category": "Doton",
+      "name": "Kage Doton Bunshin no Jutsu",
+      "rank": "Rang B",
+      "description": "Cette technique crée des clones qui sont faits de roche, après qu'il fut expulsé de la bouche de l'utilisateur. Contrairement à d'autres clones, ceux générés par cette méthode ne disparaissent pas lorsqu'on les frappe. Pour en détruire un, il faut littéralement le briser (très aisé avec du Raiton). Un clone ne peut utiliser son Chakra. Jutsu relativement énergivore. Jusqu'à 3 clones max."
     },
     {
       "id": "91",
@@ -477,6 +557,13 @@
       "description": "Le ninja crée une épée d'eau hautement compressée à partir de l'humidité de l'air."
     },
     {
+      "id": "123",
+      "category": "Suiton",
+      "name": "Goshokuzame no Jutsu",
+      "rank": "Rang A",
+      "description": "Le ninja pose sa main sur l'eau et forme des requins d'eau (5 max) qui attrapent l'ennemi et le plongent dans l'eau."
+    },
+    {
       "id": "124",
       "category": "Suiton",
       "name": "Suiryuudan no Jutsu",
@@ -531,6 +618,20 @@
       "name": "Houmatsu Rappa",
       "rank": "Rang C",
       "description": "L'utilisateur crache une grande quantité d'écume. Dans celle-ci, une personne ne possédant pas cette technique possède un certain mal à se déplacer et à attaquer au corps à corps. Cela ne veut pas dire qu'il est en est incapable."
+    },
+    {
+      "id": "133",
+      "category": "Suiton",
+      "name": "Suiryuuben no Jutsu",
+      "rank": "Rang B",
+      "description": "Le ninja peut faire sortir de l'eau des fils (d'eau) qui viendront entourer l'ennemi pour l'immobiliser."
+    },
+    {
+      "id": "134",
+      "category": "Suiton",
+      "name": "Ryukami no Jutsu",
+      "rank": "Rang A",
+      "description": "Suite à l'incantation, le dragon sort d'une source d'eau. Son objectif est d'avaler l'adversaire (afin de le noyer dans son corps). Sa composition est plus gluante que l'eau, en sortir demande de la patience."
     },
     {
       "id": "136",
@@ -636,6 +737,13 @@
       "name": "Hitate no Jutsu",
       "rank": "Rang B",
       "description": "Ce jutsu n'est pas très puissant, mais malgré tout très pratique. En peu de mudra, l'utilisateur est capable de cracher une flamme moyenne. Le but étant d'éloigner un ennemi attaquant au corps à corps. Attention, ce jutsu ne peut servir à de trop nombreuses reprises contre le même adversaire, il est très prévisible et il suffit de savoir correctement s'orienter pour passer outre. Cette technique n'est absolument pas un bouclier, mais plutôt une technique de dissuasion. Ce subterfuge ne fonctionne que sur un ninja possédant plus ou moins votre niveau en Taijutsu. De plus, un utilisateur de cette technique est capable de la reconnaître très facilement."
+    },
+    {
+      "id": "166",
+      "category": "Katon",
+      "name": "Hishuriken no Jutsu",
+      "rank": "Rang C",
+      "description": "Cette technique consiste à lancer des shuriken enflammés provoquant ainsi plus de dégâts. L'utilisateur crache préalablement une flamme et use de ses Shuriken afin de les enflammer. À l'aide de ce jutsu, la puissance des shuriken augmente considérablement. Ceci peut aussi s'effectuer avec des Shuriken plus imposants."
     },
     {
       "id": "168",
@@ -764,6 +872,13 @@
       "description": "Cette technique permet de faire oublier les 24 dernières heures à la cible."
     },
     {
+      "id": "224",
+      "category": "Genjutsu",
+      "name": "Genhenkei no Jutsu",
+      "rank": "Rang B",
+      "description": "Cette technique permet d'intimider l'adversaire en modifiant à ses yeux l'apparence des adversaires ou des alliés."
+    },
+    {
       "id": "225",
       "category": "Genjutsu",
       "name": "Nakatsugi no Jutsu",
@@ -797,6 +912,13 @@
       "name": "Henge no Jutsu",
       "rank": "Rang C",
       "description": "Le Henge no Jutsu permet à son utilisateur de prendre une autre forme à l'aide de son chakra. Ce jutsu est imparfait, il est impossible d'avoir le même chakra que l'homme copié. Plus l'utilisateur se spécialise en Genjutsu et plus le Henge se perfectionne. Effectivement, lorsque l'utilisateur est faible, la ressemblance n'est pas parfaite ; grain de beauté, couleur des yeux, etc..."
+    },
+    {
+      "id": "234",
+      "category": "Hyoton",
+      "name": "Ryuhyu no Jutsu",
+      "rank": "Rang B",
+      "description": "L'utilisateur fabrique un dragon de neige, son seul objectif est de s'écraser contre l'adversaire. Le dragon de neige contient de petits pics de glace extrêmement coupants. Comme la plupart des jutsu Hyoton, le monstre de glace n'est pas indépendant, l'utilisateur doit donc le voir pour en user. Chaque changement de direction exige un mudra."
     },
     {
       "id": "239",
@@ -939,6 +1061,13 @@
       "description": "La salive de l'utilisateur est un terrible poison. Si celui-ci pénètre dans le corps d'un autre individu, la victime sera désorientée, son pouls augmentera et sa perception des distances sera de plus en plus faussée."
     },
     {
+      "id": "349",
+      "category": "Hattori",
+      "name": "Dokutakurami no Jutsu",
+      "rank": "Rang A",
+      "description": "Suite à l'utilisation du « Dokutsumumu no Jutsu », au toucher, l'utilisateur est capable d'injecter du poison directement dans le corps adverse. Le poison se propage lentement et il est difficile de s'en débarrasser (voir quasi-impossible) totalement. Si l'utilisateur n'est pas rapidement traité (quelques jours/mois), le poison peut atteindre son cœur. Il est nécessaire d'être traité par une technique de soin de rang A. Le poison fatigue le corps adverse et la perception des distances est lourdement infectée. Le jutsu a un réel impact lors du combat."
+    },
+    {
       "id": "352",
       "category": "Tama",
       "name": "Hitorigoto no jutsu",
@@ -988,11 +1117,25 @@
       "description": "Le ninja génère de fins fils de chakra partant de l’extrémité de ses doigts (donc 10 fils de chakra au maximum, 1 seul fil au minimum). Malgré cette finesse, ils sont relativement solides. L'utilisateur peut les manipuler comme il le souhaite (ainsi que les diriger). Plus ils seront longs et plus la consommation sera grande. Ces fils de chakra peuvent avoir de nombreuses utilisations, mais il n’est pas possible d’immobiliser un ennemi."
     },
     {
+      "id": "382",
+      "category": "Chikara",
+      "name": "Shibaru no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur est capable de transmettre du chakra mais nécessite d’avoir un contact physique avec le récepteur. La quantité de chakra est limitée à la prochaine attaque du récepteur. Ne demande pas de canalisation, le chakra est visible par tous les adversaires puisqu’il vient entourer le récepteur soit partiellement (dans le cadre d’une attaque localisée, par exemple un coup de poing), soit entièrement (dans le cadre d’une attaque généralisée, par exemple pour effectuer un jutsu d’affinité élémentaire)."
+    },
+    {
       "id": "383",
       "category": "Chikara",
       "name": "Chikara Bunshin no Jutsu",
       "rank": "Rang C",
       "description": "L'utilisateur génère un clone de sa personne. Celui-ci ressemble parfaitement à l’original. L'utilisateur peut le contrôler ou non (indépendance possible) mais, le clone ne pourra se battre qu'au corps à corps (1 clone max sur le terrain par combattant). Le clone Chikara est en capacité de parler. Il est impossible de distinguer le faux de l’original, même en ayant des capacités de senseur"
+    },
+    {
+      "id": "384",
+      "category": "Chikara",
+      "name": "Oumatsu no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur est capable de produire du chakra invisible à l’œil nu afin d’allonger la taille d'une arme physique de 10% (ne fonctionne pas avec une arme générée, si vous prenez une arme de 2m de longueur, il est possible d’allonger la taille de 20cm etc.). Le chakra est détectable par des ninjas ayant des capacités de senseur. Le chakra produit permet d’allonger la longueur de l’arme mais ne garde pas le même potentiel létal car les capacités incisives sont légèrement inférieures à celle d’une arme physique. Il est possible d’utiliser cette technique sur tout type d’arme, de corps à corps ou de lancer. Concernant les projectiles, il faut composer des mudras pour chaque arme lancée."
     },
     {
       "id": "386",
@@ -1042,6 +1185,13 @@
       "name": "KaguMawasu no Jutsu",
       "rank": "Rang B",
       "description": "L'utilisateur tourne sur lui-même de nombreux petits jalons d'os sortent de son corps. Ils mesurent approximativement 20 centimètres."
+    },
+    {
+      "id": "396",
+      "category": "Kaguya",
+      "name": "KanPekiMai no Jutsu",
+      "rank": "Rang A",
+      "description": "Même principe que le Mai no Jutsu et du OoMai no Jutsu. Cette fois-ci, les épines sont bien plus nombreuses et l'utilisateur peut les allonger au besoin. L'avantage de ce jutsu est de pouvoir l'utiliser via un seul et unique signe d'incantation."
     },
     {
       "id": "398",
@@ -2304,11 +2454,25 @@
       "description": "Sans être un expert en médecine, le Shinobi peut user d'un kit de soin préalablement confectionné par des experts en médecine. Le ninja sait s'en servir, il a été formé pour cela. Bien que très pratique, ce kit de soin n'est qu'un moyen de réparer des coupures peu profondes. Il ne remplace absolument pas les soins procurés par un médecin."
     },
     {
+      "id": "908",
+      "category": "Hyoton",
+      "name": "Kuro Hyoton",
+      "rank": "Kinjutsu",
+      "description": "Le Kuro Hyoton est un art interdit. Il nécessite de tuer le personnage d'un autre joueur en le congelant. Après cette action, le ninja peut débloquer le Kuro Hyoton. Cette technique vous permet de rendre indépendant les monstres de glace du Hyoton. Le Kuro Hyoton devient naturellement attiré par le sang chaud autour de lui, il ne fait plus distinction des alliés comme des ennemis. Les structures de glace deviennent très solides."
+    },
+    {
       "id": "913",
       "category": "Hyoton",
       "name": "Aisupikku no Jutsu",
       "rank": "Rang B",
       "description": "Après très peu de mudras, le ninja est capable, en posant sa main droite au sol, de créer de la glace au niveau de ses pieds et d'envoyer plusieurs énormes pics de glace sur son adversaire."
+    },
+    {
+      "id": "914",
+      "category": "Hyoton",
+      "name": "Kōrihashira no Jutsu",
+      "rank": "Rang A",
+      "description": "Après plusieurs mudras, l'utilisateur est capable de créer une centaine de piliers de glace et d'attaquer l'adversaire avec ceux-ci. Ce jutsu est très énergivore et très puissant. Les piliers ne sont pas indépendants et ils attaquent en ligne droite."
     },
     {
       "id": "927",
@@ -23688,6 +23852,1502 @@
       "url": "https://shinobi-rpg.ovh/38/p2/la-quete-des-gaikotsu.html#Msg348",
       "year": null,
       "techniqueId": "47"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "37595",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg37595",
+      "year": null,
+      "techniqueId": "1401"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "37595",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg37595",
+      "year": null,
+      "techniqueId": "1539"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "37595",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg37595",
+      "year": null,
+      "techniqueId": "1671"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "37721",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg37721",
+      "year": null,
+      "techniqueId": "234"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "37721",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg37721",
+      "year": null,
+      "techniqueId": "244"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "37721",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg37721",
+      "year": null,
+      "techniqueId": "908"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "37721",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg37721",
+      "year": null,
+      "techniqueId": "914"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "37786",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg37786",
+      "year": null,
+      "techniqueId": "124"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "37786",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg37786",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "37786",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg37786",
+      "year": null,
+      "techniqueId": "706"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "37786",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg37786",
+      "year": null,
+      "techniqueId": "1401"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "37786",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg37786",
+      "year": null,
+      "techniqueId": "1671"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "38143",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg38143",
+      "year": null,
+      "techniqueId": "349"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "38143",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg38143",
+      "year": null,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "38143",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg38143",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "38143",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg38143",
+      "year": null,
+      "techniqueId": "684"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "38305",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg38305",
+      "year": null,
+      "techniqueId": "132"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "38305",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg38305",
+      "year": null,
+      "techniqueId": "394"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "38305",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg38305",
+      "year": null,
+      "techniqueId": "396"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "38305",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg38305",
+      "year": null,
+      "techniqueId": "706"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "38305",
+      "url": "https://shinobi-rpg.ovh/3475/p1/au-sommet-de-l-echelle.html#Msg38305",
+      "year": null,
+      "techniqueId": "1671"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "20394",
+      "url": "https://shinobi-rpg.ovh/1886/p1/vaincue.html#Msg20394",
+      "year": null,
+      "techniqueId": "582"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Etsu",
+        "profileId": "192"
+      },
+      "message": "7134",
+      "url": "https://shinobi-rpg.ovh/587/p1/trouvailles-et-retrouvailles.html#Msg7134",
+      "year": null,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Etsu",
+        "profileId": "192"
+      },
+      "message": "7609",
+      "url": "https://shinobi-rpg.ovh/587/p3/trouvailles-et-retrouvailles.html#Msg7609",
+      "year": null,
+      "techniqueId": "408"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Sai",
+        "profileId": "179"
+      },
+      "message": "9840",
+      "url": "https://shinobi-rpg.ovh/587/p10/trouvailles-et-retrouvailles.html#Msg9840",
+      "year": null,
+      "techniqueId": "62"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Sai",
+        "profileId": "179"
+      },
+      "message": "9840",
+      "url": "https://shinobi-rpg.ovh/587/p10/trouvailles-et-retrouvailles.html#Msg9840",
+      "year": null,
+      "techniqueId": "166"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Sai",
+        "profileId": "179"
+      },
+      "message": "9923",
+      "url": "https://shinobi-rpg.ovh/587/p10/trouvailles-et-retrouvailles.html#Msg9923",
+      "year": null,
+      "techniqueId": "60"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Katakuna",
+        "profileId": "335"
+      },
+      "message": "8692",
+      "url": "https://shinobi-rpg.ovh/668/p1/poursuivre-l-entrainement.html#Msg8692",
+      "year": null,
+      "techniqueId": "126"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Katakuna",
+        "profileId": "335"
+      },
+      "message": "8946",
+      "url": "https://shinobi-rpg.ovh/668/p1/poursuivre-l-entrainement.html#Msg8946",
+      "year": null,
+      "techniqueId": "430"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Katakuna",
+        "profileId": "335"
+      },
+      "message": "9588",
+      "url": "https://shinobi-rpg.ovh/668/p2/poursuivre-l-entrainement.html#Msg9588",
+      "year": null,
+      "techniqueId": "430"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Katakuna",
+        "profileId": "335"
+      },
+      "message": "9685",
+      "url": "https://shinobi-rpg.ovh/668/p2/poursuivre-l-entrainement.html#Msg9685",
+      "year": null,
+      "techniqueId": "133"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "8880",
+      "url": "https://shinobi-rpg.ovh/705/p1/on-fait-bronzette.html#Msg8880",
+      "year": null,
+      "techniqueId": "118"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Heitai",
+        "profileId": "349"
+      },
+      "message": "9358",
+      "url": "https://shinobi-rpg.ovh/705/p2/on-fait-bronzette.html#Msg9358",
+      "year": null,
+      "techniqueId": "71"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Heitai",
+        "profileId": "349"
+      },
+      "message": "9358",
+      "url": "https://shinobi-rpg.ovh/705/p2/on-fait-bronzette.html#Msg9358",
+      "year": null,
+      "techniqueId": "82"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "9399",
+      "url": "https://shinobi-rpg.ovh/705/p2/on-fait-bronzette.html#Msg9399",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Etsu",
+        "profileId": "192"
+      },
+      "message": "4211",
+      "url": "https://shinobi-rpg.ovh/137/p3/devenir-genin-fb-an-6-p2.html#Msg4211",
+      "year": null,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "1877",
+      "url": "https://shinobi-rpg.ovh/190/p1/match-retour.html#Msg1877",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Aohime",
+        "profileId": "203"
+      },
+      "message": "1935",
+      "url": "https://shinobi-rpg.ovh/190/p1/match-retour.html#Msg1935",
+      "year": null,
+      "techniqueId": "41"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "1975",
+      "url": "https://shinobi-rpg.ovh/190/p1/match-retour.html#Msg1975",
+      "year": null,
+      "techniqueId": "117"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Aohime",
+        "profileId": "203"
+      },
+      "message": "2056",
+      "url": "https://shinobi-rpg.ovh/190/p1/match-retour.html#Msg2056",
+      "year": null,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "2093",
+      "url": "https://shinobi-rpg.ovh/190/p1/match-retour.html#Msg2093",
+      "year": null,
+      "techniqueId": "122"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Aohime",
+        "profileId": "203"
+      },
+      "message": "2097",
+      "url": "https://shinobi-rpg.ovh/190/p1/match-retour.html#Msg2097",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "2125",
+      "url": "https://shinobi-rpg.ovh/190/p1/match-retour.html#Msg2125",
+      "year": null,
+      "techniqueId": "127"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "2125",
+      "url": "https://shinobi-rpg.ovh/190/p1/match-retour.html#Msg2125",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Aohime",
+        "profileId": "203"
+      },
+      "message": "2327",
+      "url": "https://shinobi-rpg.ovh/190/p1/match-retour.html#Msg2327",
+      "year": null,
+      "techniqueId": "36"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Etsu",
+        "profileId": "192"
+      },
+      "message": "7607",
+      "url": "https://shinobi-rpg.ovh/190/p2/match-retour.html#Msg7607",
+      "year": null,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Ichiro",
+        "profileId": "158"
+      },
+      "message": "1086",
+      "url": "https://shinobi-rpg.ovh/87/p1/entrainement-avec-ichiro-fb.html#Msg1086",
+      "year": null,
+      "techniqueId": "126"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Ichiro",
+        "profileId": "158"
+      },
+      "message": "1203",
+      "url": "https://shinobi-rpg.ovh/87/p1/entrainement-avec-ichiro-fb.html#Msg1203",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "1204",
+      "url": "https://shinobi-rpg.ovh/87/p2/entrainement-avec-ichiro-fb.html#Msg1204",
+      "year": null,
+      "techniqueId": "123"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Ichiro",
+        "profileId": "158"
+      },
+      "message": "1208",
+      "url": "https://shinobi-rpg.ovh/87/p2/entrainement-avec-ichiro-fb.html#Msg1208",
+      "year": null,
+      "techniqueId": "134"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "1209",
+      "url": "https://shinobi-rpg.ovh/87/p2/entrainement-avec-ichiro-fb.html#Msg1209",
+      "year": null,
+      "techniqueId": "136"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "1214",
+      "url": "https://shinobi-rpg.ovh/87/p2/entrainement-avec-ichiro-fb.html#Msg1214",
+      "year": null,
+      "techniqueId": "120"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Ichiro",
+        "profileId": "158"
+      },
+      "message": "1664",
+      "url": "https://shinobi-rpg.ovh/87/p3/entrainement-avec-ichiro-fb.html#Msg1664",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "1756",
+      "url": "https://shinobi-rpg.ovh/87/p3/entrainement-avec-ichiro-fb.html#Msg1756",
+      "year": null,
+      "techniqueId": "117"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Ichiro",
+        "profileId": "158"
+      },
+      "message": "4889",
+      "url": "https://shinobi-rpg.ovh/87/p4/entrainement-avec-ichiro-fb.html#Msg4889",
+      "year": null,
+      "techniqueId": "122"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Ichiro",
+        "profileId": "158"
+      },
+      "message": "4889",
+      "url": "https://shinobi-rpg.ovh/87/p4/entrainement-avec-ichiro-fb.html#Msg4889",
+      "year": null,
+      "techniqueId": "126"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "4933",
+      "url": "https://shinobi-rpg.ovh/87/p4/entrainement-avec-ichiro-fb.html#Msg4933",
+      "year": null,
+      "techniqueId": "126"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "5024",
+      "url": "https://shinobi-rpg.ovh/87/p4/entrainement-avec-ichiro-fb.html#Msg5024",
+      "year": null,
+      "techniqueId": "125"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Ichiro",
+        "profileId": "158"
+      },
+      "message": "6201",
+      "url": "https://shinobi-rpg.ovh/87/p5/entrainement-avec-ichiro-fb.html#Msg6201",
+      "year": null,
+      "techniqueId": "126"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "6667",
+      "url": "https://shinobi-rpg.ovh/87/p5/entrainement-avec-ichiro-fb.html#Msg6667",
+      "year": null,
+      "techniqueId": "120"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Ichiro",
+        "profileId": "158"
+      },
+      "message": "7070",
+      "url": "https://shinobi-rpg.ovh/87/p5/entrainement-avec-ichiro-fb.html#Msg7070",
+      "year": null,
+      "techniqueId": "134"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "6233",
+      "url": "https://shinobi-rpg.ovh/497/p1/traque.html#Msg6233",
+      "year": null,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Hinae",
+        "profileId": "169"
+      },
+      "message": "6540",
+      "url": "https://shinobi-rpg.ovh/497/p2/traque.html#Msg6540",
+      "year": null,
+      "techniqueId": "384"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Hinae",
+        "profileId": "169"
+      },
+      "message": "6568",
+      "url": "https://shinobi-rpg.ovh/497/p2/traque.html#Msg6568",
+      "year": null,
+      "techniqueId": "79"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Hatsuharu",
+        "profileId": "223"
+      },
+      "message": "6574",
+      "url": "https://shinobi-rpg.ovh/497/p3/traque.html#Msg6574",
+      "year": null,
+      "techniqueId": "15"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Hatsuharu",
+        "profileId": "223"
+      },
+      "message": "6574",
+      "url": "https://shinobi-rpg.ovh/497/p3/traque.html#Msg6574",
+      "year": null,
+      "techniqueId": "224"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Sugishi",
+        "profileId": "277"
+      },
+      "message": "6611",
+      "url": "https://shinobi-rpg.ovh/497/p3/traque.html#Msg6611",
+      "year": null,
+      "techniqueId": "218"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Hinae",
+        "profileId": "169"
+      },
+      "message": "6620",
+      "url": "https://shinobi-rpg.ovh/497/p3/traque.html#Msg6620",
+      "year": null,
+      "techniqueId": "382"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "6636",
+      "url": "https://shinobi-rpg.ovh/497/p4/traque.html#Msg6636",
+      "year": null,
+      "techniqueId": "126"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Hatsuharu",
+        "profileId": "223"
+      },
+      "message": "6642",
+      "url": "https://shinobi-rpg.ovh/497/p4/traque.html#Msg6642",
+      "year": null,
+      "techniqueId": "70"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Hatsuharu",
+        "profileId": "223"
+      },
+      "message": "6642",
+      "url": "https://shinobi-rpg.ovh/497/p4/traque.html#Msg6642",
+      "year": null,
+      "techniqueId": "90"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Hatsuharu",
+        "profileId": "223"
+      },
+      "message": "6642",
+      "url": "https://shinobi-rpg.ovh/497/p4/traque.html#Msg6642",
+      "year": null,
+      "techniqueId": "91"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "6741",
+      "url": "https://shinobi-rpg.ovh/497/p4/traque.html#Msg6741",
+      "year": null,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "6741",
+      "url": "https://shinobi-rpg.ovh/497/p4/traque.html#Msg6741",
+      "year": null,
+      "techniqueId": "40"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Hatsuharu",
+        "profileId": "223"
+      },
+      "message": "6757",
+      "url": "https://shinobi-rpg.ovh/497/p4/traque.html#Msg6757",
+      "year": null,
+      "techniqueId": "98"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Etsu",
+        "profileId": "192"
+      },
+      "message": "6774",
+      "url": "https://shinobi-rpg.ovh/497/p5/traque.html#Msg6774",
+      "year": null,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Hatsuharu",
+        "profileId": "223"
+      },
+      "message": "6785",
+      "url": "https://shinobi-rpg.ovh/497/p5/traque.html#Msg6785",
+      "year": null,
+      "techniqueId": "91"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sani",
+        "profileId": "316"
+      },
+      "message": "6912",
+      "url": "https://shinobi-rpg.ovh/497/p5/traque.html#Msg6912",
+      "year": null,
+      "techniqueId": "132"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Hatsuharu",
+        "profileId": "223"
+      },
+      "message": "6915",
+      "url": "https://shinobi-rpg.ovh/497/p5/traque.html#Msg6915",
+      "year": null,
+      "techniqueId": "224"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Natsumi",
+        "profileId": "216"
+      },
+      "message": "6942",
+      "url": "https://shinobi-rpg.ovh/497/p5/traque.html#Msg6942",
+      "year": null,
+      "techniqueId": "19"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Etsu",
+        "profileId": "192"
+      },
+      "message": "7096",
+      "url": "https://shinobi-rpg.ovh/497/p6/traque.html#Msg7096",
+      "year": null,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Sugishi",
+        "profileId": "277"
+      },
+      "message": "4356",
+      "url": "https://shinobi-rpg.ovh/369/p1/deux-membres-d-un-meme-village-et-un-autre.html#Msg4356",
+      "year": null,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "4399",
+      "url": "https://shinobi-rpg.ovh/369/p1/deux-membres-d-un-meme-village-et-un-autre.html#Msg4399",
+      "year": null,
+      "techniqueId": "118"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "4768",
+      "url": "https://shinobi-rpg.ovh/369/p5/deux-membres-d-un-meme-village-et-un-autre.html#Msg4768",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Sugishi",
+        "profileId": "277"
+      },
+      "message": "4869",
+      "url": "https://shinobi-rpg.ovh/369/p5/deux-membres-d-un-meme-village-et-un-autre.html#Msg4869",
+      "year": null,
+      "techniqueId": "228"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Sugishi",
+        "profileId": "277"
+      },
+      "message": "4946",
+      "url": "https://shinobi-rpg.ovh/369/p6/deux-membres-d-un-meme-village-et-un-autre.html#Msg4946",
+      "year": null,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Nemoka",
+        "profileId": "243"
+      },
+      "message": "3686",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3686",
+      "year": null,
+      "techniqueId": "160"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Jio",
+        "profileId": "165"
+      },
+      "message": "3687",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3687",
+      "year": null,
+      "techniqueId": "15"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Jio",
+        "profileId": "165"
+      },
+      "message": "3687",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3687",
+      "year": null,
+      "techniqueId": "16"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Nemoka",
+        "profileId": "243"
+      },
+      "message": "3689",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3689",
+      "year": null,
+      "techniqueId": "51"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Jio",
+        "profileId": "165"
+      },
+      "message": "3690",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3690",
+      "year": null,
+      "techniqueId": "46"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Nemoka",
+        "profileId": "243"
+      },
+      "message": "3695",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3695",
+      "year": null,
+      "techniqueId": "50"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Nemoka",
+        "profileId": "243"
+      },
+      "message": "3695",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3695",
+      "year": null,
+      "techniqueId": "173"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Jio",
+        "profileId": "165"
+      },
+      "message": "3697",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3697",
+      "year": null,
+      "techniqueId": "18"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Jio",
+        "profileId": "165"
+      },
+      "message": "3697",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3697",
+      "year": null,
+      "techniqueId": "173"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Nemoka",
+        "profileId": "243"
+      },
+      "message": "3699",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3699",
+      "year": null,
+      "techniqueId": "15"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Nemoka",
+        "profileId": "243"
+      },
+      "message": "3699",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3699",
+      "year": null,
+      "techniqueId": "51"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Jio",
+        "profileId": "165"
+      },
+      "message": "3716",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3716",
+      "year": null,
+      "techniqueId": "14"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Nemoka",
+        "profileId": "243"
+      },
+      "message": "3718",
+      "url": "https://shinobi-rpg.ovh/317/p1/sortir-du-trou.html#Msg3718",
+      "year": null,
+      "techniqueId": "15"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Nemoka",
+        "profileId": "243"
+      },
+      "message": "3764",
+      "url": "https://shinobi-rpg.ovh/317/p2/sortir-du-trou.html#Msg3764",
+      "year": null,
+      "techniqueId": "50"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Nemoka",
+        "profileId": "243"
+      },
+      "message": "3764",
+      "url": "https://shinobi-rpg.ovh/317/p2/sortir-du-trou.html#Msg3764",
+      "year": null,
+      "techniqueId": "51"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "3943",
+      "url": "https://shinobi-rpg.ovh/317/p3/sortir-du-trou.html#Msg3943",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "3943",
+      "url": "https://shinobi-rpg.ovh/317/p3/sortir-du-trou.html#Msg3943",
+      "year": null,
+      "techniqueId": "430"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Jio",
+        "profileId": "165"
+      },
+      "message": "3966",
+      "url": "https://shinobi-rpg.ovh/317/p3/sortir-du-trou.html#Msg3966",
+      "year": null,
+      "techniqueId": "46"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Hinae",
+        "profileId": "169"
+      },
+      "message": "3978",
+      "url": "https://shinobi-rpg.ovh/317/p3/sortir-du-trou.html#Msg3978",
+      "year": null,
+      "techniqueId": "79"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Hinae",
+        "profileId": "169"
+      },
+      "message": "3978",
+      "url": "https://shinobi-rpg.ovh/317/p3/sortir-du-trou.html#Msg3978",
+      "year": null,
+      "techniqueId": "384"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "3981",
+      "url": "https://shinobi-rpg.ovh/317/p3/sortir-du-trou.html#Msg3981",
+      "year": null,
+      "techniqueId": "120"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "3981",
+      "url": "https://shinobi-rpg.ovh/317/p3/sortir-du-trou.html#Msg3981",
+      "year": null,
+      "techniqueId": "429"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "3981",
+      "url": "https://shinobi-rpg.ovh/317/p3/sortir-du-trou.html#Msg3981",
+      "year": null,
+      "techniqueId": "431"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Jio",
+        "profileId": "165"
+      },
+      "message": "4059",
+      "url": "https://shinobi-rpg.ovh/317/p3/sortir-du-trou.html#Msg4059",
+      "year": null,
+      "techniqueId": "14"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Nemoka",
+        "profileId": "243"
+      },
+      "message": "4066",
+      "url": "https://shinobi-rpg.ovh/317/p4/sortir-du-trou.html#Msg4066",
+      "year": null,
+      "techniqueId": "160"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "4072",
+      "url": "https://shinobi-rpg.ovh/317/p4/sortir-du-trou.html#Msg4072",
+      "year": null,
+      "techniqueId": "134"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "4072",
+      "url": "https://shinobi-rpg.ovh/317/p4/sortir-du-trou.html#Msg4072",
+      "year": null,
+      "techniqueId": "136"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Jio",
+        "profileId": "165"
+      },
+      "message": "4100",
+      "url": "https://shinobi-rpg.ovh/317/p4/sortir-du-trou.html#Msg4100",
+      "year": null,
+      "techniqueId": "16"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "4121",
+      "url": "https://shinobi-rpg.ovh/317/p4/sortir-du-trou.html#Msg4121",
+      "year": null,
+      "techniqueId": "123"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "4121",
+      "url": "https://shinobi-rpg.ovh/317/p4/sortir-du-trou.html#Msg4121",
+      "year": null,
+      "techniqueId": "426"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Jio",
+        "profileId": "165"
+      },
+      "message": "4160",
+      "url": "https://shinobi-rpg.ovh/317/p4/sortir-du-trou.html#Msg4160",
+      "year": null,
+      "techniqueId": "14"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Hinae",
+        "profileId": "169"
+      },
+      "message": "2827",
+      "url": "https://shinobi-rpg.ovh/256/p1/voyage-au-pays-du-yeti.html#Msg2827",
+      "year": null,
+      "techniqueId": "78"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "3720",
+      "url": "https://shinobi-rpg.ovh/256/p3/voyage-au-pays-du-yeti.html#Msg3720",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Hinae",
+        "profileId": "169"
+      },
+      "message": "3914",
+      "url": "https://shinobi-rpg.ovh/256/p4/voyage-au-pays-du-yeti.html#Msg3914",
+      "year": null,
+      "techniqueId": "78"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "3915",
+      "url": "https://shinobi-rpg.ovh/256/p4/voyage-au-pays-du-yeti.html#Msg3915",
+      "year": null,
+      "techniqueId": "132"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "3915",
+      "url": "https://shinobi-rpg.ovh/256/p4/voyage-au-pays-du-yeti.html#Msg3915",
+      "year": null,
+      "techniqueId": "430"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "3915",
+      "url": "https://shinobi-rpg.ovh/256/p4/voyage-au-pays-du-yeti.html#Msg3915",
+      "year": null,
+      "techniqueId": "431"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Hinae",
+        "profileId": "169"
+      },
+      "message": "3918",
+      "url": "https://shinobi-rpg.ovh/256/p4/voyage-au-pays-du-yeti.html#Msg3918",
+      "year": null,
+      "techniqueId": "384"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Ozu",
+        "profileId": "232"
+      },
+      "message": "2219",
+      "url": "https://shinobi-rpg.ovh/218/p1/trouver-les-bandits.html#Msg2219",
+      "year": null,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Ozu",
+        "profileId": "232"
+      },
+      "message": "2219",
+      "url": "https://shinobi-rpg.ovh/218/p1/trouver-les-bandits.html#Msg2219",
+      "year": null,
+      "techniqueId": "44"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "2836",
+      "url": "https://shinobi-rpg.ovh/218/p1/trouver-les-bandits.html#Msg2836",
+      "year": null,
+      "techniqueId": "122"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "2836",
+      "url": "https://shinobi-rpg.ovh/218/p1/trouver-les-bandits.html#Msg2836",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Jin",
+        "profileId": "148"
+      },
+      "message": "2475",
+      "url": "https://shinobi-rpg.ovh/210/p3/looking-for-trouble.html#Msg2475",
+      "year": null,
+      "techniqueId": "84"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "694",
+      "url": "https://shinobi-rpg.ovh/84/p2/le-grand-voyage-partie-3.html#Msg694",
+      "year": null,
+      "techniqueId": "126"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "771",
+      "url": "https://shinobi-rpg.ovh/84/p3/le-grand-voyage-partie-3.html#Msg771",
+      "year": null,
+      "techniqueId": "136"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "860",
+      "url": "https://shinobi-rpg.ovh/84/p4/le-grand-voyage-partie-3.html#Msg860",
+      "year": null,
+      "techniqueId": "122"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "860",
+      "url": "https://shinobi-rpg.ovh/84/p4/le-grand-voyage-partie-3.html#Msg860",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Jin",
+        "profileId": "148"
+      },
+      "message": "864",
+      "url": "https://shinobi-rpg.ovh/84/p4/le-grand-voyage-partie-3.html#Msg864",
+      "year": null,
+      "techniqueId": "70"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Jin",
+        "profileId": "148"
+      },
+      "message": "864",
+      "url": "https://shinobi-rpg.ovh/84/p4/le-grand-voyage-partie-3.html#Msg864",
+      "year": null,
+      "techniqueId": "80"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Bakura",
+        "profileId": "84"
+      },
+      "message": "883",
+      "url": "https://shinobi-rpg.ovh/84/p4/le-grand-voyage-partie-3.html#Msg883",
+      "year": null,
+      "techniqueId": "127"
     }
   ],
   "review": []
