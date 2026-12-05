@@ -61,4 +61,5 @@ await fs.rm(dist,{recursive:true,force:true});await fs.mkdir(dist,{recursive:tru
 await fs.cp(path.join(root,'assets'),path.join(dist,'assets'),{recursive:true,filter:s=>!s.endsWith('README.md')});
 for(const [file,html] of pages){const dest=path.join(dist,file);await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,html);}
 await fs.writeFile(path.join(dist,'404.html'),layout('Page introuvable','<h1>Page introuvable</h1><p><a href="/">Revenir à l’accueil</a></p>'));
-console.log('Wiki généré : '+pages.size+' pages, '+characters.length+' fiches.');
+console.log('Wiki généré : '+pages.size+' pages, '+characters.length+' fiches, '+characters.filter(p=>p.hasContent).length+' analyses intégrées.');
+for(const p of characters.filter(p=>p.hasContent))console.log('  '+p.name+' : '+(p.rpsStudied??'ND')+' RPs, '+score(p));

@@ -6,3 +6,18 @@ test('moyenne non pondérée et absence de note partielle',()=>{const keys=Array
 test('report annuel, aucune date inventée pour les ères, aucune valeur avant observation',()=>{const rows=annual([{year:-2,values:{A:4}},{era:'Exil',values:{B:9}},{year:0,values:{A:8,B:3}}],['A','B']);assert.deepEqual(rows,[{year:-2,values:{A:4},carried:[]},{year:-1,values:{A:4},carried:['A']},{year:0,values:{A:8,B:3},carried:[]}]);});
 test('liens de personnages et échappement HTML',()=>{const p={id:'kitto-kyoko',name:'Kitto Kyoko',aliases:['Kyoko']};const m=markdown('## Synthèse\n\nKyoko et <script>alert(1)</script>\n\n[RP](javascript:alert)',[p]);assert.match(m.html,/href="\/personnages\/kitto-kyoko\/"/);assert.match(m.html,/&lt;script&gt;/);assert.doesNotMatch(m.html,/href="javascript/);assert.equal(m.toc[0].id,'synthese');assert.equal(slug('Miwaku Kohana'),'miwaku-kohana');});
 test('années dupliquées rejetées',()=>assert.throws(()=>annual([{year:0,values:{A:1}},{year:0,values:{A:2}}],['A'])));
+
+import {execFileSync} from 'node:child_process';
+import {readFileSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+test('la compilation produit la fiche complète de Kyoko et son résumé',()=>{
+  const root=fileURLToPath(new URL('../',import.meta.url));
+  execFileSync(process.execPath,[fileURLToPath(new URL('./build.mjs',import.meta.url))],{cwd:root,encoding:'utf8'});
+  const html=readFileSync(new URL('../dist/personnages/kitto-kyoko/index.html',import.meta.url),'utf8');
+  assert.match(html,/9,6 \/ 10/);
+  assert.match(html,/83<\/dd>/);
+  assert.match(html,/Kitto Kyoko grandit/);
+  assert.match(html,/sous ces réserves\./);
+  assert.ok(html.indexOf('id="resume"')<html.indexOf('id="visualisations"'));
+  assert.doesNotMatch(html,/Fiche préparatoire : aucune analyse originale intégrée/);
+});

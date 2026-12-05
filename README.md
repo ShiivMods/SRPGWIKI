@@ -11,7 +11,7 @@ npm test
 npm run dev
 ```
 
-Ouvrir http://localhost:3000. Après une modification de données, arrêter le serveur avec Ctrl+C puis relancer `npm run dev`. `npm run build` génère `dist/`, seul dossier à héberger ultérieurement (à la racine d'un domaine, pas sous un sous-chemin sans adaptation). Aucun déploiement n'est configuré.
+Ouvrir http://localhost:3000. Le serveur régénère automatiquement le Wiki à la prochaine requête lorsque les sources changent ; actualiser la page après une modification. Après une mise à jour des scripts du serveur, arrêter l’ancien serveur avec Ctrl+C puis relancer `npm run dev`. `npm run build` génère `dist/`, seul dossier à héberger ultérieurement (à la racine d'un domaine, pas sous un sous-chemin sans adaptation). Aucun déploiement n'est configuré.
 
 ## Ajouter une fiche
 
