@@ -1,0 +1,394 @@
+{
+  "links": [
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "description": "Sœur cadette, responsabilité fondatrice, séparation, tentative de retour et culpabilité",
+      "importance": 10
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "description": "Sensei, modèle, protection, reconnaissance et attachement durable",
+      "importance": 10
+    },
+    {
+      "target": "miwaku-soshi",
+      "name": "Miwaku Soshi",
+      "description": "Confidente, alliée politique puis compagne de quête",
+      "importance": 10
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "description": "Empereur puis ancien empereur ; confiance, héritage et invitation à agir",
+      "importance": 9.8
+    },
+    {
+      "target": "la-pretresse",
+      "name": "La Prêtresse",
+      "description": "Guide perçue puis manipulatrice, lien avec les visions et le Kakusei",
+      "importance": 10
+    },
+    {
+      "target": "miwaku-asae",
+      "name": "Miwaku Asae",
+      "description": "Ancienne Okasan, crise à Tsuyo, transmission et avertissements",
+      "importance": 9.6
+    },
+    {
+      "target": "miwaku-chihiro",
+      "name": "Miwaku Chihiro",
+      "description": "Ancienne Okasan, référence de tradition et de réforme",
+      "importance": 9
+    },
+    {
+      "target": "miwaku-law",
+      "name": "Miwaku Law",
+      "description": "Jeune Miwaku, entraînement, confiance et sauvetage",
+      "importance": 9.3
+    },
+    {
+      "target": "hattori-kuraso",
+      "name": "Hattori Kuraso",
+      "description": "Maître et protecteur conditionnel, O Bar’hik",
+      "importance": 9
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Hidetakadan Borodari",
+      "description": "Gouverneur, compromis, diplomatie et danger perçu",
+      "importance": 9.5
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "description": "Impératrice, interlocutrice sur les visions et autorité à ménager",
+      "importance": 9.2
+    },
+    {
+      "target": "uzumaki-soma",
+      "name": "Uzumaki Soma",
+      "description": "Rencontre, entraînement et sentiments naissants",
+      "importance": 8.5
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa",
+      "description": "Soutien et lien personnel, entraînement, retrouvailles",
+      "importance": 8.5
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "description": "Transmission martiale, escorte et enjeu énergétique",
+      "importance": 8.8
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "description": "Interlocuteur diplomatique à Tsuyo et Konoha",
+      "importance": 9
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "description": "Contre-modèle : exploitation, ascension et emprise",
+      "importance": 9
+    },
+    {
+      "target": "hattori-ashura",
+      "name": "Hattori Ashura",
+      "description": "Antagoniste, persécution des Miwaku et arrestation",
+      "importance": 9
+    },
+    {
+      "target": "hattori-aiko",
+      "name": "Hattori Aïko",
+      "description": "Demande de liberté, confiance et escorte",
+      "importance": 8.5
+    },
+    {
+      "target": "hattori-shina",
+      "name": "Hattori Shina",
+      "description": "Escorte et échange de confiance avant le départ",
+      "importance": 8.5
+    },
+    {
+      "target": "hattori-hiroo",
+      "name": "Hattori Hiroo",
+      "description": "Coordination du sauvetage",
+      "importance": 8
+    },
+    {
+      "target": "hattori-chizue",
+      "name": "Hattori Chizue",
+      "description": "Enfant accompagnée et figure impériale tardive",
+      "importance": 8.5
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "description": "Accueil à Konoha, hôpital et transmission d’un avertissement",
+      "importance": 8.3
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "description": "Échange post-Kakusei, soins à Kohana, clémence et recherche de la Prêtresse",
+      "importance": 9
+    },
+    {
+      "target": "miwaku-kagero",
+      "name": "Miwaku Kagero",
+      "description": "Disparition et quête tardive concernant la pupille",
+      "importance": 9
+    },
+    {
+      "target": "chikara-seishiro",
+      "name": "Chikara Seishiro",
+      "description": "Intermédiaire lors des retrouvailles avec Kohana",
+      "importance": 7.5
+    },
+    {
+      "target": "uzumaki-kenshin",
+      "name": "Uzumaki Kenshin",
+      "description": "Avertissements et prémonitions à Konoha",
+      "importance": 7.5
+    },
+    {
+      "target": "kirishitan-utsuro",
+      "name": "Kirishitan Utsuro",
+      "description": "Interlocuteur des visions et de l’hospitalisation",
+      "importance": 7.5
+    },
+    {
+      "target": "uzumaki-eikichi",
+      "name": "Uzumaki Eikichi",
+      "description": "Visite à l’Okasan et avertissement",
+      "importance": 7
+    },
+    {
+      "target": "miwaku-eiji",
+      "name": "Miwaku Eiji",
+      "description": "Besoins médicaux et responsabilité de cheffe",
+      "importance": 7.5
+    },
+    {
+      "target": "miwaku-azamuku",
+      "name": "Miwaku Azamuku",
+      "description": "Échange sur les conditions de vie et la protection de Kohana",
+      "importance": 8
+    },
+    {
+      "target": "shinayaka-ayaki",
+      "name": "Shinayaka Ayaki",
+      "description": "Entraînement et vision douloureuse",
+      "importance": 7
+    },
+    {
+      "target": "hattori-riku",
+      "name": "Hattori Riku",
+      "description": "Rencontre domestique chez Hidemi",
+      "importance": 7
+    },
+    {
+      "target": "kaguya-genji",
+      "name": "Kaguya Genji",
+      "description": "Prisonnier, échange sur l’espoir",
+      "importance": 6.5
+    },
+    {
+      "target": "kaguya-yohiko",
+      "name": "Kaguya Yohiko",
+      "description": "Jeune gladiateur détenu",
+      "importance": 6.5
+    },
+    {
+      "target": "kaguya-yahiko",
+      "name": "Kaguya Yahiko",
+      "description": "Jeune gladiateur détenu",
+      "importance": 6.5
+    },
+    {
+      "target": "minashigo-arekushi",
+      "name": "Minashigo Arekushi",
+      "description": "Rencontre dans les geôles",
+      "importance": 6
+    },
+    {
+      "target": "minashigo-gareki",
+      "name": "Minashigo Gareki",
+      "description": "Rencontre nocturne et question de surveillance",
+      "importance": 7
+    },
+    {
+      "target": "miwaku-kaori",
+      "name": "Miwaku Kaori",
+      "description": "Rencontre à Konoha lors des visions",
+      "importance": 7
+    },
+    {
+      "target": "hattori-takai",
+      "name": "Hattori Takai",
+      "description": "Présent dans le contexte de la guerre ; lien avec Soshi",
+      "importance": 7
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "description": "Participant à la quête tardive et Clarté dérobée",
+      "importance": 7
+    },
+    {
+      "target": "chikara-hinae",
+      "name": "Chikara Hinae",
+      "description": "Participant à Clarté dérobée",
+      "importance": 7
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille",
+      "targets": [
+        "miwaku-kohana"
+      ]
+    },
+    {
+      "label": "Famille et mentors",
+      "targets": [
+        "hattori-hidemi",
+        "uzumaki-soma",
+        "shinayaka-ayaki"
+      ]
+    },
+    {
+      "label": "Miwaku",
+      "targets": [
+        "miwaku-soshi",
+        "miwaku-asae",
+        "miwaku-chihiro",
+        "miwaku-law",
+        "miwaku-nobuhisa",
+        "miwaku-genichi",
+        "miwaku-raiko",
+        "miwaku-eiji",
+        "miwaku-azamuku",
+        "miwaku-kaori"
+      ]
+    },
+    {
+      "label": "Empire",
+      "targets": [
+        "hattori-masashi",
+        "hattori-kuraso",
+        "hidetakadan-borodari",
+        "hattori-shizuka",
+        "hattori-ashura",
+        "hattori-aiko",
+        "hattori-shina",
+        "hattori-hiroo",
+        "hattori-chizue",
+        "hattori-riku",
+        "minashigo-gareki",
+        "hattori-takai"
+      ]
+    },
+    {
+      "label": "Transcendance",
+      "targets": [
+        "la-pretresse",
+        "miwaku-kagero"
+      ]
+    },
+    {
+      "label": "Diplomatie",
+      "targets": [
+        "uzumaki-kimino",
+        "kitto-nami",
+        "kitto-kyoko",
+        "chikara-seishiro",
+        "uzumaki-kenshin",
+        "kirishitan-utsuro",
+        "uzumaki-eikichi",
+        "kitto-daiki",
+        "chikara-hinae"
+      ]
+    },
+    {
+      "label": "Rencontres",
+      "targets": [
+        "kaguya-genji",
+        "kaguya-yohiko",
+        "kaguya-yahiko",
+        "minashigo-arekushi"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "miwaku-kohana",
+      "label": "Kohana",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Affectif",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "miwaku-soshi",
+      "label": "Soshi",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "la-pretresse",
+      "label": "Prêtresse",
+      "category": "Idéologique",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "miwaku-asae",
+      "label": "Asae",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "label": "Borodari",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "miwaku-law",
+      "label": "Law",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 490
+    }
+  ]
+}

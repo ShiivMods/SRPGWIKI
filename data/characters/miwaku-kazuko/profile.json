@@ -1,0 +1,51 @@
+{
+  "id": "miwaku-kazuko",
+  "name": "Miwaku Kazuko",
+  "aliases": [
+    "La Sainte Vierge"
+  ],
+  "clan": "Miwaku",
+  "sex": "Féminin",
+  "age": "33 ans",
+  "height": "163 cm",
+  "weight": "47 kg",
+  "affiliation": "Kumo · Clan Miwaku",
+  "role": "Okasan, ancienne danseuse et kunoïchi, diplomatie et prémonitions",
+  "status": "review",
+  "rpsStudied": 62,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/891/Miwaku_Kazuko",
+  "capabilities": [
+    [
+      "Affinités",
+      "Futon : Hakujin no Jutsu, Fūsoku no Jutsu, Osu no Jutsu, Okikae no Jutsu."
+    ],
+    [
+      "Genjutsu",
+      "Genikari no Jutsu, Danchounoomoi no Jutsu, Azamuku koto no Jutsu, Sekiryou no Jutsu, Yomanaka no Jutsu, Genkakuzu no Jutsu, Hitoribocchi no Jutsu, Nehan shoja no Jutsu et Nakatsugi no Jutsu."
+    ],
+    [
+      "Capacités héréditaires (Miwaku)",
+      "Kuchikamizake no Jutsu ; visions/prémonitions des femmes Miwaku, dont les effets et limites sont décrits dans les RPs. Ne pas attribuer automatiquement un Dōjutsu ou une capacité divine précise."
+    ],
+    [
+      "Kenjutsu",
+      "Tessen (éventails), maîtrise basique du Kunai."
+    ],
+    [
+      "Taijutsu",
+      "Déplacement ninja."
+    ],
+    [
+      "Talent",
+      "Chakra Enpitsu no Jutsu."
+    ],
+    [
+      "Évènement",
+      "Transmission de sentiments."
+    ],
+    [
+      "Autres compétences",
+      "Danse, arts de la geisha, jeu d’éventails, négociation, messages codés, organisation clanique, diplomatie, assistance et mentorat. Les visions provoquent des épisodes d’affaiblissement ; leur interprétation demeure incertaine."
+    ]
+  ]
+}
