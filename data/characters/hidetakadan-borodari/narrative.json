@@ -1,4 +1,128 @@
 {
-  "scores": {},
-  "psychology": []
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9.3,
+    "Évolution idéologique": 9.2,
+    "Profondeur psychologique": 8.5,
+    "Qualité des relations": 8.7,
+    "Complexité morale": 9.7,
+    "Originalité": 9.3,
+    "Symbolisme": 9,
+    "Qualité d’écriture": 9.1,
+    "Intégration au lore": 9.7,
+    "Impact narratif": 9.7,
+    "Construction de l’arc narratif à ce jour": 9.3
+  },
+  "scoreProvenance": "Appréciation provisoire sur les scènes étudiées ; anciennes notes non reprises.",
+  "psychology": [
+    {
+      "era": "I",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Besoin de contrôle": 7,
+        "Investissement familial": 8,
+        "Curiosité": 7
+      }
+    },
+    {
+      "era": "II",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Besoin de contrôle": 8,
+        "Investissement familial": 8,
+        "Curiosité": 8
+      }
+    },
+    {
+      "era": "III",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Besoin de contrôle": 9,
+        "Investissement familial": 8,
+        "Curiosité": 10
+      }
+    },
+    {
+      "era": "IV",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Besoin de contrôle": 10,
+        "Investissement familial": 7,
+        "Curiosité": 10
+      }
+    },
+    {
+      "era": "V",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Besoin de contrôle": 10,
+        "Investissement familial": 8,
+        "Curiosité": 9
+      }
+    }
+  ],
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'émergence du pouvoir civil",
+      "period": "Avant le Kakusei",
+      "description": "Premiers échanges avec Hidemi, Genichi et Gokoro ; autonomie commerciale et militaire."
+    },
+    {
+      "id": "II",
+      "label": "Diplomatie et coercition",
+      "period": "Avant le Kakusei",
+      "description": "Délégation de Kumo, détention de Kimino et projet de prison civile."
+    },
+    {
+      "id": "III",
+      "label": "Le savoir et les alliances",
+      "period": "Avant le Kakusei",
+      "description": "Archives, projets sur le chakra, Gekido, Harumune et projet Monzaemon."
+    },
+    {
+      "id": "IV",
+      "label": "Les préparatifs du bouleversement",
+      "period": "Avant le Kakusei",
+      "description": "Genichi, Jin, Kimino et sphère dorée."
+    },
+    {
+      "id": "V",
+      "label": "L'ordre impérial à l'épreuve",
+      "period": "Après le Kakusei",
+      "description": "Chizue, Ryoku, Kamitsuki, rébellion et Mai."
+    }
+  ],
+  "diagrams": {
+    "power-cycle": {
+      "type": "cycle",
+      "title": "La logique de concentration du pouvoir",
+      "center": [
+        "Réduire les",
+        "conflits"
+      ],
+      "items": [
+        [
+          "Inégalité",
+          "des puissances"
+        ],
+        [
+          "Militarisation",
+          "civile"
+        ],
+        [
+          "Unification",
+          "du pouvoir"
+        ],
+        [
+          "Régulation",
+          "de l'énergie"
+        ],
+        [
+          "Dépendance",
+          "aux forces d'exception"
+        ]
+      ]
+    }
+  }
 }

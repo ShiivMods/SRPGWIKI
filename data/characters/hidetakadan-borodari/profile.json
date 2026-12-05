@@ -1,7 +1,10 @@
 {
   "id": "hidetakadan-borodari",
   "name": "Hidetakadan Borodari",
-  "aliases": [],
-  "rpsStudied": null,
-  "status": "pending"
+  "aliases": [
+    "Borodari"
+  ],
+  "role": "Empereur de Teikoku",
+  "rpsStudied": 18,
+  "status": "review"
 }

@@ -1,4 +1,190 @@
 {
-  "links": [],
-  "timeline": []
+  "links": [
+    {
+      "target": "uzumaki-gokoro",
+      "name": "Uzumaki Gokoro",
+      "description": "Ancien ami et interlocuteur",
+      "importance": 9
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "description": "Partenaire politique et idéologique",
+      "importance": 10
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "description": "Interlocutrice diplomatique",
+      "importance": 9.5
+    },
+    {
+      "target": "uzumaki-jin",
+      "name": "Uzumaki Jin",
+      "description": "Allié du projet de la sphère",
+      "importance": 9
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "description": "Détenteur d'un pouvoir recherché",
+      "importance": 8
+    },
+    {
+      "target": "rihatsu-harumune",
+      "name": "Rihatsu Harumune",
+      "description": "Partenaire et adversaire de Suna",
+      "importance": 8
+    },
+    {
+      "target": "uzumaki-gekido",
+      "name": "Uzumaki Gekido",
+      "description": "Menace et instrument indirect",
+      "importance": 8
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "description": "Figure de l'ancien ordre",
+      "importance": 8
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "description": "Interlocutrice de Kumo",
+      "importance": 8
+    },
+    {
+      "target": "hattori-chizue",
+      "name": "Hattori Chizue",
+      "description": "Souveraine et partenaire diplomatique",
+      "importance": 9
+    },
+    {
+      "target": "kenketsu-kamitsuki",
+      "name": "Kenketsu Kamitsuki",
+      "description": "Source captive de connaissances",
+      "importance": 9.5
+    },
+    {
+      "target": "gaikotsu-mai",
+      "name": "Gaikotsu Mai",
+      "description": "Collaboratrice impériale",
+      "importance": 9
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "description": "Exécutrice de l'Empire",
+      "importance": 8
+    },
+    {
+      "target": "hattori-ryoku",
+      "name": "Hattori Ryoku",
+      "description": "Représentant envisagé au Sud",
+      "importance": 7.5
+    }
+  ],
+  "groups": [
+    {
+      "label": "Liens fondateurs",
+      "targets": [
+        "uzumaki-gokoro"
+      ]
+    },
+    {
+      "label": "Alliés et partenaires",
+      "targets": [
+        "uzumaki-kimino",
+        "miwaku-kazuko",
+        "uzumaki-jin",
+        "miwaku-genichi"
+      ]
+    },
+    {
+      "label": "Adversaires et négociations",
+      "targets": [
+        "rihatsu-harumune",
+        "uzumaki-gekido",
+        "hattori-masashi",
+        "hattori-hidemi",
+        "hattori-chizue"
+      ]
+    },
+    {
+      "label": "Empire et savoir",
+      "targets": [
+        "kenketsu-kamitsuki",
+        "gaikotsu-mai",
+        "kitto-kyoko",
+        "hattori-ryoku"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "uzumaki-gokoro",
+      "label": "Gokoro",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "uzumaki-kimino",
+      "label": "Kimino",
+      "category": "Idéologique",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "uzumaki-jin",
+      "label": "Jin",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "kenketsu-kamitsuki",
+      "label": "Kamitsuki",
+      "category": "Idéologique",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "hattori-chizue",
+      "label": "Chizue",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "gaikotsu-mai",
+      "label": "Mai",
+      "category": "Affectif",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "kitto-kyoko",
+      "label": "Kyoko",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 490
+    }
+  ]
 }
