@@ -188,11 +188,19 @@ Son monologue intérieur revient sur les visages des Kenketsu pourchassés. Pour
 
 [[viz:psychology]]
 
+### L'ambition et le besoin de reconnaissance
+
 Bakura est ambitieuse, compétitive, provocatrice et extrêmement exigeante envers elle-même. Enfant, elle désire obtenir de l'élite la preuve qu'elle n'a pas besoin de protection. Son humour, ses surnoms, sa gourmandise et ses plaisanteries coexistent avec un mépris pour ce qu'elle perçoit comme de la faiblesse. La rivalité avec Aohime, l'entraînement d'Heitai et ses rapports avec Jin montrent qu'elle valorise une reconnaissance obtenue par l'effort plutôt que par la flatterie.
+
+### La maîtrise de soi face à l'impuissance
 
 Le besoin de contrôle est une réponse récurrente à l'incertitude. Elle s'impose en chef face à Kitaï, organise les exercices de Sai et Sugishi, analyse les signatures de chakra et cherche à obtenir des garanties de Gochiro. La force est aussi une protection identitaire : elle redoute de dépendre d'autrui ou de ne pas être capable de protéger ceux qui lui font confiance. La mort du patient, puis celle qu'elle croit imminente de Hinae, mettent à nu la peur et la culpabilité qui se cachent derrière l'assurance.
 
+### La bienveillance sélective et la violence
+
 Sa cruauté n'est pas entièrement une conséquence tardive de la guerre. Les jeux imposés à Jin, l'usage instrumental de Kitaï et le refus initial de considérer les vampires comme des personnes montrent que le problème est présent dès l'enfance. Néanmoins, son empathie se manifeste dans les scènes ordinaires, le soutien à Sani, la défense des civils et son refus de perdre Hinae. Elle ne manque pas de sentiments : elle cherche à les subordonner à des principes qu'elle estime plus importants.
+
+### Le regard des proches
 
 Le rapport au jugement d'autrui est particulièrement révélateur. Ichiro, Etsu, Hinae et Jin possèdent une capacité différente à atteindre son estime d'elle-même. Elle aimerait prétendre que le regard d'un autre n'a aucune importance ; sa réaction à Jin démontre le contraire. Le dernier RP montre une évolution vers un questionnement moins défensif, sans établir qu'elle ait renoncé à toutes ses convictions.
 
@@ -227,13 +235,21 @@ Le conflit entre la valeur du but et celle des moyens reste ouvert. Bakura parta
 
 [[viz:relation-importance]]
 
+### Famille
+
 **Gaikotsu Ichiro et Kiseki.** Ichiro transmet des compétences, freine la précipitation de sa sœur et représente un regard dont elle recherche l'approbation. Kiseki matérialise la persistance des liens au retour à Kiri. Le destin du père constitue, indépendamment de ces liens, une source de traumatisme et d'identification au clan.
 
+### La quête et les Kenketsu
+
 **Gaikotsu Kitaï / Red Monkey.** Coéquipier dont elle devait assurer la protection, puis victime de la transformation et objet d'un sacrifice politique. Elle envisage de le tuer, contribue à son maintien en captivité et affirme plus tard qu'elle le retrouvera. L'effacement de son chakra au moment de la chute du Prince est pour elle un deuil, pas une preuve indépendante de mort définitive. Leur opposition idéologique est particulièrement riche : Bakura voit longtemps dans la fin des Kenketsu une obligation, tandis que les archives de Red ouvrent la question de la liberté des personnes transformées. Les motivations de Red relèvent de sa propre fiche.
+
+### Les compagnons de voyage
 
 **Chikara Hinae.** Amie et compagne de voyage, elle introduit la contradiction la plus profonde dans la vocation de Bakura. Cette dernière accepte sa transformation pour éviter sa mort, conserve son sabre, puis tente de l'aider à se nourrir. La méfiance et les divergences sur le pacifisme empêchent une réconciliation stable. Bakura la blesse pour l'empêcher d'intervenir, tout en souhaitant préserver sa vie. Son souvenir continue de structurer son sentiment de responsabilité après la chute du Prince.
 
 **Uzumaki Jin.** Leur relation commence dans la moquerie, le contrôle et le jeu, évolue vers l'entraide, puis se brise sur des divergences de volonté et d'appartenance. L'ivrogne renverse leur rapport : Bakura veut constater sa propre supériorité mais découvre sa dépendance au jugement de Jin. Aucun lien amoureux ne doit être posé comme un fait ; elle le nie explicitement devant Shiro.
+
+### Kiri et les figures de formation
 
 **Kaguya Etsu.** Sensei, scientifique et initiateur au soin. L'échec médical l'associe à un sentiment durable de culpabilité. Bakura conserve néanmoins un attachement et l'espoir de collaborer de nouveau avec lui. Elle cherche notamment son expertise contre les dangers rencontrés en voyage et le poison Hattori.
 
@@ -246,6 +262,8 @@ Le conflit entre la valeur du but et celle des moyens reste ouvert. Bakura parta
 **Yukiko, Genji, Tokikane et l'élite Gaikotsu.** La recherche historique et l'accès à l'élite nourrissent son besoin de légitimité. La membre de l'élite désignée Illyasviel/Iriya incarne à la fois un modèle tactique et une zone d'incertitude liée aux circonstances de la mission de Kitaï.
 
 **Kasu, Sai, Sugishi et Shiro.** Compagnons de voyage ou d'entraînement, ils confrontent Bakura à d'autres formes de pouvoir, à la faiblesse, au pacifisme et aux limites du dialogue. Shiro est le premier à lui proposer une véritable mise à l'épreuve de ses certitudes morales ; Sugishi la confronte notamment aux illusions et à la mémoire de son père.
+
+### Les adversaires et les dilemmes
 
 **Le Prince, Jio, Nemoka, Hatsuharu, Natsumi et Natsuko.** Ils ne remplissent pas tous la même fonction narrative. Le Prince incarne la source supposée du mal ; Jio la victoire dont le prix est Hinae ; Nemoka la possibilité paradoxale de sauver une vie par la transformation ; Hatsuharu et les autres la persistance du conflit malgré le dialogue. Gaikotsu Masaru appartient à une piste de recherche différente. Genichi, Masao et les autres acteurs de Cha rappellent que sa quête dépend aussi de forces extérieures.
 
@@ -271,15 +289,25 @@ Elle possède des compétences de pistage, de survie, de collecte d'information,
 
 [[viz:recognition]]
 
-**L'eau et l'océan.** Le Suiton est une capacité mais aussi une image récurrente : elle se nomme la fille de l'eau devant Shiro, associe son désir de liberté au déplacement et finit par comparer sa tâche à un océan impossible à vider. L'élément que Bakura contrôle dans ses combats devient la métaphore de ce qu'elle ne peut pas contrôler dans le monde.
+### L'eau et l'océan
 
-**Le corps et la frontière entre vivant et mort.** Le père exécuté après sa transformation, le patient qu'elle ne peut sauver, Kitaï livré comme sacrifice, Hinae épargnée et le Prince dont la chute doit supposément libérer des âmes composent une série de situations où la maîtrise du corps et la définition de la vie se heurtent. Son propre corps blessé et enchaîné dans Vaincue inverse la position du sujet qui décidait de la destinée des autres.
+ Le Suiton est une capacité mais aussi une image récurrente : elle se nomme la fille de l'eau devant Shiro, associe son désir de liberté au déplacement et finit par comparer sa tâche à un océan impossible à vider. L'élément que Bakura contrôle dans ses combats devient la métaphore de ce qu'elle ne peut pas contrôler dans le monde.
 
-**Les objets transmis.** Le ruban de Bakura porté par Hinae et le sabre de Hinae gardé par Bakura rendent visible leur fidélité réciproque malgré la morsure. La disparition de la lame après la chute du Prince ne prouve pas une disparition de Hinae ; elle marque surtout la rupture vécue par Bakura.
+### Le corps et la frontière entre vivant et mort
 
-**Le regard des autres.** Ichiro, Etsu, Gochiro et Jin constituent des figures de validation ou de contradiction. Le rire et l'insulte servent parfois à éviter une véritable exposition affective. Dans L’ivrogne, sa tentative de faire de Jin un spectacle se retourne contre elle : ce dernier déplace le regard vers son état réel.
+ Le père exécuté après sa transformation, le patient qu'elle ne peut sauver, Kitaï livré comme sacrifice, Hinae épargnée et le Prince dont la chute doit supposément libérer des âmes composent une série de situations où la maîtrise du corps et la définition de la vie se heurtent. Son propre corps blessé et enchaîné dans Vaincue inverse la position du sujet qui décidait de la destinée des autres.
 
-**Le spectre.** La dernière scène présente Bakura comme une figure surgissant du passé, image renforcée par la surprise de Nowaki. L'ancienne jeune fille bruyante et avide d'aventure est désormais associée à une présence furtive, à la mort et à la mémoire. Il s'agit d'une construction littéraire, non d'une preuve de nature surnaturelle.
+### Les objets transmis
+
+ Le ruban de Bakura porté par Hinae et le sabre de Hinae gardé par Bakura rendent visible leur fidélité réciproque malgré la morsure. La disparition de la lame après la chute du Prince ne prouve pas une disparition de Hinae ; elle marque surtout la rupture vécue par Bakura.
+
+### Le regard des autres
+
+ Ichiro, Etsu, Gochiro et Jin constituent des figures de validation ou de contradiction. Le rire et l'insulte servent parfois à éviter une véritable exposition affective. Dans L’ivrogne, sa tentative de faire de Jin un spectacle se retourne contre elle : ce dernier déplace le regard vers son état réel.
+
+### Le spectre
+
+ La dernière scène présente Bakura comme une figure surgissant du passé, image renforcée par la surprise de Nowaki. L'ancienne jeune fille bruyante et avide d'aventure est désormais associée à une présence furtive, à la mort et à la mémoire. Il s'agit d'une construction littéraire, non d'une preuve de nature surnaturelle.
 
 ## Place dans le lore
 
@@ -298,7 +326,45 @@ Sa quête du Prince éclaire le conflit entre une logique d'extermination et la 
 
 ## Conclusion
 
-Bakura est un personnage dont la trajectoire oppose constamment l'ambition d'accomplir un devoir collectif à la valeur des existences individuelles. Son histoire ne se résume pas à celle d'une chasseuse qui aurait perdu son idéal. Elle met en scène la construction de cet idéal, les mécanismes par lesquels il se protège de la contradiction, les relations capables de l'ébranler, et les conséquences d'une vie qui lui a été presque entièrement consacrée. Le passage de l'assurance de l'enfance au doute de la dernière scène est progressif et non linéaire : Bakura peut sauver, protéger, manipuler, agresser et remettre en cause ses actes. Sa dernière apparition laisse la question morale ouverte.
+*Analyse critique du personnage et de son parcours à ce jour.*
+
+### Une ambition qui précède le traumatisme
+
+À mon sens, l'une des qualités essentielles de Bakura tient à ce que le récit prend le temps de construire la personne qui deviendra chasseuse avant de l'exposer à ses échecs les plus graves. Elle est compétitive, orgueilleuse, gourmande, curieuse et particulièrement sensible à l'avis de son frère. Son absence initiale de pouvoir héréditaire ajoute à cette volonté de reconnaissance une question propre aux Gaikotsu : a-t-elle la possibilité d'incarner la vocation de son peuple sans disposer des capacités auxquelles celui-ci associe son identité ? La recherche sur Faust et les exercices d'Ichiro donnent donc au projet d'extermination une origine personnelle autant que collective. La jeune fille ne veut pas seulement vaincre les vampires ; elle veut prouver qu'elle a le droit de prendre part à cette histoire.
+
+J'apprécie que la rivalité avec Aohime et les scènes de formation la montrent capable de reconnaître le mérite d'autrui. Ses préjugés à l'égard des Kaguya ne la rendent pas incapable de respecter une personne de ce clan. Etsu et Aohime compliquent dès les premiers RPs la représentation binaire du monde que Bakura souhaiterait parfois maintenir.
+
+### L'échec du soin : la première défaite véritable
+
+L'épisode du patient mort est à mon sens aussi important que ses grands combats. Il expose une forme d'impuissance que la victoire sur un adversaire ne saurait résoudre. Bakura a averti son enseignant de son manque de préparation et s'efforce néanmoins de sauver le blessé. Le résultat ne correspond pas à ses intentions ; sa réaction laisse apparaître une culpabilité qui ne dépend pas exclusivement de sa responsabilité effective. Elle renonce à soigner alors même qu'elle avait été heureuse de ses premiers progrès.
+
+Cette décision crée un écho particulièrement cruel au moment de la blessure d'Hinae. La jeune femme qui avait voulu se consacrer à la chasse doit de nouveau essayer de sauver une vie par des moyens qu'elle ne maîtrise pas. Ce parallélisme donne de la cohérence à l'ensemble : l'échec médical ne constitue pas un épisode isolé dont le seul intérêt serait de rendre son enfance plus tragique.
+
+### Kitaï et Hinae : deux réponses à la même transformation
+
+La proposition de sacrifier Kitaï et la décision d'autoriser la transformation d'Hinae constituent à mes yeux le cœur de sa complexité morale. Dans le premier cas, Bakura considère que la transformation a fait perdre au jeune Gaikotsu une part décisive de son statut. Elle accepte d'employer son existence au bénéfice des autres. Dans le second, elle ne peut consentir à laisser mourir une amie innocente de sa propre quête. Elle fait exactement ce que sa doctrine rendait difficilement acceptable.
+
+Il serait tentant d'expliquer cette différence par un simple progrès moral, mais les retrouvailles avec Hinae rendent le problème plus intéressant. Bakura cherche effectivement une manière de la nourrir et de la protéger, tout en restant susceptible de la considérer comme un danger. Elle ne s'affranchit pas de sa doctrine aussitôt qu'elle découvre l'humanité de son amie. Elle doit vivre avec cette exception et avec ce que celle-ci implique pour les autres Kenketsu. La question posée par Shiro donne une forme intellectuelle au conflit que Hinae avait rendu intime.
+
+### Une liberté constamment négociée
+
+La désertion, le voyage puis la réintégration à Kiri permettent d'interroger un autre aspect du personnage. Bakura revendique le droit d'agir librement, mais se montre parfois exigeante envers la liberté des autres. Elle reproche à Jin ses hésitations, impose des conditions à ses compagnons et accepte une surveillance lorsqu'elle estime que le retour au village en vaut le prix. Ces comportements ne s'annulent pas : ils montrent que sa liberté est autant une recherche de maîtrise qu'une conviction morale.
+
+La séquence de captivité inverse cette position. Privée de ses moyens habituels, Bakura survit en observant les autres plutôt qu'en s'imposant immédiatement. La transformation est intéressante parce qu'elle met à l'épreuve le tempérament déjà visible dans les exercices de pistage avec Ichiro : elle sait attendre, même lorsqu'elle aurait préféré agir.
+
+### Le goût de la victoire et l'impossibilité de gagner
+
+La chute du Prince fonctionne précisément parce que Bakura ne découvre pas une satisfaction proportionnelle à la durée de son combat. Elle croyait résoudre un problème collectif en atteignant sa source ; la persistance des vampires ruine ce raisonnement. La métaphore de l'océan est particulièrement pertinente pour une utilisatrice du Suiton : le monde ne se laisse pas épuiser par une succession de victoires individuelles.
+
+Je trouve le RP avec Jin particulièrement réussi. Bakura vient chercher la confirmation de sa supériorité auprès d'un homme qu'elle méprise ostensiblement. Une simple question sur son état suffit à déplacer la scène. L'autodestruction de Jin et celle de Bakura ne prennent pas la même forme, mais leur rencontre rend visible le coût de leurs trajectoires. Cette mise à nu est plus forte qu'une nouvelle victoire martiale n'aurait pu l'être.
+
+### Les qualités et les limites de l'écriture
+
+Le contraste entre les premiers échanges, souvent vifs et provocateurs, et les monologues tardifs donne une voix reconnaissable à Bakura. La chasse n'efface ni son humour ni son besoin de validation. Les objets transmis, notamment la lame et le ruban, permettent de faire exister un attachement même en l'absence de dialogue.
+
+Certaines transitions demeurent plus difficiles à suivre, notamment l'articulation entre sa réintégration, son départ, sa captivité et la confrontation de Cha. Les moments où la doctrine d'extermination est directement expliquée peuvent également être plus démonstratifs que les scènes qui l'éprouvent concrètement. Ce sont ces dernières qui donnent sa force au personnage : le geste de sauver Hinae, le regard recherché auprès de Jin et le doute exprimé face à Nowaki sont plus éloquents qu'un exposé abstrait sur la valeur des vies.
+
+À ce jour, le récit ne montre pas que Bakura a cessé d'être chasseuse. Il montre qu'elle ne peut plus considérer son ancien idéal comme une réponse suffisante à toutes les existences qu'elle a rencontrées.
 
 ## Évaluation narrative
 

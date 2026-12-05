@@ -224,7 +224,13 @@ Nami se défoule en coupant du bois et confie à Eiko la colère que lui inspire
 
 [[viz:psychology]]
 
-Nami est d’abord une jeune fille expressive, spontanée, facilement enthousiaste et parfois naïve. Sa sociabilité s’exprime par la cuisine, les cadeaux, les visites et les propositions d’aide. Elle parle souvent à la première personne dans un registre vivant, dont les exclamations et les détails horaires matérialisent son énergie. Sa confiance dans les autres n’est pas synonyme d’absence de discernement : elle apprend à demander des preuves, à reconnaître ses limites et à imposer une décision quand la sécurité est en jeu. La mort du patient révèle un besoin de se savoir utile qui peut devenir destructeur lorsque le résultat n’est pas celui qu’elle espérait. Son retrait après l’opération constitue une rupture avec le mouvement constant de ses premières scènes. L’accès au pouvoir la conduit à moduler sa voix et son sourire ; elle se montre de plus en plus consciente du regard politique posé sur elle. Dans Remise en question, elle dit que sourire n’est plus naturel et doute que sa voix soit réellement entendue. Cette perte de spontanéité est une évolution fondamentale, non un changement arbitraire de tempérament.
+### La spontanéité et la sociabilité
+
+Nami est d’abord une jeune fille expressive, spontanée, facilement enthousiaste et parfois naïve. Sa sociabilité s’exprime par la cuisine, les cadeaux, les visites et les propositions d’aide. Elle parle souvent à la première personne dans un registre vivant, dont les exclamations et les détails horaires matérialisent son énergie. Sa confiance dans les autres n’est pas synonyme d’absence de discernement : elle apprend à demander des preuves, à reconnaître ses limites et à imposer une décision quand la sécurité est en jeu. ### Le sentiment d'utilité et l'échec
+
+La mort du patient révèle un besoin de se savoir utile qui peut devenir destructeur lorsque le résultat n’est pas celui qu’elle espérait. Son retrait après l’opération constitue une rupture avec le mouvement constant de ses premières scènes. ### Le poids du regard politique
+
+L’accès au pouvoir la conduit à moduler sa voix et son sourire ; elle se montre de plus en plus consciente du regard politique posé sur elle. Dans Remise en question, elle dit que sourire n’est plus naturel et doute que sa voix soit réellement entendue. Cette perte de spontanéité est une évolution fondamentale, non un changement arbitraire de tempérament.
 
 ## Idéologie et philosophie
 
@@ -235,8 +241,6 @@ Nami est d’abord une jeune fille expressive, spontanée, facilement enthousias
 [[viz:ideology-methods]]
 
 Nami défend une conception relationnelle de l’humanisme : l’identité d’un individu ne se résume ni à son clan ni à son passé. Son rapport à Nasana, à Manjiro et à Kyoko en donne trois formes différentes : accueil, possibilité de changement et chance de s’expliquer. Elle ne renonce toutefois pas à l’autorité, comme le montre son interdiction faite à Jiken de poursuivre seul des suspects. Son opposition à la manipulation électorale est un principe explicite, mais sa mission officieuse confiée à Heiwa révèle que la protection d’une amie peut l’amener à contourner la transparence qu’elle revendique. La contradiction est féconde : elle veut gouverner de manière équitable tout en sachant que certaines procédures risquent de supprimer toute possibilité de réparation. Son pragmatisme augmente au fil des crises, notamment lorsqu’elle envisage une milice civile et choisit de déléguer des responsabilités. En matière médicale, la perte d’un patient et le refus d’appliquer trop vite une découverte d’Eiko indiquent une évolution vers une prudence fondée sur le risque. Le projet de mariage politique constitue la mise à l’épreuve la plus personnelle de son collectivisme : elle reconnaît la valeur du village, mais refuse que les institutions puissent disposer de son corps, de sa famille et de ses choix affectifs.
-
-Les huit axes constituent des appréciations argumentées, et non des mesures objectives. Les valeurs sont établies par ère, sans inventer des événements dans les périodes non couvertes.
 
 | Axe | Première ère | Dernière ère attestée |
 | --- | ---: | ---: |
@@ -257,17 +261,17 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ### Proches
 
-**Kitto Eiko.** Amie intime, collègue médicale, soutien et interlocutrice de la crise du mariage.
+**Kitto Eiko.** Amie intime et collègue médicale. Les moments ordinaires, des fêtes à l'hôpital aux visites après l'investiture, constituent un espace de confiance en dehors du pouvoir. Leur proximité rend toutefois délicate la participation d'Eiko à la recherche et la discussion sur ses découvertes. Dans Sérendipité, Nami doit protéger son amie et les patients sans confondre confiance affective et certitude scientifique. Eiko est aussi la personne auprès de laquelle elle peut exprimer sa souffrance lorsque la fonction menace sa vie personnelle.
 
-**Kitto Jiken.** Camarade, confiance et protection ; enquête et mission contre les brigands.
+**Kitto Jiken.** Camarade dont elle reconnaît la détermination et les compétences. Les missions et les enquêtes donnent à leur confiance un contenu concret. Lorsqu'il rapporte une agression, Nami lui interdit de poursuivre les suspects seul malgré son insistance. Elle considère que sa fonction l'oblige à protéger un ami en limitant momentanément son autonomie.
 
-**Sekken Nasana.** Patiente puis amie et nouvelle Kitto ; exemple d’intégration.
+**Sekken Nasana.** Patiente puis amie et nouvelle Kitto. L'accueil d'une personne dont le parcours ne correspond pas à l'image attendue des membres du clan donne une forme concrète à la conception de l'intégration défendue par Nami.
 
 **Uzumaki Kenshin.** Ami, recherches et sorties.
 
 **Gaikotsu Akiko.** Camarade, enquête et débats sur la prise de risque.
 
-**Chikara Manjiro.** Interlocuteur sur le changement personnel, discipline et violence.
+**Chikara Manjiro.** Interlocuteur sur la possibilité de changer. Nami refuse de réduire son avenir à sa réputation ou à ses violences passées, tout en intervenant lorsqu'un entraînement met quelqu'un en danger. Le lien rend visible une conception de la réhabilitation fondée sur la responsabilité plutôt que sur l'absolution.
 
 **Chikara Kuro.** Entraînement et apprentissage de l’affirmation de soi.
 
@@ -279,19 +283,19 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ### Formation et pouvoir
 
-**Kitto Hegi.** Formatrice, soutien politique, San’yo et source du dilemme institutionnel.
+**Kitto Hegi.** Formatrice, soutien politique et San’yo. Hegi prépare Nami à des responsabilités que cette dernière n'avait pas elle-même recherchées. Leur alliance est fondée sur une confiance réelle, mais Nami refuse certaines méthodes de manipulation et s'interroge sur les démarches clandestines de sa mentor. Le projet de mariage politique rend manifeste la divergence entre leur manière de concevoir le prix du bien collectif.
 
-**Kitto Kyoko.** Conseillère initiale, amie, nukenin et motif d’une mission de pardon.
+**Kitto Kyoko.** Conseillère initiale, notamment dans l'orientation vers la médecine. Nami admire ses capacités mais cherche aussi à comprendre ses choix. Après la désertion, elle refuse de considérer les accusations comme un motif suffisant pour écarter toute possibilité d'explication. La mission officieuse confiée à Heiwa fait de cette fidélité personnelle une épreuve pour ses principes politiques.
 
-**Kirishitan Fumika.** Partenaire de reconstruction, soutien électoral et coopération clanique.
+**Kirishitan Fumika.** Partenaire de reconstruction et alliée politique. Leur rapport se construit avant l'investiture autour d'un projet concret. Nami sollicite ensuite son soutien et souhaite restaurer les forestiers sans enfermer les Kirishitan dans les seules activités liées à leur clan.
 
-**Uzumaki Shimazu.** Dôno expérimenté, soutien et direction de la recherche.
+**Uzumaki Shimazu.** Dôno expérimenté et interlocuteur politique. Nami reconnaît la valeur de son expérience alors qu'elle doute de sa propre légitimité. Elle fait appel à lui pour structurer la recherche et prendre en charge les phénomènes qui dépassent ses compétences médicales.
 
-**Chikara Heiwa.** Ancienne Hokage, agente de la mission officieuse concernant Kyoko.
+**Chikara Heiwa.** Ancienne Hokage et agente de la mission officieuse. Nami s'interroge d'abord sur sa conduite lors de la désertion de Kyoko ; elle cherche à établir si l'ancienne dirigeante est digne de confiance plutôt que de présumer sa culpabilité. Elle lui confie ensuite la recherche de son ancienne disciple, au prix d'un écart avec la transparence annoncée.
 
 **Chikara Tsubomi.** Interlocutrice de la formation médicale.
 
-**Chikara Mirai.** Motivation initiale de rendre la vue et de devenir médecin.
+**Chikara Mirai.** Jeune fille dont la cécité donne à Nami un objectif personnel dans sa découverte de la médecine. La volonté de lui rendre la vue révèle à la fois son enthousiasme et le risque de promettre une guérison avant d'avoir établi les conditions de celle-ci.
 
 **Uzumaki Eikichi.** Camarade et interlocuteur de la sécurité territoriale.
 
@@ -315,7 +319,7 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ### Diplomatie
 
-**Miwaku Kazuko.** Interlocutrice diplomatique, prémonitions et protection de Konoha.
+**Miwaku Kazuko.** Interlocutrice diplomatique. Leur rencontre et la visite à l'hôpital permettent d'aborder les prémonitions et un danger possible pour Konoha. Nami accueille la personne autant que les informations qu'elle apporte.
 
 **Kuromoku Tomohiko.** Retour et réunion sur les menaces extérieures.
 
@@ -335,7 +339,7 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ## Appartenances et fonctions
 
-Genin en formation, infirmière/médecin, élue Kittodôno puis Hokage. Organisation de la reconstruction, du commerce, de la sécurité, de la recherche et de la formation. L’évolution ultérieure de ses fonctions n’est pas établie par les 47 sujets fournis.
+Genin en formation, infirmière/médecin, élue Kittodôno puis Hokage. Organisation de la reconstruction, du commerce, de la sécurité, de la recherche et de la formation. Ses fonctions ultérieures demeurent inconnues.
 
 ## Symbolisme et construction narrative
 
@@ -359,7 +363,49 @@ Nami participe à l’histoire des institutions de Konoha depuis la formation de
 
 ## Conclusion
 
-Nami ne devient pas une autre personne en accédant au pouvoir ; ses qualités initiales sont placées dans des situations qui leur donnent un coût nouveau. Le soin devient une responsabilité collective, l’écoute une méthode de décision, le refus de la violence une difficulté stratégique et l’attachement aux proches une possible source de partialité. À la dernière scène, elle ne demande pas à renoncer à son devoir mais à conserver le droit d’être une personne en dehors de lui. Son arc demeure ouvert sur cette contradiction, sans présumer de la suite.
+*Analyse critique du personnage et de son parcours à ce jour.*
+
+### Une vocation qui ne se confond pas avec le désir de gouverner
+
+À mon sens, le point de départ le plus intéressant de Nami réside dans la disproportion entre les ambitions qu'elle exprime pour elle-même et les ambitions que les autres nourrissent à son égard. Elle aime les rencontres, la cuisine, la découverte du soin et les moments passés auprès de ses proches. Son désir de rendre la vue à Mirai révèle déjà une volonté d'accomplir quelque chose de significatif, mais cette volonté se rapporte à une personne concrète, non à une fonction prestigieuse.
+
+Ce choix donne à son accession au pouvoir une portée particulière. Nami n'est pas une dirigeante dont la jeunesse préparerait mécaniquement une ambition politique déjà affirmée. Hegi lui propose une formation dont elle ne comprend pas entièrement la finalité, puis contribue à lui ouvrir des responsabilités qu'elle n'aurait peut-être pas recherchées seule. La question de savoir si elle a le droit de refuser ces possibilités devient progressivement centrale.
+
+### L'échec médical et la difficulté d'être utile
+
+Le décès du patient lors de l'intervention médicale constitue l'une des ruptures les plus importantes de l'arc. La jeune femme a longtemps associé la volonté d'aider à la possibilité d'améliorer concrètement la vie des autres. L'opération lui impose une réalité différente : l'intention, les efforts et l'espoir ne suffisent pas à obtenir le résultat voulu.
+
+J'apprécie la relation que cet événement entretient avec Sérendipité. Nami ne cherche pas à empêcher Eiko de devenir une grande médecin. Elle lui demande de ne pas confondre une découverte prometteuse avec une application dont les conséquences seraient connues. Le désaccord est d'autant plus intéressant qu'il met en présence deux personnes partageant la volonté de sauver des vies. La prudence de Nami ne signifie pas qu'elle a perdu sa vocation ; elle a acquis une responsabilité envers les patients et l'amie susceptible de prendre des risques en leur nom.
+
+### L'amitié comme lieu de liberté
+
+Le rapport avec Eiko donne à Nami une possibilité d'exister en dehors des responsabilités qui s'accumulent. Les fêtes, les repas et les visites possèdent donc une valeur qui dépasse la simple légèreté des premiers RPs. Ils rendent perceptible ce qu'elle risque de perdre à mesure que le titre prend davantage de place dans sa vie.
+
+L'amitié n'est pas pour autant exempte de contradictions. La dirigeante doit envisager les soupçons de favoritisme lorsqu'elle souhaite associer Eiko à la recherche. La médecin ne peut approuver une expérimentation uniquement parce qu'elle est proposée par une personne aimée. Dans les derniers échanges, Nami cherche pourtant auprès d'Eiko un espace où elle peut encore parler de ce qui la blesse. Ces différentes dimensions de leur lien sont plus riches que l'idée selon laquelle une amie sincère devrait nécessairement approuver toutes les décisions de l'autre.
+
+### Le refus de devenir ce qu'elle combat
+
+La réunion de la seconde chance constitue probablement le pivot de sa construction politique. Nami est consciente du danger que représente à ses yeux l'élection de Tensaï. Elle accepte qu'un autre candidat soit présenté, mais refuse que les dirigeants manipulent les électeurs pour garantir un résultat. Ce refus a un coût : elle risque de laisser se produire une décision qu'elle considère nuisible. Le récit donne ainsi à ses principes une réalité politique, plutôt que d'en faire de simples déclarations consensuelles.
+
+Le dialogue avec Manjiro manifeste une autre forme de la même conviction. Nami ne veut pas que les actes ou la réputation d'un individu suffisent à établir définitivement ce qu'il peut devenir. Cela ne signifie pas qu'elle accepte sans réserve ses comportements. Son intervention lors de l'entraînement dangereux montre qu'elle fixe aussi des limites. Elle cherche à distinguer la protection nécessaire d'une sanction qui empêcherait toute évolution.
+
+### Une Hokage qui découvre sa propre partialité
+
+Le traitement du cas de Kyoko met à l'épreuve la transparence que Nami souhaite défendre. Elle interroge Heiwa à propos de la désertion, s'interroge sur les initiatives clandestines d'Hegi et constate qu'il lui est difficile de savoir si sa mentor agit exclusivement pour Konoha. Pourtant, elle confie à son tour une mission officieuse à l'ancienne Hokage. Elle souhaite obtenir une possibilité d'explication avant qu'une opération publique ne ferme cette voie.
+
+C'est une contradiction qui me paraît essentielle. Elle ne doit pas être effacée en présentant Nami comme une dirigeante parfaitement impartiale, ni être réduite à une preuve d'hypocrisie. Elle montre qu'une personne peut reconnaître les dangers de la partialité et se retrouver malgré tout dans une situation où elle accepte de contourner ses propres règles. Le fait qu'elle sache interroger la loyauté d'Hegi rend d'autant plus significatif le risque qu'elle reproduise une partie de ses méthodes.
+
+### Le sourire et le prix du bien collectif
+
+La proposition de mariage politique pousse cette difficulté jusqu'à la sphère personnelle. Nami a toujours accepté de consacrer du temps et des efforts au village. Elle se trouve désormais devant une demande susceptible de déterminer ses relations et son avenir familial. Son refus ne constitue pas nécessairement un refus du devoir collectif. Il révèle la limite qu'elle entend poser lorsque ce devoir prétend disposer entièrement de son existence.
+
+Remise en question est particulièrement réussi à cet égard. Le sourire, qui avait longtemps caractérisé sa voix narrative, devient difficile à maintenir. La colère exprimée en coupant du bois et les confidences à Eiko donnent une forme sensible à une crise qui ne concerne plus seulement la meilleure décision institutionnelle. Elles rendent visible la jeune personne derrière la fonction.
+
+### La construction du personnage et ses limites
+
+Je trouve convaincante la continuité entre les premières scènes quotidiennes et les difficultés politiques tardives. Les exclamations, les invitations à manger, la curiosité et la disponibilité de Nami ne sont pas des ornements que l'arc doit abandonner pour devenir sérieux : elles donnent un sens à la gravité de ce qui les menace. La narration à la première personne permet également de mesurer l'écart entre l'image publique de la Hokage et la manière dont elle vit les décisions.
+
+Certains passages de gouvernance présentent un risque différent. La multiplication des réunions, des propositions de réforme et des interlocuteurs peut parfois donner davantage de place à l'explication des décisions qu'à leurs conséquences vécues. Les scènes où Nami doit véritablement agir contre une conviction, ou découvrir une contradiction chez elle-même, me semblent les plus fortes. La suite de son histoire n'a pas besoin d'être déduite pour que cet arc ait une portée : il pose déjà la question de ce qu'une personne peut donner à la collectivité sans perdre le droit de choisir sa propre existence.
 
 ## Évaluation narrative
 

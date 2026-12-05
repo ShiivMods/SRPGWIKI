@@ -292,7 +292,13 @@ Kazuko porte Soshi, dont la fièvre et l'épuisement ralentissent leur déplacem
 
 [[viz:psychology]]
 
-Kazuko associe une forte capacité de représentation à un tempérament initialement insolent. L’apprentissage des codes de la geisha, la danse et les révérences ne constituent pas une personnalité fausse ; ils sont des ressources qu’elle apprend à maîtriser pour agir dans un milieu où son statut limite sa liberté. La spontanéité de ses scènes avec Soma, Law et Kohana contraste avec la maîtrise qu’elle recherche devant Hidemi, les gardiens et les figures impériales. Elle éprouve un besoin durable de protéger les autres, parfois au risque de se croire responsable de leur avenir. La critique de Raiko révèle qu’elle distingue une ascension personnelle de l’amélioration réelle de la condition des siens. Une fois Okasan, elle endosse un masque de sérénité qu’elle maintient même lorsqu’elle est inquiète ou triste. Les visions, le sommeil perturbé, la fatigue et les scènes de défaillance physique dévoilent le coût de cette représentation. Après le Kakusei, elle paraît très maîtrisée dans ses gestes, mais ses souvenirs sont fragmentés et la culpabilité demeure. Le reproche de passivité formulé par Masashi la renvoie à la jeune femme qui osait autrefois contester les règles. Son désir de redevenir Kazuko ne signifie pas abandonner les Miwaku : il exprime le refus de laisser son titre absorber toute son identité.
+### L'insolence et la maîtrise de la représentation
+
+Kazuko associe une forte capacité de représentation à un tempérament initialement insolent. L’apprentissage des codes de la geisha, la danse et les révérences ne constituent pas une personnalité fausse ; ils sont des ressources qu’elle apprend à maîtriser pour agir dans un milieu où son statut limite sa liberté. La spontanéité de ses scènes avec Soma, Law et Kohana contraste avec la maîtrise qu’elle recherche devant Hidemi, les gardiens et les figures impériales. ### Protéger les siens sans s'oublier
+
+Elle éprouve un besoin durable de protéger les autres, parfois au risque de se croire responsable de leur avenir. La critique de Raiko révèle qu’elle distingue une ascension personnelle de l’amélioration réelle de la condition des siens. Une fois Okasan, elle endosse un masque de sérénité qu’elle maintient même lorsqu’elle est inquiète ou triste. Les visions, le sommeil perturbé, la fatigue et les scènes de défaillance physique dévoilent le coût de cette représentation. ### Le poids des visions et la culpabilité
+
+Après le Kakusei, elle paraît très maîtrisée dans ses gestes, mais ses souvenirs sont fragmentés et la culpabilité demeure. Le reproche de passivité formulé par Masashi la renvoie à la jeune femme qui osait autrefois contester les règles. Son désir de redevenir Kazuko ne signifie pas abandonner les Miwaku : il exprime le refus de laisser son titre absorber toute son identité.
 
 ## Idéologie et philosophie
 
@@ -302,9 +308,7 @@ Kazuko associe une forte capacité de représentation à un tempérament initial
 
 [[viz:ideology-methods]]
 
-La liberté que recherche Kazuko est d’abord celle de choisir un art, un métier et une existence sans exploitation. Le sort de Kohana constitue le point de départ affectif de cette conception. Elle ne rejette pas en bloc les Hattori : Hidemi représente une possibilité d’apprendre et d’être reconnue au sein d’un système qu’elle critique. Son serment de servir le village et sa position d’Okasan introduisent une tension entre émancipation et fidélité. Kazuko privilégie généralement le dialogue, la négociation et l’assistance aux innocents, mais elle peut employer la contrainte lorsqu’elle juge les siens menacés, comme lors de l’arrestation d’Ashura ou de l’éviction des moires. Sa relation avec Kohana montre aussi que protéger peut devenir imposer : la demande de retour à Kumo est formulée sous la menace d’une sanction impériale, et l’aînée ne dispose pas de la même lecture de la liberté que sa cadette. Le rôle des visions élargit progressivement sa philosophie vers la transcendance. Dans Corbeau de destinée, elle déclare vouloir la paix par la parole et croit reconnaître un guide vers la lumière. La Prêtresse parle d’un Dieu qui veillait à l’équilibre, des ruines dorées et de la vocation des Miwaku et des Kitto. Kazuko accueille ce discours comme une réponse à ses perceptions ; le récit ultérieur montre qu’elle estime avoir été manipulée. Le passage de la lumière protectrice à la lumière destructrice met en crise l’idée qu’un pouvoir supérieur garantit la justice. Après le Kakusei, elle ne cherche pas simplement à reprendre sa fonction : elle veut décider de ses actes en connaissant mieux les intérêts de ceux qui l’entourent. L’Équilibre est un enjeu métaphysique pertinent dans le contexte du projet ; les RPs disponibles ne suffisent cependant pas à dater ou détailler une éventuelle substitution divine. Il convient de ne pas confondre les paroles de la Prêtresse, l’expérience vécue par Kazuko et un statut divin établi indépendamment.
-
-Les huit axes constituent des appréciations argumentées, et non des mesures objectives. Les valeurs sont établies par ère, sans inventer des événements dans les périodes non couvertes.
+La liberté que recherche Kazuko est d’abord celle de choisir un art, un métier et une existence sans exploitation. Le sort de Kohana constitue le point de départ affectif de cette conception. Elle ne rejette pas en bloc les Hattori : Hidemi représente une possibilité d’apprendre et d’être reconnue au sein d’un système qu’elle critique. Son serment de servir le village et sa position d’Okasan introduisent une tension entre émancipation et fidélité. Kazuko privilégie généralement le dialogue, la négociation et l’assistance aux innocents, mais elle peut employer la contrainte lorsqu’elle juge les siens menacés, comme lors de l’arrestation d’Ashura ou de l’éviction des moires. Sa relation avec Kohana montre aussi que protéger peut devenir imposer : la demande de retour à Kumo est formulée sous la menace d’une sanction impériale, et l’aînée ne dispose pas de la même lecture de la liberté que sa cadette. Le rôle des visions élargit progressivement sa philosophie vers la transcendance. Dans Corbeau de destinée, elle déclare vouloir la paix par la parole et croit reconnaître un guide vers la lumière. La Prêtresse parle d’un Dieu qui veillait à l’équilibre, des ruines dorées et de la vocation des Miwaku et des Kitto. Kazuko accueille ce discours comme une réponse à ses perceptions ; le récit ultérieur montre qu’elle estime avoir été manipulée. Le passage de la lumière protectrice à la lumière destructrice met en crise l’idée qu’un pouvoir supérieur garantit la justice. Après le Kakusei, elle ne cherche pas simplement à reprendre sa fonction : elle veut décider de ses actes en connaissant mieux les intérêts de ceux qui l’entourent. Le lien avec l’Équilibre soulève une question distincte de sa fonction politique : la nature de la transformation et les circonstances de son accession à une fonction divine restent à préciser.
 
 | Axe | Première ère | Dernière ère attestée |
 | --- | ---: | ---: |
@@ -325,31 +329,31 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ### Famille
 
-**Miwaku Kohana.** Sœur cadette, responsabilité fondatrice, séparation, tentative de retour et culpabilité.
+**Miwaku Kohana.** Sœur cadette et responsabilité affective fondatrice. Kazuko prend soin d'elle alors qu'elle aspire elle-même à davantage de liberté. Les tensions ordinaires de leur enfance montrent qu'elle n'a pas choisi d'endosser toutes les obligations d'une mère. La séparation, la tentative de retour à Kumo et les révélations d'Artisans du monde transforment cette protection en question morale : peut-elle accepter une existence pour Kohana qu'elle n'a pas organisée ? Le lien subsiste malgré la divergence de leurs choix.
 
-### Famille et mentors
+### Mentors et premiers liens
 
-**Hattori Hidemi.** Sensei, modèle, protection, reconnaissance et attachement durable.
+**Hattori Hidemi.** Sensei et figure de reconnaissance. Hidemi offre à Kazuko la perspective d'une formation martiale et d'une place qui ne se réduit pas aux coutumes Miwaku. Son appartenance aux Hattori rend ce lien d'autant plus complexe : Kazuko conteste une structure dans laquelle elle reçoit aussi une forme de soutien. La volonté d'agir pour Hidemi exprimée devant Masashi atteste que cet attachement demeure important après le Kakusei.
 
-**Uzumaki Soma.** Rencontre, entraînement et sentiments naissants.
+**Uzumaki Soma.** Compagnon des premières sorties et entraînements. La jeune femme apprécie sa présence tout en refusant qu'il la suive pour assumer à sa place les conséquences de ses actes. Le lien éclaire la distinction qu'elle établit entre l'indépendance et la solitude.
 
 **Shinayaka Ayaki.** Entraînement et vision douloureuse.
 
 ### Miwaku
 
-**Miwaku Soshi.** Confidente, alliée politique puis compagne de quête.
+**Miwaku Soshi.** Confidente, alliée politique et compagne de quête. Le rapport de Kazuko à Soshi dépasse la coordination du clan. Les derniers déplacements montrent une préoccupation intime pour sa santé et le risque de la perdre ; Kazuko la porte malgré l'urgence de la mission. Ce lien donne une dimension humaine aux enjeux de la pupille et de Kagero.
 
-**Miwaku Asae.** Ancienne Okasan, crise à Tsuyo, transmission et avertissements.
+**Miwaku Asae.** Ancienne Okasan et figure de l'ordre clanique que Kazuko cherche à transformer. La rencontre de jeunesse autour des sucreries montre un rapport qui ne commence pas uniquement dans le conflit politique. Les événements de Tsuyo et la succession donnent ensuite à leur relation une place déterminante dans l'accès de Kazuko à l'autorité.
 
 **Miwaku Chihiro.** Ancienne Okasan, référence de tradition et de réforme.
 
-**Miwaku Law.** Jeune Miwaku, entraînement, confiance et sauvetage.
+**Miwaku Law.** Jeune Miwaku dont Kazuko encourage l'autonomie et l'expression personnelle. Les repas, les entraînements et les échanges sur les activités réservées à un sexe précèdent les informations concernant la sécurité du clan. Leur relation illustre une transmission qui associe l'apprentissage au droit de choisir son rôle.
 
 **Miwaku Nobuhisa.** Soutien et lien personnel, entraînement, retrouvailles.
 
 **Miwaku Genichi.** Transmission martiale, escorte et enjeu énergétique.
 
-**Miwaku Raiko.** Contre-modèle : exploitation, ascension et emprise.
+**Miwaku Raiko.** Contre-modèle politique. Les échanges sur l'exploitation et l'ascension individuelle obligent Kazuko à confronter le discours de réforme à la condition concrète des Miwaku. Sa propre réussite ne peut tenir lieu de preuve de la libération de l'ensemble du clan.
 
 **Miwaku Eiji.** Besoins médicaux et responsabilité de cheffe.
 
@@ -359,9 +363,9 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ### Empire
 
-**Hattori Masashi.** Empereur puis ancien empereur ; confiance, héritage et invitation à agir.
+**Hattori Masashi.** Empereur puis ancien empereur, il représente une reconnaissance institutionnelle distincte de celle d'Hidemi. Dans Le dernier fardeau, il confronte Kazuko à sa passivité. Elle reçoit son héritage tout en revendiquant le droit d'agir en son propre nom, et lui prépare un saké selon la tradition de son clan. La scène associe transmission, fidélité et autonomie plutôt qu'une simple obéissance.
 
-**Hattori Kuraso.** Maître et protecteur conditionnel, O Bar’hik.
+**Hattori Kuraso.** Protecteur des deux sœurs et maître du O Bar’hik. Il leur offre des conditions de vie différentes, mais l'arrangement suppose encore des rôles et des identités qu'elles doivent respecter. Le lien illustre une amélioration réelle de leur situation sans disparition immédiate de leur dépendance.
 
 **Hidetakadan Borodari.** Gouverneur, compromis, diplomatie et danger perçu.
 
@@ -385,7 +389,7 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ### Transcendance
 
-**La Prêtresse.** Guide perçue puis manipulatrice, lien avec les visions et le Kakusei.
+**La Prêtresse.** Figure centrale du rapport de Kazuko à la transcendance. Ses paroles sur la lumière et l'Équilibre semblent d'abord donner un sens aux visions et au désir de paix de la Miwaku. Les souvenirs du Kakusei conduisent Kazuko à interpréter cette guidance comme une manipulation. La portée exacte du projet de la Prêtresse demeure à distinguer de la manière dont Kazuko comprend sa propre responsabilité.
 
 **Miwaku Kagero.** Disparition et quête tardive concernant la pupille.
 
@@ -395,7 +399,7 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 **Kitto Nami.** Accueil à Konoha, hôpital et transmission d’un avertissement.
 
-**Kitto Kyoko.** Échange post-Kakusei, soins à Kohana, clémence et recherche de la Prêtresse.
+**Kitto Kyoko.** Interlocutrice de l'an 8 au sujet du Kakusei, de la Prêtresse, de Masashi et de Kohana. Kazuko découvre auprès d'elle une situation nouvelle pour sa sœur ; l'échange met en évidence la possibilité d'accepter un soutien que Kazuko n'a pas elle-même organisé.
 
 **Chikara Seishiro.** Intermédiaire lors des retrouvailles avec Kohana.
 
@@ -425,7 +429,7 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 **Genjutsu.** Genikari no Jutsu, Danchounoomoi no Jutsu, Azamuku koto no Jutsu, Sekiryou no Jutsu, Yomanaka no Jutsu, Genkakuzu no Jutsu, Hitoribocchi no Jutsu, Nehan shoja no Jutsu et Nakatsugi no Jutsu.
 
-**Capacités héréditaires (Miwaku).** Kuchikamizake no Jutsu ; visions/prémonitions des femmes Miwaku, dont les effets et limites sont décrits dans les RPs. Ne pas attribuer automatiquement un Dōjutsu ou une capacité divine précise.
+**Capacités héréditaires (Miwaku).** Kuchikamizake no Jutsu ; visions/prémonitions des femmes Miwaku, dont les effets et limites sont décrits dans les RPs.
 
 **Kenjutsu.** Tessen (éventails), maîtrise basique du Kunai.
 
@@ -464,7 +468,51 @@ Kazuko apporte une perspective sur la subordination des Miwaku, leur rapport aux
 
 ## Conclusion
 
-Kazuko est construite autour de la différence entre le rôle imposé et la personne capable de choisir. De la jeune danseuse à l’Okasan, elle tente de transformer une condition héritée en pouvoir d’agir, puis découvre que ce pouvoir peut à son tour la lier à des institutions, des proches ou des êtres dont elle ne comprend pas tous les desseins. La catastrophe rend cette contradiction particulièrement aiguë : celle qui voulait écarter la souffrance se considère désormais comme partiellement responsable d’un désastre. Son retour à l’action ne constitue pas encore une réparation accomplie. Il ouvre la possibilité d’un choix conscient, dont la valeur dépendra de sa capacité à distinguer les promesses de lumière de leurs conséquences.
+*Analyse critique du personnage et de son parcours à ce jour.*
+
+### Une émancipation qui ne repose pas sur le rejet de ses origines
+
+À mon sens, l'une des réussites de Kazuko est de ne pas faire de sa condition de Miwaku une identité dont elle devrait se débarrasser pour devenir libre. Elle conteste très jeune la manière dont les anciens déterminent sa place, mais la danse, la transmission et les pratiques propres au clan ne cessent pas pour autant de lui appartenir. Sa rencontre avec Asae, ses sorties avec Soma et l'apprentissage des éventails rendent cette nuance visible bien avant qu'elle accède à une responsabilité politique.
+
+La danse possède ici une importance particulière. Ce qui constitue une obligation professionnelle peut aussi devenir un langage personnel. L'évolution de Kazuko ne consiste donc pas à effacer l'art de la geisha au profit d'une identité de combattante supposément supérieure. Elle s'approprie les moyens dont elle disposait déjà. J'apprécie cette continuité, qui évite de réduire la liberté des femmes Miwaku à leur capacité à reproduire le modèle martial des autres clans.
+
+### Hidemi : la reconnaissance au sein d'un système contesté
+
+Hidemi constitue l'une des figures les plus importantes de la construction de Kazuko. La jeune Miwaku découvre auprès d'elle une personne qui reconnaît son potentiel, accepte de la former et lui offre une possibilité d'agir que les usages de son clan limitaient jusque-là. La relation rend compréhensible son attachement aux Hattori sans exiger qu'elle considère toutes leurs pratiques comme légitimes.
+
+Ce choix crée cependant une ambiguïté durable. La promesse de servir les Hattori est formulée au moment même où Kazuko cherche à conquérir son autonomie. Sa liberté dépend en partie de la reconnaissance d'une personne appartenant au groupe dominant. Sa progression politique conserve ce paradoxe : l'autorité dont elle dispose en tant qu'Okasan lui permet de contester certains abus, mais les conditions de cette autorité ne sont pas entièrement déterminées par elle. Le rappel d'Hidemi dans la conversation tardive avec Masashi témoigne de la persistance de cette influence.
+
+### Kohana ou la difficulté de libérer sans imposer
+
+La relation fraternelle fonctionne particulièrement bien lorsque Kazuko n'est pas représentée comme une protectrice parfaite. Les premiers RPs montrent la fatigue de devoir s'occuper de Kohana et le désir de disposer de moments à soi. Ces éléments donnent une dimension quotidienne à un amour qui deviendra plus douloureux.
+
+Lors de la tentative de faire revenir Kohana à Kumo, Kazuko croit encore pouvoir offrir une protection en s'appuyant sur les changements qu'elle a elle-même obtenus. Or, sa sœur n'a pas vécu ces évolutions de la même manière. La menace d'une sanction en cas de refus donne à l'offre une dimension coercitive. Le personnage est alors confronté à une contradiction entre sa volonté d'émanciper les Miwaku et la manière dont elle entend préserver une personne qui lui est particulièrement chère.
+
+Le passage d'Artisans du monde est donc d'autant plus intéressant. Kazuko apprend que sa cadette se trouve désormais auprès d'autres personnes. Elle envisage que cette situation puisse être préférable à l'isolement, même si elle n'en est pas l'origine. L'amour cesse momentanément d'exiger qu'elle soit elle-même celle qui protège et guide. Ce déplacement me paraît plus révélateur que la simple accumulation de sacrifices consentis pour sa sœur.
+
+### L'Okasan et les limites de la réforme intérieure
+
+La crise d'Asae et les affrontements avec les moires, Raiko et Ashura donnent à l'arc politique de Kazuko sa véritable portée. Le titre n'efface pas les structures qu'elle conteste. Il lui permet de négocier, d'organiser des secours et de recourir à des autorités capables de faire appliquer certaines décisions. Les questions posées par Raiko sont particulièrement utiles à cette construction : l'ascension d'une personne ne démontre pas à elle seule que la condition d'un peuple a changé.
+
+L'épisode du sauvetage et celui des geôles rendent cette politique concrète. Kazuko intervient auprès de victimes, mais laisse aussi la décision judiciaire à une institution dont elle dépend. La jeune servante autrefois punie dans les prisons devient celle qui y conduit un adversaire. Le parallèle ne signifie pas que leurs actes sont équivalents ; il oblige à considérer ce que change réellement la place occupée dans un système de pouvoir.
+
+### La lumière, la prémonition et la responsabilité
+
+Le rapport de Kazuko à la transcendance ne constitue pas une intrigue entièrement séparée de son désir de protéger. Ses visions lui promettent la possibilité de prévenir un danger tout en lui imposant une souffrance dont elle ne contrôle ni l'apparition ni la signification. L'idée que la Prêtresse puisse l'orienter vers une lumière protectrice possède une force particulière pour quelqu'un qui a longtemps cherché des moyens d'éviter le malheur des autres.
+
+La catastrophe renverse cette promesse. Dans Artisans du monde, Kazuko revient sur ce qu'elle croit avoir contribué à déclencher. Ce témoignage donne une portée morale à l'expérience : elle ne peut plus considérer son intention de sauver comme une garantie de la valeur de son action. La question de l'Équilibre devient alors particulièrement intéressante, puisqu'elle oppose une finalité qui prétend dépasser les individus aux conséquences que ceux-ci subissent. La précision des mécanismes de cette transformation et des responsabilités respectives reste importante pour ne pas réduire cet enjeu à une opposition simpliste entre une victime et une manipulatrice.
+
+### Redevenir Kazuko
+
+La scène du Dernier fardeau me paraît être l'un des passages les plus réussis de son arc tardif. Masashi ne lui transmet pas simplement une nouvelle tâche. Il lui reproche une passivité qui contredit ce qu'il avait autrefois reconnu en elle. En déclarant vouloir agir en tant que Kazuko plutôt qu'en tant qu'Okasan, elle ne renonce pas à ses responsabilités envers le clan ; elle tente de retrouver la faculté de décider qui les avait rendues possibles.
+
+La préparation du saké rend ce moment plus intime. Un geste propre à sa culture relie le corps, l'énergie, la mémoire et le soin apporté à un homme affaibli. Le récit tardif retrouve ainsi des préoccupations déjà présentes dans les scènes de jeunesse, sans que la portée métaphysique de l'intrigue doive les remplacer. Dans Clarté dérobée, le poids de Soshi sur son dos et l'émotion suscitée par Kagero prolongent cette même articulation entre un problème collectif et les liens très personnels qui motivent l'action.
+
+### La construction et les fragilités de l'arc
+
+La diversité des scènes constitue une qualité majeure : la politique, les arts, la vie familiale, les visions et les moments de faiblesse se répondent. La transformation de son langage, des provocations de jeunesse à une élégance maîtrisée, donne à ses dernières apparitions une tonalité reconnaissable. Le contraste entre le calme extérieur et l'émotion intérieure fonctionne lorsqu'il révèle une décision difficile plutôt que lorsqu'il se limite à décrire l'impassibilité de l'Okasan.
+
+Cette répétition du masque, de la lumière et de la culpabilité peut parfois rendre certaines formulations tardives moins singulières. Les étapes du Kakusei et de la transformation métaphysique gagneraient également à être articulées plus explicitement : le témoignage rétrospectif est puissant, mais il n'offre pas nécessairement une vue complète des événements. Je considère néanmoins que l'intérêt principal de Kazuko réside dans cette tension entre une personne qui souhaite agir par elle-même et les nombreuses formes de responsabilité qui cherchent à déterminer sa voie. Son devenir reste ouvert sur cette capacité à choisir.
 
 ## Évaluation narrative
 
