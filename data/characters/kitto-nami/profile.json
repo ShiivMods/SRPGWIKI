@@ -1,0 +1,42 @@
+{
+  "id": "kitto-nami",
+  "name": "Kitto Nami",
+  "aliases": [],
+  "clan": "Kitto",
+  "sex": "Féminin",
+  "age": "20 ans (dernier âge FB attesté)",
+  "height": "171 cm",
+  "weight": "63 kg",
+  "affiliation": "Konoha · Devenir post-Kakusei non établi dans cet export",
+  "role": "Médecin/infirmière, Kittodôno puis Hokage",
+  "status": "review",
+  "rpsStudied": 47,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1490/Kitto_Nami",
+  "capabilities": [
+    [
+      "Affinités",
+      "Doton : Doroku Kaeshi no Jutsu."
+    ],
+    [
+      "Irou Jutsu",
+      "Iroukizu no Jutsu, Oishasan no Jutsu, Chuushin no Jutsu ; apprentissage hospitalier, soins, chirurgie et transmission à Kinochowa."
+    ],
+    [
+      "Senseur",
+      "Senseur niveaux I et II ; formation et repérage auprès de Hegi."
+    ],
+    [
+      "Taijutsu",
+      "Déplacement ninja et Déplacement de branche en branche. Nami reconnaît elle-même ses limites martiales."
+    ],
+    [
+      "Talent",
+      "Ryōri no geijutsu (cuisine)."
+    ],
+    [
+      "Capacités héréditaires",
+      "Elle admire le Kyanserugan de Kyoko mais aucun usage propre de cette pupille n’est attesté dans le corpus ; ne pas déduire une maîtrise du seul clan."
+    ]
+  ],
+  "affiliationNote": "Âge FB distinct de l’âge actuel, non confirmé dans l’export. Le dernier statut décrit ne doit pas être extrapolé au-delà des scènes disponibles."
+}

@@ -1,0 +1,290 @@
+{
+  "links": [
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "description": "Amie intime, collègue médicale, soutien et interlocutrice de la crise du mariage",
+      "importance": 10
+    },
+    {
+      "target": "kitto-hegi",
+      "name": "Kitto Hegi",
+      "description": "Formatrice, soutien politique, San’yo et source du dilemme institutionnel",
+      "importance": 10
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "description": "Conseillère initiale, amie, nukenin et motif d’une mission de pardon",
+      "importance": 9.8
+    },
+    {
+      "target": "kitto-jiken",
+      "name": "Kitto Jiken",
+      "description": "Camarade, confiance et protection ; enquête et mission contre les brigands",
+      "importance": 9.5
+    },
+    {
+      "target": "sekken-nasana",
+      "name": "Sekken Nasana",
+      "description": "Patiente puis amie et nouvelle Kitto ; exemple d’intégration",
+      "importance": 9
+    },
+    {
+      "target": "kirishitan-fumika",
+      "name": "Kirishitan Fumika",
+      "description": "Partenaire de reconstruction, soutien électoral et coopération clanique",
+      "importance": 9.5
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "description": "Dôno expérimenté, soutien et direction de la recherche",
+      "importance": 9.3
+    },
+    {
+      "target": "chikara-heiwa",
+      "name": "Chikara Heiwa",
+      "description": "Ancienne Hokage, agente de la mission officieuse concernant Kyoko",
+      "importance": 9
+    },
+    {
+      "target": "chikara-tsubomi",
+      "name": "Chikara Tsubomi",
+      "description": "Interlocutrice de la formation médicale",
+      "importance": 8.5
+    },
+    {
+      "target": "chikara-mirai",
+      "name": "Chikara Mirai",
+      "description": "Motivation initiale de rendre la vue et de devenir médecin",
+      "importance": 8
+    },
+    {
+      "target": "uzumaki-kenshin",
+      "name": "Uzumaki Kenshin",
+      "description": "Ami, recherches et sorties",
+      "importance": 8
+    },
+    {
+      "target": "gaikotsu-akiko",
+      "name": "Gaikotsu Akiko",
+      "description": "Camarade, enquête et débats sur la prise de risque",
+      "importance": 8.5
+    },
+    {
+      "target": "uzumaki-eikichi",
+      "name": "Uzumaki Eikichi",
+      "description": "Camarade et interlocuteur de la sécurité territoriale",
+      "importance": 8.5
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "description": "Interlocuteur sur le changement personnel, discipline et violence",
+      "importance": 8.7
+    },
+    {
+      "target": "chikara-kuro",
+      "name": "Chikara Kuro",
+      "description": "Entraînement et apprentissage de l’affirmation de soi",
+      "importance": 8.3
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "description": "Interlocutrice diplomatique, prémonitions et protection de Konoha",
+      "importance": 8.3
+    },
+    {
+      "target": "kitto-kinochowa",
+      "name": "Kitto Kinochowa",
+      "description": "Aide médicale, transmission et espoir de sauver un patient",
+      "importance": 8.5
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "description": "Rapport de réadaptation de Mai et coopération médicale",
+      "importance": 8
+    },
+    {
+      "target": "gaikotsu-mai",
+      "name": "Gaikotsu Mai",
+      "description": "Patiente concernée par la rééducation et la recherche",
+      "importance": 7.8
+    },
+    {
+      "target": "chikara-takehiko",
+      "name": "Chikara Takehiko",
+      "description": "Dôno, commerce et délégation",
+      "importance": 8
+    },
+    {
+      "target": "uzumaki-keisuke",
+      "name": "Uzumaki Keisuke",
+      "description": "Rencontre d’enfance et première confrontation idéologique",
+      "importance": 7.5
+    },
+    {
+      "target": "kitto-uzume",
+      "name": "Kitto Uzume",
+      "description": "Entretien sur le clan et la Prêtresse",
+      "importance": 7.5
+    },
+    {
+      "target": "kitto-kazumori",
+      "name": "Kitto Kazumori",
+      "description": "Prédécesseur et repère de légitimité politique",
+      "importance": 8
+    },
+    {
+      "target": "kuromoku-tomohiko",
+      "name": "Kuromoku Tomohiko",
+      "description": "Retour et réunion sur les menaces extérieures",
+      "importance": 7.8
+    },
+    {
+      "target": "chikara-tensai",
+      "name": "Chikara Tensaï",
+      "description": "Candidature à laquelle elle s’oppose pour partialité",
+      "importance": 8
+    },
+    {
+      "target": "chikara-misaki",
+      "name": "Chikara Misaki",
+      "description": "Partenaire d’enquête",
+      "importance": 7
+    },
+    {
+      "target": "gaikotsu-hiro",
+      "name": "Gaikotsu Hiro",
+      "description": "Personne interrogée lors de la première enquête",
+      "importance": 7
+    },
+    {
+      "target": "kitto-kotaro",
+      "name": "Kitto Kotaro",
+      "description": "Participant aux délibérations tardives",
+      "importance": 7
+    },
+    {
+      "target": "uzumaki-tamara",
+      "name": "Uzumaki Tamara",
+      "description": "Échanges sur les responsabilités et le choix politique ; nom clanique à confirmer",
+      "importance": 8
+    }
+  ],
+  "groups": [
+    {
+      "label": "Proches",
+      "targets": [
+        "kitto-eiko",
+        "kitto-jiken",
+        "sekken-nasana",
+        "uzumaki-kenshin",
+        "gaikotsu-akiko",
+        "chikara-manjiro",
+        "chikara-kuro",
+        "uzumaki-keisuke",
+        "chikara-misaki",
+        "gaikotsu-hiro"
+      ]
+    },
+    {
+      "label": "Formation et pouvoir",
+      "targets": [
+        "kitto-hegi",
+        "kitto-kyoko",
+        "kirishitan-fumika",
+        "uzumaki-shimazu",
+        "chikara-heiwa",
+        "chikara-tsubomi",
+        "chikara-mirai",
+        "uzumaki-eikichi",
+        "kitto-kinochowa",
+        "kitto-daiki",
+        "gaikotsu-mai",
+        "chikara-takehiko",
+        "kitto-uzume",
+        "kitto-kazumori",
+        "chikara-tensai",
+        "kitto-kotaro",
+        "uzumaki-tamara"
+      ]
+    },
+    {
+      "label": "Diplomatie",
+      "targets": [
+        "miwaku-kazuko",
+        "kuromoku-tomohiko"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "kitto-eiko",
+      "label": "Eiko",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "kitto-hegi",
+      "label": "Hegi",
+      "category": "Idéologique",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "kitto-kyoko",
+      "label": "Kyoko",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "kitto-jiken",
+      "label": "Jiken",
+      "category": "Affectif",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "kirishitan-fumika",
+      "label": "Fumika",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "label": "Shimazu",
+      "category": "Idéologique",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "sekken-nasana",
+      "label": "Nasana",
+      "category": "Affectif",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "chikara-heiwa",
+      "label": "Heiwa",
+      "category": "Idéologique",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "chikara-manjiro",
+      "label": "Manjiro",
+      "category": "Affectif",
+      "x": 520,
+      "y": 490
+    }
+  ]
+}

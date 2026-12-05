@@ -1,0 +1,179 @@
+{
+  "scores": {
+    "Construction du personnage": 9.6,
+    "Cohérence psychologique": 9.5,
+    "Évolution idéologique": 9.6,
+    "Profondeur psychologique": 9.6,
+    "Qualité des relations": 9.7,
+    "Complexité morale": 9.6,
+    "Originalité": 9.1,
+    "Symbolisme": 9.5,
+    "Qualité d’écriture": 9.1,
+    "Intégration au lore": 9.5,
+    "Impact narratif": 9.4,
+    "Construction de l’arc narratif à ce jour": 9.4
+  },
+  "scoreProvenance": "Appréciation provisoire des douze critères communs, indépendante du nombre de RPs ou de l’absence de conclusion. Relecture approfondie des scènes décisives et synthèse par sujet, à valider.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "La diplomatie avant le pouvoir",
+      "period": "10 ans",
+      "description": "Académie, solitude et premiers principes de dialogue.",
+      "rps": 1
+    },
+    {
+      "id": "II",
+      "label": "La vocation médicale",
+      "period": "16 ans",
+      "description": "Hegi, Kyoko, Eiko, médecine, amitiés et premières missions.",
+      "rps": 12
+    },
+    {
+      "id": "III",
+      "label": "Apprendre à prendre des responsabilités",
+      "period": "17–19 ans",
+      "description": "Proposition de formation politique, sensorialité, missions et confiance.",
+      "rps": 4
+    },
+    {
+      "id": "IV",
+      "label": "La Kittodôno",
+      "period": "20 ans",
+      "description": "Reconstruction, enquête, échec médical et crise politique.",
+      "rps": 15
+    },
+    {
+      "id": "V",
+      "label": "Une Hokage malgré elle",
+      "period": "20 ans",
+      "description": "Élection, réformes, recherches, sécurité et mission officieuse.",
+      "rps": 13
+    },
+    {
+      "id": "VI",
+      "label": "Le prix de l’unité",
+      "period": "20 ans",
+      "description": "Menaces extérieures, projet de monarchie, mariage politique et crise personnelle.",
+      "rps": 2
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "values": {
+        "Spontanéité": 10,
+        "Sentiment de responsabilité": 3,
+        "Confiance en soi": 7,
+        "Besoin d’autonomie": 8,
+        "Culpabilité et peur": 2
+      }
+    },
+    {
+      "era": "II",
+      "values": {
+        "Spontanéité": 10,
+        "Sentiment de responsabilité": 5,
+        "Confiance en soi": 8,
+        "Besoin d’autonomie": 8,
+        "Culpabilité et peur": 3
+      }
+    },
+    {
+      "era": "III",
+      "values": {
+        "Spontanéité": 9,
+        "Sentiment de responsabilité": 7,
+        "Confiance en soi": 6,
+        "Besoin d’autonomie": 8,
+        "Culpabilité et peur": 4
+      }
+    },
+    {
+      "era": "IV",
+      "values": {
+        "Spontanéité": 7,
+        "Sentiment de responsabilité": 9,
+        "Confiance en soi": 6,
+        "Besoin d’autonomie": 7,
+        "Culpabilité et peur": 8
+      }
+    },
+    {
+      "era": "V",
+      "values": {
+        "Spontanéité": 6,
+        "Sentiment de responsabilité": 10,
+        "Confiance en soi": 6,
+        "Besoin d’autonomie": 7,
+        "Culpabilité et peur": 8
+      }
+    },
+    {
+      "era": "VI",
+      "values": {
+        "Spontanéité": 3,
+        "Sentiment de responsabilité": 10,
+        "Confiance en soi": 3,
+        "Besoin d’autonomie": 10,
+        "Culpabilité et peur": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "trajectory": {
+      "type": "flow",
+      "items": [
+        [
+          "La diplomatie avant le pouvoir",
+          "Académie, solitude et premiers principes de dialogue."
+        ],
+        [
+          "La vocation médicale",
+          "Hegi, Kyoko, Eiko, médecine, amitiés et premières missions."
+        ],
+        [
+          "Apprendre à prendre des responsabilités",
+          "Proposition de formation politique, sensorialité, missions et confiance."
+        ],
+        [
+          "La Kittodôno",
+          "Reconstruction, enquête, échec médical et crise politique."
+        ],
+        [
+          "Une Hokage malgré elle",
+          "Élection, réformes, recherches, sécurité et mission officieuse."
+        ],
+        [
+          "Le prix de l’unité",
+          "Menaces extérieures, projet de monarchie, mariage politique et crise personnelle."
+        ]
+      ]
+    },
+    "tensions": {
+      "type": "flow",
+      "items": [
+        [
+          "Spontanéité",
+          "10/10 au départ ; 3/10 à la dernière ère attestée"
+        ],
+        [
+          "Sentiment de responsabilité",
+          "3/10 au départ ; 10/10 à la dernière ère attestée"
+        ],
+        [
+          "Confiance en soi",
+          "7/10 au départ ; 3/10 à la dernière ère attestée"
+        ],
+        [
+          "Besoin d’autonomie",
+          "8/10 au départ ; 10/10 à la dernière ère attestée"
+        ],
+        [
+          "Culpabilité et peur",
+          "2/10 au départ ; 10/10 à la dernière ère attestée"
+        ]
+      ]
+    }
+  }
+}
