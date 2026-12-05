@@ -1,7 +1,11 @@
 {
   "id": "hattori-masashi",
   "name": "Hattori Masashi",
-  "aliases": [],
-  "rpsStudied": null,
-  "status": "pending"
+  "aliases": [
+    "Raikage",
+    "Empereur de Kumo"
+  ],
+  "clan": "Hattori",
+  "rpsStudied": 83,
+  "status": "review"
 }

@@ -1,4 +1,220 @@
 {
-  "links": [],
-  "timeline": []
+  "links": [
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "description": "Sœur, épouse et divergence politique",
+      "importance": 10
+    },
+    {
+      "target": "hattori-rin",
+      "name": "Hattori Rin",
+      "description": "Fils et héritier",
+      "importance": 10
+    },
+    {
+      "target": "hattori-chizue",
+      "name": "Hattori Chizue",
+      "description": "Fille et succession",
+      "importance": 9.5
+    },
+    {
+      "target": "miwaku-okasan",
+      "name": "Miwaku Okasan",
+      "description": "Chihiro, figure maternelle et éducatrice",
+      "importance": 10
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "description": "Intendante, collaboratrice et divergences",
+      "importance": 10
+    },
+    {
+      "target": "hattori-usagi",
+      "name": "Hattori Usagi",
+      "description": "Agent, recherche et reconnaissance",
+      "importance": 9.5
+    },
+    {
+      "target": "hattori-buichi",
+      "name": "Hattori Buichi",
+      "description": "Ancienne Main et opposition",
+      "importance": 9
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "description": "Agent et fidélité conditionnelle",
+      "importance": 9
+    },
+    {
+      "target": "hattori-kazuna",
+      "name": "Hattori Kazuna",
+      "description": "Parente et adversaire politique",
+      "importance": 9
+    },
+    {
+      "target": "hattori-shinichi",
+      "name": "Hattori Shinichi",
+      "description": "Chef des armées",
+      "importance": 8
+    },
+    {
+      "target": "hattori-yomei",
+      "name": "Hattori Yomei",
+      "description": "Responsable militaire",
+      "importance": 7.5
+    },
+    {
+      "target": "hattori-reiko",
+      "name": "Hattori Reiko",
+      "description": "Remplacement et opposition",
+      "importance": 8
+    },
+    {
+      "target": "minashigo-gareki",
+      "name": "Minashigo Gareki",
+      "description": "Agent et accompagnement de Rin",
+      "importance": 8.5
+    },
+    {
+      "target": "uzumaki-kara",
+      "name": "Uzumaki Kara",
+      "description": "Captive devenue proche et compagne de mission",
+      "importance": 9.5
+    },
+    {
+      "target": "tama-hao",
+      "name": "Tama Hao",
+      "description": "Adversaire et recherche spirituelle",
+      "importance": 9.5
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "description": "Exploration et divergence philosophique",
+      "importance": 9.5
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "description": "Okasan et dernière transmission",
+      "importance": 10
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Hidetakadan Borodari",
+      "description": "Nouvel empereur et divergence",
+      "importance": 9
+    },
+    {
+      "target": "kaguya-kyota",
+      "name": "Kaguya Kyōta",
+      "description": "Coopération conditionnelle",
+      "importance": 8.5
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille et héritage",
+      "targets": [
+        "hattori-shizuka",
+        "hattori-rin",
+        "hattori-chizue",
+        "miwaku-okasan"
+      ]
+    },
+    {
+      "label": "Pouvoir et fidélités",
+      "targets": [
+        "hattori-hidemi",
+        "hattori-usagi",
+        "hattori-buichi",
+        "miwaku-genichi",
+        "hattori-kazuna",
+        "hattori-shinichi",
+        "hattori-yomei",
+        "hattori-reiko",
+        "minashigo-gareki"
+      ]
+    },
+    {
+      "label": "Quête et transmission",
+      "targets": [
+        "uzumaki-kara",
+        "tama-hao",
+        "kitto-kyoko",
+        "miwaku-kazuko",
+        "hidetakadan-borodari",
+        "kaguya-kyota"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "miwaku-okasan",
+      "label": "Okasan",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Affectif",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "hattori-rin",
+      "label": "Rin",
+      "category": "Affectif",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "hattori-chizue",
+      "label": "Chizue",
+      "category": "Affectif",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "uzumaki-kara",
+      "label": "Kara",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "kitto-kyoko",
+      "label": "Kyoko",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Fondateur",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "hattori-usagi",
+      "label": "Usagi",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 490
+    }
+  ]
 }

@@ -1,4 +1,217 @@
 {
-  "scores": {},
-  "psychology": []
+  "scores": {
+    "Construction du personnage": 9.7,
+    "Cohérence psychologique": 9.5,
+    "Évolution idéologique": 9.5,
+    "Profondeur psychologique": 9.6,
+    "Qualité des relations": 9.7,
+    "Complexité morale": 9.6,
+    "Originalité": 9.4,
+    "Symbolisme": 9.7,
+    "Qualité d’écriture": 9.3,
+    "Intégration au lore": 9.8,
+    "Impact narratif": 9.7,
+    "Construction de l’arc narratif à ce jour": 9.6
+  },
+  "scoreProvenance": "Nouvelle appréciation provisoire sur les scènes examinées.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'héritage des Hattori",
+      "period": "Jeunesse",
+      "description": "Éducation, mort de sa mère, violence et promesse de protection."
+    },
+    {
+      "id": "II",
+      "label": "L'empereur et les menaces intérieures",
+      "period": "Ans -14 à -13",
+      "description": "Usagi, Chihiro, Buichi, diplomatie et missions."
+    },
+    {
+      "id": "III",
+      "label": "Les Masques rouges",
+      "period": "An -12",
+      "description": "Mort de Chihiro, factions, Genichi et disparition de Shizuka."
+    },
+    {
+      "id": "IV",
+      "label": "Reprendre et transformer Kumo",
+      "period": "An -8",
+      "description": "Reiko, Kazuna, Chizue et les Shinayaka."
+    },
+    {
+      "id": "V",
+      "label": "Conquête et stabilisation",
+      "period": "Ans -9 à -6",
+      "description": "Kiri, Hao, Kara et les captifs."
+    },
+    {
+      "id": "VI",
+      "label": "Le pouvoir qui lui échappe",
+      "period": "Ans -5 à -4",
+      "description": "Shizuka, Rin, Hidemi et retrait politique."
+    },
+    {
+      "id": "VII",
+      "label": "Les limites de l'énergie",
+      "period": "Ans -3 à 0",
+      "description": "Tanuki, exploration, Kyoko, guerre et Kakusei."
+    },
+    {
+      "id": "VIII",
+      "label": "Le dernier fardeau",
+      "period": "An 8",
+      "description": "Perte de la perception, Chizue, Kyoko et Kazuko."
+    }
+  ],
+  "psychology": [
+    {
+      "year": -37,
+      "values": {
+        "Volonté de contrôle": 7,
+        "Attachement familial": 8,
+        "Curiosité spirituelle": 4,
+        "Sentiment d'impuissance": 5
+      }
+    },
+    {
+      "year": -14,
+      "values": {
+        "Volonté de contrôle": 10,
+        "Attachement familial": 9,
+        "Curiosité spirituelle": 7,
+        "Sentiment d'impuissance": 3
+      }
+    },
+    {
+      "year": -13,
+      "values": {
+        "Volonté de contrôle": 9,
+        "Attachement familial": 10,
+        "Curiosité spirituelle": 7,
+        "Sentiment d'impuissance": 5
+      }
+    },
+    {
+      "year": -12,
+      "values": {
+        "Volonté de contrôle": 10,
+        "Attachement familial": 10,
+        "Curiosité spirituelle": 7,
+        "Sentiment d'impuissance": 7
+      }
+    },
+    {
+      "year": -8,
+      "values": {
+        "Volonté de contrôle": 10,
+        "Attachement familial": 9,
+        "Curiosité spirituelle": 8,
+        "Sentiment d'impuissance": 5
+      }
+    },
+    {
+      "year": -7,
+      "values": {
+        "Volonté de contrôle": 9,
+        "Attachement familial": 9,
+        "Curiosité spirituelle": 8,
+        "Sentiment d'impuissance": 5
+      }
+    },
+    {
+      "year": -6,
+      "values": {
+        "Volonté de contrôle": 9,
+        "Attachement familial": 9,
+        "Curiosité spirituelle": 8,
+        "Sentiment d'impuissance": 5
+      }
+    },
+    {
+      "year": -5,
+      "values": {
+        "Volonté de contrôle": 8,
+        "Attachement familial": 10,
+        "Curiosité spirituelle": 8,
+        "Sentiment d'impuissance": 6
+      }
+    },
+    {
+      "year": -4,
+      "values": {
+        "Volonté de contrôle": 7,
+        "Attachement familial": 9,
+        "Curiosité spirituelle": 9,
+        "Sentiment d'impuissance": 7
+      }
+    },
+    {
+      "year": -3,
+      "values": {
+        "Volonté de contrôle": 6,
+        "Attachement familial": 8,
+        "Curiosité spirituelle": 10,
+        "Sentiment d'impuissance": 6
+      }
+    },
+    {
+      "year": 0,
+      "values": {
+        "Volonté de contrôle": 6,
+        "Attachement familial": 10,
+        "Curiosité spirituelle": 10,
+        "Sentiment d'impuissance": 9
+      }
+    },
+    {
+      "year": 8,
+      "values": {
+        "Volonté de contrôle": 3,
+        "Attachement familial": 9,
+        "Curiosité spirituelle": 10,
+        "Sentiment d'impuissance": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "energy": {
+      "type": "flow",
+      "items": [
+        [
+          "Perception",
+          "Comprendre et maîtriser l'énergie"
+        ],
+        [
+          "Kakusei",
+          "Perte de l'accès à l'énergie"
+        ],
+        [
+          "Transmission",
+          "Partager ce qui demeure du savoir"
+        ]
+      ]
+    },
+    "legacy": {
+      "type": "flow",
+      "items": [
+        [
+          "Chihiro et la famille Hattori",
+          "Héritage reçu"
+        ],
+        [
+          "Masashi",
+          "Protection et exercice du pouvoir"
+        ],
+        [
+          "Rin et Chizue",
+          "Héritage dynastique"
+        ],
+        [
+          "Kyoko et Kazuko",
+          "Transmission des connaissances"
+        ]
+      ]
+    }
+  }
 }

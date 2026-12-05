@@ -1,0 +1,13 @@
+{
+  "source": "SRPG-Masashi-2026-12-02T20-26-09-275Z.json",
+  "topics": 84,
+  "posts": 997,
+  "exportVerified": true,
+  "excluded": [
+    {
+      "id": 1084,
+      "reason": "Intervention exclusivement HRP."
+    }
+  ],
+  "scope": "Inventaire complet, extraction des interventions de chaque sujet et examen des passages sélectionnés. Lecture intégrale non certifiée. Évaluation provisoire."
+}
