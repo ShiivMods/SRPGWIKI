@@ -1,4 +1,164 @@
 {
-  "scores": {},
-  "psychology": []
+  "scores": {
+    "Construction du personnage": 9,
+    "Cohérence psychologique": 9.1,
+    "Évolution idéologique": 8.8,
+    "Profondeur psychologique": 8.6,
+    "Qualité des relations": 8.8,
+    "Complexité morale": 9.3,
+    "Originalité": 9,
+    "Symbolisme": 9.1,
+    "Qualité d’écriture": 8.5,
+    "Intégration au lore": 9.2,
+    "Impact narratif": 8.8,
+    "Construction de l’arc narratif à ce jour": 8.8
+  },
+  "scoreProvenance": "Nouvelle appréciation provisoire sur les scènes examinées.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'héritière et l'intendante",
+      "period": "Avant le Kakusei",
+      "description": "Famille, justice pour Konoha, Kimino et rapprochement avec Mako."
+    },
+    {
+      "id": "II",
+      "label": "Les forces spéciales",
+      "period": "Avant le Kakusei",
+      "description": "Crises du gouvernement, ANBU et solidarité familiale."
+    },
+    {
+      "id": "III",
+      "label": "L'opposition politique",
+      "period": "Avant le Kakusei",
+      "description": "Départ de Kimino, Kazami, alliances et rupture avec Mako."
+    },
+    {
+      "id": "IV",
+      "label": "La maîtrise des esprits",
+      "period": "Avant le Kakusei",
+      "description": "Interrogatoires, Mokusei, Daiki, Shachiku et intégration de Yuko."
+    },
+    {
+      "id": "V",
+      "label": "L'autorité et la bavure",
+      "period": "Avant le Kakusei",
+      "description": "Police, Hegi, violence contre Yuko et rétrogradation."
+    },
+    {
+      "id": "VI",
+      "label": "Le savoir et la reconquête",
+      "period": "Avant le Kakusei",
+      "description": "Tetsuko, Kuro, Yushiro, Shimazu et Akiko."
+    },
+    {
+      "id": "VII",
+      "label": "Le retour du confort",
+      "period": "An 6",
+      "description": "Clandestinité avec Sora et ralliement à l'Empire."
+    },
+    {
+      "id": "VIII",
+      "label": "L'ambition impériale",
+      "period": "An 8",
+      "description": "Usurpation de Kyoko, tentative de capture d'Eiko et dissimulation."
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "values": {
+        "Ambition": 9,
+        "Besoin de contrôle": 8,
+        "Attachement familial": 9,
+        "Goût du confort": 9
+      }
+    },
+    {
+      "era": "II",
+      "values": {
+        "Ambition": 9,
+        "Besoin de contrôle": 9,
+        "Attachement familial": 9,
+        "Goût du confort": 9
+      }
+    },
+    {
+      "era": "III",
+      "values": {
+        "Ambition": 10,
+        "Besoin de contrôle": 9,
+        "Attachement familial": 8,
+        "Goût du confort": 8
+      }
+    },
+    {
+      "era": "IV",
+      "values": {
+        "Ambition": 9,
+        "Besoin de contrôle": 10,
+        "Attachement familial": 7,
+        "Goût du confort": 9
+      }
+    },
+    {
+      "era": "V",
+      "values": {
+        "Ambition": 10,
+        "Besoin de contrôle": 10,
+        "Attachement familial": 7,
+        "Goût du confort": 9
+      }
+    },
+    {
+      "era": "VI",
+      "values": {
+        "Ambition": 9,
+        "Besoin de contrôle": 9,
+        "Attachement familial": 7,
+        "Goût du confort": 9
+      }
+    },
+    {
+      "era": "VII",
+      "values": {
+        "Ambition": 9,
+        "Besoin de contrôle": 8,
+        "Attachement familial": 5,
+        "Goût du confort": 10
+      }
+    },
+    {
+      "era": "VIII",
+      "values": {
+        "Ambition": 10,
+        "Besoin de contrôle": 10,
+        "Attachement familial": 5,
+        "Goût du confort": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "perception": {
+      "type": "flow",
+      "items": [
+        [
+          "Apparence",
+          "La Sirène construit son image"
+        ],
+        [
+          "Genjutsu",
+          "Modifier la perception"
+        ],
+        [
+          "Mémoire",
+          "Contrôler l'accès au passé"
+        ],
+        [
+          "Autorité",
+          "Orienter les choix et dissimuler les échecs"
+        ]
+      ]
+    }
+  }
 }

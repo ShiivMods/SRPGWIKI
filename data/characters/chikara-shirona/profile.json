@@ -1,7 +1,10 @@
 {
   "id": "chikara-shirona",
   "name": "Chikara Shirona",
-  "aliases": [],
-  "rpsStudied": null,
-  "status": "pending"
+  "aliases": [
+    "La Sirène"
+  ],
+  "rpsStudied": 32,
+  "status": "review",
+  "clan": "Chikara"
 }

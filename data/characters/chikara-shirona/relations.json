@@ -1,4 +1,267 @@
 {
-  "links": [],
-  "timeline": []
+  "links": [
+    {
+      "target": "chikara-shisuta",
+      "name": "Chikara Shisuta",
+      "description": "Sœur aînée",
+      "importance": 8
+    },
+    {
+      "target": "chikara-miya",
+      "name": "Chikara Miya",
+      "description": "Sœur aînée",
+      "importance": 8
+    },
+    {
+      "target": "shinji",
+      "name": "Shinji",
+      "description": "Ancien sensei et référence républicaine",
+      "importance": 9
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "description": "Hokage et supérieur",
+      "importance": 10
+    },
+    {
+      "target": "uzumaki-mako",
+      "name": "Uzumaki Mako",
+      "description": "Alliée puis adversaire politique",
+      "importance": 10
+    },
+    {
+      "target": "uzumaki-gokoro",
+      "name": "Uzumaki Gokoro",
+      "description": "Affrontement public",
+      "importance": 8
+    },
+    {
+      "target": "uzumaki-kazami",
+      "name": "Uzumaki Kazami",
+      "description": "Objet du conflit sur la justice",
+      "importance": 9
+    },
+    {
+      "target": "chikara-oni",
+      "name": "Chikara Oni",
+      "description": "Partenaire de l'opposition",
+      "importance": 8.5
+    },
+    {
+      "target": "chikara-azukiyo",
+      "name": "Chikara Azukiyo",
+      "description": "Nomination aux interrogatoires",
+      "importance": 8
+    },
+    {
+      "target": "chikara-heiwa",
+      "name": "Chikara Heiwa",
+      "description": "Retour aux responsabilités",
+      "importance": 8
+    },
+    {
+      "target": "kitto-hegi",
+      "name": "Kitto Hegi",
+      "description": "Collaboratrice policière",
+      "importance": 8
+    },
+    {
+      "target": "kirishitan-moji",
+      "name": "Kirishitan Moji",
+      "description": "Interlocuteur politique",
+      "importance": 7
+    },
+    {
+      "target": "uzumaki-mokusei",
+      "name": "Uzumaki Mokusei",
+      "description": "Interrogatoire et mémoire",
+      "importance": 8
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "description": "Sanction disciplinaire",
+      "importance": 7.5
+    },
+    {
+      "target": "gaikotsu-shachiku",
+      "name": "Gaikotsu Shachiku",
+      "description": "Élève détenteur du Genseigan",
+      "importance": 8.5
+    },
+    {
+      "target": "abura-yuko",
+      "name": "Abura Yuko",
+      "description": "Victime et cause de sa rétrogradation",
+      "importance": 10
+    },
+    {
+      "target": "uzumaki-tetsuko",
+      "name": "Uzumaki Tetsuko",
+      "description": "Élève en genjutsu",
+      "importance": 8
+    },
+    {
+      "target": "chikara-kuro",
+      "name": "Chikara Kuro",
+      "description": "Dette et corvées",
+      "importance": 6.5
+    },
+    {
+      "target": "kirishitan-yushiro",
+      "name": "Kirishitan Yushiro",
+      "description": "Recherche sur le Genseigan",
+      "importance": 7.5
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "description": "Partenaire de recherche",
+      "importance": 8
+    },
+    {
+      "target": "gaikotsu-akiko",
+      "name": "Gaikotsu Akiko",
+      "description": "Examen des souvenirs",
+      "importance": 8.5
+    },
+    {
+      "target": "chikara-sora",
+      "name": "Chikara Sora",
+      "description": "Compagne de clandestinité",
+      "importance": 9
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "description": "Ralliement et usurpation d'identité",
+      "importance": 9
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "description": "Ancienne détenue",
+      "importance": 7.5
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "description": "Cible de sa tentative de promotion",
+      "importance": 8.5
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille et formation",
+      "targets": [
+        "chikara-shisuta",
+        "chikara-miya",
+        "shinji"
+      ]
+    },
+    {
+      "label": "Politique",
+      "targets": [
+        "uzumaki-kimino",
+        "uzumaki-mako",
+        "uzumaki-gokoro",
+        "uzumaki-kazami",
+        "chikara-oni",
+        "chikara-azukiyo",
+        "chikara-heiwa",
+        "kitto-hegi",
+        "kirishitan-moji"
+      ]
+    },
+    {
+      "label": "Interrogatoires et enseignement",
+      "targets": [
+        "uzumaki-mokusei",
+        "kitto-daiki",
+        "gaikotsu-shachiku",
+        "abura-yuko",
+        "uzumaki-tetsuko",
+        "chikara-kuro",
+        "kirishitan-yushiro",
+        "uzumaki-shimazu",
+        "gaikotsu-akiko"
+      ]
+    },
+    {
+      "label": "Empire",
+      "targets": [
+        "chikara-sora",
+        "kitto-kyoko",
+        "miwaku-kohana",
+        "kitto-eiko"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "uzumaki-kimino",
+      "label": "Kimino",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "uzumaki-mako",
+      "label": "Mako",
+      "category": "Idéologique",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "abura-yuko",
+      "label": "Yuko",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "chikara-azukiyo",
+      "label": "Azukiyo",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "chikara-heiwa",
+      "label": "Heiwa",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "gaikotsu-shachiku",
+      "label": "Shachiku",
+      "category": "Fondateur",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "chikara-sora",
+      "label": "Sora",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "kitto-kyoko",
+      "label": "Kyoko",
+      "category": "Idéologique",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "kitto-eiko",
+      "label": "Eiko",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 490
+    }
+  ]
 }
