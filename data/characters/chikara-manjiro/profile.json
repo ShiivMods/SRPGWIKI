@@ -2,6 +2,7 @@
   "id": "chikara-manjiro",
   "name": "Chikara Manjiro",
   "aliases": [],
-  "rpsStudied": null,
-  "status": "pending"
+  "clan": "Chikara",
+  "rpsStudied": 21,
+  "status": "review"
 }

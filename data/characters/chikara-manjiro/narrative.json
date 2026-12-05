@@ -1,4 +1,148 @@
 {
-  "scores": {},
-  "psychology": []
+  "scores": {
+    "Construction du personnage": 9,
+    "Cohérence psychologique": 9,
+    "Évolution idéologique": 8.7,
+    "Profondeur psychologique": 9.1,
+    "Qualité des relations": 9,
+    "Complexité morale": 9.1,
+    "Originalité": 8.7,
+    "Symbolisme": 8.7,
+    "Qualité d’écriture": 8.4,
+    "Intégration au lore": 8.8,
+    "Impact narratif": 8.7,
+    "Construction de l’arc narratif à ce jour": 8.8
+  },
+  "scoreProvenance": "Appréciation provisoire sur les scènes examinées ; anciennes notes non reprises.",
+  "psychology": [
+    {
+      "year": -13,
+      "values": {
+        "Besoin de reconnaissance": 5,
+        "Agressivité": 3,
+        "Autonomie": 2,
+        "Attachement": 8
+      }
+    },
+    {
+      "year": -7,
+      "values": {
+        "Besoin de reconnaissance": 7,
+        "Agressivité": 8,
+        "Autonomie": 4,
+        "Attachement": 7
+      }
+    },
+    {
+      "year": -3,
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Agressivité": 8,
+        "Autonomie": 3,
+        "Attachement": 5
+      }
+    },
+    {
+      "year": -2,
+      "values": {
+        "Besoin de reconnaissance": 10,
+        "Agressivité": 10,
+        "Autonomie": 2,
+        "Attachement": 4
+      }
+    },
+    {
+      "year": 0,
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Agressivité": 8,
+        "Autonomie": 6,
+        "Attachement": 8
+      }
+    },
+    {
+      "year": 4,
+      "values": {
+        "Besoin de reconnaissance": 6,
+        "Agressivité": 8,
+        "Autonomie": 8,
+        "Attachement": 6
+      }
+    },
+    {
+      "year": 5,
+      "values": {
+        "Besoin de reconnaissance": 7,
+        "Agressivité": 9,
+        "Autonomie": 8,
+        "Attachement": 6
+      }
+    },
+    {
+      "year": 8,
+      "values": {
+        "Besoin de reconnaissance": 6,
+        "Agressivité": 8,
+        "Autonomie": 9,
+        "Attachement": 8
+      }
+    }
+  ],
+  "eras": [
+    {
+      "id": "I",
+      "label": "Enfance et fracture familiale",
+      "period": "Ans -13 à -7",
+      "description": "Précarité, disparition du père, violence et rupture progressive avec la mère."
+    },
+    {
+      "id": "II",
+      "label": "L'emprise de Tensaï",
+      "period": "Ans -3 à -2",
+      "description": "Formation, instrumentalisation et détention."
+    },
+    {
+      "id": "III",
+      "label": "Le refus d'être un pion",
+      "period": "An 0",
+      "description": "Nami, Jundo et l'échec de la confrontation avec Tensaï."
+    },
+    {
+      "id": "IV",
+      "label": "Les missions et la recherche de Jundo",
+      "period": "An 0",
+      "description": "Kuro, les fuyardes et la découverte de phénomènes liés à l'énergie."
+    },
+    {
+      "id": "V",
+      "label": "L'indépendance insulaire",
+      "period": "Ans 4 à 5",
+      "description": "Survie, Hidemi et défaite face à Byakuren."
+    },
+    {
+      "id": "VI",
+      "label": "La fin de l'apprentissage",
+      "period": "An 8",
+      "description": "Kaguyajima, frère de sang d'Emi, retour au continent et Saru."
+    }
+  ],
+  "diagrams": {
+    "transmission": {
+      "type": "flow",
+      "items": [
+        [
+          "Chikara Tensaï",
+          "La force mise au service d'une autorité"
+        ],
+        [
+          "Chikara Manjiro",
+          "Remise en question et choix personnels"
+        ],
+        [
+          "Kaguya Emi",
+          "Apprentissage, héritage choisi et autonomie"
+        ]
+      ]
+    }
+  }
 }

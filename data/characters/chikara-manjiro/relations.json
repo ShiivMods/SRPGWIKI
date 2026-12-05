@@ -1,4 +1,195 @@
 {
-  "links": [],
-  "timeline": []
+  "links": [
+    {
+      "target": "chikara-jundo",
+      "name": "Chikara Jundo",
+      "description": "Frère et enjeu de sa quête",
+      "importance": 10
+    },
+    {
+      "target": "chikara-tensai",
+      "name": "Chikara Tensaï",
+      "description": "Père adoptif et manipulateur",
+      "importance": 10
+    },
+    {
+      "target": "kaguya-emi",
+      "name": "Kaguya Emi",
+      "description": "Maîtresse puis sœur de sang",
+      "importance": 10
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "description": "Reconnaissance et remise en question",
+      "importance": 9.5
+    },
+    {
+      "target": "chikara-heiwa",
+      "name": "Chikara Heiwa",
+      "description": "Soutien à la réhabilitation",
+      "importance": 7.5
+    },
+    {
+      "target": "kaguya-sayuri",
+      "name": "Kaguya Sayuri",
+      "description": "Proche et compagne de voyage",
+      "importance": 8
+    },
+    {
+      "target": "chikara-kuro",
+      "name": "Chikara Kuro",
+      "description": "Camarade de mission",
+      "importance": 8
+    },
+    {
+      "target": "chikara-yuna",
+      "name": "Chikara Yuna",
+      "description": "Camarade d'entraînement",
+      "importance": 7
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "description": "Interlocutrice et source d'informations",
+      "importance": 8
+    },
+    {
+      "target": "uzumaki-kenshin",
+      "name": "Uzumaki Kenshin",
+      "description": "Interlocuteur lié aux Saru",
+      "importance": 7
+    },
+    {
+      "target": "kitto-jiken",
+      "name": "Kitto Jiken",
+      "description": "Victime de son agression",
+      "importance": 8
+    },
+    {
+      "target": "gaikotsu-akiko",
+      "name": "Gaikotsu Akiko",
+      "description": "Adversaire de jeunesse",
+      "importance": 7
+    },
+    {
+      "target": "byakuren-renzo",
+      "name": "Byakuren Renzō",
+      "description": "Adversaire et leçon martiale",
+      "importance": 8.5
+    },
+    {
+      "target": "kaguya-nowaki",
+      "name": "Kaguya Nowaki",
+      "description": "Dépositaire de l'héritage Kaguya",
+      "importance": 7
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille de naissance",
+      "targets": [
+        "chikara-jundo"
+      ]
+    },
+    {
+      "label": "Mentors et transmission",
+      "targets": [
+        "chikara-tensai",
+        "kaguya-emi",
+        "kitto-nami",
+        "chikara-heiwa"
+      ]
+    },
+    {
+      "label": "Compagnons",
+      "targets": [
+        "kaguya-sayuri",
+        "chikara-kuro",
+        "chikara-yuna",
+        "hattori-hidemi",
+        "uzumaki-kenshin"
+      ]
+    },
+    {
+      "label": "Adversaires et conflits",
+      "targets": [
+        "kitto-jiken",
+        "gaikotsu-akiko",
+        "byakuren-renzo"
+      ]
+    },
+    {
+      "label": "Héritage",
+      "targets": [
+        "kaguya-nowaki"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "chikara-jundo",
+      "label": "Jundo",
+      "category": "Affectif",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "chikara-tensai",
+      "label": "Tensaï",
+      "category": "Fondateur",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "kaguya-emi",
+      "label": "Emi",
+      "category": "Affectif",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "kitto-nami",
+      "label": "Nami",
+      "category": "Idéologique",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "chikara-heiwa",
+      "label": "Heiwa",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "chikara-kuro",
+      "label": "Kuro",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "kaguya-sayuri",
+      "label": "Sayuri",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "byakuren-renzo",
+      "label": "Renzō",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 490
+    }
+  ]
 }

@@ -1,4 +1,119 @@
 {
-  "current": {},
-  "timeline": []
+  "current": {
+    "Humanisme": 5,
+    "Liberté": 9,
+    "Ordre": 3,
+    "Loyauté": 8,
+    "Pragmatisme": 8,
+    "Radicalisme": 5,
+    "Transcendance": 4,
+    "Collectivisme": 4
+  },
+  "currentYear": 8,
+  "timeline": [
+    {
+      "year": -13,
+      "values": {
+        "Humanisme": 6,
+        "Liberté": 4,
+        "Ordre": 4,
+        "Loyauté": 8,
+        "Pragmatisme": 3,
+        "Radicalisme": 2,
+        "Transcendance": 0,
+        "Collectivisme": 6
+      }
+    },
+    {
+      "year": -7,
+      "values": {
+        "Humanisme": 4,
+        "Liberté": 6,
+        "Ordre": 3,
+        "Loyauté": 7,
+        "Pragmatisme": 4,
+        "Radicalisme": 6,
+        "Transcendance": 0,
+        "Collectivisme": 6
+      }
+    },
+    {
+      "year": -3,
+      "values": {
+        "Humanisme": 3,
+        "Liberté": 6,
+        "Ordre": 5,
+        "Loyauté": 7,
+        "Pragmatisme": 5,
+        "Radicalisme": 7,
+        "Transcendance": 0,
+        "Collectivisme": 7
+      }
+    },
+    {
+      "year": -2,
+      "values": {
+        "Humanisme": 2,
+        "Liberté": 4,
+        "Ordre": 6,
+        "Loyauté": 9,
+        "Pragmatisme": 5,
+        "Radicalisme": 9,
+        "Transcendance": 0,
+        "Collectivisme": 8
+      }
+    },
+    {
+      "year": 0,
+      "values": {
+        "Humanisme": 4,
+        "Liberté": 8,
+        "Ordre": 4,
+        "Loyauté": 6,
+        "Pragmatisme": 6,
+        "Radicalisme": 7,
+        "Transcendance": 2,
+        "Collectivisme": 4
+      }
+    },
+    {
+      "year": 4,
+      "values": {
+        "Humanisme": 4,
+        "Liberté": 8,
+        "Ordre": 3,
+        "Loyauté": 6,
+        "Pragmatisme": 7,
+        "Radicalisme": 5,
+        "Transcendance": 2,
+        "Collectivisme": 3
+      }
+    },
+    {
+      "year": 5,
+      "values": {
+        "Humanisme": 4,
+        "Liberté": 9,
+        "Ordre": 3,
+        "Loyauté": 6,
+        "Pragmatisme": 8,
+        "Radicalisme": 6,
+        "Transcendance": 3,
+        "Collectivisme": 3
+      }
+    },
+    {
+      "year": 8,
+      "values": {
+        "Humanisme": 5,
+        "Liberté": 9,
+        "Ordre": 3,
+        "Loyauté": 8,
+        "Pragmatisme": 8,
+        "Radicalisme": 5,
+        "Transcendance": 4,
+        "Collectivisme": 4
+      }
+    }
+  ]
 }
