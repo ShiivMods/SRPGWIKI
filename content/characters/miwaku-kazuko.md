@@ -312,7 +312,21 @@ Après le Kakusei, elle paraît très maîtrisée dans ses gestes, mais ses souv
 
 [[viz:ideology-methods]]
 
-La liberté que recherche Kazuko est d’abord celle de choisir un art, un métier et une existence sans exploitation. Le sort de Kohana constitue le point de départ affectif de cette conception. Elle ne rejette pas en bloc les Hattori : Hidemi représente une possibilité d’apprendre et d’être reconnue au sein d’un système qu’elle critique. Son serment de servir le village et sa position d’Okasan introduisent une tension entre émancipation et fidélité. Kazuko privilégie généralement le dialogue, la négociation et l’assistance aux innocents, mais elle peut employer la contrainte lorsqu’elle juge les siens menacés, comme lors de l’arrestation d’Ashura ou de l’éviction des moires. Sa relation avec Kohana montre aussi que protéger peut devenir imposer : la demande de retour à Kumo est formulée sous la menace d’une sanction impériale, et l’aînée ne dispose pas de la même lecture de la liberté que sa cadette. Le rôle des visions élargit progressivement sa philosophie vers la transcendance. Dans Corbeau de destinée, elle déclare vouloir la paix par la parole et croit reconnaître un guide vers la lumière. La Prêtresse parle d’un Dieu qui veillait à l’équilibre, des ruines dorées et de la vocation des Miwaku et des Kitto. Kazuko accueille ce discours comme une réponse à ses perceptions ; le récit ultérieur montre qu’elle estime avoir été manipulée. Le passage de la lumière protectrice à la lumière destructrice met en crise l’idée qu’un pouvoir supérieur garantit la justice. Après le Kakusei, elle ne cherche pas simplement à reprendre sa fonction : elle veut décider de ses actes en connaissant mieux les intérêts de ceux qui l’entourent. Le lien avec l’Équilibre soulève une question distincte de sa fonction politique : la nature de la transformation et les circonstances de son accession à une fonction divine restent à préciser.
+### L'émancipation et les origines
+
+La liberté que recherche Kazuko est d’abord celle de choisir un art, un métier et une existence sans exploitation. Le sort de Kohana constitue le point de départ affectif de cette conception. Elle ne rejette pas en bloc les Hattori : Hidemi représente une possibilité d’apprendre et d’être reconnue au sein d’un système qu’elle critique. Son serment de servir le village et sa position d’Okasan introduisent une tension entre émancipation et fidélité.
+
+### Réformer sans reproduire la domination
+
+Kazuko privilégie généralement le dialogue, la négociation et l’assistance aux innocents, mais elle peut employer la contrainte lorsqu’elle juge les siens menacés, comme lors de l’arrestation d’Ashura ou de l’éviction des moires. Sa relation avec Kohana montre aussi que protéger peut devenir imposer : la demande de retour à Kumo est formulée sous la menace d’une sanction impériale, et l’aînée ne dispose pas de la même lecture de la liberté que sa cadette.
+
+### La lumière et l'Équilibre
+
+Le rôle des visions élargit progressivement sa philosophie vers la transcendance. Dans Corbeau de destinée, elle déclare vouloir la paix par la parole et croit reconnaître un guide vers la lumière. La Prêtresse parle d’un Dieu qui veillait à l’équilibre, des ruines dorées et de la vocation des Miwaku et des Kitto. Kazuko accueille ce discours comme une réponse à ses perceptions ; le récit ultérieur montre qu’elle estime avoir été manipulée. Le passage de la lumière protectrice à la lumière destructrice met en crise l’idée qu’un pouvoir supérieur garantit la justice.
+
+### Responsabilité et liberté
+
+Après le Kakusei, elle ne cherche pas simplement à reprendre sa fonction : elle veut décider de ses actes en connaissant mieux les intérêts de ceux qui l’entourent. Le lien avec l’Équilibre soulève une question distincte de sa fonction politique : la nature de la transformation et les circonstances de son accession à une fonction divine restent à préciser.
 
 | Axe | Première ère | Dernière ère attestée |
 | --- | ---: | ---: |
@@ -324,6 +338,7 @@ La liberté que recherche Kazuko est d’abord celle de choisir un art, un méti
 | Radicalisme | 5/10 | 4/10 |
 | Transcendance | 6/10 | 9/10 |
 | Collectivisme | 8/10 | 8/10 |
+
 
 ## Relations
 
@@ -451,11 +466,22 @@ Danseuse et servante Miwaku, travaille au O Bar’hik sous la protection de Kura
 
 ## Symbolisme et construction narrative
 
-[[viz:trajectory]]
+[[viz:emancipation]]
 
-[[viz:tensions]]
+[[viz:fidelites]]
 
-Les éventails et la danse sont au départ des instruments de divertissement, mais Kazuko se les réapproprie comme outils de combat et de communication. La révérence et le sourire deviennent les signes d’une maîtrise qui protège autant qu’elle enferme. L’alcool du clan, d’abord associé au service, devient moyen d’arrestation puis signe de transmission lorsque Masashi accepte le saké préparé par Kazuko. La clé d’or, la lumière, la cage et l’oiseau structurent les visions ; la lumière qui paraît chaleureuse se révèle destructrice dans le souvenir du Kakusei. Ce renversement est l’un des motifs majeurs du récit. Le titre Okasan donne une place à Kazuko mais devient aussi un masque. Le nom qu’elle revendique devant Masashi réintroduit la personne derrière l’institution. Enfin, porter Soshi affaiblie dans les derniers RPs rappelle la protection concrète des premières scènes avec Kohana : malgré le changement d’échelle des enjeux, le rapport à l’autre reste constitutif de son action.
+### La danse et la représentation
+
+Les éventails et la danse sont au départ des instruments de divertissement, mais Kazuko se les réapproprie comme outils de combat et de communication. La révérence et le sourire deviennent les signes d’une maîtrise qui protège autant qu’elle enferme. L’alcool du clan, d’abord associé au service, devient moyen d’arrestation puis signe de transmission lorsque Masashi accepte le saké préparé par Kazuko.
+
+### Les présages de la lumière
+
+La clé d’or, la lumière, la cage et l’oiseau structurent les visions ; la lumière qui paraît chaleureuse se révèle destructrice dans le souvenir du Kakusei. Ce renversement est l’un des motifs majeurs du récit.
+
+### Le titre et le nom propre
+
+Le titre Okasan donne une place à Kazuko mais devient aussi un masque. Le nom qu’elle revendique devant Masashi réintroduit la personne derrière l’institution. Enfin, porter Soshi affaiblie dans les derniers RPs rappelle la protection concrète des premières scènes avec Kohana : malgré le changement d’échelle des enjeux, le rapport à l’autre reste constitutif de son action.
+
 
 ## Place dans le lore
 

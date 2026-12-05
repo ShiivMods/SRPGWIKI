@@ -244,7 +244,21 @@ L’accès au pouvoir la conduit à moduler sa voix et son sourire ; elle se mon
 
 [[viz:ideology-methods]]
 
-Nami défend une conception relationnelle de l’humanisme : l’identité d’un individu ne se résume ni à son clan ni à son passé. Son rapport à Nasana, à Manjiro et à Kyoko en donne trois formes différentes : accueil, possibilité de changement et chance de s’expliquer. Elle ne renonce toutefois pas à l’autorité, comme le montre son interdiction faite à Jiken de poursuivre seul des suspects. Son opposition à la manipulation électorale est un principe explicite, mais sa mission officieuse confiée à Heiwa révèle que la protection d’une amie peut l’amener à contourner la transparence qu’elle revendique. La contradiction est féconde : elle veut gouverner de manière équitable tout en sachant que certaines procédures risquent de supprimer toute possibilité de réparation. Son pragmatisme augmente au fil des crises, notamment lorsqu’elle envisage une milice civile et choisit de déléguer des responsabilités. En matière médicale, la perte d’un patient et le refus d’appliquer trop vite une découverte d’Eiko indiquent une évolution vers une prudence fondée sur le risque. Le projet de mariage politique constitue la mise à l’épreuve la plus personnelle de son collectivisme : elle reconnaît la valeur du village, mais refuse que les institutions puissent disposer de son corps, de sa famille et de ses choix affectifs.
+### Le droit de changer
+
+Nami défend une conception relationnelle de l’humanisme : l’identité d’un individu ne se résume ni à son clan ni à son passé. Son rapport à Nasana, à Manjiro et à Kyoko en donne trois formes différentes : accueil, possibilité de changement et chance de s’expliquer. Elle ne renonce toutefois pas à l’autorité, comme le montre son interdiction faite à Jiken de poursuivre seul des suspects.
+
+### L'équité et la partialité
+
+Son opposition à la manipulation électorale est un principe explicite, mais sa mission officieuse confiée à Heiwa révèle que la protection d’une amie peut l’amener à contourner la transparence qu’elle revendique. La contradiction est féconde : elle veut gouverner de manière équitable tout en sachant que certaines procédures risquent de supprimer toute possibilité de réparation. Son pragmatisme augmente au fil des crises, notamment lorsqu’elle envisage une milice civile et choisit de déléguer des responsabilités.
+
+### Le soin et le principe de prudence
+
+En matière médicale, la perte d’un patient et le refus d’appliquer trop vite une découverte d’Eiko indiquent une évolution vers une prudence fondée sur le risque.
+
+### Le bien collectif et la liberté individuelle
+
+Le projet de mariage politique constitue la mise à l’épreuve la plus personnelle de son collectivisme : elle reconnaît la valeur du village, mais refuse que les institutions puissent disposer de son corps, de sa famille et de ses choix affectifs.
 
 | Axe | Première ère | Dernière ère attestée |
 | --- | ---: | ---: |
@@ -256,6 +270,7 @@ Nami défend une conception relationnelle de l’humanisme : l’identité d’u
 | Radicalisme | 1/10 | 3/10 |
 | Transcendance | 2/10 | 3/10 |
 | Collectivisme | 5/10 | 9/10 |
+
 
 ## Relations
 
@@ -347,11 +362,22 @@ Genin en formation, infirmière/médecin, élue Kittodôno puis Hokage. Organisa
 
 ## Symbolisme et construction narrative
 
-[[viz:trajectory]]
+[[viz:care]]
 
-[[viz:tensions]]
+[[viz:three-roles]]
 
-Le sourire, d’abord spontané, devient une obligation de représentation. Les gâteaux et les repas constituent une manière de prendre soin d’autrui avant les interventions médicales ; ils persistent dans les relations politiques. L’opération qui échoue renverse l’image du « flacon de vie » : une intention de sauver ne garantit pas la guérison. Le bois coupé dans Remise en question matérialise la colère que Nami ne peut plus exprimer ouvertement. L’ancienne enfant qui défendait la diplomatie se retrouve à négocier la possibilité même d’une vie privée. Ce contraste structure l’arc plus profondément que l’évolution de sa puissance.
+### Le sourire et la représentation
+
+Le sourire, d’abord spontané, devient une obligation de représentation. Les gâteaux et les repas constituent une manière de prendre soin d’autrui avant les interventions médicales ; ils persistent dans les relations politiques.
+
+### Le flacon de vie et les limites du soin
+
+L’opération qui échoue renverse l’image du « flacon de vie » : une intention de sauver ne garantit pas la guérison.
+
+### La colère et la vie privée
+
+Le bois coupé dans Remise en question matérialise la colère que Nami ne peut plus exprimer ouvertement. L’ancienne enfant qui défendait la diplomatie se retrouve à négocier la possibilité même d’une vie privée. Ce contraste structure l’arc plus profondément que l’évolution de sa puissance.
+
 
 ## Place dans le lore
 

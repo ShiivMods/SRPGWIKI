@@ -123,53 +123,41 @@
     }
   ],
   "diagrams": {
-    "trajectory": {
+    "authority": {
       "type": "flow",
       "items": [
         [
-          "La promesse d’un village uni",
-          "Succession, consultation et transmission du pouvoir."
+          "L'investiture",
+          "Le devoir de protéger par la loi"
         ],
         [
-          "Gouverner par la discipline",
-          "Ordre, ANBU, formation, tensions et vie privée."
+          "Le mentorat et la Racine",
+          "Transmission et limites de l'autorité"
         ],
         [
-          "Réformer et protéger",
-          "Droits civils, intégration, renseignement, retour de Kimino et menace du Gouverneur."
+          "La défaite",
+          "Le bras perdu et le deuil de Ren"
         ],
         [
-          "La loi et le pardon",
-          "Démission, nukenin et mission officieuse confiée par Nami."
-        ],
-        [
-          "Le coût de la fidélité",
-          "Perte du bras et de Ren, révélation à Miyuka, remise en cause des règles."
-        ],
-        [
-          "Un nouveau départ incertain",
-          "Mission insulaire, choix d’alliance et responsabilités de la rébellion."
+          "La rébellion",
+          "Préserver les autres sans l'ancien cadre institutionnel"
         ]
       ]
     },
-    "tensions": {
-      "type": "flow",
+    "law": {
+      "type": "compare",
       "items": [
         [
-          "Besoin de discipline",
-          "10/10 au départ ; 8/10 à la dernière ère attestée"
+          "L'ordre commun",
+          "Droits civils, règles et cohésion"
         ],
         [
-          "Sentiment de responsabilité",
-          "9/10 au départ ; 9/10 à la dernière ère attestée"
+          "L'exception",
+          "Protection, pardon et conflits de fidélité"
         ],
         [
-          "Culpabilité",
-          "3/10 au départ ; 9/10 à la dernière ère attestée"
-        ],
-        [
-          "Confiance dans les institutions",
-          "9/10 au départ ; 3/10 à la dernière ère attestée"
+          "La responsabilité",
+          "Réexaminer ses décisions après la chute de Konoha"
         ]
       ]
     }

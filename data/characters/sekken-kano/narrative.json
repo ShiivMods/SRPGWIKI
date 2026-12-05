@@ -109,49 +109,41 @@
     }
   ],
   "diagrams": {
-    "trajectory": {
+    "refuge": {
       "type": "flow",
       "items": [
         [
-          "La communauté cachée",
-          "Survie dans les plaines de Hana, rencontre de Satoshi et naissance du projet."
+          "Hana",
+          "Vivre caché pour survivre"
         ],
         [
-          "Apprendre à vivre autrement",
-          "Transmission à Liya, voyage, séparation et respect de son autonomie."
-        ],
-        [
-          "La recherche d’une terre",
-          "Rencontre avec Shōnin, choix du site, rassemblement et exode."
+          "L'exode",
+          "Choisir un lieu et partir ensemble"
         ],
         [
           "Awa Heiwa",
-          "Construction d’un foyer, naissance de Kiseki, accueil et sécurité."
+          "Construire un avenir quotidien"
         ],
         [
-          "Le refuge détruit",
-          "Cataclysme, mort du père, évacuation et avenir de la communauté."
+          "La perte du village",
+          "Préserver la communauté au-delà du territoire"
         ]
       ]
     },
-    "tensions": {
-      "type": "flow",
+    "choice": {
+      "type": "compare",
       "items": [
         [
-          "Attachement communautaire",
-          "10/10 au départ ; 10/10 à la dernière ère attestée"
+          "Le territoire",
+          "La ferme, le puits, l'école et le foyer"
         ],
         [
-          "Confiance dans le projet",
-          "5/10 au départ ; 5/10 à la dernière ère attestée"
+          "Les personnes",
+          "Shōnin, Liya, Satoshi et les familles"
         ],
         [
-          "Besoin de protection",
-          "8/10 au départ ; 10/10 à la dernière ère attestée"
-        ],
-        [
-          "Deuil et peur",
-          "6/10 au départ ; 10/10 à la dernière ère attestée"
+          "Le choix dans la crise",
+          "Abandonner le lieu pour sauver les vivants"
         ]
       ]
     }

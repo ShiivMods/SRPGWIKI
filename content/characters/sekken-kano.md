@@ -177,11 +177,22 @@ Ancien habitant du hameau de Hana ; voyageur et instructeur de Liya ; coorganisa
 
 ## Symbolisme et construction narrative
 
-[[viz:trajectory]]
+[[viz:refuge]]
 
-[[viz:tensions]]
+[[viz:choice]]
 
-Le nom Awa Heiwa associe le lieu au rêve de paix. La ferme puis les champs, le puits central et l’école matérialisent un idéal par des objets ordinaires. La naissance de Kiseki inscrit l’avenir de la communauté dans une génération qui n’a pas connu le premier exil. Le katana n’est pas l’emblème d’une conquête : Kano le définit comme un outil de défense et de transmission. À la fin, le bâtiment commun sert de refuge, puis la fuite oblige à abandonner les constructions qui incarnaient le projet. Le passage de la terre aux personnes constitue le mouvement symbolique principal.
+### La terre et la paix
+
+Le nom Awa Heiwa associe le lieu au rêve de paix. La ferme puis les champs, le puits central et l’école matérialisent un idéal par des objets ordinaires.
+
+### Les générations et la transmission
+
+La naissance de Kiseki inscrit l’avenir de la communauté dans une génération qui n’a pas connu le premier exil. Le katana n’est pas l’emblème d’une conquête : Kano le définit comme un outil de défense et de transmission.
+
+### Le refuge et les survivants
+
+À la fin, le bâtiment commun sert de refuge, puis la fuite oblige à abandonner les constructions qui incarnaient le projet. Le passage de la terre aux personnes constitue le mouvement symbolique principal.
+
 
 ## Place dans le lore
 

@@ -129,57 +129,41 @@
     }
   ],
   "diagrams": {
-    "trajectory": {
+    "care": {
       "type": "flow",
       "items": [
         [
-          "La diplomatie avant le pouvoir",
-          "Académie, solitude et premiers principes de dialogue."
+          "La volonté de soigner",
+          "L'espoir de rendre la vue à Mirai"
         ],
         [
-          "La vocation médicale",
-          "Hegi, Kyoko, Eiko, médecine, amitiés et premières missions."
+          "L'échec médical",
+          "Les limites de l'intention et de la compétence"
         ],
         [
-          "Apprendre à prendre des responsabilités",
-          "Proposition de formation politique, sensorialité, missions et confiance."
+          "Sérendipité",
+          "Prudence face à la découverte d'Eiko"
         ],
         [
-          "La Kittodôno",
-          "Reconstruction, enquête, échec médical et crise politique."
-        ],
-        [
-          "Une Hokage malgré elle",
-          "Élection, réformes, recherches, sécurité et mission officieuse."
-        ],
-        [
-          "Le prix de l’unité",
-          "Menaces extérieures, projet de monarchie, mariage politique et crise personnelle."
+          "La responsabilité publique",
+          "Protéger les patients et organiser la recherche"
         ]
       ]
     },
-    "tensions": {
-      "type": "flow",
+    "three-roles": {
+      "type": "compare",
       "items": [
         [
-          "Spontanéité",
-          "10/10 au départ ; 3/10 à la dernière ère attestée"
+          "La médecin",
+          "Soigner sans promettre l'impossible"
         ],
         [
-          "Sentiment de responsabilité",
-          "3/10 au départ ; 10/10 à la dernière ère attestée"
+          "L'amie",
+          "Préserver les liens sans effacer les désaccords"
         ],
         [
-          "Confiance en soi",
-          "7/10 au départ ; 3/10 à la dernière ère attestée"
-        ],
-        [
-          "Besoin d’autonomie",
-          "8/10 au départ ; 10/10 à la dernière ère attestée"
-        ],
-        [
-          "Culpabilité et peur",
-          "2/10 au départ ; 10/10 à la dernière ère attestée"
+          "La Hokage",
+          "Assumer le bien collectif sans abandonner sa liberté"
         ]
       ]
     }

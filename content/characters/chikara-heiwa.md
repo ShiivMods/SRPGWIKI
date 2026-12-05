@@ -313,11 +313,22 @@ Hokage de Konoha, responsable de la politique interclanique, des réformes civil
 
 ## Symbolisme et construction narrative
 
-[[viz:trajectory]]
+[[viz:authority]]
 
-[[viz:tensions]]
+[[viz:law]]
 
-L’épée représente à l’investiture la promesse de protéger, puis devient le moyen par lequel Heiwa transmet un savoir à Kyoko. La défaite face à cette même élève et la perte du bras retournent le symbole : ses propres enseignements deviennent l’un des instruments de sa remise en question. Le bureau, les dossiers et les règles figurent la confiance dans une institution capable de structurer la vie collective. Le camp rebelle, la route et les îles font disparaître ce cadre sans effacer le devoir. Ren représente la vie qui existait derrière le titre ; sa mort donne à la critique de la loi une dimension irréductiblement personnelle.
+### Le sabre et le bras perdu
+
+L’épée représente à l’investiture la promesse de protéger, puis devient le moyen par lequel Heiwa transmet un savoir à Kyoko. La défaite face à cette même élève et la perte du bras retournent le symbole : ses propres enseignements deviennent l’un des instruments de sa remise en question.
+
+### Le bureau et les institutions
+
+Le bureau, les dossiers et les règles figurent la confiance dans une institution capable de structurer la vie collective. Le camp rebelle, la route et les îles font disparaître ce cadre sans effacer le devoir.
+
+### La personne derrière la fonction
+
+Ren représente la vie qui existait derrière le titre ; sa mort donne à la critique de la loi une dimension irréductiblement personnelle.
+
 
 ## Place dans le lore
 

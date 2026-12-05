@@ -165,65 +165,45 @@
     }
   ],
   "diagrams": {
-    "trajectory": {
+    "emancipation": {
       "type": "flow",
       "items": [
         [
-          "Refuser la condition imposée",
-          "Enfance, art, formation, Soma, Law, Hidemi et visions."
+          "La condition imposée",
+          "Servitude, art et recherche de liberté"
         ],
         [
-          "Protéger Kohana",
-          "Travail, protection familiale, critique du système et des anciens."
+          "La reconnaissance d'Hidemi",
+          "Formation et possibilité d'agir"
         ],
         [
-          "L’accession à l’Okasan",
-          "Voyage, crise diplomatique, Asae, Borodari et nouvelles responsabilités."
+          "L'Okasan",
+          "Réforme et nouvelles obligations"
         ],
         [
-          "Réformer de l’intérieur",
-          "Retour, confrontation aux moires, justice, Soshi, Law, visions et sauvetage."
-        ],
-        [
-          "Retrouver sa sœur et comprendre les présages",
-          "Diplomatie à Konoha, conflit familial, clé d’or et affaiblissement."
-        ],
-        [
-          "La lumière et le Kakusei",
-          "Appel de la Prêtresse, succession, préparation et catastrophe."
-        ],
-        [
-          "Les fragments de mémoire",
-          "Condition des Miwaku, Kyoko, culpabilité et dernier héritage de Masashi."
-        ],
-        [
-          "Tracer sa propre voie",
-          "Soshi, Kagero, pupille, quête et danger de l’Empire."
+          "Le choix de Kazuko",
+          "Agir en son propre nom"
         ]
       ]
     },
-    "tensions": {
-      "type": "flow",
+    "fidelites": {
+      "type": "compare",
       "items": [
         [
-          "Attachement aux proches",
-          "9/10 au départ ; 10/10 à la dernière ère attestée"
+          "Kohana",
+          "Protéger sans décider de son existence"
         ],
         [
-          "Besoin d’émancipation",
-          "10/10 au départ ; 9/10 à la dernière ère attestée"
+          "Hidemi et Masashi",
+          "Reconnaissance, fidélité et autonomie"
         ],
         [
-          "Maîtrise de soi",
-          "6/10 au départ ; 9/10 à la dernière ère attestée"
+          "La Prêtresse",
+          "Lumière et responsabilité du Kakusei"
         ],
         [
-          "Poids des visions",
-          "6/10 au départ ; 9/10 à la dernière ère attestée"
-        ],
-        [
-          "Culpabilité",
-          "3/10 au départ ; 9/10 à la dernière ère attestée"
+          "Soshi",
+          "Le soin concret au milieu des enjeux métaphysiques"
         ]
       ]
     }

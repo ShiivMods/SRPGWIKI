@@ -12,7 +12,7 @@ export function relationsHeader(p,chars,miniAvatars=new Map()){
  return '<section class="relationship-header" aria-label="Relations du personnage"><h2>Relations</h2>'+groups.map(g=>'<div class="relationship-group"><h3>'+h(g.label)+'</h3><div class="relationship-row">'+g.targets.map(id=>{const x=p.r.links.find(x=>x.target===id);if(!x)return '';const name=x.name||id, initials=name.split(/\s+/).slice(0,2).map(s=>s[0]).join('').toUpperCase(),avatar=chars.find(c=>c.id===id)?.miniAvatar??miniAvatars.get(id);const picture=avatar?'<img src="'+h(avatar)+'" alt="" width="100" height="100">':'<span class="mini-missing" aria-hidden="true">'+h(initials)+'</span>';const inside=picture+'<span class="mini-name">'+h(name)+'</span>';return '<div class="relationship-person">'+link(id,inside,chars)+'</div>';}).join('')+'</div></div>').join('')+'</section>';
 }
 export function renderEditorial(html,p,chars){
- const color={Affectif:'#54708c',Compagnonnage:'#527a65',Idéologique:'#866798',Fondateur:'#82776a'};
+ const color={Affectif:'#54708c',Compagnonnage:'#527a65',Idéologique:'#866798',Fondateur:'#82776a',Antagonisme:'#a46554'};
  const svgText=(x,y,label,extra='')=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" '+extra+'>'+h(label)+'</text>';
  function box(x,y,w,hh,items,stroke='#9c8b73'){
   return '<rect x="'+(x-w/2)+'" y="'+(y-hh/2)+'" width="'+w+'" height="'+hh+'" rx="10" fill="#faf7ef" stroke="'+stroke+'" stroke-width="1.7"/>'+items.map((v,j)=>svgText(x,y+(j-(items.length-1)/2)*21+5,v,j===0?'font-weight="600"':'font-size="13"')).join('');
@@ -37,7 +37,7 @@ export function renderEditorial(html,p,chars){
  function network(){
   const nodes=p.r.network||[];if(!nodes.length)return '';
   const c=[310,315];
-  const inner=nodes.map(o=>'<line x1="'+c[0]+'" y1="'+c[1]+'" x2="'+o.x+'" y2="'+o.y+'" stroke="'+color[o.category]+'" stroke-width="3" opacity=".7"/>').join('')+'<circle cx="310" cy="315" r="63" fill="#ede5ef" stroke="#866798" stroke-width="2"/>'+svgText(310,310,p.name.split(' ')[0],'font-weight="600"')+svgText(310,332,p.name.split(' ').slice(1).join(' '),'font-weight="600"')+nodes.map(o=>{const b=box(o.x,o.y,132,46,[o.label],color[o.category]);return chars.some(c=>c.id===o.target)?'<a href="/personnages/'+h(o.target)+'/">'+b+'</a>':b;}).join('');
+  const inner=nodes.map(o=>'<line x1="'+c[0]+'" y1="'+c[1]+'" x2="'+o.x+'" y2="'+o.y+'" stroke="'+(color[o.category]||'#9c8b73')+'" stroke-width="3" opacity=".7"/>').join('')+'<circle cx="310" cy="315" r="63" fill="#ede5ef" stroke="#866798" stroke-width="2"/>'+svgText(310,310,p.name.split(' ')[0],'font-weight="600"')+svgText(310,332,p.name.split(' ').slice(1).join(' '),'font-weight="600"')+nodes.map(o=>{const b=box(o.x,o.y,132,46,[o.label],color[o.category]||'#9c8b73');return chars.some(c=>c.id===o.target)?'<a href="/personnages/'+h(o.target)+'/">'+b+'</a>':b;}).join('');
   return '<figure class="editorial-diagram">'+svg(inner,'0 0 620 610','Cartographie des relations')+'<figcaption class="legend">'+Object.entries(color).map(([k,v])=>'<span style="--series:'+v+'">'+h(k)+'</span>').join('')+'</figcaption></figure>';
  }
  function eras(){if(!p.n.eras?.length)return '';return '<div class="era-timeline">'+(p.n.eras||[]).map(e=>'<div class="era-card"><span class="era-number">'+h(e.id)+'</span><div><span class="era-period">'+h(e.period)+(Number.isInteger(e.rps)?' · '+h(e.rps)+' RPs':'')+'</span><strong>'+h(e.label)+'</strong><p>'+h(e.description)+'</p></div></div>').join('')+'</div>';}
