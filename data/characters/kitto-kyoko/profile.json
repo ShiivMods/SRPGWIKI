@@ -1,7 +1,17 @@
 {
   "id": "kitto-kyoko",
   "name": "Kitto Kyoko",
-  "aliases": [],
-  "rpsStudied": null,
-  "status": "pending"
+  "aliases": [
+    "La fille qui court"
+  ],
+  "sex": "Féminin",
+  "age": "30 ans (an 8)",
+  "height": "167 cm",
+  "weight": "60 kg",
+  "clan": "Kitto",
+  "affiliation": "Konoha · Nukenin · Empire",
+  "role": "Exécutrice de l’Empire",
+  "nindo": "Tic Toc, make the clock",
+  "rpsStudied": 83,
+  "status": "review"
 }

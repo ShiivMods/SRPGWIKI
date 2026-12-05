@@ -1,4 +1,242 @@
 {
-  "links": [],
-  "timeline": []
+  "links": [
+    {
+      "target": "kitto-shizure",
+      "name": "Kitto Shizure",
+      "description": "Père et premier maître"
+    },
+    {
+      "target": "kitto-hegi",
+      "name": "Kitto Hegi",
+      "description": "Mère"
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "description": "Petite sœur"
+    },
+    {
+      "target": "kitto-wattan",
+      "name": "Kitto Wattan",
+      "description": "Grande sœur de cœur"
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "description": "Famille choisie et disciple"
+    },
+    {
+      "target": "rihatsu-minori",
+      "name": "Rihatsu Minori",
+      "description": "Affection particulière attestée"
+    },
+    {
+      "target": "chikara-hikaru",
+      "name": "Chikara Hikaru",
+      "description": "Rival et ami depuis l’académie"
+    },
+    {
+      "target": "chikara-heiwa",
+      "name": "Chikara Heiwa",
+      "description": "Sensei et modèle martial"
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "description": "Guide intellectuel et spirituel"
+    },
+    {
+      "target": "kitto-mamoru",
+      "name": "Kitto Mamoru",
+      "description": "Ami de jeunesse puis adversaire"
+    },
+    {
+      "target": "uzumaki-tetsuko",
+      "name": "Uzumaki Tetsuko",
+      "description": "Compagne de mission et amie"
+    },
+    {
+      "target": "uzumaki-kazuki",
+      "name": "Uzumaki Kazuki",
+      "description": "Amie de jeunesse"
+    },
+    {
+      "target": "uzumaki-sayuri",
+      "name": "Uzumaki Sayuri",
+      "description": "Compagne du désert"
+    },
+    {
+      "target": "rihatsu-itsuki",
+      "name": "Rihatsu Itsuki",
+      "description": "Compagnon de Koya"
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "name": "Uzumaki Miyuka",
+      "description": "Ancienne alliée et compagne"
+    },
+    {
+      "target": "chikara-saori",
+      "name": "Chikara Saori",
+      "description": "Collaboratrice et alliée"
+    },
+    {
+      "target": "rihatsu-tsuyoshi",
+      "name": "Rihatsu Tsuyoshi",
+      "description": "Adversaire et interlocuteur décisif"
+    },
+    {
+      "target": "kitto-kotaro",
+      "name": "Kitto Kotaro",
+      "description": "Adversaire et interlocuteur politique"
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "description": "Ancien Hokage et partenaire d’entraînement"
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "description": "Interlocutrice sur le Kakusei"
+    },
+    {
+      "target": "gaikotsu-mai",
+      "name": "Gaikotsu Mai",
+      "description": "Collègue de l’Empire"
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille",
+      "targets": [
+        "kitto-shizure",
+        "kitto-hegi",
+        "kitto-eiko",
+        "kitto-wattan",
+        "miwaku-kohana"
+      ]
+    },
+    {
+      "label": "Liens affectifs",
+      "targets": [
+        "rihatsu-minori"
+      ]
+    },
+    {
+      "label": "Rivalité",
+      "targets": [
+        "chikara-hikaru"
+      ]
+    },
+    {
+      "label": "Maîtres et enseignements",
+      "targets": [
+        "chikara-heiwa",
+        "hattori-masashi"
+      ]
+    },
+    {
+      "label": "Amis et compagnons",
+      "targets": [
+        "kitto-mamoru",
+        "uzumaki-tetsuko",
+        "uzumaki-kazuki",
+        "uzumaki-sayuri",
+        "rihatsu-itsuki",
+        "uzumaki-miyuka",
+        "chikara-saori"
+      ]
+    },
+    {
+      "label": "Interlocuteurs et adversaires",
+      "targets": [
+        "rihatsu-tsuyoshi",
+        "kitto-kotaro",
+        "uzumaki-kimino",
+        "miwaku-kazuko",
+        "gaikotsu-mai"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "kitto-shizure",
+      "label": "Shizure",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "kitto-hegi",
+      "label": "Hegi",
+      "category": "Affectif",
+      "x": 90,
+      "y": 115
+    },
+    {
+      "target": "kitto-wattan",
+      "label": "Wattan",
+      "category": "Affectif",
+      "x": 530,
+      "y": 115
+    },
+    {
+      "target": "kitto-eiko",
+      "label": "Eiko",
+      "category": "Affectif",
+      "x": 90,
+      "y": 230
+    },
+    {
+      "target": "rihatsu-minori",
+      "label": "Minori",
+      "category": "Affectif",
+      "x": 530,
+      "y": 230
+    },
+    {
+      "target": "chikara-hikaru",
+      "label": "Hikaru",
+      "category": "Compagnonnage",
+      "x": 90,
+      "y": 365
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Idéologique",
+      "x": 530,
+      "y": 365
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "label": "Miyuka",
+      "category": "Compagnonnage",
+      "x": 90,
+      "y": 480
+    },
+    {
+      "target": "miwaku-kohana",
+      "label": "Kohana",
+      "category": "Affectif",
+      "x": 530,
+      "y": 480
+    },
+    {
+      "target": "chikara-saori",
+      "label": "Saori",
+      "category": "Compagnonnage",
+      "x": 220,
+      "y": 570
+    },
+    {
+      "target": "rihatsu-itsuki",
+      "label": "Itsuki",
+      "category": "Compagnonnage",
+      "x": 400,
+      "y": 570
+    }
+  ]
 }

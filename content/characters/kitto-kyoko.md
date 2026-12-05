@@ -1,0 +1,505 @@
+## Résumé
+
+Kitto Kyoko est une épéiste issue du clan Kitto, formée à Konoha avant de devenir une nukenin puis une exécutrice au service de l'Empire. Fille de Kitto Shizure et de Kitto Hegi, elle grandit au sein d'une famille attachée à la protection du village. Son père lui transmet dès l'âge de six ans le sabre familial et la responsabilité de poursuivre son héritage. Sa disparition, les conflits entre les clans de Konoha et les expériences que Kyoko connaît en tant que genin transforment progressivement son rapport au devoir.
+
+En l'an -4, elle quitte Konoha pour découvrir le monde et vérifier les informations qui lui ont été rapportées sur son propre village. Son départ provoque une confrontation avec ses anciens camarades et la perte de Kitto Wattan, qu'elle considère comme sa grande sœur. Après un séjour sous surveillance à Koya, Kyoko découvre des vestiges d'une civilisation ancienne et se lie à plusieurs personnes extérieures au système ninja. Les pertes de Sayuri et de Minori, ses rencontres avec Hattori Masashi et ses recherches sur le chakra conduisent à un projet de transformation du monde.
+
+À l'époque de l'Empire, Kyoko dispose d'une autorité militaire importante, tout en poursuivant un objectif personnel qui ne se confond pas avec celui du pouvoir impérial : empêcher le chakra de perpétuer les conflits et les souffrances qu'elle lui attribue. Elle protège et forme Miwaku Kohana, devenue une proche qu'elle considère comme sa famille. En l'an 8, ses investigations sur le Kakusei l'amènent à retrouver les traces de Konohanasakuya et à envisager de remodeler le monde selon une voie qui lui serait propre.
+
+## Biographie
+
+[[viz:eras]]
+
+### Enfance et héritage familial (ans -16 à -10)
+
+#### Le serment de Shizure
+
+Au printemps de l'an -16, à l'occasion de son sixième anniversaire, Kyoko accompagne son père, Kitto Shizure, vers une cascade située près des terrains d'entraînement. Épéiste de renom, Shizure lui enseigne depuis ses quatre ans l'empathie, la bonté, la patience et la bravoure. Il entretient notamment une relation amicale avec Kitto Kazumori, qu'ils croisent en chemin. Kyoko a une sœur âgée de trois ans, tandis qu'elle-même se distingue par une énergie et une impatience constantes.
+
+Shizure lui remet le katana familial, jusque-là interdit à l'enfant. L'arme est liée à l'histoire d'un ancêtre dont la vaillance a valu une récompense à la famille. Sa transmission revenait traditionnellement au fils aîné, à l'âge de six ans ; Kyoko devient l'héritière de cette tradition. Elle doit s'interdire de verser le sang d'un innocent, respecter les obligations de protection de Konoha et des clans Chikara et Uzumaki, puis transmettre l'arme à son propre héritier légitime. Son père prévoit de la former au maniement du sabre et au corps à corps avant son entrée à l'académie. Kyoko accepte ces conditions et promet de le rendre fier. Leur entraînement dure neuf mois. [Passer le flambeau](#rp-2442)
+
+#### La disparition de Shizure et la rencontre de Wattan
+
+La mère de Kyoko lui annonce que son père ne reviendra pas de mission. La fillette refuse de le croire : Shizure lui avait promis son retour. Elle en vient à remettre en question la valeur des promesses elles-mêmes et cherche à constater sa mort de ses propres yeux.
+
+Les circonstances exactes de la disparition ne sont pas celles d'un décès confirmé par la découverte d'un corps. Les deux coéquipiers de Shizure ont été retrouvés morts, mais lui-même demeure introuvable. Les représentants du village évoquent notamment la possibilité d'un enlèvement et décident de le considérer officiellement comme mort pour éviter de porter atteinte à la réputation de sa famille et de son clan. Hegi, alors enceinte, accepte de ne pas révéler la situation à ses enfants. Elle craint notamment que Kyoko tente de quitter le village pour retrouver son père.
+
+C'est dans ce contexte que Kyoko rencontre Kitto Wattan. La jeune femme s'intéresse aux circonstances du drame et accompagne la fillette. Son intervention provoque des tensions avec Hegi, qui lui reproche de risquer de susciter de faux espoirs chez sa fille. Wattan décide finalement d'enquêter de son côté afin d'éviter que l'enfant ne se mette elle-même en danger. La relation qui se développe par la suite prend la forme d'un lien de sororité. [La perte d'un père](#rp-2455)
+
+#### Les années à l'académie
+
+En l'an -12, Kyoko se distingue par son caractère provocateur et sa confiance en ses capacités. Chikara Hikaru lui oppose une résistance inhabituelle lors d'un entraînement. Elle supporte mal la défaite et les commentaires de ses camarades ; cependant, leurs affrontements répétés aboutissent à une forme d'amitié. Hikaru lui fournit un adversaire capable de remettre en question ses acquis, tandis que leurs échanges les rendent tous deux plus sociables. [Naissance d'une rivalité](#rp-2758)
+
+En l'an -10, des affrontements meurtriers opposent des membres des clans que Kyoko a promis de protéger. Elle ne sait pas quel camp soutenir et se reproche d'avoir fui plutôt que d'avoir agi. Wattan lui explique qu'elle ne pouvait résoudre seule une telle situation. La jeune Kitto est néanmoins confrontée pour la première fois à l'incompatibilité possible entre ses obligations familiales et les actes des habitants du village.
+
+Wattan s'apprête ensuite à quitter Konoha. Kyoko souhaite l'accompagner et redoute que sa disparition se répète, comme celle de son père. Elle accepte finalement de rester, de veiller sur un proche de Wattan hospitalisé et de prendre soin de sa maison. Avant son départ, elle accroche à son sac un ornement en forme de papillon qu'elle porte habituellement dans ses cheveux. Wattan promet de revenir. [Encore une de moins](#rp-2452)
+
+### Vie à Konoha et formation de kunoïchi (ans -7 à -5)
+
+#### Le quotidien familial et les premiers liens
+
+À quinze ans, Kyoko vit auprès de sa mère, de sa petite sœur et d'un frère plus jeune, qui n'a pas connu leur père. Elle s'entraîne régulièrement, exécute les tâches qui lui sont confiées et possède une réputation locale liée à son habitude de courir partout. Son surnom informel de « fille qui court » est rapporté dans un épisode du quotidien.
+
+Alors qu'elle se rend à une annonce publique d'Uzumaki Kimino, elle croise Kitto Mamoru et change ses projets pour l'accompagner. Leur familiarité est suffisamment visible pour que Hegi s'imagine une relation amoureuse entre eux, ce que Kyoko conteste. Les échanges montrent une adolescente à la fois déterminée dans son entraînement, maladroite dans ses relations et soucieuse d'aider les membres de son clan. [Le temps est au changement](#rp-2439)
+
+Lors d'une autre rencontre, Kyoko tombe dans un lac et croise Chikara Seiji. Celui-ci tente de lui expliquer sa conception de l'amour et du rapport aux autres. Kyoko, qui ne comprend pas entièrement ses intentions, refuse de modifier sa manière de vivre sur ses conseils. Cette divergence se prolonge plus tard dans leurs interactions aux terrains d'entraînement. [Rencontre de l'Automne](#rp-2458)
+
+Avec Mamoru, elle accueille des Kirishitan récemment arrivés à Konoha. Elle leur fait découvrir le village et échange avec Kirishitan Tsubame sur la religion et le passé de son peuple. Bien qu'elle ne partage pas leur foi, elle considère les nouveaux habitants comme des Konohajins à part entière. Elle exprime également le souhait de développer des liens entre eux et le clan Kitto. Tsubame accepte la proposition qui lui est présentée. [Bienvenue ! Vous pouvez m'aider ?](#rp-2532)
+
+#### L'engagement envers le village
+
+En l'an -5, Kyoko est genin. Au cours d'une conversation avec Uzumaki Hayate, elle affirme son ambition de devenir la plus grande combattante de son clan afin de permettre aux générations suivantes de vivre en paix. Elle regrette que les Kitto aient perdu une partie de leur influence, sans pour autant remettre en cause son devoir envers Konoha. [Une rencontre inattendue](#rp-2478)
+
+Elle reçoit une convocation et rencontre Kitto Hiruzen, chargé de sa formation. Sur le conseil de sa mère, elle lui offre une bouteille d'alcool. Elle lui présente son souhait de faire honneur au village et son admiration pour la Hokage. [Un nouveau départ](#rp-2441)
+
+Kyoko intervient également pour défendre un jeune Gaikotsu, Kaito, victime de violences de la part d'autres enfants. Elle s'intéresse à sa situation familiale et aux difficultés d'intégration de son clan. Elle rencontre ensuite sa sœur Yuki et constate que les deux enfants grandissent dans un environnement où leur appartenance clanique peut susciter de la méfiance. Sa position n'est pas fondée sur une hostilité envers les Gaikotsu : elle estime que ceux qui souhaitent vivre en paix doivent pouvoir trouver leur place dans le village. [Souris et tais-toi](#rp-2440), [Blanc comme neige](#rp-2451)
+
+Au détour d'une livraison de matériel, Kyoko vient aussi en aide à Chikara Mirai, une jeune fille aveugle qui cherche le bureau des missions. Elle la conduit vers sa destination, s'intéresse à sa perception du chakra et se réjouit de rencontrer une personne qui pourrait appartenir à la génération de sa petite sœur. [Vision particulière](#rp-2454)
+
+#### Le retour de Wattan et les modèles de Kyoko
+
+Durant les cinq années d'absence de Wattan, Kyoko conserve l'habitude de se rendre aux portes du village, notamment pour apporter des boissons aux personnes présentes et s'informer d'un éventuel retour. Lorsqu'elle retrouve enfin sa grande sœur de cœur, elle souhaite passer la journée avec elle et dormir chez elle. Leur proximité lui permet de partager des émotions et des préoccupations qu'elle exprime moins facilement avec ses autres connaissances. [Cinq ans plus tard](#rp-2460)
+
+Kyoko reçoit par ailleurs une invitation à être mise à l'épreuve par Chikara Heiwa. Leur affrontement révèle une combattante prête à s'exposer aux blessures pour obtenir une ouverture. Pour Kyoko, Heiwa représente un modèle à la fois politique et martial : la dirigeante du village est également une épéiste accomplie. Elle devient sa disciple et voit dans cette formation la possibilité de progresser vers son idéal. À l'anniversaire de Heiwa, Kyoko apporte une chevalière d'argent offerte au nom de Hegi, Eiko et elle-même. [Croiser les lames](#rp-2464), [Nous te souhaitons un joyeux anniversaire](#rp-2582)
+
+Les entraînements avec Hikaru se poursuivent parallèlement. Sa maîtrise du ninjutsu lui fait prendre conscience de ses propres lacunes ; elle décide de consacrer davantage de temps au contrôle de son chakra et souhaite acquérir plusieurs affinités. Hikaru l'aide à travailler ces compétences. Kyoko retrouve aussi Chikara Dai, ancien camarade d'académie, avec qui elle discute de sa progression et des différentes voies de formation. [Rivalitée entraînante](#rp-2480), [Entraînement étincelant](#rp-2676), [Vieux pas copains d'académie](#rp-2723)
+
+#### La famille, les amitiés et la transmission
+
+La réussite de sa sœur Eiko compte particulièrement pour Kyoko. Elle rencontre Chikara Takumi à l'hôpital afin d'obtenir une possibilité de formation pour Eiko, intéressée par la médecine. Elle souhaite lui offrir des perspectives dont elle estime ne pas avoir bénéficié elle-même. Les deux sœurs ne possèdent toutefois pas le même tempérament : lorsqu'elle entraîne Eiko au dojo, Kyoko se montre exigeante et peu pédagogue, alors qu'Eiko privilégie d'autres formes d'utilité que le combat. [Un joli cadeau](#rp-2531), [J'aurais préférée rester dormir](#rp-2812)
+
+Uzumaki Kazuki occupe également une place dans son entourage. À l'anniversaire de leur rencontre, Kyoko apporte des cadeaux et passe du temps avec son amie. Elle se montre attentive à son état émotionnel et insiste pour la raccompagner chez elle. Kazuki réside ensuite chez les Kitto, comme le confirme une conversation ultérieure avec Tetsuko. [L'Artiste et la Guerrière](#rp-2563), [L'Art de l'épéiste](#rp-2926)
+
+Les rapports de Kyoko avec Seiji demeurent au contraire difficiles. Lors d'un entraînement à trois avec Uzumaki Kazuto, son irritation envers le Chikara se manifeste par des provocations et une altercation qui se termine lorsqu'elle décide de quitter les lieux. [Entraînement à 3](#rp-2583)
+
+Kaito rencontre Hegi lorsqu'il se rend chez les Kitto. Kyoko se retire discrètement pendant leur discussion, puis accompagne le Gaikotsu à son départ. L'échange rappelle l'intérêt de Hegi pour les fréquentations de sa fille et les interrogations entourant sa famille. [Retour à l'envoyeur](#rp-2702)
+
+#### L'accident de Mamoru
+
+Au cours d'une séance d'entraînement, un affrontement entre Kyoko et Mamoru dégénère et conduit ce dernier à l'hôpital. Kyoko se reproche d'avoir imposé une confrontation à un camarade qui n'en avait pas particulièrement envie. Elle reconnaît que sa recherche de l'adrénaline et son acharnement risquent de coûter la vie à elle-même ou à d'autres. Elle demeure auprès de l'hôpital et bénéficie du soutien d'Uzumaki Tetsuko, à qui elle propose ensuite de transmettre quelques connaissances de maniement du sabre.
+
+Hegi la punit, lui interdit temporairement de sortir et confisque son arme. Kyoko rend visite à Mamoru pour lui demander pardon. Elle tente également de lui faire comprendre qu'il possède d'autres qualités que son dôjutsu : sa gentillesse, sa maîtrise des armes et son aptitude à diriger une équipe. Elle reconnaît de son côté que le combat occupe une place démesurée dans sa propre existence. [Rendez-vous à 14h](#rp-2538), [Demander pardon](#rp-2669)
+
+Lors d'une sortie avec Hikaru et Kitto Kazumori, notamment autour d'une activité de pêche, elle rencontre Uzumaki Kanashisa. Elle évoque les défauts du village et place ses espoirs dans la nouvelle Hokage pour corriger les erreurs de ses prédécesseurs. Elle propose à Kanashisa de venir la trouver si elle a besoin d'aide. [Un esprit sur le fil](#rp-2562)
+
+#### La première mission extérieure et les révélations de Tsuyoshi
+
+À la suite de l'incident avec Mamoru, l'ancienne Hokage Chikara Tsubasa lui impose une mission d'escorte, qu'elle effectue avec Tetsuko. L'expédition prend une autre tournure lorsqu'elles apprennent que Tsubasa a été prise d'un malaise et qu'elle a disparu de l'établissement où elle devait être soignée. Kyoko et Tetsuko cherchent à obtenir de l'aide et à comprendre la situation.
+
+Elles rencontrent Rihatsu Tsuyoshi, dont la maîtrise du combat et des cheveux leur est supérieure. Celui-ci leur adresse des accusations concernant les agissements de Konoha, notamment l'enlèvement d'une des leurs et les destructions subies par son peuple. Kyoko promet de porter ses paroles à la Hokage. La confrontation laisse les deux genin blessées et révèle à Kyoko les limites de ses compétences, de son expérience collective et de ses certitudes sur le monde extérieur.
+
+À leur retour, Takumi les prend en charge à l'hôpital. Elles se rendent ensuite auprès de Heiwa pour lui transmettre leur rapport. La Hokage les remercie et les congédie. [Une nouvelle première fois](#rp-2569), [À un cheveu près](#rp-2760), [Au rapport !](#rp-2722)
+
+#### L'approfondissement du dôjutsu
+
+Kyoko sollicite Wattan afin de mieux maîtriser sa capacité héréditaire. Elle lui confie sa décision de ne pas se présenter à l'examen chûnin suivant : elle considère qu'elle manque encore de discernement, de coordination en équipe et de maturité pour assumer les responsabilités associées au grade.
+
+Wattan l'entraîne à maintenir son dôjutsu actif tout en contrôlant la consommation de chakra. Le travail de maîtrise s'accompagne d'une conversation sur les pratiques politiques de Konoha. Kyoko lui demande si le village a effectivement agrandi ses frontières au détriment d'autres populations et s'interroge sur le contraste entre son éducation et les accusations formulées par Tsuyoshi. La discussion montre que sa remise en question précède sa désertion. [Maîtrise d'un don](#rp-2719), [Maîtrise d'un don, partie 2](#rp-2730)
+
+### De la remise en question à la désertion (an -4)
+
+#### Les derniers mois à Konoha
+
+Kyoko remercie Hikaru pour le temps qu'il lui a consacré en l'invitant à dîner pour son anniversaire. Elle apprécie cette soirée, inhabituelle pour elle, qui lui permet de partager un moment avec son rival en dehors des entraînements. [Un an de plus](#rp-2741)
+
+Elle se rend chez Tetsuko après leur mission et s'inquiète de sa convalescence. Les deux kunoïchi envisagent de rechercher des informations sur Abura Yuko, dont Tsuyoshi leur a parlé. Kyoko souhaite obtenir des réponses que personne ne lui a encore fournies. [Un nouveau jour de printemps](#rp-2755)
+
+D'autres rencontres témoignent de la continuité de sa vie quotidienne. Alors qu'elle achète des provisions pour l'anniversaire d'une proche, elle croise Uzumaki Kamui et Chikara Kōtaro. Elle retrouve également son ancienne enseignante Chikara Ishizu, accompagnée de Chikara Sora, après plusieurs années sans l'avoir vue. Kyoko souhaite lui montrer les progrès qu'elle a accomplis. [Maladresse, quand tu nous tiens](#rp-2787), [Après 6 ans](#rp-2788)
+
+Elle affronte l'ancien Hokage Uzumaki Kimino à l'entraînement. Le combat lui rappelle que l'entraînement excessif et les blessures répétées peuvent compromettre ses moyens physiques, particulièrement ses jambes. Kimino accepte de l'aider à progresser, et Kyoko s'engage à prendre davantage soin de son corps. [Faiblesse](#rp-2798)
+
+#### Le second affrontement contre Tsuyoshi
+
+Un nouveau conflit impliquant les Rihatsu mobilise Konoha. Kyoko, Tetsuko et Chikara Oni rencontrent notamment Rihatsu Tsuyoshi et Rihatsu Miwa. Kyoko souhaite d'abord obtenir un compromis, tout en étant déterminée à ne pas subir une défaite comparable à celle de sa première mission.
+
+La confrontation la sépare de ses alliés et la place face à Tsuyoshi et Abura Jimoku. Elle se bat malgré ses blessures, mais les informations qui lui sont adressées ébranlent à nouveau ses certitudes. Elle finit par perdre connaissance à la suite d'un coup de Tsuyoshi. [Un passage à débloquer](#rp-2830), [Comme un sentiment de revanche](#rp-2837)
+
+De retour à Konoha, elle est hospitalisée pour des blessures importantes, notamment à l'épaule. Dans un état de confusion, elle prend momentanément Chikara Tsubomi pour Heiwa. Une fois réveillée et soignée, elle retrouve Tetsuko et envisage avec elle de quitter discrètement l'hôpital, malgré son besoin de repos. Eiko figure également parmi les personnes présentes dans cette période de soins. [Professeur d'un jour](#rp-2879), [Retour à la réalité](#rp-2890)
+
+Kyoko sollicite à nouveau Kimino, cette fois au sujet des fondements politiques du village. Il lui fournit des éléments qui atténuent certains de ses doutes, mais elle ne souhaite plus définir sa fidélité à partir de la seule obéissance. Elle affirme vouloir continuer à servir Konoha tout en s'interrogeant sur la manière dont elle pourrait y parvenir. [Une vision différente](#rp-2946)
+
+#### Les derniers enseignements
+
+Durant cette période, elle transmet à Tetsuko des connaissances sur le sabre et sur la réalisation de jutsus à une seule main. Elle lui parle aussi des enseignements de Heiwa relatifs à l'utilisation du chakra adverse. La proposition est notamment motivée par les difficultés que rencontre Tetsuko. [L'Art de l'épéiste](#rp-2926)
+
+Encore convalescente, Kyoko reçoit de Hegi la tâche d'aider Kitto Nami à s'orienter. La jeune fille préfère une activité tournée vers le soin plutôt que le combat ; Kyoko rapproche ce souhait de celui d'Eiko et estime qu'il correspond aux valeurs de son clan. Elle lui explique son propre dôjutsu, apparu vers treize ans, et les difficultés qu'elle a rencontrées pour le maîtriser. Elle reconnaît également devant Nami qu'elle n'a peut-être pas choisi librement la voie qu'elle suit. Elle l'accompagne ensuite auprès de Tsubomi afin de faciliter sa formation médicale. [Se connaître soi-même](#rp-2993), [La médecin aux cheveux roses](#rp-3030)
+
+Un entraînement auprès de Kitto Sannae, intervenant en remplacement de Heiwa, la confronte à une autre manière d'aborder le combat. Kyoko y poursuit notamment le travail du raiton au corps à corps. [Professeur remplaçant](#rp-3112)
+
+#### La fuite de Konoha et le sacrifice de Wattan
+
+Kyoko décide de quitter le village pour confronter les enseignements qu'elle a reçus à la réalité du monde extérieur. Elle est interceptée aux abords de Konoha par des personnes qui faisaient jusque-là partie de son entourage, notamment Kitto Mamoru, Kirishitan Sayaka et Kitto Wattan ; Kirishitan Moji intervient également.
+
+Elle cherche d'abord à éviter que l'affrontement ne provoque des pertes parmi les siens. Elle demande à Mamoru et Wattan de lui faire confiance, mais refuse de se laisser reconduire au village. La situation dégénère : Kyoko est prête à mettre sa vie en jeu plutôt qu'à renoncer à son départ. Wattan prend parti pour elle, tandis que la jeune Kitto finit par s'échapper. [Le choix d'une vie](#rp-2913)
+
+Moji la rattrape dans la forêt. Il lui remet un morceau de tissu appartenant à Wattan et l'invite à continuer sa fuite vers le nord en évitant les principaux axes. Kyoko comprend que sa grande sœur a consenti à un sacrifice pour permettre son départ. Elle associe dès lors sa liberté à une perte dont elle se croit responsable. [« Contournes l'ogre ! »](#rp-2951)
+
+Pendant ses premières nuits de fuite, elle dort dans les arbres, évite les patrouilles et hésite entre poursuivre son projet ou se rendre afin de ne pas causer d'autres victimes. Elle renonce à cette dernière possibilité parce qu'elle estime que revenir rendrait inutile le sacrifice de Wattan. Elle s'inquiète particulièrement de la réaction de sa mère et d'Eiko. [Au fil des nuits](#rp-2960)
+
+### Le désert, Koya et les premières découvertes (ans -4 à -3)
+
+#### L'arrivée dans le désert de Kaze
+
+Après avoir traversé une partie de la forêt et bifurqué vers l'ouest, Kyoko atteint le désert de Kaze, dont Wattan lui avait parlé. Elle cherche Rihatsu Tsuyoshi pour obtenir des réponses aux accusations qui ont provoqué ses doutes. Le voyage lui fait découvrir un milieu naturel dont elle connaît mal les dangers.
+
+Elle rencontre Uzumaki Sayuri, qui lui offre de l'aide et exprime sa propre hostilité à Konoha. Kyoko refuse toutefois de devenir son instrument contre le village : elle explique qu'elle ne soutient plus Konoha, sans pour autant se considérer alors comme son ennemie. Elle insiste sur le fait que sa décision est personnelle, non le résultat d'une mission clandestine. Elle retrouve Tsuyoshi et demande à voir ce que les récits officiels lui ont dissimulé. [Un territoire inconnu](#rp-2984)
+
+#### La vie sous surveillance à Koya
+
+Kyoko est conduite à Koya, où sa situation ressemble davantage à une captivité qu'à la liberté qu'elle recherchait. Elle est logée sous surveillance, sans disposer de tous les moyens de quitter librement la cité. Ses échanges avec Sayuri lui apportent une présence familière et la possibilité de sortir de son isolement. Elle s'efforce néanmoins de ne pas provoquer la méfiance de ses hôtes en prenant la fuite. [Désert déprimant](#rp-3062)
+
+Elle apprend que son katana familial a été endommagé lors de son passage dans le désert. Avec l'aide d'un gardien Rihatsu, elle le retrouve chez un marchand : la lame est brisée. Elle récupère les restes de l'arme et de son fourreau. La perte matérielle touche un objet qui représentait la parole donnée à son père. [Un vieil héritage](#rp-3083)
+
+Les épisodes de sa vie à Koya comprennent aussi des difficultés quotidiennes, comme son incapacité à s'orienter dans les rues de la cité. Kenketsu Owari lui indique comment rejoindre le centre. La rencontre, brève et sans confrontation, se termine par des remerciements et l'espoir de se revoir. [Destins croisés](#rp-3128)
+
+#### Itsuki, Minori et le groupe des Rihatsu
+
+À Koya, le gardien Arukiyo conduit Kyoko auprès d'un groupe de Rihatsu dirigé par Itsuki. Elle y rencontre notamment Minori, Ashira, Oppal et Yûto. Leur vie collective lui apparaît différente de celle des shinobis qu'elle connaissait : ils possèdent leurs propres solidarités, leurs propres figures respectées et une autonomie à l'intérieur de leur clan.
+
+Itsuki lui offre la possibilité de participer à une expédition contre des individus qui s'en prennent aux paysans, après l'avoir avertie qu'il n'hésiterait pas à agir si elle menaçait ses compagnons. Kyoko se joint à eux et contribue à protéger Minori et Oppal au cours d'une confrontation dont elle sous-estime certains risques. Ashira vient notamment à son secours après qu'elle a été prise dans un genjutsu.
+
+L'expérience lui permet de partager des moments de vie avec le groupe, de se familiariser avec le désert et de constater que les habitants extérieurs à Konoha possèdent eux aussi des personnes prêtes à les défendre. Elle accepte de rester avec eux après leur retour à Koya. Minori occupe progressivement une place affective importante dans sa vie. [Des Rihatsu pas comme les autres](#rp-3559)
+
+#### Les ruines de l'extrême ouest
+
+Itsuki confie à Kyoko, Minori et Ash une recherche de vestiges situés à l'extrémité occidentale du désert, à proximité de la mer. Ils suivent une carte ancienne et découvrent des constructions souterraines alimentées par une énergie qui semble être du chakra. Kyoko s'intéresse davantage à l'origine et à la construction du site qu'à la valeur marchande des découvertes.
+
+Elle parvient à ouvrir un passage protégé par un sceau, puis explore les galeries avec Minori. La suite de leur exploration entraîne un bouleversement du site, accompagné d'un tremblement de terre, d'une hausse de la température et d'une importante libération de chakra. Kyoko perd connaissance et se réveille auprès de ses compagnons. L'incident constitue l'une de ses premières expériences directes d'un chakra dont l'ampleur dépasse les pratiques ordinaires des ninjas. Elle reviendra ultérieurement sur ses conséquences en décrivant un phénomène lié au katon. [Là, où tout a commencé](#rp-3567), [Dans la gueule du loup](#rp-3564)
+
+#### La poursuite par Konoha et la perte de Sayuri
+
+En l'an -3, Kyoko retrouve Sayuri près d'un avant-poste Rihatsu. Des membres des forces de Konoha, dont Kitto Kotaro, Kitto Seika et Kitto Sannae, se trouvent également sur place. Kyoko refuse de retourner au village et demande qu'on la laisse vivre librement. La confrontation qui s'ensuit démontre qu'elle est désormais considérée comme une déserteuse à ramener plutôt que comme une ancienne camarade à convaincre.
+
+Kyoko affronte notamment Kotaro et finit prisonnière des agents de Konoha. Dans ses échanges ultérieurs, elle rapporte que Sayuri est morte et se tient pour responsable de sa disparition. [On a vite soif ici dis-donc](#rp-3217)
+
+Transportée ligotée vers Konoha, elle cherche une occasion de s'échapper. Sa conversation avec Kotaro et l'intervention de Minashigo Emmaiko lui offrent une possibilité de fuite. Encore blessée, elle parvient à regagner la forêt et reprend sa route. [La philosophie d'un village](#rp-3412)
+
+### Le chakra et la radicalisation du projet (ans -3 à -1)
+
+#### La rencontre avec Hattori Masashi
+
+Dans la forêt, Kyoko rencontre Hattori Masashi, alors à la recherche de phénomènes liés aux Minashigo et à l'énergie spirituelle. La rencontre ne commence pas comme une relation de maître à élève : chacun possède ses objectifs et Masashi observe les capacités et les réactions de la jeune déserteuse.
+
+Ils explorent ensemble un lieu que le Hattori qualifie de « Paradis ». Masashi lui expose des éléments de sa compréhension de l'énergie spirituelle, notamment la résonance et les transformations de cette énergie. Kyoko expérimente certaines de ces propriétés et découvre un ensemble de phénomènes que sa formation à Konoha ne lui avait pas permis de connaître. Elle souhaite comprendre pourquoi l'humanité possède ce pouvoir et ce que le monde lui dissimule.
+
+Elle demande finalement l'aide de Masashi, non en tant que kunoïchi ou déserteuse, mais en tant qu'humaine. Le Hattori reconnaît chez elle certaines dispositions inhabituelles, tout en percevant sa naïveté et les conséquences possibles des choix qu'elle envisage. Kyoko attribuera plus tard à cet homme une partie déterminante de sa progression dans la maîtrise du chakra. [Une rencontre automnale](#rp-3458)
+
+Une autre exploration conduit Kyoko et Masashi auprès d'un arbre aux feuilles écarlates dont l'écorce laisse couler un liquide rouge. L'épisode se termine alors qu'ils attendent la venue d'un Konohajin. La nature du lieu et les événements qui suivent ne sont pas explicités dans cette scène. [Sous l'arbre au sang](#rp-3586)
+
+#### Les retrouvailles avec Itsuki et la mort de Minori
+
+En l'an -1, Kyoko rencontre Itsuki à Tekunorojī, après une nouvelle période d'errance. Elle lui apprend la mort de Sayuri. Lui-même lui annonce que Minori est morte pendant une expédition entreprise pour retrouver Kyoko et Sayuri : elle a porté secours à un compagnon en danger avant d'être victime d'un Baaki.
+
+Kyoko associe ce décès à ses propres décisions, bien qu'Itsuki souligne que ces événements n'étaient pas prévisibles. Les souvenirs de Minori font resurgir la perspective d'une vie moins exclusivement consacrée au combat. Le départ de Konoha n'a pas seulement conduit Kyoko vers des vérités politiques et spirituelles ; il lui a également fait découvrir des liens qu'elle considère désormais avoir perdus par sa faute.
+
+Itsuki lui présente Rihatsu Mariko, une doyenne pour laquelle il travaille. Celle-ci engage Kyoko comme garde du corps et lui permet de prendre la place d'Itsuki, qui doit rendre visite à sa famille. Il avertit néanmoins Kyoko de se méfier de Mariko et lui rappelle qu'elle pourrait choisir de vivre sans chercher à renverser le monde entier. La jeune femme considère qu'elle a perdu trop de choses pour envisager un tel avenir. Avant de se séparer de lui, elle le serre dans ses bras et lui demande de rester en vie pour voir le monde qu'elle souhaite créer. [Question d'avenir](#rp-3439)
+
+#### La rupture avec Mariko et la rencontre de Hegi
+
+La mission confiée par Mariko se révèle être un piège. Kyoko, blessée, doit se défendre contre la Rihatsu et ses hommes. Elle condamne leur prétention à décider du destin des autres, qu'elle assimile à celle de Konoha. La confrontation fait intervenir son dôjutsu et ses flammes blanches, avant la mort de Mariko.
+
+Itsuki, Kitto Hegi et Kitto Uzume se retrouvent mêlés à la situation. Kyoko, qui ne s'attendait pas à voir sa mère, réagit en prenant ses distances et en menaçant de se défendre si les autres cherchent à l'arrêter. L'échange aborde le souvenir de Wattan. Kyoko abandonne une pince en forme de papillon et demande qu'elle soit remise à Eiko : elle accepte la haine des Konohajins, mais ne souhaite pas être rejetée par sa petite sœur. Elle reprend ensuite sa fuite. [Vivre ou laisser mourir](#rp-3442)
+
+### Les opérations de l'an 0
+
+#### Installation à Tsuyo et confrontation avec ses anciens poursuivants
+
+Kyoko réside à Tsuyo, où elle partage ses activités avec Uzumaki Miyuka. Elle possède un lieu de vie et d'entraînement dans la citadelle. Miyuka et elle rencontrent Uzumaki Kenshin et Kitto Kotaro, qui se présentent comme des marchands alors qu'ils accomplissent une mission pour Konoha.
+
+Kyoko soupçonne rapidement leur identité et leur lien avec un espion connu sous le nom de Hazeka. Elle choisit d'entretenir l'incertitude sur les informations qu'elle détient, puis de les retrouver dans la cachette concernée. La discussion avec Kotaro se prolonge autour de leurs visions respectives du village, de la paix et des moyens de transformer le monde. Elle ne cherche plus à lui prouver qu'elle reste loyale à Konoha : puisqu'il la considère comme une ennemie, elle accepte désormais cette opposition. [Deux marchands à Tsuyo](#rp-3482), [Vérité subjective](#rp-3527)
+
+#### Les anomalies du désert
+
+Lors d'une expédition de Konohajins consacrée aux bouleversements du désert, Kyoko observe une partie des événements avec Miyuka. Elles assistent à un affrontement particulièrement meurtrier impliquant notamment Chikara Hikaru, Chikara Oni, Uzumaki Tetsuko, Uzumaki Kimino et des Kirishitan.
+
+Malgré son opposition à Konoha, Kyoko refuse de profiter de cette situation pour s'en prendre à Hikaru et Tetsuko. Elle les considère encore comme des personnes dont elle souhaiterait améliorer l'avenir, tandis que Miyuka ne partage pas nécessairement cette retenue. Elles quittent les environs pour retrouver Kohana. [Énigmes du Désert](#rp-3426)
+
+#### La rencontre de Miwaku Kohana
+
+Kyoko participe à une opération dans le nord de la forêt, autour d'une mine et de ses environs. Une équipe de Konoha composée notamment de Chikara Karasu, Chikara Shirokuma et Miwaku Kohana est chargée d'intercepter un groupe de bandits. La rencontre débouche sur une confrontation avec Kyoko.
+
+La jeune Miwaku, élevée en partie à Konoha, suscite l'intérêt de Kyoko. Celle-ci s'interroge d'abord sur sa valeur aux yeux de Kumo et de Konoha ; elle lui propose néanmoins de la suivre et de choisir sa propre voie. Kohana quitte les lieux avec elle. [À la recherche de la cohorte](#rp-3464)
+
+Kyoko rejoint ensuite Miyuka avec sa nouvelle compagne. L'association des trois femmes se construit autour d'un rejet commun des contraintes imposées par le monde ninja, mais leurs motivations restent distinctes. Kyoko ne présente pas immédiatement leurs relations comme des liens de confiance absolue. Elle reconnaît néanmoins que chacune peut protéger les autres tant que leurs intérêts convergent. [Psychopathe, hédoniste et meurtrière](#rp-3478)
+
+Dans leur demeure de Tsuyo, équipée d'un dojo souterrain, Kyoko évoque plus explicitement la dette qu'elle estime avoir envers Miyuka. Sans elle, affirme-t-elle, elle serait morte. Miyuka trouve dans son projet la perspective d'une existence plus libre et plus riche, tandis que Kyoko refuse de fonder leur coopération sur une loyauté qu'elle considère comme incertaine. [Un banal échange](#rp-3548)
+
+#### Chikara Saori et les victimes des Minashigo
+
+Kyoko quitte Tsuyo pour examiner la situation des populations chassées de leurs villages dans les plaines de Kusa. Elle rencontre Chikara Saori et l'emmène dans son investigation. Les récits des réfugiés l'amènent à envisager la présence de Minashigo ou de Kenketsu, avant qu'elle ne privilégie la première hypothèse. [Le destin des uns](#rp-3551)
+
+Les deux femmes découvrent un village dévasté et rencontrent Kuromoku Tomohiko, un Kirishitan. Ils affrontent une créature dont la forme se révèle finalement être liée à un enfant. L'épisode soulève un désaccord sur la conduite à adopter : Kyoko souhaite éviter de tuer froidement un enfant, puis en vient à considérer le danger qu'il représente pour les habitants. Elle rattache la responsabilité de cette situation à l'usage que les générations de ninjas ont fait du chakra.
+
+Ce conflit laisse Kyoko blessée et renforce sa conviction que les conséquences de la condition ninja dépassent les frontières des villages. Elle demande à Tomohiko d'aider les victimes et propose à Saori une nouvelle mission : se faire passer pour une chasseuse de primes et la livrer aux Rihatsu afin d'atteindre leurs dirigeants. [La Lutte des autres](#rp-3556)
+
+#### Le retour auprès des Rihatsu
+
+Saori et Kyoko se rendent à Tekunorojī, où elles rencontrent Rihatsu Howari. Kyoko retrouve aussi Itsuki. Elle se défend contre l'accusation de trahison, affirmant que Mariko avait tenté de la tuer et qu'elle avait agi en conséquence.
+
+Kyoko expose une partie de ses découvertes : les changements environnementaux, la difficulté croissante à récupérer du chakra et les conséquences de la libération d'énergie au cours de son exploration du désert. Elle explique aussi que ses progrès ne doivent pas être attribués exclusivement à sa formation auprès de Heiwa, mais à l'homme qui lui a enseigné des principes nouveaux relatifs au chakra.
+
+Son projet n'est plus celui d'une simple déserteuse désireuse de voyager. Elle recherche les moyens de mettre fin au système que cette énergie rend possible. Elle demeure néanmoins méfiante envers Howari et conseille à Saori de rester vigilante lorsqu'elles se séparent. [Dans la gueule du loup](#rp-3564)
+
+#### Awa Heiwa et le Lac des Prières
+
+À Awa Heiwa, Kyoko cherche des provisions et un endroit où séjourner. Elle fait la connaissance de Sekken Shōnin, Sekken Kano et Chikara Liya. Le village et les positions de ses habitants à l'égard du chakra suscitent son intérêt. Elle constate qu'une communauté peut se développer à distance des usages habituels des ninjas. [Vestige d'un monde](#rp-3570)
+
+Liya l'accompagne dans la recherche du Lac des Prières, un lieu associé à une ancienne légende. Kyoko lui présente certaines de ses expériences et sa conception du chakra : une énergie qui traverse le continent et qui peut être concentrée dans des lieux particuliers. Elle distingue les puits permettant une récupération plus rapide du chakra et les temples qui, selon sa compréhension, modifient le coût de l'utilisation des affinités.
+
+Liya découvre ainsi des phénomènes que Kyoko rapproche de ses précédentes explorations du désert et de la forêt. La recherche les conduit aussi à une rencontre avec Chikara Heiwa, l'ancienne enseignante de Kyoko. Cette dernière, qui ne se situe plus dans le même rapport d'obéissance qu'à Konoha, cherche à comprendre les intentions de son ancienne sensei. [Le Lac des Prières](#rp-3642)
+
+### Le nouvel ordre impérial (ans 6 et 7)
+
+#### La fonction d'exécutrice
+
+Les événements de l'an 0 et ceux de l'an 6 sont séparés par une période dont les scènes recensées ne décrivent pas chaque étape. Le Kakusei transforme le monde et la place des anciens ninjas. À l'époque des récits de l'an 6, Kyoko occupe la fonction d'exécutrice de l'Empire. Elle possède un bureau à Kinchū et participe à l'application des lois interdisant notamment l'usage non autorisé du chakra.
+
+Dans les Hameaux du Sud, Kyoko et Kohana poursuivent deux anciennes kunoïchi de Konoha, Chikara Shirona et Chikara Sora, qui trouvent refuge parmi les habitants. Kyoko estime que leur présence met ces derniers en danger au regard de la loi impériale. Elle connaît certaines personnes impliquées et ne souhaite pas que d'anciennes rancunes déterminent seules leur traitement.
+
+Elle propose aux deux femmes de servir l'Empire en échange d'une possibilité de vivre. Elle exige leur loyauté et leur présente les conséquences d'une trahison, tout en distinguant son rôle d'exécutrice de celui d'un juge. Elles doivent être conduites à Kinchū afin de prêter serment devant l'Empereur. [Les dures Lois de l'Empire](#rp-3596)
+
+#### Kohana, héritière choisie
+
+Au lac Yakumo, Kyoko interroge Kohana sur les raisons pour lesquelles elle continue de la suivre. Elle regrette de ne pas avoir pu limiter les obligations de sa disciple au seul service qu'elle lui rend personnellement : l'Empire lui impose aussi des responsabilités.
+
+Kyoko lui offre Furaingusōdo, une épée transmise dans sa famille depuis plusieurs générations. Cette arme permet à son utilisateur de moduler son poids par l'intermédiaire du chakra. Le présent ne constitue pas uniquement une récompense pour ses capacités ; Kyoko affirme explicitement considérer Kohana comme sa famille. Elle souhaite lui transmettre un héritage dont la valeur ne dépend plus de son appartenance au clan Kitto.
+
+Quelques semaines plus tard, Kyoko l'attend sur un terrain d'entraînement militaire de Kinchū pour évaluer sa maîtrise de cette nouvelle arme. Elle réalise elle-même une démonstration de précision au double sabre devant les soldats. Le récit présente son art martial comme le fruit des enseignements de Shizure, de Heiwa, de ses expériences de voyage et de sa fréquentation des samouraïs. [Héritage familial](#rp-3638), [Les Disciples d'une Kitto](#rp-3665)
+
+#### Les missions personnelles et l'autonomie de Kyoko
+
+En l'an 7, Kyoko reçoit Kohana et Saori dans son bureau. Elle charge la première de rechercher Uzumaki Shimazu et lui donne un document lui permettant de bénéficier d'une protection administrative durant sa mission. Kyoko souhaite aussi l'éloigner de la capitale pendant la venue de Hattori Chizue et de son entourage, afin d'éviter une confrontation avec Miwaku Kazuko.
+
+Elle confie à Saori une tâche clandestine dont l'issue pourrait compromettre sa position si leur implication était découverte. Elle précise qu'elle ne pourrait pas la couvrir en cas d'arrestation. Les deux femmes disposent avec Kyoko de moyens de communiquer à l'écart de la surveillance impériale. Cet épisode établit l'existence de projets personnels parallèles aux fonctions officielles de l'exécutrice. [L'Ombre du renouveau](#rp-3593)
+
+### Les investigations de l'an 8
+
+#### Retrouvailles avec Uzumaki Miyuka
+
+Kyoko est avertie de la capture de Miyuka et se rend auprès d'elle. Leur ancienne proximité ne signifie plus qu'elles partagent les mêmes intérêts : le Kakusei a modifié leurs positions, et Miyuka se retrouve face à l'autorité dont Kyoko est devenue représentante.
+
+Kyoko n'exprime pas le souhait de la tuer. Elle envisage une vie civile sous condition de l'accord de l'Empereur, avec interdiction d'utiliser son chakra et restrictions de déplacement. Elle constate cependant que Miyuka doit elle-même décider du sort de cette possibilité. Avant de partir, elle la remercie d'avoir été présente lorsque plus personne ne l'était. [Retrouvailles](#rp-3594)
+
+#### La dernière rencontre attestée avec Masashi
+
+Pendant la venue de Hattori Chizue, Kyoko rend visite à Masashi dans le quartier Rakuyōdōri, où il vit sous la surveillance du pouvoir impérial. Ils échangent sur le Kakusei, les pertes du Hattori, la situation de l'Empire et les recherches de Kyoko.
+
+Kyoko considère que le Kakusei n'a pas atteint le résultat qu'elle espérait et que l'Empire lui-même n'a pas entièrement résolu les problèmes de l'ancien monde. Elle refuse l'idée que les pierres d'énergie puissent perpétuer un pouvoir comparable à celui des anciens ninjas. Selon elle, personne, y compris elle-même, ne mérite de disposer d'une telle puissance. Elle envisage néanmoins que l'Empire puisse maintenir un ordre politique sans dépendre de cette énergie.
+
+Masashi lui remet une bague sertie d'une pierre verdâtre et l'oriente vers un lieu susceptible de lui apporter des réponses. Il lui conseille également de rencontrer Miwaku Kazuko. Kyoko quitte les lieux après avoir proposé de revenir avec cette dernière si elle accepte de le voir. [Quand l'échiquier se referme](#rp-3599)
+
+#### La rencontre avec Miwaku Kazuko
+
+Kyoko reçoit Kazuko, l'Okasan et sœur aînée de Kohana. Elle lui présente ses recherches comme une affaire personnelle, distincte des intérêts immédiats de l'Empire. Elle souhaite connaître le sort de la Prêtresse après le Kakusei, en raison de ce que cette dernière aurait su de l'énergie, de l'entité éveillée et de l'origine des événements.
+
+L'échange est également marqué par la rivalité entre les deux sœurs Miwaku. Kyoko ne renonce pas à la parole qu'elle a donnée à Kohana, mais elle souhaite empêcher que leurs conflits ne compromettent ses recherches ou leur avenir. Elle considère que Kohana a trouvé auprès d'elle une famille et affirme que son importance ne se limite pas à son utilité stratégique.
+
+Kazuko lui remet un morceau de papier dont Kyoko estime la valeur considérable et accepte de lui apporter des éléments utiles. Kyoko sollicite de nouvelles informations si la Prêtresse refait parler d'elle. [Artisans du monde](#rp-3611)
+
+#### Chikara Hikaru après le Kakusei
+
+Avant de quitter la capitale, Kyoko passe dans le quartier résidentiel où son ancien rival Chikara Hikaru présente son ouvrage, *Les Échos du Kakusei*. Elle constate que celui-ci a trouvé une place dans la société nouvelle en tant qu'auteur. Les circonstances de leur rencontre font également apparaître les risques que l'ancien usage du chakra représente désormais devant l'autorité impériale.
+
+Kyoko choisit de ne pas réintroduire son ancien camarade dans une existence qu'il a réussi à quitter. Elle considère que s'impliquer dans sa vie risquerait de le ramener à son passé. Elle se réjouit en revanche de savoir que des Konohajins qu'elle a connus ont trouvé une manière de vivre après la destruction de l'ancien ordre. [Sous la plume de Chikara Hikaru](#rp-3615)
+
+#### Hattori Shina et le voyage vers l'ouest
+
+Kyoko embarque dans un train après avoir été libérée de ses obligations liées à la visite de la reine. Hattori Shina, présente durant le voyage retour de Hattori Chizue, engage une conversation avec elle. Kyoko lui demande notamment pourquoi elle a pris autrefois le risque de l'aider.
+
+Shina et Kyoko confrontent leurs conceptions du rôle d'un dirigeant et d'un guerrier. Kyoko rejette pour elle-même la perspective de gouverner et présente sa vocation comme celle d'une combattante qui agit afin de permettre aux autres de vivre. Elle refuse également que les rumeurs relatives à ses capacités lui confèrent une nature supérieure à celle des autres humains. [Sur les rails](#rp-3622)
+
+#### Kitto Aïma et les bois de Suiren
+
+Après avoir quitté le train, Kyoko poursuit ses recherches dans les bois. Une tempête la conduit à demander l'hospitalité dans une habitation isolée, où une vieille femme la reçoit et se présente comme Kitto Aïma. Il s'agit d'une ancienne voisine de la famille, qui avait gardé Kyoko et sa sœur lorsque Hegi partait en mission.
+
+La rencontre confronte Kyoko à un souvenir concret de son enfance et à une personne qui souhaite simplement vivre en paix. Elle échange avec Aïma sur la disparition de Konoha et le Kakusei, puis lui demande si des phénomènes inhabituels se sont produits dans les environs. Aïma lui indique un lieu potentiellement dangereux.
+
+Kyoko décide de ne pas signaler l'ancienne Kitto aux autorités impériales et lui conseille de ne pas inscrire son nom de famille si elle lui écrit. Elle s'interroge également sur la nécessité de poursuivre sa quête alors que l'Empire a déjà créé une forme de stabilité. [La femme au grand cœur](#rp-3631)
+
+#### Wattan et Konohanasakuya
+
+Les recherches dans les bois de Suiren ne permettent pas à Kyoko de découvrir le lieu indiqué par Masashi. Elle y élimine néanmoins des Minashigo, afin notamment de protéger Aïma. Elle reprend son chemin et poursuit son investigation malgré les nouvelles inquiétantes relatives à des attaques contre le train et la capitale.
+
+Dans la forêt de l'Ouest, la bague reçue de Masashi émet une lueur verte de plus en plus intense. Elle mène Kyoko jusqu'à un site souterrain et à une salle contenant un piédestal. Elle y est attaquée par un être qui présente l'apparence de Wattan, portant les marques de sa mort et maniant son imposante épée. Kyoko reconnaît sa grande sœur et comprend qu'elle n'est pas face à la Wattan qu'elle a connue. Elle décide de lui rendre le repos et combat ce corps animé.
+
+Après la confrontation, elle emporte l'épée de Wattan. La bague entre en résonance avec le piédestal et lui donne accès à des visions et des révélations liées à Konohanasakuya. Kyoko perçoit le passé d'une femme qui a remodelé le monde, le rôle de l'énergie dans la répétition des conflits et la perspective d'un sacrifice destiné à sauver une humanité en difficulté. Une autre voix lui présente des éléments relatifs aux origines de ce cycle.
+
+Ces révélations la conduisent à envisager une alternative à la simple préservation ou à l'éradication du chakra. Elle se demande si elle peut refuser les voies tracées par les divinités et créer la sienne, en recourant notamment au cube d'or évoqué dans le récit. Cette interrogation ne constitue pas encore la réalisation de son projet. [La fin du périple](#rp-3643)
+
+#### Retour vers Kinchū
+
+En quittant les lieux, Kyoko revient à Tsuyo pour prendre le train vers Kinchū. Elle porte désormais l'épée de Wattan, dont la taille rend sa présence plus difficile à dissimuler. Elle rencontre Gaikotsu Mai, chargée de diriger l'armée lorsqu'elle-même ne peut remplir cette fonction. Kyoko s'étonne de la retrouver dans la citadelle plutôt qu'à la capitale et lui demande les raisons de son déplacement. L'échange ne permet pas encore de connaître la réponse de Mai. [La réponse de l'Empire](#rp-3664)
+
+## Personnalité
+
+### Le tempérament et les valeurs de jeunesse
+
+Kyoko se montre d'abord enjouée, spontanée et particulièrement active. Les épisodes de sa jeunesse ne se limitent pas à la recherche de puissance : elle apprécie les attentions de sa mère, se préoccupe de l'avenir de sa sœur, protège des enfants maltraités et propose son aide aux nouveaux habitants. Son caractère compétitif peut néanmoins l'amener à traiter la plupart de ses activités comme des occasions de mesurer sa valeur.
+
+Son éducation fait de l'épée, de la loyauté et de la protection d'autrui des éléments étroitement liés. Elle cherche à honorer son père en devenant capable de remplir les responsabilités qu'il lui a transmises. La perte de Shizure rend la figure de Wattan d'autant plus importante dans son développement.
+
+### La culpabilité et la prise de risque
+
+Plusieurs événements distincts montrent un mécanisme récurrent : Kyoko s'attribue la responsabilité des conséquences d'une décision même lorsque d'autres personnes ou des circonstances extérieures y ont contribué. Les blessures de Mamoru, le sacrifice de Wattan et les décès de Sayuri et de Minori en constituent des exemples.
+
+Ce sentiment ne conduit pas systématiquement à l'abandon de son objectif. Au contraire, elle considère souvent que continuer à agir est le seul moyen de donner un sens aux sacrifices passés. La volonté d'éviter de nouvelles pertes entre alors en tension avec sa disposition à s'exposer au danger et à impliquer des compagnons dans des opérations dont elle ne maîtrise pas toutes les conséquences.
+
+[[viz:guilt-cycle]]
+
+### Une distance affective incomplète
+
+Kyoko adulte s'efforce de ne pas montrer ses sentiments. Elle distingue la confiance, la loyauté et l'utilité d'un allié, et peut envisager la trahison de quelqu'un sans remettre en question la totalité de son projet. Cette méfiance ne signifie pas l'absence d'attachements.
+
+La protection offerte à Miyuka après sa capture, la décision de ne pas dénoncer Aïma et la volonté d'éviter de perturber la nouvelle vie de Hikaru témoignent d'une attention qui persiste envers des personnes de son passé. Avec Kohana, elle assume même une relation familiale choisie. Ces comportements contrastent avec son image publique d'exécutrice, sans annuler les actes violents qu'elle accomplit au service de ses objectifs.
+
+## Idéologie et philosophie
+
+### Loyauté au village et responsabilité individuelle
+
+L'idéal initial de Kyoko repose sur le service de Konoha. Elle souhaite que la force des combattants Kitto contribue à la protection de la population et à la restauration de la place de son clan. Elle distingue déjà, au cours de sa jeunesse, la valeur des individus des préjugés qui visent certains groupes.
+
+Les accusations de Tsuyoshi et les conflits auxquels elle participe modifient son rapport à la loyauté. Elle en vient à considérer que l'obéissance à une autorité ne saurait dispenser un individu de juger les actes qui lui sont demandés. Le départ de Konoha représente une première tentative de faire prévaloir cette responsabilité personnelle sur les obligations auxquelles elle avait été soumise.
+
+### La critique du chakra
+
+La remise en question de Kyoko porte d'abord sur les pratiques d'un village, puis s'étend au système des clans et aux conséquences de l'usage du chakra. Ses recherches lui font considérer cette énergie non seulement comme un moyen de combat, mais comme un facteur de transformation de l'environnement et des rapports de domination.
+
+Ses observations des temples, de la libération d'énergie dans le désert et des Minashigo nourrissent son projet. Elle attribue aux générations passées une responsabilité dans l'existence des menaces qui pèsent sur les populations. Cette interprétation appartient à Kyoko : elle n'établit pas à elle seule une explication complète de l'origine de tous ces phénomènes.
+
+### L'ordre impérial et la liberté
+
+Kyoko adhère à l'Empire parce qu'elle estime possible d'y construire un monde moins dépendant du chakra. Elle accepte cependant un ordre qui restreint les anciens ninjas et exige d'eux une fidélité imposée. L'offre faite à Shirona et Sora reproduit ainsi, sous une autre autorité, le dilemme auquel Kyoko avait elle-même été confrontée : accepter les conditions du pouvoir ou risquer de perdre sa liberté et sa vie.
+
+L'exécutrice continue de défendre des intérêts personnels à côté de ses fonctions impériales. Elle ne souhaite pas devenir dirigeante et ne considère pas l'Empire comme l'aboutissement définitif de son projet. Ses conversations avec Masashi et Kazuko illustrent l'écart entre les intérêts de l'institution et sa recherche d'une solution durable au problème du chakra.
+
+### La remise en question du destin
+
+Le dernier périple connu donne une dimension métaphysique à cette réflexion. Kyoko est amenée à considérer que les structures du monde ont elles-mêmes été déterminées par les choix d'êtres antérieurs. Elle retrouve à cette échelle la question qui accompagnait déjà son enfance : un individu doit-il accepter l'avenir voulu par ceux qui l'ont précédé ?
+
+Sa réflexion finale s'oriente vers la possibilité de créer une autre voie. L'interrogation reste ouverte : le récit n'établit pas qu'elle ait réussi à agir sur le cycle ni qu'elle ait arrêté une solution définitive.
+
+## Relations
+
+[[viz:network]]
+
+### Famille et proches de jeunesse
+
+**Kitto Shizure.** Père et premier maître de Kyoko, il lui transmet le sabre familial ainsi qu'une conception du devoir. Son absence demeure fondatrice. Si Kyoko le considère comme mort, les circonstances initiales de sa disparition ne permettent pas de confondre cette conviction avec la découverte de son corps.
+
+**Kitto Hegi.** Mère de Kyoko, elle est attentive à l'éducation et à la sécurité de ses enfants, tout en imposant des limites à la conduite de sa fille. Le secret relatif à Shizure et la désertion mettent en évidence l'opposition entre la protection recherchée par Hegi et le besoin de vérité de Kyoko. Leur rencontre de l'an -1 se déroule dans un contexte de méfiance et de blessures.
+
+**Kitto Eiko.** Petite sœur de Kyoko, elle privilégie le soin et n'éprouve pas la même fascination pour le combat. Kyoko cherche à faciliter sa formation et s'inquiète des conséquences de sa désertion sur leur relation. Le papillon qu'elle fait remettre à Eiko illustre sa volonté de préserver ce lien malgré leur séparation.
+
+**Kitto Wattan.** Grande sœur de cœur et repère affectif. Sa rencontre avec Kyoko intervient après la disparition de Shizure, puis leur relation s'approfondit jusqu'à son intervention lors de la désertion. Le sacrifice que Kyoko lui attribue devient un motif de poursuite de ses recherches. La confrontation de l'an 8 réunit cette mémoire, son rejet des Minashigo et sa volonté de rendre le repos à Wattan.
+
+### Amour, amitiés et compagnons
+
+**Rihatsu Minori.** Au sein du groupe d'Itsuki, Minori accompagne Kyoko dans ses activités et lors de l'exploration des ruines du désert. Itsuki rapporte qu'elle éprouvait une affection particulière pour Kyoko. Les souvenirs de leur relation et la douleur ressentie à l'annonce de sa mort attestent l'importance de ce lien ; le caractère exact et le statut de leur relation ne doivent pas être extrapolés au-delà de leurs scènes.
+
+**Rihatsu Itsuki.** Chef du groupe rencontré à Koya, il accueille Kyoko dans son entourage. Lors de leurs retrouvailles, il lui annonce le décès de Minori et tente de lui faire accepter que sa vie ne doit pas nécessairement être consacrée à réparer le monde. Il représente une alternative à la logique d'isolement et de sacrifice.
+
+**Uzumaki Sayuri.** Kyoko rencontre Sayuri en arrivant dans le désert, puis s'appuie sur son aide durant sa vie à Koya. Elles se retrouvent confrontées aux forces de Konoha. Kyoko associe la mort de Sayuri à ses propres décisions, ce qui alimente son sentiment de responsabilité.
+
+**Uzumaki Tetsuko.** Compagne d'entraînement, de mission et de convalescence, elle est présente lors des premières révélations de Tsuyoshi. Leurs discussions et leur coopération montrent une proximité qui n'est pas fondée uniquement sur la hiérarchie. En l'an 0, Kyoko ne souhaite toujours pas profiter d'une occasion de la combattre.
+
+**Uzumaki Kazuki.** Amie de jeunesse de Kyoko, elle bénéficie de son soutien et réside un temps au domicile des Kitto. Leur relation illustre une dimension de sa vie antérieure distincte des missions et de la recherche de puissance.
+
+**Uzumaki Miyuka.** Alliée durant la période de Tsuyo, elle contribue à la survie et aux activités de Kyoko. Leurs objectifs ne sont pas identiques ; Kyoko reconnaît néanmoins sa dette et l'importance de son aide. Leur relation prend une autre forme lorsque Kyoko doit traiter Miyuka comme prisonnière de l'Empire.
+
+**Chikara Saori.** Compagne d'investigation à Kusa, puis collaboratrice dans les affaires liées aux Rihatsu et à l'Empire. Kyoko lui accorde suffisamment de confiance pour lui confier des opérations personnelles, tout en reconnaissant les risques qu'elle lui fait courir.
+
+### Rivalités et enseignements
+
+**Chikara Hikaru.** Rival depuis l'académie, il accompagne le développement des compétences de Kyoko et devient un ami avec lequel elle partage aussi des moments sans rapport avec le combat. Elle conserve une forme de retenue envers lui après sa désertion et cherche à ne pas perturber sa nouvelle existence d'écrivain.
+
+**Chikara Heiwa.** Hokage et épéiste admirée de Kyoko, elle devient son enseignante. Elle incarne initialement la possibilité d'allier force martiale et responsabilité politique. La désertion puis leurs retrouvailles autour du Lac des Prières modifient leur rapport, sans effacer la place de Heiwa dans sa formation.
+
+**Kitto Mamoru.** Un des premiers amis de Kyoko à Konoha. Leur relation connaît une rupture lorsqu'un entraînement provoque son hospitalisation ; Kyoko lui présente ensuite ses excuses. Mamoru se trouve plus tard du côté des personnes qui tentent de l'empêcher de quitter le village.
+
+**Hattori Masashi.** Interlocuteur et guide dans la compréhension de l'énergie spirituelle. Il donne à Kyoko des moyens de dépasser les connaissances qui lui avaient été transmises à Konoha et lui fournit, en l'an 8, la bague qui la conduit vers son ultime découverte connue. Leur proximité repose notamment sur leurs échanges intellectuels, sans que leurs projets puissent être confondus.
+
+**Miwaku Kohana.** Rencontrée lors d'une opération en l'an 0, Kohana devient sa disciple, puis sa famille choisie. Kyoko lui confie Furaingusōdo, lui transmet ses compétences et utilise son autorité pour tenter de lui éviter certains dangers. Elle demeure toutefois partagée entre le désir de la protéger, ses responsabilités impériales et les intérêts de ses propres recherches.
+
+[[viz:transmission]]
+
+### Interlocuteurs politiques et adversaires
+
+**Rihatsu Tsuyoshi.** Ses accusations et les combats qu'il mène contre Kyoko jouent un rôle majeur dans la remise en question de la vision qu'elle possède de Konoha. Elle recherche ensuite sa présence dans le désert pour confronter les versions du monde qui lui ont été présentées.
+
+**Kitto Kotaro.** Adversaire lors de la poursuite de Kyoko, puis interlocuteur à Tsuyo. Leurs rencontres mettent en évidence des conceptions différentes de la fidélité à Konoha, de la paix et des responsabilités d'un shinobi.
+
+**Uzumaki Kimino.** Ancien Hokage et partenaire d'entraînement, il est aussi l'une des personnes auxquelles Kyoko adresse ses premières interrogations sur le village. Leur divergence s'accentue à mesure que sa critique du système ninja se radicalise.
+
+**Miwaku Kazuko.** L'Okasan est une interlocutrice recherchée par Kyoko pour ses connaissances et sa proximité avec les événements du Kakusei. Leurs intérêts peuvent converger malgré la rivalité entre Kazuko et Kohana.
+
+**Gaikotsu Mai.** Collègue impériale chargée de prendre le commandement de l'armée en l'absence de Kyoko. Leur rencontre à Tsuyo montre que les responsabilités militaires de l'exécutrice impliquent également la coordination d'autres figures de l'Empire.
+
+## Capacités et compétences
+
+### L'art du sabre
+
+Shizure initie Kyoko au kenjutsu dès l'enfance. Elle continue à développer sa maîtrise à l'académie, puis auprès de Heiwa et de ses autres partenaires d'entraînement. Ses voyages lui apportent des expériences différentes de celles des terrains de Konoha. Plus tard, le récit attribue également une part de son accomplissement martial à sa fréquentation des samouraïs.
+
+À l'âge adulte, elle combat notamment à deux sabres et privilégie la précision, la rapidité et la coordination de ses mouvements. L'entraînement de Kohana en l'an 6 offre une démonstration de cette maîtrise. La confrontation avec le corps animé de Wattan montre toutefois que la connaissance d'une arme ou la qualité d'un épéiste ne garantissent pas une victoire sans difficulté.
+
+### Chakra et dôjutsu
+
+Kyoko indique à Nami que sa pupille héréditaire s'est manifestée pour la première fois vers l'âge de treize ans. Elle l'utilise notamment pour neutraliser une capacité héréditaire adverse par le regard. Durant sa jeunesse, sa principale difficulté est le coût énergétique de cette utilisation. Wattan l'aide à maintenir l'activation du dôjutsu et à mieux contrôler ses flux de chakra.
+
+Elle apprend le ninjutsu et travaille plusieurs affinités. Les récits montrent notamment l'usage du raiton pour accompagner ses mouvements et ses armes, ainsi que l'utilisation du katon, dont des flammes blanches lors de certaines confrontations. Les enseignements reçus de Heiwa concernent également l'exécution de techniques d'une seule main et l'exploitation du chakra adverse.
+
+Ses échanges avec Masashi lui permettent d'aborder la résonance et des propriétés plus vastes de l'énergie spirituelle. Ces connaissances ne doivent pas être confondues avec une maîtrise totale de tous les phénomènes qu'elle étudie.
+
+### Armes et objets
+
+| Objet | Histoire |
+| --- | --- |
+| Katana de Shizure | Transmis à Kyoko pour ses six ans ; brisé lors de sa période dans le désert, puis récupéré à Koya. |
+| Ornement en forme de papillon | Objet associé aux liens affectifs de Kyoko, notamment Wattan et Eiko. |
+| Furaingusōdo | Arme familiale dont le poids peut être modifié par le chakra ; offerte à Kohana en l'an 6. |
+| Bague de Masashi | Remise à Kyoko en l'an 8 ; réagit à la proximité du lieu qu'elle recherche et au piédestal découvert dans la forêt. |
+| Épée de Wattan | Récupérée après la confrontation dans la forêt de l'Ouest ; transportée par Kyoko jusqu'à Tsuyo. |
+
+L'identité exacte des armes ne doit pas être déduite d'une simple ressemblance entre plusieurs objets. Le katana transmis dans l'enfance et Furaingusōdo sont donc présentés selon les désignations et événements qui leur sont propres.
+
+## Appartenances et fonctions
+
+| Période | Appartenance et rôle |
+| --- | --- |
+| Enfance et jeunesse, jusqu'à l'an -4 | Clan Kitto, Konoha ; élève de l'académie puis genin et disciple de Heiwa. |
+| À partir de l'an -4 | Nukenin ; séjour sous surveillance à Koya, puis déplacements et collaborations indépendantes. |
+| An 0 | Activités avec Miyuka, Kohana et Saori ; recherches sur les anomalies du chakra et opérations liées aux adversaires de Konoha. |
+| Au plus tard en l'an 6 | Empire ; exécutrice, épéiste et formatrice. |
+| An 8 | Responsabilités militaires impériales et investigations personnelles sur le Kakusei et ses origines. |
+
+## Symbolisme et construction narrative
+
+### La transmission
+
+Le parcours de Kyoko comporte plusieurs formes de transmission : le devoir familial confié par Shizure, l'attachement construit avec Wattan, l'apprentissage martial auprès de Heiwa, la recherche intellectuelle auprès de Masashi et l'héritage offert à Kohana. Les enseignements ne sont pas tous acceptés de la même façon : Kyoko remet en question certaines obligations tout en conservant et adaptant des savoirs qu'elle a reçus.
+
+La comparaison entre le serment imposé à l'enfant et le don volontaire de Furaingusōdo à Kohana révèle un déplacement du lien entre famille et héritage. Il s'agit d'une lecture symbolique des deux scènes, et non de la preuve que toute forme de déterminisme a disparu de la relation avec sa disciple.
+
+### La contradiction entre liberté et contrainte
+
+Le départ de Konoha est motivé en partie par le refus d'une existence déterminée par les choix des autres. Kyoko accepte pourtant par la suite des contraintes politiques au nom d'une transformation plus vaste du monde. Sa fonction impériale et la latitude qu'elle accorde à ses proches rendent cette contradiction particulièrement visible.
+
+L'arc de l'an 8 prolonge la question à l'échelle de l'organisation du monde lui-même. La possibilité d'en devenir l'artisane ne résout pas nécessairement le problème initial : imposer une nouvelle vision de l'avenir peut reproduire les mécanismes auxquels Kyoko s'est opposée.
+
+### Du quotidien à la métaphysique
+
+Les scènes de jeunesse montrent une vie familiale, des amitiés, des tâches ordinaires et des difficultés liées à la formation de genin. Les scènes plus tardives privilégient les missions, les désaccords politiques et les recherches métaphysiques. La relation de Kyoko au foyer reste toutefois perceptible dans des épisodes tels que sa rencontre avec Aïma, sa protection de Kohana et le souvenir d'Eiko.
+
+Son évolution est donc également celle des situations dans lesquelles le récit la place : les conflits d'échelle collective n'effacent pas entièrement les préoccupations personnelles, mais modifient la place qu'elles occupent dans ses décisions.
+
+## Place dans le lore
+
+Kyoko participe à plusieurs ensembles d'événements qui dépassent sa propre histoire : les relations entre les clans de Konoha, les rapports entre le village et les Rihatsu, les anomalies environnementales du désert, les découvertes de Masashi, l'apparition ou la multiplication des Minashigo, le passage à l'ordre impérial et les investigations relatives au Kakusei.
+
+Elle relie ces domaines par son itinéraire, sans en être l'unique protagoniste. Les témoignages de Tsuyoshi, les recherches de Masashi, les décisions de l'Empire et les connaissances de Kazuko possèdent des origines et des finalités qui leur sont propres. La compréhension du monde par Kyoko ne constitue pas une description omnisciente de celui-ci.
+
+## Intrigues en cours
+
+À la dernière étape connue de son parcours, Kyoko revient vers Kinchū avec l'épée de Wattan. Elle n'a pas encore révélé comment elle compte exploiter les découvertes de son périple. Son interrogation sur le cube d'or et sur la création d'une voie propre demeure ouverte.
+
+Les recherches relatives à la Prêtresse, aux conséquences du Kakusei et au rôle des pierres d'énergie ne sont pas closes. Les relations de Kyoko avec Kazuko et Kohana continuent de soulever la question de leurs objectifs respectifs. Le déplacement de Mai vers le sud introduit une nouvelle interrogation concernant l'action de l'Empire.

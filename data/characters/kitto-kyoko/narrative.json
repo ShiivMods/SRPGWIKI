@@ -1,4 +1,103 @@
 {
   "scores": {},
-  "psychology": []
+  "psychology": [],
+  "eras": [
+    {
+      "id": "I",
+      "label": "Enfance et héritage familial",
+      "period": "Ans -16 à -10",
+      "description": "Transmission du sabre, disparition de Shizure, rencontre de Wattan et premières tensions à Konoha."
+    },
+    {
+      "id": "II",
+      "label": "Vie à Konoha et formation",
+      "period": "Ans -7 à -5",
+      "description": "Formation de genin, rivalités, famille, missions et premières interrogations sur le village."
+    },
+    {
+      "id": "III",
+      "label": "Les derniers mois à Konoha",
+      "period": "An -4",
+      "description": "Confrontations avec les Rihatsu, doutes, transmission des savoirs et désertion."
+    },
+    {
+      "id": "IV",
+      "label": "Le désert et Koya",
+      "period": "Ans -4 à -3",
+      "description": "Séjour parmi les Rihatsu, rencontre de Minori, exploration des ruines et poursuite par Konoha."
+    },
+    {
+      "id": "V",
+      "label": "La recherche du sens du chakra",
+      "period": "Ans -3 à -1",
+      "description": "Rencontres avec Masashi, deuils et radicalisation de son projet."
+    },
+    {
+      "id": "VI",
+      "label": "Les opérations de Tsuyo",
+      "period": "An 0",
+      "description": "Alliance avec Miyuka et Kohana, investigations sur les Minashigo et le chakra."
+    },
+    {
+      "id": "VII",
+      "label": "Le service de l’Empire",
+      "period": "Ans 6 à 7",
+      "description": "Fonction d’exécutrice, héritage transmis à Kohana et missions personnelles."
+    },
+    {
+      "id": "VIII",
+      "label": "Les investigations de l’an 8",
+      "period": "An 8",
+      "description": "Recherches sur le Kakusei, retrouvailles, confrontation avec Wattan et découverte de Konohanasakuya."
+    }
+  ],
+  "diagrams": {
+    "guilt-cycle": {
+      "type": "cycle",
+      "title": "La culpabilité et la poursuite du projet",
+      "center": [
+        "Peur de faire",
+        "souffrir les autres"
+      ],
+      "items": [
+        [
+          "Attachement",
+          "à une personne"
+        ],
+        [
+          "Perte",
+          "ou danger"
+        ],
+        [
+          "Culpabilité",
+          "personnelle"
+        ],
+        [
+          "Poursuite",
+          "de son objectif"
+        ],
+        [
+          "Prise de risque",
+          "et éloignement"
+        ]
+      ]
+    },
+    "transmission": {
+      "type": "flow",
+      "items": [
+        [
+          "Kitto Shizure",
+          "Transmission familiale et devoir"
+        ],
+        [
+          "Kitto Kyoko",
+          "Appropriation et remise en question"
+        ],
+        [
+          "Miwaku Kohana",
+          "Transmission choisie"
+        ]
+      ]
+    }
+  }
 }
