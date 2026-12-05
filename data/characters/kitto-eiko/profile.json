@@ -2,6 +2,7 @@
   "id": "kitto-eiko",
   "name": "Kitto Eiko",
   "aliases": [],
-  "rpsStudied": null,
-  "status": "pending"
+  "rpsStudied": 35,
+  "status": "review",
+  "clan": "Kitto"
 }

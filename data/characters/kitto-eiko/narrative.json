@@ -1,4 +1,164 @@
 {
-  "scores": {},
-  "psychology": []
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9.5,
+    "Évolution idéologique": 9.2,
+    "Profondeur psychologique": 9.3,
+    "Qualité des relations": 9.5,
+    "Complexité morale": 9.2,
+    "Originalité": 9.5,
+    "Symbolisme": 9.4,
+    "Qualité d’écriture": 9.2,
+    "Intégration au lore": 9.1,
+    "Impact narratif": 9,
+    "Construction de l’arc narratif à ce jour": 9.2
+  },
+  "scoreProvenance": "Nouvelle appréciation provisoire sur les scènes examinées ; anciennes notes non reprises.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'enfance fragile",
+      "period": "Jusqu'à l'an -5",
+      "description": "Disparition du père, maladie, échecs scolaires et entraînement avec Kyoko."
+    },
+    {
+      "id": "II",
+      "label": "L'apprentissage médical",
+      "period": "An -4",
+      "description": "Takumi, Wattan, Tsubomi et découverte de la médecine."
+    },
+    {
+      "id": "III",
+      "label": "Les liens et l'émancipation",
+      "period": "Ans -4 à -1",
+      "description": "Nami, Hiro, Takehiko, Kijiton et Nasana."
+    },
+    {
+      "id": "IV",
+      "label": "La reconnaissance et la transmission",
+      "period": "An 0",
+      "description": "Hegi, progression médicale, recherches sur Mai et Ichihime."
+    },
+    {
+      "id": "V",
+      "label": "Science et éthique",
+      "period": "An 0",
+      "description": "Découverte de la transformation organique et désaccord avec Nami."
+    },
+    {
+      "id": "VI",
+      "label": "La survivante",
+      "period": "An 2",
+      "description": "Perte de Konoha, coopération avec Miyuka et Kimino."
+    },
+    {
+      "id": "VII",
+      "label": "Les responsabilités de la rébellion",
+      "period": "An 8",
+      "description": "Libération de Miyuka, échec de la diversion, train et conséquences."
+    },
+    {
+      "id": "VIII",
+      "label": "Rechercher les siens",
+      "period": "An 8",
+      "description": "Enquête avec Inoiya pour retrouver Daiki."
+    }
+  ],
+  "psychology": [
+    {
+      "year": -5,
+      "values": {
+        "Sentiment d'insuffisance": 9,
+        "Assurance personnelle": 2,
+        "Volonté de protéger": 9,
+        "Culpabilité": 3
+      }
+    },
+    {
+      "year": -4,
+      "values": {
+        "Sentiment d'insuffisance": 8,
+        "Assurance personnelle": 4,
+        "Volonté de protéger": 9,
+        "Culpabilité": 3
+      }
+    },
+    {
+      "year": -3,
+      "values": {
+        "Sentiment d'insuffisance": 7,
+        "Assurance personnelle": 5,
+        "Volonté de protéger": 9,
+        "Culpabilité": 4
+      }
+    },
+    {
+      "year": -2,
+      "values": {
+        "Sentiment d'insuffisance": 8,
+        "Assurance personnelle": 5,
+        "Volonté de protéger": 9,
+        "Culpabilité": 5
+      }
+    },
+    {
+      "year": -1,
+      "values": {
+        "Sentiment d'insuffisance": 8,
+        "Assurance personnelle": 5,
+        "Volonté de protéger": 9,
+        "Culpabilité": 5
+      }
+    },
+    {
+      "year": 0,
+      "values": {
+        "Sentiment d'insuffisance": 6,
+        "Assurance personnelle": 7,
+        "Volonté de protéger": 10,
+        "Culpabilité": 5
+      }
+    },
+    {
+      "year": 2,
+      "values": {
+        "Sentiment d'insuffisance": 5,
+        "Assurance personnelle": 7,
+        "Volonté de protéger": 10,
+        "Culpabilité": 7
+      }
+    },
+    {
+      "year": 8,
+      "values": {
+        "Sentiment d'insuffisance": 5,
+        "Assurance personnelle": 8,
+        "Volonté de protéger": 10,
+        "Culpabilité": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "repair": {
+      "type": "flow",
+      "items": [
+        [
+          "Couture et Kijiton",
+          "Créer, assembler et protéger"
+        ],
+        [
+          "Médecine",
+          "Réparer et transmettre"
+        ],
+        [
+          "Recherche",
+          "Transformer et comprendre"
+        ],
+        [
+          "Rébellion",
+          "Préserver des vies dans un monde fragmenté"
+        ]
+      ]
+    }
+  }
 }

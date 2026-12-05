@@ -1,4 +1,225 @@
 {
-  "links": [],
-  "timeline": []
+  "links": [
+    {
+      "target": "kitto-hegi",
+      "name": "Kitto Hegi",
+      "description": "Mère, reconnaissance et héritage",
+      "importance": 10
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "description": "Sœur et divergence de parcours",
+      "importance": 9.5
+    },
+    {
+      "target": "kitto-wattan",
+      "name": "Kitto Wattan",
+      "description": "Proche de sa famille",
+      "importance": 7
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "description": "Meilleure amie, puis Hokage",
+      "importance": 10
+    },
+    {
+      "target": "gaikotsu-hiro",
+      "name": "Gaikotsu Hiro",
+      "description": "Ami et entraînement",
+      "importance": 8
+    },
+    {
+      "target": "kitto-ichihime",
+      "name": "Kitto Ichihime",
+      "description": "Élève puis camarade",
+      "importance": 9.5
+    },
+    {
+      "target": "chikara-takumi",
+      "name": "Chikara Takumi",
+      "description": "Maître en médecine",
+      "importance": 9.5
+    },
+    {
+      "target": "chikara-takehiko",
+      "name": "Chikara Takehiko",
+      "description": "Maître du Kijiton",
+      "importance": 9
+    },
+    {
+      "target": "chikara-tsubomi",
+      "name": "Chikara Tsubomi",
+      "description": "Formation hospitalière",
+      "importance": 7
+    },
+    {
+      "target": "chikara-yukia",
+      "name": "Chikara Yukia",
+      "description": "Collaboration médicale",
+      "importance": 7
+    },
+    {
+      "target": "kirishitan-fumika",
+      "name": "Kirishitan Fumika",
+      "description": "Enseignement et mission",
+      "importance": 7.5
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "description": "Collègue et recherche",
+      "importance": 8.5
+    },
+    {
+      "target": "gaikotsu-mai",
+      "name": "Gaikotsu Mai",
+      "description": "Recherche médicale puis confrontation",
+      "importance": 9
+    },
+    {
+      "target": "sekken-nasana",
+      "name": "Sekken Nasana",
+      "description": "Entraînement et réconciliation",
+      "importance": 7.5
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "description": "Chef et partenaire stratégique",
+      "importance": 9.5
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "name": "Uzumaki Miyuka",
+      "description": "Partenaire et interlocutrice",
+      "importance": 8.5
+    },
+    {
+      "target": "kaguya-inoiya",
+      "name": "Kaguya Inoiya",
+      "description": "Compagne de mission",
+      "importance": 9
+    },
+    {
+      "target": "kitto-jiken",
+      "name": "Kitto Jiken",
+      "description": "Camarade de la rébellion",
+      "importance": 8
+    },
+    {
+      "target": "chikara-seishiro",
+      "name": "Chikara Seishiro",
+      "description": "Recherche et protection",
+      "importance": 8
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille",
+      "targets": [
+        "kitto-hegi",
+        "kitto-kyoko",
+        "kitto-wattan"
+      ]
+    },
+    {
+      "label": "Affection et transmission",
+      "targets": [
+        "kitto-nami",
+        "gaikotsu-hiro",
+        "kitto-ichihime"
+      ]
+    },
+    {
+      "label": "Médecine et enseignement",
+      "targets": [
+        "chikara-takumi",
+        "chikara-takehiko",
+        "chikara-tsubomi",
+        "chikara-yukia",
+        "kirishitan-fumika",
+        "kitto-daiki",
+        "gaikotsu-mai",
+        "sekken-nasana"
+      ]
+    },
+    {
+      "label": "Survivants",
+      "targets": [
+        "uzumaki-kimino",
+        "uzumaki-miyuka",
+        "kaguya-inoiya",
+        "kitto-jiken",
+        "chikara-seishiro"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "kitto-hegi",
+      "label": "Hegi",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "kitto-kyoko",
+      "label": "Kyoko",
+      "category": "Affectif",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "kitto-nami",
+      "label": "Nami",
+      "category": "Affectif",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "chikara-takumi",
+      "label": "Takumi",
+      "category": "Fondateur",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "chikara-takehiko",
+      "label": "Takehiko",
+      "category": "Fondateur",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "kitto-ichihime",
+      "label": "Ichihime",
+      "category": "Affectif",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "uzumaki-kimino",
+      "label": "Kimino",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "gaikotsu-mai",
+      "label": "Mai",
+      "category": "Idéologique",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "kaguya-inoiya",
+      "label": "Inoiya",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 490
+    }
+  ]
 }
