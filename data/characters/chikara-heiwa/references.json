@@ -5,7 +5,9 @@
     "url": "https://shinobi-rpg.ovh/2225/p1/le-debut-d-une-longue-histoire.html",
     "era": "Ère I",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 2
+    "postsStudied": 2,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2287",
@@ -13,7 +15,9 @@
     "url": "https://shinobi-rpg.ovh/2287/p1/le-chikara-dono-s-exprime.html",
     "era": "Ère I",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2294",
@@ -21,7 +25,9 @@
     "url": "https://shinobi-rpg.ovh/2294/p1/un-souffle-d-espoir.html",
     "era": "Ère I",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2283",
@@ -29,7 +35,9 @@
     "url": "https://shinobi-rpg.ovh/2283/p1/discours-du-nouveau-kitto-dono.html",
     "era": "Ère I",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2321",
@@ -37,7 +45,9 @@
     "url": "https://shinobi-rpg.ovh/2321/p1/transmission-par-la-symbolique.html",
     "era": "Ère I",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2345",
@@ -45,7 +55,9 @@
     "url": "https://shinobi-rpg.ovh/2345/p1/sors-de-ta-grotte.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 4
+    "postsStudied": 4,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2399",
@@ -53,7 +65,9 @@
     "url": "https://shinobi-rpg.ovh/2399/p1/nomination.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 3
+    "postsStudied": 3,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2393",
@@ -61,7 +75,9 @@
     "url": "https://shinobi-rpg.ovh/2393/p1/grand-depart.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2391",
@@ -69,7 +85,9 @@
     "url": "https://shinobi-rpg.ovh/2391/p1/demande-sur-le-centre-de-recherche.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 4
+    "postsStudied": 4,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2516",
@@ -77,7 +95,9 @@
     "url": "https://shinobi-rpg.ovh/2516/p1/je-peux-avoir-mon-unite-et-des-ticket-restau.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2420",
@@ -85,7 +105,9 @@
     "url": "https://shinobi-rpg.ovh/2420/p1/le-choix-des-tenebres-ou-de-la-lumieres.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 4
+    "postsStudied": 4,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2464",
@@ -93,7 +115,9 @@
     "url": "https://shinobi-rpg.ovh/2464/p1/croiser-les-lames.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 7
+    "postsStudied": 7,
+    "year": -5,
+    "dateStatus": "recoupee"
   },
   {
     "id": "2572",
@@ -101,7 +125,9 @@
     "url": "https://shinobi-rpg.ovh/2572/p1/la-demission.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2578",
@@ -109,7 +135,9 @@
     "url": "https://shinobi-rpg.ovh/2578/p1/un-depart-anticipe.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 2
+    "postsStudied": 2,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2527",
@@ -117,7 +145,9 @@
     "url": "https://shinobi-rpg.ovh/2527/p1/marathon-ninja-rp-solo-libre.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2593",
@@ -125,7 +155,9 @@
     "url": "https://shinobi-rpg.ovh/2593/p1/convocation-tant-attendu.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 2
+    "postsStudied": 2,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2582",
@@ -133,7 +165,9 @@
     "url": "https://shinobi-rpg.ovh/2582/p1/nous-te-souhaitons-un-joyeux-anniversaire.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -5,
+    "dateStatus": "recoupee"
   },
   {
     "id": "2596",
@@ -141,7 +175,9 @@
     "url": "https://shinobi-rpg.ovh/2596/p1/la-punition.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 2
+    "postsStudied": 2,
+    "year": -5,
+    "dateStatus": "probable"
   },
   {
     "id": "2722",
@@ -149,7 +185,9 @@
     "url": "https://shinobi-rpg.ovh/2722/p1/au-rapport.html",
     "era": "Ère II",
     "dateNote": "Âge FB : 30 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -5,
+    "dateStatus": "recoupee"
   },
   {
     "id": "2739",
@@ -157,7 +195,9 @@
     "url": "https://shinobi-rpg.ovh/2739/p1/nouvelles-lois-nouvelle-vie.html",
     "era": "Ère III",
     "dateNote": "Âge FB : 31 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -4,
+    "dateStatus": "probable"
   },
   {
     "id": "2740",
@@ -165,7 +205,9 @@
     "url": "https://shinobi-rpg.ovh/2740/p1/une-promotion-digne.html",
     "era": "Ère III",
     "dateNote": "Âge FB : 31 ans.",
-    "postsStudied": 3
+    "postsStudied": 3,
+    "year": -4,
+    "dateStatus": "probable"
   },
   {
     "id": "2759",
@@ -173,7 +215,9 @@
     "url": "https://shinobi-rpg.ovh/2759/p1/un-avenir-radieux.html",
     "era": "Ère III",
     "dateNote": "Âge FB : 31 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -4,
+    "dateStatus": "probable"
   },
   {
     "id": "2791",
@@ -181,7 +225,9 @@
     "url": "https://shinobi-rpg.ovh/2791/p1/la-naissance-du-chat.html",
     "era": "Ère III",
     "dateNote": "Âge FB : 31 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -4,
+    "dateStatus": "probable"
   },
   {
     "id": "2790",
@@ -189,7 +235,9 @@
     "url": "https://shinobi-rpg.ovh/2790/p1/un-nouveau-loup-se-leve.html",
     "era": "Ère III",
     "dateNote": "Âge FB : 31 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": -4,
+    "dateStatus": "probable"
   },
   {
     "id": "2728",
@@ -197,7 +245,9 @@
     "url": "https://shinobi-rpg.ovh/2728/p1/le-retour-du-hokage.html",
     "era": "Ère III",
     "dateNote": "Âge FB : 31 ans.",
-    "postsStudied": 3
+    "postsStudied": 3,
+    "year": -4,
+    "dateStatus": "probable"
   },
   {
     "id": "3080",
@@ -205,7 +255,9 @@
     "url": "https://shinobi-rpg.ovh/3080/p1/resurgence.html",
     "era": "Ère III",
     "dateNote": "Âge FB : 31 ans.",
-    "postsStudied": 2
+    "postsStudied": 2,
+    "year": -4,
+    "dateStatus": "probable"
   },
   {
     "id": "3117",
@@ -213,7 +265,9 @@
     "url": "https://shinobi-rpg.ovh/3117/p1/une-verite-difficile-a-entendre.html",
     "era": "Ère III",
     "dateNote": "Âge FB : 31 ans.",
-    "postsStudied": 5
+    "postsStudied": 5,
+    "year": -4,
+    "dateStatus": "probable"
   },
   {
     "id": "2941",
@@ -221,7 +275,9 @@
     "url": "https://shinobi-rpg.ovh/2941/p1/reunion-de-famille.html",
     "era": "Ère III",
     "dateNote": "Âge FB : 31 ans.",
-    "postsStudied": 2
+    "postsStudied": 2,
+    "year": -4,
+    "dateStatus": "probable"
   },
   {
     "id": "3506",
@@ -229,7 +285,9 @@
     "url": "https://shinobi-rpg.ovh/3506/p1/l-importance-de-l-un.html",
     "era": "Ère IV",
     "dateNote": "Âge FB : 35 ans.",
-    "postsStudied": 3
+    "postsStudied": 3,
+    "year": 0,
+    "dateStatus": "probable"
   },
   {
     "id": "3529",
@@ -237,7 +295,9 @@
     "url": "https://shinobi-rpg.ovh/3529/p1/yokai-prequel.html",
     "era": "Ère IV",
     "dateNote": "Âge FB : 35 ans.",
-    "postsStudied": 5
+    "postsStudied": 5,
+    "year": 0,
+    "dateStatus": "probable"
   },
   {
     "id": "3642",
@@ -245,7 +305,9 @@
     "url": "https://shinobi-rpg.ovh/3642/p1/le-lac-des-prieres.html",
     "era": "Ère IV",
     "dateNote": "Âge FB : 35 ans.",
-    "postsStudied": 1
+    "postsStudied": 1,
+    "year": 0,
+    "dateStatus": "recoupee"
   },
   {
     "id": "3633",
@@ -253,7 +315,9 @@
     "url": "https://shinobi-rpg.ovh/3633/p1/les-anciens-liens-du-nouveau-monde.html",
     "era": "Ère V",
     "dateNote": "Âge FB : 42 ans.",
-    "postsStudied": 4
+    "postsStudied": 4,
+    "year": 7,
+    "dateStatus": "recoupee"
   },
   {
     "id": "3626",

@@ -81,7 +81,9 @@
     "id": "2788",
     "title": "Après 6 ans",
     "url": "https://shinobi-rpg.ovh/2788/p1/apres-6-ans.html",
-    "era": "III"
+    "era": "III",
+    "year": -4,
+    "dateStatus": "recoupee"
   },
   {
     "id": "2767",
@@ -117,7 +119,9 @@
     "id": "3253",
     "title": "Retour aux terrains d'entraînements...",
     "url": "https://shinobi-rpg.ovh/3253/p1/retour-aux-terrains-d-entrainements.html",
-    "era": "III"
+    "era": "III",
+    "year": -3,
+    "dateStatus": "recoupee"
   },
   {
     "id": "3207",
@@ -129,13 +133,16 @@
     "id": "3466",
     "title": "Dégâts d'une bataille sans merci",
     "url": "https://shinobi-rpg.ovh/3466/p1/degats-d-une-bataille-sans-merci.html",
-    "era": "IV"
+    "era": "IV",
+    "year": 0,
+    "dateStatus": "recoupee"
   },
   {
     "id": "3596",
     "title": "Les dures Lois de l'Empire",
     "url": "https://shinobi-rpg.ovh/3596/p1/les-dures-lois-de-l-empire.html",
     "era": "V",
-    "year": 6
+    "year": 6,
+    "dateStatus": "recoupee"
   }
 ]

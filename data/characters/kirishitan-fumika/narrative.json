@@ -24,7 +24,7 @@
     {
       "id": "II",
       "label": "Une direction tournée vers l'unité",
-      "period": "Premier mandat",
+      "period": "An -4 · Premier mandat",
       "description": "Nomination, prévention, foi et intégration."
     },
     {
@@ -36,7 +36,7 @@
     {
       "id": "IV",
       "label": "Reprendre les responsabilités",
-      "period": "Retour au devoir",
+      "period": "An 0 · Retour au devoir",
       "description": "Nami, légitimité élective, amnistie et recherche des déserteurs."
     },
     {
@@ -48,6 +48,28 @@
   ],
   "psychology": [
     {
+      "era": "II",
+      "values": {
+        "Sens du devoir": 9,
+        "Aisance dans les responsabilités": 6,
+        "Confiance interpersonnelle": 8,
+        "Attachement au clan": 10
+      },
+      "year": -4,
+      "dateStatus": "recoupee"
+    },
+    {
+      "era": "IV",
+      "values": {
+        "Sens du devoir": 9,
+        "Aisance dans les responsabilités": 7,
+        "Confiance interpersonnelle": 8,
+        "Attachement au clan": 10
+      },
+      "year": 0,
+      "dateStatus": "recoupee"
+    },
+    {
       "era": "I",
       "values": {
         "Sens du devoir": 8,
@@ -57,30 +79,12 @@
       }
     },
     {
-      "era": "II",
-      "values": {
-        "Sens du devoir": 9,
-        "Aisance dans les responsabilités": 6,
-        "Confiance interpersonnelle": 8,
-        "Attachement au clan": 10
-      }
-    },
-    {
       "era": "III",
       "values": {
         "Sens du devoir": 7,
         "Aisance dans les responsabilités": 4,
         "Confiance interpersonnelle": 7,
         "Attachement au clan": 8
-      }
-    },
-    {
-      "era": "IV",
-      "values": {
-        "Sens du devoir": 9,
-        "Aisance dans les responsabilités": 7,
-        "Confiance interpersonnelle": 8,
-        "Attachement au clan": 10
       }
     },
     {

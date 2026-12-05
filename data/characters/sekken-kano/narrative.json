@@ -3,7 +3,7 @@
     "Construction du personnage": 9.2,
     "Cohérence psychologique": 9.5,
     "Évolution idéologique": 8.7,
-    "Profondeur psychologique": 9.0,
+    "Profondeur psychologique": 9,
     "Qualité des relations": 9.3,
     "Complexité morale": 8.6,
     "Originalité": 9.4,
@@ -18,35 +18,35 @@
     {
       "id": "I",
       "label": "La communauté cachée",
-      "period": "35–36 ans",
+      "period": "Ans -4 à -3 (probable) · 35–36 ans",
       "description": "Survie dans les plaines de Hana, rencontre de Satoshi et naissance du projet.",
       "rps": 2
     },
     {
       "id": "II",
       "label": "Apprendre à vivre autrement",
-      "period": "37 ans",
+      "period": "An -2 (probable) · 37 ans",
       "description": "Transmission à Liya, voyage, séparation et respect de son autonomie.",
       "rps": 3
     },
     {
       "id": "III",
       "label": "La recherche d’une terre",
-      "period": "38 ans",
+      "period": "An -1 (probable) · 38 ans",
       "description": "Rencontre avec Shōnin, choix du site, rassemblement et exode.",
       "rps": 6
     },
     {
       "id": "IV",
       "label": "Awa Heiwa",
-      "period": "39 ans",
+      "period": "An 0 (probable) · 39 ans",
       "description": "Construction d’un foyer, naissance de Kiseki, accueil et sécurité.",
       "rps": 3
     },
     {
       "id": "V",
       "label": "Le refuge détruit",
-      "period": "40 ans en flashback",
+      "period": "An 1 (probable) · 40 ans en flashback",
       "description": "Cataclysme, mort du père, évacuation et avenir de la communauté.",
       "rps": 1
     }
@@ -59,7 +59,9 @@
         "Confiance dans le projet": 5,
         "Besoin de protection": 8,
         "Deuil et peur": 6
-      }
+      },
+      "year": -3,
+      "dateStatus": "probable"
     },
     {
       "era": "II",
@@ -68,7 +70,9 @@
         "Confiance dans le projet": 7,
         "Besoin de protection": 8,
         "Deuil et peur": 4
-      }
+      },
+      "year": -2,
+      "dateStatus": "probable"
     },
     {
       "era": "III",
@@ -77,7 +81,9 @@
         "Confiance dans le projet": 9,
         "Besoin de protection": 9,
         "Deuil et peur": 3
-      }
+      },
+      "year": -1,
+      "dateStatus": "probable"
     },
     {
       "era": "IV",
@@ -86,7 +92,9 @@
         "Confiance dans le projet": 10,
         "Besoin de protection": 9,
         "Deuil et peur": 3
-      }
+      },
+      "year": 0,
+      "dateStatus": "recoupee"
     },
     {
       "era": "V",
@@ -95,7 +103,9 @@
         "Confiance dans le projet": 5,
         "Besoin de protection": 10,
         "Deuil et peur": 10
-      }
+      },
+      "year": 1,
+      "dateStatus": "probable"
     }
   ],
   "diagrams": {

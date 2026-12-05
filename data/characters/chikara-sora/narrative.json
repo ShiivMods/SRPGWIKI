@@ -30,13 +30,13 @@
     {
       "id": "III",
       "label": "Le mérite et les désillusions",
-      "period": "16–17 ans",
+      "period": "Ans -4 à -3 · 16–17 ans",
       "description": "Équipe d'Ishizu, scandale de Shirona, formation auprès de Takehiko."
     },
     {
       "id": "IV",
       "label": "Les pertes et l'impuissance",
-      "period": "Vers 20 ans (âges des scènes)",
+      "period": "An 0 · Vers 20 ans (âges des scènes)",
       "description": "Deuil des parents, distance de Seishiro et souffrance de Mai."
     },
     {
@@ -47,6 +47,39 @@
     }
   ],
   "psychology": [
+    {
+      "era": "III",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Maîtrise de soi": 8,
+        "Attachement aux proches": 9,
+        "Confiance dans ses modèles": 5
+      },
+      "year": -3,
+      "dateStatus": "recoupee"
+    },
+    {
+      "era": "IV",
+      "values": {
+        "Besoin de reconnaissance": 7,
+        "Maîtrise de soi": 7,
+        "Attachement aux proches": 10,
+        "Confiance dans ses modèles": 5
+      },
+      "year": 0,
+      "dateStatus": "recoupee"
+    },
+    {
+      "era": "V",
+      "values": {
+        "Besoin de reconnaissance": 6,
+        "Maîtrise de soi": 8,
+        "Attachement aux proches": 9,
+        "Confiance dans ses modèles": 3
+      },
+      "year": 6,
+      "dateStatus": "recoupee"
+    },
     {
       "era": "I",
       "values": {
@@ -63,33 +96,6 @@
         "Maîtrise de soi": 7,
         "Attachement aux proches": 9,
         "Confiance dans ses modèles": 8
-      }
-    },
-    {
-      "era": "III",
-      "values": {
-        "Besoin de reconnaissance": 9,
-        "Maîtrise de soi": 8,
-        "Attachement aux proches": 9,
-        "Confiance dans ses modèles": 5
-      }
-    },
-    {
-      "era": "IV",
-      "values": {
-        "Besoin de reconnaissance": 7,
-        "Maîtrise de soi": 7,
-        "Attachement aux proches": 10,
-        "Confiance dans ses modèles": 5
-      }
-    },
-    {
-      "era": "V",
-      "values": {
-        "Besoin de reconnaissance": 6,
-        "Maîtrise de soi": 8,
-        "Attachement aux proches": 9,
-        "Confiance dans ses modèles": 3
       }
     }
   ],

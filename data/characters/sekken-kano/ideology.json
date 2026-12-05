@@ -21,7 +21,9 @@
         "Radicalisme": 2,
         "Transcendance": 2,
         "Collectivisme": 10
-      }
+      },
+      "year": -3,
+      "dateStatus": "probable"
     },
     {
       "era": "II",
@@ -34,7 +36,9 @@
         "Radicalisme": 2,
         "Transcendance": 2,
         "Collectivisme": 8
-      }
+      },
+      "year": -2,
+      "dateStatus": "probable"
     },
     {
       "era": "III",
@@ -47,7 +51,9 @@
         "Radicalisme": 2,
         "Transcendance": 2,
         "Collectivisme": 10
-      }
+      },
+      "year": -1,
+      "dateStatus": "probable"
     },
     {
       "era": "IV",
@@ -60,7 +66,9 @@
         "Radicalisme": 2,
         "Transcendance": 2,
         "Collectivisme": 10
-      }
+      },
+      "year": 0,
+      "dateStatus": "recoupee"
     },
     {
       "era": "V",
@@ -73,7 +81,9 @@
         "Radicalisme": 4,
         "Transcendance": 2,
         "Collectivisme": 10
-      }
+      },
+      "year": 1,
+      "dateStatus": "probable"
     }
   ],
   "scoreProvenance": "Appréciations interprétatives provisoires sur les sujets disponibles ; valeurs par ères, pas de date annuelle extrapolée."

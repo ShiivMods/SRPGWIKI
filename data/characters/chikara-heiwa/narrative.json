@@ -8,7 +8,7 @@
     "Complexité morale": 9.6,
     "Originalité": 9.1,
     "Symbolisme": 9.3,
-    "Qualité d’écriture": 9.0,
+    "Qualité d’écriture": 9,
     "Intégration au lore": 9.6,
     "Impact narratif": 9.3,
     "Construction de l’arc narratif à ce jour": 9.4
@@ -18,35 +18,35 @@
     {
       "id": "I",
       "label": "La promesse d’un village uni",
-      "period": "30 ans",
+      "period": "An -5 (probable) · 30 ans",
       "description": "Succession, consultation et transmission du pouvoir.",
       "rps": 5
     },
     {
       "id": "II",
       "label": "Gouverner par la discipline",
-      "period": "30 ans",
+      "period": "An -5 (probable) · 30 ans",
       "description": "Ordre, ANBU, formation, tensions et vie privée.",
       "rps": 14
     },
     {
       "id": "III",
       "label": "Réformer et protéger",
-      "period": "31 ans",
+      "period": "An -4 (probable) · 31 ans",
       "description": "Droits civils, intégration, renseignement, retour de Kimino et menace du Gouverneur.",
       "rps": 9
     },
     {
       "id": "IV",
       "label": "La loi et le pardon",
-      "period": "35 ans",
+      "period": "An 0 (probable) · 35 ans",
       "description": "Démission, nukenin et mission officieuse confiée par Nami.",
       "rps": 3
     },
     {
       "id": "V",
       "label": "Le coût de la fidélité",
-      "period": "42 ans",
+      "period": "An 7 · 42 ans",
       "description": "Perte du bras et de Ren, révélation à Miyuka, remise en cause des règles.",
       "rps": 1
     },
@@ -60,22 +60,15 @@
   ],
   "psychology": [
     {
-      "era": "I",
-      "values": {
-        "Besoin de discipline": 10,
-        "Sentiment de responsabilité": 9,
-        "Culpabilité": 3,
-        "Confiance dans les institutions": 9
-      }
-    },
-    {
       "era": "II",
       "values": {
         "Besoin de discipline": 10,
         "Sentiment de responsabilité": 10,
         "Culpabilité": 4,
         "Confiance dans les institutions": 9
-      }
+      },
+      "year": -5,
+      "dateStatus": "recoupee"
     },
     {
       "era": "III",
@@ -84,7 +77,9 @@
         "Sentiment de responsabilité": 10,
         "Culpabilité": 5,
         "Confiance dans les institutions": 8
-      }
+      },
+      "year": -4,
+      "dateStatus": "probable"
     },
     {
       "era": "IV",
@@ -93,7 +88,9 @@
         "Sentiment de responsabilité": 8,
         "Culpabilité": 5,
         "Confiance dans les institutions": 7
-      }
+      },
+      "year": 0,
+      "dateStatus": "recoupee"
     },
     {
       "era": "V",
@@ -102,6 +99,17 @@
         "Sentiment de responsabilité": 9,
         "Culpabilité": 10,
         "Confiance dans les institutions": 2
+      },
+      "year": 7,
+      "dateStatus": "recoupee"
+    },
+    {
+      "era": "I · An -5 (probable)",
+      "values": {
+        "Besoin de discipline": 10,
+        "Sentiment de responsabilité": 9,
+        "Culpabilité": 3,
+        "Confiance dans les institutions": 9
       }
     },
     {

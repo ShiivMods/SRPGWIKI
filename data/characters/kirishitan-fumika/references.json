@@ -63,7 +63,9 @@
     "id": "2927",
     "title": "Partager ses rêves.",
     "url": "https://shinobi-rpg.ovh/2927/p1/partager-ses-reves.html",
-    "era": "II"
+    "era": "II",
+    "year": -4,
+    "dateStatus": "recoupee"
   },
   {
     "id": "2925",
@@ -105,7 +107,9 @@
     "id": "3539",
     "title": "La chasse aux déserteurs !",
     "url": "https://shinobi-rpg.ovh/3539/p1/la-chasse-aux-deserteurs.html",
-    "era": "IV"
+    "era": "IV",
+    "year": 0,
+    "dateStatus": "recoupee"
   },
   {
     "id": "3569",

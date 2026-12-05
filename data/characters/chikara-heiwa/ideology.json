@@ -11,19 +11,6 @@
   },
   "timeline": [
     {
-      "era": "I",
-      "values": {
-        "Humanisme": 8,
-        "Liberté": 5,
-        "Ordre": 10,
-        "Loyauté": 9,
-        "Pragmatisme": 7,
-        "Radicalisme": 3,
-        "Transcendance": 2,
-        "Collectivisme": 9
-      }
-    },
-    {
       "era": "II",
       "values": {
         "Humanisme": 7,
@@ -34,7 +21,9 @@
         "Radicalisme": 6,
         "Transcendance": 2,
         "Collectivisme": 9
-      }
+      },
+      "year": -5,
+      "dateStatus": "recoupee"
     },
     {
       "era": "III",
@@ -47,7 +36,9 @@
         "Radicalisme": 4,
         "Transcendance": 3,
         "Collectivisme": 9
-      }
+      },
+      "year": -4,
+      "dateStatus": "probable"
     },
     {
       "era": "IV",
@@ -60,7 +51,9 @@
         "Radicalisme": 6,
         "Transcendance": 3,
         "Collectivisme": 9
-      }
+      },
+      "year": 0,
+      "dateStatus": "recoupee"
     },
     {
       "era": "V",
@@ -73,6 +66,21 @@
         "Radicalisme": 3,
         "Transcendance": 3,
         "Collectivisme": 8
+      },
+      "year": 7,
+      "dateStatus": "recoupee"
+    },
+    {
+      "era": "I · An -5 (probable)",
+      "values": {
+        "Humanisme": 8,
+        "Liberté": 5,
+        "Ordre": 10,
+        "Loyauté": 9,
+        "Pragmatisme": 7,
+        "Radicalisme": 3,
+        "Transcendance": 2,
+        "Collectivisme": 9
       }
     },
     {
