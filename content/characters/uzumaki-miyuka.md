@@ -22,7 +22,7 @@ Sa sœur aînée, de deux ans plus âgée, occupe une place essentielle dans sa 
 
 Sa mère lui révèle alors un incident de son enfance : un garçon qui l'avait mordue avait vu une blessure disparaître tandis que celle-ci apparaissait sur le visage de Miyuka. Elle lui explique qu'elle peut soigner une autre personne en lui transmettant du chakra, mais qu'une blessure grave peut également mettre sa propre vie en danger. La découverte de cette faculté redonne confiance à Miyuka, qui reprend son entraînement avant de passer son examen. Elle affirme toutefois rétrospectivement n'avoir longtemps souhaité utiliser ce pouvoir que dans des circonstances exceptionnelles.
 
-Le récit intitulé *Souvenir d'antan* présente une divergence de datation entre son cadre chronologique et le souvenir raconté. L'épisode est donc situé dans l'enfance sans lui attribuer une année certaine. [Souvenir d'antan](#rp-3151)
+Le récit intitulé *Souvenir d'antan* est indexé à l'an -20, mais la narration mentionne l'an -5. L'âge de flashback (12 ans) concorde avec l'an -20 si Miyuka a 40 ans en l'an 8. L'an -20 est donc retenu comme date probable de l'épisode, sans effacer la contradiction de quinze ans ni supposer une correction automatique. [Souvenir d'antan](#rp-3151)
 
 #### Aïto et le sauvetage de sa sœur (an -13)
 

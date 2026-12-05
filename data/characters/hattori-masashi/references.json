@@ -25,9 +25,12 @@
   },
   {
     "id": "110",
-    "era": "Souvenir (index : an -14)",
+    "era": "Souvenir (année racontée non établie)",
     "title": "FB : Notre destinée.. Notre rencontre",
-    "url": "https://shinobi-rpg.ovh/110/p1/fb-notre-destinee-notre-rencontre.html"
+    "url": "https://shinobi-rpg.ovh/110/p1/fb-notre-destinee-notre-rencontre.html",
+    "indexYear": -14,
+    "dateStatus": "contradictoire",
+    "dateNote": "La date d’index ne suffit pas à dater le souvenir."
   },
   {
     "id": "124",
@@ -85,9 +88,12 @@
   },
   {
     "id": "527",
-    "year": -37,
     "title": "[FB] Extermination.",
-    "url": "https://shinobi-rpg.ovh/527/p1/fb-extermination.html"
+    "url": "https://shinobi-rpg.ovh/527/p1/fb-extermination.html",
+    "indexYear": -37,
+    "era": "Jeunesse (datation incertaine)",
+    "dateStatus": "contradictoire",
+    "dateNote": "L’âge de 17 ans mentionné dans l’analyse ne concorde pas avec 55 ans en l’an 8 : l’an -37 donnerait environ 10 ans. An -30 seulement théorique si 17 ans est exact."
   },
   {
     "id": "562",
@@ -187,9 +193,12 @@
   },
   {
     "id": "868",
-    "era": "Souvenir (index : an -8)",
+    "era": "Souvenir (année racontée non établie)",
     "title": "FB - Ma première vision",
-    "url": "https://shinobi-rpg.ovh/868/p1/fb-ma-premiere-vision.html"
+    "url": "https://shinobi-rpg.ovh/868/p1/fb-ma-premiere-vision.html",
+    "indexYear": -8,
+    "dateStatus": "contradictoire",
+    "dateNote": "La date d’index ne suffit pas à dater le souvenir."
   },
   {
     "id": "885",

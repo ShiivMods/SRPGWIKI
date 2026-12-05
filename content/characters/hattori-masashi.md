@@ -20,7 +20,7 @@ Masashi grandit dans une famille qui attend de lui qu'il devienne capable de gou
 
 La mort de sa mère ébranle sa confiance dans les ressources de son clan. Il s'interroge sur la contradiction entre la puissance de sa famille et son incapacité à empêcher la disparition d'une personne aimée. Cette interrogation dépasse la seule recherche d'une technique de combat : elle annonce son intérêt pour la mort, l'énergie et les limites de la connaissance.
 
-Dans un souvenir de l'an -37, Masashi a dix-sept ans et participe à la répression d'une révolte. Il tue un père de famille, puis s'interpose pour empêcher Hidemi et Buichi de s'en prendre à deux jeunes filles. L'échange avec l'aînée lui rappelle qu'une tentative de réparation n'efface pas sa responsabilité dans la disparition de leur père. Cet épisode établit la coexistence entre sa violence au service de Kumo et son refus de certains actes commis au nom de la même institution. [Extermination](#rp-527)
+Dans un souvenir de jeunesse, indexé à l'an -37, Masashi participe à la répression d'une révolte. L'âge de dix-sept ans retenu dans l'analyse est incompatible avec cette date si Masashi a 55 ans en l'an 8 (il aurait environ dix ans). Le souvenir reste donc non daté avec certitude ; l'an -30 n'est qu'une estimation conditionnelle. Il tue un père de famille, puis s'interpose pour empêcher Hidemi et Buichi de s'en prendre à deux jeunes filles. L'échange avec l'aînée lui rappelle qu'une tentative de réparation n'efface pas sa responsabilité dans la disparition de leur père. Cet épisode établit la coexistence entre sa violence au service de Kumo et son refus de certains actes commis au nom de la même institution. [Extermination](#rp-527)
 
 #### Shizuka et les traditions
 

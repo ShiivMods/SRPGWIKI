@@ -12,7 +12,6 @@
   "currentYear": 8,
   "timeline": [
     {
-      "year": -37,
       "values": {
         "Humanisme": 5,
         "Liberté": 4,
@@ -22,7 +21,10 @@
         "Radicalisme": 7,
         "Transcendance": 3,
         "Collectivisme": 8
-      }
+      },
+      "indexYear": -37,
+      "era": "Jeunesse (date incertaine)",
+      "dateStatus": "contradictoire"
     },
     {
       "year": -14,

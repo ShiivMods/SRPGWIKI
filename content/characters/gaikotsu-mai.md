@@ -212,7 +212,7 @@ L'expédition les met en présence d'individus liés aux Kenketsu, notamment Ken
 
 Elle cherche aussi à comprendre pourquoi les membres de ce peuple se sont autrefois attaqués aux siens et quelles raisons les conduisent à s'opposer à leur passage. Le récit ne fournit pas une explication complète de l'origine de l'ombre. Il établit en revanche que ses manifestations sont associées à des expériences auxquelles Mai attribue une importance déterminante.
 
-Dans ses échanges ultérieurs, elle revient explicitement sur cette expédition pour expliquer l'aggravation de son trouble. Elle évoque alors une datation selon l'ancien calendrier du village. Faute de correspondance certaine entre cette mention et la chronologie actuelle, l'épisode est situé ici dans la période précédant le Kakusei. [Des secrets disséminés](#rp-2995)
+Dans ses échanges ultérieurs, elle revient explicitement sur cette expédition pour expliquer l'aggravation de son trouble. Elle évoque alors une datation selon l'ancien calendrier du village. Les métadonnées de l'expédition indiquent l'été de l'an -4 selon le calendrier actuel, date retenue ici sans reconvertir l'index. [Des secrets disséminés](#rp-2995)
 
 #### Les liens avec Kenshin
 
