@@ -1,3 +1,7 @@
+## Résumé
+
+*À intégrer depuis l’analyse originale.*
+
 ## Vérification du corpus
 
 *À intégrer depuis l’analyse originale.*
