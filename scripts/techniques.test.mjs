@@ -52,3 +52,18 @@ test('hereditary taxonomy: Miwaku bandages and four additional families',()=>{
  for(const [i,slug] of ['miwaku','miwaku','kenketsu','mitsuna','tama','shinayaka'].entries())assert.ok(pages.has(base+slug+'/'+(900010+i)+'/index.html'));
  assert.ok(![...pages.keys()].some(p=>p.includes('/bandelettes-miwaku/')));
 });
+
+test('individual technical pages share the encyclopedia catalog and preserve personal evidence',()=>{
+ const evidence=(id,category,name,kind,actor)=>({kind,actor:{name:actor,profileId:actor==='Test'?'999999':'999998'},message:String(id),url:'https://shinobi-rpg.ovh/999999/p1/exemple.html',technique:{id:String(id),category,name,rank:'Rang C',description:'Effet fictif intégral.'},...(kind==='connaissance'?{reviewed:true,note:'Connaissance fictive attestée.'}:{})});
+ const rows=validateEvidence([evidence(900011,'Doton','Exemple utilisé','usage-rp','Test'),evidence(900012,'Mokuton','Exemple connu','connaissance','Test'),evidence(900013,'Katon','Autre utilisateur','usage-rp','Autre')]);
+ const pages=new Map();techniquePages(rows,[{id:'test',name:'Test',aliases:[]}],(_,body)=>'<head></head>'+body,pages);
+ const personal=pages.get('personnages/test/techniques/index.html');
+ assert.equal((personal.match(/data-tx-catalog/g)||[]).length,2);
+ assert.equal((personal.match(/<article class="tx-card"/g)||[]).length,2);
+ assert.ok(personal.includes('id="capacites-utilisees"')&&personal.includes('id="connaissances-attestees"'));
+ assert.ok(personal.includes('data-tx-search')&&personal.includes('data-tx-rank'));
+ assert.ok(personal.includes('Message 900011')&&personal.includes('Message 900012'));
+ assert.ok(personal.includes('Voir la fiche technique : Exemple utilisé'));
+ assert.ok(!personal.includes('Voir la fiche technique : Exemple connu')&&!personal.includes('Autre utilisateur'));
+ assert.ok(!personal.includes('href="undefined"'));
+});

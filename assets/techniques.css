@@ -20,3 +20,9 @@
 .tx-detail-link span:last-child{margin-left:0}
 @media(max-width:850px){.tx-grid,.tx-personal-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.tx-card,.tx-personal-card{padding:.95rem}.tx-card-heading{gap:.55rem;flex-wrap:wrap}.tx-card-heading .tx-rank{font-size:.68rem}.tx-card-title h3{font-size:1.12rem}}
+
+/* Les références personnelles restent accessibles dans le pied de la carte commune. */
+.tx-card-foot:has(.tx-references){justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+.tx-card-foot .tx-references{flex:1 1 11rem;margin:0;min-width:0}
+.tx-card-foot .tx-references ul{overflow-wrap:anywhere}
+.tx-card-foot .tx-detail-link{margin-left:auto}
