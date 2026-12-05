@@ -1,4 +1,225 @@
 {
-  "links": [],
-  "timeline": []
+  "links": [
+    {
+      "target": "dohko",
+      "name": "Dohko",
+      "description": "Sensei à Kiri",
+      "importance": 7.5
+    },
+    {
+      "target": "gaikotsu-bakura",
+      "name": "Gaikotsu Bakura",
+      "description": "Expédition et origine de la rupture",
+      "importance": 8
+    },
+    {
+      "target": "gaikotsu-iriya",
+      "name": "Gaikotsu Iriya",
+      "description": "Expédition des Gaikotsu",
+      "importance": 7
+    },
+    {
+      "target": "gaikotsu-ichiro",
+      "name": "Gaikotsu Ichiro",
+      "description": "Expédition des Gaikotsu",
+      "importance": 7
+    },
+    {
+      "target": "prince-kenketsu",
+      "name": "Prince Kenketsu",
+      "description": "Transformation, vengeance et quête",
+      "importance": 10
+    },
+    {
+      "target": "hattori-usagi",
+      "name": "Hattori Usagi",
+      "description": "Protecteur, supérieur et attachement",
+      "importance": 10
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "description": "Camarade, rival et fidélité",
+      "importance": 10
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "description": "Autorité impériale",
+      "importance": 7
+    },
+    {
+      "target": "miwaku-soshi",
+      "name": "Miwaku Soshi",
+      "description": "Proximité affective et entraînement",
+      "importance": 9.5
+    },
+    {
+      "target": "kaguya-inoiya",
+      "name": "Kaguya Inoiya",
+      "description": "Fuite et restitution du masque",
+      "importance": 9
+    },
+    {
+      "target": "kaguya-nowaki",
+      "name": "Kaguya Nowaki",
+      "description": "Évasion et anciens Kirijins",
+      "importance": 8
+    },
+    {
+      "target": "gaikotsu-rei",
+      "name": "Gaikotsu Rei",
+      "description": "Remède, quête et disparition",
+      "importance": 10
+    },
+    {
+      "target": "minashigo-hakai",
+      "name": "Minashigo Hakai",
+      "description": "Compagnon et rupture",
+      "importance": 8
+    },
+    {
+      "target": "chikara-hinae",
+      "name": "Chikara Hinae",
+      "description": "Transmission et malédiction",
+      "importance": 8.5
+    },
+    {
+      "target": "abura-yogi",
+      "name": "Abura Yôgi",
+      "description": "Compagnon et transmission",
+      "importance": 9.5
+    },
+    {
+      "target": "kenketsu-nemoka",
+      "name": "Kenketsu Nemoka",
+      "description": "Recherche et choix",
+      "importance": 7.5
+    },
+    {
+      "target": "kenketsu-makoto",
+      "name": "Kenketsu Makoto",
+      "description": "Le Prince et la liberté",
+      "importance": 8.5
+    },
+    {
+      "target": "kenketsu-natsumi",
+      "name": "Kenketsu Natsumi",
+      "description": "Héritage et perceptions",
+      "importance": 8
+    },
+    {
+      "target": "gaikotsu-akiko",
+      "name": "Gaikotsu Akiko",
+      "description": "Rencontre tardive",
+      "importance": 7.5
+    }
+  ],
+  "groups": [
+    {
+      "label": "Origines et ruptures",
+      "targets": [
+        "dohko",
+        "gaikotsu-bakura",
+        "gaikotsu-iriya",
+        "gaikotsu-ichiro",
+        "prince-kenketsu"
+      ]
+    },
+    {
+      "label": "La famille de Kumo",
+      "targets": [
+        "hattori-usagi",
+        "miwaku-genichi",
+        "hattori-masashi",
+        "miwaku-soshi"
+      ]
+    },
+    {
+      "label": "Liberté et compagnonnage",
+      "targets": [
+        "kaguya-inoiya",
+        "kaguya-nowaki",
+        "gaikotsu-rei",
+        "minashigo-hakai",
+        "chikara-hinae",
+        "abura-yogi"
+      ]
+    },
+    {
+      "label": "L'héritage des vampires",
+      "targets": [
+        "kenketsu-nemoka",
+        "kenketsu-makoto",
+        "kenketsu-natsumi",
+        "gaikotsu-akiko"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "hattori-usagi",
+      "label": "Usagi",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Affectif",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "prince-kenketsu",
+      "label": "Kenketsu",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "miwaku-soshi",
+      "label": "Soshi",
+      "category": "Affectif",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "gaikotsu-rei",
+      "label": "Rei",
+      "category": "Affectif",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "kaguya-inoiya",
+      "label": "Inoiya",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "abura-yogi",
+      "label": "Yôgi",
+      "category": "Fondateur",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "chikara-hinae",
+      "label": "Hinae",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "kenketsu-makoto",
+      "label": "Makoto",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 490
+    }
+  ]
 }

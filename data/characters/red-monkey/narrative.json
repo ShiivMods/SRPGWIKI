@@ -1,4 +1,185 @@
 {
-  "scores": {},
-  "psychology": []
+  "scores": {
+    "Construction du personnage": 9.7,
+    "Cohérence psychologique": 9.5,
+    "Évolution idéologique": 9.7,
+    "Profondeur psychologique": 9.6,
+    "Qualité des relations": 9.7,
+    "Complexité morale": 9.6,
+    "Originalité": 9.8,
+    "Symbolisme": 9.7,
+    "Qualité d’écriture": 9.2,
+    "Intégration au lore": 9.5,
+    "Impact narratif": 9.4,
+    "Construction de l’arc narratif à ce jour": 9.5
+  },
+  "scoreProvenance": "Nouvelle appréciation provisoire sur les scènes examinées.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "Kitaï, l'enfant de Kiri",
+      "period": "Enfance et transformation",
+      "description": "Formation, quête des Gaikotsu, vampirisme et rejet."
+    },
+    {
+      "id": "II",
+      "label": "Saru, le singe de Kumo",
+      "period": "Captivité et équipe spéciale",
+      "description": "Usagi, Genichi, missions et identité fragmentée."
+    },
+    {
+      "id": "III",
+      "label": "Red Monkey, une identité à la surface",
+      "period": "Avant l'évasion",
+      "description": "Masque, Soshi et conscience de l'instrumentalisation."
+    },
+    {
+      "id": "IV",
+      "label": "La fuite et le retour vers les origines",
+      "period": "Après la fuite de Kumo",
+      "description": "Inoiya, Nowaki, Prêtresse et recherche des origines."
+    },
+    {
+      "id": "V",
+      "label": "Le Prince et la quête de Rei",
+      "period": "Cha et les recherches",
+      "description": "Captivité du Prince, remède et disparition de Rei."
+    },
+    {
+      "id": "VI",
+      "label": "L'errance et les fidélités choisies",
+      "period": "Voyages et compagnonnage",
+      "description": "Hinae, Genichi, Yôgi et révélation du passé."
+    },
+    {
+      "id": "VII",
+      "label": "La fin d'une quête et l'héritage des Kenketsu",
+      "period": "Recherche du Prince",
+      "description": "Makoto, héritage vampirique, transmission."
+    },
+    {
+      "id": "VIII",
+      "label": "Le fantôme d'un singe",
+      "period": "Après le Kakusei",
+      "description": "Vie sur la côte, masque et nouvelles perceptions."
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "values": {
+        "Besoin d'appartenance": 9,
+        "Autonomie": 3,
+        "Peur de la perte": 9,
+        "Responsabilité envers autrui": 4
+      }
+    },
+    {
+      "era": "II",
+      "values": {
+        "Besoin d'appartenance": 10,
+        "Autonomie": 2,
+        "Peur de la perte": 9,
+        "Responsabilité envers autrui": 5
+      }
+    },
+    {
+      "era": "III",
+      "values": {
+        "Besoin d'appartenance": 9,
+        "Autonomie": 5,
+        "Peur de la perte": 8,
+        "Responsabilité envers autrui": 6
+      }
+    },
+    {
+      "era": "IV",
+      "values": {
+        "Besoin d'appartenance": 8,
+        "Autonomie": 8,
+        "Peur de la perte": 8,
+        "Responsabilité envers autrui": 7
+      }
+    },
+    {
+      "era": "V",
+      "values": {
+        "Besoin d'appartenance": 7,
+        "Autonomie": 8,
+        "Peur de la perte": 10,
+        "Responsabilité envers autrui": 9
+      }
+    },
+    {
+      "era": "VI",
+      "values": {
+        "Besoin d'appartenance": 7,
+        "Autonomie": 9,
+        "Peur de la perte": 8,
+        "Responsabilité envers autrui": 9
+      }
+    },
+    {
+      "era": "VII",
+      "values": {
+        "Besoin d'appartenance": 6,
+        "Autonomie": 9,
+        "Peur de la perte": 7,
+        "Responsabilité envers autrui": 10
+      }
+    },
+    {
+      "era": "VIII",
+      "values": {
+        "Besoin d'appartenance": 6,
+        "Autonomie": 9,
+        "Peur de la perte": 7,
+        "Responsabilité envers autrui": 8
+      }
+    }
+  ],
+  "diagrams": {
+    "mask": {
+      "type": "flow",
+      "items": [
+        [
+          "Kitaï",
+          "Identité clanique et reconnaissance"
+        ],
+        [
+          "Saru",
+          "Survie, dépendance et appartenance"
+        ],
+        [
+          "Red Monkey",
+          "Masque et autonomie"
+        ],
+        [
+          "Le fantôme d'un singe",
+          "Identité choisie, possibilité de reprendre le masque"
+        ]
+      ]
+    },
+    "freedom": {
+      "type": "flow",
+      "items": [
+        [
+          "Transformation",
+          "Captivité subie"
+        ],
+        [
+          "Le Prince",
+          "Renversement et captivité imposée"
+        ],
+        [
+          "Rei",
+          "Remède et remise en question de la vengeance"
+        ],
+        [
+          "Les Kenketsu",
+          "Liberté à transmettre sans l'imposer"
+        ]
+      ]
+    }
+  }
 }

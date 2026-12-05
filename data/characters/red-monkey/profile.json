@@ -1,7 +1,12 @@
 {
   "id": "red-monkey",
   "name": "Red Monkey",
-  "aliases": [],
-  "rpsStudied": null,
-  "status": "pending"
+  "aliases": [
+    "Gaikotsu Kitaï",
+    "Saru",
+    "Le Singe"
+  ],
+  "clan": "Gaikotsu",
+  "rpsStudied": 72,
+  "status": "review"
 }
