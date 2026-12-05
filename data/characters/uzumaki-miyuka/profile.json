@@ -2,6 +2,7 @@
   "id": "uzumaki-miyuka",
   "name": "Uzumaki Miyuka",
   "aliases": [],
-  "rpsStudied": null,
-  "status": "pending"
+  "clan": "Uzumaki (ascendance biologique Uzumaki et Chikara)",
+  "rpsStudied": 30,
+  "status": "review"
 }

@@ -1,4 +1,216 @@
 {
-  "links": [],
-  "timeline": []
+  "links": [
+    {
+      "target": "chikara-heiwa",
+      "name": "Chikara Heiwa",
+      "description": "Ancienne ennemie, reconnaissance et révélation",
+      "importance": 10
+    },
+    {
+      "target": "rihatsu-miwa",
+      "name": "Rihatsu Miwa",
+      "description": "Partenaire, amante et sacrifice",
+      "importance": 10
+    },
+    {
+      "target": "hattori-yue",
+      "name": "Hattori Yue",
+      "description": "Compagne de voyage",
+      "importance": 9
+    },
+    {
+      "target": "kaguya-shinsuke",
+      "name": "Kaguya Shinsuke",
+      "description": "Compagnon de missions",
+      "importance": 8.5
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "description": "Compagne et miroir de sa haine passée",
+      "importance": 8
+    },
+    {
+      "target": "kaguya-emi",
+      "name": "Kaguya Emi",
+      "description": "Interlocutrice sur la liberté",
+      "importance": 7.5
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "description": "Ancienne partenaire et contradictrice",
+      "importance": 10
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "description": "Chef du groupe de survivants",
+      "importance": 9
+    },
+    {
+      "target": "mikito-tan",
+      "name": "Mikito Tan",
+      "description": "Interlocutrice impériale et choix de liberté",
+      "importance": 8.5
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "description": "Solidarité et transfert de chakra",
+      "importance": 8
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "description": "Compagnon de voyage et interlocuteur",
+      "importance": 7.5
+    },
+    {
+      "target": "kitto-ichihime",
+      "name": "Kitto Ichihime",
+      "description": "Camarade et choix de la liberté",
+      "importance": 9
+    },
+    {
+      "target": "rihatsu-inaba",
+      "name": "Rihatsu Inaba",
+      "description": "Auxiliaire lors d'un contrat",
+      "importance": 6.5
+    },
+    {
+      "target": "minashigo-hideaki",
+      "name": "Minashigo Hideaki",
+      "description": "Interlocuteur commercial",
+      "importance": 6
+    },
+    {
+      "target": "rihatsu-mariko",
+      "name": "Rihatsu Mariko",
+      "description": "Commanditaire potentielle",
+      "importance": 7.5
+    },
+    {
+      "target": "uzumaki-gokoro",
+      "name": "Uzumaki Gokoro",
+      "description": "Marché pour disparaître de Konoha",
+      "importance": 8
+    },
+    {
+      "target": "kaguya-sakkaku",
+      "name": "Kaguya Sakkaku",
+      "description": "Interlocuteur et vengeance refusée",
+      "importance": 6.5
+    }
+  ],
+  "groups": [
+    {
+      "label": "Liens fondateurs",
+      "targets": [
+        "chikara-heiwa"
+      ]
+    },
+    {
+      "label": "Amour et compagnonnage",
+      "targets": [
+        "rihatsu-miwa",
+        "hattori-yue",
+        "kaguya-shinsuke",
+        "miwaku-kohana",
+        "kaguya-emi"
+      ]
+    },
+    {
+      "label": "Alliances et divergences",
+      "targets": [
+        "kitto-kyoko",
+        "uzumaki-kimino",
+        "mikito-tan"
+      ]
+    },
+    {
+      "label": "Survivants",
+      "targets": [
+        "kitto-eiko",
+        "kitto-daiki",
+        "kitto-ichihime"
+      ]
+    },
+    {
+      "label": "Mercenariat",
+      "targets": [
+        "rihatsu-inaba",
+        "minashigo-hideaki",
+        "rihatsu-mariko",
+        "uzumaki-gokoro",
+        "kaguya-sakkaku"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "chikara-heiwa",
+      "label": "Heiwa",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "rihatsu-miwa",
+      "label": "Miwa",
+      "category": "Affectif",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "kitto-kyoko",
+      "label": "Kyoko",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "hattori-yue",
+      "label": "Yue",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "uzumaki-kimino",
+      "label": "Kimino",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "kaguya-shinsuke",
+      "label": "Shinsuke",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "kitto-ichihime",
+      "label": "Ichihime",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "miwaku-kohana",
+      "label": "Kohana",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "kitto-eiko",
+      "label": "Eiko",
+      "category": "Affectif",
+      "x": 520,
+      "y": 490
+    }
+  ]
 }

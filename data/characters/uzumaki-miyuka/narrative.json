@@ -1,4 +1,209 @@
 {
-  "scores": {},
-  "psychology": []
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9.5,
+    "Évolution idéologique": 9.6,
+    "Profondeur psychologique": 9.5,
+    "Qualité des relations": 9.4,
+    "Complexité morale": 9.6,
+    "Originalité": 9.3,
+    "Symbolisme": 9.5,
+    "Qualité d’écriture": 9.3,
+    "Intégration au lore": 9.1,
+    "Impact narratif": 9.2,
+    "Construction de l’arc narratif à ce jour": 9.4
+  },
+  "scoreProvenance": "Nouvelle appréciation provisoire sur les scènes examinées.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'identité héritée",
+      "period": "Enfance jusqu'à l'an -13",
+      "description": "Éducation clanique, sœur aînée, don de guérison."
+    },
+    {
+      "id": "II",
+      "label": "La rupture avec Konoha",
+      "period": "An -10",
+      "description": "Gekido, deux meurtres, désertion et rencontre avec Miwa."
+    },
+    {
+      "id": "III",
+      "label": "Le mercenariat et Miwa",
+      "period": "Ans -9 à -8",
+      "description": "Koya, contrats, intimité et départ."
+    },
+    {
+      "id": "IV",
+      "label": "Les voyages indépendants",
+      "period": "Ans -7 à -5",
+      "description": "Yue, Shinsuke et découverte d'autres appartenances."
+    },
+    {
+      "id": "V",
+      "label": "Les liens qui résistent à l'errance",
+      "period": "Ans -4 à 0",
+      "description": "Sauvetage de Miwa, retour à Koya et marché proposé à Gokoro."
+    },
+    {
+      "id": "VI",
+      "label": "Le projet et ses limites",
+      "period": "An 0",
+      "description": "Coopération avec Kyoko, Kohana et désaccord sur la suppression du chakra."
+    },
+    {
+      "id": "VII",
+      "label": "Les survivants et la vérité",
+      "period": "Ans 2 à 7",
+      "description": "Kimino, Eiko, Daiki et révélation de Heiwa."
+    },
+    {
+      "id": "VIII",
+      "label": "Le luxe du choix",
+      "period": "An 8",
+      "description": "Capture, offre impériale et retour auprès des survivants."
+    }
+  ],
+  "psychology": [
+    {
+      "year": -13,
+      "values": {
+        "Ressentiment clanique": 9,
+        "Besoin d'autonomie": 5,
+        "Investissement affectif": 7,
+        "Fatigue des conflits": 3
+      }
+    },
+    {
+      "year": -10,
+      "values": {
+        "Ressentiment clanique": 10,
+        "Besoin d'autonomie": 9,
+        "Investissement affectif": 4,
+        "Fatigue des conflits": 4
+      }
+    },
+    {
+      "year": -9,
+      "values": {
+        "Ressentiment clanique": 8,
+        "Besoin d'autonomie": 9,
+        "Investissement affectif": 7,
+        "Fatigue des conflits": 3
+      }
+    },
+    {
+      "year": -8,
+      "values": {
+        "Ressentiment clanique": 7,
+        "Besoin d'autonomie": 10,
+        "Investissement affectif": 7,
+        "Fatigue des conflits": 3
+      }
+    },
+    {
+      "year": -7,
+      "values": {
+        "Ressentiment clanique": 6,
+        "Besoin d'autonomie": 10,
+        "Investissement affectif": 6,
+        "Fatigue des conflits": 4
+      }
+    },
+    {
+      "year": -6,
+      "values": {
+        "Ressentiment clanique": 5,
+        "Besoin d'autonomie": 10,
+        "Investissement affectif": 6,
+        "Fatigue des conflits": 4
+      }
+    },
+    {
+      "year": -5,
+      "values": {
+        "Ressentiment clanique": 5,
+        "Besoin d'autonomie": 10,
+        "Investissement affectif": 6,
+        "Fatigue des conflits": 4
+      }
+    },
+    {
+      "year": -4,
+      "values": {
+        "Ressentiment clanique": 4,
+        "Besoin d'autonomie": 9,
+        "Investissement affectif": 9,
+        "Fatigue des conflits": 5
+      }
+    },
+    {
+      "year": -1,
+      "values": {
+        "Ressentiment clanique": 3,
+        "Besoin d'autonomie": 9,
+        "Investissement affectif": 8,
+        "Fatigue des conflits": 5
+      }
+    },
+    {
+      "year": 0,
+      "values": {
+        "Ressentiment clanique": 2,
+        "Besoin d'autonomie": 9,
+        "Investissement affectif": 8,
+        "Fatigue des conflits": 7
+      }
+    },
+    {
+      "year": 2,
+      "values": {
+        "Ressentiment clanique": 2,
+        "Besoin d'autonomie": 8,
+        "Investissement affectif": 8,
+        "Fatigue des conflits": 8
+      }
+    },
+    {
+      "year": 7,
+      "values": {
+        "Ressentiment clanique": 2,
+        "Besoin d'autonomie": 8,
+        "Investissement affectif": 8,
+        "Fatigue des conflits": 9
+      }
+    },
+    {
+      "year": 8,
+      "values": {
+        "Ressentiment clanique": 1,
+        "Besoin d'autonomie": 9,
+        "Investissement affectif": 9,
+        "Fatigue des conflits": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "sacrifice": {
+      "type": "flow",
+      "items": [
+        [
+          "Sa sœur",
+          "Exception familiale"
+        ],
+        [
+          "Rihatsu Miwa",
+          "Attachement choisi"
+        ],
+        [
+          "Kyoko et Eiko",
+          "Solidarités au-delà du clan"
+        ],
+        [
+          "Miyuka",
+          "Le prix personnel de la protection"
+        ]
+      ]
+    }
+  }
 }
