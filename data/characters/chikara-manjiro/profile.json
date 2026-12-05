@@ -14,15 +14,19 @@
   "capabilities": [
     [
       "Taijutsu",
-      "Combat rapproché, entraînement physique, endurance."
+      "Phase II (niveau intermédiaire), Gouken (spécialisation offensive) et Amaiken (spécialisation défensive) ; combat rapproché et endurance."
     ],
     [
-      "Bukijutsu",
-      "Geta renforcés, tonfas et armes courtes."
+      "Kenjutsu",
+      "Maîtrise des Tonfa, Geta de combat, Utilisation des poids, Couteau de combat, Maîtrise du nunchaku et Os Kaguya (arme)."
     ],
     [
-      "Techniques particulières",
-      "Gouketsu no Jutsu et formes condensées d’énergie."
+      "Capacités héréditaires (Chikara)",
+      "Suishin no Jutsu, Chakra Ashi, Gouketsu no Jutsu, Kohen Rasengan no Jutsu et Rasengan no Jutsu."
+    ],
+    [
+      "Irou Jutsu",
+      "Kit de soin déclaré en RP ; ne constitue pas à lui seul une maîtrise médicale."
     ]
   ]
 }

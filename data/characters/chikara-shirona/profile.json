@@ -16,19 +16,27 @@
   "capabilities": [
     [
       "Affinités",
-      "Doton (manipulation de la terre)."
+      "Doton (Yurayura no Jutsu)."
     ],
     [
-      "Dōjutsu",
-      "Genseigan."
+      "Specialisation",
+      "Genseigan, Dojutsu acquis par la pratique du Genjutsu."
     ],
     [
       "Genjutsu",
-      "Illusions, manipulation de la perception et de la mémoire. L’étendue exacte des techniques mémorielles décrites par Shirona reste à confirmer."
+      "Illusions, manipulation de la perception et de la mémoire, notamment Kenbōshō no Jutsu, Ai no Genjutsu et Hitoribocchi no Jutsu. L’étendue exacte des techniques mémorielles décrites par Shirona reste à confirmer."
+    ],
+    [
+      "Kuchiyose",
+      "ToriNinja."
+    ],
+    [
+      "Kenjutsu",
+      "Maîtrise des aiguilles."
     ],
     [
       "Autres talents",
-      "Interrogatoire et enseignement du genjutsu."
+      "Interrogatoire et enseignement du Genjutsu."
     ]
   ]
 }

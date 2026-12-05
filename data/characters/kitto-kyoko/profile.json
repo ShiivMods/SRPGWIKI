@@ -17,19 +17,23 @@
   "capabilities": [
     [
       "Affinités",
-      "Raiton et Katon (flammes blanches attestées)."
+      "Doton, Raiton et Katon ; Katon Shiro (flammes blanches aux propriétés du Katon et du Raiton)."
     ],
     [
-      "Dōjutsu",
-      "Pupille héréditaire permettant notamment de neutraliser une capacité héréditaire adverse par le regard."
+      "Capacités héréditaires (Kitto)",
+      "Kyanserugan (activation et activation supérieure), Kuroi Kyanseru et Kyanseru Fuinjutsu no Jutsu ; neutralisation de capacités héréditaires et de certains sceaux."
     ],
     [
       "Kenjutsu",
-      "Maîtrise du sabre, notamment du double sabre."
+      "Katana, double sabre, Ninjato, sabre conducteur de chakra, maîtrise du sabre de chakra distant ; palier IV (maîtrise suprême)."
     ],
     [
-      "Ninjutsu",
-      "Réalisation de techniques à une main et exploitation du chakra adverse."
+      "Taijutsu",
+      "Phase II (niveau intermédiaire), spécialisation offensive Gouken et déplacements ninjas."
+    ],
+    [
+      "Talent",
+      "Jutsu à une main, Vol de Chakra, signes incantatoires en tenant un objet et Méditation salvatrice."
     ]
   ]
 }
