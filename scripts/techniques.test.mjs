@@ -28,3 +28,15 @@ test('full effects are readable outside the detail link, including individual pr
  assert.ok(personal.includes('Fin intégrale &lt;test&gt;.'));
  assert.ok(!category.includes('<a class="tx-card"'));
 });
+
+test('secondary characters remain associated users but have no individual technical page',()=>{
+ const rows=validateEvidence([{kind:'usage-rp',actor:{name:'Secondaire Test',profileId:'999998'},message:'1',url:'https://shinobi-rpg.ovh/999999/p1/exemple.html',technique:{id:'900002',category:'Doton',name:'Exemple secondaire fictif',rank:'Rang D',description:'Effet fictif.'}}]);
+ const characters=[{id:'principal-test',name:'Principal Test',aliases:[]},{id:'secondaire-test',name:'Secondaire Test',aliases:[],secondary:true,profileUrl:'https://shinobi-rpg.ovh/profil/999998/Test'}],pages=new Map();
+ techniquePages(rows,characters,(_,body)=>'<head></head>'+body,pages);
+ assert.ok(pages.has('personnages/principal-test/techniques/index.html'));
+ assert.ok(!pages.has('personnages/secondaire-test/techniques/index.html'));
+ assert.ok(!pages.get('techniques/index.html').includes('secondaire-test'));
+ const detail=pages.get('techniques/affinites-de-base/doton/900002/index.html');
+ assert.ok(detail.includes('href="/personnages/secondaire-test/">Secondaire Test</a>'));
+ assert.ok(!detail.includes('/personnages/secondaire-test/techniques/'));
+});
