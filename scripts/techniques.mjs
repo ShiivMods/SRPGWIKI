@@ -2,15 +2,15 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import {esc} from './markdown.mjs';
 import {validateEvidence,groupFor,key,slug,associatedUsers} from './techniques-core.mjs';
-export const LOCAL=process.env.SRPG_TECHNIQUES_LOCAL==='1';
+export const LOCAL=true;
 export async function loadTechniques(root){
- if(!LOCAL)return [];
- if(process.env.VERCEL||process.env.CI)throw Error('Techniques : poste local uniquement.');
- const read=async file=>{try{return JSON.parse(await fs.readFile(path.join(root,'.local-techniques',file),'utf8'));}catch(e){if(e.code==='ENOENT')return null;throw e;}};
- const imported=await read('observations.json'),manual=await read('connaissances.json');
- return validateEvidence([...(imported?.observations??[]),...(manual??[])]);
+ const read=async file=>{try{return JSON.parse(await fs.readFile(path.join(root,...file.split('/')),'utf8'));}catch(e){if(e.code==='ENOENT')return null;throw e;}};
+ const published=await read('data/techniques/corpus.json'),manual=await read('data/techniques/connaissances.json'),extra=await read('.local-techniques/observations.json'),extraManual=await read('.local-techniques/connaissances.json');
+ const definitions=new Map((published?.techniques??[]).map(t=>[String(t.id),t]));
+ const rows=(published?.observations??[]).map(({techniqueId,...e})=>({...e,technique:definitions.get(String(techniqueId))}));
+ return validateEvidence([...rows,...(manual??[]),...(extra?.observations??[]),...(extraManual??[])]);
 }
-const notice='<p class="notice">Prototype local. Inventaire non exhaustif des RPs archivés. Une déclaration peut aussi être une maîtrise, un équipement ou un talent ; elle ne prouve pas la réussite d’une action. Aucune fiche technique de joueur consultée.</p>';
+const notice='<p class="notice">Corpus expérimental, non exhaustif. Seules les utilisations déclarées ou attestées dans les RPs archivés sont recensées. Une déclaration peut aussi être une maîtrise, un équipement ou un talent ; elle ne prouve pas la réussite d’une action. Aucune fiche technique de joueur consultée.</p>';
 const link=(url,label)=>'<a href="'+esc(url)+'">'+esc(label)+'</a>';
 const rp=e=>link(e.url,'Message '+e.message)+(Number.isInteger(e.year)?' (an '+e.year+')':'');
 const label=e=>e.kind==='usage-rp'?'Déclarée dans le RP':e.kind==='usage-texte'?'Usage attesté par le texte':'Connaissance attestée';
@@ -22,7 +22,7 @@ export function techniquePages(rows,characters,layout,pages){
  const used=rows.filter(e=>e.kind!=='connaissance'),groups=new Map(),routes=new Map(),allById=new Map(grouped(rows).map(x=>[x.t.id,x.rows]));
  for(const x of grouped(used)){const g=groupFor(x.t.category,clans);if(!groups.has(g))groups.set(g,new Map());const cats=groups.get(g),c=x.t.category;if(!cats.has(c))cats.set(c,[]);cats.get(c).push(x);routes.set(x.t.id,base+slug(g)+'/'+slug(c)+'/'+x.t.id+'/');}
  const sort=a=>a.sort((x,y)=>x[0].localeCompare(y[0],'fr'));
- let home='<h1>Encyclopédie des techniques</h1>'+notice+'<p>'+routes.size+' techniques attestées dans les interventions disponibles.</p>';
+ let home='<h1>Encyclopédie des techniques</h1>'+notice+'<p>'+routes.size+' techniques attestées · '+new Set(used.map(e=>e.actor.profileId??key(e.actor.name))).size+' utilisateurs · '+used.length+' preuves RP.</p><p>Le classement reflète uniquement le corpus actuellement importé.</p>';
  for(const [g,cats] of sort([...groups])){
   const gu=base+slug(g)+'/',list='<ul>'+sort([...cats]).map(([c,v])=>'<li>'+link(gu+slug(c)+'/',c)+' · '+v.length+'</li>').join('')+'</ul>';home+='<h2>'+esc(g)+'</h2>'+list;
   put(gu,g,'<p>'+link(base,'Encyclopédie')+'</p><h1>'+esc(g)+'</h1>'+list);
@@ -39,7 +39,7 @@ export function techniquePages(rows,characters,layout,pages){
   }
  }
  home+='<h2>Fiches techniques individuelles</h2><ul>'+characters.map(p=>'<li>'+link('/personnages/'+p.id+'/techniques/',p.name)+'</li>').join('')+'</ul>';
- if(!rows.length)home+='<p>Aucune archive locale importée pour le moment.</p>';
+ if(!rows.length)home+='<p>Aucune archive importée pour le moment.</p>';
  put(base,'Techniques',home);
  for(const p of characters){
   const own=rows.filter(e=>actorFor(e.actor,characters)?.id===p.id);

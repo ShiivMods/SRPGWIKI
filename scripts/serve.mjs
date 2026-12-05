@@ -5,10 +5,8 @@ import {fileURLToPath} from 'node:url';
 import {execFile} from 'node:child_process';
 import {promisify} from 'node:util';
 const project=fileURLToPath(new URL('../',import.meta.url));
-const local=process.argv.includes('--techniques');
-if(local){if(process.env.VERCEL||process.env.CI)throw Error('Serveur local uniquement');process.env.SRPG_TECHNIQUES_LOCAL='1';}
-else delete process.env.SRPG_TECHNIQUES_LOCAL;
-const root=path.resolve(project,local?'dist-techniques-local':'dist');
+const local=true;
+const root=path.resolve(project,'dist');
 const run=promisify(execFile);
 const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.jpg':'image/jpeg','.jpeg':'image/jpeg'};
 async function fingerprint(){

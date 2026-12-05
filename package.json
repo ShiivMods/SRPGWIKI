@@ -11,7 +11,7 @@
     "dev": "node scripts/serve.mjs",
     "test": "node --test scripts/test.mjs",
     "techniques:import": "node scripts/import-techniques.mjs",
-    "techniques:dev": "node scripts/serve.mjs --techniques",
+    "techniques:dev": "node scripts/serve.mjs",
     "techniques:test": "node --test scripts/techniques.test.mjs"
   }
 }

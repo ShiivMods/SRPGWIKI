@@ -9,7 +9,7 @@ import {readButton} from './reading.mjs';
 import {LOCAL,loadTechniques,techniquePages} from './techniques.mjs';
 import {harmonizeReferences,referenceDate} from './chronology.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
-const dir=path.join(root,'data','characters'), dist=path.join(root,LOCAL?'dist-techniques-local':'dist');
+const dir=path.join(root,'data','characters'), dist=path.join(root,'dist');
 const read=async p=>JSON.parse(await fs.readFile(p,'utf8'));
 const exists=async p=>fs.access(p).then(()=>true,()=>false);
 const method=await read(path.join(root,'data','methodology.json'));
@@ -41,7 +41,7 @@ const secondary=await loadSecondary(root,characters,miniAvatars);
 const allCharacters=[...characters,...secondary];
 const techniqueEvidence=await loadTechniques(root);
 const statuses={pending:'Analyse à intégrer',review:'Analyse en cours de validation',validated:'Analyse validée'};
-const nav=[['/','Accueil'],['/personnages/','Personnages'],['/calendrier/','Calendrier'],...(LOCAL?[['/techniques/','Techniques']]:[])];
+const nav=[['/','Accueil'],['/personnages/','Personnages'],['/calendrier/','Calendrier'],...(LOCAL?[['/techniques/','Encyclopédie']]:[])];
 const layout=(title,body,current='')=>'<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+' | Wiki SRPG</title><link rel="stylesheet" href="/assets/style.css"><script defer src="/assets/charts.js"></script><script defer src="/assets/site.js"></script><script defer src="/assets/reading.js"></script></head><body><a class="skip" href="#main">Aller au contenu</a><header><div class="masthead"><a class="brand" href="/">SRPG <span>•</span> WIKI</a><span class="subtitle">Encyclopédie narrative</span></div><nav aria-label="Navigation principale">'+nav.map(([url,label])=>'<a href="'+url+'"'+(current===url?' aria-current="page"':'')+'>'+label+'</a>').join('')+'</nav></header><main id="main">'+body+'</main></body></html>';
 const avatar=p=>p.avatar?'<img class="portrait" src="'+p.avatar+'" width="150" height="350" alt="Portrait de '+esc(p.name)+'">':'<div class="portrait missing" role="img" aria-label="Portrait indisponible">Portrait<br>à ajouter</div>';
 const identityFields=p=>[['Sexe',p.sex],['Âge',p.age],['Taille',p.height],['Poids',p.weight],['Clan',p.clan],['Naissance',p.birth],['Statut',p.lifeStatus],['Appartenance',p.affiliation],['Fonction',p.role],['Nindo',p.nindo]].filter(([,v])=>typeof v==='string'&&v.trim()).map(([label,v])=>'<dt>'+esc(label)+'</dt><dd>'+esc(v)+'</dd>').join('');
@@ -59,7 +59,7 @@ pages.set('personnages/index.html',layout('Personnages','<p class="kicker">Encyc
 
 for(const p of characters){
  if(p.status==='pending'){
-  pages.set('personnages/'+p.id+'/index.html',layout(p.name,'<div class="crumb"><a href="/personnages/">Personnages</a> / '+esc(p.name)+'</div><article class="reading secondary-profile"><h1>'+esc(p.name)+'</h1><div id="identite" class="identity"><div class="identity-main">'+avatar(p)+'<div><p class="notice">À venir.</p></div></div></div></article>','/personnages/'));
+  pages.set('personnages/'+p.id+'/index.html',layout(p.name,'<div class="crumb"><a href="/personnages/">Personnages</a> / '+esc(p.name)+'</div><article class="reading secondary-profile"><h1>'+esc(p.name)+'</h1><div id="identite" class="identity"><div class="identity-main">'+avatar(p)+'<div><p class="notice">À venir.</p></div></div></div>'+technicalLink(p)+'</article>','/personnages/'));
   continue;
  }
  const md=editorialSource(await (p.hasContent?fs.readFile(p.content,'utf8'):Promise.resolve('## Résumé\n\n*Cette fiche sera rédigée à partir des RPs sources.*')),p);
@@ -87,7 +87,7 @@ for(const p of characters){
  pages.set('personnages/'+p.id+'/index.html',layout(p.name,'<div class="crumb"><a href="/personnages/">Personnages</a> / '+esc(p.name)+'</div><div class="profile-layout"><aside class="profile-side">'+toc+'</aside><article class="reading"><h1>'+esc(p.name)+'</h1>'+readButton(p.id)+'<div id="identite" class="identity"><div class="identity-main">'+avatar(p)+'<div><dl>'+(p.aliases.length?'<dt>Surnom(s)</dt><dd>'+esc(p.aliases.join(', '))+'</dd>':'')+identityFields(p)+(p.affiliationNote?'<dt>Précision sur les appartenances</dt><dd>'+esc(p.affiliationNote)+'</dd>':'')+(p.score===null?'':'<dt>Note narrative générale</dt><dd class="score">'+score(p)+'</dd>')+'</dl></div></div>'+relationsHeader(p,allCharacters,miniAvatars)+'</div>'+(p.hasContent?'':'<p class="notice">Cette fiche ne comporte pas encore de biographie.</p>')+summaryHtml+capabilities(p)+technicalLink(p)+(p.hasContent&&!inlineVisuals?'<section id="visualisations"><h2>Visualisations</h2><div id="charts"></div></section>':'')+restHtml+'<script type="application/json" id="chart-data">'+json+'</script>'+relations+refs+readButton(p.id)+'</article></div>','/personnages/'));
 }
 for(const p of secondary){
- pages.set('personnages/'+p.id+'/index.html',layout(p.name,renderSecondary(p,allCharacters,identityFields,avatar),'/personnages/'));
+ pages.set('personnages/'+p.id+'/index.html',layout(p.name,renderSecondary(p,allCharacters,identityFields,avatar)+technicalLink(p),'/personnages/'));
 }
 // Build only after validating data. Existing archives are never copied.
 await fs.rm(dist,{recursive:true,force:true});await fs.mkdir(dist,{recursive:true});
