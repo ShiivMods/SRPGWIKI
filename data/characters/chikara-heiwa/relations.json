@@ -1,0 +1,295 @@
+{
+  "links": [
+    {
+      "target": "uzumaki-ren",
+      "name": "Uzumaki Ren",
+      "description": "Compagne et foyer affectif ; mort lors du Kakusei, culpabilité et deuil",
+      "importance": 10
+    },
+    {
+      "target": "chikara-tsubomi",
+      "name": "Chikara Tsubomi",
+      "description": "Sœur, carrière médicale et soutien familial",
+      "importance": 9
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "description": "Disciple au sabre, mission de pardon, duel et perte du bras ; miroir de ses principes",
+      "importance": 10
+    },
+    {
+      "target": "chikara-azukiyo",
+      "name": "Chikara Azukiyo",
+      "description": "Prédécesseur et figure presque paternelle",
+      "importance": 9
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "name": "Uzumaki Miyuka",
+      "description": "Ancienne amie, rupture, retrouvailles et vérité sur sa filiation",
+      "importance": 9.8
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "description": "Ancien Hokage puis dirigeant de la rébellion ; confiance prudente",
+      "importance": 9.5
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "description": "Successeure, confiance et mission officieuse",
+      "importance": 9.4
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "description": "Partenaire de mission insulaire ; disparition inquiétante",
+      "importance": 9
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "description": "Interlocutrice déterminante dans son ralliement à la rébellion",
+      "importance": 9
+    },
+    {
+      "target": "chikara-takumi",
+      "name": "Chikara Takumi",
+      "description": "Dôno, médecin et modèle de rassemblement",
+      "importance": 8.5
+    },
+    {
+      "target": "kitto-kazumori",
+      "name": "Kitto Kazumori",
+      "description": "Dôno ; coopération, centre de recherche et sanction disciplinaire",
+      "importance": 8.8
+    },
+    {
+      "target": "kirishitan-fumika",
+      "name": "Kirishitan Fumika",
+      "description": "Dôno nommée, coopération clanique",
+      "importance": 8
+    },
+    {
+      "target": "chikara-hinae",
+      "name": "Chikara Hinae",
+      "description": "Interlocutrice sur l’intégration des Gaikotsu ; lettre tardive",
+      "importance": 8.5
+    },
+    {
+      "target": "gaikotsu-mai",
+      "name": "Gaikotsu Mai",
+      "description": "Jeune Gaikotsu concernée par l’intégration",
+      "importance": 7.5
+    },
+    {
+      "target": "gaikotsu-akiko",
+      "name": "Gaikotsu Akiko",
+      "description": "Jeune Gaikotsu concernée par l’intégration",
+      "importance": 7.5
+    },
+    {
+      "target": "gaikotsu-kaito",
+      "name": "Gaikotsu Kaito",
+      "description": "Jeune Gaikotsu concerné par l’intégration",
+      "importance": 7.5
+    },
+    {
+      "target": "chikara-shirona",
+      "name": "Chikara Shirona",
+      "description": "Nomination à la police et maintien de la section de torture",
+      "importance": 8
+    },
+    {
+      "target": "kitto-kotaro",
+      "name": "Kitto Kotaro",
+      "description": "Démission et reconnaissance des services",
+      "importance": 8
+    },
+    {
+      "target": "uzumaki-universa",
+      "name": "Uzumaki Universa",
+      "description": "Demandes de moyens, Racine et question des nukenin",
+      "importance": 8
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "description": "Jeune détenue, intégration à la Racine sous le nom de Mijuna",
+      "importance": 8.5
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "description": "Savoirs Uzumaki, renseignement et confiance conditionnelle",
+      "importance": 8.5
+    },
+    {
+      "target": "uzumaki-gokoro",
+      "name": "Uzumaki Gokoro",
+      "description": "Informations concernant le Gouverneur",
+      "importance": 8
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Hidetakadan Borodari",
+      "description": "Menace politique et militaire identifiée avant le Kakusei",
+      "importance": 8.5
+    },
+    {
+      "target": "kuromoku-tomohiko",
+      "name": "Kuromoku Tomohiko",
+      "description": "Demande de départ, règle et compromis",
+      "importance": 7
+    },
+    {
+      "target": "abura-yuko",
+      "name": "Abura Yuko",
+      "description": "Interlocutrice dans l’affaire Universa",
+      "importance": 7
+    },
+    {
+      "target": "chikara-liya",
+      "name": "Chikara Liya",
+      "description": "Présente au Lac des Prières",
+      "importance": 6.5
+    },
+    {
+      "target": "chikara-hikaru",
+      "name": "Chikara Hikaru",
+      "description": "Succession au sein des forces spéciales",
+      "importance": 7.5
+    },
+    {
+      "target": "chikara-kotaro",
+      "name": "Chikara Kōtaro",
+      "description": "Convocation pour une identité ANBU",
+      "importance": 7.5
+    },
+    {
+      "target": "uzumaki-tetsuko",
+      "name": "Uzumaki Tetsuko",
+      "description": "Rapport et participation à une mission de renseignement",
+      "importance": 7
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille et proches",
+      "targets": [
+        "uzumaki-ren",
+        "chikara-tsubomi"
+      ]
+    },
+    {
+      "label": "Transmission et conflits",
+      "targets": [
+        "kitto-kyoko",
+        "miwaku-kohana",
+        "hidetakadan-borodari",
+        "chikara-liya"
+      ]
+    },
+    {
+      "label": "Konoha",
+      "targets": [
+        "chikara-azukiyo",
+        "kitto-nami",
+        "chikara-takumi",
+        "kitto-kazumori",
+        "kirishitan-fumika",
+        "chikara-hinae",
+        "gaikotsu-mai",
+        "gaikotsu-akiko",
+        "gaikotsu-kaito",
+        "chikara-shirona",
+        "kitto-kotaro",
+        "uzumaki-universa",
+        "uzumaki-shimazu",
+        "uzumaki-gokoro",
+        "kuromoku-tomohiko",
+        "abura-yuko",
+        "chikara-hikaru",
+        "chikara-kotaro",
+        "uzumaki-tetsuko"
+      ]
+    },
+    {
+      "label": "Rébellion",
+      "targets": [
+        "uzumaki-miyuka",
+        "uzumaki-kimino",
+        "kitto-daiki",
+        "kitto-eiko"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "uzumaki-ren",
+      "label": "Ren",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "kitto-kyoko",
+      "label": "Kyoko",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "label": "Miyuka",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "uzumaki-kimino",
+      "label": "Kimino",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "kitto-nami",
+      "label": "Nami",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "chikara-tsubomi",
+      "label": "Tsubomi",
+      "category": "Affectif",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "chikara-azukiyo",
+      "label": "Azukiyo",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "kitto-daiki",
+      "label": "Daiki",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "kitto-eiko",
+      "label": "Eiko",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 490
+    }
+  ]
+}

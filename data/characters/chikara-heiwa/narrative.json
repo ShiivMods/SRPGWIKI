@@ -1,0 +1,169 @@
+{
+  "scores": {
+    "Construction du personnage": 9.5,
+    "Cohérence psychologique": 9.4,
+    "Évolution idéologique": 9.7,
+    "Profondeur psychologique": 9.5,
+    "Qualité des relations": 9.4,
+    "Complexité morale": 9.6,
+    "Originalité": 9.1,
+    "Symbolisme": 9.3,
+    "Qualité d’écriture": 9.0,
+    "Intégration au lore": 9.6,
+    "Impact narratif": 9.3,
+    "Construction de l’arc narratif à ce jour": 9.4
+  },
+  "scoreProvenance": "Appréciation provisoire des douze critères communs, indépendante du nombre de RPs ou de l’absence de conclusion. Relecture approfondie des scènes décisives et synthèse par sujet, à valider.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "La promesse d’un village uni",
+      "period": "30 ans",
+      "description": "Succession, consultation et transmission du pouvoir.",
+      "rps": 5
+    },
+    {
+      "id": "II",
+      "label": "Gouverner par la discipline",
+      "period": "30 ans",
+      "description": "Ordre, ANBU, formation, tensions et vie privée.",
+      "rps": 14
+    },
+    {
+      "id": "III",
+      "label": "Réformer et protéger",
+      "period": "31 ans",
+      "description": "Droits civils, intégration, renseignement, retour de Kimino et menace du Gouverneur.",
+      "rps": 9
+    },
+    {
+      "id": "IV",
+      "label": "La loi et le pardon",
+      "period": "35 ans",
+      "description": "Démission, nukenin et mission officieuse confiée par Nami.",
+      "rps": 3
+    },
+    {
+      "id": "V",
+      "label": "Le coût de la fidélité",
+      "period": "42 ans",
+      "description": "Perte du bras et de Ren, révélation à Miyuka, remise en cause des règles.",
+      "rps": 1
+    },
+    {
+      "id": "VI",
+      "label": "Un nouveau départ incertain",
+      "period": "43 ans, période récente",
+      "description": "Mission insulaire, choix d’alliance et responsabilités de la rébellion.",
+      "rps": 4
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "values": {
+        "Besoin de discipline": 10,
+        "Sentiment de responsabilité": 9,
+        "Culpabilité": 3,
+        "Confiance dans les institutions": 9
+      }
+    },
+    {
+      "era": "II",
+      "values": {
+        "Besoin de discipline": 10,
+        "Sentiment de responsabilité": 10,
+        "Culpabilité": 4,
+        "Confiance dans les institutions": 9
+      }
+    },
+    {
+      "era": "III",
+      "values": {
+        "Besoin de discipline": 10,
+        "Sentiment de responsabilité": 10,
+        "Culpabilité": 5,
+        "Confiance dans les institutions": 8
+      }
+    },
+    {
+      "era": "IV",
+      "values": {
+        "Besoin de discipline": 9,
+        "Sentiment de responsabilité": 8,
+        "Culpabilité": 5,
+        "Confiance dans les institutions": 7
+      }
+    },
+    {
+      "era": "V",
+      "values": {
+        "Besoin de discipline": 8,
+        "Sentiment de responsabilité": 9,
+        "Culpabilité": 10,
+        "Confiance dans les institutions": 2
+      }
+    },
+    {
+      "era": "VI",
+      "values": {
+        "Besoin de discipline": 8,
+        "Sentiment de responsabilité": 9,
+        "Culpabilité": 9,
+        "Confiance dans les institutions": 3
+      }
+    }
+  ],
+  "diagrams": {
+    "trajectory": {
+      "type": "flow",
+      "items": [
+        [
+          "La promesse d’un village uni",
+          "Succession, consultation et transmission du pouvoir."
+        ],
+        [
+          "Gouverner par la discipline",
+          "Ordre, ANBU, formation, tensions et vie privée."
+        ],
+        [
+          "Réformer et protéger",
+          "Droits civils, intégration, renseignement, retour de Kimino et menace du Gouverneur."
+        ],
+        [
+          "La loi et le pardon",
+          "Démission, nukenin et mission officieuse confiée par Nami."
+        ],
+        [
+          "Le coût de la fidélité",
+          "Perte du bras et de Ren, révélation à Miyuka, remise en cause des règles."
+        ],
+        [
+          "Un nouveau départ incertain",
+          "Mission insulaire, choix d’alliance et responsabilités de la rébellion."
+        ]
+      ]
+    },
+    "tensions": {
+      "type": "flow",
+      "items": [
+        [
+          "Besoin de discipline",
+          "10/10 au départ ; 8/10 à la dernière ère attestée"
+        ],
+        [
+          "Sentiment de responsabilité",
+          "9/10 au départ ; 9/10 à la dernière ère attestée"
+        ],
+        [
+          "Culpabilité",
+          "3/10 au départ ; 9/10 à la dernière ère attestée"
+        ],
+        [
+          "Confiance dans les institutions",
+          "9/10 au départ ; 3/10 à la dernière ère attestée"
+        ]
+      ]
+    }
+  }
+}

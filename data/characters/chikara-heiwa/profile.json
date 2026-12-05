@@ -1,0 +1,33 @@
+{
+  "id": "chikara-heiwa",
+  "name": "Chikara Heiwa",
+  "aliases": [],
+  "clan": "Chikara",
+  "sex": "Féminin",
+  "age": "43 ans",
+  "height": "175 cm",
+  "weight": "70 kg",
+  "affiliation": "Konoha · Rébellion",
+  "role": "Ancienne Hokage, mentor au sabre, membre de la rébellion",
+  "status": "review",
+  "rpsStudied": 36,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1235/Chikara_Heiwa",
+  "capabilities": [
+    [
+      "Kenjutsu",
+      "Katana ; maîtrise basique du Kunai. Maîtrise du sabre et mentorat de Kyoko établis par le duel et la biographie."
+    ],
+    [
+      "Taijutsu",
+      "Phase I, niveau débutant, déclarée. Cette donnée ne mesure pas à elle seule son niveau narratif au sabre."
+    ],
+    [
+      "Fonctions et compétences",
+      "Commandement, administration, rédaction de lois, nomination, négociation, renseignement, formation et stratégie."
+    ],
+    [
+      "Limite physique",
+      "Perte d’un bras lors de son affrontement avec Kyoko, rappelée dans Les anciens liens du nouveau monde ; elle ne se considère plus comme combattante. Aucune affinité élémentaire ni capacité Chikara personnelle déduite automatiquement du clan."
+    ]
+  ]
+}
