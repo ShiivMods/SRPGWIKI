@@ -1,1 +1,91 @@
-[]
+[
+  {
+    "kind": "usage-texte",
+    "actor": {
+      "name": "Gaikotsu Bakura",
+      "profileId": "84"
+    },
+    "message": "1192",
+    "url": "https://shinobi-rpg.ovh/87/p1/entrainement-avec-ichiro-fb.html#Msg1192",
+    "year": null,
+    "technique": {
+      "name": "Hahonryuu no Jutsu",
+      "category": "Suiton",
+      "description": "Bakura fait apparaître une puissante vague d'eau à ses pieds, qui déferle en direction de l'adversaire. Effet décrit dans les RPs ; identifiant et rang officiels non retrouvés."
+    },
+    "note": "Invocation nommée suivie d'une vague déferlant vers Ichiro.",
+    "reviewed": true
+  },
+  {
+    "kind": "usage-texte",
+    "actor": {
+      "name": "Gaikotsu Bakura",
+      "profileId": "84"
+    },
+    "message": "883",
+    "url": "https://shinobi-rpg.ovh/84/p4/le-grand-voyage-partie-3.html#Msg883",
+    "year": null,
+    "technique": {
+      "name": "Hahonryuu no Jutsu",
+      "category": "Suiton",
+      "description": "Bakura fait apparaître une puissante vague d'eau à ses pieds, qui déferle en direction de l'adversaire. Effet décrit dans les RPs ; identifiant et rang officiels non retrouvés."
+    },
+    "note": "Invocation nommée et vague géante créée pendant le duel contre Jin.",
+    "reviewed": true
+  },
+  {
+    "kind": "usage-texte",
+    "actor": {
+      "name": "Gaikotsu Bakura",
+      "profileId": "84"
+    },
+    "message": "6773",
+    "url": "https://shinobi-rpg.ovh/497/p5/traque.html#Msg6773",
+    "year": null,
+    "technique": {
+      "name": "Bochi no Jutsu",
+      "category": "Gaikotsu",
+      "description": "Des squelettes enterrés émergent du sol et tentent d'immobiliser l'adversaire. La scène se déroule dans un village autrefois dévasté où de nombreux corps sont ensevelis. Effet décrit en RP ; identifiant et rang officiels non retrouvés."
+    },
+    "note": "Invocation nommée : des dizaines de squelettes émergent du sol pour tenter d'immobiliser Hatsuharu.",
+    "reviewed": true
+  },
+  {
+    "kind": "usage-texte",
+    "actor": {
+      "name": "Gaikotsu Bakura",
+      "profileId": "84"
+    },
+    "message": "15970",
+    "url": "https://shinobi-rpg.ovh/1382/p4/une-bataille-en-approche.html#Msg15970",
+    "year": null,
+    "technique": {
+      "id": "837",
+      "category": "Kenjutsu",
+      "name": "Keiken, l'épée de lumière",
+      "rank": "Rang A",
+      "description": "Cette épée n'est forgée que dans un but précis ; tuer les Kenketsu. Bakura s'est rapprochée du meilleur forgeron du Yuukan pour créer une arme unique permettant de capter la lumière du soleil. Selon la dose du Chakra, la lame peut dégager une lumière intense ou devenir totalement invisible. Cette arme unique est forgée à partir du métal du sabre de son amie, Chikara Hinae."
+    },
+    "note": "Bakura saisit la lame reforgée de Hinae et s'engage face au Prince ; le sabre est nommé Keiken dans le même message.",
+    "reviewed": true
+  },
+  {
+    "kind": "usage-texte",
+    "actor": {
+      "name": "Gaikotsu Bakura",
+      "profileId": "84"
+    },
+    "message": "3919",
+    "url": "https://shinobi-rpg.ovh/256/p4/voyage-au-pays-du-yeti.html#Msg3919",
+    "year": null,
+    "technique": {
+      "id": "120",
+      "category": "Suiton",
+      "name": "Suirou no Jutsu",
+      "rank": "Rang B",
+      "description": "Le ninja emprisonne son ennemi dans une prison d'eau très dense dans laquelle la cible est en apnée. Pour garder son adversaire dans cette prison dont il est presque impossible de sortir, le ninja doit toujours garder un contact physique avec l'eau dont elle est composée."
+    },
+    "note": "Bakura invoque explicitement Suirou no Jutsu afin d'englober Hinae d'eau sans la blesser.",
+    "reviewed": true
+  }
+]

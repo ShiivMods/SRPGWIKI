@@ -1,7 +1,10 @@
 {
   "id": "gaikotsu-bakura",
   "name": "Gaikotsu Bakura",
-  "aliases": [],
+  "aliases": [
+    "Baku",
+    "La fille de l'eau"
+  ],
   "profileUrl": "https://shinobi-rpg.ovh/profil/84/Gaikotsu_Bakura",
   "clan": "Gaikotsu",
   "sex": "Féminin",
@@ -15,11 +18,11 @@
   "capabilities": [
     [
       "Affinités",
-      "Suiton : Suirou no Jutsu, Suishi no Jutsu, Kamikari no Jutsu, Teppoudama no Jutsu, Mizuruki no Jutsu, Mizumuchi Ni Jutsu, Goshokuzame no Jutsu, Amamizu no Jutsu, Kirigakure no Jutsu, Suishou no Jutsu, KizameTama no Jutsu, Kihousou no Jutsu, Mizuhareru no Jutsu, Ryukami no Jutsu, Iki no Jutsu et Houmatsu Rappa."
+      "Suiton : Suirou no Jutsu, Suishi no Jutsu, Kamikari no Jutsu, Teppoudama no Jutsu, Mizuruki no Jutsu, Mizumuchi Ni Jutsu, Goshokuzame no Jutsu, Amamizu no Jutsu, Kirigakure no Jutsu, Suishou no Jutsu, KizameTama no Jutsu, Kihousou no Jutsu, Mizuhareru no Jutsu, Ryukami no Jutsu, Iki no Jutsu et Houmatsu Rappa. Hahonryuu no Jutsu (attesté par le texte ; rang non établi)."
     ],
     [
       "Capacités héréditaires (Gaikotsu)",
-      "Kyojin' no Jutsu (géant d'ossements) attesté à Cha ; elle déclarait n'avoir aucun don héréditaire durant sa formation. Les circonstances précises de l'acquisition ne sont pas établies."
+      "Bochi no Jutsu (squelettes émergeant du sol, attesté dans Traque) puis Kyojin' no Jutsu (géant d'ossements déclaré à Cha) ; elle déclarait n'avoir aucun don héréditaire durant sa formation. Les circonstances précises de l'acquisition ne sont pas établies."
     ],
     [
       "Senseur",
@@ -31,7 +34,7 @@
     ],
     [
       "Kenjutsu",
-      "Maniement du sabre revendiqué et décrit en RP ; lame de Hinae conservée jusqu'au récit de la chute du Prince."
+      "Keiken, l'épée de lumière (rang A), forgée à partir du métal de la lame de Hinae ; maniement du sabre attesté. L'arme est décrite comme capable de capter la lumière du soleil ; ceci ne démontre pas une affinité Hikariton personnelle."
     ],
     [
       "Irou Jutsu",
