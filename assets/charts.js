@@ -14,7 +14,7 @@ if(d.corpus){
 }
 function extraBars(title,items,max,caption){
  if(!items?.length)return;
- const p=panel(title,title==='Importance narrative des relations'?'relation-importance':'era-counts');
+ const p=panel(title,'relation-importance');
  for(const item of items){const row=node('div',null,p);row.className='bar-row';node('span',item.label,row);const t=node('div',null,row);t.className='track';const b=node('i',null,t);b.style.width=(item.value/max*100)+'%';node('span',fmt(item.value)+(max===10?' / 10':''),row);if(item.detail){const sub=node('p',item.detail,row);sub.className='bar-description';}}
  node('small',caption,p);
 }

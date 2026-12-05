@@ -133,27 +133,10 @@ test('le statut lu est réversible, persistant et synchronisé dans le navigateu
  assert.equal(d.buttons[1]['aria-pressed'],'true');assert.match(d.buttons[0].nextElementSibling.textContent,/indisponible/);
 });
 
-import {countEraReferences,renderEraCounts} from './era-counts.mjs';
-test('répartition par ère : références explicites, datation unique, ambiguïtés et doublons',()=>{
- const eras=[{id:'I',label:'Début',period:'Ans -4 à -2'},{id:'II',label:'Suite',period:'Ans -2 à 0'},{id:'III',label:'Fin',period:'An 8'}];
- const refs=[{id:'1',era:'Ère I',year:-2},{id:'2',year:-3},{id:'3',year:-2},{id:'4',era:'II'},{id:'5',year:8},{id:'5',year:8},{id:'6',year:6},{id:'7',era:'Souvenir',year:-3}].map(r=>({...r,title:r.id,url:'https://example.com/'+r.id}));
- const result=countEraReferences(eras,refs);
- assert.deepEqual(result.rows.map(e=>e.rps),[2,1,1]);
- assert.equal(result.total,7);assert.equal(result.unassigned.length,3);
- assert.match(renderEraCounts(result),/4 \/ 7 références distinctes classées/);
- assert.doesNotMatch(renderEraCounts(result),/NaN|undefined|>ND</);
-});
-test('les fiches principales disposent toutes de la répartition des RPs',()=>{
+test('aucune fiche principale ne présente le graphique de répartition des RPs',()=>{
  const index=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');
  for(const [,id] of index.matchAll(/data-reading-entry="([^"]+)"/g)){
   const html=readFileSync(new URL('../dist/personnages/'+id+'/index.html',import.meta.url),'utf8');
-  assert.equal((html.match(/id="repartition-rps"/g)||[]).length,1,id);
-  assert.match(html,/href="#repartition-rps"/);
- }
- for(const [id,counts] of [['chikara-sora',[6,8,6,2,1]],['kirishitan-fumika',[4,8,3,3,2]]]){
-  const n=JSON.parse(readFileSync(new URL('../data/characters/'+id+'/narrative.json',import.meta.url),'utf8'));
-  const r=JSON.parse(readFileSync(new URL('../data/characters/'+id+'/references.json',import.meta.url),'utf8'));
-  const result=countEraReferences(n.eras,r);
-  assert.deepEqual(result.rows.map(e=>e.rps),counts);assert.equal(result.unassigned.length,0);
+  assert.doesNotMatch(html,/id="repartition-rps"|href="#repartition-rps"|data-viz="era-counts"|Répartition des RPs par ère/,id);
  }
 });

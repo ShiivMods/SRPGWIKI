@@ -6,7 +6,6 @@ import {markdown,esc} from './markdown.mjs';
 import {editorialSource,renderEditorial,relationsHeader} from './editorial.mjs';
 import {loadSecondary,renderSecondary} from './secondary.mjs';
 import {readButton} from './reading.mjs';
-import {countEraReferences,renderEraCounts} from './era-counts.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const dir=path.join(root,'data','characters'), dist=path.join(root,'dist');
 const read=async p=>JSON.parse(await fs.readFile(p,'utf8'));
@@ -53,8 +52,6 @@ pages.set('personnages/index.html',layout('Personnages','<p class="kicker">Encyc
 for(const p of characters){
  const md=editorialSource(await (p.hasContent?fs.readFile(p.content,'utf8'):Promise.resolve('## Résumé\n\n*Cette fiche sera rédigée à partir des RPs sources.*')),p);
  const inlineVisuals=md.includes('[[viz:');
- const eraDistribution=countEraReferences(p.n.eras??[],p.refs);
- const eraChart=renderEraCounts(eraDistribution);
  // The editorial summary is placed before the visualizations, immediately after identity.
  const summaryHeading=/^#{1,6}\s+Résumé\s*$/im;
  const source=summaryHeading.test(md)?md:'## Résumé\n\n*Résumé à intégrer.*\n\n'+md;
@@ -68,14 +65,14 @@ for(const p of characters){
  const restHtml=renderEditorial(article.html.slice(0,start)+article.html.slice(end),p,allCharacters).replace(/<div data-viz="era-counts"><\/div>/g,'');
  const summaryIds=new Set([summary.id,...article.toc.slice(summaryIndex+1,following?article.toc.indexOf(following):undefined).map(h=>h.id)]);
  const linkHeading=h=>'<a class="depth-'+h.level+'" href="#'+h.id+'">'+esc(h.label)+'</a>';
- const toc='<nav class="toc" aria-label="Sommaire de la fiche"><h2>Sommaire</h2><a href="#identite">Identité</a>'+article.toc.filter(h=>summaryIds.has(h.id)).map(linkHeading).join('')+'<a href="#capacites-connues">Capacités connues</a>'+(eraChart?'<a href="#repartition-rps">Répartition des RPs par ère</a>':'')+(inlineVisuals||!p.hasContent?'':'<a href="#visualisations">Visualisations</a>')+article.toc.filter(h=>!summaryIds.has(h.id)).map(linkHeading).join('')+(p.refs.length?'<a href="#references">Références RP</a>':'')+'</nav>';
+ const toc='<nav class="toc" aria-label="Sommaire de la fiche"><h2>Sommaire</h2><a href="#identite">Identité</a>'+article.toc.filter(h=>summaryIds.has(h.id)).map(linkHeading).join('')+'<a href="#capacites-connues">Capacités connues</a>'+(inlineVisuals||!p.hasContent?'':'<a href="#visualisations">Visualisations</a>')+article.toc.filter(h=>!summaryIds.has(h.id)).map(linkHeading).join('')+(p.refs.length?'<a href="#references">Références RP</a>':'')+'</nav>';
  const keys=rows=>[...new Set(rows.flatMap(x=>Object.keys(x.values)))];
  const observed=rows=>rows.filter(x=>Number.isInteger(x.year)).map(x=>({...x,carried:[]}));
  const chartData={inlineVisuals,customCharts:p.n.charts||{},early:observed(p.n.early||[]),psychologyObserved:observed(p.n.psychology),ideologyObserved:observed(p.i.timeline),relationDetails:p.r.links,corpus:null,relationImportance:p.r.links.filter(x=>isScore(x.importance)).map(x=>({label:x.name||x.target,value:x.importance})),currentYear:p.i.currentYear??null,criteria:method.criteria.map(k=>({label:k,value:p.n.scores[k]??null})),axes:method.axes,current:p.i.current,ideology:annual(p.i.timeline,method.axes),psychology:annual(p.n.psychology,keys(p.n.psychology)),relations:annual(p.r.timeline,keys(p.r.timeline)),eras:{ideology:p.i.timeline.filter(x=>!Number.isInteger(x.year)),psychology:p.n.psychology.filter(x=>!Number.isInteger(x.year)),relations:p.r.timeline.filter(x=>!Number.isInteger(x.year))}};
  const json=JSON.stringify(chartData).replace(/</g,'\\u003c').replace(/&/g,'\\u0026');
  const refs=p.refs.length?'<section id="references"><h2>Références RP</h2><ol>'+p.refs.map(x=>'<li'+(x.id?' id="rp-'+esc(x.id)+'"':'')+'><a href="'+esc(x.url)+'">'+esc(x.title)+'</a>'+(Number.isInteger(x.year)?' · An '+x.year:'')+(x.era?' · '+esc(x.era):'')+'</li>').join('')+'</ol></section>':'';
  const relations=p.r.links.length&&!inlineVisuals?'<section><h2>Relations indexées</h2><ul>'+p.r.links.map(x=>{const target=allCharacters.find(y=>y.id===x.target);return '<li>'+(target?'<a href="/personnages/'+target.id+'/">'+esc(target.name)+'</a>':esc(x.name||x.target))+' : '+esc(x.description||'')+'</li>';}).join('')+'</ul></section>':'';
- pages.set('personnages/'+p.id+'/index.html',layout(p.name,'<div class="crumb"><a href="/personnages/">Personnages</a> / '+esc(p.name)+'</div><div class="profile-layout"><aside class="profile-side">'+toc+'</aside><article class="reading"><h1>'+esc(p.name)+'</h1>'+readButton(p.id)+'<div id="identite" class="identity"><div class="identity-main">'+avatar(p)+'<div><dl>'+(p.aliases.length?'<dt>Surnom(s)</dt><dd>'+esc(p.aliases.join(', '))+'</dd>':'')+identityFields(p)+(p.affiliationNote?'<dt>Précision sur les appartenances</dt><dd>'+esc(p.affiliationNote)+'</dd>':'')+(p.score===null?'':'<dt>Note narrative générale</dt><dd class="score">'+score(p)+'</dd>')+'</dl></div></div>'+relationsHeader(p,allCharacters,miniAvatars)+'</div>'+(p.hasContent?'':'<p class="notice">Cette fiche ne comporte pas encore de biographie.</p>')+summaryHtml+capabilities(p)+eraChart+(p.hasContent&&!inlineVisuals?'<section id="visualisations"><h2>Visualisations</h2><div id="charts"></div></section>':'')+restHtml+'<script type="application/json" id="chart-data">'+json+'</script>'+relations+refs+readButton(p.id)+'</article></div>','/personnages/'));
+ pages.set('personnages/'+p.id+'/index.html',layout(p.name,'<div class="crumb"><a href="/personnages/">Personnages</a> / '+esc(p.name)+'</div><div class="profile-layout"><aside class="profile-side">'+toc+'</aside><article class="reading"><h1>'+esc(p.name)+'</h1>'+readButton(p.id)+'<div id="identite" class="identity"><div class="identity-main">'+avatar(p)+'<div><dl>'+(p.aliases.length?'<dt>Surnom(s)</dt><dd>'+esc(p.aliases.join(', '))+'</dd>':'')+identityFields(p)+(p.affiliationNote?'<dt>Précision sur les appartenances</dt><dd>'+esc(p.affiliationNote)+'</dd>':'')+(p.score===null?'':'<dt>Note narrative générale</dt><dd class="score">'+score(p)+'</dd>')+'</dl></div></div>'+relationsHeader(p,allCharacters,miniAvatars)+'</div>'+(p.hasContent?'':'<p class="notice">Cette fiche ne comporte pas encore de biographie.</p>')+summaryHtml+capabilities(p)+(p.hasContent&&!inlineVisuals?'<section id="visualisations"><h2>Visualisations</h2><div id="charts"></div></section>':'')+restHtml+'<script type="application/json" id="chart-data">'+json+'</script>'+relations+refs+readButton(p.id)+'</article></div>','/personnages/'));
 }
 for(const p of secondary){
  pages.set('personnages/'+p.id+'/index.html',layout(p.name,renderSecondary(p,allCharacters,identityFields,avatar),'/personnages/'));
