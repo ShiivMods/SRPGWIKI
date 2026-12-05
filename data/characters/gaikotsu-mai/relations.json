@@ -1,0 +1,260 @@
+{
+  "links": [
+    {
+      "target": "chikara-hinae",
+      "name": "Chikara Hinae",
+      "description": "Mère adoptive et repère moral",
+      "importance": 10
+    },
+    {
+      "target": "gaikotsu-kaito",
+      "name": "Gaikotsu Kaito",
+      "description": "Cousin et recherche du passé",
+      "importance": 9.5
+    },
+    {
+      "target": "gaikotsu-akiko",
+      "name": "Gaikotsu Akiko",
+      "description": "Cousine à protéger puis possible adversaire",
+      "importance": 10
+    },
+    {
+      "target": "gaikotsu-yuki",
+      "name": "Gaikotsu Yuki",
+      "description": "Cousine défendue à l'académie",
+      "importance": 8
+    },
+    {
+      "target": "uzumaki-ki",
+      "name": "Uzumaki Kï",
+      "description": "Premier amour et image reprise par l'ombre",
+      "importance": 9.5
+    },
+    {
+      "target": "chikara-sora",
+      "name": "Chikara Sora",
+      "description": "Amie et confidente",
+      "importance": 9.5
+    },
+    {
+      "target": "uzumaki-tetsuko",
+      "name": "Uzumaki Tetsuko",
+      "description": "Amie et camarade d'entraînement",
+      "importance": 8.5
+    },
+    {
+      "target": "kirishitan-fumika",
+      "name": "Kirishitan Fumika",
+      "description": "Amie et interlocutrice",
+      "importance": 7
+    },
+    {
+      "target": "uzumaki-kenshin",
+      "name": "Uzumaki Kenshin",
+      "description": "Recueillement et traditions",
+      "importance": 7.5
+    },
+    {
+      "target": "chikara-oni",
+      "name": "Chikara Oni",
+      "description": "Interlocuteur sur la mort",
+      "importance": 7
+    },
+    {
+      "target": "kirishitan-utsuro",
+      "name": "Kirishitan Utsuro",
+      "description": "Confidences sur le massacre",
+      "importance": 7.5
+    },
+    {
+      "target": "chikara-ishizu",
+      "name": "Chikara Ishizu",
+      "description": "Sensei et accompagnement",
+      "importance": 9
+    },
+    {
+      "target": "kitto-harunobu",
+      "name": "Kitto Harunobu",
+      "description": "Camarade d'équipe",
+      "importance": 7
+    },
+    {
+      "target": "chikara-takumi",
+      "name": "Chikara Takumi",
+      "description": "Médecin et figure de bienveillance",
+      "importance": 8
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "description": "Camarade puis médecin de réadaptation",
+      "importance": 10
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "description": "Étude des manifestations du pouvoir",
+      "importance": 8.5
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "description": "Soins, Hinae et Konoha",
+      "importance": 8.5
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "description": "Recherche médicale puis adversaire",
+      "importance": 9
+    },
+    {
+      "target": "kitto-jiken",
+      "name": "Kitto Jiken",
+      "description": "Camarade devenu adversaire",
+      "importance": 9.5
+    },
+    {
+      "target": "kirishitan-azami",
+      "name": "Kirishitan Azami",
+      "description": "Mission et convalescence",
+      "importance": 8
+    },
+    {
+      "target": "kitto-yuto",
+      "name": "Kitto Yüto",
+      "description": "Camarade qu'elle tente de protéger",
+      "importance": 8.5
+    },
+    {
+      "target": "chikara-seishiro",
+      "name": "Chikara Seishiro",
+      "description": "Ancien camarade devenu rebelle",
+      "importance": 8.5
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Hidetakadan Borodari",
+      "description": "Souverain, figure filiale et reconstruction",
+      "importance": 10
+    },
+    {
+      "target": "byakuren-renzo",
+      "name": "Byakuren Renzō",
+      "description": "Combattant impérial",
+      "importance": 7
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille",
+      "targets": [
+        "chikara-hinae",
+        "gaikotsu-kaito",
+        "gaikotsu-akiko",
+        "gaikotsu-yuki"
+      ]
+    },
+    {
+      "label": "Amour et amitiés",
+      "targets": [
+        "uzumaki-ki",
+        "chikara-sora",
+        "uzumaki-tetsuko",
+        "kirishitan-fumika",
+        "uzumaki-kenshin",
+        "chikara-oni",
+        "kirishitan-utsuro"
+      ]
+    },
+    {
+      "label": "Formation et anciens camarades",
+      "targets": [
+        "chikara-ishizu",
+        "kitto-harunobu",
+        "chikara-takumi",
+        "kitto-daiki",
+        "uzumaki-shimazu",
+        "kitto-nami",
+        "kitto-eiko",
+        "kitto-jiken",
+        "kirishitan-azami",
+        "kitto-yuto",
+        "chikara-seishiro"
+      ]
+    },
+    {
+      "label": "Empire",
+      "targets": [
+        "hidetakadan-borodari",
+        "byakuren-renzo"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "chikara-hinae",
+      "label": "Hinae",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "label": "Borodari",
+      "category": "Affectif",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "gaikotsu-akiko",
+      "label": "Akiko",
+      "category": "Affectif",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "gaikotsu-kaito",
+      "label": "Kaito",
+      "category": "Affectif",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "uzumaki-ki",
+      "label": "Kï",
+      "category": "Affectif",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "chikara-sora",
+      "label": "Sora",
+      "category": "Affectif",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "kitto-daiki",
+      "label": "Daiki",
+      "category": "Fondateur",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "chikara-ishizu",
+      "label": "Ishizu",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "kitto-jiken",
+      "label": "Jiken",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 490
+    }
+  ]
+}

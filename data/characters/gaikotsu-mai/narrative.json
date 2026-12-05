@@ -1,0 +1,185 @@
+{
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9.3,
+    "Évolution idéologique": 9.5,
+    "Profondeur psychologique": 9.4,
+    "Qualité des relations": 9.5,
+    "Complexité morale": 9.6,
+    "Originalité": 9.3,
+    "Symbolisme": 9.6,
+    "Qualité d’écriture": 9,
+    "Intégration au lore": 9.2,
+    "Impact narratif": 9.1,
+    "Construction de l’arc narratif à ce jour": 9.2
+  },
+  "scoreProvenance": "Nouvelle appréciation provisoire sur les scènes examinées.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "Les survivants de Kiri",
+      "period": "Avant le Kakusei",
+      "description": "Massacre, Hinae, mémoire des ancêtres et premières rencontres."
+    },
+    {
+      "id": "II",
+      "label": "La voix et le premier amour",
+      "period": "Avant le Kakusei",
+      "description": "Vocation musicale, Kï, Fumika, recueillement et rupture."
+    },
+    {
+      "id": "III",
+      "label": "Protéger les siens",
+      "period": "Avant le Kakusei",
+      "description": "Kaito, Akiko, Yuki, amitié avec Sora et limites de la protection."
+    },
+    {
+      "id": "IV",
+      "label": "Devenir kunoïchi",
+      "period": "Avant le Kakusei",
+      "description": "Choix de la carrière, assistance aux civils, Ishizu et missions."
+    },
+    {
+      "id": "V",
+      "label": "Les secrets du passé",
+      "period": "Avant le Kakusei",
+      "description": "Recherches sur les Keroro, Hinae, Kaito et manifestations de l'ombre."
+    },
+    {
+      "id": "VI",
+      "label": "La cécité et l'ombre",
+      "period": "Autour de l'an 0",
+      "description": "Disparitions inquiétantes, intoxication, rééducation et lutte intérieure."
+    },
+    {
+      "id": "VII",
+      "label": "L'instrument de l'Empire",
+      "period": "Après le Kakusei",
+      "description": "Reconstruction, masque, Meiton et Code du Juste Pouvoir."
+    },
+    {
+      "id": "VIII",
+      "label": "Les fidélités à l'épreuve",
+      "period": "An 8",
+      "description": "Train impérial, anciens camarades, Borodari et mission familiale."
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "values": {
+        "Attachement familial": 10,
+        "Sentiment d'impuissance": 7,
+        "Maîtrise de soi": 5,
+        "Besoin de reconnaissance": 8
+      }
+    },
+    {
+      "era": "II",
+      "values": {
+        "Attachement familial": 9,
+        "Sentiment d'impuissance": 7,
+        "Maîtrise de soi": 5,
+        "Besoin de reconnaissance": 9
+      }
+    },
+    {
+      "era": "III",
+      "values": {
+        "Attachement familial": 10,
+        "Sentiment d'impuissance": 8,
+        "Maîtrise de soi": 4,
+        "Besoin de reconnaissance": 8
+      }
+    },
+    {
+      "era": "IV",
+      "values": {
+        "Attachement familial": 10,
+        "Sentiment d'impuissance": 8,
+        "Maîtrise de soi": 6,
+        "Besoin de reconnaissance": 8
+      }
+    },
+    {
+      "era": "V",
+      "values": {
+        "Attachement familial": 10,
+        "Sentiment d'impuissance": 9,
+        "Maîtrise de soi": 4,
+        "Besoin de reconnaissance": 8
+      }
+    },
+    {
+      "era": "VI",
+      "values": {
+        "Attachement familial": 10,
+        "Sentiment d'impuissance": 10,
+        "Maîtrise de soi": 5,
+        "Besoin de reconnaissance": 8
+      }
+    },
+    {
+      "era": "VII",
+      "values": {
+        "Attachement familial": 6,
+        "Sentiment d'impuissance": 4,
+        "Maîtrise de soi": 9,
+        "Besoin de reconnaissance": 9
+      }
+    },
+    {
+      "era": "VIII",
+      "values": {
+        "Attachement familial": 7,
+        "Sentiment d'impuissance": 7,
+        "Maîtrise de soi": 9,
+        "Besoin de reconnaissance": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "shadow": {
+      "type": "flow",
+      "items": [
+        [
+          "La musique",
+          "Mémoire et expression de soi"
+        ],
+        [
+          "L'ombre",
+          "Peur de la perte de contrôle"
+        ],
+        [
+          "La cécité",
+          "Réadaptation et lutte intérieure"
+        ],
+        [
+          "Le Meiton et le masque",
+          "Maîtrise et fonction impériale"
+        ]
+      ]
+    },
+    "family": {
+      "type": "flow",
+      "items": [
+        [
+          "Chikara Hinae",
+          "Protection et refus de reproduire les violences"
+        ],
+        [
+          "Gaikotsu Mai",
+          "Reconnaissance et fidélité choisie"
+        ],
+        [
+          "Hidetakadan Borodari",
+          "Reconstruction et devoir impérial"
+        ],
+        [
+          "La mission de l'an 8",
+          "Conflit potentiel entre deux fidélités"
+        ]
+      ]
+    }
+  }
+}
