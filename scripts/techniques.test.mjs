@@ -12,3 +12,19 @@ test('full page: only message content, correctly attributed',()=>{const html='<d
 test('affinity families and Katon variants',()=>{for(const c of ['Doton','Futon','Katon','Raiton','Suiton'])assert.equal(groupFor(c),'Affinités de base');assert.deepEqual(classifyTechnique({category:'Mokuton',name:'Test'},['Kirishitan']),{category:'Mokuton',group:'Affinités rares ou héréditaires',variant:null,clan:'Kirishitan'});assert.equal(classifyTechnique({category:'Katon-Hito',name:'Test'}).variant,'Hito');assert.equal(classifyTechnique({category:'Raiton',name:'[U] Katon Shiro'}).category,'Katon');assert.equal(classifyTechnique({category:'Raiton',name:'[U] Katon Shiro'}).variant,'Shiro');assert.deepEqual(['Kinjutsu','Rang S','Rang A','Rang D','Rang C','Rang B','Talent'].sort((a,b)=>rankOrder(a)-rankOrder(b)),['Rang D','Rang C','Rang B','Rang A','Rang S','Kinjutsu','Talent']);});
 
  test('additional attested affinities and clan categories',()=>{for(const category of ['Meiton','Kijiton','Mokuton'])assert.equal(groupFor(category),'Affinités rares ou héréditaires');assert.equal(groupFor('Kugutsu'),'Techniques spécialisées');assert.equal(groupFor('Abura'),'Capacités héréditaires');});
+
+import {techniquePages} from './techniques.mjs';
+test('full effects are readable outside the detail link, including individual profiles',()=>{
+ const description='Effet fictif. '.repeat(60)+'Fin intégrale <test>.';
+ const rows=validateEvidence([{kind:'usage-rp',actor:{name:'Personnage Test',profileId:'999999'},message:'1',url:'https://shinobi-rpg.ovh/999999/p1/exemple.html',technique:{id:'900001',category:'Doton',name:'Exemple fictif',rank:'Rang C',description}}]);
+ const pages=new Map(),characters=[{id:'personnage-test',name:'Personnage Test',aliases:[],profileUrl:'https://shinobi-rpg.ovh/profil/999999/Test'}];
+ techniquePages(rows,characters,(_,body)=>'<head></head>'+body,pages);
+ const category=pages.get('techniques/affinites-de-base/doton/index.html');
+ const personal=pages.get('personnages/personnage-test/techniques/index.html');
+ assert.ok(category.includes('<article class="tx-card"'));
+ assert.ok(category.includes('Fin intégrale &lt;test&gt;.'));
+ assert.ok(category.includes('class="tx-detail-link"'));
+ assert.ok(category.indexOf('class="tx-effect"')<category.indexOf('class="tx-detail-link"'));
+ assert.ok(personal.includes('Fin intégrale &lt;test&gt;.'));
+ assert.ok(!category.includes('<a class="tx-card"'));
+});
