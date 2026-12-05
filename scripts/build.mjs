@@ -1,0 +1,52 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {mean,annual,validateData,isScore} from './model.mjs';
+import {markdown,esc} from './markdown.mjs';
+const root=fileURLToPath(new URL('../',import.meta.url));
+const dir=path.join(root,'data','characters'), dist=path.join(root,'dist');
+const read=async p=>JSON.parse(await fs.readFile(p,'utf8'));
+const exists=async p=>fs.access(p).then(()=>true,()=>false);
+const method=await read(path.join(root,'data','methodology.json'));
+const characters=[];
+for(const entry of await fs.readdir(dir,{withFileTypes:true})){
+ if(!entry.isDirectory())continue;
+ const folder=path.join(dir,entry.name),p=await read(path.join(folder,'profile.json'));
+ if(p.id!==entry.name)throw new Error('Dossier incohérent : '+entry.name);
+ const n=await read(path.join(folder,'narrative.json')),i=await read(path.join(folder,'ideology.json')),r=await read(path.join(folder,'relations.json')),refs=await read(path.join(folder,'references.json'));
+ validateData(p,n,i,r,refs,method);
+ const content=path.join(root,'content','characters',p.id+'.md'), hasContent=await exists(content);
+ if(p.status==='validated'&&(!hasContent||mean(n.scores,method.criteria)===null||p.rpsStudied===null))throw new Error(p.name+': validation incomplète');
+ let avatar=null;for(const ext of ['webp','png','jpg','jpeg'])if(await exists(path.join(root,'assets','avatars',p.id+'.'+ext))){avatar='/assets/avatars/'+p.id+'.'+ext;break;}
+ characters.push({...p,n,i,r,refs,avatar,hasContent,content,score:mean(n.scores,method.criteria)});
+}
+characters.sort((a,b)=>a.name.localeCompare(b.name,'fr'));
+const statuses={pending:'Analyse à intégrer',review:'Analyse en cours de validation',validated:'Analyse validée'};
+const nav=[['/','Accueil'],['/personnages/','Personnages'],['/methodologie/','Méthodologie']];
+const layout=(title,body,current='')=>'<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+' | Wiki SRPG</title><link rel="stylesheet" href="/assets/style.css"><script defer src="/assets/charts.js"></script><script defer src="/assets/site.js"></script></head><body><a class="skip" href="#main">Aller au contenu</a><header><div class="masthead"><a class="brand" href="/">SRPG <span>•</span> WIKI</a><span class="subtitle">Encyclopédie narrative</span></div><nav aria-label="Navigation principale">'+nav.map(([url,label])=>'<a href="'+url+'"'+(current===url?' aria-current="page"':'')+'>'+label+'</a>').join('')+'</nav></header><main id="main">'+body+'</main><footer>Wiki communautaire indépendant de Shinobi RPG · Lecture seule · <a href="/methodologie/">Principes éditoriaux</a></footer></body></html>';
+const avatar=p=>p.avatar?'<img class="portrait" src="'+p.avatar+'" width="150" height="350" alt="Portrait de '+esc(p.name)+'">':'<div class="portrait missing" role="img" aria-label="Portrait indisponible">Portrait<br>à ajouter</div>';
+const score=p=>p.score===null?'Non renseignée':p.score.toLocaleString('fr-FR',{minimumFractionDigits:1,maximumFractionDigits:1})+' / 10';
+const index=characters.map(p=>'<li class="index-entry" data-name="'+esc([p.name,...p.aliases].join(' ').toLowerCase())+'"><a href="/personnages/'+p.id+'/">'+esc(p.name)+'</a><span>'+esc(statuses[p.status])+'</span></li>').join('');
+const pages=new Map();
+pages.set('index.html',layout('Accueil','<section class="intro"><p class="kicker">Archives du Yuukan</p><h1>Wiki SRPG</h1><p class="lead">Une encyclopédie consacrée aux personnages, aux récits et à l’univers de Shinobi RPG.</p><p>Explorer les trajectoires individuelles, les idéologies et les relations qui façonnent le récit, en distinguant les sources des interprétations.</p><a class="action" href="/personnages/">Consulter les personnages →</a></section><section class="home-section"><h2>Le corpus</h2><p>'+characters.length+' fiches prévues · '+characters.filter(p=>p.status==='validated').length+' analyses validées.</p><h2>Explorer à terme</h2><p>Chronologie, organisations, nations, événements, divinités, concepts, cartes, relations et index des RPs.</p><p><a href="/methodologie/">Découvrir la méthodologie commune</a></p></section>','/'));
+pages.set('personnages/index.html',layout('Personnages','<p class="kicker">Encyclopédie</p><h1>Personnages</h1><p>Les premières fiches sont préparées pour recevoir les analyses originales. Les archives de travail ne sont pas publiées automatiquement.</p><label for="search">Rechercher un personnage</label><input id="search" type="search" placeholder="Nom ou surnom" autocomplete="off"><p id="search-count" aria-live="polite"></p><ul class="index-list">'+index+'</ul>','/personnages/'));
+const list=arr=>'<ol>'+arr.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>';
+pages.set('methodologie/index.html',layout('Méthodologie','<article class="reading"><h1>Méthodologie des analyses</h1><h2>Rigueur narrative</h2><p>Les faits établis dans les RPs, les perceptions des personnages, les interprétations, les hypothèses et les incertitudes sont distingués. Les projets d’épilogue sont exclus du corpus publié. Aucune conclusion n’est présumée. Le rôle de chaque personnage est apprécié selon le contexte réel, sans centrage systématique ni anonymisation.</p><h2>Axes idéologiques</h2>'+list(method.axes)+'<p>Chaque axe est noté sur 10. Les années sans observation reprennent la dernière valeur connue, sans inventer une année pour une ère non datée. Une valeur reportée est une convention graphique, non une affirmation narrative.</p><h2>Critères narratifs</h2>'+list(method.criteria)+'<p>Moyenne arithmétique non pondérée des douze critères, arrondie au dixième. Une note incomplète ne produit pas de moyenne. Le nombre de RPs, la puissance, le statut politique et l’absence de conclusion ne sont pas des avantages ni des pénalités.</p><h2>Organisation des analyses</h2>'+list(method.sections)+'</article>','/methodologie/'));
+const template=await fs.readFile(path.join(root,'content','character-template.md'),'utf8');
+for(const p of characters){
+ const md=await (p.hasContent?fs.readFile(p.content,'utf8'):Promise.resolve(template));
+ const article=markdown(md,characters,p.id);
+ const toc='<nav class="toc" aria-label="Sommaire de la fiche"><h2>Sommaire</h2><a href="#identite">Identité</a><a href="#visualisations">Visualisations</a>'+article.toc.map(h=>'<a class="depth-'+h.level+'" href="#'+h.id+'">'+esc(h.label)+'</a>').join('')+(p.refs.length?'<a href="#references">Références RP</a>':'')+'</nav>';
+ const keys=rows=>[...new Set(rows.flatMap(x=>Object.keys(x.values)))];
+ const chartData={criteria:method.criteria.map(k=>({label:k,value:p.n.scores[k]??null})),axes:method.axes,current:p.i.current,ideology:annual(p.i.timeline,method.axes),psychology:annual(p.n.psychology,keys(p.n.psychology)),relations:annual(p.r.timeline,keys(p.r.timeline)),eras:{ideology:p.i.timeline.filter(x=>!Number.isInteger(x.year)),psychology:p.n.psychology.filter(x=>!Number.isInteger(x.year)),relations:p.r.timeline.filter(x=>!Number.isInteger(x.year))}};
+ const json=JSON.stringify(chartData).replace(/</g,'\\u003c').replace(/&/g,'\\u0026');
+ const refs=p.refs.length?'<section id="references"><h2>Références RP</h2><ol>'+p.refs.map(x=>'<li><a href="'+esc(x.url)+'">'+esc(x.title)+'</a>'+(Number.isInteger(x.year)?' · An '+x.year:'')+(x.era?' · '+esc(x.era):'')+'</li>').join('')+'</ol></section>':'';
+ const relations=p.r.links.length?'<section><h2>Relations indexées</h2><ul>'+p.r.links.map(x=>{const target=characters.find(y=>y.id===x.target);return '<li>'+(target?'<a href="/personnages/'+target.id+'/">'+esc(target.name)+'</a>':esc(x.name||x.target))+' : '+esc(x.description||'')+'</li>';}).join('')+'</ul></section>':'';
+ pages.set('personnages/'+p.id+'/index.html',layout(p.name,'<div class="crumb"><a href="/personnages/">Personnages</a> / '+esc(p.name)+'</div><div class="profile-layout"><aside class="profile-side">'+toc+'</aside><article class="reading"><h1>'+esc(p.name)+'</h1><div id="identite" class="identity">'+avatar(p)+'<div><p class="status">'+esc(statuses[p.status])+'</p><dl><dt>Surnom(s)</dt><dd>'+esc(p.aliases.join(', ')||'Non renseigné')+'</dd><dt>Note narrative générale</dt><dd class="score">'+score(p)+'</dd><dt>RPs étudiés</dt><dd>'+esc(p.rpsStudied??'Non renseigné')+'</dd></dl></div></div>'+(p.hasContent?'':'<p class="notice">Fiche préparatoire : aucune analyse originale intégrée. Les notes et graphiques ne sont pas estimés.</p>')+'<section id="visualisations"><h2>Visualisations</h2><div id="charts"></div><script type="application/json" id="chart-data">'+json+'</script></section>'+article.html+relations+refs+'</article></div>','/personnages/'));
+}
+// Build only after validating data. Existing archives are never copied.
+await fs.rm(dist,{recursive:true,force:true});await fs.mkdir(dist,{recursive:true});
+await fs.cp(path.join(root,'assets'),path.join(dist,'assets'),{recursive:true,filter:s=>!s.endsWith('README.md')});
+for(const [file,html] of pages){const dest=path.join(dist,file);await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,html);}
+await fs.writeFile(path.join(dist,'404.html'),layout('Page introuvable','<h1>Page introuvable</h1><p><a href="/">Revenir à l’accueil</a></p>'));
+console.log('Wiki généré : '+pages.size+' pages, '+characters.length+' fiches.');
