@@ -254,7 +254,7 @@ Kazuko se rend auprès de Miwaku Eiji, dont la situation médicale et les besoin
 
 #### L'Extinction et la renaissance
 
-Au cours de L'Extinction et la renaissance, la Prêtresse évoque auprès de Shizuka l'origine des veines d'énergie, le rôle de Genichi et les objectifs divergents de Borodari. Elle indique que Kazuko devrait bientôt arriver. Le seul message de Kazuko dans ce sujet la montre en route, répondant à un appel qu'elle attribue à la voix de la Prêtresse. Elle accélère son déplacement à l'aide d'une bulle de vent, vêtue de son kimono et munie de ses éventails. Elle sent qu'un événement terrible approche. Il est essentiel de ne pas lui attribuer les combats de Shizuka, Emi, Reika, Yuhei ou des autres participants. L'export ne raconte pas dans ce sujet l'intégralité de la transformation qui suivrait ; les souvenirs postérieurs de Kazuko constituent une source distincte sur ce qui lui est arrivé. [L'Extinction et la renaissance](#rp-3578)
+Au cours de L'Extinction et la renaissance, la Prêtresse évoque auprès de Shizuka l'origine des veines d'énergie, le rôle de Genichi et les objectifs divergents de Borodari. Elle indique que Kazuko devrait bientôt arriver. Le seul message de Kazuko dans ce sujet la montre en route, répondant à un appel qu'elle attribue à la voix de la Prêtresse. Elle accélère son déplacement à l'aide d'une bulle de vent, vêtue de son kimono et munie de ses éventails. Elle sent qu'un événement terrible approche. Il est essentiel de ne pas lui attribuer les combats de Shizuka, Emi, Reika, Yuhei ou des autres participants. Les souvenirs ultérieurs de Kazuko éclairent les événements qui suivent. [L'Extinction et la renaissance](#rp-3578)
 
 ### VII. Les fragments de mémoire
 
@@ -421,8 +421,6 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ## Capacités et compétences
 
-La fiche technique individuelle recense 19 techniques distinctes déclarées automatiquement dans les archives, pour 49 attestations. Les capacités décrites dans le récit mais non rattachées à un identifiant officiel sont distinguées ci-dessous. Le nombre de déclarations ne mesure ni la puissance ni l’étendue complète du répertoire.
-
 **Affinités.** Futon : Hakujin no Jutsu, Fūsoku no Jutsu, Osu no Jutsu, Okikae no Jutsu.
 
 **Genjutsu.** Genikari no Jutsu, Danchounoomoi no Jutsu, Azamuku koto no Jutsu, Sekiryou no Jutsu, Yomanaka no Jutsu, Genkakuzu no Jutsu, Hitoribocchi no Jutsu, Nehan shoja no Jutsu et Nakatsugi no Jutsu.
@@ -441,7 +439,7 @@ La fiche technique individuelle recense 19 techniques distinctes déclarées aut
 
 ## Appartenances et fonctions
 
-Danseuse et servante Miwaku, travaille au O Bar’hik sous la protection de Kuraso ; apprentie kunoïchi auprès d’Hidemi ; Okasan à la suite de la crise d’Asae ; représentante du clan et négociatrice à Kumo, Tsuyo et Konoha ; rôle lié aux prémonitions et à l’appel de la Prêtresse autour du Kakusei ; après la catastrophe, encore appelée Okasan, elle cherche à agir au-delà de son titre. Aucun transfert précis de fonction divine n’est inventé à partir du seul export.
+Danseuse et servante Miwaku, travaille au O Bar’hik sous la protection de Kuraso ; apprentie kunoïchi auprès d’Hidemi ; Okasan à la suite de la crise d’Asae ; représentante du clan et négociatrice à Kumo, Tsuyo et Konoha ; rôle lié aux prémonitions et à l’appel de la Prêtresse autour du Kakusei ; après la catastrophe, encore appelée Okasan, elle cherche à agir au-delà de son titre. Les circonstances exactes de son accession à une fonction divine restent à préciser.
 
 ## Symbolisme et construction narrative
 
@@ -461,7 +459,7 @@ Kazuko apporte une perspective sur la subordination des Miwaku, leur rapport aux
 - Localisation et intentions de la Prêtresse ; informations qu’elle a dissimulées ou interprétées.
 - Issue de la quête de Kagero, de la pupille et du déplacement vers Hirui-Shima ; état de Soshi.
 - Devenir de la réforme des Miwaku et relation avec Kohana.
-- Nature du lien avec l’Équilibre et éventuel statut divin à documenter dans des sources supplémentaires, sans confondre contexte et événements attestés.
+- Nature de son lien avec l’Équilibre et circonstances de sa transformation divine.
 - Contenu et conséquences du dernier héritage de Masashi.
 
 ## Conclusion
@@ -471,8 +469,6 @@ Kazuko est construite autour de la différence entre le rôle imposé et la pers
 ## Évaluation narrative
 
 [[viz:scores]]
-
-Appréciation provisoire selon les douze critères communs. La moyenne est non pondérée ; l’absence de conclusion et la quantité de RPs ne pénalisent pas la note.
 
 | Critère | Justification |
 | --- | --- |
@@ -489,6 +485,3 @@ Appréciation provisoire selon les douze critères communs. La moyenne est non p
 | Impact narratif | Réforme, diplomatie, protection des victimes et rôle de clé produisent des effets sur de nombreux groupes. |
 | Construction de l’arc narratif à ce jour | Les grandes étapes sont articulées, avec des lacunes au moment du Kakusei et des intrigues récentes encore ouvertes. |
 
-## Couverture et limites des sources
-
-Les 62 sujets de l’index figurent dans l’export : 89 pages, 850 entrées et 317 messages attribués au personnage. Toutes les ancres de l’index sont présentes. 20 demandes de pages supplémentaires ont échoué ; le fichier indique complete=false. Les références précisent ces demandes. Une synthèse a été rédigée pour chaque sujet ; les analyses et notes demeurent en validation, notamment les détails de scènes secondaires et les passages qui pourraient manquer après les dernières pages récupérées. Aucun événement postérieur aux RPs n’est déduit.

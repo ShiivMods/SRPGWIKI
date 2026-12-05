@@ -149,8 +149,6 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ## Capacités et compétences
 
-La fiche technique individuelle recense 2 techniques distinctes déclarées automatiquement dans les archives, pour 3 attestations. Les capacités décrites dans le récit mais non rattachées à un identifiant officiel sont distinguées ci-dessous. Le nombre de déclarations ne mesure ni la puissance ni l’étendue complète du répertoire.
-
 **Kenjutsu.** Katana ; Palier II : Armes complexes. Maniement et transmission à Liya attestés.
 
 **Héritage Sekken.** Le récit évoque les bulles employées par le groupe, et Kano déclare avoir choisi de ne pas utiliser certains pouvoirs. Ne pas attribuer une technique clanique précise sans déclaration individuelle.
@@ -171,7 +169,7 @@ Le nom Awa Heiwa associe le lieu au rêve de paix. La ferme puis les champs, le 
 
 ## Place dans le lore
 
-Le parcours documente les conséquences des guerres sur des clans mineurs, les formes de déplacement et de reconstruction hors du système des villages shinobis, ainsi que l’impact du Kakusei et de ses suites sur une population civile. Il offre un point de vue distinct de celui des grandes puissances : une institution peut être légitime parce qu’elle rend la vie quotidienne possible, non parce qu’elle détient le monopole de la puissance. La scène de Kyoko à Awa ne doit pas prendre le pas sur l’histoire propre du fondateur.
+Le parcours documente les conséquences des guerres sur des clans mineurs, les formes de déplacement et de reconstruction hors du système des villages shinobis, ainsi que l’impact du Kakusei et de ses suites sur une population civile. Il offre un point de vue distinct de celui des grandes puissances : une institution peut être légitime parce qu’elle rend la vie quotidienne possible, non parce qu’elle détient le monopole de la puissance.
 
 ## Intrigues en cours
 
@@ -188,8 +186,6 @@ Le parcours de Kano est construit autour d’une idée simple mais exigeante : d
 
 [[viz:scores]]
 
-Appréciation provisoire selon les douze critères communs. La moyenne est non pondérée ; l’absence de conclusion et la quantité de RPs ne pénalisent pas la note.
-
 | Critère | Justification |
 | --- | --- |
 | Construction du personnage | Le projet fondateur traverse l’ensemble des étapes. |
@@ -205,6 +201,3 @@ Appréciation provisoire selon les douze critères communs. La moyenne est non p
 | Impact narratif | La fondation et la destruction du village produisent des conséquences tangibles. |
 | Construction de l’arc narratif à ce jour | La progression du projet et le choix final sont cohérents sans exiger une fin définitive. |
 
-## Couverture et limites des sources
-
-Les 15 sujets de l’index figurent dans l’export : 21 pages, 179 entrées et 77 messages attribués au personnage. Toutes les ancres de l’index sont présentes. 2 demandes de pages supplémentaires ont échoué ; le fichier indique complete=false. Les références précisent ces demandes. Une synthèse a été rédigée pour chaque sujet ; les analyses et notes demeurent en validation, notamment les détails de scènes secondaires et les passages qui pourraient manquer après les dernières pages récupérées. Aucun événement postérieur aux RPs n’est déduit.

@@ -1,6 +1,6 @@
 ## Résumé
 
-Kitto Nami grandit à Konoha avec une vocation tournée vers les autres. Son enthousiasme, sa curiosité médicale et son refus de réduire les personnes à leurs origines structurent ses premières rencontres. Hegi la forme, Kyoko l’oriente vers la médecine et son amitié avec Eiko devient un repère majeur. Nami est amenée à envisager la direction des Kitto alors qu’elle ne se croyait pas destinée à la politique. Elle devient Kittodôno, mène un projet de reconstruction et cherche à résoudre les tensions interclaniques. Un échec médical ébranle profondément sa confiance dans sa capacité à être utile. Devenue Hokage au terme d’une crise politique, elle tente de concilier transparence, sécurité, réhabilitation des nukenin et recherche. Les menaces qui entourent Konoha conduisent Hegi à proposer un changement institutionnel et une alliance impliquant un mariage. Nami refuse que le bien collectif efface son droit de choisir sa propre vie, tout en craignant que cette proposition soit politiquement justifiée. Son export s’arrête avant le dénouement de cette crise.
+Kitto Nami grandit à Konoha avec une vocation tournée vers les autres. Son enthousiasme, sa curiosité médicale et son refus de réduire les personnes à leurs origines structurent ses premières rencontres. Hegi la forme, Kyoko l’oriente vers la médecine et son amitié avec Eiko devient un repère majeur. Nami est amenée à envisager la direction des Kitto alors qu’elle ne se croyait pas destinée à la politique. Elle devient Kittodôno, mène un projet de reconstruction et cherche à résoudre les tensions interclaniques. Un échec médical ébranle profondément sa confiance dans sa capacité à être utile. Devenue Hokage au terme d’une crise politique, elle tente de concilier transparence, sécurité, réhabilitation des nukenin et recherche. Les menaces qui entourent Konoha conduisent Hegi à proposer un changement institutionnel et une alliance impliquant un mariage. Nami refuse que le bien collectif efface son droit de choisir sa propre vie, tout en craignant que cette proposition soit politiquement justifiée. Le dénouement de cette crise reste inconnu.
 
 ## Biographie
 
@@ -321,8 +321,6 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ## Capacités et compétences
 
-La fiche technique individuelle recense 9 techniques distinctes déclarées automatiquement dans les archives, pour 18 attestations. Les capacités décrites dans le récit mais non rattachées à un identifiant officiel sont distinguées ci-dessous. Le nombre de déclarations ne mesure ni la puissance ni l’étendue complète du répertoire.
-
 **Affinités.** Doton : Doroku Kaeshi no Jutsu.
 
 **Irou Jutsu.** Iroukizu no Jutsu, Oishasan no Jutsu, Chuushin no Jutsu ; apprentissage hospitalier, soins, chirurgie et transmission à Kinochowa.
@@ -333,7 +331,7 @@ La fiche technique individuelle recense 9 techniques distinctes déclarées auto
 
 **Talent.** Ryōri no geijutsu (cuisine).
 
-**Capacités héréditaires.** Elle admire le Kyanserugan de Kyoko mais aucun usage propre de cette pupille n’est attesté dans le corpus ; ne pas déduire une maîtrise du seul clan.
+**Capacités héréditaires.** Elle admire le Kyanserugan de Kyoko, sans que sa propre maîtrise de cette pupille soit établie.
 
 ## Appartenances et fonctions
 
@@ -357,7 +355,7 @@ Nami participe à l’histoire des institutions de Konoha depuis la formation de
 - Issue de la mission confiée à Heiwa concernant Kyoko, dans la perspective propre de Nami.
 - Équilibre entre protection du village, indépendance face à Kumo et liberté personnelle.
 - Résultats de la reconstruction, de la Section de Recherche et d’Investigation et des projets de sécurité.
-- Devenir post-Kakusei et âge actuel à documenter : l’export se termine avec un âge FB de 20 ans.
+- Son devenir après le Kakusei reste inconnu.
 
 ## Conclusion
 
@@ -366,8 +364,6 @@ Nami ne devient pas une autre personne en accédant au pouvoir ; ses qualités i
 ## Évaluation narrative
 
 [[viz:scores]]
-
-Appréciation provisoire selon les douze critères communs. La moyenne est non pondérée ; l’absence de conclusion et la quantité de RPs ne pénalisent pas la note.
 
 | Critère | Justification |
 | --- | --- |
@@ -384,6 +380,3 @@ Appréciation provisoire selon les douze critères communs. La moyenne est non p
 | Impact narratif | Ses décisions ont des conséquences sur plusieurs groupes et personnages. |
 | Construction de l’arc narratif à ce jour | La crise terminale des archives prolonge les étapes antérieures sans imposer une conclusion. |
 
-## Couverture et limites des sources
-
-Les 47 sujets de l’index figurent dans l’export : 67 pages, 626 entrées et 214 messages attribués au personnage. Toutes les ancres de l’index sont présentes. 13 demandes de pages supplémentaires ont échoué ; le fichier indique complete=false. Les références précisent ces demandes. Une synthèse a été rédigée pour chaque sujet ; les analyses et notes demeurent en validation, notamment les détails de scènes secondaires et les passages qui pourraient manquer après les dernières pages récupérées. Aucun événement postérieur aux RPs n’est déduit.

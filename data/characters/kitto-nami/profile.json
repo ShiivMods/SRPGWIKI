@@ -4,10 +4,10 @@
   "aliases": [],
   "clan": "Kitto",
   "sex": "Féminin",
-  "age": "20 ans (dernier âge FB attesté)",
+  "age": "Âge actuel inconnu",
   "height": "171 cm",
   "weight": "63 kg",
-  "affiliation": "Konoha · Devenir post-Kakusei non établi dans cet export",
+  "affiliation": "Konoha · Inconnue après le Kakusei",
   "role": "Médecin/infirmière, Kittodôno puis Hokage",
   "status": "review",
   "rpsStudied": 47,
@@ -35,8 +35,7 @@
     ],
     [
       "Capacités héréditaires",
-      "Elle admire le Kyanserugan de Kyoko mais aucun usage propre de cette pupille n’est attesté dans le corpus ; ne pas déduire une maîtrise du seul clan."
+      "Elle admire le Kyanserugan de Kyoko ; sa propre maîtrise de cette pupille reste inconnue."
     ]
-  ],
-  "affiliationNote": "Âge FB distinct de l’âge actuel, non confirmé dans l’export. Le dernier statut décrit ne doit pas être extrapolé au-delà des scènes disponibles."
+  ]
 }

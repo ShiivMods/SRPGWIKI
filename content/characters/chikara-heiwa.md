@@ -279,8 +279,6 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ## Capacités et compétences
 
-La fiche technique individuelle recense 3 techniques distinctes déclarées automatiquement dans les archives, pour 9 attestations. Les capacités décrites dans le récit mais non rattachées à un identifiant officiel sont distinguées ci-dessous. Le nombre de déclarations ne mesure ni la puissance ni l’étendue complète du répertoire.
-
 **Kenjutsu.** Katana ; maîtrise basique du Kunai. Maîtrise du sabre et mentorat de Kyoko établis par le duel et la biographie.
 
 **Taijutsu.** Phase I, niveau débutant, déclarée. Cette donnée ne mesure pas à elle seule son niveau narratif au sabre.
@@ -291,7 +289,7 @@ La fiche technique individuelle recense 3 techniques distinctes déclarées auto
 
 ## Appartenances et fonctions
 
-Hokage de Konoha, responsable de la politique interclanique, des réformes civiles et de la coordination des forces spéciales. Après sa démission, ancienne dirigeante et agente sollicitée pour des questions de nukenin. Après le Kakusei, membre de la rébellion de Kimino et négociatrice dans l’Archipel. Les intitulés de grade affichés dans les archives peuvent refléter le statut à l’export plutôt qu’à la date du flashback.
+Hokage de Konoha, responsable de la politique interclanique, des réformes civiles et de la coordination des forces spéciales. Après sa démission, ancienne dirigeante et agente sollicitée pour des questions de nukenin. Après le Kakusei, membre de la rébellion de Kimino et négociatrice dans l’Archipel.
 
 ## Symbolisme et construction narrative
 
@@ -321,8 +319,6 @@ Heiwa est une femme qui a longtemps confondu la force de ses principes avec la c
 
 [[viz:scores]]
 
-Appréciation provisoire selon les douze critères communs. La moyenne est non pondérée ; l’absence de conclusion et la quantité de RPs ne pénalisent pas la note.
-
 | Critère | Justification |
 | --- | --- |
 | Construction du personnage | La dirigeante, la mentor, la compagne et la survivante forment une trajectoire identifiable. |
@@ -338,6 +334,3 @@ Appréciation provisoire selon les douze critères communs. La moyenne est non p
 | Impact narratif | Réformes, nominations, formation et diplomatie ont des effets collectifs concrets. |
 | Construction de l’arc narratif à ce jour | Le passage de l’ordre établi à la responsabilité hors institution est bien articulé, malgré les scènes manquantes. |
 
-## Couverture et limites des sources
-
-Les 36 sujets de l’index figurent dans l’export : 43 pages, 337 entrées et 89 messages attribués au personnage. Toutes les ancres de l’index sont présentes. 4 demandes de pages supplémentaires ont échoué ; le fichier indique complete=false. Les références précisent ces demandes. Une synthèse a été rédigée pour chaque sujet ; les analyses et notes demeurent en validation, notamment les détails de scènes secondaires et les passages qui pourraient manquer après les dernières pages récupérées. Aucun événement postérieur aux RPs n’est déduit.

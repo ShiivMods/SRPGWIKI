@@ -52,7 +52,7 @@ Lors de cet échange nocturne, Bakura imagine d'abord une prise de pouvoir viole
 
 #### Kitaï et le premier dilemme
 
-Sa première patrouille avec Kitaï commence sous le signe de la domination : elle prend le commandement parce qu'elle est plus âgée, promet de le protéger et lui impose une discipline. L'apparition d'une membre de l'élite, nommée Illyasviel dans le récit (Iriya dans les métadonnées de l'export), leur donne l'occasion de participer à une recherche dangereuse. Le Prince Kenketsu s'empare de Kitaï et le mord. Bakura, impressionnée par sa rapidité, ne parvient pas à intervenir à temps. Elle s'apprête ensuite à tuer son coéquipier transformé, conformément à son éducation.
+Sa première patrouille avec Kitaï commence sous le signe de la domination : elle prend le commandement parce qu'elle est plus âgée, promet de le protéger et lui impose une discipline. L'apparition d'une membre de l'élite, désignée sous les noms d'Illyasviel et d'Iriya, leur donne l'occasion de participer à une recherche dangereuse. Le Prince Kenketsu s'empare de Kitaï et le mord. Bakura, impressionnée par sa rapidité, ne parvient pas à intervenir à temps. Elle s'apprête ensuite à tuer son coéquipier transformé, conformément à son éducation.
 
 L'élite la conduit cependant à envisager un autre usage de ce vampire : le livrer comme sacrifice, puisque les Gaikotsu le considèrent déjà comme perdu. Bakura propose sa séquestration dans un repère, participe à sa capture et à la préparation de son retour. Elle admire l'ingéniosité du plan, mais un détail lors de la découverte du cadavre d'un autre Gaikotsu l'inquiète : la blessure lui paraît évoquer une arme plutôt qu'une morsure. Elle soupçonne un subterfuge sans oser accuser sa supérieure. Ce doute demeure un indice narratif, pas une culpabilité démontrée. [La quête des Gaikotsu](#rp-38)
 
@@ -100,7 +100,7 @@ Bakura détecte l'arrivée de vampires et souhaite protéger les civils. Elle la
 
 Bakura avoue être celle qui a accepté la morsure, parce qu'elle voulait sauver son amie. Elle lui demande même si elle souhaite encore chasser les vampires avec elle. Cependant, le danger immédiat fait ressurgir sa méfiance. Elle blesse Hinae volontairement sans viser un point vital pour l'empêcher d'intervenir contre ses compagnons. Cette décision est moralement importante : elle ne choisit ni de tuer son amie ni de lui faire pleinement confiance.
 
-Le combat implique notamment Hatsuharu, Natsumi et Natsuko. Bakura emploie le Suiton et invoque explicitement Bochi no Jutsu : de nombreux squelettes ensevelis émergent pour tenter d'immobiliser Hatsuharu. L'usage est attesté par le texte, mais ni l'identifiant ni le rang officiels n'ont été retrouvés. Cela place un premier usage documenté de ses capacités Gaikotsu avant Cha. Son acharnement à poursuivre Hatsuharu la conduit à prendre des risques qu'elle reconnaît ensuite. Les illusions de Sai la perturbent ; sa perception du chakra lui permet toutefois de distinguer les apparences des signatures réelles. Blessée au flanc, elle renonce à poursuivre son adversaire et cherche l'aide de ses compagnons. Les Kirijins finissent par la retrouver : le contact d'Etsu provoque une joie mêlée de crainte et de nostalgie. [Traque](#rp-497)
+Le combat implique notamment Hatsuharu, Natsumi et Natsuko. Bakura emploie le Suiton et invoque explicitement Bochi no Jutsu : de nombreux squelettes ensevelis émergent pour tenter d'immobiliser Hatsuharu. Elle fait ainsi usage de ses capacités Gaikotsu avant la bataille de Cha. Son acharnement à poursuivre Hatsuharu la conduit à prendre des risques qu'elle reconnaît ensuite. Les illusions de Sai la perturbent ; sa perception du chakra lui permet toutefois de distinguer les apparences des signatures réelles. Blessée au flanc, elle renonce à poursuivre son adversaire et cherche l'aide de ses compagnons. Les Kirijins finissent par la retrouver : le contact d'Etsu provoque une joie mêlée de crainte et de nostalgie. [Traque](#rp-497)
 
 #### Retrouvailles : nourrir plutôt que tuer
 
@@ -160,7 +160,7 @@ La narration ultérieure de Cha indique aussi qu'elle avait fait le choix de qui
 
 #### Cha : la confrontation avec le Prince
 
-Bakura réapparaît lors de la bataille réunissant le Prince, plusieurs anciens Kirijins, Red, Miwaku Genichi, la Prêtresse et des représentants de Kumo. Elle a attendu l'occasion de combattre le Prince depuis des années. Elle rappelle aux autres la nécessité de viser le cœur d'un Kenketsu et s'engage dans l'affrontement. Elle reconnaît à ce stade que le clan Kenketsu a pu limiter certaines guerres, ce qui nuance déjà sa représentation de l'ennemi sans l'empêcher de vouloir tuer le Prince. Elle ressent encore Kitaï et analyse l'état de Genichi et de son ancien coéquipier. Elle tire Keiken, l'épée de lumière forgée à partir du métal de la lame de Hinae, et mentionne le rôle de la lumière et du Hikariton. L'arme, recensée dans le corpus sous son nom officiel, ne prouve pas une maîtrise personnelle de cette affinité. La différence de puissance dépasse ses attentes : elle reconnaît rapidement la nécessité de la coopération et appelle les Kitto à intervenir, jugeant que leur pouvoir héréditaire peut renverser la situation.
+Bakura réapparaît lors de la bataille réunissant le Prince, plusieurs anciens Kirijins, Red, Miwaku Genichi, la Prêtresse et des représentants de Kumo. Elle a attendu l'occasion de combattre le Prince depuis des années. Elle rappelle aux autres la nécessité de viser le cœur d'un Kenketsu et s'engage dans l'affrontement. Elle reconnaît à ce stade que le clan Kenketsu a pu limiter certaines guerres, ce qui nuance déjà sa représentation de l'ennemi sans l'empêcher de vouloir tuer le Prince. Elle ressent encore Kitaï et analyse l'état de Genichi et de son ancien coéquipier. Elle tire Keiken, l'épée de lumière forgée à partir du métal de la lame de Hinae, et mentionne le rôle de la lumière et du Hikariton. Le maniement de cette arme n'implique pas nécessairement une maîtrise du Hikariton. La différence de puissance dépasse ses attentes : elle reconnaît rapidement la nécessité de la coopération et appelle les Kitto à intervenir, jugeant que leur pouvoir héréditaire peut renverser la situation.
 
 Son géant d'ossements (Kyojin' no Jutsu) constitue une nouvelle manifestation explicite de la capacité clanique dont elle disait être dépourvue enfant, après Bochi no Jutsu lors de la traque. La transition exacte n'est pas racontée. Le géant subit les attaques du Prince, tandis qu'elle observe les interventions de Genichi et conteste leur pertinence. Gravement éprouvée, elle est confrontée à une lumière qu'elle associe à la mort, tout en percevant encore le chakra de son adversaire. Elle refuse de mourir ainsi. Son point de vue ne suffit pas à établir les responsabilités de tous les acteurs ou le sort du Prince dans ce seul affrontement. [Une bataille en approche](#rp-1382)
 
@@ -180,7 +180,7 @@ Dans cet état, elle reconnaît la signature de Jin et entre dans une taverne ma
 
 #### Au sommet de l'échelle
 
-À vingt-huit ans d'après les métadonnées de la scène, Bakura apparaît auprès de Kaguya Nowaki, engagé dans la défense des siens face à l'Empire. Il avait longtemps cru qu'elle avait disparu ; son retour lui rappelle une habitude de réapparaître lorsque tout va mal. Bakura questionne son choix de revenir combattre plutôt que de fuir et vivre à Konoha. Elle comprend qu'il sera amené à tuer des membres de son clan et saisit néanmoins qu'il cherche aussi à les sauver.
+À vingt-huit ans, Bakura apparaît auprès de Kaguya Nowaki, engagé dans la défense des siens face à l'Empire. Il avait longtemps cru qu'elle avait disparu ; son retour lui rappelle une habitude de réapparaître lorsque tout va mal. Bakura questionne son choix de revenir combattre plutôt que de fuir et vivre à Konoha. Elle comprend qu'il sera amené à tuer des membres de son clan et saisit néanmoins qu'il cherche aussi à les sauver.
 
 Son monologue intérieur revient sur les visages des Kenketsu pourchassés. Pour la première fois de manière aussi explicite, elle se demande si elle avait le droit de décider de leur destin et si sa nouvelle quête ne contredit pas ses actes antérieurs. Cette nouvelle quête n'est pas définie avec suffisamment de précision pour lui attribuer un objectif particulier. Elle quitte la scène avant le combat de Reika et Nowaki : l'affrontement qui suit ne doit pas lui être attribué. Sa dernière attitude est celle d'une observatrice lucide, souriant devant la volonté contradictoire de son ancien compagnon. [Au sommet de l'échelle](#rp-3475)
 
@@ -203,8 +203,6 @@ Le rapport au jugement d'autrui est particulièrement révélateur. Ichiro, Etsu
 [[viz:ideology-values]]
 
 [[viz:ideology-methods]]
-
-Les évaluations sont des lectures des comportements et paroles attestés, non des mesures objectives. Elles portent sur les ères documentées ; les périodes absentes ne sont pas extrapolées.
 
 | Axe | Lecture de l'évolution |
 | --- | --- |
@@ -253,7 +251,7 @@ Le conflit entre la valeur du but et celle des moyens reste ouvert. Bakura parta
 
 ## Capacités et compétences
 
-Le corpus technique confirme 20 techniques distinctes déclarées par Bakura, sur 43 attestations automatiques. Cinq preuves supplémentaires ont été vérifiées dans le texte : deux emplois de Hahonryuu no Jutsu, un de Bochi no Jutsu, un de Suirou no Jutsu et l'usage de Keiken, l'épée de lumière (rang A). Sa FT recense donc 23 techniques distinctes et 48 attestations au moment de cette intégration. Le Suiton constitue son affinité principale attestée, avec des usages de contrôle, mobilité, défense et attaque. Elle dispose de la sensorialité de niveaux II et III, ainsi que du Taijutsu de phase II. Bochi no Jutsu puis Kyojin' no Jutsu établissent l'usage de son héritage Gaikotsu, sans que l'on puisse fixer le moment de son acquisition. Keiken, l'épée de lumière, et l'apprentissage médical sont également documentés. Les effets des techniques textuelles sans définition officielle sont limités à ce qui est décrit en RP. Ses connaissances médicales ne doivent pas être confondues avec une maîtrise avancée, et les usages textuels vérifiés sont distingués des déclarations automatiques.
+Le Suiton constitue son affinité principale attestée, avec des usages de contrôle, mobilité, défense et attaque. Elle dispose de la sensorialité de niveaux II et III, ainsi que du Taijutsu de phase II. Bochi no Jutsu puis Kyojin' no Jutsu établissent l'usage de son héritage Gaikotsu, sans que l'on puisse fixer le moment de son acquisition. Keiken, l'épée de lumière, et l'apprentissage médical sont également documentés. Ses connaissances médicales restent limitées.
 
 Elle possède des compétences de pistage, de survie, de collecte d'information, d'observation et de formation. Ses duels montrent une aptitude à adapter son action. Ses limites principales sont moins une absence de puissance que le risque de perdre sa lucidité lorsque l'objectif devient émotionnellement dominant. Les références détaillées sont conservées dans sa fiche technique individuelle.
 
@@ -267,7 +265,7 @@ Elle possède des compétences de pistage, de survie, de collecte d'information,
 | Retour | Réintégration sous surveillance, serment auprès de Gochiro, équipe Kitsune. |
 | Guerre et conséquences | Nouveau départ selon le récit de Cha, défaite et captivité ; articulation exacte partiellement documentée. |
 | Quête du Prince | Chasseuse indépendante de fait, sans affiliation politique établie. |
-| Dernier RP | Présente auprès de Nowaki, statut Errant dans les métadonnées ; affiliation actuelle inconnue. |
+| Dernier RP | Présente auprès de Nowaki, alors errante ; affiliation actuelle inconnue. |
 
 ## Symbolisme et construction narrative
 
@@ -306,8 +304,6 @@ Bakura est un personnage dont la trajectoire oppose constamment l'ambition d'acc
 
 [[viz:scores]]
 
-La notation est provisoire et indépendante du volume de RPs ou de l'absence de fin. Les 12 critères sont appréciés sur les éléments disponibles.
-
 | Critère | Note | Justification |
 | --- | ---: | --- |
 | Construction du personnage | 9,4 | Enfance, ambition, formation, défaite et quête forment un parcours identifiable. |
@@ -323,6 +319,3 @@ La notation est provisoire et indépendante du volume de RPs ou de l'absence de 
 | Impact narratif | 9,2 | Participation au sacrifice de Kitaï, à la guerre et aux dilemmes du vampirisme, sans lui attribuer les actes des autres. |
 | Construction de l’arc narratif à ce jour | 9,1 | Les étapes se répondent et ouvrent une interrogation cohérente ; les transitions peu documentées sont signalées sans assimiler absence de fin à défaut narratif. |
 
-## Couverture et limites des sources
-
-L'index fourni comporte 39 sujets et l'export contient les 39 sujets, 103 pages et 1 116 entrées, dont 354 messages attribués à Gaikotsu Bakura. Les entrées techniques ont été recoupées à partir des blocs HTML. Le fichier indique 22 demandes de pages supplémentaires en erreur et complete=false ; certaines peuvent correspondre à des fins de pagination, mais elles ne sont pas présumées sans contrôle. Les dates proposées sont indicatives, déduites des âges de flashback et de l'âge de 36 ans en l'an 8. Les intitulés anciens des flashbacks sont conservés sans double conversion. Les 39 RPs sont référencés et traités dans la biographie. Les 39 ancres de l'index sont présentes dans les messages exportés ; aucune interruption interne de la pagination n'a été détectée. Les 22 erreurs concernent des demandes de pages postérieures à la dernière page obtenue, ce qui ne permet toutefois pas de certifier la totalité des fins de sujet. Les lacunes, ambiguïtés et différences de point de vue ne sont pas comblées par des événements inventés.
