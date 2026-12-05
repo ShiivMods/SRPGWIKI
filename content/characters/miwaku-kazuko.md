@@ -176,7 +176,7 @@ Au moment où la Prêtresse expose à Shizuka sa conception de l'origine des vei
 
 #### Le retour parmi les Miwaku
 
-Huit ans après le Kakusei, Kazuko traverse discrètement le quartier des lanternes. Elle constate avec amertume que les Miwaku restent associés au plaisir, malgré les transformations du monde. Elle répond à une sollicitation qui ressemble aux messages auxquels elle était habituée, puis suit une servante jusqu'au lieu de rencontre. N'étant pas invitée au dîner de Chizue et Borodari, elle préfère rechercher des informations dans le quartier plutôt que forcer l'entrée. Le souvenir de Kohana, qu'elle considère comme une personne aimée et trahie, accompagne cette redécouverte de la condition de son clan. [Le quartier des lanternes](#rp-3610)
+Après le Kakusei, Kazuko traverse discrètement le quartier des lanternes. Elle constate avec amertume que les Miwaku restent associés au plaisir, malgré les transformations du monde. Elle répond à une sollicitation qui ressemble aux messages auxquels elle était habituée, puis suit une servante jusqu'au lieu de rencontre. N'étant pas invitée au dîner de Chizue et Borodari, elle préfère rechercher des informations dans le quartier plutôt que forcer l'entrée. Le souvenir de Kohana, qu'elle considère comme une personne aimée et trahie, accompagne cette redécouverte de la condition de son clan. [Le quartier des lanternes](#rp-3610)
 
 #### Les souvenirs fragmentés de la catastrophe
 

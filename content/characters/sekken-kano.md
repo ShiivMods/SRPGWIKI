@@ -6,7 +6,7 @@ Sekken Kano est un cultivateur issu d’une communauté qui survit dans les plai
 
 [[viz:eras]]
 
-### L'enfance de fermier et la vie clandestine des Sekken (vers les ans -4 à -3)
+### La vie clandestine des Sekken (vers les ans -4 à -3)
 
 Kano grandit comme fils de fermier au sein d'une communauté Sekken contrainte de vivre cachée dans les plaines de Hana. Le souvenir des persécutions, la fuite de Kiri et les nouvelles guerres entre les grands clans nourrissent sa méfiance envers un monde où les arts ninjas constituent un moyen de domination. Le travail de la terre lui permet de subsister avec les siens, mais il refuse de considérer la peur et la dissimulation comme les seules conditions possibles de leur existence.
 

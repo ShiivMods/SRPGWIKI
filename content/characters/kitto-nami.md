@@ -34,7 +34,7 @@ Elle rencontre également Uzumaki Kenshin à la bibliothèque, où elle consacre
 
 Lorsque les fêtes approchent, Nami et Eiko se rendent ensemble à l'hôpital pour distribuer des cadeaux aux enfants. Les gâteaux et les plaisanteries constituent à leurs yeux une autre manière de prendre soin des malades. Nami souhaite également inviter sa nouvelle amie chez elle et la présenter à sa mère. [Les filles de Noel à l'hôpital !](#rp-3109)
 
-Les deux jeunes femmes retrouvent Kenshin lors d'une excursion. Nami se réjouit de quitter le village, mais la fatigue et une entorse à la cheville lui rappellent les limites de sa condition physique. Elle minimise sa blessure et encourage son compagnon à poursuivre le retour en lui promettant un repas. Les moments ordinaires qu'elle partage avec ses amis sont encore éloignés des enjeux de commandement auxquels elle sera confrontée. [Trois Konohajins pour un crépuscule](#rp-3185)
+Les deux jeunes femmes retrouvent Kenshin lors d'une excursion. Nami se réjouit de quitter le village, mais la fatigue et une cheville qu'elle se tord lui rappellent les limites de sa condition physique. Elle minimise sa blessure et encourage son compagnon à poursuivre le retour en lui promettant un repas. Les moments ordinaires qu'elle partage avec ses amis sont encore éloignés des enjeux de commandement auxquels elle sera confrontée. [Trois Konohajins pour un crépuscule](#rp-3185)
 
 #### La protection des personnes et la connaissance de ses propres limites
 

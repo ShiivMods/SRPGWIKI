@@ -6,7 +6,7 @@ Chikara Heiwa devient Hokage dans une période où Konoha doit dépasser ses div
 
 [[viz:eras]]
 
-### L'accession au pouvoir et le projet d'un village uni (an -5)
+### L'accession au pouvoir et le projet d'un village uni (vers l'an -5)
 
 #### La succession d'Azukiyo
 
