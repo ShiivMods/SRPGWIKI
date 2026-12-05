@@ -2,7 +2,7 @@ import {esc} from './markdown.mjs';
 
 export function editorialSource(source,p){
  // Technical audit sections remain in the source files, never in the published article.
- let s=source.replace(/^##\s+(?:\d+\.\s+)?(?:Vérification du corpus|État de validation de l'analyse|Validation de l’analyse)\s*\n[\s\S]*?(?=^##\s|$(?![\s\S]))/gmi,'');
+ let s=source.replace(/\r\n?/g,'\n').replace(/^##\s+(?:\d+\.\s+)?(?:Vérification du corpus|État de validation de l'analyse|Validation de l’analyse)\s*\n[\s\S]*?(?=^##\s|$(?![\s\S]))/gmi,'');
  if(p.id==='kitto-kyoko'){
    const block=(from,to,id)=>{const a=s.indexOf(from),b=s.indexOf(to,a+from.length);if(a<0||b<0)throw Error('Bloc éditorial introuvable : '+id);s=s.slice(0,a)+'[[viz:'+id+']]\n\n'+s.slice(b);};
    const marker=(re,id)=>{if(!re.test(s))throw Error('Graphique introuvable : '+id);s=s.replace(re,'[[viz:'+id+']]');};

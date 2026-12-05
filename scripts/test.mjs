@@ -25,3 +25,14 @@ test('la compilation produit la fiche complète de Kyoko et son résumé',()=>{
   assert.match(html,/Cartographie des relations/);
   assert.doesNotMatch(html,/Fiche préparatoire : aucune analyse originale intégrée/);
 });
+
+import {editorialSource} from './editorial.mjs';
+test('la projection de Kyoko fonctionne avec les fins de ligne Windows et Unix',()=>{
+  const source=readFileSync(new URL('../content/characters/kitto-kyoko.md',import.meta.url),'utf8').replace(/\r\n?/g,'\n');
+  const p={id:'kitto-kyoko'};
+  const expected=editorialSource(source,p);
+  assert.ok(expected.includes('[[viz:eras]]'));
+  assert.ok(expected.includes('[[viz:scores]]'));
+  assert.equal(editorialSource(source.replace(/\n/g,'\r\n'),p),expected);
+  assert.equal(editorialSource(source.replace(/\n/g,'\r'),p),expected);
+});
