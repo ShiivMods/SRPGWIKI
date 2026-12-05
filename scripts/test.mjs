@@ -59,3 +59,17 @@ test('navigation, tri et capacités connues sont présents dans le site génér�
  const eiko=readFileSync(new URL('kitto-eiko/index.html',fsDir),'utf8');
  assert.match(eiko,/Primum non nocere/);assert.match(eiko,/Kijiton/);
 });
+
+test('un mini-avatar canonique est partagé entre les fiches et les relations',()=>{
+ const target={id:'kitto-eiko',name:'Kitto Eiko',miniAvatar:'/assets/mini-avatars/kitto-eiko.webp'};
+ const registry=new Map([['kitto-eiko','/assets/mini-avatars/kitto-eiko.webp'],['kitto-hegi','/assets/mini-avatars/kitto-hegi.png']]);
+ const groups=[{label:'Famille',targets:['kitto-eiko','kitto-hegi','kitto-shizure']}];
+ const links=[{target:'kitto-eiko',name:'Kitto Eiko'},{target:'kitto-hegi',name:'Kitto Hegi'},{target:'kitto-shizure',name:'Kitto Shizure'}];
+ for(const id of ['kitto-kyoko','kitto-jiken']){
+  const html=relationsHeader({id,r:{groups,links}},[target],registry);
+  assert.match(html,/href="\/personnages\/kitto-eiko\/"[^]*src="\/assets\/mini-avatars\/kitto-eiko.webp"/);
+  assert.match(html,/src="\/assets\/mini-avatars\/kitto-hegi.png"/);
+  assert.doesNotMatch(html,/href="\/personnages\/kitto-hegi\//);
+  assert.match(html,/class="mini-missing"[^>]*>KS<\/span>/);
+ }
+});

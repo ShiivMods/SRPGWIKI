@@ -9,6 +9,16 @@ const dir=path.join(root,'data','characters'), dist=path.join(root,'dist');
 const read=async p=>JSON.parse(await fs.readFile(p,'utf8'));
 const exists=async p=>fs.access(p).then(()=>true,()=>false);
 const method=await read(path.join(root,'data','methodology.json'));
+// One canonical image per character ID, also for characters without a published profile.
+const miniAvatars=new Map();
+const miniExtensions=['webp','png','jpg','jpeg'];
+for(const entry of (await fs.readdir(path.join(root,'assets','mini-avatars'),{withFileTypes:true}))){
+ if(!entry.isFile())continue;
+ const match=/^([a-z0-9]+(?:-[a-z0-9]+)*)\.(webp|png|jpg|jpeg)$/.exec(entry.name);
+ if(!match)continue;
+ const [,id,ext]=match,previous=miniAvatars.get(id);
+ if(!previous||miniExtensions.indexOf(ext)<miniExtensions.indexOf(previous.split('.').at(-1)))miniAvatars.set(id,'/assets/mini-avatars/'+entry.name);
+}
 const characters=[];
 for(const entry of await fs.readdir(dir,{withFileTypes:true})){
  if(!entry.isDirectory())continue;
@@ -19,8 +29,7 @@ for(const entry of await fs.readdir(dir,{withFileTypes:true})){
  const content=path.join(root,'content','characters',p.id+'.md'), hasContent=await exists(content);
  if(p.status==='validated'&&(!hasContent||mean(n.scores,method.criteria)===null||p.rpsStudied===null))throw new Error(p.name+': validation incomplète');
  let avatar=null;for(const ext of ['webp','png','jpg','jpeg'])if(await exists(path.join(root,'assets','avatars',p.id+'.'+ext))){avatar='/assets/avatars/'+p.id+'.'+ext;break;}
- const miniAvatars={};for(const g of r.groups||[])for(const id of g.targets){if(!/^[a-z0-9-]+$/.test(id))continue;for(const ext of ['webp','png','jpg','jpeg'])if(await exists(path.join(root,'assets','mini-avatars',id+'.'+ext))){miniAvatars[id]='/assets/mini-avatars/'+id+'.'+ext;break;}}
- characters.push({...p,n,i,r,refs,avatar,miniAvatars,hasContent,content,score:mean(n.scores,method.criteria)});
+ characters.push({...p,n,i,r,refs,avatar,miniAvatar:miniAvatars.get(p.id)??null,hasContent,content,score:mean(n.scores,method.criteria)});
 }
 characters.sort((a,b)=>a.name.localeCompare(b.name,'fr'));
 const statuses={pending:'Analyse à intégrer',review:'Analyse en cours de validation',validated:'Analyse validée'};
@@ -59,7 +68,7 @@ for(const p of characters){
  const json=JSON.stringify(chartData).replace(/</g,'\\u003c').replace(/&/g,'\\u0026');
  const refs=p.refs.length?'<section id="references"><h2>Références RP</h2><ol>'+p.refs.map(x=>'<li'+(x.id?' id="rp-'+esc(x.id)+'"':'')+'><a href="'+esc(x.url)+'">'+esc(x.title)+'</a>'+(Number.isInteger(x.year)?' · An '+x.year:'')+(x.era?' · '+esc(x.era):'')+'</li>').join('')+'</ol></section>':'';
  const relations=p.r.links.length&&!inlineVisuals?'<section><h2>Relations indexées</h2><ul>'+p.r.links.map(x=>{const target=characters.find(y=>y.id===x.target);return '<li>'+(target?'<a href="/personnages/'+target.id+'/">'+esc(target.name)+'</a>':esc(x.name||x.target))+' : '+esc(x.description||'')+'</li>';}).join('')+'</ul></section>':'';
- pages.set('personnages/'+p.id+'/index.html',layout(p.name,'<div class="crumb"><a href="/personnages/">Personnages</a> / '+esc(p.name)+'</div><div class="profile-layout"><aside class="profile-side">'+toc+'</aside><article class="reading"><h1>'+esc(p.name)+'</h1><div id="identite" class="identity"><div class="identity-main">'+avatar(p)+'<div><dl>'+(p.aliases.length?'<dt>Surnom(s)</dt><dd>'+esc(p.aliases.join(', '))+'</dd>':'')+identityFields(p)+(p.affiliationNote?'<dt>Précision sur les appartenances</dt><dd>'+esc(p.affiliationNote)+'</dd>':'')+(p.score===null?'':'<dt>Note narrative générale</dt><dd class="score">'+score(p)+'</dd>')+'</dl></div></div>'+relationsHeader(p,characters)+'</div>'+(p.hasContent?'':'<p class="notice">Cette fiche ne comporte pas encore de biographie.</p>')+summaryHtml+capabilities(p)+(p.hasContent&&!inlineVisuals?'<section id="visualisations"><h2>Visualisations</h2><div id="charts"></div></section>':'')+restHtml+'<script type="application/json" id="chart-data">'+json+'</script>'+relations+refs+'</article></div>','/personnages/'));
+ pages.set('personnages/'+p.id+'/index.html',layout(p.name,'<div class="crumb"><a href="/personnages/">Personnages</a> / '+esc(p.name)+'</div><div class="profile-layout"><aside class="profile-side">'+toc+'</aside><article class="reading"><h1>'+esc(p.name)+'</h1><div id="identite" class="identity"><div class="identity-main">'+avatar(p)+'<div><dl>'+(p.aliases.length?'<dt>Surnom(s)</dt><dd>'+esc(p.aliases.join(', '))+'</dd>':'')+identityFields(p)+(p.affiliationNote?'<dt>Précision sur les appartenances</dt><dd>'+esc(p.affiliationNote)+'</dd>':'')+(p.score===null?'':'<dt>Note narrative générale</dt><dd class="score">'+score(p)+'</dd>')+'</dl></div></div>'+relationsHeader(p,characters,miniAvatars)+'</div>'+(p.hasContent?'':'<p class="notice">Cette fiche ne comporte pas encore de biographie.</p>')+summaryHtml+capabilities(p)+(p.hasContent&&!inlineVisuals?'<section id="visualisations"><h2>Visualisations</h2><div id="charts"></div></section>':'')+restHtml+'<script type="application/json" id="chart-data">'+json+'</script>'+relations+refs+'</article></div>','/personnages/'));
 }
 // Build only after validating data. Existing archives are never copied.
 await fs.rm(dist,{recursive:true,force:true});await fs.mkdir(dist,{recursive:true});

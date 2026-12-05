@@ -7,9 +7,9 @@ export function editorialSource(source){
 const h=(s)=>esc(s);
 const card=(item)=>'<div class="diagram-card"><strong>'+h(item[0])+'</strong>'+(item[1]?'<span>'+h(item[1])+'</span>':'')+(Array.isArray(item[2])?'<ul>'+item[2].map(x=>'<li>'+h(x)+'</li>').join('')+'</ul>':typeof item[2]==='string'&&!/^[a-z-]+$/.test(item[2])?'<p>'+h(item[2])+'</p>':'')+'</div>';
 const link=(id,inner,chars)=>chars.some(x=>x.id===id)?'<a href="/personnages/'+h(id)+'/">'+inner+'</a>':inner;
-export function relationsHeader(p,chars){
+export function relationsHeader(p,chars,miniAvatars=new Map()){
  const groups=p.r.groups||[];if(!groups.length)return '';
- return '<section class="relationship-header" aria-label="Relations du personnage"><h2>Relations</h2>'+groups.map(g=>'<div class="relationship-group"><h3>'+h(g.label)+'</h3><div class="relationship-row">'+g.targets.map(id=>{const x=p.r.links.find(x=>x.target===id);if(!x)return '';const name=x.name||id, initials=name.split(/\s+/).slice(0,2).map(s=>s[0]).join('').toUpperCase(),avatar=p.miniAvatars?.[id];const picture=avatar?'<img src="'+h(avatar)+'" alt="" width="100" height="100">':'<span class="mini-missing" aria-hidden="true">'+h(initials)+'</span>';const inside=picture+'<span class="mini-name">'+h(name)+'</span>';return '<div class="relationship-person">'+link(id,inside,chars)+'</div>';}).join('')+'</div></div>').join('')+'</section>';
+ return '<section class="relationship-header" aria-label="Relations du personnage"><h2>Relations</h2>'+groups.map(g=>'<div class="relationship-group"><h3>'+h(g.label)+'</h3><div class="relationship-row">'+g.targets.map(id=>{const x=p.r.links.find(x=>x.target===id);if(!x)return '';const name=x.name||id, initials=name.split(/\s+/).slice(0,2).map(s=>s[0]).join('').toUpperCase(),avatar=chars.find(c=>c.id===id)?.miniAvatar??miniAvatars.get(id);const picture=avatar?'<img src="'+h(avatar)+'" alt="" width="100" height="100">':'<span class="mini-missing" aria-hidden="true">'+h(initials)+'</span>';const inside=picture+'<span class="mini-name">'+h(name)+'</span>';return '<div class="relationship-person">'+link(id,inside,chars)+'</div>';}).join('')+'</div></div>').join('')+'</section>';
 }
 export function renderEditorial(html,p,chars){
  const color={Affectif:'#54708c',Compagnonnage:'#527a65',Idéologique:'#866798',Fondateur:'#82776a'};
