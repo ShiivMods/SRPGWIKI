@@ -10,7 +10,7 @@ Revenue à Kiri sous l'autorité de Gochiro, elle cherche à contribuer à l'aff
 
 [[viz:eras]]
 
-### I. L'enfant de Kiri : apprendre et mériter
+### I. L'enfant de Kiri : apprendre et mériter (ans -21 à -16 (probable))
 
 #### Le passage au rang de genin
 
@@ -38,7 +38,7 @@ Lors d'une mission contre des bandits, Bakura conteste d'emblée le commandement
 
 Plus tard, elle s'entraîne avec une discipline qui laisse peu de place à sa vie sociale. Gaikotsu Genji la sollicite pour une rencontre avec Tokikane. Bakura y voit une chance d'accéder à l'élite. Lorsqu'elle croit Genji agressé, elle le suit, tente de retrouver ses ravisseurs et demande l'aide de deux Gaikotsu. Elle ne s'abandonne donc pas toujours à un héroïsme solitaire : lorsqu'elle identifie un danger supérieur, elle sait solliciter des renforts. L'issue précise du test ne doit pas être supposée. [Le test](#rp-267)
 
-### II. L'héritage des chasseurs
+### II. L'héritage des chasseurs (an -14 (probable))
 
 #### Promotion et rivalité avec Aohime
 
@@ -58,7 +58,7 @@ L'élite la conduit cependant à envisager un autre usage de ce vampire : le liv
 
 Lors du grand débat, le sage se propose pour le sacrifice. Bakura intervient devant l'assemblée et défend publiquement l'alternative élaborée avec Illyasviel. L'accord lui procure un sentiment de réussite et de reconnaissance, notamment auprès d'Ichiro. Elle est consciente du danger de ramener Kitaï au village, mais participe à l'expédition destinée à le récupérer. Cette décision révèle sa capacité à convertir une tragédie en opportunité politique, tout en posant la question du consentement du sacrifié. [Grand débat sur le choix du sacrifice](#rp-64)
 
-### III. Le prix de l'aventure
+### III. Le prix de l'aventure (an -14 (probable))
 
 #### Jin : le jeu devient désertion
 
@@ -80,7 +80,7 @@ L'affrontement avec les Kenketsu Jio et Nemoka est le premier grand renversement
 
 Elle tente de soigner Hinae en se rappelant ses propres insuffisances médicales. Elle ne parvient pas à refermer ses blessures et se reproche d'avoir conduit son amie dans cette aventure. Nemoka lui propose alors la transformation comme possibilité de survie. Bakura accepte : Hinae ne partageait pas sa vocation et n'a pas choisi de mourir pour elle. La jeune femme récupère le sabre de son amie, dit adieu à la Hinae humaine et demande à Nemoka de prendre soin d'elle. Elle distingue encore la personne de la condition vampirique en imaginant que la première disparaîtra. C'est précisément ce que les retrouvailles démentiront. [Sortir du trou](#rp-317)
 
-### IV. L'exception à la règle
+### IV. L'exception à la règle (ans -13 à -12 (probable))
 
 #### Sai, Sugishi et le souvenir du père
 
@@ -110,7 +110,7 @@ Elle envisage que des Kenketsu puissent éventuellement se passer de sang comme 
 
 Parallèlement, Bakura confie qu'elle se considère toujours Kirijin, souhaite participer à la libération de son village et demande des garanties pour son retour. Elle refuse de se livrer à une armée et privilégie un rendez-vous contrôlable. L'épisode se termine pour elle sur un besoin de solitude après les divergences avec Hinae. [Trouvailles et retrouvailles](#rp-587)
 
-### V. Revenir à Kiri
+### V. Revenir à Kiri (an -12 (probable))
 
 #### Le serment et le prix de la réintégration
 
@@ -146,7 +146,7 @@ Par curiosité, elle suit Bokyoku et le voit avec Heitai. Elle le soupçonne de 
 
 Lors du discours du Mizukage, Bakura propose de ne pas attaquer directement Kumo : elle suggère d'attendre une équipe venant chercher le prochain sacrifice, de recueillir des informations et de profiter de ce délai pour étudier un antidote au poison Hattori. Elle cherche Etsu dans la foule. Son intervention synthétise son évolution à Kiri : elle ne se contente plus de rêver d'une guerre, mais réfléchit aux rapports de force, au renseignement et aux protections possibles. [La guerre est proche !](#rp-778)
 
-### VI. La défaite et la servitude
+### VI. La défaite et la servitude (an -9 (probable))
 
 #### Vaincue
 
@@ -156,7 +156,7 @@ Plutôt que d'agir immédiatement, elle observe. Elle apprend des clients que Ki
 
 La narration ultérieure de Cha indique aussi qu'elle avait fait le choix de quitter son village pendant la guerre pour poursuivre son propre destin, d'abord en recherchant Gaikotsu Masaru, arrêté par Konoha. Les modalités et l'articulation exacte entre ce départ et la captivité ne sont pas entièrement montrées dans les sources disponibles. Il serait donc erroné d'inventer une évasion ou une chaîne d'événements définitive.
 
-### VII. Le Prince et la victoire impossible
+### VII. Le Prince et la victoire impossible (an -7 (probable))
 
 #### Cha : la confrontation avec le Prince
 
@@ -176,7 +176,7 @@ Elle part vérifier les effets de la chute du Prince et découvre que les vampir
 
 Dans cet état, elle reconnaît la signature de Jin et entre dans une taverne malgré les souvenirs désagréables associés à la capitale du pays de la Foudre. Elle veut lui montrer ses succès et jouir de sa décadence. Elle le provoque, lui sert de l'alcool et menace de prendre en charge sa destruction. Jin ne lui apporte cependant ni l'admiration ni la jalousie attendue. Il lui demande si elle va bien. Cette question la déstabilise davantage que ses insultes : elle se demande pourquoi le jugement de cet homme a encore de l'importance. Incapable de conserver sa posture de supériorité, elle l'agresse, lui jette son verre et quitte les lieux. Elle condamne chez lui une autodestruction qui, sous une autre forme, est également la sienne. [L’ivrogne](#rp-3272)
 
-### VIII. Le spectre du passé
+### VIII. Le spectre du passé (an 0 (probable))
 
 #### Au sommet de l'échelle
 

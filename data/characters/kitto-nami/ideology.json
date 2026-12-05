@@ -21,7 +21,9 @@
         "Radicalisme": 1,
         "Transcendance": 2,
         "Collectivisme": 5
-      }
+      },
+      "year": -10,
+      "dateStatus": "probable"
     },
     {
       "era": "II",
@@ -34,7 +36,9 @@
         "Radicalisme": 1,
         "Transcendance": 2,
         "Collectivisme": 7
-      }
+      },
+      "year": -4,
+      "dateStatus": "recoupee"
     },
     {
       "era": "III",
@@ -47,33 +51,9 @@
         "Radicalisme": 2,
         "Transcendance": 2,
         "Collectivisme": 8
-      }
-    },
-    {
-      "era": "IV",
-      "values": {
-        "Humanisme": 10,
-        "Liberté": 8,
-        "Ordre": 7,
-        "Loyauté": 10,
-        "Pragmatisme": 7,
-        "Radicalisme": 2,
-        "Transcendance": 2,
-        "Collectivisme": 9
-      }
-    },
-    {
-      "era": "V",
-      "values": {
-        "Humanisme": 9,
-        "Liberté": 8,
-        "Ordre": 8,
-        "Loyauté": 10,
-        "Pragmatisme": 9,
-        "Radicalisme": 3,
-        "Transcendance": 3,
-        "Collectivisme": 10
-      }
+      },
+      "year": -1,
+      "dateStatus": "recoupee"
     },
     {
       "era": "VI",
@@ -86,8 +66,37 @@
         "Radicalisme": 3,
         "Transcendance": 3,
         "Collectivisme": 9
+      },
+      "year": 0,
+      "dateStatus": "recoupee"
+    },
+    {
+      "era": "IV · An 0 (probable)",
+      "values": {
+        "Humanisme": 10,
+        "Liberté": 8,
+        "Ordre": 7,
+        "Loyauté": 10,
+        "Pragmatisme": 7,
+        "Radicalisme": 2,
+        "Transcendance": 2,
+        "Collectivisme": 9
+      }
+    },
+    {
+      "era": "V · An 0 (probable)",
+      "values": {
+        "Humanisme": 9,
+        "Liberté": 8,
+        "Ordre": 8,
+        "Loyauté": 10,
+        "Pragmatisme": 9,
+        "Radicalisme": 3,
+        "Transcendance": 3,
+        "Collectivisme": 10
       }
     }
   ],
-  "scoreProvenance": "Appréciations interprétatives provisoires sur les sujets disponibles ; valeurs par ères, pas de date annuelle extrapolée."
+  "scoreProvenance": "Appréciations interprétatives provisoires sur les sujets disponibles ; valeurs par ères, pas de date annuelle extrapolée.",
+  "currentYear": 0
 }

@@ -18,56 +18,56 @@
     {
       "id": "I",
       "label": "L'enfant de Kiri : apprendre et mériter",
-      "period": "7 à 12 ans",
+      "period": "Ans -21 à -16 (probable) · 7 à 12 ans",
       "description": "Formation, médecine, échec, héritage de Faust et quête de reconnaissance.",
       "rps": 6
     },
     {
       "id": "II",
       "label": "L'héritage des chasseurs",
-      "period": "14 ans",
+      "period": "An -14 (probable) · 14 ans",
       "description": "Promotion, frère, sacrifice, transformation de Kitaï et opposition à Kumo.",
       "rps": 5
     },
     {
       "id": "III",
       "label": "Le prix de l'aventure",
-      "period": "14 ans",
+      "period": "An -14 (probable) · 14 ans",
       "description": "Désertion, Jin, Hinae, Yuki et première victoire meurtrière.",
       "rps": 5
     },
     {
       "id": "IV",
       "label": "L'exception à la règle",
-      "period": "15 à 16 ans",
+      "period": "Ans -13 à -12 (probable) · 15 à 16 ans",
       "description": "Deuil, disciples, débat avec Shiro, traque et dilemme Hinae.",
       "rps": 4
     },
     {
       "id": "V",
       "label": "Revenir à Kiri",
-      "period": "16 ans",
+      "period": "An -12 (probable) · 16 ans",
       "description": "Serment, surveillance, équipe Kitsune, stratégie et liens claniques.",
       "rps": 14
     },
     {
       "id": "VI",
       "label": "La défaite et la servitude",
-      "period": "19 ans",
+      "period": "An -9 (probable) · 19 ans",
       "description": "Capture après la guerre, observation et survie.",
       "rps": 1
     },
     {
       "id": "VII",
       "label": "Le Prince et la victoire impossible",
-      "period": "21 ans",
+      "period": "An -7 (probable) · 21 ans",
       "description": "Cha, chute du Prince, perte du sens et retrouvailles avec Jin.",
       "rps": 3
     },
     {
       "id": "VIII",
       "label": "Le spectre du passé",
-      "period": "28 ans",
+      "period": "An 0 (probable) · 28 ans",
       "description": "Retour auprès de Nowaki, remise en question de la légitimité de sa quête.",
       "rps": 1
     }
@@ -81,17 +81,9 @@
         "Attachement aux proches": 8,
         "Culpabilité": 5,
         "Doute moral": 3
-      }
-    },
-    {
-      "era": "II",
-      "values": {
-        "Obsession de la quête": 9,
-        "Besoin de maîtrise": 9,
-        "Attachement aux proches": 8,
-        "Culpabilité": 4,
-        "Doute moral": 3
-      }
+      },
+      "year": -16,
+      "dateStatus": "probable"
     },
     {
       "era": "III",
@@ -101,17 +93,9 @@
         "Attachement aux proches": 9,
         "Culpabilité": 9,
         "Doute moral": 5
-      }
-    },
-    {
-      "era": "IV",
-      "values": {
-        "Obsession de la quête": 9,
-        "Besoin de maîtrise": 9,
-        "Attachement aux proches": 9,
-        "Culpabilité": 9,
-        "Doute moral": 7
-      }
+      },
+      "year": -14,
+      "dateStatus": "probable"
     },
     {
       "era": "V",
@@ -121,7 +105,9 @@
         "Attachement aux proches": 8,
         "Culpabilité": 7,
         "Doute moral": 6
-      }
+      },
+      "year": -12,
+      "dateStatus": "probable"
     },
     {
       "era": "VI",
@@ -131,7 +117,9 @@
         "Attachement aux proches": 7,
         "Culpabilité": 8,
         "Doute moral": 6
-      }
+      },
+      "year": -9,
+      "dateStatus": "probable"
     },
     {
       "era": "VII",
@@ -141,7 +129,9 @@
         "Attachement aux proches": 8,
         "Culpabilité": 10,
         "Doute moral": 8
-      }
+      },
+      "year": -7,
+      "dateStatus": "probable"
     },
     {
       "era": "VIII",
@@ -151,6 +141,28 @@
         "Attachement aux proches": 8,
         "Culpabilité": 8,
         "Doute moral": 9
+      },
+      "year": 0,
+      "dateStatus": "probable"
+    },
+    {
+      "era": "II · An -14 (probable)",
+      "values": {
+        "Obsession de la quête": 9,
+        "Besoin de maîtrise": 9,
+        "Attachement aux proches": 8,
+        "Culpabilité": 4,
+        "Doute moral": 3
+      }
+    },
+    {
+      "era": "IV · Ans -13 à -12 (probable)",
+      "values": {
+        "Obsession de la quête": 9,
+        "Besoin de maîtrise": 9,
+        "Attachement aux proches": 9,
+        "Culpabilité": 9,
+        "Doute moral": 7
       }
     }
   ],

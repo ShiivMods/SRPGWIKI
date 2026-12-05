@@ -21,20 +21,9 @@
         "Radicalisme": 5,
         "Transcendance": 6,
         "Collectivisme": 8
-      }
-    },
-    {
-      "era": "II",
-      "values": {
-        "Humanisme": 9,
-        "Liberté": 9,
-        "Ordre": 4,
-        "Loyauté": 10,
-        "Pragmatisme": 7,
-        "Radicalisme": 5,
-        "Transcendance": 6,
-        "Collectivisme": 9
-      }
+      },
+      "year": -6,
+      "dateStatus": "probable"
     },
     {
       "era": "III",
@@ -47,7 +36,9 @@
         "Radicalisme": 4,
         "Transcendance": 7,
         "Collectivisme": 10
-      }
+      },
+      "year": -5,
+      "dateStatus": "probable"
     },
     {
       "era": "IV",
@@ -60,20 +51,9 @@
         "Radicalisme": 6,
         "Transcendance": 7,
         "Collectivisme": 10
-      }
-    },
-    {
-      "era": "V",
-      "values": {
-        "Humanisme": 8,
-        "Liberté": 7,
-        "Ordre": 7,
-        "Loyauté": 10,
-        "Pragmatisme": 8,
-        "Radicalisme": 4,
-        "Transcendance": 9,
-        "Collectivisme": 9
-      }
+      },
+      "year": -2,
+      "dateStatus": "probable"
     },
     {
       "era": "VI",
@@ -86,7 +66,9 @@
         "Radicalisme": 4,
         "Transcendance": 10,
         "Collectivisme": 10
-      }
+      },
+      "year": 0,
+      "dateStatus": "recoupee"
     },
     {
       "era": "VII",
@@ -99,6 +81,34 @@
         "Radicalisme": 4,
         "Transcendance": 9,
         "Collectivisme": 8
+      },
+      "year": 8,
+      "dateStatus": "recoupee"
+    },
+    {
+      "era": "II · Ans -6 à -5 (probable)",
+      "values": {
+        "Humanisme": 9,
+        "Liberté": 9,
+        "Ordre": 4,
+        "Loyauté": 10,
+        "Pragmatisme": 7,
+        "Radicalisme": 5,
+        "Transcendance": 6,
+        "Collectivisme": 9
+      }
+    },
+    {
+      "era": "V · Ans -1 à 0 (probable)",
+      "values": {
+        "Humanisme": 8,
+        "Liberté": 7,
+        "Ordre": 7,
+        "Loyauté": 10,
+        "Pragmatisme": 8,
+        "Radicalisme": 4,
+        "Transcendance": 9,
+        "Collectivisme": 9
       }
     },
     {

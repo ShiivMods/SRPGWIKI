@@ -18,49 +18,49 @@
     {
       "id": "I",
       "label": "Refuser la condition imposée",
-      "period": "12–19 ans",
+      "period": "Ans -13 à -6 (probable) · 12–19 ans",
       "description": "Enfance, art, formation, Soma, Law, Hidemi et visions.",
       "rps": 13
     },
     {
       "id": "II",
       "label": "Protéger Kohana",
-      "period": "19–20 ans",
+      "period": "Ans -6 à -5 (probable) · 19–20 ans",
       "description": "Travail, protection familiale, critique du système et des anciens.",
       "rps": 8
     },
     {
       "id": "III",
       "label": "L’accession à l’Okasan",
-      "period": "20 ans",
+      "period": "An -5 (probable) · 20 ans",
       "description": "Voyage, crise diplomatique, Asae, Borodari et nouvelles responsabilités.",
       "rps": 9
     },
     {
       "id": "IV",
       "label": "Réformer de l’intérieur",
-      "period": "21–23 ans",
+      "period": "Ans -4 à -2 (probable) · 21–23 ans",
       "description": "Retour, confrontation aux moires, justice, Soshi, Law, visions et sauvetage.",
       "rps": 14
     },
     {
       "id": "V",
       "label": "Retrouver sa sœur et comprendre les présages",
-      "period": "24–25 ans",
+      "period": "Ans -1 à 0 (probable) · 24–25 ans",
       "description": "Diplomatie à Konoha, conflit familial, clé d’or et affaiblissement.",
       "rps": 8
     },
     {
       "id": "VI",
       "label": "La lumière et le Kakusei",
-      "period": "25 ans",
+      "period": "An 0 (probable) · 25 ans",
       "description": "Appel de la Prêtresse, succession, préparation et catastrophe.",
       "rps": 4
     },
     {
       "id": "VII",
       "label": "Les fragments de mémoire",
-      "period": "33 ans",
+      "period": "An 8 · 33 ans",
       "description": "Condition des Miwaku, Kyoko, culpabilité et dernier héritage de Masashi.",
       "rps": 3
     },
@@ -81,17 +81,9 @@
         "Maîtrise de soi": 6,
         "Poids des visions": 6,
         "Culpabilité": 3
-      }
-    },
-    {
-      "era": "II",
-      "values": {
-        "Attachement aux proches": 10,
-        "Besoin d’émancipation": 10,
-        "Maîtrise de soi": 7,
-        "Poids des visions": 5,
-        "Culpabilité": 4
-      }
+      },
+      "year": -6,
+      "dateStatus": "probable"
     },
     {
       "era": "III",
@@ -101,7 +93,9 @@
         "Maîtrise de soi": 8,
         "Poids des visions": 7,
         "Culpabilité": 6
-      }
+      },
+      "year": -5,
+      "dateStatus": "probable"
     },
     {
       "era": "IV",
@@ -111,17 +105,9 @@
         "Maîtrise de soi": 9,
         "Poids des visions": 8,
         "Culpabilité": 6
-      }
-    },
-    {
-      "era": "V",
-      "values": {
-        "Attachement aux proches": 10,
-        "Besoin d’émancipation": 8,
-        "Maîtrise de soi": 8,
-        "Poids des visions": 10,
-        "Culpabilité": 9
-      }
+      },
+      "year": -2,
+      "dateStatus": "probable"
     },
     {
       "era": "VI",
@@ -131,7 +117,9 @@
         "Maîtrise de soi": 8,
         "Poids des visions": 10,
         "Culpabilité": 8
-      }
+      },
+      "year": 0,
+      "dateStatus": "recoupee"
     },
     {
       "era": "VII",
@@ -141,6 +129,28 @@
         "Maîtrise de soi": 9,
         "Poids des visions": 9,
         "Culpabilité": 10
+      },
+      "year": 8,
+      "dateStatus": "recoupee"
+    },
+    {
+      "era": "II · Ans -6 à -5 (probable)",
+      "values": {
+        "Attachement aux proches": 10,
+        "Besoin d’émancipation": 10,
+        "Maîtrise de soi": 7,
+        "Poids des visions": 5,
+        "Culpabilité": 4
+      }
+    },
+    {
+      "era": "V · Ans -1 à 0 (probable)",
+      "values": {
+        "Attachement aux proches": 10,
+        "Besoin d’émancipation": 8,
+        "Maîtrise de soi": 8,
+        "Poids des visions": 10,
+        "Culpabilité": 9
       }
     },
     {

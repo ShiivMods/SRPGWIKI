@@ -8,7 +8,7 @@ Miwaku Kazuko grandit dans un clan subordonné aux Hattori, où les arts du dive
 
 Les ères ci-dessous suivent la chronologie narrative reconstruite à partir des âges de flashback, des événements et des liens explicites entre sujets. Les RPs d’une même période ne sont pas nécessairement datés au jour près.
 
-### I. Refuser la condition imposée
+### I. Refuser la condition imposée (ans -13 à -6 (probable))
 
 Enfance, art, formation, Soma, Law, Hidemi et visions.
 
@@ -64,7 +64,7 @@ Après une journée de travail et le retrait d'un kimono et d'une perruque encom
 
 Kazuko se rend à l'adresse que lui a donnée Hidemi après une rencontre durant laquelle sa volonté de partir avait été prise en considération. Hattori Riku la reçoit dans des circonstances imprévues, et la visite devient une occasion d'observer les habitudes de personnes qu'elle connaît mal. Elle remercie Hidemi de l'avoir prise sous son aile. Les échanges et l'entraînement prennent par moments la forme d'une scène de vie ordinaire. Kazuko découvre une bienveillance possible au sein du groupe dominant sans que la différence de statut disparaisse pour autant. [Coucou, moi c'est Riku.](#rp-2259)
 
-### II. Protéger Kohana
+### II. Protéger Kohana (ans -6 à -5 (probable))
 
 Travail, protection familiale, critique du système et des anciens.
 
@@ -100,7 +100,7 @@ Kazuko réunit Kohana et Law dans un moment qui ressemble à une vie familiale, 
 
 Kazuko rencontre Miwaku Raiko, dont la position et la richesse lui paraissent liées à l'emprise du proxénétisme. Elle questionne la manière dont il utilise les rapports de domination pour gravir les échelons et impressionner les autres. Le dialogue ne conduit pas à une adhésion à son modèle. Elle prend congé pour retrouver sa sœur. Raiko représente une possibilité d'ascension sociale que Kazuko refuse moralement : obtenir une position dominante dans un système ne signifie pas libérer ceux qui y restent soumis. [Rencontre inattendu, nouvelle aire](#rp-1709)
 
-### III. L’accession à l’Okasan
+### III. L’accession à l’Okasan (an -5 (probable))
 
 Voyage, crise diplomatique, Asae, Borodari et nouvelles responsabilités.
 
@@ -140,7 +140,7 @@ Dans les geôles de Borodari, Kazuko s'entretient avec le Gouverneur, Uzumaki Ki
 
 Après les échanges avec Borodari, Kazuko passe un moment plus détendu avec Kimino. Ils jouent et discutent, puis se séparent pour accomplir leurs obligations respectives. Elle lui recommande avec humour de ne pas se faire emprisonner de nouveau. La relation diplomatique prend ici une dimension personnelle sans qu'il soit nécessaire de lui attribuer une alliance définitive. La capacité de Kazuko à installer une atmosphère de confiance ne supprime pas les réserves qu'elle exprime ailleurs au sujet des intérêts du Gouverneur. [Relâcher les tensions](#rp-2691)
 
-### IV. Réformer de l’intérieur
+### IV. Réformer de l’intérieur (ans -4 à -2 (probable))
 
 Retour, confrontation aux moires, justice, Soshi, Law, visions et sauvetage.
 
@@ -200,7 +200,7 @@ Kazuko découvre des victimes qu'elle associe aux agissements d'Ashura et organi
 
 Dans une scène solitaire située à vingt-trois ans, Kazuko s'isole sous les cerisiers pour écrire longuement. L'eau, le calme et les pétales contrastent avec la pression des déplacements, des entretiens et des visions. Le texte témoigne d'une pratique de l'écriture et d'un besoin de recueillement. Il serait réducteur de considérer chaque scène paisible comme un simple intermède : la discipline intérieure et l'attention aux détails participent à la manière dont elle se construit face à un environnement contraignant. [À l'écoute des mots](#rp-3343)
 
-### V. Retrouver sa sœur et comprendre les présages
+### V. Retrouver sa sœur et comprendre les présages (ans -1 à 0 (probable))
 
 Diplomatie à Konoha, conflit familial, clé d’or et affaiblissement.
 
@@ -236,7 +236,7 @@ Lors d'une visite impliquant Kenshin, Utsuro et Eikichi, Kazuko avertit ses inte
 
 Kazuko rencontre Hattori Shizuka après une vision où apparaissent notamment une cage dorée et un oiseau. Elle décrit un lieu qu'elle associe à un puits sacré, à des offrandes et à une source d'énergie importante. Elle accepte de retrouver l'Impératrice selon ses indications. La scène se termine par un usage de Genjutsu et d'éventails qui réintroduit la grâce du spectacle dans un entretien lourd d'incertitudes. Le caractère symbolique des images ne permet pas de déduire leur signification définitive, mais leur récurrence justifie de les conserver dans l'analyse de son rapport à la transcendance. [La mort dans la peau](#rp-3371)
 
-### VI. La lumière et le Kakusei
+### VI. La lumière et le Kakusei (an 0 (probable))
 
 Appel de la Prêtresse, succession, préparation et catastrophe.
 
@@ -256,7 +256,7 @@ Kazuko se rend auprès de Miwaku Eiji, dont la situation médicale et les besoin
 
 Au cours de L'Extinction et la renaissance, la Prêtresse évoque auprès de Shizuka l'origine des veines d'énergie, le rôle de Genichi et les objectifs divergents de Borodari. Elle indique que Kazuko devrait bientôt arriver. Le seul message de Kazuko dans ce sujet la montre en route, répondant à un appel qu'elle attribue à la voix de la Prêtresse. Elle accélère son déplacement à l'aide d'une bulle de vent, vêtue de son kimono et munie de ses éventails. Elle sent qu'un événement terrible approche. Il est essentiel de ne pas lui attribuer les combats de Shizuka, Emi, Reika, Yuhei ou des autres participants. Les souvenirs ultérieurs de Kazuko éclairent les événements qui suivent. [L'Extinction et la renaissance](#rp-3578)
 
-### VII. Les fragments de mémoire
+### VII. Les fragments de mémoire (an 8)
 
 Condition des Miwaku, Kyoko, culpabilité et dernier héritage de Masashi.
 
@@ -433,7 +433,7 @@ La liberté que recherche Kazuko est d’abord celle de choisir un art, un méti
 
 **Genjutsu.** Genikari no Jutsu, Danchounoomoi no Jutsu, Azamuku koto no Jutsu, Sekiryou no Jutsu, Yomanaka no Jutsu, Genkakuzu no Jutsu, Hitoribocchi no Jutsu, Nehan shoja no Jutsu et Nakatsugi no Jutsu.
 
-**Capacités héréditaires (Miwaku).** Kuchikamizake no Jutsu ; visions/prémonitions des femmes Miwaku, dont les effets et limites sont décrits dans les RPs.
+**Capacités héréditaires (Miwaku).** Kuchikamizake no Jutsu ; visions et prémonitions des femmes Miwaku.
 
 **Kenjutsu.** Tessen (éventails), maîtrise basique du Kunai.
 

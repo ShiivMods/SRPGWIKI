@@ -8,7 +8,7 @@ Kitto Nami grandit à Konoha avec une vocation tournée vers les autres. Son ent
 
 Les ères ci-dessous suivent la chronologie narrative reconstruite à partir des âges de flashback, des événements et des liens explicites entre sujets. Les RPs d’une même période ne sont pas nécessairement datés au jour près.
 
-### I. La diplomatie avant le pouvoir
+### I. La diplomatie avant le pouvoir (an -10 (probable))
 
 Académie, solitude et premiers principes de dialogue.
 
@@ -16,7 +16,7 @@ Académie, solitude et premiers principes de dialogue.
 
 Ce flashback à l'académie montre Nami à dix ans, seule et curieuse face à Uzumaki Keisuke. Elle lui oppose l'idée que frapper n'est pas une manière efficace de convaincre et défend le sourire, le calme et la diplomatie. Elle accepte pourtant trop facilement une proposition dont elle ne mesure pas toutes les conséquences. Cette scène est une origine particulièrement éclairante de son arc : l'ouverture aux autres est déjà une conviction, mais la naïveté qui l'accompagne peut être exploitée. [Pugilat enfantin](#rp-3251)
 
-### II. La vocation médicale
+### II. La vocation médicale (an -4 (probable))
 
 Hegi, Kyoko, Eiko, médecine, amitiés et premières missions.
 
@@ -68,7 +68,7 @@ Nami organise une sortie avec Eiko et Kenshin. Elle se réjouit du voyage, mais 
 
 Une créature de grande taille provoque une alerte dans la forêt. Nami rejoint une équipe où figurent notamment Jiken, Reona et Shiroo. Elle participe à l'élaboration d'une stratégie et reconnaît franchement qu'elle n'a pas les compétences de combat nécessaires pour soutenir directement tous ses camarades. Elle insiste sur la possibilité d'abandonner une approche si celle-ci devient trop risquée. Son rôle de coordination apparaît ici sans besoin d'une posture héroïque : identifier ses limites est une forme de responsabilité. [Chasse-attrape !](#rp-3183)
 
-### III. Apprendre à prendre des responsabilités
+### III. Apprendre à prendre des responsabilités (ans -3 à -1 (probable))
 
 Proposition de formation politique, sensorialité, missions et confiance.
 
@@ -88,7 +88,7 @@ Nami retrouve Gaikotsu Akiko et Uzumaki Eikichi au cours d'une formation où les
 
 Avec Jiken, elle enquête sur des brigands qui perturbent des bourgs importants pour l'économie du pays du Feu. Elle précise que son objectif n'est pas de tuer mais de mettre les coupables hors d'état de nuire et refuse l'idée de foncer imprudemment. La nuit passée ensemble, le froid et la proximité ordinaire humanisent leur coopération. Il serait toutefois abusif de déduire d'un seul échange l'existence d'un couple établi. L'épisode manifeste surtout la confiance entre deux personnes dont les capacités et les manières d'agir diffèrent. [Contre l'hiver et les brigands](#rp-3354)
 
-### IV. La Kittodôno
+### IV. La Kittodôno (an 0 (probable))
 
 Reconstruction, enquête, échec médical et crise politique.
 
@@ -152,7 +152,7 @@ Chikara Manjiro vient rencontrer Nami alors qu'elle tente de rattraper ses dossi
 
 Face à la crise politique qui suit une disparition, Nami s'oppose à l'idée que Chikara Tensaï devienne Hokage. Elle le considère comme partial et demande à Tamara de revoir sa décision. Elle propose plutôt Shimazu, dont elle valorise l'expérience. Cette réaction marque l'entrée dans une politique où elle doit non seulement défendre un idéal d'unité mais choisir entre des personnes, évaluer leur légitimité et contester des soutiens institutionnels. [Une grande décision](#rp-3357)
 
-### V. Une Hokage malgré elle
+### V. Une Hokage malgré elle (an 0 (probable))
 
 Élection, réformes, recherches, sécurité et mission officieuse.
 
@@ -208,7 +208,7 @@ Après l'entraînement violent entre Kuro et Manjiro, Nami organise une nouvelle
 
 Eiko présente à Nami une découverte médicale susceptible d'avoir des effets considérables sur un être humain. Nami demande des recherches approfondies sur les conséquences et les effets secondaires avant toute application. Elle refuse qu'une promesse de guérison justifie un risque insuffisamment évalué. Cette prudence prend tout son sens après la mort du patient de Pour la bonne cause : elle conserve sa vocation de soin, mais ne confond plus aussi facilement l'espoir et la certitude d'un résultat. Elle veut protéger les patients autant qu'Eiko. [Sérendipité](#rp-3565)
 
-### VI. Le prix de l’unité
+### VI. Le prix de l’unité (an 0 (probable))
 
 Menaces extérieures, projet de monarchie, mariage politique et crise personnelle.
 

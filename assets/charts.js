@@ -38,7 +38,7 @@ else{
 function timeline(title,rows,eras,key){
  const eraOnly=!rows.length&&eras.length>0;
  if(eraOnly){rows=eras.map((r,j)=>({...r,year:j,carried:[]}));eras=[];}
- const label=r=>eraOnly?r.era:String(r.year);
+ const label=r=>eraOnly?r.era:(r.dateStatus==='probable'?'≈':'')+String(r.year);
  const keys=[...new Set(rows.flatMap(r=>Object.keys(r.values)))];
  if(!keys.length&&!eras.length)return;
  const p=panel(title,key);
@@ -52,9 +52,9 @@ function timeline(title,rows,eras,key){
  for(const k of active){const color=palette[keys.indexOf(k)%palette.length];let prev=null;for(const r of rows){const v=r.values[k];if(!valid(v)){prev=null;continue;}const x=X(r.year),y=Y(v),carried=r.carried.includes(k);if(prev)svg('line',{x1:prev.x,y1:prev.y,x2:x,y2:y,stroke:color,'stroke-width':2.2,...(carried?{'stroke-dasharray':'5 4'}:{})},s);const c=svg('circle',{cx:x,cy:y,r:3.5,fill:carried?'#faf7ef':color,stroke:color},s);const t=svg('title',{},c);t.textContent=k+' · '+(eraOnly?'ère '+r.era:'an '+r.year)+' : '+fmt(v)+(carried?' (reportée)':'');prev={x,y};}}
  const legend=node('div',null,canvas);legend.className='legend';for(const k of active){const l=node('span',k,legend);l.style.setProperty('--series',palette[keys.indexOf(k)%palette.length]);}
  const details=node('details',null,canvas);node('summary','Données numériques',details);const wrap=node('div',null,details);wrap.className='table-wrap';const table=node('table',null,wrap),head=node('tr',null,node('thead',null,table));node('th',eraOnly?'Ère':'An',head);for(const k of active)node('th',k,head);const body=node('tbody',null,table);for(const r of rows){const tr=node('tr',null,body);node('td',label(r),tr);for(const k of active)node('td',fmt(r.values[k])+(r.carried.includes(k)?' *':''),tr);}
- };sel.addEventListener('change',draw);draw();node('small',eraOnly?'Estimations interprétatives sur 10 · Ères successives, non proportionnelles au temps.':d.inlineVisuals?'Estimations interprétatives sur 10 · Années observées.':'Point creux et segment discontinu : valeur reportée. * : convention graphique, non observation narrative.',p);
+ };sel.addEventListener('change',draw);draw();node('small',eraOnly?'Estimations interprétatives sur 10 · Ères successives, non proportionnelles au temps.':d.inlineVisuals?'Estimations interprétatives sur 10 · Années observées (≈ : année probable).':'Point creux et segment discontinu : valeur reportée. * : convention graphique, non observation narrative.',p);
  }
- if(eras.length){node('h4','Ères non datées',p);const l=node('ul',null,p);for(const e of eras)node('li',e.era+' : '+Object.entries(e.values).map(([k,v])=>k+' '+fmt(v)).join(' · '),l);}
+ if(eras.length){node('h4','Ères et phases complémentaires',p);const l=node('ul',null,p);for(const e of eras)node('li',e.era+' : '+Object.entries(e.values).map(([k,v])=>k+' '+fmt(v)).join(' · '),l);}
 }
 const pick=(rows,keys)=>rows.map(r=>({...r,values:Object.fromEntries(keys.filter(k=>k in r.values).map(k=>[k,r.values[k]]))}));
 if(d.inlineVisuals){

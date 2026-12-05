@@ -21,20 +21,9 @@
         "Radicalisme": 8,
         "Transcendance": 7,
         "Collectivisme": 9
-      }
-    },
-    {
-      "era": "II",
-      "values": {
-        "Humanisme": 4,
-        "Liberté": 9,
-        "Ordre": 4,
-        "Loyauté": 9,
-        "Pragmatisme": 7,
-        "Radicalisme": 9,
-        "Transcendance": 7,
-        "Collectivisme": 9
-      }
+      },
+      "year": -16,
+      "dateStatus": "probable"
     },
     {
       "era": "III",
@@ -47,20 +36,9 @@
         "Radicalisme": 9,
         "Transcendance": 6,
         "Collectivisme": 8
-      }
-    },
-    {
-      "era": "IV",
-      "values": {
-        "Humanisme": 6,
-        "Liberté": 9,
-        "Ordre": 3,
-        "Loyauté": 7,
-        "Pragmatisme": 8,
-        "Radicalisme": 7,
-        "Transcendance": 6,
-        "Collectivisme": 7
-      }
+      },
+      "year": -14,
+      "dateStatus": "probable"
     },
     {
       "era": "V",
@@ -73,7 +51,9 @@
         "Radicalisme": 7,
         "Transcendance": 5,
         "Collectivisme": 8
-      }
+      },
+      "year": -12,
+      "dateStatus": "probable"
     },
     {
       "era": "VI",
@@ -86,7 +66,9 @@
         "Radicalisme": 7,
         "Transcendance": 5,
         "Collectivisme": 7
-      }
+      },
+      "year": -9,
+      "dateStatus": "probable"
     },
     {
       "era": "VII",
@@ -99,7 +81,9 @@
         "Radicalisme": 10,
         "Transcendance": 6,
         "Collectivisme": 8
-      }
+      },
+      "year": -7,
+      "dateStatus": "probable"
     },
     {
       "era": "VIII",
@@ -110,6 +94,34 @@
         "Loyauté": 7,
         "Pragmatisme": 8,
         "Radicalisme": 6,
+        "Transcendance": 6,
+        "Collectivisme": 7
+      },
+      "year": 0,
+      "dateStatus": "probable"
+    },
+    {
+      "era": "II · An -14 (probable)",
+      "values": {
+        "Humanisme": 4,
+        "Liberté": 9,
+        "Ordre": 4,
+        "Loyauté": 9,
+        "Pragmatisme": 7,
+        "Radicalisme": 9,
+        "Transcendance": 7,
+        "Collectivisme": 9
+      }
+    },
+    {
+      "era": "IV · Ans -13 à -12 (probable)",
+      "values": {
+        "Humanisme": 6,
+        "Liberté": 9,
+        "Ordre": 3,
+        "Loyauté": 7,
+        "Pragmatisme": 8,
+        "Radicalisme": 7,
         "Transcendance": 6,
         "Collectivisme": 7
       }
