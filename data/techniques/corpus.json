@@ -105,6 +105,62 @@
       "added": 136,
       "newTechniques": 21,
       "conflicts": 0
+    },
+    {
+      "name": "Miwaku Kazuko",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-05T16:05:05.368Z",
+      "topics": 62,
+      "pages": 89,
+      "messages": 850,
+      "ownMessages": 317,
+      "indexAnchorsMissing": [],
+      "exportErrors": 20,
+      "exportComplete": false,
+      "declarations": 152,
+      "parseErrors": []
+    },
+    {
+      "name": "Sekken Kano",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-05T16:02:20.177Z",
+      "topics": 15,
+      "pages": 21,
+      "messages": 179,
+      "ownMessages": 77,
+      "indexAnchorsMissing": [],
+      "exportErrors": 2,
+      "exportComplete": false,
+      "declarations": 6,
+      "parseErrors": []
+    },
+    {
+      "name": "Chikara Heiwa",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-05T16:16:23.600Z",
+      "topics": 36,
+      "pages": 43,
+      "messages": 337,
+      "ownMessages": 89,
+      "indexAnchorsMissing": [],
+      "exportErrors": 4,
+      "exportComplete": false,
+      "declarations": 31,
+      "parseErrors": []
+    },
+    {
+      "name": "Kitto Nami",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-05T16:07:59.934Z",
+      "topics": 47,
+      "pages": 67,
+      "messages": 626,
+      "ownMessages": 214,
+      "indexAnchorsMissing": [],
+      "exportErrors": 13,
+      "exportComplete": false,
+      "declarations": 89,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -172,11 +228,25 @@
       "description": "Suite à l'une de vos morsures, une réaction étrange se produit dans le sang de votre victime. Elle gardera tout au long de sa vie la trace de votre passage dans son sang, sans en avoir conscience. Quand elle se rapproche géographiquement de vous, elle peut ressentir un certain malaise, ou des nausées. Certains humains sont en revanche, plus résistants et n'auront pas le moindre symptôme, sinon peut-être l'intuition que vous n'êtes plus très loin. Cette technique vous permet de décider, entre autre, de la vie et de la mort de vos vieilles victimes. En effet, à hauteur d'homme vous êtes en capacité de contrôler son sang, et ainsi lui commander de quitter ce corps. (Ellipse nécessaire entre la morsure et l'usage de cette technique)"
     },
     {
+      "id": "22",
+      "category": "Onkyoton",
+      "name": "Kuchi no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur est capable d'effacer le son émanant de la bouche d'une personne (cette personne doit être relativement proche). Pour cela, il doit pointer l'individu visé de sa main droite."
+    },
+    {
       "id": "24",
       "category": "Onkyoton",
       "name": "Hanasu no Jutsu",
       "rank": "Rang C",
       "description": "En positionnant ses doigts comme indiqué sur l'image, l'utilisateur peut projeter sa voix jusqu'à 800m max. Vous pouvez ainsi parler à un individu à très longue distance sans qu'il ne puisse détecter votre position. Vous pouvez parler à la totalité des individus du secteur ou à un seul (Vous devez connaître la position de l'individu pour cela)."
+    },
+    {
+      "id": "26",
+      "category": "Onkyoton",
+      "name": "Shikujiru no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur fait disparaître le moindre son provoqué par son corps (mouvements)"
     },
     {
       "id": "27",
@@ -298,6 +368,13 @@
       "description": "L'utilisateur fait durcir son sang (un membre à la fois) afin d'amplifier la puissance de ses attaques au Taijutsu. Cette technique ne permet nullement d'améliorer la défense de l'utilisateur."
     },
     {
+      "id": "52",
+      "category": "Kenketsu",
+      "name": "Chikyuudama no Jutsu",
+      "rank": "Rang A",
+      "description": "Les Chikyuudama sont des boules malléables composées du sang de l'utilisateur et de son Chakra. Chacune est environ de la taille d'un poing et se cache à l'intérieur une puissance capable de pouvoir sérieusement blesser un individu. Chaque orbe créé peut être manipulée individuellement à volonté. Le sang composant une boule peut aussi être converti en récepteurs de chakra pour activer d'autres techniques Kenketsu via chaque entité. L'utilisateur débute avec trois orbes au maximum et il ne peut les contrôler au-delà de 70 mètres à partir de sa position. Ce jutsu ne peut être utilisé qu'une fois par semaine."
+    },
+    {
       "id": "56",
       "category": "Fuinjutsu",
       "name": "Shinkan no Jutsu",
@@ -380,6 +457,13 @@
       "name": "Tenin no Jutsu",
       "rank": "Rang B",
       "description": "L'utilisateur est capable de se déplacer avec un \"banc\" de roches. Il peut aussi projeter le jutsu sur son adversaire. Cette technique est relativement gourmande en Chakra."
+    },
+    {
+      "id": "76",
+      "category": "Doton",
+      "name": "Aratameru no Jutsu",
+      "rank": "Rang B",
+      "description": "Ce jutsu permet de découper une surface rocheuse ou terreuse. L'utilisateur peut aussi déplacer la surface pour la remettre à sa place initiale."
     },
     {
       "id": "78",
@@ -478,6 +562,13 @@
       "name": "Onishi no Jutsu",
       "rank": "Rang A",
       "description": "L'utilisateur crache de petites boules de terre et plusieurs golems de pierre se matérialisent. Ceux-ci sont indépendants et se reconstruisent après chaque destruction. Inutile de préciser que les golems exigent beaucoup de chakra."
+    },
+    {
+      "id": "100",
+      "category": "Raiton",
+      "name": "Herikoputa no Jutsu",
+      "rank": "Rang A",
+      "description": "Ce jutsu consiste à créer un Shuriken de Raiton. Celui-ci tourne à une rapidité extraordinaire (comparable à une hélice d’hélicoptère). L'utilisateur peut agrandir sa technique en la faisant tournoyer plus longtemps (Maximum : 2 fois plus grand que le Shuriken géant de Zabuza/Sasuke). Cette technique peut découper un membre du corps humain (bras, jambes) ou une lame trop fine..."
     },
     {
       "id": "103",
@@ -788,6 +879,13 @@
       "description": "Avec ou sans technique activée, l'utilisateur possède constamment une chaleur corporelle si importante qu'elle peut brûler au moindre contact."
     },
     {
+      "id": "202",
+      "category": "Irou Jutsu",
+      "name": "Chuushin no Jutsu",
+      "rank": "Rang C",
+      "description": "Le shinobi utilise son chakra pour faire battre le coeur d'un patient et le maintenir en vie plus longtemps. La technique ne met qu'une dizaine de secondes à agir et peut se poursuivre tant que le ninja médecin n'a pas épuisé toute sa réserve de chakra."
+    },
+    {
       "id": "203",
       "category": "Irou Jutsu",
       "name": "Nakigara no Jutsu",
@@ -886,6 +984,13 @@
       "description": "L'utilisateur peut transmettre des images au \"patient\" via ce Genjutsu. Par exemple, il peut lui exposer visuellement un moment de sa vie."
     },
     {
+      "id": "226",
+      "category": "Genjutsu",
+      "name": "Genkakuzu no Jutsu",
+      "rank": "Rang B",
+      "description": "Des pétales roses (ou des plumes noires, etc...) flottent (tout cela est fictif). La vision de l'adversaire est amoindrie. L'utilisateur est capable de manipuler les pétales et d'en faire ce qu'il souhaite. L'adversaire ne peut pas être blessé par l'illusion et l'utilisateur n'est pas intouchable."
+    },
+    {
       "id": "227",
       "category": "Genjutsu",
       "name": "Genjama no Jutsu",
@@ -914,6 +1019,13 @@
       "description": "Le Henge no Jutsu permet à son utilisateur de prendre une autre forme à l'aide de son chakra. Ce jutsu est imparfait, il est impossible d'avoir le même chakra que l'homme copié. Plus l'utilisateur se spécialise en Genjutsu et plus le Henge se perfectionne. Effectivement, lorsque l'utilisateur est faible, la ressemblance n'est pas parfaite ; grain de beauté, couleur des yeux, etc..."
     },
     {
+      "id": "233",
+      "category": "Hyoton",
+      "name": "Giga Hyotate no Jutsu",
+      "rank": "Rang A",
+      "description": "L'utilisateur est capable de créer un mur de glace d'une taille impressionnante."
+    },
+    {
       "id": "234",
       "category": "Hyoton",
       "name": "Ryuhyu no Jutsu",
@@ -921,11 +1033,25 @@
       "description": "L'utilisateur fabrique un dragon de neige, son seul objectif est de s'écraser contre l'adversaire. Le dragon de neige contient de petits pics de glace extrêmement coupants. Comme la plupart des jutsu Hyoton, le monstre de glace n'est pas indépendant, l'utilisateur doit donc le voir pour en user. Chaque changement de direction exige un mudra."
     },
     {
+      "id": "237",
+      "category": "Specialisation",
+      "name": "[G1] Makyô Hyôshô",
+      "rank": "Rang A",
+      "description": "Les Démoniaques Miroirs de Glace est une véritable spécialité qui exige énormément d'entraînement. Cette technique enferme les ennemis dans une prison de glace où l'utilisateur peut attaquer les personnes prisonnières de tous les miroirs comme s'il était partout à la fois. Sans la capacité à ressentir le Chakra, il est impossible de repérer l'utilisateur de la technique. Quand un miroir est cassé, l'utilisateur peut changer de miroir pour continuer sa technique. La technique peut fonctionner même avec un seul miroir. Le ninja peut recréer des miroirs indéfiniment, mais le coût peut rapidement être élevé. Cette technique peut surprendre les plus expérimentés, car on ne peut pas strictement pas prévoir les prochaines offensives de l'ennemi..."
+    },
+    {
       "id": "239",
       "category": "Hyoton",
       "name": "Tsubame no Jutsu",
       "rank": "Rang C",
       "description": "L'utilisateur est capable de fabriquer des objets de glace ; Shurikens, Kunai ou hirondelles de glace. Les hirondelles planent directement vers l'adversaire (le bout de l'hirondelle est pointu et coupant)."
+    },
+    {
+      "id": "240",
+      "category": "Hyoton",
+      "name": "Hyuinu no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur est capable de créer des loups de neige. Les dents des loups sont en glace. Elles sont donc coupantes. Les loups ne sont pas autonomes, l'utilisateur doit donc garder un oeil sur ses créations pour les diriger en effectuant constamment un mudra. Plus les loups sont nombreux et plus la consommation de Chakra est grande."
     },
     {
       "id": "244",
@@ -1040,6 +1166,13 @@
       "description": "Suite à quelques mudras, l'utilisateur est capable d'emprisonner son adversaire. Malheureusement, ce jutsu nécessite d'être relativement proche et il est nécessaire que le prisonnier soit docile. Le bois semble sortir du corps de l'utilisateur."
     },
     {
+      "id": "282",
+      "category": "Mokuton",
+      "name": "Kumitateru no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur est capable de construire des structures de bois via le Mokuton (maison, dojo, meubles, ...)."
+    },
+    {
       "id": "283",
       "category": "Mokuton",
       "name": "Moku Teburi no Jutsu",
@@ -1052,6 +1185,34 @@
       "name": "Yodaichi no Jutsu",
       "rank": "Rang C",
       "description": "L'utilisateur concentre son chakra et augmente la chaleur du sol. Plus l'utilisateur est fort, plus le sol se fait brûlant. Pour les plus grands, de la lave sort même du sol ! Malgré que la technique semble très puissante, ce n'est pas vraiment le cas car, elle est facilement prévisible (la zone devient rougeâtre)."
+    },
+    {
+      "id": "312",
+      "category": "Yoton",
+      "name": "Yogenkotsu no Jutsu",
+      "rank": "Rang B",
+      "description": "L'utilisateur recouvre son poing de lave. Chaque coup porté peut ainsi devenir dangereux pour l'adversaire. Le ninja peut se brûler en usant de ce jutsu sans la capacité lui permettant de résister à la lave."
+    },
+    {
+      "id": "315",
+      "category": "Yoton",
+      "name": "Yokugai no Jutsu",
+      "rank": "Rang B",
+      "description": "L'utilisateur frappe dans le vide et son poing de lave précédemment crée s’agrandit puis fonce seul en direction l'adversaire. Ce jutsu nécessite l'activation du \"Yogenkotsu no Jutsu\""
+    },
+    {
+      "id": "317",
+      "category": "Yoton",
+      "name": "Yokeiryuu no Jutsu",
+      "rank": "Rang A",
+      "description": "L'utilisateur génère énormément de lave sur le terrain. Cette technique nécessite une grande quantité de chakra."
+    },
+    {
+      "id": "339",
+      "category": "Kinton",
+      "name": "Satetsu no Suna",
+      "rank": "Rang C",
+      "description": "L'utilisateur fabrique un sable métallique à partir des objets en métal environnant."
     },
     {
       "id": "346",
@@ -1222,6 +1383,13 @@
       "description": "L'utilisateur pose sa main sur son adversaire pour ensuite injecter du Chakra Raiton. Généralement, l'effet ne se résume que par de nombreuses brûlures ou une véritable défiguration si la tête est touchée."
     },
     {
+      "id": "402",
+      "category": "Raiton",
+      "name": "Raikirihanasu no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur recouvre sa lame de Chakra Raiton. L'arme devient alors plus tranchante face aux éléments organiques. Ce jutsu peut aussi vous offrir la possibilité de couper des fils de Chakra. Cette technique est généralement utilisée pour avancer dans un milieu sauvage ou pour tenter de découper plus sévèrement un être vivant. Malheureusement, tant que la technique est active, le Shinobi ne peut user d'un autre Ninjutsu. Une fois désactivé, il sera nécessaire de réinjecter de l'énergie spirituelle dans sa lame."
+    },
+    {
       "id": "404",
       "category": "Raiton",
       "name": "Raipunch no Jutsu",
@@ -1353,6 +1521,13 @@
       "name": "Shoumetsu no Jutsu",
       "rank": "Rang C",
       "description": "Suite à quelques mudras, l'utilisateur pose sa main sur un objet (ou personne ne vivant plus) afin de le faire totalement disparaître. Ce jutsu ne fonctionne pas sur une épée légendaire. Relativement difficile à utiliser en combat. Cette technique laisse une traînée de poussière blanchâtre."
+    },
+    {
+      "id": "470",
+      "category": "Hattori",
+      "name": "Dokugizou no Jutsu",
+      "rank": "Rang C",
+      "description": "L’utilisateur crache un pseudo poison. Un gaz violâtre sort bien de sa bouche, mais celui-ci n’est nullement infecté. Il sert simplement cacher la prochaine action de l’utilisateur."
     },
     {
       "id": "475",
@@ -1817,6 +1992,13 @@
       "description": "Votre personnage gagne en intérêt dans son équipe, il peut dorénavant guérir un camarade. Il n'est pas très doué en Irou Jutsu, mais il connaît les fondamentaux de la médecine. Il ne lui reste plus qu'à apprendre à mieux concentrer son Chakra en apprenant plus de techniques supplémentaires."
     },
     {
+      "id": "611",
+      "category": "Kenketsu",
+      "name": "Chikatsu no Jutsu",
+      "rank": "Rang C",
+      "description": "Suite au Chikyuudama no Jutsu, l'utilisateur peut décider de faire exploser une boule de sang via un seul mudra. Bien que l'onde de choc provoquée n'est pas bien puissante, elle peut l'être suffisamment pour déstabiliser un adversaire."
+    },
+    {
       "id": "612",
       "category": "Kenketsu",
       "name": "Ghoul no Jutsu",
@@ -2006,6 +2188,13 @@
       "description": "Après quelques mudras, l'utilisateur est capable d'amplifier ses Shurikens via son Chakra de type vent. Bien évidemment, il ne peut en user que de deux simultanément au maximum. Il peut ensuite les lancer vers l'adversaire. Ils ne sont pas contrôlables à distance. Ils sont particulièrement tranchants."
     },
     {
+      "id": "685",
+      "category": "Futon",
+      "name": "Okikae no Jutsu",
+      "rank": "Rang B",
+      "description": "Après de nombreux mudras, l'utilisateur est capable de créer une boule de vent plutôt pratique. Celle-ci est capable de porter un être vivant pour l'aider à se déplacer, elle bouge à une vitesse supérieure à celle d'un ninja lambda. Seul l'utilisateur du jutsu peut monter sur cette boule de Chakra. Difficile à utiliser en combat."
+    },
+    {
       "id": "698",
       "category": "Kirishitan",
       "name": "Voie de la Sainte Sagesse : Kafungan no Dojutsu",
@@ -2053,6 +2242,13 @@
       "name": "ChiTamari no Jutsu",
       "rank": "Rang C",
       "description": "L'utilisateur peut se métamorphoser en une flaque de sang. Via cette transformation, il est impossible pour la plupart des individus de savoir si un Shinobi s'y cache. Le liquide peut bouger. C'est un moyen parfait pour entendre une conversation sans se faire voir. Si un ennemi vient à injecter du Chakra dans flaque, celle-ci reprend instanément sa forme humaine."
+    },
+    {
+      "id": "716",
+      "category": "Kenketsu",
+      "name": "Nosuferato no Jutsu",
+      "rank": "Rang S",
+      "description": "Après plusieurs mudras, le corps du Shinobi s'entoure de sang et devient soudainement noirâtre. Une fois transformé, le Kenketsu devient un être ailé à la forme démoniaque. Sa peau est rugueuse, ses griffes longues et des cornes ornent sa tête. Il peut désormais ressentir ses adversaires via leur sang. L'individu peut dorénavant voler."
     },
     {
       "id": "718",
@@ -2258,6 +2454,13 @@
       "description": "Les Konohajins sont parfaitement habitués aux déplacements en forêt et ils s'y déplacent aisément. Ils sautent d'arbre en arbre avec discrétion. Ils ne sont pas plus rapides qu'un ninja au sol, mais moins repérables. Attention, un ninja traditionnel peut sauter de branche en branche, mais pas aussi rapidement et aussi discrètement qu'un Konohajin."
     },
     {
+      "id": "844",
+      "category": "Specialisation",
+      "name": "[G1] Utilisation de l'encre",
+      "rank": "Rang A",
+      "description": "L'utilisateur est capable de faire bouger de l'encre avec son Chakra, lui offrant de nombreuses possibilités ! En achetant cette technique, l'utilisateur débloque une affinité unique ! En tant que tel, ce jutsu n'est pas utilisable in RP."
+    },
+    {
       "id": "846",
       "category": "Specialisation",
       "name": "Suika no Jutsu, transformation du corps",
@@ -2326,6 +2529,13 @@
       "name": "[G3] Amenotejikara",
       "rank": "Rang A",
       "description": "L'Amenotejikara est un ninjutsu d'espace-temps qui mêle l'illusion à la réalité. L'utilisateur peut intervertir de place avec un objet précédemment touché. Entre le toucher de l'objet et le fait d'intervertir, il doit y avoir moins d'une minute. Pour user de ce jutsu, nous vous conseillons de bien détailler les lieux avant un combat. L'objet touché doit peser plus de 13 kilos. Jutsu utilisable 2 fois par combat au maximum !"
+    },
+    {
+      "id": "868",
+      "category": "Genjutsu",
+      "name": "Azamuku koto no Jutsu",
+      "rank": "Rang C",
+      "description": "Après quelques mudras, l'utilisateur se concentre sur un objet pendant quelques secondes. À la vue de celui-ci, les ennemis verront des dizaines de copie de l'objet en question."
     },
     {
       "id": "869",
@@ -2475,6 +2685,13 @@
       "description": "Après plusieurs mudras, l'utilisateur est capable de créer une centaine de piliers de glace et d'attaquer l'adversaire avec ceux-ci. Ce jutsu est très énergivore et très puissant. Les piliers ne sont pas indépendants et ils attaquent en ligne droite."
     },
     {
+      "id": "925",
+      "category": "Hyoton",
+      "name": "KokoroAisu no Hyoton",
+      "rank": "Rang A",
+      "description": "Pour effectuer cette technique, il est nécessaire de concentrer son énergie spirituelle pendant une journée (12h à deux, etc...). Suite à cela, le ninja peut fabriquer un cœur de glace de plusieurs mètres flottant à 3 mètres d'altitude. Durant ce rituel, les utilisateurs sont très fragiles (manque de chakra) et l'énergie spirituelle est aisément identifiable. Ainsi, un senseur de Chakra ressent que quelque chose d'anormal est en train de se produire... Une fois le rituel terminé, le cœur de glace gèle les environs (10 kilomètres environnants) et la totalité des liquides se retrouvent solides. La zone devient parfaite pour un utilisateur du Hyoton. Les structures perdurent indéfiniment, lui offrant un lieu de combat idéal ! Le coeur reste actif, avec ou sans la présence du (ou des) créateur. Pour le détruire, il est nécessaire d'y injecter une énorme quantité d'énergie ou d'y envoyer un nombre indéfinissable de techniques (sauf Yoton)."
+    },
+    {
       "id": "927",
       "category": "Katon Hito",
       "name": "Midori no honō",
@@ -2545,6 +2762,13 @@
       "description": "Selon la légende, Akodo forgea une arme emprunte d’un chakra rouge sang, donnant par la même occasion une teinte noire de gaie à la lame. Lors d’un rude combat, la lame se brisa libérant ainsi l’intense chakra qu’elle stockait. La force de libération était si violente qu’elle déchira l’espace et le temps, ramenant son porteur à une poignée de secondes avant l’impact, mais malgré ce miracle la lame demeura toujours brisée. Akodo tenta en vain de reforger ladite lame sans parvenir à lui faire retrouver ses propriétés particulières. Jusqu’à ce qu’un homme insuffla son propre chakra à l’intérieur de celle-ci. Effet : L'utilisateur peut revenir à l'endroit où il enfonce sa lame dans le sol. Pour cela, celle-ci ne doit pas bouger. Max 1 minute après l'abandon de la lame."
     },
     {
+      "id": "967",
+      "category": "Specialisation",
+      "name": "[G1] Contrôle du son",
+      "rank": "Rang A",
+      "description": "Suite à un long entraînement, l'utilisateur est capable de contrôler le son, il est plus discret qu'un Shinobi lambda. Il dispose d'une ouïe très développée. Un individu peut chuchoter à plusieurs mètres du Shinobi, celui-ci pourra l'entendre (max 5m). Cette technique permet de débloquer l'affinité Onkyoton, vous permettant d'user du son comme personne !"
+    },
+    {
       "id": "968",
       "category": "Kaguya",
       "name": "Kaguyari no Jutsu",
@@ -2592,6 +2816,13 @@
       "name": "Senseur niveau III | Expert en traque",
       "rank": "Rang A",
       "description": "Lors qu'un individu lambda (non expert senseur) se déplace, il marque son environnement d'une infime partie de son Chakra de manière totalement involontaire. Un expert sensitif peut percevoir cette énergie et traquer une cible. La trace doit dater de moins d'une journée IRP."
+    },
+    {
+      "id": "1021",
+      "category": "Sekken",
+      "name": "Karui awa no Jutsu",
+      "rank": "Rang C",
+      "description": "Le ninja peut souffler des bulles lumineuses. Celles-ci peuvent montrer la voie à un camarade, passer un message à très longue distance ou servir de distraction."
     },
     {
       "id": "1042",
@@ -2741,6 +2972,13 @@
       "description": "En effectuant un coup de pied latéral remontant ou un coup de pied circulaire, l'expert en Taijutsu peut espérer désarmer son adversaire de son arme. Ce jutsu ne fonctionne pas contre un autre utilisateur de la voie Amaiken. Avec cette technique, le ninja peut espérer désarmer un autre individu de son arme, qu'importe soit-elle."
     },
     {
+      "id": "1168",
+      "category": "Futon",
+      "name": "Fūsoku no Jutsu",
+      "rank": "Rang C",
+      "description": "En joignant ses mains, l'utilisateur est capable de faire souffler un vent constant dans son dos, lui permettant de gagner en vitesse de déplacement en ligne droite. Qui plus est, les armes de lancer adverses perdent aussi en rapidité."
+    },
+    {
       "id": "1192",
       "category": "Talent",
       "name": "Communication gestuelle et langue des signes",
@@ -2797,6 +3035,13 @@
       "description": "Après de nombreux mudras, de nombreux miroirs sortent du sol. L'image de l'utilisateur est reproduite dans chaque miroir. C'est une technique très fatigante psychologiquement pour votre adversaire."
     },
     {
+      "id": "1241",
+      "category": "Talent",
+      "name": "Chakra Enpitsu no Jutsu",
+      "rank": "Talent",
+      "description": "Cette technique est un peu particulière, elle consiste à concentrer son Chakra dans un objet de la taille d’un crayon et de le lancer en direction de son adversaire à une vitesse fulgurante. Selon le type d’énergie spirituelle injectée dans l’objet, l’effet diffère : - Katon : Le crayon est en feu. À l’impact, la cible est immolée. - Suiton : À l’impact, la cible est instantanément trempée. - Futon : Le crayon est si rapide qu’il est difficile de le voir se déplacer à l’oeil nu ! - Doton : Le poids du crayon est centuplé à l’impact ! Il semble faire plus de 30 kilos ! - Raiton : Le crayon est hautement transperçant. - Mokuton : Après l’avoir jeté en direction du sol, un bras de bois sort du sol et tente de saisir l’ennemi. Ce jutsu est difficile à réutiliser deux fois durant un combat. Il exige effectivement une concentration et une coordination."
+    },
+    {
       "id": "1242",
       "category": "Talent",
       "name": "Auteur reconnu",
@@ -2837,6 +3082,27 @@
       "name": "Dōbutsu no kokkaku",
       "rank": "Rang C",
       "description": "En effectuant quelques mûdras, la Kunoichi est capable de ranimer le squelette d'un animal (plus petit ou égal à une biche). Le squelette peut avancer incroyablement rapidement et mordre. Le squelette d'un animal ne s'attaquera jamais à son ancien maître."
+    },
+    {
+      "id": "1308",
+      "category": "Talent",
+      "name": "<strong>[SPE]</strong> Parasite Hebi",
+      "rank": "Parasite",
+      "description": "Le fait de posséder un \"Parasite\" Hebi n'est pas quelque chose d'anodin, cela signifie que votre personnage partagera son propre corps avec un organisme étranger (dans le cas présent, un serpent). Cet être est alors capable de pondre des œufs au sein de votre propre corps. Les animaux évoluant dans votre organisme sont alors capables de grandir bien plus rapidement via du Chakra. Ils possèdent généralement une conscience peu évoluée. Sauf exception, seul le parasite habitant au sein de votre corps peut communiquer. L'achat de ce jutsu n'est pas anodin, votre personnage adhérera alors au culte de Yamata-no-Orochi. Ce culte semble promouvoir la reprise de la conquête de l'Empire bien que celui-ci se soit adoucit depuis Gareki a reprit le contrôle de la religion... Des rumeurs disent que son grand-père, ancien père fondateur, ne serait pas mort..."
+    },
+    {
+      "id": "1309",
+      "category": "Hebijutsu",
+      "name": "Communication avec parasite",
+      "rank": "Rang C",
+      "description": "Le parasite vivant au sein de votre corps peut en sortir pour communiquer à l'oral. Pour ceci, il dispose de plusieurs orifices dédiés à cela (nommés \"Kamigami no kaikō-bu\"). Pour effectuer des techniques \"Hebijutsu\", le parasite n'a pas besoin de sortir, il est capable de comprendre la fluctuation de votre Chakra via vos mudras. Ses orifices sont essentiels pour pouvoir effectuer les nombreuses techniques de Hebijutsu."
+    },
+    {
+      "id": "1335",
+      "category": "Hebijutsu",
+      "name": "Bras écailleux",
+      "rank": "Passif",
+      "description": "Plus les années passent et plus l'activité du parasite modifie l'aspect du ninja. Des écailles peuvent alors apparaître sur son corps, principalement au niveau de ses avant-bras. Bien que cet attrait change définitivement le physique du Shinobi, ceci lui offre des capacités uniques. Il peut ainsi se servir de ses avant-bras pour contrer des armes légères. Face à un sabre, il est vigilent de ne pas trop répéter la manœuvre. Pour de nombreux individus, vous ne serez alors plus vraiment un humain..."
     },
     {
       "id": "1344",
@@ -3105,6 +3371,41 @@
       "description": "Le Shinobi concentre une certaine quantité d'énergie spirituelle dans ses pieds. Il saute et peut, à l'aide de son affinité, créer une petite plateforme en plein air SOUS ses pieds afin d'effectuer un second saut. Un utilisateur du Fuuton peut effectuer un triple saut."
     },
     {
+      "id": "1518",
+      "category": "Yoton",
+      "name": "Honō o moyasu no Jutsu",
+      "rank": "Passif",
+      "description": "L'utilisateur est insensible aux techniques Katon inférieures au rang A. Il ne ressent pas la moindre douleur ni chaleur. Qu'importe le rang de son attaque Yoton, elle contrera les jutsu Katon inférieurs au rang A. Pour une technique rang A ou S, il suffira d'user d'un Yoton inférieur d'un rang pour le contrer (A > B, S > A)."
+    },
+    {
+      "id": "1519",
+      "category": "Yoton",
+      "name": "Maguma Hogo no Jutsu",
+      "rank": "Passif",
+      "description": "Le Shinobi est totalement insensible à sa propre lave. Il ne peut donc plus se brûler à cause de celle-ci. Via ceci, il pourra facilement user des techniques permettant de se recouvrir de lave. ATTENTION, cette technique ne rend pas l'utilisateur insensible à la chaleur. Il émane une énergie qui le protège uniquement de sa lave."
+    },
+    {
+      "id": "1524",
+      "category": "Yoton",
+      "name": "Maguma Ryu no Jutsu",
+      "rank": "Rang A",
+      "description": "Après de nombreux signes incantatoires, un véritable dragon de magma sort du sol et se dirige vers la cible. Celui-ci est obnubilé par l'individu visé par le porteur originel. Il ne peut être dévié. Si jamais il rate sa cible, le dragon explosera en véritable flaque géante de lave."
+    },
+    {
+      "id": "1526",
+      "category": "Yoton",
+      "name": "Yoton Tsumume no Jutsu",
+      "rank": "Rang A",
+      "description": "En composant peu de signes incantatoires, le shinobi peut faire sortir un véritable mur de magma lui permettant ainsi de contrer une offensive adverse. Surpuissant, ce bouclier est aussi énergivore. Il est donc conseillé de ne l'utiliser qu'en cas d'extrême besoin."
+    },
+    {
+      "id": "1527",
+      "category": "Yoton",
+      "name": "Maguma seigyo no Jutsu",
+      "rank": "Passif",
+      "description": "Sans le moindre signe incantatoire, le Shinobi est capable de déplacer légèrement de la lave déjà existante (la sienne ou celle d'un autre utilisateur ou naturelle). Il peut ainsi se servir de cette technique pour se frayer un chemin ou pour bloquer une technique de Yoton (lave) de rang C. Peu offensive, le ninja se servira de cette technique pour se frayer un chemin."
+    },
+    {
       "id": "1529",
       "category": "Yoton",
       "name": "Maguma Kishū no Jutsu",
@@ -3182,6 +3483,13 @@
       "description": "Le Shinobi fabrique du fil de sorte à en disposer dans son environnement. Pour cela, la zone ne doit pas être intégralement plate. Il doit y avoir des arbres, des maisons ou des éléments en hauteur. Par utilisation de la technique, l'utilisateur ne peut développer que 4 mètres de fil."
     },
     {
+      "id": "1601",
+      "category": "Talent",
+      "name": "Ryōri no geijutsu",
+      "rank": "Passif",
+      "description": "Sans avoir besoin d'user de chakra et de vos talents de ninja, cette technique vous permet de cuisiner comme un véritable chef étoilé. Partout où vous irez, vos plats auront un succès ! De plus, cette technique est aussi utile lors de mission pour préparer à vos camarades de succulents petits plats avec ce que vous trouvez aux alentours ! Vous êtes très apprécié de la population qui goûte vos plats, vous permettant de pouvoir accéder à des lieux reconnus sans trop de difficulté."
+    },
+    {
       "id": "1604",
       "category": "Chikara",
       "name": "Chakra Ashi",
@@ -3201,6 +3509,13 @@
       "name": "Transmission de sentiments",
       "rank": "Rang A",
       "description": "En usant de son chakra, l'utilisateur peut transmettre une aura bienveillante/malveillante à son entourage ou à son adversaire ! La sensation transmission est imprécise et ne permet pas de se faire comprendre."
+    },
+    {
+      "id": "1656",
+      "category": "Évènement",
+      "name": "Cryptage",
+      "rank": "Rang A",
+      "description": "L'utilisateur est capable de crypter un message dans un langage qu'il peut communiquer à une autre personne (en transmettant la technique au préalable dans un RP & FT). Cette technique est très pratique pour préserver une certaine discrétion..."
     },
     {
       "id": "1658",
@@ -3243,6 +3558,13 @@
       "name": "Signes incantatoires en tenant un objet",
       "rank": "Talent",
       "description": "Le Shinobi est capable d'utiliser des signes incantatoires en tenant un objet. Pour autant, il ne produire que des techniques de rang B ou C. De plus, le jutsu doit pouvoir affecter l'arme au lieu de la main de l'utilisateur (recouvrir arme avec un Chidori, ...)."
+    },
+    {
+      "id": "1699",
+      "category": "Katon",
+      "name": "Hiya no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur fait apparaître un barrage de flèches de feu. Les flèches qui manquent leur cible répandent du feu autour d'elles."
     },
     {
       "id": "1704",
@@ -25348,6 +25670,2085 @@
       "url": "https://shinobi-rpg.ovh/84/p4/le-grand-voyage-partie-3.html#Msg883",
       "year": null,
       "techniqueId": "127"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hidemi",
+        "profileId": "282"
+      },
+      "message": "17139",
+      "url": "https://shinobi-rpg.ovh/1488/p1/representation-transcendante.html#Msg17139",
+      "year": null,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hidemi",
+        "profileId": "282"
+      },
+      "message": "17222",
+      "url": "https://shinobi-rpg.ovh/1488/p1/representation-transcendante.html#Msg17222",
+      "year": null,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "17632",
+      "url": "https://shinobi-rpg.ovh/1621/p1/entrainement-banal.html#Msg17632",
+      "year": null,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "17638",
+      "url": "https://shinobi-rpg.ovh/1621/p1/entrainement-banal.html#Msg17638",
+      "year": null,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "17932",
+      "url": "https://shinobi-rpg.ovh/1654/p1/retour-au-marche.html#Msg17932",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "18755",
+      "url": "https://shinobi-rpg.ovh/1732/p1/a-la-recherche-de-l-irresponsable.html#Msg18755",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Soma",
+        "profileId": "298"
+      },
+      "message": "18935",
+      "url": "https://shinobi-rpg.ovh/1724/p2/c-est-la-fete-au-village.html#Msg18935",
+      "year": null,
+      "techniqueId": "545"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "18949",
+      "url": "https://shinobi-rpg.ovh/1724/p2/c-est-la-fete-au-village.html#Msg18949",
+      "year": null,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "19221",
+      "url": "https://shinobi-rpg.ovh/1724/p2/c-est-la-fete-au-village.html#Msg19221",
+      "year": null,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "22155",
+      "url": "https://shinobi-rpg.ovh/2070/p1/un-petit-ange.html#Msg22155",
+      "year": null,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "19529",
+      "url": "https://shinobi-rpg.ovh/1721/p1/ouverture-o-bar-hik-ouvert-a-tous.html#Msg19529",
+      "year": null,
+      "techniqueId": "1097"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Yohiko",
+        "profileId": "921"
+      },
+      "message": "17195",
+      "url": "https://shinobi-rpg.ovh/1553/p1/les-mysterieux-gladiateurs.html#Msg17195",
+      "year": null,
+      "techniqueId": "857"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Yahiko",
+        "profileId": "922"
+      },
+      "message": "17212",
+      "url": "https://shinobi-rpg.ovh/1553/p1/les-mysterieux-gladiateurs.html#Msg17212",
+      "year": null,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Yahiko",
+        "profileId": "922"
+      },
+      "message": "17212",
+      "url": "https://shinobi-rpg.ovh/1553/p1/les-mysterieux-gladiateurs.html#Msg17212",
+      "year": null,
+      "techniqueId": "39"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Yahiko",
+        "profileId": "922"
+      },
+      "message": "17212",
+      "url": "https://shinobi-rpg.ovh/1553/p1/les-mysterieux-gladiateurs.html#Msg17212",
+      "year": null,
+      "techniqueId": "857"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Yahiko",
+        "profileId": "922"
+      },
+      "message": "17394",
+      "url": "https://shinobi-rpg.ovh/1553/p1/les-mysterieux-gladiateurs.html#Msg17394",
+      "year": null,
+      "techniqueId": "857"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Yohiko",
+        "profileId": "921"
+      },
+      "message": "18661",
+      "url": "https://shinobi-rpg.ovh/1553/p1/les-mysterieux-gladiateurs.html#Msg18661",
+      "year": null,
+      "techniqueId": "857"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "20512",
+      "url": "https://shinobi-rpg.ovh/1709/p2/rencontre-inattendu-nouvelle-aire.html#Msg20512",
+      "year": null,
+      "techniqueId": "228"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "24012",
+      "url": "https://shinobi-rpg.ovh/2248/p1/et-c-est-la-chute.html#Msg24012",
+      "year": null,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "24202",
+      "url": "https://shinobi-rpg.ovh/2248/p2/et-c-est-la-chute.html#Msg24202",
+      "year": null,
+      "techniqueId": "218"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "24213",
+      "url": "https://shinobi-rpg.ovh/2248/p2/et-c-est-la-chute.html#Msg24213",
+      "year": null,
+      "techniqueId": "138"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "24213",
+      "url": "https://shinobi-rpg.ovh/2248/p2/et-c-est-la-chute.html#Msg24213",
+      "year": null,
+      "techniqueId": "586"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "24213",
+      "url": "https://shinobi-rpg.ovh/2248/p2/et-c-est-la-chute.html#Msg24213",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "26258",
+      "url": "https://shinobi-rpg.ovh/2449/p1/entre-miwaku.html#Msg26258",
+      "year": null,
+      "techniqueId": "262"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "28977",
+      "url": "https://shinobi-rpg.ovh/2691/p1/relacher-les-tensions.html#Msg28977",
+      "year": null,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "29705",
+      "url": "https://shinobi-rpg.ovh/2789/p1/enfin-a-la-maison.html#Msg29705",
+      "year": null,
+      "techniqueId": "1241"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "30499",
+      "url": "https://shinobi-rpg.ovh/2859/p1/les-moires-du-clan-mineur.html#Msg30499",
+      "year": null,
+      "techniqueId": "868"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "30515",
+      "url": "https://shinobi-rpg.ovh/2859/p1/les-moires-du-clan-mineur.html#Msg30515",
+      "year": null,
+      "techniqueId": "222"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "30533",
+      "url": "https://shinobi-rpg.ovh/2859/p1/les-moires-du-clan-mineur.html#Msg30533",
+      "year": null,
+      "techniqueId": "229"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "30536",
+      "url": "https://shinobi-rpg.ovh/2859/p1/les-moires-du-clan-mineur.html#Msg30536",
+      "year": null,
+      "techniqueId": "226"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "30536",
+      "url": "https://shinobi-rpg.ovh/2859/p1/les-moires-du-clan-mineur.html#Msg30536",
+      "year": null,
+      "techniqueId": "229"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "32600",
+      "url": "https://shinobi-rpg.ovh/3031/p1/insomnie.html#Msg32600",
+      "year": null,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "33113",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33113",
+      "year": null,
+      "techniqueId": "221"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "33113",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33113",
+      "year": null,
+      "techniqueId": "226"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "33113",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33113",
+      "year": null,
+      "techniqueId": "1097"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "33171",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
+      "year": null,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "33171",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
+      "year": null,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "33171",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
+      "year": null,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "33303",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33303",
+      "year": null,
+      "techniqueId": "229"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Soshi",
+        "profileId": "833"
+      },
+      "message": "35022",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35022",
+      "year": null,
+      "techniqueId": "22"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Soshi",
+        "profileId": "833"
+      },
+      "message": "35022",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35022",
+      "year": null,
+      "techniqueId": "26"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Soshi",
+        "profileId": "833"
+      },
+      "message": "35022",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35022",
+      "year": null,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Soshi",
+        "profileId": "833"
+      },
+      "message": "35022",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35022",
+      "year": null,
+      "techniqueId": "571"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Soshi",
+        "profileId": "833"
+      },
+      "message": "35022",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35022",
+      "year": null,
+      "techniqueId": "1241"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "35140",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35140",
+      "year": null,
+      "techniqueId": "215"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "35140",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35140",
+      "year": null,
+      "techniqueId": "586"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "35140",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35140",
+      "year": null,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "35172",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35172",
+      "year": null,
+      "techniqueId": "215"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "35172",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35172",
+      "year": null,
+      "techniqueId": "226"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "35172",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35172",
+      "year": null,
+      "techniqueId": "586"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "35172",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35172",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "35172",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35172",
+      "year": null,
+      "techniqueId": "1168"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "35172",
+      "url": "https://shinobi-rpg.ovh/3216/p1/un-sauvetage-perilleux.html#Msg35172",
+      "year": null,
+      "techniqueId": "1655"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Soshi",
+        "profileId": "833"
+      },
+      "message": "35195",
+      "url": "https://shinobi-rpg.ovh/3216/p2/un-sauvetage-perilleux.html#Msg35195",
+      "year": null,
+      "techniqueId": "26"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "35221",
+      "url": "https://shinobi-rpg.ovh/3216/p2/un-sauvetage-perilleux.html#Msg35221",
+      "year": null,
+      "techniqueId": "339"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "35221",
+      "url": "https://shinobi-rpg.ovh/3216/p2/un-sauvetage-perilleux.html#Msg35221",
+      "year": null,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "35221",
+      "url": "https://shinobi-rpg.ovh/3216/p2/un-sauvetage-perilleux.html#Msg35221",
+      "year": null,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Soshi",
+        "profileId": "833"
+      },
+      "message": "35250",
+      "url": "https://shinobi-rpg.ovh/3216/p2/un-sauvetage-perilleux.html#Msg35250",
+      "year": null,
+      "techniqueId": "967"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "35326",
+      "url": "https://shinobi-rpg.ovh/3216/p2/un-sauvetage-perilleux.html#Msg35326",
+      "year": null,
+      "techniqueId": "147"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "36213",
+      "url": "https://shinobi-rpg.ovh/3332/p1/une-nuit-a-konoha-ouvert.html#Msg36213",
+      "year": null,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36216",
+      "url": "https://shinobi-rpg.ovh/3332/p1/une-nuit-a-konoha-ouvert.html#Msg36216",
+      "year": null,
+      "techniqueId": "1655"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "36228",
+      "url": "https://shinobi-rpg.ovh/3332/p1/une-nuit-a-konoha-ouvert.html#Msg36228",
+      "year": null,
+      "techniqueId": "1655"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "36229",
+      "url": "https://shinobi-rpg.ovh/3332/p1/une-nuit-a-konoha-ouvert.html#Msg36229",
+      "year": null,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "36266",
+      "url": "https://shinobi-rpg.ovh/3332/p1/une-nuit-a-konoha-ouvert.html#Msg36266",
+      "year": null,
+      "techniqueId": "699"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "36267",
+      "url": "https://shinobi-rpg.ovh/3332/p1/une-nuit-a-konoha-ouvert.html#Msg36267",
+      "year": null,
+      "techniqueId": "225"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36277",
+      "url": "https://shinobi-rpg.ovh/3332/p2/une-nuit-a-konoha-ouvert.html#Msg36277",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36277",
+      "url": "https://shinobi-rpg.ovh/3332/p2/une-nuit-a-konoha-ouvert.html#Msg36277",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36529",
+      "url": "https://shinobi-rpg.ovh/3353/p1/visite-a-la-okasan.html#Msg36529",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36529",
+      "url": "https://shinobi-rpg.ovh/3353/p1/visite-a-la-okasan.html#Msg36529",
+      "year": null,
+      "techniqueId": "1656"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "36761",
+      "url": "https://shinobi-rpg.ovh/3371/p1/la-mort-dans-la-peau.html#Msg36761",
+      "year": null,
+      "techniqueId": "226"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Miyamoto",
+        "profileId": "1253"
+      },
+      "message": "38716",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38716",
+      "year": null,
+      "techniqueId": "612"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Miyamoto",
+        "profileId": "1253"
+      },
+      "message": "38716",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38716",
+      "year": null,
+      "techniqueId": "1699"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38724",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38724",
+      "year": null,
+      "techniqueId": "470"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Miyamoto",
+        "profileId": "1253"
+      },
+      "message": "38726",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38726",
+      "year": null,
+      "techniqueId": "52"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38757",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38757",
+      "year": null,
+      "techniqueId": "405"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38757",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38757",
+      "year": null,
+      "techniqueId": "524"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38757",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38757",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Miyamoto",
+        "profileId": "1253"
+      },
+      "message": "38762",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38762",
+      "year": null,
+      "techniqueId": "15"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Miyamoto",
+        "profileId": "1253"
+      },
+      "message": "38762",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38762",
+      "year": null,
+      "techniqueId": "16"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Miyamoto",
+        "profileId": "1253"
+      },
+      "message": "38762",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38762",
+      "year": null,
+      "techniqueId": "52"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Miyamoto",
+        "profileId": "1253"
+      },
+      "message": "38762",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38762",
+      "year": null,
+      "techniqueId": "713"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Miyamoto",
+        "profileId": "1253"
+      },
+      "message": "38762",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38762",
+      "year": null,
+      "techniqueId": "716"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38763",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38763",
+      "year": null,
+      "techniqueId": "107"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38763",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38763",
+      "year": null,
+      "techniqueId": "405"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38763",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38763",
+      "year": null,
+      "techniqueId": "524"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38763",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38763",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Miyamoto",
+        "profileId": "1253"
+      },
+      "message": "38768",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38768",
+      "year": null,
+      "techniqueId": "19"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Miyamoto",
+        "profileId": "1253"
+      },
+      "message": "38768",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38768",
+      "year": null,
+      "techniqueId": "611"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Miyamoto",
+        "profileId": "1253"
+      },
+      "message": "38768",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38768",
+      "year": null,
+      "techniqueId": "718"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38769",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38769",
+      "year": null,
+      "techniqueId": "100"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38769",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38769",
+      "year": null,
+      "techniqueId": "405"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38769",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38769",
+      "year": null,
+      "techniqueId": "524"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38769",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38769",
+      "year": null,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38769",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38769",
+      "year": null,
+      "techniqueId": "566"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Miyamoto",
+        "profileId": "1253"
+      },
+      "message": "38771",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38771",
+      "year": null,
+      "techniqueId": "18"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38773",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38773",
+      "year": null,
+      "techniqueId": "346"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38773",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38773",
+      "year": null,
+      "techniqueId": "402"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Yūhei",
+        "profileId": "960"
+      },
+      "message": "38773",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38773",
+      "year": null,
+      "techniqueId": "524"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Takai",
+        "profileId": "1108"
+      },
+      "message": "38786",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38786",
+      "year": null,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Takai",
+        "profileId": "1108"
+      },
+      "message": "38786",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38786",
+      "year": null,
+      "techniqueId": "819"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Takai",
+        "profileId": "1108"
+      },
+      "message": "38786",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38786",
+      "year": null,
+      "techniqueId": "1241"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "38805",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38805",
+      "year": null,
+      "techniqueId": "582"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "38807",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38807",
+      "year": null,
+      "techniqueId": "685"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38809",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38809",
+      "year": null,
+      "techniqueId": "306"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38809",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38809",
+      "year": null,
+      "techniqueId": "317"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "38830",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
+      "year": null,
+      "techniqueId": "233"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "38830",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
+      "year": null,
+      "techniqueId": "239"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "38830",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
+      "year": null,
+      "techniqueId": "240"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "38830",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
+      "year": null,
+      "techniqueId": "244"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "38830",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
+      "year": null,
+      "techniqueId": "908"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "38830",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
+      "year": null,
+      "techniqueId": "913"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "38830",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
+      "year": null,
+      "techniqueId": "925"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "38830",
+      "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
+      "year": null,
+      "techniqueId": "1655"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38844",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38844",
+      "year": null,
+      "techniqueId": "76"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38844",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38844",
+      "year": null,
+      "techniqueId": "675"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38844",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38844",
+      "year": null,
+      "techniqueId": "1518"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38844",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38844",
+      "year": null,
+      "techniqueId": "1519"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38844",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38844",
+      "year": null,
+      "techniqueId": "1524"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38844",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38844",
+      "year": null,
+      "techniqueId": "1527"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "38868",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38868",
+      "year": null,
+      "techniqueId": "908"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "38868",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38868",
+      "year": null,
+      "techniqueId": "914"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Reika",
+        "profileId": "842"
+      },
+      "message": "38868",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38868",
+      "year": null,
+      "techniqueId": "925"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38872",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38872",
+      "year": null,
+      "techniqueId": "312"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38872",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38872",
+      "year": null,
+      "techniqueId": "315"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38872",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38872",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38872",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38872",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38872",
+      "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38872",
+      "year": null,
+      "techniqueId": "1526"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kazuko",
+        "profileId": "891"
+      },
+      "message": "39162",
+      "url": "https://shinobi-rpg.ovh/3614/p1/le-dernier-fardeau.html#Msg39162",
+      "year": null,
+      "techniqueId": "1097"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Sekken Satoshi",
+        "profileId": "1507"
+      },
+      "message": "35305",
+      "url": "https://shinobi-rpg.ovh/3223/p1/une-ferme-plus-isolee-que-les-autres.html#Msg35305",
+      "year": null,
+      "techniqueId": "1482"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Sekken Satoshi",
+        "profileId": "1507"
+      },
+      "message": "35461",
+      "url": "https://shinobi-rpg.ovh/3223/p1/une-ferme-plus-isolee-que-les-autres.html#Msg35461",
+      "year": null,
+      "techniqueId": "1021"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Sekken Kano",
+        "profileId": "1542"
+      },
+      "message": "35514",
+      "url": "https://shinobi-rpg.ovh/3223/p1/une-ferme-plus-isolee-que-les-autres.html#Msg35514",
+      "year": null,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Sekken Satoshi",
+        "profileId": "1507"
+      },
+      "message": "35600",
+      "url": "https://shinobi-rpg.ovh/3223/p1/une-ferme-plus-isolee-que-les-autres.html#Msg35600",
+      "year": null,
+      "techniqueId": "1482"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Sekken Kano",
+        "profileId": "1542"
+      },
+      "message": "35613",
+      "url": "https://shinobi-rpg.ovh/3223/p2/une-ferme-plus-isolee-que-les-autres.html#Msg35613",
+      "year": null,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Sekken Kano",
+        "profileId": "1542"
+      },
+      "message": "35613",
+      "url": "https://shinobi-rpg.ovh/3223/p2/une-ferme-plus-isolee-que-les-autres.html#Msg35613",
+      "year": null,
+      "techniqueId": "1466"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Universa",
+        "profileId": "850"
+      },
+      "message": "25461",
+      "url": "https://shinobi-rpg.ovh/2345/p1/sors-de-ta-grotte.html#Msg25461",
+      "year": null,
+      "techniqueId": "237"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Mirai",
+        "profileId": "1339"
+      },
+      "message": "32246",
+      "url": "https://shinobi-rpg.ovh/3008/p1/je-cherche-une-aveugle.html#Msg32246",
+      "year": null,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Mirai",
+        "profileId": "1339"
+      },
+      "message": "32681",
+      "url": "https://shinobi-rpg.ovh/3008/p1/je-cherche-une-aveugle.html#Msg32681",
+      "year": null,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "32698",
+      "url": "https://shinobi-rpg.ovh/3039/p1/des-preparatifs-qui-commencent-mal.html#Msg32698",
+      "year": null,
+      "techniqueId": "118"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "32698",
+      "url": "https://shinobi-rpg.ovh/3039/p1/des-preparatifs-qui-commencent-mal.html#Msg32698",
+      "year": null,
+      "techniqueId": "1538"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Sekken Nasana",
+        "profileId": "1328"
+      },
+      "message": "33958",
+      "url": "https://shinobi-rpg.ovh/3136/p1/malaise-et-maux-de-tete.html#Msg33958",
+      "year": null,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Nami",
+        "profileId": "1490"
+      },
+      "message": "33960",
+      "url": "https://shinobi-rpg.ovh/3136/p1/malaise-et-maux-de-tete.html#Msg33960",
+      "year": null,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Nami",
+        "profileId": "1490"
+      },
+      "message": "33960",
+      "url": "https://shinobi-rpg.ovh/3136/p1/malaise-et-maux-de-tete.html#Msg33960",
+      "year": null,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Sekken Nasana",
+        "profileId": "1328"
+      },
+      "message": "33987",
+      "url": "https://shinobi-rpg.ovh/3136/p1/malaise-et-maux-de-tete.html#Msg33987",
+      "year": null,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Nami",
+        "profileId": "1490"
+      },
+      "message": "34145",
+      "url": "https://shinobi-rpg.ovh/3136/p1/malaise-et-maux-de-tete.html#Msg34145",
+      "year": null,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Sekken Nasana",
+        "profileId": "1328"
+      },
+      "message": "34342",
+      "url": "https://shinobi-rpg.ovh/3136/p2/malaise-et-maux-de-tete.html#Msg34342",
+      "year": null,
+      "techniqueId": "888"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34582",
+      "url": "https://shinobi-rpg.ovh/3185/p1/trois-konohajins-pour-un-crepuscule.html#Msg34582",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34582",
+      "url": "https://shinobi-rpg.ovh/3185/p1/trois-konohajins-pour-un-crepuscule.html#Msg34582",
+      "year": null,
+      "techniqueId": "842"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34896",
+      "url": "https://shinobi-rpg.ovh/3185/p1/trois-konohajins-pour-un-crepuscule.html#Msg34896",
+      "year": null,
+      "techniqueId": "842"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "35011",
+      "url": "https://shinobi-rpg.ovh/3185/p2/trois-konohajins-pour-un-crepuscule.html#Msg35011",
+      "year": null,
+      "techniqueId": "842"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Hegi",
+        "profileId": "1420"
+      },
+      "message": "35673",
+      "url": "https://shinobi-rpg.ovh/3285/p1/developper-son-potentiel.html#Msg35673",
+      "year": null,
+      "techniqueId": "582"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Nami",
+        "profileId": "1490"
+      },
+      "message": "35471",
+      "url": "https://shinobi-rpg.ovh/3279/p1/entretien-sous-crepuscule.html#Msg35471",
+      "year": null,
+      "techniqueId": "580"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Reona",
+        "profileId": "1374"
+      },
+      "message": "34529",
+      "url": "https://shinobi-rpg.ovh/3183/p1/chasse-attrape.html#Msg34529",
+      "year": null,
+      "techniqueId": "383"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Jiken",
+        "profileId": "1462"
+      },
+      "message": "34542",
+      "url": "https://shinobi-rpg.ovh/3183/p1/chasse-attrape.html#Msg34542",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Nami",
+        "profileId": "1490"
+      },
+      "message": "34594",
+      "url": "https://shinobi-rpg.ovh/3183/p1/chasse-attrape.html#Msg34594",
+      "year": null,
+      "techniqueId": "580"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Jiken",
+        "profileId": "1462"
+      },
+      "message": "34602",
+      "url": "https://shinobi-rpg.ovh/3183/p1/chasse-attrape.html#Msg34602",
+      "year": null,
+      "techniqueId": "545"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Jiken",
+        "profileId": "1462"
+      },
+      "message": "34602",
+      "url": "https://shinobi-rpg.ovh/3183/p1/chasse-attrape.html#Msg34602",
+      "year": null,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "34716",
+      "url": "https://shinobi-rpg.ovh/3183/p1/chasse-attrape.html#Msg34716",
+      "year": null,
+      "techniqueId": "383"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "34750",
+      "url": "https://shinobi-rpg.ovh/3183/p1/chasse-attrape.html#Msg34750",
+      "year": null,
+      "techniqueId": "383"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "34801",
+      "url": "https://shinobi-rpg.ovh/3183/p2/chasse-attrape.html#Msg34801",
+      "year": null,
+      "techniqueId": "383"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Toriko",
+        "profileId": "1422"
+      },
+      "message": "34908",
+      "url": "https://shinobi-rpg.ovh/3183/p2/chasse-attrape.html#Msg34908",
+      "year": null,
+      "techniqueId": "408"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "35021",
+      "url": "https://shinobi-rpg.ovh/3183/p2/chasse-attrape.html#Msg35021",
+      "year": null,
+      "techniqueId": "383"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Jiken",
+        "profileId": "1462"
+      },
+      "message": "35051",
+      "url": "https://shinobi-rpg.ovh/3183/p2/chasse-attrape.html#Msg35051",
+      "year": null,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Jiken",
+        "profileId": "1462"
+      },
+      "message": "35051",
+      "url": "https://shinobi-rpg.ovh/3183/p2/chasse-attrape.html#Msg35051",
+      "year": null,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "35066",
+      "url": "https://shinobi-rpg.ovh/3183/p2/chasse-attrape.html#Msg35066",
+      "year": null,
+      "techniqueId": "615"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "35066",
+      "url": "https://shinobi-rpg.ovh/3183/p2/chasse-attrape.html#Msg35066",
+      "year": null,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Toriko",
+        "profileId": "1422"
+      },
+      "message": "35111",
+      "url": "https://shinobi-rpg.ovh/3183/p3/chasse-attrape.html#Msg35111",
+      "year": null,
+      "techniqueId": "934"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Reona",
+        "profileId": "1374"
+      },
+      "message": "35113",
+      "url": "https://shinobi-rpg.ovh/3183/p3/chasse-attrape.html#Msg35113",
+      "year": null,
+      "techniqueId": "842"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Jiken",
+        "profileId": "1462"
+      },
+      "message": "35179",
+      "url": "https://shinobi-rpg.ovh/3183/p3/chasse-attrape.html#Msg35179",
+      "year": null,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Jiken",
+        "profileId": "1462"
+      },
+      "message": "35179",
+      "url": "https://shinobi-rpg.ovh/3183/p3/chasse-attrape.html#Msg35179",
+      "year": null,
+      "techniqueId": "566"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "35240",
+      "url": "https://shinobi-rpg.ovh/3183/p3/chasse-attrape.html#Msg35240",
+      "year": null,
+      "techniqueId": "140"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "35240",
+      "url": "https://shinobi-rpg.ovh/3183/p3/chasse-attrape.html#Msg35240",
+      "year": null,
+      "techniqueId": "615"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Sayaka",
+        "profileId": "1040"
+      },
+      "message": "35248",
+      "url": "https://shinobi-rpg.ovh/3183/p3/chasse-attrape.html#Msg35248",
+      "year": null,
+      "techniqueId": "598"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Sayaka",
+        "profileId": "1040"
+      },
+      "message": "35438",
+      "url": "https://shinobi-rpg.ovh/3183/p3/chasse-attrape.html#Msg35438",
+      "year": null,
+      "techniqueId": "282"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Eikichi",
+        "profileId": "1394"
+      },
+      "message": "35835",
+      "url": "https://shinobi-rpg.ovh/3305/p1/l-indiscipline-rencontre-la-discipline.html#Msg35835",
+      "year": null,
+      "techniqueId": "582"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "35853",
+      "url": "https://shinobi-rpg.ovh/3305/p1/l-indiscipline-rencontre-la-discipline.html#Msg35853",
+      "year": null,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "35853",
+      "url": "https://shinobi-rpg.ovh/3305/p1/l-indiscipline-rencontre-la-discipline.html#Msg35853",
+      "year": null,
+      "techniqueId": "1482"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "35853",
+      "url": "https://shinobi-rpg.ovh/3305/p1/l-indiscipline-rencontre-la-discipline.html#Msg35853",
+      "year": null,
+      "techniqueId": "1538"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Eikichi",
+        "profileId": "1394"
+      },
+      "message": "35910",
+      "url": "https://shinobi-rpg.ovh/3305/p1/l-indiscipline-rencontre-la-discipline.html#Msg35910",
+      "year": null,
+      "techniqueId": "62"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Nami",
+        "profileId": "1490"
+      },
+      "message": "36318",
+      "url": "https://shinobi-rpg.ovh/3339/p1/pour-la-bonne-cause-suite.html#Msg36318",
+      "year": null,
+      "techniqueId": "202"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Nami",
+        "profileId": "1490"
+      },
+      "message": "36333",
+      "url": "https://shinobi-rpg.ovh/3339/p1/pour-la-bonne-cause-suite.html#Msg36333",
+      "year": null,
+      "techniqueId": "202"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Nami",
+        "profileId": "1490"
+      },
+      "message": "36531",
+      "url": "https://shinobi-rpg.ovh/3354/p1/contre-l-hiver-et-les-brigands.html#Msg36531",
+      "year": null,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Nami",
+        "profileId": "1490"
+      },
+      "message": "36543",
+      "url": "https://shinobi-rpg.ovh/3354/p1/contre-l-hiver-et-les-brigands.html#Msg36543",
+      "year": null,
+      "techniqueId": "1601"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Kuro",
+        "profileId": "1180"
+      },
+      "message": "38172",
+      "url": "https://shinobi-rpg.ovh/3524/p1/savoir-s-affirmer.html#Msg38172",
+      "year": null,
+      "techniqueId": "844"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Kuro",
+        "profileId": "1180"
+      },
+      "message": "38517",
+      "url": "https://shinobi-rpg.ovh/3524/p3/savoir-s-affirmer.html#Msg38517",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Nami",
+        "profileId": "1490"
+      },
+      "message": "38519",
+      "url": "https://shinobi-rpg.ovh/3524/p3/savoir-s-affirmer.html#Msg38519",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Nami",
+        "profileId": "1490"
+      },
+      "message": "38519",
+      "url": "https://shinobi-rpg.ovh/3524/p3/savoir-s-affirmer.html#Msg38519",
+      "year": null,
+      "techniqueId": "842"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Kuro",
+        "profileId": "1180"
+      },
+      "message": "38524",
+      "url": "https://shinobi-rpg.ovh/3524/p3/savoir-s-affirmer.html#Msg38524",
+      "year": null,
+      "techniqueId": "637"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Kuro",
+        "profileId": "1180"
+      },
+      "message": "38524",
+      "url": "https://shinobi-rpg.ovh/3524/p3/savoir-s-affirmer.html#Msg38524",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Nami",
+        "profileId": "1490"
+      },
+      "message": "38590",
+      "url": "https://shinobi-rpg.ovh/3565/p1/serendipite.html#Msg38590",
+      "year": null,
+      "techniqueId": "581"
     }
   ],
   "review": []
