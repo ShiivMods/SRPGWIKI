@@ -40,3 +40,15 @@ test('secondary characters remain associated users but have no individual techni
  assert.ok(detail.includes('href="/personnages/secondaire-test/">Secondaire Test</a>'));
  assert.ok(!detail.includes('/personnages/secondaire-test/techniques/'));
 });
+
+test('hereditary taxonomy: Miwaku bandages and four additional families',()=>{
+ const t={category:'Bandelettes Miwaku',name:'Exemple fictif'};
+ assert.equal(classifyTechnique(t).category,'Miwaku');
+ assert.equal(classifyTechnique(t).group,'Capacités héréditaires');
+ for(const category of ['Kenketsu','Mitsuna','Tama','Shinayaka'])assert.deepEqual(classifyTechnique({category,name:'Exemple fictif'}),{category,group:'Capacités héréditaires',variant:null,clan:null});
+ const rows=validateEvidence(['Bandelettes Miwaku','Miwaku','Kenketsu','Mitsuna','Tama','Shinayaka'].map((category,i)=>({kind:'usage-rp',actor:{name:'Test',profileId:'999999'},message:String(i+1),url:'https://shinobi-rpg.ovh/999999/p1/exemple.html',technique:{id:String(900010+i),category,name:'Technique fictive '+i,rank:'Rang C',description:'Effet fictif.'}})));
+ const pages=new Map();techniquePages(rows,[{id:'test',name:'Test',aliases:[]}],(_,body)=>'<head></head>'+body,pages);
+ const base='techniques/capacites-hereditaires/';
+ for(const [i,slug] of ['miwaku','miwaku','kenketsu','mitsuna','tama','shinayaka'].entries())assert.ok(pages.has(base+slug+'/'+(900010+i)+'/index.html'));
+ assert.ok(![...pages.keys()].some(p=>p.includes('/bandelettes-miwaku/')));
+});
