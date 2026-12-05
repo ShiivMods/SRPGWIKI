@@ -1,4 +1,28 @@
 {
-  "current": {},
-  "timeline": []
+  "current": {
+    "Humanisme": 8,
+    "Liberté": 8,
+    "Ordre": 8,
+    "Loyauté": 8,
+    "Pragmatisme": 9,
+    "Radicalisme": 10,
+    "Transcendance": 10,
+    "Collectivisme": 9
+  },
+  "currentYear": 8,
+  "timeline": [
+    {
+      "year": 8,
+      "values": {
+        "Humanisme": 8,
+        "Liberté": 8,
+        "Ordre": 8,
+        "Loyauté": 8,
+        "Pragmatisme": 9,
+        "Radicalisme": 10,
+        "Transcendance": 10,
+        "Collectivisme": 9
+      }
+    }
+  ]
 }

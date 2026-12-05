@@ -1,4 +1,79 @@
 {
-  "scores": {},
-  "psychology": []
+  "scores": {
+    "Construction du personnage": 9.6,
+    "Cohérence psychologique": 9.4,
+    "Évolution idéologique": 9.8,
+    "Profondeur psychologique": 9.7,
+    "Qualité des relations": 9.4,
+    "Complexité morale": 9.8,
+    "Originalité": 9.2,
+    "Symbolisme": 9.7,
+    "Qualité d’écriture": 9.2,
+    "Intégration au lore": 9.7,
+    "Impact narratif": 9.8,
+    "Construction de l’arc narratif à ce jour": 9.6
+  },
+  "psychology": [],
+  "corpus": {
+    "rps": 83,
+    "indexedRps": 83,
+    "messages": 1477,
+    "indexedMessages": 1477,
+    "characterMessages": 592,
+    "otherMessages": 885,
+    "indexPages": 7,
+    "firstYear": -16,
+    "lastYear": 8
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "L’héritière",
+      "period": "An -16 à -10",
+      "rps": 4
+    },
+    {
+      "id": "II",
+      "label": "La kunoïchi modèle",
+      "period": "An -7 à -5",
+      "rps": 27
+    },
+    {
+      "id": "III",
+      "label": "L’éveil de la conscience",
+      "period": "An -4 · Konoha",
+      "rps": 14
+    },
+    {
+      "id": "IV",
+      "label": "L’errante",
+      "period": "An -4 à -1",
+      "rps": 15
+    },
+    {
+      "id": "V",
+      "label": "La révolutionnaire",
+      "period": "An 0",
+      "rps": 11
+    },
+    {
+      "id": "VI",
+      "label": "L’exécutrice impériale",
+      "period": "An 6 à 7",
+      "rps": 4
+    },
+    {
+      "id": "VII",
+      "label": "La prisonnière de son idéal",
+      "period": "An 8",
+      "rps": 8
+    }
+  ],
+  "missingCharts": [
+    "Répartition annuelle des RPs",
+    "Loyauté envers Konoha / recherche de puissance / remise en question du système",
+    "Évolution psychologique",
+    "Évolution des huit axes idéologiques",
+    "Évaluation narrative par ère"
+  ]
 }

@@ -7,10 +7,23 @@ const valid=x=>typeof x==='number'&&Number.isFinite(x);
 const fmt=x=>valid(x)?x.toLocaleString('fr-FR',{maximumFractionDigits:2}):'ND';
 const text=(s,x,y,content,extra={})=>{const el=svg('text',{x,y,fill:'#625a4e','font-size':11,...extra},s);el.textContent=content;return el;};
 const makeSvg=(p,title,viewBox)=>svg('svg',{viewBox,role:'img','aria-label':title},p);
+if(d.corpus){
+ const p=panel('Corpus étudié'), c=d.corpus;
+ node('p',c.rps+' / '+c.indexedRps+' RPs · '+c.messages.toLocaleString('fr-FR')+' / '+c.indexedMessages.toLocaleString('fr-FR')+' messages · '+c.indexPages+' pages d’index',p);
+ node('small',c.characterMessages+' interventions du personnage · '+c.otherMessages+' interventions des autres personnages · An '+c.firstYear+' à '+c.lastYear,p);
+}
+function extraBars(title,items,max,caption){
+ if(!items?.length)return;
+ const p=panel(title);
+ for(const item of items){const row=node('div',null,p);row.className='bar-row';node('span',item.label,row);const t=node('div',null,row);t.className='track';const b=node('i',null,t);b.style.width=(item.value/max*100)+'%';node('span',fmt(item.value),row);if(item.detail)row.title=item.detail;}
+ node('small',caption,p);
+}
+extraBars('Répartition des RPs par ère',d.eraCounts?.map(e=>({label:e.id+' · '+e.label,value:e.rps,detail:e.period})),Math.max(1,...(d.eraCounts||[]).map(e=>e.rps)),'Nombre de RPs recensés par ère narrative ; les ères peuvent se chevaucher.');
+extraBars('Importance narrative des relations',d.relationImportance,10,'Importance dans la construction du personnage, non mesure de l’affection ou de la réciprocité.');
 const bars=panel('Notes narratives');
 if(!d.criteria.some(x=>valid(x.value)))node('p','Aucune note renseignée.',bars);
 else for(const c of d.criteria){const row=node('div',null,bars);row.className='bar-row';node('span',c.label,row);const t=node('div',null,row);t.className='track';const b=node('i',null,t);b.style.width=(valid(c.value)?c.value*10:0)+'%';node('span',fmt(c.value),row);}
-const radar=panel('Profil idéologique');
+const radar=panel('Profil idéologique'+(Number.isInteger(d.currentYear)?' · An '+d.currentYear:''));
 if(!d.axes.some(k=>valid(d.current[k])))node('p','Aucune note idéologique renseignée.',radar);
 else{
  const s=makeSvg(radar,'Radar idéologique','0 0 420 340'),cx=210,cy=170,R=105;

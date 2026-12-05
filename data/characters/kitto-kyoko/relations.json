@@ -1,4 +1,119 @@
 {
-  "links": [],
+  "links": [
+    {
+      "target": "kitto-wattan",
+      "name": "Kitto Wattan",
+      "importance": 10,
+      "description": "Figure de substitution, grande sœur de cœur, incarnation de la perte et du sacrifice."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 10,
+      "description": "Mentor intellectuel et catalyseur de sa compréhension du monde."
+    },
+    {
+      "target": "kitto-hegi",
+      "name": "Kitto Hegi",
+      "importance": 9.5,
+      "description": "Lien familial, confrontation morale et rappel des conséquences de ses actes."
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "importance": 9.5,
+      "description": "Disciple, héritière choisie et preuve de sa capacité persistante à aimer."
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "importance": 9,
+      "description": "Incarnation de la vie qu'elle souhaitait protéger et de ses attaches à Konoha."
+    },
+    {
+      "target": "kitto-pere",
+      "name": "Kitto père",
+      "importance": 9,
+      "description": "Origine de son identité, de ses valeurs et de ses contradictions."
+    },
+    {
+      "target": "rihatsu-minori",
+      "name": "Rihatsu Minori",
+      "importance": 9,
+      "description": "Représentation d'un avenir personnel et affectif devenu inaccessible."
+    },
+    {
+      "target": "chikara-hikaru",
+      "name": "Chikara Hikaru",
+      "importance": 8.5,
+      "description": "Rivalité fondatrice et miroir de son ancienne existence."
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "name": "Uzumaki Miyuka",
+      "importance": 8.5,
+      "description": "Compagne d'errance et contradictrice idéologique."
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Borodari",
+      "importance": 8.5,
+      "description": "Instrument de réalisation politique et source de contradictions."
+    },
+    {
+      "target": "kitto-mamoru",
+      "name": "Kitto Mamoru",
+      "importance": 8,
+      "description": "Ami devenu adversaire au moment de la désertion."
+    },
+    {
+      "target": "uzumaki-sayuri",
+      "name": "Uzumaki Sayuri",
+      "importance": 8,
+      "description": "Ouverture vers le monde extérieur et traumatisme supplémentaire."
+    },
+    {
+      "target": "uzumaki-tetsuko",
+      "name": "Uzumaki Tetsuko",
+      "importance": 8,
+      "description": "Compagnonnage, confiance et alternative à l'isolement."
+    },
+    {
+      "target": "chikara-saori",
+      "name": "Chikara Saori",
+      "importance": 8,
+      "description": "Collaboratrice de confiance dans ses projets personnels et politiques."
+    },
+    {
+      "target": "chikara-heiwa",
+      "name": "Chikara Heiwa",
+      "importance": 7.5,
+      "description": "Ancienne figure d'autorité admirée et incarnation de son idéal initial."
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "importance": 7.5,
+      "description": "Confrontation intellectuelle, politique et martiale."
+    },
+    {
+      "target": "rihatsu-itsuki",
+      "name": "Rihatsu Itsuki",
+      "importance": 7.5,
+      "description": "Famille choisie et contradiction de sa culpabilité."
+    },
+    {
+      "target": "kitto-kotaro",
+      "name": "Kitto Kotaro",
+      "importance": 7.5,
+      "description": "Confrontation directe entre deux visions du devoir."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 7,
+      "description": "Convergence stratégique et recherche des vérités du Kakusei."
+    }
+  ],
   "timeline": []
 }
