@@ -162,7 +162,7 @@ Le trajet vers Taki met en évidence l'accumulation des responsabilités qu'il s
 
 #### Genichi et la perte de Rei
 
-La rencontre avec Genichi et Hattori Kuraso réactive brutalement son passé à Kumo. Red comprend que la liberté qu'il a choisie peut l'opposer aux personnes auprès desquelles il a construit sa nouvelle identité. Son émotion manifeste l'importance de cette rupture. [De la boue, des armes et du sang](#rp-1790)
+La rencontre avec Genichi et Hattori Kuraso réactive brutalement son passé à Kumo. Genichi dissimule la présence de Saru à Kuraso pour lui épargner la vie. Sa narration qualifie explicitement son attachement d'amour et désigne Saru comme son ami et son frère d'armes. Il considère ce geste comme une trahison de Kumo et de sa propre ligne de conduite ; il prend conscience d'une part d'humanité qu'il ne pensait pas posséder. Red découvre ainsi que leur lien peut l'emporter sur l'obéissance militaire, sans effacer le risque d'une confrontation future. [De la boue, des armes et du sang](#rp-1790)
 
 Les événements impliquant Hakai aboutissent ensuite à la disparition de Rei et du Prince de son environnement immédiat. Red ressent cette perte comme la disparition d'une partie de lui-même. Il avait orienté ses recherches vers un objectif qui dépassait sa propre situation ; il se retrouve de nouveau privé de la personne qui donnait un sens concret à cette entreprise. Le devenir exact de Rei ne doit pas être fixé à partir de cette seule disparition. [Fuite et abandon](#rp-1803)
 
@@ -312,7 +312,7 @@ La transmission à Hinae et l'accompagnement de Yôgi illustrent deux formes de 
 
 **Hattori Usagi.** Protecteur, supérieur et figure d'attachement. Il permet à Kitaï de redevenir actif sous le nom de Saru, tout en déterminant longtemps les conditions de son existence. Le lien avec le Lapin explique pourquoi quitter Kumo n'équivaudra jamais à effacer cette partie de sa vie.
 
-**Miwaku Genichi.** Camarade et rival, surnommé le Cafard. Leur proximité dépasse les opérations de Kumo. La demande de morsure et les retrouvailles après la fuite révèlent l'importance de leur fidélité réciproque malgré leurs choix divergents.
+**Miwaku Genichi.** Ami, rival et frère d'armes, surnommé le Cafard. Leur proximité dépasse les opérations de Kumo. Genichi désigne son attachement à Saru comme de l'amour dans un registre explicitement fraternel et choisit de lui épargner la vie malgré sa fidélité à Kumo. La demande de morsure et les retrouvailles prolongent ce lien au-delà de leur appartenance commune. [De la boue, des armes et du sang](#rp-1790)
 
 **Hattori Masashi.** Raikage de l'Empire dans lequel Saru est utilisé au sein de l'équipe officieuse d'Usagi. Il représente principalement l'autorité politique dont dépendent les activités du groupe ; leur rapport n'est pas équivalent à celui de Red avec le Lapin.
 

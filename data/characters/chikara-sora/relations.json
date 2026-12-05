@@ -1,0 +1,176 @@
+{
+  "links": [
+    {
+      "target": "gaikotsu-mai",
+      "name": "Gaikotsu Mai",
+      "description": "Meilleure amie, coéquipière et lien avec le monde disparu",
+      "importance": 10
+    },
+    {
+      "target": "chikara-seishiro",
+      "name": "Chikara Seishiro",
+      "description": "Frère aîné, modèle de travail et de devoir",
+      "importance": 9
+    },
+    {
+      "target": "chikara-ibuki",
+      "name": "Chikara Ibuki",
+      "description": "Grande sœur aimée, dont elle dissimule certaines confidences",
+      "importance": 9
+    },
+    {
+      "target": "chikara-dai",
+      "name": "Chikara Dai",
+      "description": "Cousin et complice malgré leurs différences",
+      "importance": 7.5
+    },
+    {
+      "target": "chikara-shirona",
+      "name": "Chikara Shirona",
+      "description": "Idole puis compagne de survie et objet de désillusion",
+      "importance": 9.5
+    },
+    {
+      "target": "chikara-ishizu",
+      "name": "Chikara Ishizu",
+      "description": "Sensei et repère de formation",
+      "importance": 8.5
+    },
+    {
+      "target": "chikara-takehiko",
+      "name": "Chikara Takehiko",
+      "description": "Mentor complémentaire, exigence technique",
+      "importance": 8.5
+    },
+    {
+      "target": "kitto-harunobu",
+      "name": "Kitto Harunobu",
+      "description": "Camarade d'équipe difficile à apprécier",
+      "importance": 7
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "description": "Rencontre adolescente et camarade",
+      "importance": 6
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "description": "Partenaire de formation auprès de Takehiko",
+      "importance": 6.5
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "description": "Ancienne rencontre devenue négociatrice impériale",
+      "importance": 8
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "description": "Interlocutrice impériale lors de la reddition",
+      "importance": 6.5
+    },
+    {
+      "target": "chikara-mirai",
+      "name": "Chikara Mirai",
+      "description": "Rencontre qui remet en question ses préjugés",
+      "importance": 6.5
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille",
+      "targets": [
+        "chikara-seishiro",
+        "chikara-ibuki",
+        "chikara-dai"
+      ]
+    },
+    {
+      "label": "Amitiés et équipe",
+      "targets": [
+        "gaikotsu-mai",
+        "kitto-harunobu",
+        "kitto-daiki",
+        "chikara-mirai"
+      ]
+    },
+    {
+      "label": "Modèles et formation",
+      "targets": [
+        "chikara-shirona",
+        "chikara-ishizu",
+        "chikara-takehiko",
+        "kitto-eiko"
+      ]
+    },
+    {
+      "label": "Empire",
+      "targets": [
+        "kitto-kyoko",
+        "miwaku-kohana"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "gaikotsu-mai",
+      "label": "Mai",
+      "category": "Affectif",
+      "x": 100,
+      "y": 65
+    },
+    {
+      "target": "chikara-seishiro",
+      "label": "Seishiro",
+      "category": "Affectif",
+      "x": 520,
+      "y": 65
+    },
+    {
+      "target": "chikara-ibuki",
+      "label": "Ibuki",
+      "category": "Affectif",
+      "x": 100,
+      "y": 190
+    },
+    {
+      "target": "chikara-dai",
+      "label": "Dai",
+      "category": "Fondateur",
+      "x": 520,
+      "y": 190
+    },
+    {
+      "target": "chikara-shirona",
+      "label": "Shirona",
+      "category": "Fondateur",
+      "x": 100,
+      "y": 315
+    },
+    {
+      "target": "chikara-ishizu",
+      "label": "Ishizu",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 315
+    },
+    {
+      "target": "chikara-takehiko",
+      "label": "Takehiko",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 440
+    },
+    {
+      "target": "kitto-harunobu",
+      "label": "Harunobu",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 440
+    }
+  ]
+}

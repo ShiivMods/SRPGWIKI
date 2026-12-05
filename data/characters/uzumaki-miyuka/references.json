@@ -1,9 +1,14 @@
 [
   {
     "id": "3151",
-    "era": "Enfance (datation contradictoire)",
+    "era": "Enfance",
     "title": "Souvenir d'antan",
-    "url": "https://shinobi-rpg.ovh/3151/p1/souvenir-d-antan.html"
+    "url": "https://shinobi-rpg.ovh/3151/p1/souvenir-d-antan.html",
+    "year": -20,
+    "indexYear": -20,
+    "narratedYear": -5,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB : 12 ans. L’index est cohérent avec 40 ans en l’an 8 ; la narration présente un écart de 15 ans. Conversion technique possible, non démontrée."
   },
   {
     "id": "3159",

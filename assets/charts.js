@@ -14,11 +14,10 @@ if(d.corpus){
 }
 function extraBars(title,items,max,caption){
  if(!items?.length)return;
- const p=panel(title,title==='Importance narrative des relations'?'relation-importance':'era-counts');
+ const p=panel(title,'relation-importance');
  for(const item of items){const row=node('div',null,p);row.className='bar-row';node('span',item.label,row);const t=node('div',null,row);t.className='track';const b=node('i',null,t);b.style.width=(item.value/max*100)+'%';node('span',fmt(item.value)+(max===10?' / 10':''),row);if(item.detail){const sub=node('p',item.detail,row);sub.className='bar-description';}}
  node('small',caption,p);
 }
-extraBars('Répartition des RPs par ère',d.eraCounts?.map(e=>({label:e.id+' · '+e.label,value:e.rps,detail:e.period})),Math.max(1,...(d.eraCounts||[]).map(e=>e.rps)),'Nombre de RPs recensés par ère narrative ; les ères peuvent se chevaucher.');
 extraBars('Importance narrative des relations',d.relationImportance?.map((o,j)=>({...o,detail:d.relationDetails[j]?.description})),10,'Importance dans la construction du personnage, non mesure de l’affection ou de la réciprocité.');
 const bars=panel('Notes narratives','scores');
 if(d.criteria.every(x=>valid(x.value))){const total=d.criteria.reduce((s,x)=>s+x.value,0);const overall=node('div',(Math.round(total/d.criteria.length*10)/10).toLocaleString('fr-FR',{minimumFractionDigits:1})+' / 10',bars);overall.className='chart-overall';node('small','Total : '+fmt(total)+' / '+(d.criteria.length*10),bars);}

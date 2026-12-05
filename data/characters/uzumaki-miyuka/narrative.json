@@ -19,13 +19,13 @@
       "id": "I",
       "label": "L'identité héritée",
       "period": "Enfance jusqu'à l'an -13",
-      "description": "Éducation clanique, sœur aînée, don de guérison."
+      "description": "Éducation clanique, sœur aînée, don de guérison. Lien de jeunesse et amour non avoué pour Heiwa."
     },
     {
       "id": "II",
       "label": "La rupture avec Konoha",
       "period": "An -10",
-      "description": "Gekido, deux meurtres, désertion et rencontre avec Miwa."
+      "description": "Gekido, deux meurtres, désertion et rencontre avec Miwa. Jalousie affective mêlée au ressentiment clanique."
     },
     {
       "id": "III",
@@ -55,7 +55,7 @@
       "id": "VII",
       "label": "Les survivants et la vérité",
       "period": "Ans 2 à 7",
-      "description": "Kimino, Eiko, Daiki et révélation de Heiwa."
+      "description": "Kimino, Eiko, Daiki et révélation de Heiwa. Retrouvailles avec Heiwa et révélation au lecteur de la blessure amoureuse fondatrice."
     },
     {
       "id": "VIII",

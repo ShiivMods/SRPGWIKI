@@ -1,0 +1,32 @@
+{
+  "id": "kirishitan-fumika",
+  "name": "Kirishitan Fumika",
+  "aliases": [],
+  "clan": "Kirishitan",
+  "sex": "Féminin",
+  "age": "42 ans",
+  "height": "171 cm",
+  "weight": "66 kg",
+  "affiliation": "Konoha · Empire",
+  "role": "Ancienne forestière de Konoha ; Kirishitan-dono (avant le Kakusei)",
+  "rpsStudied": 20,
+  "status": "review",
+  "capabilities": [
+    [
+      "Affinité",
+      "Mokuton ; manipulation et production de bois."
+    ],
+    [
+      "Sensorialité",
+      "Voie de la Sainte Sensorielle : Mokuton Kenshutsu ; maîtrise limitée selon ses propres propos."
+    ],
+    [
+      "Ninjutsu",
+      "Mokutomeru no Jutsu, Kōsokukoromo no Jutsu (techniques recensées)."
+    ],
+    [
+      "Autres talents",
+      "Travail forestier, surveillance, survie en milieu naturel, construction, organisation et diplomatie clanique."
+    ]
+  ]
+}

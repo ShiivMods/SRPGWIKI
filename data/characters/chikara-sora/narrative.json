@@ -1,0 +1,96 @@
+{
+  "scores": {
+    "Construction du personnage": 8.6,
+    "Cohérence psychologique": 9,
+    "Évolution idéologique": 8.5,
+    "Profondeur psychologique": 8.7,
+    "Qualité des relations": 9.1,
+    "Complexité morale": 8.5,
+    "Originalité": 8.3,
+    "Symbolisme": 8.3,
+    "Qualité d’écriture": 8.4,
+    "Intégration au lore": 8.3,
+    "Impact narratif": 7.8,
+    "Construction de l’arc narratif à ce jour": 8.7
+  },
+  "scoreProvenance": "Évaluation interprétative provisoire sur les RPs fournis ; export incomplet.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'image de la future kunoïchi",
+      "period": "Adolescence, 14–15 ans",
+      "description": "Famille, journal, réputation et ambition."
+    },
+    {
+      "id": "II",
+      "label": "L'amitié à l'épreuve du terrain",
+      "period": "Adolescence, 15 ans",
+      "description": "Mai, entraînements, solidarité et jugement des autres."
+    },
+    {
+      "id": "III",
+      "label": "Le mérite et les désillusions",
+      "period": "16–17 ans",
+      "description": "Équipe d'Ishizu, scandale de Shirona, formation auprès de Takehiko."
+    },
+    {
+      "id": "IV",
+      "label": "Les pertes et l'impuissance",
+      "period": "Vers 20 ans (âges des scènes)",
+      "description": "Deuil des parents, distance de Seishiro et souffrance de Mai."
+    },
+    {
+      "id": "V",
+      "label": "Survivre à l'ancien monde",
+      "period": "An 6",
+      "description": "Refuge avec Shirona, négociation et reddition devant l'Empire."
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Maîtrise de soi": 6,
+        "Attachement aux proches": 8,
+        "Confiance dans ses modèles": 9
+      }
+    },
+    {
+      "era": "II",
+      "values": {
+        "Besoin de reconnaissance": 8,
+        "Maîtrise de soi": 7,
+        "Attachement aux proches": 9,
+        "Confiance dans ses modèles": 8
+      }
+    },
+    {
+      "era": "III",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Maîtrise de soi": 8,
+        "Attachement aux proches": 9,
+        "Confiance dans ses modèles": 5
+      }
+    },
+    {
+      "era": "IV",
+      "values": {
+        "Besoin de reconnaissance": 7,
+        "Maîtrise de soi": 7,
+        "Attachement aux proches": 10,
+        "Confiance dans ses modèles": 5
+      }
+    },
+    {
+      "era": "V",
+      "values": {
+        "Besoin de reconnaissance": 6,
+        "Maîtrise de soi": 8,
+        "Attachement aux proches": 9,
+        "Confiance dans ses modèles": 3
+      }
+    }
+  ]
+}

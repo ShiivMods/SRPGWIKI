@@ -86,6 +86,8 @@ Gokoro accepte finalement de participer à une démarche commune. Borodari l'inv
 
 Borodari annonce à Kimino que Gokoro souhaite le retrouver pour une opération contre Gekido. Il accepte de lui rendre une partie de sa liberté, mais ne lui accorde pas une confiance inconditionnelle. Il réunit également Kazuko autour de ses recherches.
 
+Borodari leur confie un épisode de son enfance dans les régions d'Ame. Il y vivait avec ses parents et sa sœur avant une attaque de brigands, au cours de laquelle il subit de graves violences commises par des détenteurs du chakra. Il affirme avoir tué ses agresseurs malgré son jeune âge. Il explique en avoir tiré la conviction que le chakra est une arme trop aisément accessible, à la différence d'un sabre dont l'usage peut être associé à une discipline. La narration établit également que l'enfermement de Kimino était délibérément conçu pour lui faire éprouver une forme d'impuissance comparable. Son projet politique est donc lié non seulement au sort des civils et de sa sœur, mais à son propre traumatisme et à la manière dont il cherche à le transformer en force. [Entre deux geôles...](#rp-2324)
+
 Les visiteurs découvrent une prison dont les dispositifs sont conçus pour neutraliser des utilisateurs du chakra. Le gouverneur leur présente un Kenketsu qu'il désigne comme le transmetteur, détenu en raison de sa dangerosité et utilisé comme source de connaissances anciennes. Il leur montre aussi des archives, gravures, parchemins et armes dont ses prédécesseurs ont entrepris la collecte.
 
 Borodari explique que l'histoire des populations civiles et celle des clans shinobis ne correspondent pas entièrement aux récits dont disposent ses visiteurs. Il précise cependant qu'une partie des textes a été traduite et qu'il ne peut garantir l'exactitude de toutes les interprétations. La recherche constitue un moyen de comprendre comment l'énergie pourrait être contrôlée et quelles possibilités les sociétés du passé avaient déjà explorées.
@@ -199,6 +201,8 @@ Son humour, sa politesse et le recours fréquent au café ou aux repas donnent u
 ### La protection des proches
 
 Le gouverneur identifie la protection de sa famille comme l'une de ses trois principales motivations. Son évocation de la mort de sa sœur et les scènes où il parle de ses enfants donnent à son entreprise politique une origine intime. Il ne souhaite pas seulement administrer un territoire : il veut mettre fin à des conditions d'existence dont il a personnellement éprouvé les conséquences.
+
+Sa confession sur les violences subies à Ame donne une dimension supplémentaire à cette volonté : il identifie personnellement la disponibilité du chakra comme un facteur de vulnérabilité. Cette expérience explique une partie de ses convictions sans légitimer les procédés coercitifs qu'il emploie ensuite. La détention de Kimino matérialise précisément la contradiction entre la mémoire de sa propre impuissance et celle qu'il impose à autrui.
 
 Cette motivation cohabite avec une capacité à traiter d'autres individus comme des ressources. La considération qu'il manifeste envers certains proches ne s'étend pas de manière identique à tous les détenteurs des pouvoirs qu'il veut exploiter. Les rencontres avec Genichi, Kimino et Mai illustrent des rapports différents entre la reconnaissance de la personne et la fonction qu'il lui attribue.
 

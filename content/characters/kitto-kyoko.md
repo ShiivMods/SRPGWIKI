@@ -192,6 +192,8 @@ En l'an -1, Kyoko rencontre Itsuki à Tekunorojī, après une nouvelle période 
 
 Kyoko associe ce décès à ses propres décisions, bien qu'Itsuki souligne que ces événements n'étaient pas prévisibles. Les souvenirs de Minori font resurgir la perspective d'une vie moins exclusivement consacrée au combat. Le départ de Konoha n'a pas seulement conduit Kyoko vers des vérités politiques et spirituelles ; il lui a également fait découvrir des liens qu'elle considère désormais avoir perdus par sa faute.
 
+Lorsqu'Itsuki lui demande si l'affection de Minori était réciproque, Kyoko répond affirmativement. Sa narration précise qu'elles étaient devenues plus que de simples amies. Elle refuse désormais d'afficher de tels sentiments, car elle croit provoquer la mort des personnes auxquelles elle s'attache. Leur projet de voyager ensemble représentait ainsi un avenir personnel possible, dont la perte participe à son refus de s'autoriser une vie en dehors de sa quête. [Question d'avenir](#rp-3439)
+
 Itsuki lui présente Rihatsu Mariko, une doyenne pour laquelle il travaille. Celle-ci engage Kyoko comme garde du corps et lui permet de prendre la place d'Itsuki, qui doit rendre visite à sa famille. Il avertit néanmoins Kyoko de se méfier de Mariko et lui rappelle qu'elle pourrait choisir de vivre sans chercher à renverser le monde entier. La jeune femme considère qu'elle a perdu trop de choses pour envisager un tel avenir. Avant de se séparer de lui, elle le serre dans ses bras et lui demande de rester en vie pour voir le monde qu'elle souhaite créer. [Question d'avenir](#rp-3439)
 
 #### La rupture avec Mariko et la rencontre de Hegi
@@ -394,7 +396,7 @@ Sa réflexion finale s'oriente vers la possibilité de créer une autre voie. L'
 
 ### Amour, amitiés et compagnons
 
-**Rihatsu Minori.** Au sein du groupe d'Itsuki, Minori accompagne Kyoko dans ses activités et lors de l'exploration des ruines du désert. Itsuki rapporte qu'elle éprouvait une affection particulière pour Kyoko. Les souvenirs de leur relation et la douleur ressentie à l'annonce de sa mort attestent l'importance de ce lien ; le caractère exact et le statut de leur relation ne doivent pas être extrapolés au-delà de leurs scènes.
+**Rihatsu Minori.** Au sein du groupe d'Itsuki, elle accompagne Kyoko dans ses activités et l'exploration des ruines. Leurs sentiments sont réciproques : Kyoko le reconnaît explicitement devant Itsuki et sa narration les décrit comme plus que de simples amies. Elles avaient promis de partir explorer le monde ensemble. La mort de Minori contribue au refus de Kyoko d'afficher ses sentiments et à sa conviction d'être responsable de la disparition de ses proches. Le statut officiel de leur relation n'est pas précisé. [Question d'avenir](#rp-3439)
 
 **Rihatsu Itsuki.** Chef du groupe rencontré à Koya, il accueille Kyoko dans son entourage. Lors de leurs retrouvailles, il lui annonce le décès de Minori et tente de lui faire accepter que sa vie ne doit pas nécessairement être consacrée à réparer le monde. Il représente une alternative à la logique d'isolement et de sacrifice.
 

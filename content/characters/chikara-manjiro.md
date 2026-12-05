@@ -72,6 +72,8 @@ Le garçon se sent accepté pour la première fois sans devoir accomplir un acte
 
 Manjiro retrouve son frère avec une intention nouvelle : il veut cesser d'être utilisé par son père adoptif. Leur rencontre commence pourtant par des provocations et un affrontement physique. Le cadet exprime son changement d'attitude au moyen des gestes et des plaisanteries qui lui sont familiers. Jundo lui oppose sa propre vision de la situation et des limites à respecter.
 
+La narration précise que Manjiro trouve chez Nami l'empathie qui lui manque et que, pour cette raison, il pense être amoureux d'elle. Il envisage de lui apporter des roses en imitant son frère. Cette attirance revendiquée intérieurement se mêle à une admiration pour les qualités humaines qu'il voudrait acquérir ; ni une relation amoureuse ni une réciprocité ne sont établies. [Le revirement d'un blondinet](#rp-3408)
+
 Leur discussion se poursuit au-delà du combat. Elle comporte des moments du quotidien, des échanges sur leur vie et l'intervention de Chikara Yuna, venue leur apporter des biscuits. Le rapprochement permet aux deux frères d'envisager une démarche contre Tensaï. Ils décident de se retrouver deux semaines plus tard pour mener leur projet à bien.
 
 Cette scène est importante parce que Manjiro ne dispose pas encore d'une autonomie suffisante pour affronter seul son mentor sur le terrain politique. Il doit apprendre à prendre en considération une personne qui ne lui doit pas obéissance. Son comportement oscille encore entre une recherche sincère de coopération et une attitude qui peut rendre cette coopération difficile. [Le revirement d'un blondinet](#rp-3408)
@@ -245,6 +247,8 @@ Il ne faut pas confondre cette position avec une incapacité absolue à éprouve
 ### Protection, enseignement et émancipation
 
 **Kitto Nami.** Elle intervient après l'agression de Jiken, mais refuse de définir Manjiro exclusivement à partir de ses fautes. Sa proposition d'une autre manière d'être fort permet au garçon de concevoir une identité distincte du rôle attribué par Tensaï. Cette intervention n'efface ni ses actes antérieurs ni les difficultés qui suivent.
+
+Manjiro croit également être amoureux d'elle parce qu'il reconnaît en elle une empathie absente de sa propre manière d'agir. Ce sentiment participe à la valeur de son regard et de son approbation aux yeux du garçon, sans qu'il soit possible de lui attribuer une relation réciproque. [Le revirement d'un blondinet](#rp-3408)
 
 **Chikara Heiwa.** Elle soutient la possibilité de sa réhabilitation après l'agression de son sensei. Elle représente une réponse institutionnelle différente de l'exploitation de sa violence par Tensaï.
 

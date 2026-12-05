@@ -66,13 +66,15 @@
   ],
   "psychology": [
     {
-      "year": -37,
       "values": {
         "Volonté de contrôle": 7,
         "Attachement familial": 8,
         "Curiosité spirituelle": 4,
         "Sentiment d'impuissance": 5
-      }
+      },
+      "indexYear": -37,
+      "era": "Jeunesse (date incertaine)",
+      "dateStatus": "contradictoire"
     },
     {
       "year": -14,

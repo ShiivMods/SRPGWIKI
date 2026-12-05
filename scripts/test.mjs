@@ -132,3 +132,31 @@ test('le statut lu est réversible, persistant et synchronisé dans le navigateu
  const d=mount('kitto-eiko',true);d.buttons[0].click();
  assert.equal(d.buttons[1]['aria-pressed'],'true');assert.match(d.buttons[0].nextElementSibling.textContent,/indisponible/);
 });
+
+test('aucune fiche principale ne présente le graphique de répartition des RPs',()=>{
+ const index=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');
+ for(const [,id] of index.matchAll(/data-reading-entry="([^"]+)"/g)){
+  const html=readFileSync(new URL('../dist/personnages/'+id+'/index.html',import.meta.url),'utf8');
+  assert.doesNotMatch(html,/id="repartition-rps"|href="#repartition-rps"|data-viz="era-counts"|Répartition des RPs par ère/,id);
+ }
+});
+
+import {harmonizeReferences,referenceDate} from './chronology.mjs';
+test('les dates partagées sont recoupées sans écraser les divergences ni reconvertir les années',()=>{
+ const original={id:'a',year:-4},characters=[{refs:[original,{id:'b',year:-20,dateStatus:'probable'},{id:'c',year:0},{id:'d',year:2}]},{refs:[{id:'a'},{id:'b'},{id:'c',year:1},{id:'d',dateStatus:'contradictoire',indexYear:2}]},{refs:[{id:'c'}]}];
+ harmonizeReferences(characters);
+ assert.equal(characters[1].refs[0].year,-4);assert.equal(characters[1].refs[0].dateStatus,'recoupee');
+ assert.equal(characters[1].refs[1].year,undefined);assert.equal(characters[2].refs[0].year,undefined);
+ assert.equal(characters[1].refs[3].year,undefined);assert.equal(original.year,-4);
+ assert.match(referenceDate({year:-20,narratedYear:-5,dateStatus:'probable'}),/An -20 \(probable\).*an -5/);
+});
+test('le calendrier et les corrections chronologiques sont présents dans le site généré',()=>{
+ const html=readFileSync(new URL('../dist/calendrier/index.html',import.meta.url),'utf8');
+ assert.match(html,/Calendrier du Yuukan/);assert.match(html,/1923/);assert.match(html,/systeme-calendaire/);
+ const miyuka=readFileSync(new URL('../dist/personnages/uzumaki-miyuka/index.html',import.meta.url),'utf8');
+ assert.match(miyuka,/An -20 \(probable\)/);
+ const sora=readFileSync(new URL('../dist/personnages/chikara-sora/index.html',import.meta.url),'utf8');
+ assert.match(sora,/id="rp-2788"[^]*?An -4 \(recoupé\)/);
+ const masashi=readFileSync(new URL('../dist/personnages/hattori-masashi/index.html',import.meta.url),'utf8');
+ assert.match(masashi,/Index : an -37/);
+});

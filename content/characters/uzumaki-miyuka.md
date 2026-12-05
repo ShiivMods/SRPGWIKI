@@ -2,7 +2,7 @@
 
 Uzumaki Miyuka est une ancienne kunoïchi de Konoha devenue mercenaire indépendante, puis membre du groupe de survivants conduit par Uzumaki Kimino après le Kakusei. Élevée dans une famille Uzumaki profondément marquée par les conflits avec les Chikara, elle grandit avec la conviction que son clan devrait dominer Konoha. Elle ne parvient toutefois pas à maîtriser le fūinjutsu clanique et développe un don différent, qui lui permet de transmettre son chakra à une personne blessée au prix de sa propre intégrité physique.
 
-En l'an -10, pendant les violences déclenchées par Uzumaki Gekido, Miyuka tue deux anciens compagnons et doit quitter Konoha. Elle survit grâce au mercenariat, notamment auprès de Rihatsu Miwa, avec laquelle elle noue une relation intime. Ses voyages avec Hattori Yue et Kaguya Shinsuke lui permettent de découvrir d'autres formes de vie en dehors des villages. Elle défend alors une existence fondée sur le plaisir, l'argent, l'indépendance et la méfiance envers les grandes ambitions politiques.
+Dans sa jeunesse, Miyuka est amoureuse de Chikara Heiwa, avec laquelle elle formait un duo. Elle vit l'arrivée de Ren et le choix d'Heiwa par Azukiyo comme un remplacement et une humiliation. Sa jalousie, son sentiment d'infériorité et les préjugés claniques de son éducation se mêlent alors dans une haine qu'elle dissimule derrière des justifications idéologiques. En l'an -10, pendant les violences déclenchées par Uzumaki Gekido, Miyuka tue deux anciens compagnons et doit quitter Konoha. Elle survit grâce au mercenariat, notamment auprès de Rihatsu Miwa, avec laquelle elle noue une relation intime. Ses voyages avec Hattori Yue et Kaguya Shinsuke lui permettent de découvrir d'autres formes de vie en dehors des villages. Elle défend alors une existence fondée sur le plaisir, l'argent, l'indépendance et la méfiance envers les grandes ambitions politiques.
 
 En l'an 0, elle s'associe à Kitto Kyoko, dont le projet de suppression du chakra pourrait lui permettre de vivre sans être poursuivie en raison de ses origines. Elle refuse cependant de reconnaître le bien-fondé de toutes les méthodes employées par la Kitto. Le Kakusei confirme à ses yeux les dangers d'une transformation du monde imposée par quelques individus. Elle rompt avec ses anciens partenaires et rejoint les survivants opposés à l'Empire.
 
@@ -22,7 +22,7 @@ Sa sœur aînée, de deux ans plus âgée, occupe une place essentielle dans sa 
 
 Sa mère lui révèle alors un incident de son enfance : un garçon qui l'avait mordue avait vu une blessure disparaître tandis que celle-ci apparaissait sur le visage de Miyuka. Elle lui explique qu'elle peut soigner une autre personne en lui transmettant du chakra, mais qu'une blessure grave peut également mettre sa propre vie en danger. La découverte de cette faculté redonne confiance à Miyuka, qui reprend son entraînement avant de passer son examen. Elle affirme toutefois rétrospectivement n'avoir longtemps souhaité utiliser ce pouvoir que dans des circonstances exceptionnelles.
 
-Le récit intitulé *Souvenir d'antan* présente une divergence de datation entre son cadre chronologique et le souvenir raconté. L'épisode est donc situé dans l'enfance sans lui attribuer une année certaine. [Souvenir d'antan](#rp-3151)
+Le récit intitulé *Souvenir d'antan* est indexé à l'an -20, mais la narration mentionne l'an -5. L'âge de flashback (12 ans) concorde avec l'an -20 si Miyuka a 40 ans en l'an 8. L'an -20 est donc retenu comme date probable de l'épisode, sans effacer la contradiction de quinze ans ni supposer une correction automatique. [Souvenir d'antan](#rp-3151)
 
 #### Aïto et le sauvetage de sa sœur (an -13)
 
@@ -40,7 +40,7 @@ Miyuka comprend à cette occasion que son don pourrait être particulièrement p
 
 Pendant les violences déclenchées par Uzumaki Gekido, Miyuka adhère à l'idée de mettre fin à la présence des Chikara dans le village. Elle attribue notamment à ces derniers la disparition de son père, conformément à ce qu'elle affirme avoir appris durant son enfance.
 
-Elle éprouve une hostilité particulière envers Chikara Heiwa. Leur intérêt commun pour le kenjutsu aurait pu constituer un point de rapprochement, mais Miyuka rejette ses origines mixtes. Elle considère alors les personnes issues de plusieurs clans comme des symboles de la compromission des Uzumaki.
+Elle éprouve une hostilité particulière envers Chikara Heiwa. Dans [L'heure du départ](#rp-2850), elle présente leur intérêt commun pour le kenjutsu comme une proximité qui aurait pu exister, et justifie sa haine par l'ascendance mixte de Heiwa. Sa narration rétrospective de l'an 7 révèle cependant qu'elles formaient autrefois un duo et que Miyuka était amoureuse d'elle. L'arrivée de Ren dans la vie de Heiwa et le choix de cette dernière par Azukiyo nourrissent sa jalousie. Sa rivalité n'est pas réciproque. Les préjugés claniques constituent une conviction réelle, mais ne suffisent pas à expliquer la violence de cette rupture. [Les anciens liens du nouveau monde](#rp-3633)
 
 Profitant des affrontements, elle cherche Heiwa afin de la tuer. Sur son chemin, elle rencontre deux hommes, un Uzumaki et un Chikara, qui aident les survivants à se mettre à l'abri. Elle connaît les deux hommes. La vue de leur coopération provoque chez elle une réaction meurtrière : elle les tue alors qu'ils ne constituent pas une menace immédiate.
 
@@ -250,7 +250,7 @@ La scène apporte une nuance importante à sa période parmi les survivants : el
 
 En l'an 7, Miyuka rencontre Heiwa parmi les survivants. L'ancienne Hokage n'est plus pour elle la figure qu'elle avait souhaité tuer durant les événements de l'an -10. Elle a elle-même subi des pertes et les deux femmes reconnaissent que leurs existences ont été profondément affectées par l'échec de leurs choix antérieurs.
 
-Miyuka présente ses excuses au sujet de Ren et de ce qu'a pu vivre Heiwa. Elle la remercie également de l'avoir aidée à survivre lors du Kakusei. Elle reconnaît qu'en d'autres circonstances, leur intérêt commun pour le sabre aurait pu leur permettre d'établir une relation différente.
+Miyuka présente ses excuses au sujet de Ren et de ce qu'a pu vivre Heiwa. Elle la remercie également de l'avoir aidée à survivre lors du Kakusei. Le dialogue fait ressurgir leur passé commun. Heiwa lui rappelle qu'elle n'avait jamais considéré Miyuka comme sa rivale. Miyuka lui parle de la supériorité qu'elle lui attribuait et du choix d'Azukiyo, mais sa narration précise qu'il ne s'agit que d'une moitié de vérité : elle était amoureuse de Heiwa, avait eu le cœur brisé et s'était renfermée après s'être sentie remplacée par Ren. Elle relie elle-même cette blessure à sa peur ultérieure de s'attacher. Elle n'a jamais avoué ces sentiments à Heiwa et pense qu'il est trop tard pour le faire, tout en reconnaissant être heureuse de la retrouver. [Les anciens liens du nouveau monde, intervention de Miyuka](https://shinobi-rpg.ovh/3633/p1/les-anciens-liens-du-nouveau-monde.html#Msg39184)
 
 Heiwa lui révèle ensuite avoir consulté son dossier lorsqu'elle était Hokage. Une enquête sur sa naissance lui a permis de découvrir que les deux Uzumaki qui l'ont élevée n'étaient pas ses parents biologiques. Son père était Uzumaki, tandis que sa mère appartenait au clan Chikara. Selon Heiwa, cette ascendance explique son incapacité à maîtriser le fūinjutsu clanique.
 
@@ -308,6 +308,8 @@ Son don de guérison lui fournit une identité différente, mais elle refuse d'e
 
 ### Le plaisir et l'indépendance
 
+La confession intérieure de l'an 7 donne une origine affective explicite à son refus d'investir durablement dans les relations. Miyuka considère sa désillusion adolescente comme l'une des raisons de son existence au jour le jour. Cette explication est celle du personnage lui-même, non une certitude que chaque décision de sa vie procéderait de cette seule blessure.
+
 Après sa désertion, Miyuka accorde une grande importance à l'argent, au confort, aux boissons, aux rencontres et aux voyages. Elle utilise l'humour, le sarcasme et le charme pour orienter les interactions. Elle refuse généralement les engagements dont les conséquences pourraient l'obliger à renoncer à cette liberté.
 
 Son hédonisme ne signifie pas que tous ses choix répondent à une recherche immédiate de plaisir. Elle sait différer un bénéfice, préparer un contrat ou accepter un risque lorsque les conséquences possibles lui paraissent intéressantes. Elle se montre particulièrement attentive à la différence entre les intentions déclarées et les intérêts réels de ses interlocuteurs.
@@ -364,7 +366,7 @@ Elle choisit néanmoins de demeurer auprès des survivants et de retourner les a
 
 **Ses parents adoptifs.** Ils l'élèvent au sein du clan Uzumaki et lui dissimulent ses origines biologiques. Sa mère lui révèle son pouvoir de guérison. Les discours familiaux sur les Chikara contribuent à former ses convictions de jeunesse.
 
-**Chikara Heiwa.** Ancienne ennemie idéologique en raison de son ascendance mixte, elle devient une personne envers laquelle Miyuka exprime de la reconnaissance après le Kakusei. Elle lui révèle ses propres origines en l'an 7. Leur relation donne une portée concrète au renversement de ses préjugés.
+**Chikara Heiwa.** Ancienne partenaire de jeunesse et amour adolescent non avoué de Miyuka. Son rapprochement avec Ren provoque un sentiment de remplacement, tandis que le choix d'Heiwa par Azukiyo renforce le sentiment d'infériorité de Miyuka. Leur rivalité est unilatérale ; la jalousie affective se mêle à la haine clanique. Heiwa contribue à sa survie lors du Kakusei puis lui révèle ses origines biologiques en l'an 7. Miyuka reconnaît intérieurement sa joie de la retrouver et le rôle de son chagrin d'amour dans sa peur de l'attachement. Aucune réciprocité amoureuse ni persistance certaine des sentiments amoureux à l'âge adulte n'est établie. [Les anciens liens du nouveau monde](#rp-3633)
 
 ### Liens affectifs et compagnonnage
 
@@ -504,6 +506,8 @@ Cette décision ne transforme pas automatiquement Miyuka en héroïne. Elle perm
 
 ### La révélation de Heiwa : une ironie tragique
 
+La scène est aussi une révélation affective destinée au lecteur. Heiwa, que Miyuka avait présentée comme une ennemie en raison de son sang, était précisément la jeune femme qu'elle avait aimée. Le récit initial de sa désertion ne rendait donc compte que d'une partie de ses motivations. La jalousie et la honte d'avoir été remplacée ont renforcé des convictions claniques déjà présentes. Cette relecture enrichit son évolution sans excuser les meurtres qu'elle a commis. La relation ultérieure avec Miwa acquiert également une autre signification : elle montre qu'une femme qui s'était juré de se protéger de la souffrance peut renouer avec un attachement choisi.
+
 L'incapacité de Miyuka à maîtriser les sceaux accompagne une grande partie de son parcours. Elle se considère comme moins accomplie que sa sœur et rattache sa valeur à un clan dont elle ne possède pas le don attendu. Sa haine des personnes d'origine mixte donne à cette frustration une dimension particulière.
 
 La scène de l'an 7 transforme ces éléments en une ironie tragique. Heiwa ne lui apprend pas simplement qu'elle avait une mauvaise opinion des Chikara. Elle lui révèle que l'identité familiale sur laquelle elle avait fondé cette opinion était elle-même mensongère. Miyuka avait intériorisé un système de valeurs qui, s'il avait connu son origine, aurait pu la désigner comme l'une des personnes indignes qu'il prétendait rejeter.
@@ -545,7 +549,7 @@ Le récit présente toutefois des transitions dont certaines étapes restent moi
 | Construction du personnage | Continuité entre préjugés, indépendance mercenaire et solidarité choisie. |
 | Cohérence psychologique | Les contradictions entre le discours égoïste et les attachements se développent progressivement. |
 | Évolution idéologique | Passage du suprémacisme clanique au pragmatisme, puis à une critique nuancée des deux camps. |
-| Profondeur psychologique | Sentiment d'infériorité, quête de liberté et attachements que le personnage cherche à minimiser. |
+| Profondeur psychologique | Amour adolescent non avoué, jalousie, sentiment d'infériorité et peur de l'attachement explicitement reliée à sa blessure de jeunesse. |
 | Qualité des relations | La sœur, Miwa, Yue, Heiwa, Kyoko et les survivants occupent des fonctions distinctes. |
 | Complexité morale | Crimes initiaux, mercenariat, sacrifices personnels et refus des justifications absolues. |
 | Originalité | Le don de guérison donne une forme physique au conflit entre égoïsme et solidarité. |
