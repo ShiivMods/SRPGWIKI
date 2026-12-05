@@ -6,219 +6,150 @@ Kitto Nami grandit à Konoha avec une vocation tournée vers les autres. Son ent
 
 [[viz:eras]]
 
-Les ères ci-dessous suivent la chronologie narrative reconstruite à partir des âges de flashback, des événements et des liens explicites entre sujets. Les RPs d’une même période ne sont pas nécessairement datés au jour près.
+### L'enfance et la découverte du dialogue (vers l'an -10)
 
-### I. La diplomatie avant le pouvoir (an -10 (probable))
+À dix ans, Nami est une enfant curieuse qui cherche encore à se faire une place parmi les élèves de l'académie. Sa rencontre avec Uzumaki Keisuke révèle déjà une conviction qu'elle conservera longtemps : frapper quelqu'un ne constitue pas un moyen efficace de le convaincre. Elle lui oppose le sourire, le calme et la diplomatie. Son ouverture aux autres s'accompagne cependant d'une certaine naïveté, et elle accepte trop facilement une proposition dont elle ne mesure pas toutes les conséquences. Cette disposition à accorder sa confiance précède aussi bien sa vocation médicale que ses futures responsabilités politiques. [Pugilat enfantin](#rp-3251)
 
-Académie, solitude et premiers principes de dialogue.
+### La formation médicale et les premiers liens (an -4)
 
-#### Pugilat enfantin
+#### Hegi, Kyoko et la découverte d'une vocation
 
-Ce flashback à l'académie montre Nami à dix ans, seule et curieuse face à Uzumaki Keisuke. Elle lui oppose l'idée que frapper n'est pas une manière efficace de convaincre et défend le sourire, le calme et la diplomatie. Elle accepte pourtant trop facilement une proposition dont elle ne mesure pas toutes les conséquences. Cette scène est une origine particulièrement éclairante de son arc : l'ouverture aux autres est déjà une conviction, mais la naïveté qui l'accompagne peut être exploitée. [Pugilat enfantin](#rp-3251)
+À seize ans, Nami partage encore son temps entre sa mère, ses occupations domestiques et les premiers devoirs d'une jeune kunoïchi. Un jour de pluie, elle est convoquée par Kitto Hegi. Heureuse que cette dernière s'intéresse à elle, elle propose spontanément de l'aider dans ses dossiers et accepte de la retrouver au dojo. L'attention que lui accorde Hegi est pour elle une forme de reconnaissance dont elle s'empresse de parler à sa mère. [Bonjour, vous m'avez demandé ?](#rp-2986)
 
-### II. La vocation médicale (an -4 (probable))
+Au dojo, Nami apporte des dorayaki à Kyoko, dont elle recherche les conseils. Elle s'inquiète de sa blessure et voudrait que sa mère puisse l'aider. La découverte du Kyanserugan de son interlocutrice suscite son admiration, mais leur conversation ne se limite pas aux capacités des Kitto : elles discutent des choix d'existence et de la nécessité de ne pas s'engager dans une voie sans conviction. Kyoko lui suggère de découvrir le métier de médecin. Nami trouve dans cet échange une possibilité d'agir qui correspond davantage à ses aspirations que la recherche de puissance martiale. [Se connaître soi-même](#rp-2993)
 
-Hegi, Kyoko, Eiko, médecine, amitiés et premières missions.
+Elle s'intéresse immédiatement à Chikara Mirai, dont Kyoko lui a parlé. Sans attendre d'intermédiaire, elle part à la recherche de la jeune fille, lui demande si sa cécité est congénitale ou acquise et lui annonce vouloir lui rendre la vue. L'objectif dépasse encore ses connaissances, mais il donne une direction concrète à son enthousiasme. Kyoko la présente ensuite à Chikara Tsubomi. Nami multiplie les questions, accepte les formalités nécessaires à sa formation et remercie celle qui lui a permis de découvrir cette voie. Elle promet de ne pas oublier son aide. [Je cherche une aveugle....](#rp-3008) [La médecin aux cheveux roses.](#rp-3030)
 
-#### Bonjour, vous m'avez demandé ?
+#### Les premières missions et le souci de ne pas condamner trop vite
 
-À seize ans, Nami est convoquée par Kitto Hegi. La pluie, la vie domestique avec sa mère et son enthousiasme face à cette sollicitation dessinent une jeune fille dont le quotidien n'est pas encore dominé par la politique. Elle propose spontanément son aide pour les dossiers et accepte un rendez-vous au dojo. L'attention d'Hegi lui ouvre une voie de formation et lui donne un sentiment de reconnaissance qu'elle partage aussitôt avec sa mère. [Bonjour, vous m'avez demandé ?](#rp-2986)
+Parallèlement à sa formation, Nami participe à une mission plus importante que celles auxquelles elle est habituée. Elle rencontre Hikari, Mishiho et Misaki dans un contexte marqué par le caractère inquiétant de l'affaire qu'ils doivent examiner. Malgré les maladresses du groupe, elle s'efforce d'entretenir une atmosphère propice à la coopération. Elle ne se considère d'ailleurs pas nécessairement aussi sociable que ses camarades semblent la percevoir.
 
-#### Se connaître soi-même
+Lorsqu'elle poursuit l'enquête avec Misaki, les deux kunoïchi interrogent Gaikotsu Hiro. Nami cherche à réunir des informations tout en évitant d'inquiéter inutilement les personnes concernées. Elle promet de faire figurer dans son rapport les éléments favorables à leur innocence. Le sérieux de l'enquête ne l'amène donc pas à traiter la suspicion comme une culpabilité déjà établie. [Macabre rencontre](#rp-3009) [Nami et Misaki mènent l'enquête !](#rp-3032)
 
-Elle rejoint Kyoko au dojo avec des dorayaki et l'aborde comme une conseillère plutôt que comme une supérieure distante. Elle s'inquiète de sa blessure, voudrait que sa mère puisse l'aider, puis s'enthousiasme devant le Kyanserugan que Kyoko possède. Nami envie cette capacité sans que le texte établisse qu'elle la détient elle-même. La conversation porte également sur les choix de vie et les engagements auxquels on ne doit pas consentir sans conviction. Kyoko lui indique une piste pour découvrir la médecine. L'échange fonde une relation de confiance, faite d'admiration mais aussi d'une attention sincère à la personne derrière ses exploits. [Se connaître soi-même](#rp-2993)
+#### Eiko, Kenshin et les joies de la vie quotidienne
 
-#### Macabre rencontre
+Le jour de l'anniversaire de sa mère, des préparatifs contrariés conduisent Nami à rencontrer Eiko et Akiko. Les désagréments et le nettoyage qui s'ensuit laissent finalement place à un moment plus détendu avec Eiko. Nami lui offre un petit présent et se réjouit que le plaisir de passer du temps ensemble soit réciproque. Leur amitié se développe ainsi en dehors des responsabilités médicales ou claniques qui les réuniront par la suite. [Des préparatifs qui commencent mal…](#rp-3039)
 
-Nami se réjouit d'être assignée à une mission plus importante que ses tâches habituelles. Elle rencontre Hikari, Mishiho et Misaki et participe aux premières discussions du groupe. Sa manière de dédramatiser les maladresses et d'accueillir les autres contribue à la cohésion, sans effacer le caractère macabre de l'enquête annoncée. Elle ne s'identifie pas forcément elle-même comme sociable malgré l'aisance que ses camarades lui prêtent. [Macabre rencontre](#rp-3009)
+Elle rencontre également Uzumaki Kenshin à la bibliothèque, où elle consacre une partie importante de sa journée aux recherches. Les projets de sortie, les autorisations parentales dont sa mère se préoccupe et les desserts qu'elle aime préparer donnent une place importante à la vie familiale et aux amitiés qui se nouent autour d'elle. [Le nez dans les bouquins](#rp-3045)
 
-#### Je cherche une aveugle
+Lorsque les fêtes approchent, Nami et Eiko se rendent ensemble à l'hôpital pour distribuer des cadeaux aux enfants. Les gâteaux et les plaisanteries constituent à leurs yeux une autre manière de prendre soin des malades. Nami souhaite également inviter sa nouvelle amie chez elle et la présenter à sa mère. [Les filles de Noel à l'hôpital !](#rp-3109)
 
-À peine informée de l'existence de Chikara Mirai, elle part à sa recherche sans attendre l'intermédiaire de Kyoko. Elle affirme vouloir lui rendre la vue et lui demande si sa cécité est congénitale ou acquise. La proposition révèle sa vocation médicale, mais aussi une tendance à formuler un objectif ambitieux avant de connaître toutes les données du problème. Il ne faut pas attribuer une guérison à cette première rencontre. Mirai incarne l'ambition initiale de soigner une personne concrète plutôt que de rechercher un titre. [Je cherche une aveugle....](#rp-3008)
+Les deux jeunes femmes retrouvent Kenshin lors d'une excursion. Nami se réjouit de quitter le village, mais la fatigue et une entorse à la cheville lui rappellent les limites de sa condition physique. Elle minimise sa blessure et encourage son compagnon à poursuivre le retour en lui promettant un repas. Les moments ordinaires qu'elle partage avec ses amis sont encore éloignés des enjeux de commandement auxquels elle sera confrontée. [Trois Konohajins pour un crépuscule](#rp-3185)
 
-#### La médecin aux cheveux roses
+#### La protection des personnes et la connaissance de ses propres limites
 
-Kyoko conduit Nami auprès de Chikara Tsubomi pour qu'elle découvre le métier de médecin. Nami multiplie les questions, accepte les formalités nécessaires et manifeste un enthousiasme qui tranche avec sa faible expérience. Elle remercie Kyoko et promet de ne pas oublier son aide. Le début de sa formation médicale résulte ainsi d'un réseau de transmission et d'une volonté personnelle, pas d'une compétence innée. [La médecin aux cheveux roses.](#rp-3030)
+Au cours de son travail à l'hôpital, Nami examine Sekken Nasana. Elle lui fait ensuite découvrir les quartiers de Konoha et l'encourage à ne pas dissimuler son passé. Elle estime qu'une personne doit être appréciée pour ce qu'elle est, et non uniquement pour ce qu'elle a été. Elle lui promet sa protection. L'intégration ultérieure de Nasana au clan Kitto donnera un prolongement concret à cette rencontre, même si Nami ne mesure pas encore toutes les difficultés de l'accueil d'une personne étrangère au village. [Malaise et maux de tête.](#rp-3136)
 
-#### Des préparatifs qui commencent mal…
+La protection collective ne repose toutefois pas uniquement sur les intentions. Lorsqu'une créature de grande taille provoque une alerte dans la forêt, Nami rejoint une équipe comprenant notamment Jiken, Reona et Shiroo. Elle participe à l'élaboration d'une stratégie et reconnaît qu'elle ne possède pas les compétences nécessaires pour soutenir directement tous ses camarades au combat. Elle insiste sur la possibilité d'abandonner une approche devenue trop dangereuse. Sa capacité à reconnaître ses limites devient progressivement un moyen d'assumer une responsabilité au sein d'un groupe. [Chasse-attrape !](#rp-3183)
 
-Le jour de l'anniversaire de sa mère, Nami rencontre Eiko et Akiko au fil de préparatifs qui tournent mal. Les désagréments, la nécessité de nettoyer et le partage d'un moment plus détendu avec Eiko lui permettent de nouer une relation qui ne repose pas sur leur seul clan. Elle lui offre un petit présent et exprime le caractère réciproque de leur plaisir à se côtoyer. Cette scène ordinaire est essentielle à la construction de leur amitié : leur future collaboration politique et médicale ne naît pas d'abord du devoir. [Des préparatifs qui commencent mal…](#rp-3039)
+### Apprendre à assumer des responsabilités (ans -3 à -1)
 
-#### Nami et Misaki mènent l'enquête !
+#### Une formation politique qu'elle n'avait pas recherchée
 
-Nami poursuit l'enquête liée à la mission avec Misaki et interroge Gaikotsu Hiro. Elle s'efforce de ne pas inquiéter inutilement ses camarades et promet un rapport qui souligne les éléments en faveur de leur innocence. Le goût des échanges ne se confond pas avec l'abandon de la recherche : elle cherche à obtenir des informations sans traiter la suspicion comme une preuve de culpabilité. Cette attitude annonce sa prudence ultérieure dans les conflits interclaniques. [Nami et Misaki mènent l'enquête !](#rp-3032)
+Au début d'une nouvelle année, Nami retrouve Eiko dans un cadre familier avant qu'Hegi lui propose de se préparer à devenir dôno. Cette perspective la déstabilise. Elle ne se considère ni comme une oratrice ni comme une politicienne et compare son inexpérience à celle de Kazumori. Elle s'interroge sur la confiance que les Kitto pourraient accorder à une dirigeante aussi jeune. La présence d'Eiko et d'Hegi lui permet néanmoins d'envisager la formation, sans donner immédiatement un consentement définitif. [Nouvelle année, nouvelle ère.](#rp-3206)
 
-#### Le nez dans les bouquins
+Cette période est également celle d'un perfectionnement de ses capacités. Hegi organise un exercice de recherche dans la forêt au cours duquel Nami doit reconnaître des personnes grâce à leur chakra. Malgré l'effort physique, elle s'enthousiasme pour le travail et annonce avoir terminé avant le délai prévu. Elle développe ainsi sa propre pratique de la sensorialité, distincte du Kyanserugan qu'elle admirait chez Kyoko. [Développer son potentiel.](#rp-3285)
 
-Les recherches à la bibliothèque mettent Nami en relation avec Uzumaki Kenshin. Elle passe une partie importante de sa journée à étudier et discute avec lui d'une sortie et de l'organisation nécessaire. La mère de Nami intervient dans les préparatifs, notamment concernant l'autorisation des parents d'une amie. L'épisode associe curiosité, amitié et cadre familial. Nami est encore capable de consacrer du temps à des plaisirs simples, en particulier la cuisine et les desserts qu'elle partage avec ses proches. [Le nez dans les bouquins](#rp-3045)
+#### Les missions et la confiance accordée aux compagnons
 
-#### Les filles de Noel à l'hôpital !
+Nami retrouve Gaikotsu Akiko et Uzumaki Eikichi au cours d'une formation. Elle observe les capacités de sa camarade, ramasse des shurikens et tente d'atténuer par l'humour les tensions entre l'impulsivité d'Akiko et les exigences de discipline. Une affaire à examiner leur donne l'occasion de poursuivre ensemble. [L'indiscipline rencontre la discipline](#rp-3305)
 
-Nami et Eiko distribuent des cadeaux aux enfants de l'hôpital pendant les fêtes. Elles relient leur projet de devenir médecins à une forme de présence réconfortante auprès des malades. Les gâteaux et les plaisanteries constituent des moyens concrets de rendre le lieu moins inquiétant. Nami souhaite inviter Eiko chez elle et la présenter à sa mère. Leur relation se construit dans la solidarité du quotidien et dans une conception du soin qui ne se limite pas à la technique. [Les filles de Noel à l'hôpital !](#rp-3109)
+Elle est ensuite chargée avec Jiken d'enquêter sur des brigands qui perturbent des bourgs importants pour l'économie du pays du Feu. Elle précise vouloir neutraliser les responsables plutôt que les tuer et refuse une intervention imprudente. La coopération s'accompagne de moments plus personnels, notamment durant une nuit passée dans le froid. Malgré leurs différences de capacités et de tempérament, Nami accorde à Jiken une confiance qui prendra une importance nouvelle lorsqu'elle devra décider elle-même des missions de son clan. [Contre l'hiver et les brigands](#rp-3354)
 
-#### Malaise et maux de tête
+### La direction du clan Kitto (an 0)
 
-Dans son travail hospitalier, Nami est amenée à examiner Sekken Nasana. Elle lui montre ensuite les quartiers du village et l'encourage à ne pas cacher son passé. Elle affirme qu'une personne doit être jugée pour ce qu'elle est plutôt que pour ce qu'elle était et lui promet de la protéger. Cette déclaration est une expression de son humanisme, mais aussi de son idéalisme concernant la capacité de Konoha à accueillir tous les individus. L'intégration ultérieure de Nasana au clan Kitto donnera un prolongement concret à ce lien. [Malaise et maux de tête.](#rp-3136)
+#### Une reconstruction fondée sur le service et la coopération
 
-#### Trois Konohajins pour un crépuscule
+Élue Kittodôno, Nami s'installe dans l'ancien bureau de Kazumori. Elle continue d'exercer une activité d'infirmière et se réjouit de pouvoir désormais être utile au clan à une autre échelle. La visite de Nasana lui rappelle la jeune fille perdue qu'elle avait autrefois rencontrée et les progrès accomplis depuis son intégration. Lorsqu'elle reprend ses dossiers après leur entretien, Nami mesure le travail quotidien auquel sa nouvelle fonction l'engage. [Discutons avenir](#rp-3242)
 
-Nami organise une sortie avec Eiko et Kenshin. Elle se réjouit du voyage, mais rencontre aussi les difficultés physiques et la fatigue propres à une excursion. Quand elle se tord la cheville, elle minimise le problème ; elle encourage ensuite son compagnon à poursuivre le retour vers le village en lui proposant un repas. La scène donne de l'épaisseur à son rapport à la nature et à la camaraderie. Elle montre également que ses ambitions de protection ne s'appuient pas sur une excellence martiale comparable à celle de certains de ses amis. [Trois Konohajins pour un crépuscule](#rp-3185)
+Sa campagne et sa préparation doivent beaucoup aux conseils d'Hegi. Lors de son premier discours, elle refuse néanmoins de fonder sa légitimité sur les fautes de son prédécesseur. Elle souhaite ouvrir une nouvelle page, présente des projets de rénovation du quartier Kitto, aborde leur financement et la mobilisation des habitants, et rappelle la réputation d'ouverture de son clan. Elle demeure inquiète de l'accueil réservé à ses propositions. [Premier discours en tant que Kittodôno](#rp-3262)
 
-#### Chasse-attrape !
+La rencontre avec Kirishitan Fumika donne une dimension interclanique au projet : le Mokuton et les compétences des Kirishitan peuvent fournir le bois nécessaire et réduire les coûts. Après plusieurs discussions, Nami prévoit notamment une journée hebdomadaire de bénévolat et estime que la rénovation pourrait prendre environ une année, dix mois dans le meilleur des cas. Ces objectifs n'établissent pas que le chantier a été entièrement achevé. Ils montrent néanmoins comment elle entend traduire l'unité qu'elle défend en une coopération matérielle plutôt qu'en une simple déclaration de principe. [Pré-Bricolage](#rp-3269) [Reconstruction [ I ]](#rp-3320)
 
-Une créature de grande taille provoque une alerte dans la forêt. Nami rejoint une équipe où figurent notamment Jiken, Reona et Shiroo. Elle participe à l'élaboration d'une stratégie et reconnaît franchement qu'elle n'a pas les compétences de combat nécessaires pour soutenir directement tous ses camarades. Elle insiste sur la possibilité d'abandonner une approche si celle-ci devient trop risquée. Son rôle de coordination apparaît ici sans besoin d'une posture héroïque : identifier ses limites est une forme de responsabilité. [Chasse-attrape !](#rp-3183)
+#### Des fidélités concurrentes et les premiers enjeux diplomatiques
 
-### III. Apprendre à prendre des responsabilités (ans -3 à -1 (probable))
+La nouvelle dôno entreprend de mieux connaître les membres de son clan. Elle reçoit Kitto Uzume autour d'un repas et discute avec lui de Kohana et de son désir de retrouver la Prêtresse. Elle lui demande ce qu'il choisirait si ses fidélités à cette dernière et aux Kitto devenaient incompatibles. Tout en l'encourageant à répondre sincèrement, elle refuse de le juger avant de connaître sa position. Sa fonction l'amène désormais à considérer les conséquences collectives d'engagements personnels qu'elle avait autrefois appris à respecter. [Entretien sous crépuscule](#rp-3279)
 
-Proposition de formation politique, sensorialité, missions et confiance.
+Lorsqu'une délégation impériale se présente près de Konoha, Nami va accueillir Kazuko et son escorte. Elle demande que l'on prévienne le Hokage et que les armes soient rangées. Son attitude vise à instaurer un climat de confiance, même si elle sait que cette initiative peut être interprétée comme une imprudence. Elle conduit l'Okasan auprès des autorités sans prétendre décider seule de la négociation.
 
-#### Nouvelle année, nouvelle ère
+Elle retrouve plus tard Kazuko à l'hôpital. La nourriture et la conversation leur permettent d'établir un rapport plus chaleureux que ne l'était le premier contact diplomatique. Les visions de la Miwaku font cependant surgir la possibilité d'un danger imminent. Nami s'inquiète pour Konoha et souhaite retourner auprès des siens, sans disposer encore de certitudes quant à la réalisation des pressentiments dont Kazuko lui fait part. [Nous y sommes presque !](#rp-3281) [Une nuit très agitée... [LIBRE]](#rp-3344)
 
-Au début d'une nouvelle année, Nami partage un moment familier avec Eiko avant qu'Hegi lui propose de se préparer à la fonction de dôno. Cette perspective la déstabilise profondément. Elle ne se croit ni oratrice ni politicienne et compare son inexpérience à celle de Kazumori. Elle s'interroge sur la confiance des habitants envers une dirigeante aussi jeune. La présence d'Eiko et d'Hegi, deux personnes auxquelles elle fait confiance, lui permet d'envisager la formation sans donner immédiatement un consentement définitif. Le poste qu'elle occupera plus tard n'est donc pas un rêve ancien : il naît d'une responsabilité que son entourage l'amène à considérer. [Nouvelle année, nouvelle ère.](#rp-3206)
+#### Les enquêtes et les limites de la confiance
 
-#### Développer son potentiel
+La résurgence des violences interclaniques éprouve les convictions de Nami. Lorsque Jiken lui rapporte une agression, elle se désole de voir réapparaître des tensions qu'elle croyait dépassées. Elle exige un rapport détaillé, les témoignages et les noms dont il dispose, et distingue les hypothèses des preuves. Son ami étant blessé, elle lui interdit de poursuivre seul les suspects, même lorsqu'il insiste. Elle assume elle-même la responsabilité de l'affaire.
 
-Dans le cadre de la formation auprès d'Hegi, Nami participe à un exercice de recherche de personnes dans la forêt. Elle utilise sa perception du chakra, s'efforce de reconnaître ses interlocuteurs et annonce avoir terminé l'exercice avant le délai prévu. Elle accueille le travail avec enthousiasme malgré l'effort physique. Cette progression confirme la valeur de la sensorialité dans sa pratique, distincte du Kyanserugan qu'elle admirait chez Kyoko. [Développer son potentiel.](#rp-3285)
+Les discussions avec Akiko et Eikichi prolongent cette difficulté. Nami conteste des conclusions officielles qui lui semblent précipitées, notamment la possibilité de retenir un suicide en l'absence de corps. Elle s'inquiète de la volonté d'Akiko de partir seule et souhaite examiner les autres options, avant d'accepter de poursuivre avec elle. Le respect du village n'exclut donc pas, pour Nami, la remise en question de ses décisions. [Raconte moi tout](#rp-3326) [Il est grand d'y mettre un terme [I]](#rp-3324)
 
-#### L'indiscipline rencontre la discipline
+#### L'échec du soin et le retour au travail
 
-Nami retrouve Gaikotsu Akiko et Uzumaki Eikichi au cours d'une formation où les différences de discipline et de tempérament deviennent visibles. Elle ramasse des shurikens et observe les capacités de sa camarade plutôt que de chercher à s'imposer comme la plus forte. La perspective d'une mission d'enquête les conduit à poursuivre ensemble. La complicité et l'humour permettent d'atténuer le conflit entre l'impulsivité d'Akiko et les exigences de leur équipe. [L'indiscipline rencontre la discipline](#rp-3305)
+Malgré ses nouvelles fonctions, Nami cherche encore à sauver des vies par la médecine. Elle sollicite Kitto Kinochowa pour obtenir un produit susceptible de contribuer au traitement d'un patient et lui propose de lui enseigner l'Irou Jutsu en retour. Elle insiste sur la durée de l'apprentissage et la persévérance qu'il exige. Elle quitte leur entretien persuadée d'avoir trouvé un moyen de sauver une vie. [Pour la bonne cause ! [ OUVERT ]](#rp-3333)
 
-#### Contre l'hiver et les brigands
+L'opération ne se déroule pourtant pas comme elle l'avait espéré. Nami transmet son chakra, insiste pour poursuivre les tentatives de soin et participe à une intervention urgente lorsque l'état du patient se dégrade. Les efforts échouent. Elle se replie chez elle, évite son bureau et ne se rend pas à l'enterrement. Le décès lui fait éprouver les limites d'une vocation autour de laquelle elle avait construit une grande part de son identité. Sa culpabilité ne suffit pas à établir qu'elle était effectivement responsable de la mort. [Pour la bonne cause ! [SUITE]](#rp-3339)
 
-Avec Jiken, elle enquête sur des brigands qui perturbent des bourgs importants pour l'économie du pays du Feu. Elle précise que son objectif n'est pas de tuer mais de mettre les coupables hors d'état de nuire et refuse l'idée de foncer imprudemment. La nuit passée ensemble, le froid et la proximité ordinaire humanisent leur coopération. Il serait toutefois abusif de déduire d'un seul échange l'existence d'un couple établi. L'épisode manifeste surtout la confiance entre deux personnes dont les capacités et les manières d'agir diffèrent. [Contre l'hiver et les brigands](#rp-3354)
+Trois jours après l'incident, elle s'entretient avec Tamara. Leurs échanges sur la responsabilité et sur la possibilité de changer prolongent les interrogations que la mort du patient a suscitées. Nami demande des précisions plutôt que de réagir immédiatement aux accusations et trouve dans les conseils de son interlocutrice de nouvelles pistes de réflexion. [Une rencontre entre dôno](#rp-3342)
 
-### IV. La Kittodôno (an 0 (probable))
+La gravité de ces expériences n'efface pas toute sa spontanéité. Dans les couloirs du ministère, une situation embarrassante devant Mai, Azami et Kinochowa lui donne l'occasion de recourir à l'humour avant d'inviter ce dernier à poursuivre la discussion dans son bureau. La jeune femme demeure reconnaissable derrière le titre, même si elle doit désormais apprendre à concilier les échanges ordinaires avec ses devoirs publics. [Je vous en prie, de grâce [OUVERT]](#rp-3331)
 
-Reconstruction, enquête, échec médical et crise politique.
+#### Le droit de changer et la crise de succession
 
-#### Discutons avenir
+Chikara Manjiro vient trouver Nami alors qu'elle tente de rattraper ses dossiers. Elle refuse de considérer sa réputation de violence comme une identité irréversible. Sans nier ses actes passés ni leurs conséquences, elle lui explique qu'une personnalité peut évoluer et l'encourage à montrer une autre manière d'agir. Leur conversation donne un contenu personnel aux convictions qu'elle défendait auprès de Nasana : l'accueil d'une personne n'implique pas que l'on approuve chacune de ses décisions. [Manjiro chez les Kitto](#rp-3348)
 
-Élue Kittodôno, Nami travaille dans l'ancien bureau de Kazumori. Elle reçoit Nasana et exprime la satisfaction d'être utile à son clan en plus de son activité d'infirmière. Elle se souvient de la jeune fille perdue qu'elle avait rencontrée et mesure l'évolution de son intégration. Le plaisir qu'elle trouve dans cette responsabilité est lié au service rendu plutôt qu'au prestige. Elle reprend ses dossiers après l'entretien, rappelant qu'un titre doit se traduire en travail. [Discutons avenir](#rp-3242)
+Une crise politique liée à une disparition l'amène bientôt à exercer ce discernement dans le cadre du gouvernement. Elle s'oppose à l'accession de Chikara Tensaï au poste de Hokage, le jugeant partial, et demande à Tamara de revoir sa décision. Elle propose plutôt Shimazu, dont elle apprécie l'expérience. Nami n'est plus seulement confrontée à la possibilité d'aider des individus ; elle doit désormais apprécier la légitimité de ceux qui aspirent à décider pour l'ensemble du village. [Une grande décision](#rp-3357)
 
-#### Premier discours en tant que Kittodôno
+### L'accession au poste de Hokage (an 0)
 
-Son premier discours public en tant que Kittodôno fait suite à une campagne et à une préparation durant lesquelles l'influence et les cours d'Hegi ont compté. Elle refuse de concentrer sa prise de parole sur les fautes du précédent dôno et souhaite ouvrir une nouvelle page. Elle présente notamment ses projets pour le quartier, leur financement et la mobilisation de la main-d'œuvre. Son programme met l'accent sur une reconstruction concrète et sur la réputation d'ouverture des Kitto. Elle est néanmoins inquiète de l'accueil que les membres réserveront à ses propositions. [Premier discours en tant que Kittodôno](#rp-3262)
+#### L'élection et le refus de la manipulation
 
-#### Pré-Bricolage
+La réunion de la seconde chance place Nami devant une contradiction politique. Elle accepte qu'une autre candidature soit présentée, mais refuse que l'on discrédite délibérément un candidat pour en favoriser un autre. Elle considère cette méthode comme une manipulation et demeure profondément déstabilisée par la perspective d'accéder elle-même à la fonction.
 
-Nami reçoit Kirishitan Fumika pour discuter des moyens matériels de la reconstruction. L'offre d'aide concernant le bois l'enthousiasme ; elle comprend qu'une compétence propre à un autre clan peut réduire les coûts et rendre son projet plus réaliste. La promesse de se revoir transforme un besoin technique en relation politique. Cette coopération représente une alternative aux rivalités de prestige entre clans. [Pré-Bricolage](#rp-3269)
+Avec Hegi, elle rend visite à Fumika afin d'obtenir son soutien. Elle présente sa candidature comme une possibilité de relever Konoha et d'améliorer la situation des Kirishitan. Elle envisage de poursuivre les discussions après les élections claniques, plutôt que d'exiger une adhésion inconditionnelle. Le refus de manipuler les électeurs ne la dispense donc pas de négocier et de tenir compte des intérêts de plusieurs communautés.
 
-#### Entretien sous crépuscule
+Les soutiens d'Hegi, de Shimazu, de Fumika et des autres représentants conduisent finalement Nami à la tête du village. Anxieuse à l'idée de parler devant les habitants, elle s'engage à prendre en charge leur avenir et à faire suivre ses annonces d'actions concrètes. Son discours associe transparence et responsabilité. Les doutes exprimés au début de sa formation n'ont pas disparu avec son élection. [La réunion de la seconde chance](#rp-3474) [L'appel du devoir](#rp-3486) [Un vent nouveau](#rp-3494)
 
-En recevant Kitto Uzume, elle cherche à mieux connaître les membres de son clan. La discussion aborde notamment Kohana et le désir d'Uzume de retrouver la Prêtresse. Nami lui demande ce qu'il choisirait si ses fidélités au clan et à cette figure devenaient incompatibles. Elle insiste sur l'honnêteté de la réponse et affirme ne pas vouloir le juger. Derrière le repas offert et la cordialité, l'entretien montre une cheffe consciente du risque que des loyautés concurrentes font peser sur une institution. [Entretien sous crépuscule](#rp-3279)
+#### L'organisation du village et la délégation
 
-#### Nous y sommes presque !
+Les difficultés commerciales et la protection du territoire constituent certaines de ses premières préoccupations. Nami confie à Chikara Takehiko une partie du travail concernant le commerce et prépare une réunion consacrée aux nukenin. Elle reconnaît que certaines informations doivent demeurer réservées aux représentants et aux anciens membres de l'ANBU. Sa conception de la transparence rencontre ainsi les exigences du renseignement.
 
-Informée de l'arrivée de l'Okasan et de son escorte aux abords de Konoha, Nami se porte à leur rencontre. Elle demande que l'on prévienne le Hokage et que les armes soient rangées. Sa volonté de construire la confiance par des gestes d'accueil tranche avec l'attitude méfiante de certains shinobis. Elle reconnaît cependant que son propre comportement peut être interprété comme une erreur dans ce contexte diplomatique. Elle conduit Kazuko vers les autorités sans prétendre décider seule de l'issue de la négociation. [Nous y sommes presque !](#rp-3281)
+Avec Uzumaki Eikichi, elle examine ensuite les besoins de protection des populations. Sur une suggestion d'Hegi, elle envisage une milice civile, malgré ses réserves face à cette solution. Elle souhaite en évaluer les avantages et les risques avant de se prononcer. [Une histoire de commerce](#rp-3498) [Un territoire à partager](#rp-3515)
 
-#### Reconstruction [ I ]
+Elle poursuit également sa coopération avec Fumika. La restauration des forestiers pourrait donner aux Kirishitan un rôle essentiel dans la défense du territoire, mais Nami refuse que leur origine les condamne à cette seule activité. Elle souhaite qu'ils puissent choisir une place dans d'autres domaines. Le principe d'intégration qu'elle exprimait auprès de Nasana prend ainsi une dimension institutionnelle. [Traitement de faveur](#rp-3532)
 
-La reconstruction du quartier Kitto commence après de nombreuses discussions internes. Nami propose un calendrier de travail collectif, un jour de bénévolat par semaine, et compte sur l'aide des Kirishitan. Elle envisage environ une année, dix mois au mieux, pour la rénovation de nombreuses habitations. Ces estimations sont des objectifs et non des résultats attestés. Le projet donne un contenu concret à son discours : l'unité se construit par la participation et la complémentarité de compétences plutôt que par une déclaration abstraite. [Reconstruction [ I ]](#rp-3320)
+#### La médecine et la recherche sous sa responsabilité
 
-#### Raconte moi tout
+Après son discours d'investiture, Nami retrouve Eiko dans un cadre privé. Leur conversation sur le chakra particulier de son amie, les risques liés à ses anomalies et le suivi de Takumi confronte la Hokage à des questions auxquelles elle ne peut répondre par sa seule expérience. Elle respecte la volonté d'Eiko de ne pas développer certains sujets. [Liens intarissables](#rp-3501)
 
-Jiken rapporte une agression et des indices concernant des individus dangereux. Nami est triste de voir resurgir la violence interclanique qu'elle croyait dépassée. Elle distingue les hypothèses des preuves et exige un rapport détaillé : déroulement, témoignages, noms et informations. Elle refuse que Jiken, blessé, poursuive seul des suspects, même lorsqu'il insiste. Sa cordialité laisse place à une autorité ferme. La protection de son clan et la prévention d'une escalade justifient à ses yeux cette limitation de l'autonomie d'un ami ; elle entend assumer personnellement la suite de l'affaire. [Raconte moi tout](#rp-3326)
+Les rapports de mission et les phénomènes inhabituels découverts à l'extérieur l'amènent à organiser une Section de Recherche et d'Investigation. Elle sollicite Shimazu en raison de sa polyvalence et de son expérience des artefacts et de Kanashisa. Elle envisage également la participation d'Eiko, tout en étant consciente que leur proximité pourrait susciter des accusations de favoritisme. Elle souhaite réunir des personnes capables d'étudier ces phénomènes et d'agir sur le terrain.
 
-#### Il est grand d'y mettre un terme [I]
+Lorsque Daiki lui rapporte des événements étranges survenus durant la rééducation de Mai, elle demande que la Gaikotsu soit transférée au centre de recherche sous la responsabilité de Shimazu. Elle promet une prise en charge et invite Daiki à se reposer s'il en éprouve le besoin. La médecin devenue dirigeante reconnaît ne pas être en mesure de résoudre personnellement chaque phénomène. [Section de Recherche et d'Investigation](#rp-3499) [Rééducation physique et réadaptation](#rp-3513)
 
-Avec Akiko et Eikichi, Nami discute d'une affaire dont les conclusions officielles lui semblent prématurées. Elle conteste notamment qu'on puisse retenir un suicide sans disposer du corps. Elle s'inquiète du désir d'Akiko de partir seule et souhaite réfléchir aux options, mais accepte finalement de poursuivre avec elle. Le dossier rappelle que la confiance dans les institutions ne signifie pas l'acceptation sans examen de toutes leurs décisions. [Il est grand d'y mettre un terme [I]](#rp-3324)
+Le désaccord avec Eiko autour d'une découverte médicale prend place dans ce contexte. Nami ne nie pas le potentiel de ce que son amie a mis en évidence, mais demande que les conséquences et les effets secondaires soient étudiés avant toute application. L'espoir de guérison ne lui paraît plus suffisant pour justifier une expérience dont les risques demeurent inconnus. Le souvenir de l'opération qui s'était soldée par la mort d'un patient donne une résonance particulière à cette prudence. Elle souhaite protéger à la fois les malades et Eiko. [Sérendipité](#rp-3565)
 
-#### Pour la bonne cause ! [ OUVERT ]
+#### La transmission et la maîtrise de la violence
 
-Pour sauver un patient, Nami sollicite Kitto Kinochowa et obtient un produit qu'elle considère susceptible de contribuer au traitement. Elle lui propose en retour de lui transmettre l'Irou Jutsu, en insistant sur la lenteur de l'apprentissage et la persévérance nécessaire. Elle quitte la scène convaincue d'avoir trouvé un moyen de sauver une vie et d'encourager une nouvelle vocation médicale. La suite va confronter cet optimisme au caractère irréductiblement incertain du soin. [Pour la bonne cause ! [ OUVERT ]](#rp-3333)
+Lors d'un entraînement de Manjiro, Kuro et Yuna, la violence de l'affrontement conduit Nami à intervenir. Elle demande que la jeune personne ayant perdu connaissance soit transportée à l'hôpital et rassure Kuro sur la possibilité de reprendre plus tard son apprentissage. Sa formation médicale lui donne un ordre de priorités différent de celui des combattants qui souhaitent éprouver leur force.
 
-#### Pour la bonne cause ! [SUITE]
+Elle organise ensuite une nouvelle mise à l'épreuve de Kuro. La question de l'affirmation de soi et de la discipline passe par une confrontation pédagogique avec des enfants, dont Nami observe le comportement. L'humour qui accompagne l'exercice rappelle sa propre formation auprès d'Hegi. Elle cherche à faire évoluer les attitudes par l'expérience, plutôt qu'à répondre uniquement par la sanction. [Entrainement enflammé](#rp-3509) [Savoir s'affirmer](#rp-3524)
 
-L'opération du patient ne se déroule pas comme Nami l'espérait. Elle transmet son chakra, insiste pour poursuivre les tentatives de soin et, face à la dégradation de l'état du patient, participe à une intervention urgente. Les efforts échouent. Elle se replie ensuite chez elle, évite son bureau et ne se rend pas à l'enterrement. L'incident remet en cause sa conviction d'être utile : une vie ne peut pas toujours être sauvée par la seule volonté de bien faire. Sa réaction montre que le soin est un élément constitutif de son identité, et pas une fonction qu'elle pourrait compartimenter. Le récit ne permet pas de transformer sa culpabilité en responsabilité médicale certaine. [Pour la bonne cause ! [SUITE]](#rp-3339)
+#### La mission secrète de Heiwa
 
-#### Une rencontre entre dôno
+Les accusations de meurtre visant Kyoko placent Nami dans une situation délicate. Les Rihatsu et les Chikara exercent une pression qui pourrait conduire à une opération officielle. Nami confie alors à Heiwa, ancienne mentor de Kyoko, une mission officieuse : la retrouver et la ramener, au besoin par la force, avant que les autorités ne choisissent une issue plus grave.
 
-Trois jours après l'incident hospitalier, Nami échange avec Tamara. Elle cherche à comprendre les responsabilités et s'interroge sur la possibilité pour un individu de changer. Elle demande des précisions plutôt que de réagir immédiatement à des accusations. Les conseils reçus lui donnent des pistes, sans résoudre toutes les questions. Ce dialogue prolonge sa crise : comment concilier la volonté de réparer avec des actes et des conséquences qui ne peuvent pas toujours être annulés ? [Une rencontre entre dôno](#rp-3342)
+Elle sait que cette décision ne peut pas être rendue publique. Le pardon qu'elle souhaite rendre possible ne constitue pas une absolution des actes reprochés à Kyoko. Il introduit néanmoins une exception dans les procédures que Nami est chargée de faire respecter. Son attachement à une personne qu'elle a connue avant sa désertion met directement à l'épreuve son idéal d'impartialité et de transparence. [Yōkai : Préquel](#rp-3529)
 
-#### Je vous en prie, de grâce [OUVERT]
+### La crise politique et le prix de l'unité (an 0)
 
-Au ministère, Nami se précipite dans les couloirs et se retrouve dans une situation embarrassante devant Mai, Azami et Kinochowa. Elle recourt à l'humour pour protéger son image, puis propose à Kinochowa de venir la voir dans son bureau. L'épisode mêle légèreté et responsabilités : malgré son titre, elle conserve une manière d'être spontanée et parfois maladroite, mais sait aussi passer à une discussion privée lorsque les circonstances l'exigent. [Je vous en prie, de grâce [OUVERT]](#rp-3331)
+#### L'avenir de Konoha et la proposition de monarchie
 
-#### Une nuit très agitée... [LIBRE]
+Le retour de Tomohiko entraîne une réunion sur les menaces qui entourent Konoha. Nami questionne la fiabilité des rumeurs et révèle la mission qu'elle a confiée à Heiwa. Malgré la désapprobation de plusieurs représentants, elle défend la possibilité pour Kyoko de s'expliquer.
 
-Après l'accueil de l'Okasan, Nami lui rend visite à l'hôpital. L'échange commence sur un ton chaleureux, notamment autour de la nourriture, avant que les visions et avertissements de Kazuko ne fassent surgir la possibilité d'un danger imminent. Nami souhaite retourner auprès des siens. Son inquiétude porte moins sur sa sécurité personnelle que sur le risque encouru par Konoha. Le point de vue de Kazuko ne doit pas être confondu avec une preuve indépendante de l'accomplissement de la vision. [Une nuit très agitée... [LIBRE]](#rp-3344)
+Les discussions se déplacent vers la perspective d'une alliance avec Kumo et le projet de monarchie proposé par Hegi. Nami s'oppose à un mariage politique tant que d'autres alternatives restent envisageables. Elle refuse que l'on dispose de sa descendance et demande comment les clans pourraient accepter de transférer leur pouvoir. L'insistance d'Hegi la conduit finalement à clore la réunion. La jeune femme se trouve confrontée à une décision qui dépasse les institutions : elle engagerait directement son avenir affectif et familial. [Un retour peu enthousiasmant...](#rp-3569)
 
-#### Manjiro chez les Kitto
+#### Une personne derrière le titre
 
-Chikara Manjiro vient rencontrer Nami alors qu'elle tente de rattraper ses dossiers. Leur échange porte sur des tensions et sur la possibilité de dépasser une réputation de violence. Nami lui explique que les personnalités peuvent changer, à l'image du temps, et l'encourage à montrer une autre manière d'agir. Elle ne nie pas les actes passés ni leurs conséquences, mais refuse de réduire un individu à ces actes. La discussion ne garantit pas que Manjiro choisira la voie proposée ; elle lui laisse une possibilité de transformation. [Manjiro chez les Kitto](#rp-3348)
+Nami tente d'évacuer sa colère en coupant du bois, puis se confie à Eiko. Ce qui l'inquiète n'est pas seulement le rapprochement avec Kumo, mais la possibilité que la proposition d'Hegi soit politiquement fondée et qu'on exige d'elle de sacrifier jusqu'au choix de son partenaire. Elle se demande si elle a été placée au pouvoir parce que cela convenait aux autres, et constate que sourire n'est plus pour elle un geste naturel. Malgré le soutien d'Eiko, leur divergence concernant la conception du couple lui donne le sentiment de ne pas être entièrement comprise.
 
-#### Une grande décision
+Nami n'envisage pas pour autant de fuir ses responsabilités. Elle s'interroge sur les moyens de conserver l'indépendance de Konoha dans une alliance avec une nation dont elle craint les ambitions. La possibilité d'un mariage politique demeure sans décision définitive. À ce stade, le désir ancien d'aider les autres s'est transformé en une interrogation douloureuse sur les limites du devoir qu'elle a accepté d'assumer. [Remise en question](#rp-3581)
 
-Face à la crise politique qui suit une disparition, Nami s'oppose à l'idée que Chikara Tensaï devienne Hokage. Elle le considère comme partial et demande à Tamara de revoir sa décision. Elle propose plutôt Shimazu, dont elle valorise l'expérience. Cette réaction marque l'entrée dans une politique où elle doit non seulement défendre un idéal d'unité mais choisir entre des personnes, évaluer leur légitimité et contester des soutiens institutionnels. [Une grande décision](#rp-3357)
-
-### V. Une Hokage malgré elle (an 0 (probable))
-
-Élection, réformes, recherches, sécurité et mission officieuse.
-
-#### La réunion de la seconde chance
-
-Lors de la réunion de la seconde chance, Nami refuse que l'on discrédite délibérément un candidat pour avantager un autre, même si elle accepte le principe d'une candidature alternative. Elle qualifie cette méthode de manipulation. La perspective de sa propre accession à la fonction la bouleverse et réactive ses doutes. Le débat est décisif : les moyens employés pour défendre le village importent autant que la personne que les dôno veulent placer à sa tête. [La réunion de la seconde chance](#rp-3474)
-
-#### L'appel du devoir
-
-Avec Hegi, Nami rend visite à Fumika pour solliciter son soutien. Elle présente sa candidature comme une manière de relever Konoha et d'améliorer les conditions de vie des Kirishitan. Elle ne demande pas une adhésion inconditionnelle au-delà de l'appui recherché et compte poursuivre les discussions après les élections claniques. La scène révèle aussi une tension : même lorsqu'elle refuse la manipulation, la politique exige d'elle de négocier des engagements et d'associer des intérêts différents. [L'appel du devoir](#rp-3486)
-
-#### Un vent nouveau
-
-Les soutiens de Fumika, Shimazu, Hegi et des autres représentants conduisent Nami à la fonction de Hokage. Elle est angoissée à l'idée de parler au village entier, mais prend la responsabilité des vies et de l'avenir des habitants. Son discours associe transparence et action : elle veut que les changements annoncés soient suivis de décisions concrètes. Cette accession n'efface pas ses incertitudes. Elle prolonge la formation entamée auprès d'Hegi et l'expérience de dôno tout en lui imposant une échelle de responsabilité nouvelle. [Un vent nouveau](#rp-3494)
-
-#### Liens intarissables
-
-Après son premier discours, Nami retrouve Eiko chez elle. Leur proximité lui permet de relâcher une partie de la pression. Elles évoquent notamment les particularités du chakra d'Eiko et les risques que des anomalies peuvent entraîner, ainsi que le suivi de Takumi. Nami respecte le fait que son amie ne souhaite pas développer certains sujets. La scène oppose l'écoute de l'amie à la curiosité de la médecin et à la responsabilité de la dirigeante, trois fonctions qui ne coïncident pas toujours. [Liens intarissables](#rp-3501)
-
-#### Une histoire de commerce
-
-Nami s'entretient avec Chikara Takehiko pour résoudre les difficultés commerciales. Elle choisit de déléguer plutôt que de tout assumer et prévoit une réunion pour statuer sur la situation des nukenin. Certaines informations demeurent réservées aux représentants et aux anciens membres de l'ANBU. Sa promesse de transparence ne signifie donc pas la divulgation de chaque élément stratégique. Elle reconnaît qu'apprendre à exercer le pouvoir suppose de s'appuyer sur les compétences des autres dôno. [Une histoire de commerce](#rp-3498)
-
-#### Un territoire à partager
-
-Avec Uzumaki Eikichi, Nami discute de la protection du territoire et des besoins des habitants. Elle envisage, notamment sur une suggestion d'Hegi, la formation d'une milice civile. L'idée lui déplaît en partie, mais elle reconnaît qu'une solution transitoire peut être nécessaire. Elle souhaite peser les avantages et risques avant de choisir. Le conflit entre sa vision pacifique et la nécessité de défendre des populations constitue l'une des premières mises à l'épreuve du mandat. [Un territoire à partager](#rp-3515)
-
-#### Entrainement enflammé
-
-Nami découvre un entraînement de Manjiro, Kuro et Yuna qui prend une tournure dangereuse. Elle ne traite pas la scène comme un simple duel entre adultes consentants lorsque quelqu'un perd connaissance. Elle demande que la jeune personne soit transportée à l'hôpital et rassure Kuro sur la possibilité de reprendre plus tard son apprentissage. Sa formation de médecin continue d'orienter ses priorités : l'intégrité physique prime sur la démonstration de force. [Entrainement enflammé](#rp-3509)
-
-#### Section de Recherche et d'Investigation
-
-La mission en forêt et le rapport qui en résulte conduisent Nami à réfléchir à la Section de Recherche et d'Investigation. Elle sollicite Shimazu pour sa polyvalence et son expérience concernant les artefacts et Kanashisa. Elle envisage également la participation d'Eiko, tout en étant consciente du risque de népotisme que la proximité de leur relation peut faire soupçonner. La recherche doit disposer de personnes capables d'étudier comme d'agir sur le terrain. L'épisode marque le passage d'une vocation médicale individuelle à l'organisation institutionnelle de la connaissance. [Section de Recherche et d'Investigation](#rp-3499)
-
-#### Traitement de faveur
-
-Nami retourne auprès de Fumika pour préparer les prochaines décisions. Elle envisage de restaurer les forestiers mais refuse que les Kirishitan soient confinés à la seule activité associée à leur clan. Elle souhaite qu'ils puissent se faire une place ailleurs et remercie Fumika pour ses efforts. Cette politique prolonge le principe d'égalité qu'elle défendait auprès de Nasana : une origine ou une capacité ne doit pas déterminer l'ensemble des choix de vie d'un individu. [Traitement de faveur](#rp-3532)
-
-#### Rééducation physique et réadaptation
-
-Daiki lui rapporte des événements inhabituels liés à la rééducation de Mai. Nami prend le témoignage au sérieux et décide de demander son transfert au centre de recherche, sous la responsabilité de Shimazu. Elle promet que la Gaikotsu sera prise en charge et invite Daiki à se reposer s'il en éprouve le besoin. Elle ne prétend pas résoudre elle-même un phénomène dont elle ignore la cause. La décision relie la prudence médicale à la délégation politique. [Rééducation physique et réadaptation](#rp-3513)
-
-#### Yōkai : Préquel
-
-Confrontée aux accusations de meurtre visant Kyoko et à la pression des Rihatsu et des Chikara, Nami confie à Heiwa une mission officieuse. Elle veut que l'ancienne mentor retrouve Kyoko et la ramène, même par la force si nécessaire, avant qu'une opération officielle ne conduise à une issue plus grave. Elle admet qu'elle ne peut rendre cette mission publique. Cette décision est une contradiction importante avec son idéal d'impartialité et de transparence. Elle n'est ni une absolution de Kyoko ni un simple abandon de la loi : elle tente d'obtenir une possibilité d'explication et de réparation, en acceptant de contourner temporairement les procédures. [Yōkai : Préquel](#rp-3529)
-
-#### Savoir s'affirmer
-
-Après l'entraînement violent entre Kuro et Manjiro, Nami organise une nouvelle mise à l'épreuve de Kuro. Le dialogue autour de la discipline et de l'affirmation de soi se prolonge par une confrontation pédagogique avec des enfants, dont elle observe le comportement. L'humour subsiste malgré la fonction et les tensions. Elle cherche à modifier les attitudes par l'expérience et l'apprentissage plutôt que par la seule sanction. Cette dimension de formation rappelle la jeune Nami auprès d'Hegi, désormais placée en position d'accompagner d'autres personnes. [Savoir s'affirmer](#rp-3524)
-
-#### Sérendipité
-
-Eiko présente à Nami une découverte médicale susceptible d'avoir des effets considérables sur un être humain. Nami demande des recherches approfondies sur les conséquences et les effets secondaires avant toute application. Elle refuse qu'une promesse de guérison justifie un risque insuffisamment évalué. Cette prudence prend tout son sens après la mort du patient de Pour la bonne cause : elle conserve sa vocation de soin, mais ne confond plus aussi facilement l'espoir et la certitude d'un résultat. Elle veut protéger les patients autant qu'Eiko. [Sérendipité](#rp-3565)
-
-### VI. Le prix de l’unité (an 0 (probable))
-
-Menaces extérieures, projet de monarchie, mariage politique et crise personnelle.
-
-#### Un retour peu enthousiasmant
-
-Le retour de Tomohiko entraîne une réunion sur les menaces qui entourent Konoha. Nami questionne la fiabilité des rumeurs et révèle qu'elle a confié à Heiwa une mission secrète concernant Kyoko. Elle défend le droit de laisser une chance d'explication à celle qui fut son amie, sans nier la désapprobation des représentants. Le débat sur une alliance avec Kumo se déplace vers une proposition de monarchie et un mariage politique. Nami s'y oppose tant que d'autres alternatives demeurent, refuse qu'on dispose de sa descendance et demande comment les clans pourraient accepter de transférer leur pouvoir. Elle finit par clore la réunion face à l'insistance d'Hegi. La décision n'est pas seulement institutionnelle : la politique atteint la vie privée que Nami souhaite encore pouvoir choisir. [Un retour peu enthousiasmant...](#rp-3569)
-
-#### Remise en question
-
-Nami se défoule en coupant du bois et confie à Eiko la colère que lui inspire la proposition d'Hegi. Ce n'est pas uniquement l'idée d'une alliance qui l'effraie : elle craint que cette proposition soit politiquement fondée et qu'on lui demande de sacrifier jusqu'au choix de son partenaire et de sa famille. Elle se demande si elle n'a pas été placée au pouvoir parce que cela arrangeait les autres et constate que son sourire autrefois spontané est devenu un effort. Eiko lui témoigne son soutien, mais leur divergence sur la conception d'un couple la fait se sentir incomprise. Nami n'envisage pas pour autant de fuir : elle estime devoir préserver le village. Elle s'interroge sur sa capacité à maintenir l'indépendance de Konoha dans une alliance avec une nation dont elle craint les ambitions. La scène ne contient ni mariage acté, ni réponse définitive, ni résolution de cette opposition entre liberté personnelle et responsabilité collective. [Remise en question](#rp-3581)
 
 ## Personnalité
 
