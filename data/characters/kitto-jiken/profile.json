@@ -2,6 +2,7 @@
   "id": "kitto-jiken",
   "name": "Kitto Jiken",
   "aliases": [],
-  "rpsStudied": null,
-  "status": "pending"
+  "rpsStudied": 24,
+  "status": "review",
+  "clan": "Kitto"
 }

@@ -1,4 +1,246 @@
 {
-  "links": [],
-  "timeline": []
+  "links": [
+    {
+      "target": "kitto-okawa",
+      "name": "Kitto Okawa",
+      "description": "Frère et modèle",
+      "importance": 10
+    },
+    {
+      "target": "chikara-ishizu",
+      "name": "Chikara Ishizu",
+      "description": "Sensei et repère",
+      "importance": 9
+    },
+    {
+      "target": "kitto-seika",
+      "name": "Kitto Seika",
+      "description": "Confiance lors de la première mission",
+      "importance": 7.5
+    },
+    {
+      "target": "kirishitan-seth",
+      "name": "Kirishitan Seth",
+      "description": "Mission diplomatique",
+      "importance": 6.5
+    },
+    {
+      "target": "kitto-hegi",
+      "name": "Kitto Hegi",
+      "description": "Missions et responsabilités",
+      "importance": 7.5
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "description": "Compagne de mission et cheffe de clan",
+      "importance": 9
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "description": "Enseignement de survie et reconstruction",
+      "importance": 8.5
+    },
+    {
+      "target": "chikara-shiroo",
+      "name": "Chikara Shiroo",
+      "description": "Camarade de combat",
+      "importance": 7.5
+    },
+    {
+      "target": "chikara-tsubomi",
+      "name": "Chikara Tsubomi",
+      "description": "Mission médicale",
+      "importance": 7.5
+    },
+    {
+      "target": "chikara-kuro",
+      "name": "Chikara Kuro",
+      "description": "Soutien durant la convalescence",
+      "importance": 7.5
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "description": "Test et empathie",
+      "importance": 8
+    },
+    {
+      "target": "kitto-uzume",
+      "name": "Kitto Uzume",
+      "description": "Interlocuteur sur le devoir",
+      "importance": 7
+    },
+    {
+      "target": "kirishitan-azami",
+      "name": "Kirishitan Azami",
+      "description": "Camarade blessée",
+      "importance": 8
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "description": "Renfort lors des disparitions",
+      "importance": 7.5
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "description": "Auteur de son agression",
+      "importance": 8.5
+    },
+    {
+      "target": "chikara-jundo",
+      "name": "Chikara Jundo",
+      "description": "Menaces pendant sa convalescence",
+      "importance": 7.5
+    },
+    {
+      "target": "minashigo-kumiko",
+      "name": "Minashigo Kumiko",
+      "description": "Piste concernant Okawa",
+      "importance": 9.5
+    },
+    {
+      "target": "hattori-rin",
+      "name": "Hattori Rin",
+      "description": "Rencontre pendant les recherches",
+      "importance": 7
+    },
+    {
+      "target": "gaikotsu-mai",
+      "name": "Gaikotsu Mai",
+      "description": "Camarade devenue adversaire",
+      "importance": 9.5
+    },
+    {
+      "target": "chikara-seishiro",
+      "name": "Chikara Seishiro",
+      "description": "Camarade à protéger",
+      "importance": 9
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "description": "Coordination du repli",
+      "importance": 8
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "description": "Chef du groupe de survivants",
+      "importance": 7.5
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille et formation",
+      "targets": [
+        "kitto-okawa",
+        "chikara-ishizu",
+        "kitto-seika",
+        "kirishitan-seth",
+        "kitto-hegi"
+      ]
+    },
+    {
+      "label": "Camarades",
+      "targets": [
+        "kitto-nami",
+        "kitto-daiki",
+        "chikara-shiroo",
+        "chikara-tsubomi",
+        "chikara-kuro",
+        "miwaku-kohana",
+        "kitto-uzume",
+        "kirishitan-azami",
+        "uzumaki-shimazu"
+      ]
+    },
+    {
+      "label": "Adversités et renversements",
+      "targets": [
+        "chikara-manjiro",
+        "chikara-jundo",
+        "minashigo-kumiko",
+        "hattori-rin",
+        "gaikotsu-mai"
+      ]
+    },
+    {
+      "label": "Rébellion",
+      "targets": [
+        "chikara-seishiro",
+        "kitto-eiko",
+        "uzumaki-kimino"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "kitto-okawa",
+      "label": "Okawa",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "chikara-ishizu",
+      "label": "Ishizu",
+      "category": "Fondateur",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "kitto-nami",
+      "label": "Nami",
+      "category": "Affectif",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "kitto-daiki",
+      "label": "Daiki",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "miwaku-kohana",
+      "label": "Kohana",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "minashigo-kumiko",
+      "label": "Kumiko",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "gaikotsu-mai",
+      "label": "Mai",
+      "category": "Affectif",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "chikara-seishiro",
+      "label": "Seishiro",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "chikara-manjiro",
+      "label": "Manjiro",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 490
+    }
+  ]
 }

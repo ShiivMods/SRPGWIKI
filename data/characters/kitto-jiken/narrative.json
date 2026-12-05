@@ -1,4 +1,149 @@
 {
-  "scores": {},
-  "psychology": []
+  "scores": {
+    "Construction du personnage": 8.9,
+    "Cohérence psychologique": 9.2,
+    "Évolution idéologique": 9,
+    "Profondeur psychologique": 9,
+    "Qualité des relations": 8.9,
+    "Complexité morale": 8.9,
+    "Originalité": 8.5,
+    "Symbolisme": 8.8,
+    "Qualité d’écriture": 8.6,
+    "Intégration au lore": 8.8,
+    "Impact narratif": 8.5,
+    "Construction de l’arc narratif à ce jour": 8.8
+  },
+  "scoreProvenance": "Nouvelle appréciation provisoire sur les scènes examinées ; anciennes notes non reprises.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "La force au service de la paix",
+      "period": "An -4",
+      "description": "Okawa, Ishizu, premières missions, Kohana et protection d'autrui."
+    },
+    {
+      "id": "II",
+      "label": "L'absence du frère",
+      "period": "An -3",
+      "description": "Disparition d'Okawa et poursuite de l'entraînement."
+    },
+    {
+      "id": "III",
+      "label": "Le devoir de protection",
+      "period": "Ans -2 à -1",
+      "description": "Assistance médicale, Daiki et reconstruction."
+    },
+    {
+      "id": "IV",
+      "label": "Les divisions du village",
+      "period": "An 0",
+      "description": "Agression, convalescence et déposition auprès de Nami."
+    },
+    {
+      "id": "V",
+      "label": "L'impuissance et la recherche",
+      "period": "An 0",
+      "description": "Disparitions inquiétantes, blessures des camarades, Kumiko et recherche d'Okawa."
+    },
+    {
+      "id": "VI",
+      "label": "La fidélité après la chute",
+      "period": "An 2",
+      "description": "Survie et volonté de venger Konoha."
+    },
+    {
+      "id": "VII",
+      "label": "Les anciens liens à l'épreuve",
+      "period": "An 8",
+      "description": "Train impérial, Mai et sauvetage des compagnons."
+    }
+  ],
+  "psychology": [
+    {
+      "year": -4,
+      "values": {
+        "Devoir de protection": 9,
+        "Sentiment d'impuissance": 4,
+        "Confiance dans le village": 9,
+        "Volonté de vengeance": 1
+      }
+    },
+    {
+      "year": -3,
+      "values": {
+        "Devoir de protection": 9,
+        "Sentiment d'impuissance": 7,
+        "Confiance dans le village": 9,
+        "Volonté de vengeance": 2
+      }
+    },
+    {
+      "year": -2,
+      "values": {
+        "Devoir de protection": 9,
+        "Sentiment d'impuissance": 6,
+        "Confiance dans le village": 9,
+        "Volonté de vengeance": 2
+      }
+    },
+    {
+      "year": -1,
+      "values": {
+        "Devoir de protection": 9,
+        "Sentiment d'impuissance": 6,
+        "Confiance dans le village": 9,
+        "Volonté de vengeance": 2
+      }
+    },
+    {
+      "year": 0,
+      "values": {
+        "Devoir de protection": 10,
+        "Sentiment d'impuissance": 9,
+        "Confiance dans le village": 7,
+        "Volonté de vengeance": 4
+      }
+    },
+    {
+      "year": 2,
+      "values": {
+        "Devoir de protection": 9,
+        "Sentiment d'impuissance": 8,
+        "Confiance dans le village": 2,
+        "Volonté de vengeance": 9
+      }
+    },
+    {
+      "year": 8,
+      "values": {
+        "Devoir de protection": 9,
+        "Sentiment d'impuissance": 7,
+        "Confiance dans le village": 1,
+        "Volonté de vengeance": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "weapon": {
+      "type": "flow",
+      "items": [
+        [
+          "La force",
+          "Protéger les plus faibles"
+        ],
+        [
+          "Les pertes",
+          "Culpabilité et sentiment d'impuissance"
+        ],
+        [
+          "La rébellion",
+          "La force au nom de la vengeance"
+        ],
+        [
+          "Mai et Seishiro",
+          "La persistance des liens et du devoir de protection"
+        ]
+      ]
+    }
+  }
 }
