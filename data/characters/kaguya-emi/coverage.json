@@ -1,0 +1,356 @@
+{
+  "source": "SRPG-Emi-2026-12-02T19-04-56-783Z(1).json",
+  "inventoryTopics": 43,
+  "topicsWithPages": 43,
+  "distinctMessages": 631,
+  "expectedMessages": 631,
+  "exportVerifiedTopics": 27,
+  "exportComplete": false,
+  "reviewScope": "Extraction des 631 messages depuis les fieldsets HTML ; inventaire complet, examen d'extraits et de passages clés des 43 sujets. Lecture intégrale ligne par ligne non achevée ; avertissements de pagination conservés. Les évaluations sont provisoires.",
+  "topics": [
+    {
+      "id": "2904",
+      "title": "Un colis ou la mort.",
+      "year": -14,
+      "reference": "https://shinobi-rpg.ovh/2904/p1/un-colis-ou-la-mort.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "2786",
+      "title": "Comité d'accueil",
+      "year": -13,
+      "reference": "https://shinobi-rpg.ovh/2786/p1/comite-d-accueil.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "2950",
+      "title": "Le devoir de chacun",
+      "year": -12,
+      "reference": "https://shinobi-rpg.ovh/2950/p1/le-devoir-de-chacun.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3122",
+      "title": "Changement de regard",
+      "year": -12,
+      "reference": "https://shinobi-rpg.ovh/3122/p1/changement-de-regard.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "2826",
+      "title": "Alors ça bronze ?",
+      "year": -12,
+      "reference": "https://shinobi-rpg.ovh/2826/p1/alors-ca-bronze.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "3164",
+      "title": "Préquel au départ",
+      "year": -10,
+      "reference": "https://shinobi-rpg.ovh/3164/p1/prequel-au-depart.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3171",
+      "title": "Premiers pas sur le continent.",
+      "year": -10,
+      "reference": "https://shinobi-rpg.ovh/3171/p1/premiers-pas-sur-le-continent.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "2677",
+      "title": "Il y a une première fois à tout.",
+      "year": -9,
+      "reference": "https://shinobi-rpg.ovh/2677/p1/il-y-a-une-premiere-fois-a-tout.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "2724",
+      "title": "Rencontre avec une sans vie",
+      "year": -8,
+      "reference": "https://shinobi-rpg.ovh/2724/p1/rencontre-avec-une-sans-vie.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "2846",
+      "title": "Retrouvaille sous haute tension",
+      "year": -8,
+      "reference": "https://shinobi-rpg.ovh/2846/p1/retrouvaille-sous-haute-tension.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "2858",
+      "title": "Une simple voyageuse.",
+      "year": -8,
+      "reference": "https://shinobi-rpg.ovh/2858/p1/une-simple-voyageuse.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "2966",
+      "title": "Rencontre blanche et noire",
+      "year": -8,
+      "reference": "https://shinobi-rpg.ovh/2966/p1/rencontre-blanche-et-noire.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "2977",
+      "title": "Marchand bien heureux.",
+      "year": -7,
+      "reference": "https://shinobi-rpg.ovh/2977/p1/marchand-bien-heureux.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "2602",
+      "title": "Une année d'errance de plus.",
+      "year": -7,
+      "reference": "https://shinobi-rpg.ovh/2602/p1/une-annee-d-errance-de-plus.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3042",
+      "title": "Nouveau monde, anciens ennemis",
+      "year": -7,
+      "reference": "https://shinobi-rpg.ovh/3042/p1/nouveau-monde-anciens-ennemis.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "2659",
+      "title": "De Kunoïchi à Mercenaire",
+      "year": -5,
+      "reference": "https://shinobi-rpg.ovh/2659/p1/de-kunoichi-a-mercenaire.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "2661",
+      "title": "Déserteuse, rejoins-moi !",
+      "year": -5,
+      "reference": "https://shinobi-rpg.ovh/2661/p1/deserteuse-rejoins-moi.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "2766",
+      "title": "Fin d'une tyrannie",
+      "year": -4,
+      "reference": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "2860",
+      "title": "Une escale dans un bourg Kumojin",
+      "year": -4,
+      "reference": "https://shinobi-rpg.ovh/2860/p1/une-escale-dans-un-bourg-kumojin.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "2882",
+      "title": "Il est temps de prendre la route",
+      "year": -4,
+      "reference": "https://shinobi-rpg.ovh/2882/p1/il-est-temps-de-prendre-la-route.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "2905",
+      "title": "La cabane au bord du lac.",
+      "year": -4,
+      "reference": "https://shinobi-rpg.ovh/2905/p1/la-cabane-au-bord-du-lac.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "2924",
+      "title": "Un lieu où vivre.",
+      "year": -4,
+      "reference": "https://shinobi-rpg.ovh/2924/p1/un-lieu-ou-vivre.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "2944",
+      "title": "À la recherche des siens.",
+      "year": -4,
+      "reference": "https://shinobi-rpg.ovh/2944/p1/a-la-recherche-des-siens.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "2948",
+      "title": "À l'abri des regards",
+      "year": -4,
+      "reference": "https://shinobi-rpg.ovh/2948/p1/a-l-abri-des-regards.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "2985",
+      "title": "À l'abri de la pluie.",
+      "year": -4,
+      "reference": "https://shinobi-rpg.ovh/2985/p1/a-l-abri-de-la-pluie.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "3040",
+      "title": "Recherche & Information",
+      "year": -4,
+      "reference": "https://shinobi-rpg.ovh/3040/p1/recherche-information.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3125",
+      "title": "Une épopée bien lugubre",
+      "year": -4,
+      "reference": "https://shinobi-rpg.ovh/3125/p1/une-epopee-bien-lugubre.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3215",
+      "title": "Une question de discrétion",
+      "year": -4,
+      "reference": "https://shinobi-rpg.ovh/3215/p1/une-question-de-discretion.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3203",
+      "title": "Droit d'asile et message à délivrer",
+      "year": -3,
+      "reference": "https://shinobi-rpg.ovh/3203/p1/droit-d-asile-et-message-a-delivrer.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "3195",
+      "title": "Une chasse de plus...",
+      "year": -3,
+      "reference": "https://shinobi-rpg.ovh/3195/p1/une-chasse-de-plus.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "3237",
+      "title": "Le temps d'un aller retour.",
+      "year": -2,
+      "reference": "https://shinobi-rpg.ovh/3237/p1/le-temps-d-un-aller-retour.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3277",
+      "title": "Rencontre au bord d'un chemin...",
+      "year": -2,
+      "reference": "https://shinobi-rpg.ovh/3277/p1/rencontre-au-bord-d-un-chemin.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3283",
+      "title": "La guerre des Immortels",
+      "year": -1,
+      "reference": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "3414",
+      "title": "Entrevue au clair de lune",
+      "year": -1,
+      "reference": "https://shinobi-rpg.ovh/3414/p1/entrevue-au-clair-de-lune.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3425",
+      "title": "Amour fraternel",
+      "year": -1,
+      "reference": "https://shinobi-rpg.ovh/3425/p1/amour-fraternel.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3462",
+      "title": "Le choix d'un avenir",
+      "year": 0,
+      "reference": "https://shinobi-rpg.ovh/3462/p1/le-choix-d-un-avenir.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3535",
+      "title": "Une nouvelle force de frappe ?",
+      "year": 0,
+      "reference": "https://shinobi-rpg.ovh/3535/p1/une-nouvelle-force-de-frappe.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3543",
+      "title": "Dératisation",
+      "year": 0,
+      "reference": "https://shinobi-rpg.ovh/3543/p1/deratisation.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3561",
+      "title": "Sang d’aube et cendres du crépuscule",
+      "year": 0,
+      "reference": "https://shinobi-rpg.ovh/3561/p1/sang-d-aube-et-cendres-du-crepuscule.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3578",
+      "title": "L'Extinction et la renaissance",
+      "year": 0,
+      "reference": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "3635",
+      "title": "Sombre Présage",
+      "year": 8,
+      "reference": "https://shinobi-rpg.ovh/3635/p1/sombre-presage.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    },
+    {
+      "id": "3639",
+      "title": "L'Héritage des Kaguya",
+      "year": 8,
+      "reference": "https://shinobi-rpg.ovh/3639/p1/l-heritage-des-kaguya.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": true
+    },
+    {
+      "id": "3657",
+      "title": "Promesse brisée, avenir à sauver",
+      "year": 8,
+      "reference": "https://shinobi-rpg.ovh/3657/p1/promesse-brisee-avenir-a-sauver.html",
+      "coverage": "indexé, extraits et/ou dialogues examinés",
+      "paginationWarning": false
+    }
+  ]
+}

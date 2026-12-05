@@ -1,4 +1,181 @@
 {
-  "scores": {},
-  "psychology": []
+  "scores": {
+    "Construction du personnage": 9.5,
+    "Cohérence psychologique": 9.4,
+    "Évolution idéologique": 9.7,
+    "Profondeur psychologique": 9.6,
+    "Qualité des relations": 9.3,
+    "Complexité morale": 9.8,
+    "Originalité": 9.4,
+    "Symbolisme": 9.6,
+    "Qualité d’écriture": 9.1,
+    "Intégration au lore": 9.5,
+    "Impact narratif": 9.6,
+    "Construction de l’arc narratif à ce jour": 9.4
+  },
+  "scoreProvenance": "Nouvelle appréciation provisoire fondée sur les scènes étudiées ; ne reproduit pas les douze valeurs historiques non retrouvées.",
+  "psychology": [
+    {
+      "year": -14,
+      "values": {
+        "Besoin de liberté": 7,
+        "Méfiance": 6,
+        "Ambition de pouvoir": 5,
+        "Investissement affectif": 6
+      }
+    },
+    {
+      "year": -12,
+      "values": {
+        "Besoin de liberté": 9,
+        "Méfiance": 7,
+        "Ambition de pouvoir": 7,
+        "Investissement affectif": 4
+      }
+    },
+    {
+      "year": -10,
+      "values": {
+        "Besoin de liberté": 10,
+        "Méfiance": 7,
+        "Ambition de pouvoir": 7,
+        "Investissement affectif": 4
+      }
+    },
+    {
+      "year": -8,
+      "values": {
+        "Besoin de liberté": 10,
+        "Méfiance": 8,
+        "Ambition de pouvoir": 3,
+        "Investissement affectif": 3
+      }
+    },
+    {
+      "year": -7,
+      "values": {
+        "Besoin de liberté": 10,
+        "Méfiance": 8,
+        "Ambition de pouvoir": 3,
+        "Investissement affectif": 3
+      }
+    },
+    {
+      "year": -5,
+      "values": {
+        "Besoin de liberté": 9,
+        "Méfiance": 9,
+        "Ambition de pouvoir": 5,
+        "Investissement affectif": 3
+      }
+    },
+    {
+      "year": -4,
+      "values": {
+        "Besoin de liberté": 9,
+        "Méfiance": 8,
+        "Ambition de pouvoir": 8,
+        "Investissement affectif": 7
+      }
+    },
+    {
+      "year": -2,
+      "values": {
+        "Besoin de liberté": 8,
+        "Méfiance": 9,
+        "Ambition de pouvoir": 9,
+        "Investissement affectif": 6
+      }
+    },
+    {
+      "year": -1,
+      "values": {
+        "Besoin de liberté": 8,
+        "Méfiance": 9,
+        "Ambition de pouvoir": 10,
+        "Investissement affectif": 6
+      }
+    },
+    {
+      "year": 0,
+      "values": {
+        "Besoin de liberté": 8,
+        "Méfiance": 8,
+        "Ambition de pouvoir": 10,
+        "Investissement affectif": 8
+      }
+    },
+    {
+      "year": 8,
+      "values": {
+        "Besoin de liberté": 9,
+        "Méfiance": 6,
+        "Ambition de pouvoir": 4,
+        "Investissement affectif": 10
+      }
+    }
+  ],
+  "eras": [
+    {
+      "id": "I",
+      "label": "Kiri et le refus du destin",
+      "period": "Ans -14 à -12",
+      "description": "Le foyer, Hayate, Kaiya, la stérilité et la révélation du Yōton."
+    },
+    {
+      "id": "II",
+      "label": "Désertion et errance",
+      "period": "Ans -10 à -5",
+      "description": "Fuite de l'archipel, survie, mercenariat, découverte du continent et disparition de Kiri."
+    },
+    {
+      "id": "III",
+      "label": "Le projet de renaissance",
+      "period": "Ans -5 à -4",
+      "description": "Alliance avec Nowaki, retrouvailles avec Sayuri, Yû et la fratrie ; création du refuge."
+    },
+    {
+      "id": "IV",
+      "label": "La coalition des Kenketsu",
+      "period": "Ans -4 à -1",
+      "description": "Accord avec Doryakura, guerre des Immortels, recherches sur le Prince et rupture avec Sakkaku."
+    },
+    {
+      "id": "V",
+      "label": "L'offensive contre Kumo",
+      "period": "An 0",
+      "description": "Défections, lutte pour la survie des Kenketsu et bataille des plaines de Hai."
+    },
+    {
+      "id": "VI",
+      "label": "Le foyer de Kagenami",
+      "period": "Après le Kakusei jusqu'à l'an 8",
+      "description": "Retrait des luttes politiques et vie familiale."
+    },
+    {
+      "id": "VII",
+      "label": "L'héritage de Kaguyajima",
+      "period": "An 8",
+      "description": "Éclipses, rites de Manjiro, révélations de Nowaki et retour vers le continent."
+    }
+  ],
+  "diagrams": {
+    "family": {
+      "type": "flow",
+      "items": [
+        [
+          "Famille de Kiri",
+          "Sang, autorité et devoir imposé"
+        ],
+        [
+          "Kaguya Emi",
+          "Rupture puis réappropriation de l'héritage"
+        ],
+        [
+          "Le foyer de Kagenami",
+          "Sayuri, Yû, Manjiro : liens choisis"
+        ]
+      ]
+    }
+  }
 }

@@ -2,6 +2,13 @@
   "id": "kaguya-emi",
   "name": "Kaguya Emi",
   "aliases": [],
-  "rpsStudied": null,
-  "status": "pending"
+  "sex": "Féminin",
+  "age": "35 ans",
+  "height": "171 cm",
+  "weight": "62 kg",
+  "clan": "Kaguya",
+  "affiliation": "Kiri · Déserteuse · Indépendante",
+  "nindo": "Laisser flétrir la haine, cueillir l'amour",
+  "rpsStudied": 43,
+  "status": "review"
 }

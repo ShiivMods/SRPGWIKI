@@ -1,4 +1,256 @@
 {
-  "links": [],
-  "timeline": []
+  "links": [
+    {
+      "target": "kaguya-sayuri",
+      "name": "Kaguya Sayuri",
+      "description": "Compagne, alliée et contradictrice",
+      "importance": 10
+    },
+    {
+      "target": "yu",
+      "name": "Yû",
+      "description": "Fille élevée par Sayuri et protégée d'Emi",
+      "importance": 9.5
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "description": "Élève puis frère de sang",
+      "importance": 9
+    },
+    {
+      "target": "kaguya-sakkaku",
+      "name": "Kaguya Sakkaku",
+      "description": "Frère et incarnation de la violence familiale",
+      "importance": 9
+    },
+    {
+      "target": "kaguya-asemi",
+      "name": "Kaguya Asemi",
+      "description": "Sœur et responsable du refuge",
+      "importance": 8
+    },
+    {
+      "target": "kaguya-nozomi",
+      "name": "Kaguya Nozomi",
+      "description": "Sœur cadette",
+      "importance": 6.5
+    },
+    {
+      "target": "kaguya-kaiya",
+      "name": "Kaguya Kaiya",
+      "description": "Amie, protection du secret et aide à la fuite",
+      "importance": 9.5
+    },
+    {
+      "target": "kaguya-izumi",
+      "name": "Kaguya Izumi",
+      "description": "Rencontre intime qui ravive ses sentiments",
+      "importance": 7.5
+    },
+    {
+      "target": "kaguya-nowaki",
+      "name": "Kaguya Nowaki",
+      "description": "Adversaire de la désertion puis allié et dépositaire de l'héritage",
+      "importance": 9.5
+    },
+    {
+      "target": "kaguya-hayate",
+      "name": "Kaguya Hayate",
+      "description": "Compagnon de mission et protecteur de son secret",
+      "importance": 7.5
+    },
+    {
+      "target": "chikara-takehiko",
+      "name": "Chikara Takehiko",
+      "description": "Marchand et débiteur d'une faveur",
+      "importance": 8.5
+    },
+    {
+      "target": "kenketsu-doryakura",
+      "name": "Kenketsu Doryakura",
+      "description": "Allié stratégique et interlocuteur sur l'immortalité",
+      "importance": 9.5
+    },
+    {
+      "target": "kenketsu-miyamoto",
+      "name": "Kenketsu Miyamoto",
+      "description": "Partenaire militaire puis déserteur de la coalition",
+      "importance": 8.5
+    },
+    {
+      "target": "kenketsu-sekushi",
+      "name": "Kenketsu Sekushi",
+      "description": "Source de connaissances sur les Kenketsu",
+      "importance": 7
+    },
+    {
+      "target": "red-monkey",
+      "name": "Red Monkey",
+      "description": "Interlocuteur sur le Prince",
+      "importance": 8
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "name": "Uzumaki Miyuka",
+      "description": "Déserteuse et interlocutrice philosophique",
+      "importance": 7.5
+    },
+    {
+      "target": "kenketsu-chujitsu",
+      "name": "Kenketsu Chūjitsu",
+      "description": "Adversaire de l'affaire Hei-no-Kaguya",
+      "importance": 7.5
+    },
+    {
+      "target": "rissandora",
+      "name": "Rissandora",
+      "description": "Adversaire de la guerre des Immortels",
+      "importance": 8.5
+    },
+    {
+      "target": "hattori-yuhei",
+      "name": "Hattori Yūhei",
+      "description": "Adversaire de l'an 0",
+      "importance": 8
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "description": "Figure de l'Empire opposée à son offensive",
+      "importance": 7.5
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille choisie",
+      "targets": [
+        "kaguya-sayuri",
+        "yu",
+        "chikara-manjiro"
+      ]
+    },
+    {
+      "label": "Famille de naissance",
+      "targets": [
+        "kaguya-sakkaku",
+        "kaguya-asemi",
+        "kaguya-nozomi"
+      ]
+    },
+    {
+      "label": "Liens affectifs",
+      "targets": [
+        "kaguya-kaiya",
+        "kaguya-izumi"
+      ]
+    },
+    {
+      "label": "Héritage et transmission",
+      "targets": [
+        "kaguya-nowaki",
+        "kaguya-hayate"
+      ]
+    },
+    {
+      "label": "Alliés et interlocuteurs",
+      "targets": [
+        "chikara-takehiko",
+        "kenketsu-doryakura",
+        "kenketsu-miyamoto",
+        "kenketsu-sekushi",
+        "red-monkey",
+        "uzumaki-miyuka"
+      ]
+    },
+    {
+      "label": "Adversaires",
+      "targets": [
+        "kenketsu-chujitsu",
+        "rissandora",
+        "hattori-yuhei",
+        "hattori-shizuka"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "kaguya-sayuri",
+      "label": "Sayuri",
+      "category": "Affectif",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "yu",
+      "label": "Yû",
+      "category": "Affectif",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "chikara-manjiro",
+      "label": "Manjiro",
+      "category": "Affectif",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "kaguya-kaiya",
+      "label": "Kaiya",
+      "category": "Affectif",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "kaguya-sakkaku",
+      "label": "Sakkaku",
+      "category": "Fondateur",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "kaguya-asemi",
+      "label": "Asemi",
+      "category": "Fondateur",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "kaguya-nowaki",
+      "label": "Nowaki",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "chikara-takehiko",
+      "label": "Takehiko",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "kenketsu-doryakura",
+      "label": "Doryakura",
+      "category": "Idéologique",
+      "x": 520,
+      "y": 490
+    },
+    {
+      "target": "kenketsu-miyamoto",
+      "label": "Miyamoto",
+      "category": "Compagnonnage",
+      "x": 215,
+      "y": 570
+    },
+    {
+      "target": "kaguya-izumi",
+      "label": "Izumi",
+      "category": "Affectif",
+      "x": 405,
+      "y": 570
+    }
+  ]
 }
