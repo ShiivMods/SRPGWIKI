@@ -1,4 +1,4 @@
-(()=>{const data=document.querySelector('#chart-data'),host=document.querySelector('#charts');if(!data)return;
+(()=>{const data=document.querySelector('#chart-data'),host=document.querySelector('#charts');if(!data||(!host&&!document.querySelector('[data-viz]')))return;
 const d=JSON.parse(data.textContent),palette=['#315f9b','#478451','#b2613b','#b38b32','#815f87','#ad573e','#426e63','#635748'];
 const node=(tag,text,parent)=>{const e=document.createElement(tag);if(text!==null)e.textContent=text;if(parent)parent.append(e);return e;};
 const svg=(tag,attrs,parent)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(parent)parent.append(e);return e;};
@@ -37,8 +37,9 @@ else{
  node('small',d.axes.map(k=>k+' : '+fmt(d.current[k])).join(' · '),radar);
 }
 function timeline(title,rows,eras,key){
- const p=panel(title,key);const keys=[...new Set(rows.flatMap(r=>Object.keys(r.values)))];
- if(!keys.length&&!eras.length){node('p','Aucune donnée chronologique renseignée.',p);return;}
+ const keys=[...new Set(rows.flatMap(r=>Object.keys(r.values)))];
+ if(!keys.length&&!eras.length)return;
+ const p=panel(title,key);
  if(keys.length){
  const sel=node('select',null,p);sel.setAttribute('aria-label','Séries affichées');const all=node('option','Toutes les séries',sel);all.value='';for(const k of keys){const o=node('option',k,sel);o.value=k;}
  const canvas=node('div',null,p);
@@ -55,7 +56,8 @@ function timeline(title,rows,eras,key){
 }
 const pick=(rows,keys)=>rows.map(r=>({...r,values:Object.fromEntries(keys.filter(k=>k in r.values).map(k=>[k,r.values[k]]))}));
 if(d.inlineVisuals){
- timeline('Loyauté, puissance et remise en question',d.early,[],'early');
+ if(d.early?.length)timeline('Évolution des convictions',d.early,[],'early');
+ for(const [key,c] of Object.entries(d.customCharts||{})){if(/^[a-z-]+$/.test(key)&&Array.isArray(c.rows))timeline(c.title||key,c.rows.filter(r=>Number.isInteger(r.year)).map(r=>({...r,carried:[]})),c.rows.filter(r=>!Number.isInteger(r.year)),key);}
  timeline('Évolution psychologique',d.psychologyObserved,[],'psychology');
  timeline('Valeurs fondamentales',pick(d.ideologyObserved,d.axes.slice(0,4)),[],'ideology-values');
  timeline('Méthodes et ambitions',pick(d.ideologyObserved,d.axes.slice(4)),[],'ideology-methods');

@@ -1,59 +1,45 @@
 ## Résumé
 
-*À intégrer depuis l’analyse originale.*
+*Présentation encyclopédique concise du personnage et de son parcours.*
 
-## Vérification du corpus
+## Biographie
 
-*À intégrer depuis l’analyse originale.*
+*Organiser les faits par périodes et événements. Les titres des ères sont propres au personnage.*
 
-## Introduction au personnage
+[[viz:eras]]
 
-*À intégrer depuis l’analyse originale.*
+## Personnalité
 
-## Découpage en ères narratives
+*Distinguer les comportements attestés et leur interprétation.*
 
-*À intégrer depuis l’analyse originale.*
+[[viz:psychology]]
 
-## Analyse chronologique approfondie, RP par RP
+## Idéologie et philosophie
 
-*À intégrer depuis l’analyse originale.*
+[[viz:radar]]
 
-## Analyse psychologique
+[[viz:ideology-values]]
 
-*À intégrer depuis l’analyse originale.*
+[[viz:ideology-methods]]
 
-## Analyse idéologique et philosophique
+## Relations
 
-*À intégrer depuis l’analyse originale.*
+[[viz:network]]
 
-## Analyse relationnelle
+[[viz:relation-importance]]
 
-*À intégrer depuis l’analyse originale.*
+## Capacités et compétences
 
-## Symbolisme et qualité d’écriture
+*Distinguer les capacités effectivement démontrées et celles seulement déclarées.*
 
-*À intégrer depuis l’analyse originale.*
+## Appartenances et fonctions
 
-## Classement des RPs les plus importants
+## Symbolisme et construction narrative
 
-*À intégrer depuis l’analyse originale.*
+## Place dans le lore
 
-## Notes narratives et justifications
+## Intrigues en cours
 
-*À intégrer depuis l’analyse originale.*
+## Évaluation narrative
 
-## Place du personnage dans le lore
-
-*À intégrer depuis l’analyse originale.*
-
-## Intrigues narratives actuelles
-
-*À intégrer depuis l’analyse originale.*
-
-## Synthèse générale
-
-*À intégrer depuis l’analyse originale.*
-
-## Validation de l’analyse
-
-*À intégrer depuis l’analyse originale.*
+[[viz:scores]]

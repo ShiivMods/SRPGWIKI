@@ -1,32 +1,35 @@
-# Wiki SRPG — Fondations
+# Wiki SRPG
 
-Encyclopédie statique, en français et en lecture seule. Node.js 20+ ; aucune dépendance externe, aucune base de données, aucun compte, aucune télémétrie. Le dépôt historique SRPGREPO est distinct et reste intact. Ce dépôt est exclusivement dédié au Wiki.
+Encyclopédie indépendante et statique, en lecture seule. Node.js 20+ ; aucune dépendance externe. Le dépôt SRPGREPO reste distinct.
 
-## Démarrer en local
-
-Depuis la racine du dépôt :
+## Lancer en local
 
 ```bash
 npm test
 npm run dev
 ```
 
-Ouvrir http://localhost:3000. Le serveur régénère automatiquement le Wiki à la prochaine requête lorsque les sources changent ; actualiser la page après une modification. Après une mise à jour des scripts du serveur, arrêter l’ancien serveur avec Ctrl+C puis relancer `npm run dev`. `npm run build` génère `dist/`, seul dossier à héberger ultérieurement (à la racine d'un domaine, pas sous un sous-chemin sans adaptation). Aucun déploiement n'est configuré.
+Ouvrir http://localhost:3000. Le serveur régénère les pages à la prochaine requête lorsque les sources changent. Redémarrer après une modification du serveur. `npm run build` génère `dist/`, seul dossier à héberger.
 
-## Ajouter une fiche
+## Rédiger une fiche
 
-Créer un dossier `data/characters/<slug>/` en copiant une fiche vierge. Le nom complet détermine le slug ; le catalogue et les URL sont générés automatiquement. Ajouter le texte original à `content/characters/<slug>.md` (Markdown UTF-8 ; modèle `content/character-template.md`). Le moteur accepte titres, paragraphes, listes simples, citations, tableaux simples, liens et emphase ; HTML brut échappé. Commencer chaque analyse par un titre `## Résumé` et un bref aperçu du parcours et des enjeux du personnage, sans présumer de sa fin ; il apparaît avant les visualisations. La synthèse générale finale reste distincte. Les formats Markdown plus complexes devront être vérifiés au moment de l'intégration. Les noms complets et surnoms renseignés des autres personnages sont liés automatiquement dans le texte normal ; les ambiguïtés doivent être vérifiées éditorialement.
+Créer ou compléter `data/characters/<slug>/`. Le catalogue et les URL sont automatiques. Le texte encyclopédique se trouve dans `content/characters/<slug>.md`, avec un résumé suivi d'une biographie exhaustive, structurée en périodes et événements, puis les autres dimensions pertinentes. Le modèle `content/character-template.md` est une base adaptable, jamais une obligation de créer des sections vides.
 
-- `profile.json` : id, name, aliases (tableau), rpsStudied (nombre ou null), status (pending, review, validated).
-- `narrative.json` : scores (objet dont les clés sont les 12 critères de methodology.json, valeurs de 0 à 10 ou null), psychology (chronologie).
-- `ideology.json` : current (objet des huit axes), timeline (chronologie).
-- `relations.json` : links (objets target, name, description), timeline (chronologie).
-- `references.json` : tableau d'objets title, url, year ou era si connu.
-- `assets/avatars/<slug>.webp` (ou PNG/JPEG) : portrait 150 × 350 recommandé.
-- Les séries chronologiques ont la forme `{"year":-2,"values":{"Liberté":6}}` ou `{"era":"Exil","values":{"Liberté":6}}`. Cet exemple est purement technique, pas une donnée SRPG. Une ère non datée est conservée à part. Les notes de psychologie et de relations utilisent des noms de séries explicites et une échelle 0–10 ; ne convertir aucune autre échelle sans validation.
+- `profile.json` : id, name, aliases, rpsStudied, status (pending, review, validated), champs facultatifs clan, birth, lifeStatus, affiliation, role (chaînes attestées).
+- `narrative.json` : scores, psychology, eras, diagrams, charts. Les ères ont id, label, period, description, rps facultatif. Les graphiques personnalisés ont une clé en lettres minuscules/tirets, title et rows.
+- `ideology.json` : current, currentYear, timeline ; huit axes communs.
+- `relations.json` : links (target, name, description, importance facultative), groups (label, targets), timeline, network facultatif.
+- `references.json` : chaque RP identifié par id stable facultatif, title, url, year ou era si connu.
+- `coverage.json` (facultatif, interne) : audit du corpus, liste des sujets, état de lecture, messages, événements et références. Ne jamais copier le JSON brut du RP dans dist.
+- `assets/avatars/<slug>.webp` (ou PNG/JPEG) : 150 × 350.
+- `assets/mini-avatars/<slug>.webp` (ou PNG/JPEG) : 100 × 100.
 
-Les textes peuvent signaler leur statut via `> [FAIT]`, `> [PERCEPTION]`, `> [INTERPRÉTATION]`, `> [HYPOTHÈSE]`, `> [INCERTITUDE]`. Les archives provisoires et notes d'auteur dans SRPGREPO ne sont jamais importées ni copiées dans dist. Vérifier les sources, les projets d'épilogue et la fidélité des textes avant publication. Le statut validated exige texte, 12 notes et décompte RP ; il doit être attribué après validation humaine. Les fiches pending sont visibles comme préparatoires dans cette version locale.
+Les liens internes sont automatiques pour les noms et surnoms connus. Les références peuvent être reliées dans le texte avec `[Titre du RP](#rp-identifiant)`. Les citations doivent renvoyer à un RP précis, voire à une page ou à un message lorsque la source le permet.
 
-## Évolutions
+Les marqueurs `[[viz:eras]]`, `[[viz:psychology]]`, `[[viz:radar]]`, `[[viz:ideology-values]]`, `[[viz:ideology-methods]]`, `[[viz:network]]`, `[[viz:relation-importance]]` et `[[viz:scores]]` sont des composants génériques. Un diagramme personnalisé peut être déclaré dans narrative.diagrams et appelé avec son identifiant ; un graphique personnalisé dans narrative.charts. Utiliser uniquement des marqueurs disposant de données.
 
-Comparateur global, carte relationnelle, chronologie générale, schémas symboliques, autres entités et espace d'édition sont des étapes ultérieures. Les données indépendantes sont déjà prêtes à être consommées par ces modules. Avant publication, valider les droits des portraits et le corpus éditorial. Ne pas copier automatiquement les archives de travail.
+Les séries chronologiques sont des objets `{"year":-2,"values":{"Liberté":6}}` ou `{"era":"Exil","values":{"Liberté":6}}` (exemple fictif technique). Ne pas inventer de date pour une ère. Les années intermédiaires reprennent la dernière valeur connue pour les comparateurs, jamais avant la première observation.
+
+## Politique éditoriale
+
+Voir `docs/editorial.md`. Les notes de travail et les projets d'épilogue ne font pas partie du canon. Le corpus brut et l'audit restent internes. Les archives de la première version sont conservées sur la branche archive/wiki-v1, qui n'est pas utilisée comme source de la nouvelle rédaction.
