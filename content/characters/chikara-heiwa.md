@@ -180,7 +180,18 @@ Après l'attaque de la capitale, Heiwa rapporte à Kimino et à ses compagnons l
 
 [[viz:psychology]]
 
-Heiwa est d’abord définie par la rigueur : ponctualité, devoir, précision, souci des responsabilités. Elle valorise une autorité lisible et tend à interpréter les gestes non autorisés comme des risques. Cette posture n’exclut ni la tendresse ni l’humour, perceptibles auprès de Ren, de Tsubomi et des Gaikotsu. La multiplication des obligations réduit toutefois la place accordée à sa vie privée. Sa colère face aux atteintes à la discipline montre une vulnérabilité particulière à l’imprévu. Après le Kakusei, elle considère avoir échoué comme Hokage, comme mentor et comme compagne. Son bras manquant matérialise sa défaite mais aussi une certitude ancienne qu’elle ne peut plus maintenir. Le fait qu’elle ne se considère plus comme combattante et ne rejoigne Kimino qu’avec réticence distingue cette période de la simple poursuite d’une carrière militaire. Elle conserve une capacité de décision, mais l’autorité qu’elle recherche n’est plus celle de la fonction passée.
+### La discipline et le sentiment du devoir
+
+Heiwa est d’abord définie par la rigueur : ponctualité, devoir, précision, souci des responsabilités. Elle valorise une autorité lisible et tend à interpréter les gestes non autorisés comme des risques.
+
+### Une vie privée derrière les responsabilités
+
+Cette posture n’exclut ni la tendresse ni l’humour, perceptibles auprès de Ren, de Tsubomi et des Gaikotsu. La multiplication des obligations réduit toutefois la place accordée à sa vie privée. Sa colère face aux atteintes à la discipline montre une vulnérabilité particulière à l’imprévu.
+
+### La culpabilité et la remise en question
+
+Après le Kakusei, elle considère avoir échoué comme Hokage, comme mentor et comme compagne. Son bras manquant matérialise sa défaite mais aussi une certitude ancienne qu’elle ne peut plus maintenir. Le fait qu’elle ne se considère plus comme combattante et ne rejoigne Kimino qu’avec réticence distingue cette période de la simple poursuite d’une carrière militaire. Elle conserve une capacité de décision, mais l’autorité qu’elle recherche n’est plus celle de la fonction passée.
+
 
 ## Idéologie et philosophie
 
@@ -190,9 +201,17 @@ Heiwa est d’abord définie par la rigueur : ponctualité, devoir, précision, 
 
 [[viz:ideology-methods]]
 
-La pensée de Heiwa est initialement celle d’un ordre commun : il faut empêcher les intérêts claniques de détruire la cohésion et offrir des droits aux personnes que les structures militaires excluaient. Ses lois contre les discriminations et son ouverture du vote aux civils traduisent un humanisme institutionnel. Cependant, son recours à la Racine, aux procédures disciplinaires et à l’emprisonnement révèle une confiance très forte dans la capacité des institutions à décider du bien collectif. Elle distingue rarement, dans ses premières années, une violation de la règle et un désaccord légitime avec sa finalité. L’expérience post-Kakusei ne la rend pas hostile à toute discipline ; elle lui apprend que la loi peut être insuffisante lorsque ceux qu’elle qualifie de traîtres disposent d’informations qu’elle refuse d’écouter. Elle reconnaît que la disparition de Konoha peut permettre un nouveau départ, à condition de ne pas effacer les victimes. La rébellion prolonge sa responsabilité envers les autres mais oblige à reconstruire la légitimité hors de l’administration. Sa confiance en Kimino reste donc conditionnelle et pragmatique.
+### L'ordre commun et les droits des citoyens
 
-Les huit axes constituent des appréciations argumentées, et non des mesures objectives. Les valeurs sont établies par ère, sans inventer des événements dans les périodes non couvertes.
+La pensée de Heiwa est initialement celle d’un ordre commun : il faut empêcher les intérêts claniques de détruire la cohésion et offrir des droits aux personnes que les structures militaires excluaient. Ses lois contre les discriminations et son ouverture du vote aux civils traduisent un humanisme institutionnel.
+
+### Les limites de la légitimité institutionnelle
+
+Cependant, son recours à la Racine, aux procédures disciplinaires et à l’emprisonnement révèle une confiance très forte dans la capacité des institutions à décider du bien collectif. Elle distingue rarement, dans ses premières années, une violation de la règle et un désaccord légitime avec sa finalité.
+
+### Une responsabilité qui survit à la loi
+
+L’expérience post-Kakusei ne la rend pas hostile à toute discipline ; elle lui apprend que la loi peut être insuffisante lorsque ceux qu’elle qualifie de traîtres disposent d’informations qu’elle refuse d’écouter. Elle reconnaît que la disparition de Konoha peut permettre un nouveau départ, à condition de ne pas effacer les victimes. La rébellion prolonge sa responsabilité envers les autres mais oblige à reconstruire la légitimité hors de l’administration. Sa confiance en Kimino reste donc conditionnelle et pragmatique.
 
 | Axe | Première ère | Dernière ère attestée |
 | --- | ---: | ---: |
@@ -205,6 +224,7 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 | Transcendance | 2/10 | 3/10 |
 | Collectivisme | 9/10 | 9/10 |
 
+
 ## Relations
 
 [[viz:network]]
@@ -213,15 +233,15 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ### Famille et proches
 
-**Uzumaki Ren.** Compagne et foyer affectif ; mort lors du Kakusei, culpabilité et deuil.
+**Uzumaki Ren.** Compagne et foyer affectif. Leur relation donne à Heiwa une existence qui ne se résume pas à la fonction de Hokage. La mort de Ren lors du Kakusei rend sa défaite irréductible à la perte d'une institution ; elle nourrit le deuil et les interrogations sur ses décisions.
 
-**Chikara Tsubomi.** Sœur, carrière médicale et soutien familial.
+**Chikara Tsubomi.** Sœur et proche dont la carrière médicale rappelle l'existence d'autres formes de service à Konoha. Les scènes familiales permettent d'observer la dirigeante en dehors des seuls rapports d'autorité.
 
 ### Transmission et conflits
 
-**Kitto Kyoko.** Disciple au sabre, mission de pardon, duel et perte du bras ; miroir de ses principes.
+**Kitto Kyoko.** Disciple au sabre. La relation se construit dans la transmission d'une discipline et se transforme avec la désertion de l'élève. La mission de pardon confiée par Nami puis l'affrontement au Lac des Prières mettent en jeu la difficulté de distinguer fidélité personnelle, devoir politique et responsabilité individuelle. La perte du bras marque durablement Heiwa, sans que toute sa trajectoire se réduise à ce duel.
 
-**Miwaku Kohana.** Jeune détenue, intégration à la Racine sous le nom de Mijuna.
+**Miwaku Kohana.** Jeune détenue à laquelle Heiwa propose une autre existence au sein de la Racine sous le masque de Mijuna. La scène associe une perspective d'intégration à l'usage d'un pouvoir institutionnel sur une enfant vulnérable.
 
 **Hidetakadan Borodari.** Menace politique et militaire identifiée avant le Kakusei.
 
@@ -229,9 +249,9 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ### Konoha
 
-**Chikara Azukiyo.** Prédécesseur et figure presque paternelle.
+**Chikara Azukiyo.** Prédécesseur et figure presque paternelle. Heiwa inscrit sa prise de fonction dans la continuité d'un projet de village uni, dont elle doit ensuite assumer elle-même les décisions.
 
-**Kitto Nami.** Successeure, confiance et mission officieuse.
+**Kitto Nami.** Successeure et interlocutrice de la crise autour des nukenin. Nami l'interroge sur sa conduite lors de la désertion de Kyoko puis lui confie une mission officieuse. L'ancienne dirigeante doit ainsi répondre de sa propre action et agir dans un cadre défini par une nouvelle autorité.
 
 **Chikara Takumi.** Dôno, médecin et modèle de rassemblement.
 
@@ -239,7 +259,7 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 **Kirishitan Fumika.** Dôno nommée, coopération clanique.
 
-**Chikara Hinae.** Interlocutrice sur l’intégration des Gaikotsu ; lettre tardive.
+**Chikara Hinae.** Interlocutrice de l'intégration des Gaikotsu. Leur dialogue aboutit à reconnaître la possibilité d'une carrière civile pour les jeunes membres du clan. La lettre évoquée plus tard prolonge ce lien dans un monde où les institutions de Konoha ont disparu.
 
 **Gaikotsu Mai.** Jeune Gaikotsu concernée par l’intégration.
 
@@ -251,7 +271,7 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 **Kitto Kotaro.** Démission et reconnaissance des services.
 
-**Uzumaki Universa.** Demandes de moyens, Racine et question des nukenin.
+**Uzumaki Universa.** Interlocuteur lié à la Racine, aux demandes de moyens et au traitement des nukenin. Ses initiatives confrontent Heiwa aux limites de l'autonomie que peuvent exercer les services auxquels elle confie des responsabilités.
 
 **Uzumaki Shimazu.** Savoirs Uzumaki, renseignement et confiance conditionnelle.
 
@@ -269,23 +289,23 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ### Rébellion
 
-**Uzumaki Miyuka.** Ancienne amie, rupture, retrouvailles et vérité sur sa filiation.
+**Uzumaki Miyuka.** Ancienne amie dont la relation avec Heiwa est marquée par une rupture. Les retrouvailles postérieures au Kakusei permettent à l'ancienne Hokage de revenir sur ses décisions et de lui transmettre des informations relatives à sa filiation. Cette relation confronte la fidélité aux personnes aux obligations autrefois imposées par la fonction.
 
-**Uzumaki Kimino.** Ancien Hokage puis dirigeant de la rébellion ; confiance prudente.
+**Uzumaki Kimino.** Ancien Hokage puis responsable de la rébellion. Heiwa ne rejoint pas immédiatement son entreprise avec une confiance absolue. La collaboration lui offre une manière de contribuer à la survie collective, mais elle doit désormais apprécier la légitimité des décisions sans se fonder sur l'ancien ordre.
 
-**Kitto Daiki.** Partenaire de mission insulaire ; disparition inquiétante.
+**Kitto Daiki.** Partenaire de mission insulaire. Leur collaboration montre la dimension pratique de la participation de Heiwa à la rébellion. Sa disparition inquiétante introduit une responsabilité nouvelle, distincte de celle qu'elle exerçait autrefois depuis le bureau du Hokage.
 
-**Kitto Eiko.** Interlocutrice déterminante dans son ralliement à la rébellion.
+**Kitto Eiko.** Interlocutrice déterminante dans la décision de Heiwa de rejoindre les survivants organisés autour de Kimino. La relation rappelle que l'ancienne dirigeante ne prend pas seule toutes les décisions concernant sa place dans le monde nouveau.
 
 ## Capacités et compétences
 
 **Kenjutsu.** Katana ; maîtrise basique du Kunai. Maîtrise du sabre et mentorat de Kyoko établis par le duel et la biographie.
 
-**Taijutsu.** Phase I, niveau débutant, déclarée. Cette donnée ne mesure pas à elle seule son niveau narratif au sabre.
+**Taijutsu.** Phase I (niveau débutant).
 
 **Fonctions et compétences.** Commandement, administration, rédaction de lois, nomination, négociation, renseignement, formation et stratégie.
 
-**Limite physique.** Perte d’un bras lors de son affrontement avec Kyoko, rappelée dans Les anciens liens du nouveau monde ; elle ne se considère plus comme combattante. Aucune affinité élémentaire ni capacité Chikara personnelle déduite automatiquement du clan.
+**Limite physique.** Perte d’un bras lors de son affrontement avec Kyoko, rappelée dans Les anciens liens du nouveau monde ; elle ne se considère plus comme combattante.
 
 ## Appartenances et fonctions
 
@@ -313,7 +333,43 @@ Heiwa documente la transition politique de Konoha, la place des civils, les réf
 
 ## Conclusion
 
-Heiwa est une femme qui a longtemps confondu la force de ses principes avec la capacité du monde à leur obéir. Sa trajectoire devient particulièrement riche lorsque la fidélité à Konoha ne peut plus se confondre avec la fidélité à ses institutions. Les réformes, le mentorat, la défaite et le deuil ne s’annulent pas mutuellement : ils composent le parcours d’une dirigeante qui doit apprendre à préserver les personnes sans disposer de la certitude que la règle le fera à sa place. L’arc actuel ne tranche pas encore la question de la forme que prendra cette nouvelle responsabilité.
+*Analyse critique du personnage et de son parcours à ce jour.*
+
+### Une conception du pouvoir qui ne se limite pas à la force
+
+L'intérêt de Heiwa réside à mes yeux dans la façon dont ses premières responsabilités donnent au pouvoir un contenu quotidien. Les nominations, les consultations, les lois et le fonctionnement des services ne servent pas simplement à indiquer qu'elle est Hokage. Ils rendent visibles ses convictions : une collectivité doit disposer de règles communes et d'institutions capables de faire coexister des intérêts différents. Les mesures concernant les discriminations et la participation des civils montrent qu'elle ne souhaite pas réserver la vie politique aux seuls combattants.
+
+Ce choix est particulièrement pertinent dans un univers où le pouvoir politique est souvent associé à la puissance martiale. Heiwa ne tire pas uniquement sa légitimité de son sabre. Elle entend établir des conditions qui permettent à d'autres personnes de prendre part à la société. Sa succession d'Azukiyo et sa reconnaissance du travail de Takumi éclairent les modèles institutionnels dont elle hérite.
+
+### La protection et la coercition
+
+La Racine donne à cette volonté de protection un versant plus ambigu. Lorsqu'elle propose une autre existence à Kohana, l'offre est formulée dans un contexte où la jeune fille est détenue et ne dispose pas d'une liberté équivalente à celle de la Hokage. L'identité de Mijuna ouvre une possibilité, mais elle l'inscrit aussi dans une institution secrète. Il me paraît essentiel de conserver les deux dimensions de cette scène.
+
+L'intégration des Gaikotsu offre un contraste particulièrement intéressant. Heiwa accepte que les enfants puissent poursuivre une formation civile au lieu de devenir nécessairement des ninjas. Elle reconnaît ainsi que la protection de la communauté ne doit pas absorber toutes les possibilités d'existence de ses membres. Ces deux épisodes ne montrent pas deux personnalités différentes ; ils révèlent que son humanisme dépend aussi de la situation et des limites qu'elle fixe à l'autorité dont elle dispose.
+
+### Le sabre et le droit de désobéir
+
+La relation pédagogique avec Kyoko est importante parce qu'elle met en jeu la transmission d'une discipline qui dépasse les gestes du combat. Heiwa enseigne une manière de concevoir la responsabilité, puis doit se confronter à une personne qui ne reconnaît plus les mêmes limites. La désertion de son ancienne disciple devient un problème qu'elle ne peut résoudre simplement en invoquant la loi.
+
+Le dialogue avec Nami est à cet égard révélateur. L'ancienne Hokage doit répondre de ses décisions passées et de l'absence de certaines mesures contre sa disciple. Elle accepte ensuite une mission qui suppose une possibilité de pardon. La relation personnelle introduit dans son parcours une exception qui rend plus complexe la confiance initiale dans les règles. Son affrontement avec Kyoko et la perte d'un bras donnent une conséquence corporelle à ce conflit, sans suffire à attribuer à leur seul désaccord les événements du Kakusei.
+
+### Une vie qui existait derrière la fonction
+
+Les scènes avec Ren et Tsubomi sont indispensables pour comprendre la défaite de Heiwa. Si le personnage n'existait que par ses décisions de Hokage, la chute de Konoha constituerait essentiellement un échec politique. La perte de Ren lui donne au contraire une dimension personnelle dont aucun nouveau titre ne saurait réparer les effets.
+
+Le retour auprès de Miyuka est également précieux. Heiwa ne se présente plus comme une dirigeante qui disposerait de toutes les réponses. Elle doit reconnaître des limites dans les choix qu'elle avait autrefois jugés nécessaires et revenir sur une relation que ses responsabilités avaient altérée. La révélation concernant la filiation de son amie montre que la connaissance peut conserver une valeur même lorsque l'institution qui l'avait réunie n'existe plus.
+
+### La légitimité après la disparition des institutions
+
+Je trouve particulièrement convaincante la réticence de Heiwa lorsqu'il est question de rejoindre la rébellion. Sa responsabilité envers les autres ne disparaît pas, mais elle ne dispose plus du cadre qui lui donnait auparavant une réponse relativement claire sur ses devoirs. Elle reconnaît avoir échoué et n'envisage plus la poursuite de sa vie comme celle d'une combattante identique à ce qu'elle était auparavant.
+
+Les négociations insulaires et la coopération avec les autres survivants donnent à cette nouvelle étape un contenu concret. Elle conserve une capacité à écouter, organiser et évaluer des décisions, sans retrouver automatiquement une position supérieure. Ce déplacement est plus intéressant qu'une simple revanche contre les responsables de la disparition de son village : il oblige à repenser la source même de sa légitimité.
+
+### L'écriture d'une dirigeante et ses limites
+
+Le registre administratif de certains premiers RPs est cohérent avec le personnage, mais constitue aussi une limite littéraire lorsque les décisions sont davantage énoncées que vécues. Les lois et les nominations gagnent en force quand elles sont confrontées aux personnes qui en subissent les effets. Les scènes consacrées à la famille, aux élèves et à l'ancienne amitié avec Miyuka donnent précisément un contrepoint à ce risque.
+
+Les regrets tardifs sont particulièrement intéressants lorsqu'ils ouvrent une interrogation sur les décisions passées, plutôt que lorsqu'ils supposent qu'une autre décision aurait nécessairement empêché le cataclysme. Heiwa conserve à mes yeux une qualité essentielle : l'arc ne demande pas que l'on considère toutes ses premières convictions comme fausses pour reconnaître la nécessité de les réexaminer. Elle peut continuer à défendre la responsabilité collective sans identifier celle-ci à l'obéissance absolue à une institution.
 
 ## Évaluation narrative
 

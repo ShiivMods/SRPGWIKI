@@ -4,6 +4,8 @@ Chikara Sora est une kunoïchi de Konoha qui construit très tôt son identité 
 
 ## Biographie
 
+[[viz:eras]]
+
 ### I. L'image de la future kunoïchi
 
 À quatorze ans, Sora partage son quotidien entre sa sœur Ibuki, son frère Seishiro et son cousin Dai. Son journal révèle une adolescente attentive aux relations amoureuses, aux rumeurs et à sa réputation. Elle aime Ibuki mais redoute son indiscrétion ; elle tient à afficher une attitude plus adulte que son âge. Le déjeuner familial et la visite de Kano et Seitô montrent combien la politesse est chez elle une discipline consciente, susceptible de masquer l'agacement. [Bentô~Bentô](#rp-1455), [Les Mini-justiciers à la rescousse !](#rp-1468)
@@ -38,9 +40,11 @@ Après une mission dont elle ne connaît pas les détails, Sora rend visite à M
 
 Le dernier RP expose rétrospectivement la disparition d'Ishizu et de Takehiko, la chute de Konoha et la fuite de Sora. Six ans après le Kakusei, elle vit cachée dans un village autrefois lié au clan Chikara, aux côtés de Shirona. L'arrivée des troupes impériales de Kyoko met fin à cette relative sécurité. Shirona considère les habitants comme une diversion ; Sora est révoltée par leur traitement mais refuse un combat qu'elle estime perdu d'avance.
 
-Elle tente de faciliter la fuite en utilisant un clone et des techniques de terre. Devant Kyoko et Kohana, l'offre d'une existence sans traque met son projet de survie à l'épreuve. L'annonce que Mai est en vie et appartient à l'Empire rend cette issue envisageable. Sora remet ses armes et demande ce qu'il adviendra des villageois. Sa reddition n'est donc ni une conversion idéologique démontrée ni une disparition de toute considération morale. L'appartenance impériale actuelle est confirmée par la fiche d'identité ; la suite de son activité n'est pas documentée par cet export. [Les dures Lois de l'Empire](#rp-3596)
+Elle tente de faciliter la fuite en utilisant un clone et des techniques de terre. Devant Kyoko et Kohana, l'offre d'une existence sans traque met son projet de survie à l'épreuve. L'annonce que Mai est en vie et appartient à l'Empire rend cette issue envisageable. Sora remet ses armes et demande ce qu'il adviendra des villageois. Sa reddition n'est donc ni une conversion idéologique démontrée ni une disparition de toute considération morale. L'appartenance impériale actuelle est confirmée par la fiche d'identité ; sa fonction ultérieure demeure inconnue. [Les dures Lois de l'Empire](#rp-3596)
 
 ## Personnalité
+
+[[viz:psychology]]
 
 ### La maîtrise de l'image
 
@@ -52,17 +56,32 @@ Sa relation avec Mai révèle une forme de sollicitude très concrète. Sora ré
 
 ## Idéologie et philosophie
 
+[[viz:radar]]
+
+[[viz:ideology-values]]
+
+[[viz:ideology-methods]]
+
+### Le mérite et les modèles d'autorité
+
 Son idéal adolescent associe compétence, distinction personnelle, fidélité familiale et reconnaissance par les institutions. Il ne faut pas assimiler cette recherche de mérite à un programme politique constitué. La déception envers Shirona et le déclin d'Ishizu déplacent son rapport à l'autorité : elle respecte les capacités mais ne peut plus considérer ses modèles comme infaillibles.
+
+### Le pragmatisme et les limites de la fidélité
 
 Après le Kakusei, son pragmatisme devient une condition de survie. Elle refuse de mourir pour une résistance sans perspective de victoire tout en conservant une préoccupation envers les civils. La proposition impériale lui offre la possibilité de retrouver Mai. Le récit ne prouve pas qu'elle adhère à l'abolition de l'ancien ordre shinobi ; il établit qu'elle accepte de vivre sous le nouvel ordre.
 
+
 ## Relations
 
-**Gaikotsu Mai.** Son lien le mieux documenté. Rivalité constructive, confidences, soutien médical et fidélité malgré les ruptures du monde. La possibilité de revoir Mai pèse sur sa décision de se rendre.
+[[viz:network]]
+
+[[viz:relation-importance]]
+
+**Gaikotsu Mai.** Son lien affectif le plus continu. La rivalité initiale devient une amitié faite d'entraînements, de soutien concret et de confidences. Sora soigne indirectement les conséquences de ses excès en la conduisant à l'hôpital et demeure présente lorsqu'elle ne comprend plus ses réactions. L'annonce de la survie de Mai pèse sur la décision de se rendre à l'Empire.
 
 **Chikara Seishiro et Chikara Ibuki.** Les deux pôles de sa famille immédiate. Seishiro constitue un exemple de travail et de devoir ; Ibuki représente une proximité affective qu'elle protège parfois derrière ses sarcasmes.
 
-**Chikara Shirona.** Ancienne idole devenue figure de désillusion, puis compagne de clandestinité. Sora partage avec elle une nécessité de survivre, non une indifférence équivalente à la souffrance des habitants.
+**Chikara Shirona.** Modèle de compétence et de réussite féminine durant l'adolescence. La découverte de ses préjugés oblige Sora à distinguer ce qu'elle admire de ce qu'elle considère moralement acceptable. Leur survie commune après le Kakusei n'efface pas cette divergence, comme le montre la manière dont elles envisagent le sort des villageois.
 
 **Chikara Ishizu et Chikara Takehiko.** Deux formes de transmission : une équipe et un perfectionnement technique. Leur disparition marque la perte de ses repères professionnels.
 
@@ -80,6 +99,8 @@ Konoha : genin puis kunoïchi formée auprès d'Ishizu et de Takehiko. Après le
 
 ## Symbolisme et construction narrative
 
+[[viz:recognition]]
+
 Les apparences, la taille et la maîtrise du geste opposent le désir d'être regardée à la fragilité qu'elle cherche à cacher. Son évolution ne consiste pas à devenir simplement plus aimable : elle apprend à distinguer ce qu'une personne montre de ce qu'elle est. La désillusion envers Shirona et la persistance du lien avec Mai constituent deux réponses opposées à cette question. L'ancien idéal de gloire se transforme en recherche d'une vie encore possible.
 
 ## Place dans le lore
@@ -92,8 +113,55 @@ Les conséquences de la reddition, ses retrouvailles éventuelles avec Mai, son 
 
 ## Conclusion
 
-L'arc de Sora repose sur le passage d'un idéal de reconnaissance à une recherche de continuité personnelle. Les pertes successives n'effacent pas l'adolescente ambitieuse, mais rendent impossible le monde auquel elle destinait ses efforts. Sa décision de survivre ne signifie pas qu'elle a renoncé à tous ses principes. Elle laisse ouverte la question de ce qu'elle peut encore construire.
+*Analyse critique du personnage et de son parcours à ce jour.*
+
+### Une adolescente qui cherche à construire son image
+
+À mon sens, Sora est particulièrement intéressante dans les moments où le récit ne cherche pas encore à lui donner un destin exceptionnel. Les repas, les rumeurs familiales, les rencontres et l'attention portée à son apparence établissent une personne qui veut être considérée comme adulte et compétente. Son admiration pour Shirona donne à cette ambition une figure concrète. Le contraste entre ses pensées acerbes et ses gestes de politesse montre déjà que la maîtrise qu'elle recherche concerne autant son comportement que ses capacités.
+
+Sa fragilité physique donne une portée supplémentaire à cette construction. Elle veut disposer d'autres moyens de se distinguer et ne supporte pas d'être ramenée à ce qu'elle estime être une faiblesse. La rencontre avec Mirai est donc importante : le jugement précipité de Sora révèle qu'elle peut reproduire sur une autre personne une manière de la définir qu'elle refuse pour elle-même. La reconnaissance de son erreur permet de donner à son orgueil une dimension plus complexe qu'un simple défaut de caractère.
+
+### Une amitié qui ne repose pas sur la ressemblance
+
+Le lien avec Mai constitue l'une des forces majeures de son parcours. Les deux jeunes femmes possèdent des tempéraments et des manières de combattre distincts. La curiosité de Sora à l'égard de l'arc et ses remarques sur la façon de neutraliser un adversaire construisent d'abord un rapport qui passe par l'apprentissage. La confiance se développe ensuite à partir des situations où la compétence ne suffit plus : la blessure des mains de Mai, le passage aux bains et à l'hôpital, puis les confidences sur son passé.
+
+J'apprécie que Sora ne devienne pas subitement une personne parfaitement à l'aise avec les émotions. Lorsqu'elle perçoit les manifestations inquiétantes de Mai, elle cherche des explications rationnelles. Son hypothèse d'un genjutsu illustre le besoin de comprendre ce qu'elle ne maîtrise pas. Ce qui donne de la valeur au lien n'est pas qu'elle dispose de la réponse, mais qu'elle continue de rester auprès de son amie.
+
+### La déception envers les modèles
+
+Le rapport à Shirona est particulièrement pertinent parce qu'il prolonge la question de l'image. Sora avait voulu imiter une femme qu'elle admirait. La découverte de ses préjugés et de la réalité de son comportement rompt l'équivalence entre compétence, réputation et valeur morale. Les difficultés de la formation auprès d'Ishizu et le perfectionnement proposé par Takehiko renforcent ce déplacement : elle doit apprendre à choisir ce qu'elle reçoit de ses enseignants.
+
+La clandestinité commune après le Kakusei ne supprime pas cette désillusion. Shirona utilise les habitants comme une diversion là où Sora demeure inquiète de leur sort. Leur coopération répond à une contrainte de survie et non à une identité de convictions. La différence est essentielle pour comprendre pourquoi la jeune femme peut accepter une autre issue.
+
+### La reddition comme décision et non comme dénouement
+
+La dernière scène de Sora fonctionne parce que ses capacités tactiques ne disparaissent pas au moment où elle juge le combat impossible. Elle tente encore de faciliter une fuite, observe la situation et évalue ce qu'elle peut obtenir. La nouvelle selon laquelle Mai est en vie donne à la reddition un sens qui ne se réduit pas à la peur de mourir : l'ancien monde a emporté de nombreux repères, mais il existe encore un lien auquel elle peut donner de la valeur.
+
+Il serait toutefois réducteur de faire de cette décision une adhésion immédiate à l'ensemble des convictions impériales. Sa préoccupation pour les habitants montre que le pragmatisme ne lui interdit pas de poser une question morale. Son parcours demeure ouvert sur les conséquences d'un choix effectué dans une situation extrêmement contrainte.
+
+### Les qualités et les limites de l'écriture
+
+Les scènes quotidiennes donnent à Sora une voix reconnaissable grâce à son ironie, son regard sur les autres et l'écart entre ce qu'elle ressent et ce qu'elle montre. Les scènes d'entraînement et de soin permettent de faire évoluer ce tempérament sans l'effacer. Les passages les plus convaincants sont ceux où la maîtrise qu'elle recherche rencontre une difficulté humaine à laquelle elle n'est pas préparée.
+
+L'arc possède néanmoins des ellipses importantes entre la formation, le deuil et les années de clandestinité. Les étapes de cette transformation gagneraient à être reliées plus directement lorsque les événements le permettent. L'intérêt de Sora à ce jour tient moins à la résolution de ces pertes qu'à la question qu'elles laissent ouverte : comment continuer à construire sa propre existence lorsque le modèle auquel on destinait ses efforts a disparu ?
 
 ## Évaluation narrative
 
-Appréciation provisoire sur les 23 sujets de l'index disponibles dans l'export. Le rapport signale 14 erreurs de récupération de pages ; la couverture des sujets ne garantit donc pas celle de tous les messages. Les scores et axes sont des estimations interprétatives, non des données canoniques. Les ères sont fondées sur les étapes attestées, sans attribuer une année précise aux scènes dont la datation n'est pas confirmée. L'absence de conclusion définitive n'est pas pénalisée.
+*Analyse critique selon les douze critères communs.*
+
+[[viz:scores]]
+
+| Critère | Justification |
+| --- | --- |
+| Construction du personnage | Construction progressive de l'identité, de la formation à la survie. |
+| Cohérence psychologique | Le besoin de reconnaissance et de contrôle demeure identifiable. |
+| Évolution idéologique | La désillusion et la reddition nuancent l'idéal de mérite. |
+| Profondeur psychologique | Fragilité, fierté et peur de perdre les proches se répondent. |
+| Qualité des relations | L'amitié avec Mai et le rapport à Shirona sont distincts et évolutifs. |
+| Complexité morale | La survie et la protection des civils ne coïncident pas toujours. |
+| Originalité | La maîtrise de l'image donne une identité au parcours shinobi. |
+| Symbolisme | Apparence, fragilité et reconnaissance structurent les scènes. |
+| Qualité d’écriture | Contraste entre ironie intérieure et politesse extérieure ; certains passages restent elliptiques. |
+| Intégration au lore | Formation, liens claniques et conséquences du Kakusei. |
+| Impact narratif | Conséquences concrètes pour Mai et les compagnons de clandestinité. |
+| Construction de l’arc narratif à ce jour | Le passage de l'ambition à la survie est cohérent, malgré une transition peu développée. |

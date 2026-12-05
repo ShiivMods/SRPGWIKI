@@ -294,9 +294,13 @@ Kazuko porte Soshi, dont la fièvre et l'épuisement ralentissent leur déplacem
 
 ### L'insolence et la maîtrise de la représentation
 
-Kazuko associe une forte capacité de représentation à un tempérament initialement insolent. L’apprentissage des codes de la geisha, la danse et les révérences ne constituent pas une personnalité fausse ; ils sont des ressources qu’elle apprend à maîtriser pour agir dans un milieu où son statut limite sa liberté. La spontanéité de ses scènes avec Soma, Law et Kohana contraste avec la maîtrise qu’elle recherche devant Hidemi, les gardiens et les figures impériales. ### Protéger les siens sans s'oublier
+Kazuko associe une forte capacité de représentation à un tempérament initialement insolent. L’apprentissage des codes de la geisha, la danse et les révérences ne constituent pas une personnalité fausse ; ils sont des ressources qu’elle apprend à maîtriser pour agir dans un milieu où son statut limite sa liberté. La spontanéité de ses scènes avec Soma, Law et Kohana contraste avec la maîtrise qu’elle recherche devant Hidemi, les gardiens et les figures impériales.
 
-Elle éprouve un besoin durable de protéger les autres, parfois au risque de se croire responsable de leur avenir. La critique de Raiko révèle qu’elle distingue une ascension personnelle de l’amélioration réelle de la condition des siens. Une fois Okasan, elle endosse un masque de sérénité qu’elle maintient même lorsqu’elle est inquiète ou triste. Les visions, le sommeil perturbé, la fatigue et les scènes de défaillance physique dévoilent le coût de cette représentation. ### Le poids des visions et la culpabilité
+### Protéger les siens sans s'oublier
+
+Elle éprouve un besoin durable de protéger les autres, parfois au risque de se croire responsable de leur avenir. La critique de Raiko révèle qu’elle distingue une ascension personnelle de l’amélioration réelle de la condition des siens. Une fois Okasan, elle endosse un masque de sérénité qu’elle maintient même lorsqu’elle est inquiète ou triste. Les visions, le sommeil perturbé, la fatigue et les scènes de défaillance physique dévoilent le coût de cette représentation.
+
+### Le poids des visions et la culpabilité
 
 Après le Kakusei, elle paraît très maîtrisée dans ses gestes, mais ses souvenirs sont fragmentés et la culpabilité demeure. Le reproche de passivité formulé par Masashi la renvoie à la jeune femme qui osait autrefois contester les règles. Son désir de redevenir Kazuko ne signifie pas abandonner les Miwaku : il exprime le refus de laisser son titre absorber toute son identité.
 

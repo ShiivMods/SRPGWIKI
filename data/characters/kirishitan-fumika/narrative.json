@@ -92,5 +92,28 @@
         "Attachement au clan": 10
       }
     }
-  ]
+  ],
+  "diagrams": {
+    "eden": {
+      "type": "flow",
+      "items": [
+        [
+          "Le travail forestier",
+          "Protection et service"
+        ],
+        [
+          "L'accession au mandat",
+          "Responsabilité et légitimité"
+        ],
+        [
+          "Le retrait",
+          "Contribuer sans exercer le pouvoir"
+        ],
+        [
+          "Le projet de pèlerinage",
+          "Observer et choisir collectivement"
+        ]
+      ]
+    }
+  }
 }

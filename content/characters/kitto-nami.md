@@ -226,9 +226,13 @@ Nami se défoule en coupant du bois et confie à Eiko la colère que lui inspire
 
 ### La spontanéité et la sociabilité
 
-Nami est d’abord une jeune fille expressive, spontanée, facilement enthousiaste et parfois naïve. Sa sociabilité s’exprime par la cuisine, les cadeaux, les visites et les propositions d’aide. Elle parle souvent à la première personne dans un registre vivant, dont les exclamations et les détails horaires matérialisent son énergie. Sa confiance dans les autres n’est pas synonyme d’absence de discernement : elle apprend à demander des preuves, à reconnaître ses limites et à imposer une décision quand la sécurité est en jeu. ### Le sentiment d'utilité et l'échec
+Nami est d’abord une jeune fille expressive, spontanée, facilement enthousiaste et parfois naïve. Sa sociabilité s’exprime par la cuisine, les cadeaux, les visites et les propositions d’aide. Elle parle souvent à la première personne dans un registre vivant, dont les exclamations et les détails horaires matérialisent son énergie. Sa confiance dans les autres n’est pas synonyme d’absence de discernement : elle apprend à demander des preuves, à reconnaître ses limites et à imposer une décision quand la sécurité est en jeu.
 
-La mort du patient révèle un besoin de se savoir utile qui peut devenir destructeur lorsque le résultat n’est pas celui qu’elle espérait. Son retrait après l’opération constitue une rupture avec le mouvement constant de ses premières scènes. ### Le poids du regard politique
+### Le sentiment d'utilité et l'échec
+
+La mort du patient révèle un besoin de se savoir utile qui peut devenir destructeur lorsque le résultat n’est pas celui qu’elle espérait. Son retrait après l’opération constitue une rupture avec le mouvement constant de ses premières scènes.
+
+### Le poids du regard politique
 
 L’accès au pouvoir la conduit à moduler sa voix et son sourire ; elle se montre de plus en plus consciente du regard politique posé sur elle. Dans Remise en question, elle dit que sourire n’est plus naturel et doute que sa voix soit réellement entendue. Cette perte de spontanéité est une évolution fondamentale, non un changement arbitraire de tempérament.
 

@@ -92,7 +92,18 @@ Près de deux ans après l'installation dans les terres d'Ame, des créatures s'
 
 [[viz:psychology]]
 
-Kano est un personnage de la durée : le travail agricole, les préparatifs du voyage, les repas, les échanges sur la place et la transmission de compétences constituent son quotidien. Son courage se mesure autant à sa capacité d’organiser un avenir qu’à sa disposition à prendre des risques en cas de danger. Il a besoin de liens humains et se représente Shōnin et Liya comme des filles adoptives. Son projet a d’abord suscité le rire de ses proches ; il le maintient sans transformer leur scepticisme en antagonisme. Sa retenue n’est pas une absence d’émotion : devant la dépouille de son père, il envisage brièvement la vengeance. Il choisit pourtant de rejoindre les survivants. L’arc ne présente pas un homme incapable de violence, mais un homme qui accepte d’en limiter l’usage à ce qu’il juge nécessaire à la protection.
+### La patience et le travail quotidien
+
+Kano est un personnage de la durée : le travail agricole, les préparatifs du voyage, les repas, les échanges sur la place et la transmission de compétences constituent son quotidien. Son courage se mesure autant à sa capacité d’organiser un avenir qu’à sa disposition à prendre des risques en cas de danger.
+
+### La paternité choisie
+
+Il a besoin de liens humains et se représente Shōnin et Liya comme des filles adoptives. Son projet a d’abord suscité le rire de ses proches ; il le maintient sans transformer leur scepticisme en antagonisme.
+
+### La colère et la protection
+
+Sa retenue n’est pas une absence d’émotion : devant la dépouille de son père, il envisage brièvement la vengeance. Il choisit pourtant de rejoindre les survivants. L’arc ne présente pas un homme incapable de violence, mais un homme qui accepte d’en limiter l’usage à ce qu’il juge nécessaire à la protection.
+
 
 ## Idéologie et philosophie
 
@@ -102,9 +113,13 @@ Kano est un personnage de la durée : le travail agricole, les préparatifs du v
 
 [[viz:ideology-methods]]
 
-Le refus de la domination des clans majeurs ne conduit pas Kano à une doctrine de séparation absolue. La communauté qu’il fonde est enracinée dans la mémoire Sekken, mais ouverte aux personnes qui partagent ses principes. Sa conception de la liberté inclut la possibilité de quitter son mentor, de choisir un foyer et de participer à la discussion collective. Il valorise un ordre local fondé sur la parole et l’entraide plutôt que sur la force militaire. Awa Heiwa expose cependant une limite : une société pacifique peut manquer des moyens de se défendre contre une menace extérieure. La destruction du village ne réfute pas automatiquement sa philosophie ; elle oblige à distinguer le projet de paix de l’hypothèse qu’un territoire isolé suffirait à la préserver. Son radicalisme augmente ponctuellement avec le deuil, sans que la vengeance devienne une nouvelle doctrine.
+### Une communauté ouverte et autonome
 
-Les huit axes constituent des appréciations argumentées, et non des mesures objectives. Les valeurs sont établies par ère, sans inventer des événements dans les périodes non couvertes.
+Le refus de la domination des clans majeurs ne conduit pas Kano à une doctrine de séparation absolue. La communauté qu’il fonde est enracinée dans la mémoire Sekken, mais ouverte aux personnes qui partagent ses principes. Sa conception de la liberté inclut la possibilité de quitter son mentor, de choisir un foyer et de participer à la discussion collective. Il valorise un ordre local fondé sur la parole et l’entraide plutôt que sur la force militaire.
+
+### La paix à l'épreuve de la sécurité
+
+Awa Heiwa expose cependant une limite : une société pacifique peut manquer des moyens de se défendre contre une menace extérieure. La destruction du village ne réfute pas automatiquement sa philosophie ; elle oblige à distinguer le projet de paix de l’hypothèse qu’un territoire isolé suffirait à la préserver. Son radicalisme augmente ponctuellement avec le deuil, sans que la vengeance devienne une nouvelle doctrine.
 
 | Axe | Première ère | Dernière ère attestée |
 | --- | ---: | ---: |
@@ -117,6 +132,7 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 | Transcendance | 2/10 | 2/10 |
 | Collectivisme | 10/10 | 10/10 |
 
+
 ## Relations
 
 [[viz:network]]
@@ -125,11 +141,11 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 ### Communauté
 
-**Sekken Shōnin.** Co-fondatrice, partenaire de l’exode et fille adoptive au sens affectif.
+**Sekken Shōnin.** Co-fondatrice et partenaire de l'exode. Kano reconnaît explicitement sa contribution au projet et discute avec elle des résultats obtenus. Leur relation dépasse la simple répartition des responsabilités : il la considère comme une fille adoptive au sens affectif. La coopération autour du choix du lieu et du déplacement des familles donne à ce lien une portée collective.
 
-**Chikara Liya.** Élève, protégée et fille adoptive au sens affectif ; autonomie et retour.
+**Chikara Liya.** Élève, protégée et fille adoptive au sens affectif. Kano lui transmet le maniement du sabre et accepte qu'elle détermine elle-même la suite de son parcours. La relation donne un contenu concret à son refus d'imposer une destinée à ceux qu'il souhaite protéger.
 
-**Sekken Satoshi.** Survivant accueilli, défenseur et compagnon de fuite.
+**Sekken Satoshi.** Survivant accueilli avec Mia, puis compagnon de la communauté. Son arrivée rappelle la vocation du refuge de Kano : réunir des personnes dont la sécurité et le foyer ont été compromis. Sa présence lors de la fuite donne à la solidarité une forme pratique.
 
 **Sekken Mia.** Enfant accueillie avec Satoshi.
 
@@ -137,21 +153,21 @@ Les huit axes constituent des appréciations argumentées, et non des mesures ob
 
 **Sekken Hana.** Mère de Kiseki et membre de la communauté.
 
-**Sekken Kiseki.** Première enfant née à Awa Heiwa, symbole de la nouvelle génération.
+**Sekken Kiseki.** Première enfant née à Awa Heiwa. Sa naissance donne une dimension concrète à la promesse de paix et de continuité recherchée par les fondateurs : une nouvelle génération peut grandir dans un cadre différent de celui de l'exode.
 
 ### Famille
 
-**Sekken Akira.** Père, mémoire de Kiri et perte lors de la destruction d’Awa Heiwa.
+**Sekken Akira.** Père de Kano et repère de la mémoire familiale, lié à l'histoire de Kiri. Sa mort lors de la destruction d'Awa confronte directement Kano à la tentation de la vengeance. Le choix de rejoindre les survivants maintient sa responsabilité envers les vivants sans effacer cette perte.
 
 ### Rencontres
 
-**Kitto Kyoko.** Visiteuse à Awa Heiwa, épreuve des conditions d’accueil.
+**Kitto Kyoko.** Visiteuse à Awa Heiwa. Son arrivée oblige Kano à définir les conditions de l'hospitalité et de la sécurité des habitants. L'échange montre qu'il peut accepter de recevoir une personne extérieure sans renoncer aux règles nécessaires à la protection du groupe.
 
 ## Capacités et compétences
 
 **Kenjutsu.** Katana ; Palier II : Armes complexes. Maniement et transmission à Liya attestés.
 
-**Héritage Sekken.** Le récit évoque les bulles employées par le groupe, et Kano déclare avoir choisi de ne pas utiliser certains pouvoirs. Ne pas attribuer une technique clanique précise sans déclaration individuelle.
+**Héritage Sekken.** Le récit évoque les bulles employées par le groupe, et Kano déclare avoir choisi de ne pas utiliser certains pouvoirs. Ses techniques héréditaires personnelles restent inconnues.
 
 **Compétences civiles.** Agriculture, construction, organisation de convoi, négociation, gestion collective, survie, formation au sabre et recherche de nourriture.
 
@@ -176,11 +192,46 @@ Le parcours documente les conséquences des guerres sur des clans mineurs, les f
 - Survie et regroupement des habitants après la destruction d’Awa Heiwa.
 - Sort de Shōnin, Liya et Satoshi après les dernières scènes ; le récit ne permet pas de dresser un bilan complet.
 - Possibilité de reconstruire une communauté sans répéter la vulnérabilité du premier site.
-- Âge actuel non établi : 40 ans est l’âge FB de la dernière contribution.
 
 ## Conclusion
 
-Le parcours de Kano est construit autour d’une idée simple mais exigeante : donner aux autres la possibilité de vivre, et non seulement de survivre. La perte d’Awa met cette idée à l’épreuve dans sa forme la plus concrète. En choisissant de préserver les survivants plutôt que de mourir pour le territoire ou pour venger son père, il maintient le principe qui l’avait poussé à quitter Hana. L’arc reste ouvert sur la possibilité d’une communauté qui ne dépend plus d’un lieu unique.
+*Analyse critique du personnage et de son parcours à ce jour.*
+
+### Une ambition qui ne se mesure pas à la puissance
+
+À mon sens, l'intérêt de Kano tient d'abord à l'objectif qu'il donne à son histoire. Il ne souhaite pas devenir l'individu capable de vaincre toutes les menaces qui pèsent sur les Sekken. Il cherche à construire un cadre dans lequel les membres du clan n'auront plus à organiser chacune de leurs journées autour de la peur. Le travail de la terre, les repas, les déplacements et la vie familiale ne constituent donc pas des moments d'attente avant une intrigue plus importante. Ils sont précisément ce que son projet cherche à rendre possible.
+
+Le scepticisme auquel il se heurte dans son premier environnement donne de la valeur à cette ambition. Kano doit convaincre d'autres personnes que le départ est envisageable, sans pouvoir leur promettre que le monde extérieur sera plus sûr. Cette difficulté est particulièrement intéressante parce que la réussite dépend d'un ensemble d'individus plutôt que d'une capacité dont il disposerait seul.
+
+### La transmission et le droit de partir
+
+Le lien avec Liya contribue fortement à sa construction. La transmission du sabre n'est pas associée à une volonté de faire d'elle une combattante au service d'une institution. Kano lui permet de progresser, mais doit également accepter qu'elle choisisse une voie qui ne correspond pas nécessairement à celle qu'il aurait souhaitée pour elle.
+
+Cette attitude donne un contenu concret à sa conception de la liberté. Le choix de respecter l'autonomie d'une personne à laquelle il est attaché lui coûte davantage que l'affirmation générale selon laquelle chacun doit pouvoir déterminer son avenir. La proximité qu'il conserve avec Liya et Shōnin fait de la paternité choisie un élément central du récit, sans que ces liens aient besoin d'être définis par une filiation biologique.
+
+### Awa Heiwa : une utopie rendue concrète
+
+Le processus de fondation d'Awa Heiwa me paraît particulièrement réussi lorsqu'il oblige Kano et Shōnin à confronter le projet à des problèmes matériels : le choix du terrain, l'accès aux ressources, les risques du déplacement et les besoins des familles. L'idéal de paix cesse alors d'être uniquement un discours.
+
+La naissance de Kiseki est l'un des événements les plus significatifs de cette étape. Elle inscrit l'avenir de la communauté dans une génération qui ne se définit pas nécessairement par la fuite et la mémoire des violences passées. Le puits, l'école et les champs représentent de manière tangible une sécurité que le groupe espère pouvoir transmettre. Shōnin possède par ailleurs une place propre dans la réalisation de ce projet : le récit gagne à ne pas attribuer à Kano seul ce qui résulte d'une coopération.
+
+### Les limites d'un refuge
+
+L'accueil de Kyoko confronte Kano à la difficulté d'ouvrir la communauté sans négliger sa sécurité. Les conditions qu'il pose à une personne armée montrent que l'hospitalité n'est pas pour lui une absence de règles. Elles montrent aussi la fragilité d'un projet qui refuse de faire de la puissance militaire son principe d'organisation tout en vivant dans un environnement où cette puissance existe.
+
+La destruction d'Awa ne constitue pas nécessairement une réfutation de son idéal. Elle met à l'épreuve l'idée qu'un lieu relativement isolé et une organisation collective peuvent suffire à le préserver. Le personnage doit désormais distinguer ce qu'il souhaitait construire de la forme particulière que ce projet avait prise.
+
+### Le choix de ne pas se perdre dans la vengeance
+
+La mort de son père pourrait conduire Kano à sacrifier les survivants au nom de la défense de leur territoire ou de la vengeance. Le fait qu'il envisage cette dernière donne du poids à la décision qu'il prend ensuite. Il ne s'agit pas d'une personne incapable de colère, mais d'un homme qui doit choisir ce qui importe davantage à un moment où son propre attachement est profondément atteint.
+
+En revenant vers ceux qui peuvent encore fuir, il maintient une part essentielle de son projet malgré la disparition du lieu. Ce choix me paraît être l'un des meilleurs aboutissements de l'arc à ce jour : la communauté ne vaut pas parce qu'elle possède un territoire, mais parce que des personnes peuvent y trouver une existence.
+
+### Les qualités et les limites de la construction
+
+La narration à la première personne, les détails de la vie quotidienne et l'attention aux ressources donnent à Kano une identité littéraire distincte. Le projet de paix gagne en crédibilité lorsqu'il s'accompagne de décisions ordinaires et de difficultés concrètes. Certaines formulations de l'idéal communautaire sont cependant très explicites et reviennent plusieurs fois ; les moments où Kano doit arbitrer entre deux devoirs permettent de faire émerger cette philosophie avec davantage de force.
+
+Son évolution morale n'a pas besoin d'être spectaculaire pour être intéressante. La persistance de ses valeurs dans un environnement qui les rend coûteuses constitue précisément son enjeu. La suite reste ouverte : préserver les habitants après la perte d'Awa ne démontre ni l'achèvement de sa quête ni l'impossibilité d'une reconstruction.
 
 ## Évaluation narrative
 

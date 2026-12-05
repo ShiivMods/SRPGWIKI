@@ -92,5 +92,28 @@
         "Confiance dans ses modèles": 3
       }
     }
-  ]
+  ],
+  "diagrams": {
+    "recognition": {
+      "type": "flow",
+      "items": [
+        [
+          "Ambition et maîtrise de l'image",
+          "Assurance, discipline, reconnaissance"
+        ],
+        [
+          "L'amitié avec Mai",
+          "Confiance et sollicitude malgré les différences"
+        ],
+        [
+          "La désillusion envers Shirona",
+          "Distinguer compétence et valeur morale"
+        ],
+        [
+          "La reddition",
+          "Survivre sans effacer ses convictions"
+        ]
+      ]
+    }
+  }
 }

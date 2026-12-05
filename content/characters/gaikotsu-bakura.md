@@ -268,7 +268,6 @@ Le conflit entre la valeur du but et celle des moyens reste ouvert. Bakura parta
 **Le Prince, Jio, Nemoka, Hatsuharu, Natsumi et Natsuko.** Ils ne remplissent pas tous la même fonction narrative. Le Prince incarne la source supposée du mal ; Jio la victoire dont le prix est Hinae ; Nemoka la possibilité paradoxale de sauver une vie par la transformation ; Hatsuharu et les autres la persistance du conflit malgré le dialogue. Gaikotsu Masaru appartient à une piste de recherche différente. Genichi, Masao et les autres acteurs de Cha rappellent que sa quête dépend aussi de forces extérieures.
 
 ## Capacités et compétences
-
 Le Suiton constitue son affinité principale attestée, avec des usages de contrôle, mobilité, défense et attaque. Elle dispose de la sensorialité de niveaux II et III, ainsi que du Taijutsu de phase II. Bochi no Jutsu puis Kyojin' no Jutsu établissent l'usage de son héritage Gaikotsu, sans que l'on puisse fixer le moment de son acquisition. Keiken, l'épée de lumière, et l'apprentissage médical sont également documentés. Ses connaissances médicales restent limitées.
 
 Elle possède des compétences de pistage, de survie, de collecte d'information, d'observation et de formation. Ses duels montrent une aptitude à adapter son action. Ses limites principales sont moins une absence de puissance que le risque de perdre sa lucidité lorsque l'objectif devient émotionnellement dominant. Les références détaillées sont conservées dans sa fiche technique individuelle.
@@ -290,8 +289,7 @@ Elle possède des compétences de pistage, de survie, de collecte d'information,
 [[viz:recognition]]
 
 ### L'eau et l'océan
-
- Le Suiton est une capacité mais aussi une image récurrente : elle se nomme la fille de l'eau devant Shiro, associe son désir de liberté au déplacement et finit par comparer sa tâche à un océan impossible à vider. L'élément que Bakura contrôle dans ses combats devient la métaphore de ce qu'elle ne peut pas contrôler dans le monde.
+Le Suiton est une capacité mais aussi une image récurrente : elle se nomme la fille de l'eau devant Shiro, associe son désir de liberté au déplacement et finit par comparer sa tâche à un océan impossible à vider. L'élément que Bakura contrôle dans ses combats devient la métaphore de ce qu'elle ne peut pas contrôler dans le monde.
 
 ### Le corps et la frontière entre vivant et mort
 
