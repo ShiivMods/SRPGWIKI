@@ -13,8 +13,8 @@
       "importance": 8
     },
     {
-      "target": "shinji",
-      "name": "Shinji",
+      "target": "kitto-shinji",
+      "name": "Kitto Shinji",
       "description": "Ancien sensei et référence républicaine",
       "importance": 9
     },
@@ -157,7 +157,7 @@
       "targets": [
         "chikara-shisuta",
         "chikara-miya",
-        "shinji"
+        "kitto-shinji"
       ]
     },
     {
