@@ -59,3 +59,43 @@ test('navigation, tri et capacités connues sont présents dans le site génér�
  const eiko=readFileSync(new URL('kitto-eiko/index.html',fsDir),'utf8');
  assert.match(eiko,/Primum non nocere/);assert.match(eiko,/Kijiton/);
 });
+
+test('un mini-avatar canonique est partagé entre les fiches et les relations',()=>{
+ const target={id:'kitto-eiko',name:'Kitto Eiko',miniAvatar:'/assets/mini-avatars/kitto-eiko.webp'};
+ const registry=new Map([['kitto-eiko','/assets/mini-avatars/kitto-eiko.webp'],['kitto-hegi','/assets/mini-avatars/kitto-hegi.png']]);
+ const groups=[{label:'Famille',targets:['kitto-eiko','kitto-hegi','kitto-shizure']}];
+ const links=[{target:'kitto-eiko',name:'Kitto Eiko'},{target:'kitto-hegi',name:'Kitto Hegi'},{target:'kitto-shizure',name:'Kitto Shizure'}];
+ for(const id of ['kitto-kyoko','kitto-jiken']){
+  const html=relationsHeader({id,r:{groups,links}},[target],registry);
+  assert.match(html,/href="\/personnages\/kitto-eiko\/"[^]*src="\/assets\/mini-avatars\/kitto-eiko.webp"/);
+  assert.match(html,/src="\/assets\/mini-avatars\/kitto-hegi.png"/);
+  assert.doesNotMatch(html,/href="\/personnages\/kitto-hegi\//);
+  assert.match(html,/class="mini-missing"[^>]*>KS<\/span>/);
+ }
+});
+
+import {mkdtempSync,mkdirSync,writeFileSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import path from 'node:path';
+import {loadSecondary,renderSecondary} from './secondary.mjs';
+test('une fiche secondaire utilise le mini-avatar canonique et reste accessible par les relations',async()=>{
+ const root=mkdtempSync(path.join(tmpdir(),'srpg-secondary-'));
+ try{
+  mkdirSync(path.join(root,'data','secondary-characters'),{recursive:true});
+  mkdirSync(path.join(root,'assets','avatars'),{recursive:true});
+  const data={id:'exemple-secondaire',name:'Exemple secondaire',aliases:[],age:'25 ans',summary:'Rencontre avec Kitto Eiko.'};
+  writeFileSync(path.join(root,'data','secondary-characters',data.id+'.json'),JSON.stringify(data));
+  const primary=[{id:'kitto-eiko',name:'Kitto Eiko',aliases:[]}];
+  const minis=new Map([[data.id,'/assets/mini-avatars/exemple-secondaire.webp']]);
+  const secondary=await loadSecondary(root,primary,minis);
+  assert.equal(secondary.length,1);assert.equal(secondary[0].miniAvatar,minis.get(data.id));
+  const all=[...primary,...secondary];
+  const html=renderSecondary(secondary[0],all,()=>'<dt>Âge</dt><dd>25 ans</dd>',()=>{throw Error('Portrait inattendu')});
+  assert.match(html,/id="identite"/);assert.match(html,/id="resume"/);
+  assert.match(html,/class="secondary-mini"/);assert.match(html,/href="\/personnages\/kitto-eiko\//);
+  assert.doesNotMatch(html,/chart-data|Note narrative|capacites-connues/);
+  const related=relationsHeader({r:{groups:[{label:'Relations',targets:[data.id]}],links:[{target:data.id,name:data.name}]}},all,minis);
+  assert.match(related,/href="\/personnages\/exemple-secondaire\/"/);
+  assert.equal((await loadSecondary(root,all,minis)).length,0);
+ }finally{rmSync(root,{recursive:true,force:true});}
+});

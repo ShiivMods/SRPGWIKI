@@ -76,3 +76,12 @@ h1,h2,h3,h4,h5,h6{scroll-margin-top:0}
 .capability-note{font-size:.9rem;color:var(--muted)}
 .index-entry span{text-align:right}
 @media(max-width:780px){.profile-side{position:static;max-height:18rem}.masthead{padding-top:.6rem;padding-bottom:.25rem}header nav a{padding:.35rem 0}.index-entry span{text-align:left}.capabilities{grid-template-columns:1fr;gap:.1rem}.capabilities dt{border:0}.capabilities dd{padding-bottom:.65rem}}
+
+/* Fiches secondaires : identité compacte et résumé, hors catalogue principal. */
+.secondary-profile{max-width:850px;margin:0 auto}
+.secondary-identity{padding-bottom:1.2rem;border-bottom:1px solid var(--rule)}
+.secondary-identity h2{margin-top:1.2rem}
+.secondary-identity-main{display:flex;align-items:flex-start;gap:1.5rem;flex-wrap:wrap}
+.secondary-identity-main dl{margin:0;min-width:0;flex:1 1 200px}
+.secondary-identity-main dt:first-child{margin-top:0}
+.secondary-mini{width:100px;height:100px;object-fit:cover;border:1px solid var(--rule)}
