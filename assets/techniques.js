@@ -8,7 +8,7 @@
   function render(){
    const terms=norm(search.value).split(/\s+/).filter(Boolean);
    const filtered=cards.filter(c=>terms.every(t=>norm(c.dataset.search).includes(t))&&(!group.value||c.dataset.group===group.value)&&(!category.value||c.dataset.category===category.value)&&(!rank.value||c.dataset.rank===rank.value));
-   const byName=(a,b)=>a.dataset.name.localeCompare(b.dataset.name,'fr');filtered.sort((a,b)=>sort.value==='uses'?Number(b.dataset.count)-Number(a.dataset.count)||byName(a,b):sort.value==='users'?Number(b.dataset.users)-Number(a.dataset.users)||byName(a,b):byName(a,b));
+   const byName=(a,b)=>a.dataset.name.localeCompare(b.dataset.name,'fr');filtered.sort((a,b)=>sort.value==='rank'?Number(a.dataset.rankOrder)-Number(b.dataset.rankOrder)||byName(a,b):sort.value==='uses'?Number(b.dataset.count)-Number(a.dataset.count)||byName(a,b):sort.value==='users'?Number(b.dataset.users)-Number(a.dataset.users)||byName(a,b):byName(a,b));
    const max=Math.max(1,Math.ceil(filtered.length/size));page=Math.min(max,Math.max(1,page));
    const visible=filtered.slice((page-1)*size,page*size);for(const c of cards)c.hidden=true;
    for(const c of visible){c.hidden=false;grid.append(c);}
@@ -16,7 +16,7 @@
    get('empty').hidden=filtered.length!==0;pager.hidden=max===1;get('page').textContent='Page '+page+' / '+max;get('prev').disabled=page===1;get('next').disabled=page===max;
   }
   search.addEventListener('input',()=>{page=1;render();});for(const el of [group,category,rank,sort])el.addEventListener('change',()=>{if(el===group)syncCategories();page=1;render();});
-  get('reset').addEventListener('click',()=>{search.value=group.value=category.value=rank.value='';sort.value='name';syncCategories();page=1;render();});
+  get('reset').addEventListener('click',()=>{search.value=group.value=category.value=rank.value='';sort.value='rank';syncCategories();page=1;render();});
   for(const [k,delta] of [['prev',-1],['next',1]])get(k).addEventListener('click',()=>{page+=delta;render();root.scrollIntoView({block:'start'});});
   controls.hidden=false;results.hidden=false;syncCategories();render();
  }
