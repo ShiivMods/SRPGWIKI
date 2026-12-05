@@ -96,7 +96,7 @@ Dans une scène familiale, il tente de réconforter Rin, qui se tient à l'écar
 
 ### Reprendre et transformer Kumo (an -8)
 
-Masashi s'éloigne temporairement du pouvoir lorsque la situation personnelle et politique devient trop difficile. Hattori Reiko assume alors des responsabilités de remplacement. Leur confrontation révèle la persistance des divisions et les divergences relatives aux choix militaires du village. Masashi reconnaît chez lui une fidélité affective qui fait écho à la sienne. [Une tension au point culminant](#rp-819)
+Masashi s'éloigne temporairement du pouvoir lorsque la situation personnelle et politique devient trop difficile. Sa narration dément les rumeurs d'infidélité : il demeure profondément amoureux de Shizuka et souffre de son absence. Il dissimule sa disparition derrière l'annonce officielle d'un séjour de repos au domaine des femmes Hattori. Il ignore également où se trouvent ses enfants et envisage de renoncer au pouvoir, qu'il considère pourtant comme une responsabilité qu'il ne peut abandonner. Hattori Reiko assume alors des responsabilités de remplacement. Leur confrontation révèle la persistance des divisions et les divergences relatives aux choix militaires du village. Masashi reconnaît chez lui une fidélité affective qui fait écho à la sienne. [Une tension au point culminant](#rp-819)
 
 Lors de la nouvelle crise des Masques rouges, il affronte Reiko et Kazuna. La présence de Fumi parmi les opposants le surprend. Il refuse de reconnaître la version de Kazuna et évoque son propre affrontement avec Hatsuharu. Il conserve néanmoins une partie de ses adversaires en vie, préférant les intégrer à un projet d'unification plutôt que poursuivre une guerre intérieure sans terme.
 
@@ -278,7 +278,7 @@ Il reconnaît les dangers de son exploitation mais ne partage pas entièrement l
 
 ### Famille et héritage
 
-**Hattori Shizuka.** Sœur et épouse. Leur proximité naît dans un cadre dynastique que Masashi accepte malgré ses réserves. Sa disparition le bouleverse ; son retour et sa politique mettent leur relation à l'épreuve. Il lui attribue ultérieurement son empoisonnement.
+**Hattori Shizuka.** Sœur et épouse. Leur proximité naît dans un cadre dynastique que Masashi accepte malgré ses réserves. Son amour pour elle est explicitement affirmé dans la narration de sa période de retrait. Il cache sa disparition au public et peine à retrouver un sens à ses responsabilités. Son retour et sa politique mettent ensuite leur relation à l'épreuve. [Une tension au point culminant](#rp-819) Il lui attribue ultérieurement son empoisonnement.
 
 **Hattori Rin.** Fils et héritier auquel Masashi souhaite transmettre une confiance indépendante de ses aptitudes héréditaires. Sa disparition lors du Kakusei constitue un fardeau majeur dans les pensées de son père.
 

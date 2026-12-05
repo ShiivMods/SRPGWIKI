@@ -268,6 +268,10 @@ Cette décision prolonge la logique de l'affaire Yuko. Shirona agit d'abord dans
 
 ## Personnalité
 
+### L'amour comme puissance et vulnérabilité
+
+Lors d'une démonstration de ses illusions devant Kimino, Shirona prend l'apparence de son épouse. La réaction du Hokage lui fait percevoir son amour comme une force exceptionnelle mais également comme une vulnérabilité susceptible de causer sa perte. Cette pensée éclaire son rapport à la manipulation : les attachements d'autrui peuvent devenir des leviers de pouvoir. Elle ne permet pas de conclure à l'absence de sentiments chez Shirona elle-même. [Intervention de Shirona, message 16175](https://shinobi-rpg.ovh/topics/846)
+
 ### La valeur sociale et le goût du pouvoir
 
 Shirona accorde une importance considérable à la place qu'elle occupe au sein d'une institution. Son éducation aristocratique, ses possessions, son apparence et son aptitude à exercer une autorité constituent des éléments liés de son identité. Elle cherche à retrouver ces conditions lorsqu'elle les perd, que ce soit après la crise du gouvernement ou après le Kakusei.
