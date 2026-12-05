@@ -1,0 +1,35 @@
+{
+  "id": "chikara-sora",
+  "name": "Chikara Sora",
+  "aliases": [],
+  "clan": "Chikara",
+  "sex": "Féminin",
+  "age": "28 ans",
+  "height": "160 cm",
+  "weight": "47 kg",
+  "affiliation": "Konoha · Indépendante · Empire",
+  "rpsStudied": 23,
+  "status": "review",
+  "capabilities": [
+    [
+      "Affinités",
+      "Doton, Fūton et Katon."
+    ],
+    [
+      "Capacité clanique",
+      "Manipulation du chakra sous sa forme pure ; Chikara Bunshin no Jutsu."
+    ],
+    [
+      "Bukijutsu",
+      "Éventail géant (Kyodai Sensu), shuriken et kunai ; modification des trajectoires par le Fūton."
+    ],
+    [
+      "Ninjutsu",
+      "Murs, pics et transformations du terrain (Doton), Housenka no Jutsu (Katon), Kazetai no Jutsu (Fūton)."
+    ],
+    [
+      "Limite physique",
+      "Fragilité physique liée au chakra, difficultés en taijutsu ; préférence pour les moyennes et longues distances."
+    ]
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "links": [
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "description": "Partenaire politique et interlocutrice pour le destin du clan",
+      "importance": 9.5
+    },
+    {
+      "target": "kuromoku-tomohiko",
+      "name": "Kuromoku Tomohiko",
+      "description": "Dissident dont le témoignage remet en question l'avenir du clan",
+      "importance": 9.5
+    },
+    {
+      "target": "kirishitan-salomon",
+      "name": "Kirishitan Salomon",
+      "description": "Modèle spirituel et figure de mémoire",
+      "importance": 9
+    },
+    {
+      "target": "chikara-takumi",
+      "name": "Chikara Takumi",
+      "description": "Médecin et ami, confiance et découverte de la sensorialité",
+      "importance": 8
+    },
+    {
+      "target": "chikara-amoritia",
+      "name": "Chikara Amoritia",
+      "description": "Amie de longue date et lien vers Universa",
+      "importance": 7.5
+    },
+    {
+      "target": "uzumaki-universa",
+      "name": "Uzumaki Universa",
+      "description": "Interlocuteur sur la Racine et la fraternité",
+      "importance": 7.5
+    },
+    {
+      "target": "kirishitan-utsuro",
+      "name": "Kirishitan Utsuro",
+      "description": "Jeune membre du clan à accompagner",
+      "importance": 7.5
+    },
+    {
+      "target": "gaikotsu-mai",
+      "name": "Gaikotsu Mai",
+      "description": "Amie soutenue et protégée",
+      "importance": 8
+    },
+    {
+      "target": "chikara-heiwa",
+      "name": "Chikara Heiwa",
+      "description": "Hokage à l'origine de sa nomination",
+      "importance": 8
+    },
+    {
+      "target": "kitto-hegi",
+      "name": "Kitto Hegi",
+      "description": "Interlocutrice institutionnelle et divergence sur la monarchie",
+      "importance": 8.5
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "description": "Transmission aux jeunes et mission de recherche",
+      "importance": 7.5
+    },
+    {
+      "target": "kirishitan-saito",
+      "name": "Kirishitan Saïto",
+      "description": "Interlocuteur du débat sur l'intégration et l'Eden",
+      "importance": 7.5
+    },
+    {
+      "target": "kirishitan-kalia",
+      "name": "Kirishitan Kalia",
+      "description": "Déserteuse recherchée dans le cadre de l'amnistie",
+      "importance": 6.5
+    },
+    {
+      "target": "kirishitan-azami",
+      "name": "Kirishitan Azami",
+      "description": "Camarade de mission",
+      "importance": 6.5
+    },
+    {
+      "target": "gaikotsu-akiko",
+      "name": "Gaikotsu Akiko",
+      "description": "Camarade accompagnée en mission",
+      "importance": 7
+    }
+  ],
+  "groups": [
+    {
+      "label": "Amitiés",
+      "targets": [
+        "chikara-takumi",
+        "chikara-amoritia",
+        "uzumaki-universa",
+        "gaikotsu-mai"
+      ]
+    },
+    {
+      "label": "Clan et spiritualité",
+      "targets": [
+        "kirishitan-salomon",
+        "kirishitan-utsuro",
+        "kirishitan-saito",
+        "kuromoku-tomohiko",
+        "kirishitan-kalia"
+      ]
+    },
+    {
+      "label": "Konoha et politique",
+      "targets": [
+        "chikara-heiwa",
+        "kitto-nami",
+        "kitto-hegi"
+      ]
+    },
+    {
+      "label": "Transmission et missions",
+      "targets": [
+        "kitto-eiko",
+        "kirishitan-azami",
+        "gaikotsu-akiko"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "kitto-nami",
+      "label": "Nami",
+      "category": "Affectif",
+      "x": 100,
+      "y": 65
+    },
+    {
+      "target": "kuromoku-tomohiko",
+      "label": "Tomohiko",
+      "category": "Affectif",
+      "x": 520,
+      "y": 65
+    },
+    {
+      "target": "kirishitan-salomon",
+      "label": "Salomon",
+      "category": "Affectif",
+      "x": 100,
+      "y": 190
+    },
+    {
+      "target": "chikara-takumi",
+      "label": "Takumi",
+      "category": "Fondateur",
+      "x": 520,
+      "y": 190
+    },
+    {
+      "target": "chikara-amoritia",
+      "label": "Amoritia",
+      "category": "Fondateur",
+      "x": 100,
+      "y": 315
+    },
+    {
+      "target": "uzumaki-universa",
+      "label": "Universa",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 315
+    },
+    {
+      "target": "kirishitan-utsuro",
+      "label": "Utsuro",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 440
+    },
+    {
+      "target": "gaikotsu-mai",
+      "label": "Mai",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 440
+    }
+  ]
+}
