@@ -76,7 +76,7 @@ export function collectArchives(archives){
  return {version:1,observations:[...observations.values()],review:[...unresolved.values()]};
 }
 const baseAffinities=['doton','futon','katon','raiton','suiton'];
-const rareAffinities=['yoton','hyoton','mokuton','ranton','jiton','bakuton','shakuton','futton','kinton','onkyoton','hikariton','sumiton','kamiton','garasuton'];
+const rareAffinities=['yoton','hyoton','mokuton','ranton','jiton','bakuton','shakuton','futton','kinton','onkyoton','hikariton','sumiton','kamiton','garasuton','koton','deiton','shigaisenton'];
 export function classifyTechnique(t,clans=[]){
  const raw=key(t.category).replace(/[-_]+/g,' ').replace(/\s+/g,' '),name=key(t.name).replace(/[-_]+/g,' ');
  const variant=raw==='katon hito'?'Hito':raw==='katon shiro'||/^\[u\]\s*katon shiro$|^katon shiro$/.test(name)?'Shiro':raw==='katon'?'Classique':null;
