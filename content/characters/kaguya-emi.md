@@ -396,7 +396,7 @@ Emi possède les capacités caractéristiques de son clan et a reçu une formati
 
 Son affinité pour la lave et la roche volcanique distingue Emi des autres Kaguya. Elle l'utilise notamment dans les confrontations avec Chūjitsu, Rissandora et les forces de Kumo. Elle peut aussi exploiter la roche et la chaleur pour faciliter certains déplacements ou aménager son environnement.
 
-La température anormalement élevée de son corps rend dangereux certains contacts physiques. Emi dissimule longtemps son pouvoir à Kiri, par crainte d'être considérée comme une arme par ses supérieurs. Les batailles à grande échelle montrent une capacité à modifier son environnement, mais aussi les contraintes liées aux réserves de chakra, à l'épuisement et aux capacités de ses adversaires.
+Avant le Kakusei, la température anormalement élevée de son corps rend certains contacts physiques dangereux. Dans le récit de l'an 8, Emi précise que le changement du chakra lors du Kakusei a mis fin à la brûlure constante de sa peau. Elle considère cela comme une libération intime ; le texte n'établit pas pour autant que toute manifestation thermique de son Yōton ait disparu. [Sombre Présage](#rp-3635) Emi dissimule longtemps son pouvoir à Kiri, par crainte d'être considérée comme une arme par ses supérieurs. Les batailles à grande échelle montrent une capacité à modifier son environnement, mais aussi les contraintes liées aux réserves de chakra, à l'épuisement et aux capacités de ses adversaires.
 
 ### Survie, mercenariat et commandement
 
