@@ -99,3 +99,36 @@ test('une fiche secondaire utilise le mini-avatar canonique et reste accessible 
   assert.equal((await loadSecondary(root,all,minis)).length,0);
  }finally{rmSync(root,{recursive:true,force:true});}
 });
+
+import {runInNewContext} from 'node:vm';
+test('les articles principaux et secondaires proposent un statut de lecture, sans ajouter les secondaires au catalogue',()=>{
+ const index=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');
+ assert.match(index,/data-reading-entry="kitto-kyoko"/);
+ assert.doesNotMatch(index,/data-reading-entry="rihatsu-minori"/);
+ for(const id of ['kitto-kyoko','rihatsu-minori']){
+  const html=readFileSync(new URL('../dist/personnages/'+id+'/index.html',import.meta.url),'utf8');
+  assert.equal((html.match(new RegExp('data-read-id="'+id+'"','g'))||[]).length,2);
+  assert.match(html,/src="\/assets\/reading.js"/);
+ }
+});
+test('le statut lu est réversible, persistant et synchronisé dans le navigateur',()=>{
+ const script=readFileSync(new URL('../assets/reading.js',import.meta.url),'utf8');
+ const storage=new Map();
+ function mount(id,disabled=false){
+  const button=()=>({dataset:{readId:id},hidden:true,nextElementSibling:{},setAttribute(k,v){this[k]=v;},addEventListener(k,fn){this[k]=fn;}});
+  const buttons=[button(),button()], indicator={},entry={dataset:{readingEntry:id},querySelector:()=>indicator},progress={},events={};
+  runInNewContext(script,{document:{querySelectorAll:s=>s.startsWith('.read-toggle')?buttons:[entry],querySelector:()=>progress},localStorage:{getItem:k=>{if(disabled)throw Error('disabled');return storage.get(k)??null;},setItem:(k,v)=>{if(disabled)throw Error('disabled');storage.set(k,v);}},window:{addEventListener:(k,fn)=>events[k]=fn}});
+  return {buttons,indicator,progress,events};
+ }
+ const a=mount('kitto-kyoko');
+ assert.equal(a.buttons[0]['aria-pressed'],'false');
+ a.buttons[0].click();
+ assert.equal(a.buttons[1]['aria-pressed'],'true');assert.equal(a.progress.textContent,'1 / 1 articles lus');
+ const b=mount('kitto-kyoko');assert.equal(b.buttons[0]['aria-pressed'],'true');
+ const c=mount('rihatsu-minori');assert.equal(c.buttons[0]['aria-pressed'],'false');c.buttons[0].click();
+ b.buttons[1].click();a.events.storage({key:'srpgwiki:read:v1'});
+ assert.equal(a.buttons[0]['aria-pressed'],'false');assert.equal(a.indicator.hidden,true);
+ assert.equal(mount('rihatsu-minori').buttons[0]['aria-pressed'],'true');
+ const d=mount('kitto-eiko',true);d.buttons[0].click();
+ assert.equal(d.buttons[1]['aria-pressed'],'true');assert.match(d.buttons[0].nextElementSibling.textContent,/indisponible/);
+});

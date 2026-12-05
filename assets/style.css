@@ -85,3 +85,15 @@ h1,h2,h3,h4,h5,h6{scroll-margin-top:0}
 .secondary-identity-main dl{margin:0;min-width:0;flex:1 1 200px}
 .secondary-identity-main dt:first-child{margin-top:0}
 .secondary-mini{width:100px;height:100px;object-fit:cover;border:1px solid var(--rule)}
+
+/* Statut de lecture local */
+.read-control{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin:0 0 1.15rem}
+.reading>.read-control:last-child{margin:2rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
+.read-toggle{font:600 .85rem/1.5 system-ui,sans-serif;cursor:pointer;background:var(--panel);color:var(--accent);border:1px solid var(--rule);border-radius:3px;padding:.5rem .85rem}
+.read-toggle:hover{border-color:var(--accent)}
+.read-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.read-toggle[aria-pressed="true"]{color:#315c45;border-color:#78927c;background:#edf1e8}
+.read-feedback,.reading-progress{font:.82rem/1.5 system-ui,sans-serif;color:var(--muted)}
+.index-name{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap;min-width:0}
+.index-name .read-indicator{font:600 .75rem system-ui;color:#315c45;white-space:nowrap}
+.read-toggle[hidden],.read-indicator[hidden],.reading-progress[hidden]{display:none}
