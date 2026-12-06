@@ -1,0 +1,62 @@
+[
+  {
+    "id": "2279",
+    "title": "Petite visite",
+    "url": "https://shinobi-rpg.ovh/2279/p1/petite-visite.html",
+    "year": -5,
+    "dateStatus": "probable",
+    "era": "Ère I",
+    "postsStudied": 7,
+    "dateNote": "Recoupement avec les retrouvailles de Rin ; Petite visite précède immédiatement le sujet 2273."
+  },
+  {
+    "id": "2273",
+    "title": "On ne choisit pas sa famille.",
+    "url": "https://shinobi-rpg.ovh/2273/p1/on-ne-choisit-pas-sa-famille.html",
+    "year": -5,
+    "dateStatus": "recoupee",
+    "era": "Ère I",
+    "postsStudied": 6,
+    "dateNote": "Recoupement avec les retrouvailles de Rin ; Petite visite précède immédiatement le sujet 2273."
+  },
+  {
+    "id": "3579",
+    "title": "Un secret révélé ; Les dangers de l'Empire",
+    "url": "https://shinobi-rpg.ovh/3579/p1/un-secret-revele-les-dangers-de-l-empire.html",
+    "year": 0,
+    "dateStatus": "probable",
+    "era": "Ère II",
+    "postsStudied": 1,
+    "dateNote": "Douze ans dans la narration de Sakurako ; repère déduit de l'âge de vingt ans en an 8."
+  },
+  {
+    "id": "3591",
+    "title": "Le poids de l’encre",
+    "url": "https://shinobi-rpg.ovh/3591/p1/le-poids-de-l-encre.html",
+    "year": 8,
+    "dateStatus": "recoupee",
+    "era": "Ère III",
+    "postsStudied": 8,
+    "dateNote": "An 8 recoupé avec Le poids de l’encre (Masashi/Borodari) ; repas et Matsuri dans la continuité de la même visite."
+  },
+  {
+    "id": "3601",
+    "title": "Repas empirique",
+    "url": "https://shinobi-rpg.ovh/3601/p1/repas-empirique.html",
+    "year": 8,
+    "dateStatus": "recoupee",
+    "era": "Ère III",
+    "postsStudied": 3,
+    "dateNote": "An 8 recoupé avec Le poids de l’encre (Masashi/Borodari) ; repas et Matsuri dans la continuité de la même visite."
+  },
+  {
+    "id": "3612",
+    "title": "Un parfum de cerise",
+    "url": "https://shinobi-rpg.ovh/3612/p1/un-parfum-de-cerise.html",
+    "year": 8,
+    "dateStatus": "recoupee",
+    "era": "Ère III",
+    "postsStudied": 2,
+    "dateNote": "An 8 recoupé avec Le poids de l’encre (Masashi/Borodari) ; repas et Matsuri dans la continuité de la même visite."
+  }
+]

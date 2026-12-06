@@ -1,0 +1,44 @@
+{
+  "id": "hattori-chizue",
+  "name": "Hattori Chizue",
+  "aliases": [
+    "Reine",
+    "Impératrice",
+    "Chichi"
+  ],
+  "sex": "Féminin",
+  "age": "20 ans",
+  "height": "161 cm",
+  "weight": "46 kg",
+  "clan": "Hattori",
+  "affiliation": "Kumo",
+  "affiliationNote": "Royaume Hattori / monarchie de Kumo ; le texte emploie aussi République Hattori pour le territoire. Relation de dépendance envers Teikoku, pas d'annexion complète attestée.",
+  "nindo": "Non renseigné",
+  "role": "Souveraine de Kumo ; fille de Masashi et Shizuka, sœur cadette de Rin",
+  "lifeStatus": "Vivante dans les derniers RPs de l'export",
+  "status": "review",
+  "rpsStudied": 6,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1263/Hattori_Chizue",
+  "capabilities": [
+    [
+      "Futon",
+      "Kuuyu no Jutsu : deux déclarations en RP."
+    ],
+    [
+      "Hattori",
+      "Dokukumo no Jutsu : une déclaration ; poison gazeux, également décrit sans déclaration dans Petite visite."
+    ],
+    [
+      "Taijutsu",
+      "Déplacement ninja : une déclaration."
+    ],
+    [
+      "Renseignement et diplomatie",
+      "Exploitation des archives de Rin, réseau d'espions de Kumo, négociation et analyse politique."
+    ],
+    [
+      "Limites",
+      "Absence de Raiton selon ses propres propos ; entraînement spirituel difficile après le Kakusei. Aucune maîtrise nouvelle extrapolée."
+    ]
+  ]
+}

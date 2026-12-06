@@ -318,6 +318,24 @@
       "addedOwn": 33,
       "newTechniques": 12,
       "parseErrors": []
+    },
+    {
+      "name": "Hattori Chizue",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-06T03:40:21.068Z",
+      "topics": 6,
+      "pages": 9,
+      "messages": 77,
+      "ownMessages": 27,
+      "indexAnchorsMissing": [],
+      "exportErrors": 3,
+      "exportComplete": false,
+      "declarations": 10,
+      "ownDeclarations": 4,
+      "added": 2,
+      "addedOwn": 0,
+      "newTechniques": 1,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4478,6 +4496,13 @@
       "name": "Mokukopi no Jutsu",
       "rank": "Rang C",
       "description": "Cette technique est beaucoup plus puissante que la plupart des autres techniques de clonage, le Moku Bunshin ne disparaît pas une fois touché. Il n'est possible que d'en créer un simultanément. La racine servant de lien entre l'utilisateur et le clone semble être l'énorme défaut de ce jutsu."
+    },
+    {
+      "id": "1089",
+      "category": "Tanuki",
+      "name": "Kyūai no gishiki",
+      "rank": "Rang C",
+      "description": "Un Tanuki ninja possède un organe qui n'est pas présent chez un individu normal. En y injectant du Chakra, l'animal peut produire une lumière dans son ventre. Jutsu généralement utilisé pour communiquer à grande distance en écrivant sur son ventre. En ouvrant la bouche et en inspirant de l'air, le Tanuki peut modeler temporairement la taille de son ventre (2 secondes et de façon modérée) Les mâles usent généralement de cette technique lors des parades nuptiales ! ;)"
     }
   ],
   "observations": [
@@ -38932,6 +38957,28 @@
       "url": "https://shinobi-rpg.ovh/1030/p1/entrainement-en-pleine-nature.html#Msg14150",
       "year": null,
       "techniqueId": "278"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "24436",
+      "url": "https://shinobi-rpg.ovh/2279/p1/petite-visite.html#Msg24436",
+      "year": null,
+      "techniqueId": "1089"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "24450",
+      "url": "https://shinobi-rpg.ovh/2279/p1/petite-visite.html#Msg24450",
+      "year": null,
+      "techniqueId": "1144"
     }
   ],
   "review": []

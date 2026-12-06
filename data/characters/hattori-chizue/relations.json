@@ -1,0 +1,150 @@
+{
+  "links": [
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 10,
+      "description": "Père ; tendresse du souvenir, blessure de l'absence et de la préférence ressentie pour Rin ; confrontation en an 8, culpabilité et rupture politique."
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Hidetakadan Borodari",
+      "importance": 10,
+      "description": "Empereur de Teikoku ; partenaire imposé et menace pour l'autonomie de Kumo. Organise l'épreuve de fidélité et contrôle le calendrier du contrat."
+    },
+    {
+      "target": "hattori-rin",
+      "name": "Hattori Rin",
+      "importance": 9.7,
+      "description": "Frère aimé puis rival autour des attentes claniques ; héritier mâle disparu, son rapport sur l'infection devient une ressource diplomatique."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 9.4,
+      "description": "Mère ; impose l'apprentissage du poison, modèle de pouvoir et source de mystères ; Chizue évoque l'ancien règne avec nostalgie."
+    },
+    {
+      "target": "hattori-shina",
+      "name": "Hattori Shina",
+      "importance": 9.3,
+      "description": "Protectrice et conseillère ; rappelle la nécessité de paraître forte et de se détacher du père, tout en tendant un mouchoir à la reine."
+    },
+    {
+      "target": "hattori-sakurako",
+      "name": "Hattori Sakurako",
+      "importance": 9,
+      "description": "Grand-mère ; protège l'enfant dans un sanctuaire et décide de la guider vers le trône après sa déclaration à douze ans."
+    },
+    {
+      "target": "tanuki-tiny",
+      "name": "Tanuki Tiny",
+      "importance": 8.6,
+      "description": "Première complice de jeu documentée ; protection réciproque, puis blessure involontaire au cours du jeu avec Rin et rupture."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 8.7,
+      "description": "Source de renseignements sur Borodari et un ancien Kenketsu ; référence de diplomatie, mentionnée par les interlocuteurs, sans rencontre directe dans ces six sujets."
+    },
+    {
+      "target": "hattori-ryoku",
+      "name": "Hattori Ryoku",
+      "importance": 7.2,
+      "description": "Évoqué au sujet de la cogérance du Sud ; Chizue critique son jugement malgré sa force physique."
+    },
+    {
+      "target": "gouvernante-miwaku",
+      "name": "Gouvernante Miwaku",
+      "importance": 7.9,
+      "description": "Chargée de l'éducation au palais ; restrictions, livres, punitions et protection indirecte. Nom non fourni."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Affectif",
+      "targets": [
+        "hattori-masashi",
+        "hattori-rin",
+        "tanuki-tiny"
+      ]
+    },
+    {
+      "label": "Politique",
+      "targets": [
+        "hidetakadan-borodari",
+        "hattori-shina",
+        "miwaku-kazuko",
+        "hattori-ryoku"
+      ]
+    },
+    {
+      "label": "Fondateur",
+      "targets": [
+        "hattori-shizuka",
+        "hattori-sakurako",
+        "gouvernante-miwaku"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Affectif",
+      "x": 310,
+      "y": 70
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "label": "Borodari",
+      "category": "Politique",
+      "x": 469,
+      "y": 137
+    },
+    {
+      "target": "hattori-rin",
+      "label": "Rin",
+      "category": "Affectif",
+      "x": 535,
+      "y": 300
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Fondateur",
+      "x": 469,
+      "y": 463
+    },
+    {
+      "target": "hattori-shina",
+      "label": "Shina",
+      "category": "Politique",
+      "x": 310,
+      "y": 530
+    },
+    {
+      "target": "hattori-sakurako",
+      "label": "Sakurako",
+      "category": "Fondateur",
+      "x": 151,
+      "y": 463
+    },
+    {
+      "target": "tanuki-tiny",
+      "label": "Tiny",
+      "category": "Affectif",
+      "x": 85,
+      "y": 300
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Politique",
+      "x": 151,
+      "y": 137
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9.3,
+    "Évolution idéologique": 9.5,
+    "Profondeur psychologique": 9.5,
+    "Qualité des relations": 9.3,
+    "Complexité morale": 9.6,
+    "Originalité": 9.2,
+    "Symbolisme": 9.7,
+    "Qualité d’écriture": 9.1,
+    "Intégration au lore": 9.5,
+    "Impact narratif": 9.3,
+    "Construction de l’arc narratif à ce jour": 9.3
+  },
+  "scoreProvenance": "Évaluation interprétative des douze critères communs, moyenne non pondérée ; les ellipses documentaires limitent la précision, sans pénaliser l'absence de conclusion ni le volume de RPs.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'enfant derrière les portes du palais",
+      "period": "Vers l'an -5",
+      "description": "Solitude, amitié avec Tiny, désir de retrouver Rin et poids de la légitimité clanique.",
+      "rps": 2
+    },
+    {
+      "id": "II",
+      "label": "La revendication de l'héritage",
+      "period": "Vers l'an 0, douze ans",
+      "description": "Isolement auprès de Sakurako, colère contre les siens, affirmation d'une ambition impériale.",
+      "rps": 1
+    },
+    {
+      "id": "III",
+      "label": "La reine sous contrainte",
+      "period": "An 8, vingt ans",
+      "description": "Survie de Kumo, diplomatie asymétrique, rejet du modèle paternel et culpabilité persistante.",
+      "rps": 3
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -5,
+      "dateStatus": "recoupee",
+      "values": {
+        "Besoin d'autonomie": 8,
+        "Attachement familial": 8,
+        "Pression du rôle": 7,
+        "Maîtrise de soi": 4
+      }
+    },
+    {
+      "era": "II",
+      "year": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin d'autonomie": 7,
+        "Attachement familial": 8,
+        "Pression du rôle": 9,
+        "Maîtrise de soi": 8
+      }
+    },
+    {
+      "era": "III",
+      "year": 8,
+      "dateStatus": "recoupee",
+      "values": {
+        "Besoin d'autonomie": 9,
+        "Attachement familial": 9,
+        "Pression du rôle": 10,
+        "Maîtrise de soi": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "heritage": {
+      "type": "flow",
+      "items": [
+        [
+          "L'enfant confinée",
+          "Fuir les obligations et retrouver les siens"
+        ],
+        [
+          "La sœur blessée",
+          "Être reconnue autrement que par le poison"
+        ],
+        [
+          "L'héritière",
+          "Revendiquer l'Empire à douze ans"
+        ],
+        [
+          "La reine",
+          "Préserver Kumo au prix des concessions"
+        ],
+        [
+          "Le souvenir",
+          "Refuser de perdre l'enfant qu'elle était"
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Loyauté au clan",
+          "Trahir les siens pour éviter leur disparition"
+        ],
+        [
+          "Souveraineté",
+          "Obéir à Teikoku pour préserver une marge d'action"
+        ],
+        [
+          "Force",
+          "Réprimer ses émotions tout en regrettant la tendresse perdue"
+        ]
+      ]
+    }
+  }
+}

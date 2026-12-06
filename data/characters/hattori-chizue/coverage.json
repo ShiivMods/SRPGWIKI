@@ -1,0 +1,85 @@
+{
+  "topics": 6,
+  "pages": 9,
+  "messages": 77,
+  "authoredMessages": 68,
+  "ownMessages": 27,
+  "scope": "Six sujets de l'index, neuf pages ; lecture des interventions personnelles et des échanges disponibles. Tous les ancrages de l'index sont présents. Les trois erreurs concernent les pages 3 de 2279, 2273 et 3591 ; impossible de certifier la couverture des pages refusées.",
+  "exportComplete": false,
+  "exportErrors": 3,
+  "indexAnchorsMissing": [],
+  "exportedAt": "2026-12-06T03:40:21.068Z",
+  "audit": [
+    {
+      "id": "2279",
+      "title": "Petite visite",
+      "year": -5,
+      "era": "I",
+      "ownMessages": 7,
+      "messages": 15,
+      "pages": 2,
+      "exportErrors": 1,
+      "contribution": "Fuite de la gouvernante, rencontre avec Tiny, entraide et jeu ; se laisse reprendre pour protéger sa nouvelle amie."
+    },
+    {
+      "id": "2273",
+      "title": "On ne choisit pas sa famille.",
+      "year": -5,
+      "era": "I",
+      "ownMessages": 6,
+      "messages": 24,
+      "pages": 2,
+      "exportErrors": 1,
+      "contribution": "Retrouvailles avec Rin ; solitude, rejet du rôle imposé, rivalité des affinités, poison et rupture du jeu."
+    },
+    {
+      "id": "3579",
+      "title": "Un secret révélé ; Les dangers de l'Empire",
+      "year": 0,
+      "era": "II",
+      "ownMessages": 1,
+      "messages": 3,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "À douze ans, confrontée aux secrets de Shizuka et à son éloignement, revendique l'Empire ; Sakurako décide de la guider."
+    },
+    {
+      "id": "3591",
+      "title": "Le poids de l’encre",
+      "year": 8,
+      "era": "III",
+      "ownMessages": 8,
+      "messages": 17,
+      "pages": 2,
+      "exportErrors": 1,
+      "contribution": "Voyage diplomatique, contrat perçu comme piège, retrouvaille avec Masashi privé de chakra, rupture idéologique et jugement annoncé."
+    },
+    {
+      "id": "3601",
+      "title": "Repas empirique",
+      "year": 8,
+      "era": "III",
+      "ownMessages": 3,
+      "messages": 6,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "Négociation avec Borodari, renseignement sur les anomalies à l'Ouest, rébellion, cogérance et espionnage du Sud."
+    },
+    {
+      "id": "3612",
+      "title": "Un parfum de cerise",
+      "year": 8,
+      "era": "III",
+      "ownMessages": 2,
+      "messages": 3,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "Souvenir des épaules paternelles, culpabilité, conseils de Shina et volonté de récupérer les droits de Kumo."
+    }
+  ],
+  "techniques": {
+    "ownDeclarations": 4,
+    "ownDistinctTechniques": 3,
+    "archiveDeclarations": 10
+  }
+}
