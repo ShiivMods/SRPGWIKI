@@ -246,6 +246,24 @@
       "addedOwn": 66,
       "newTechniques": 3,
       "parseErrors": []
+    },
+    {
+      "name": "Gaikotsu Akiko",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-06T01:36:47.869Z",
+      "topics": 32,
+      "pages": 59,
+      "messages": 550,
+      "ownMessages": 119,
+      "indexAnchorsMissing": [],
+      "exportErrors": 14,
+      "exportComplete": false,
+      "declarations": 234,
+      "ownDeclarations": 38,
+      "added": 50,
+      "addedOwn": 18,
+      "newTechniques": 8,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4182,6 +4200,62 @@
       "name": "Shintō shita abura yogore no Jutsu",
       "rank": "Rang C",
       "description": "L’utilisateur sécrète un jet d’huile sur son adversaire. Si celui-ci est touché il, pourra être pister par l’Abura. Pour pouvoir se débarrasser de cette tâche visqueuse, la victime devra se rendre au bord d’un point d’eau pour chauffer cette-même eau ou une source d’eau chaude."
+    },
+    {
+      "id": "1511",
+      "category": "Taijutsu",
+      "name": "Marche sur l'eau approximative",
+      "rank": "Rang D",
+      "description": "L'utilisateur court en concentrant de l'énergie spirituelle dans ses pieds, lui permettant ainsi de courir temporairement sur l'eau (moins de deux minutes). Le Shinobi doit être en mouvement constant à plus de 14km/h."
+    },
+    {
+      "id": "1517",
+      "category": "Taijutsu",
+      "name": "Marche sur l'eau parfaite",
+      "rank": "Rang C",
+      "description": "Le Shinobi peut marcher sur l'eau en défiant totalement les lois de la logique ! Contrairement à la \"Marche sur l'eau approximative\", le Shinobi peut librement se mouvoir sur l'eau sans craindre une quelconque limite de temps. Il n'est pas obligé de concentrer son Chakra aux pieds. Un utilisateur sous l'eau peut concentrer son chakra sur ses mains ou toute autre partie de son corps qui fait contact avec la surface de l'eau pour ensuite grimper au sommet de l'eau comme s'il s'échappait d'une piscine. Cette technique exige de l'énergie spirituelle, mais pas de mudra."
+    },
+    {
+      "id": "930",
+      "category": "Minashigo",
+      "name": "[HS] Réacteur offensif",
+      "rank": "Rang B",
+      "description": "Un véritable réacteur à Chakra se développe à l'arrière d'un membre de Shinobi, lui permettant de donner un coup surpuissant. Cette technique ne nécessite aucun mudra, mais consomme une certaine quantité de Chakra."
+    },
+    {
+      "id": "938",
+      "category": "Minashigo",
+      "name": "Buki-setsu kyōdan no Jutsu",
+      "rank": "Rang C",
+      "description": "Mode \"Hageshī sentō\" ou non, le ninja peut ajouter de la chaire à son avant-bras pour en faire une arme. Sous forme normale, il doit composer des mudras pour cela."
+    },
+    {
+      "id": "941",
+      "category": "Minashigo",
+      "name": "Kikku no Jutsu",
+      "rank": "Rang B",
+      "description": "En mode Hageshī sentō ou non, l'utilisateur est capable de créer des propulseurs derrière un bras afin d'augmenter la puissance de ses coups. Ce jutsu consomme de l'énergie à chaque propulsion, mais il peut vous permettre d'offrir plus de puissance à vos attaques. Sans le mode activé, le Shinobi doit effectuer plusieurs mudras pour l'activation et un pour la désactivation."
+    },
+    {
+      "id": "1660",
+      "category": "Kenjutsu",
+      "name": "Ni no Kata : Mizu Guruma",
+      "rank": "Souffle",
+      "description": "L’utilisateur saute et tourne verticalement dans les airs tout en libérant une attaque fluide dans un mouvement circulaire. Un filet d'eau se sépare alors de la lame et semble augmenter la distance de tranchage le temps de la tentative. L'individu peut s'en servir pour diminuer des dégâts de chute."
+    },
+    {
+      "id": "1664",
+      "category": "Kenjutsu",
+      "name": "Roku no Kata : Nejire Uzu",
+      "rank": "Souffle",
+      "description": "L’utilisateur tord férocement le haut et le bas de son corps, créant un tourbillon d’air qui coupe tout ce qui est pris dedans. Son effet et son efficacité sont accrus sous l’eau, où l’utilisateur peut attirer l’eau autour de son arme pour améliorer ses coups."
+    },
+    {
+      "id": "209",
+      "category": "Irou Jutsu",
+      "name": "Janna no Jutsu",
+      "rank": "Rang A",
+      "description": "Un chakra vert émane du ninja médecin, formant un dôme d'un diamètre de 5 mètres autour de lui. Les blessures légères de toutes les personnes présentes dans la zone sont soignées. Cette technique nécessite une série de mudras, une canalisation de 45 secondes et l'immobilisation de son utilisateur. Elle consomme énormément de chakra, mais elle peut-être utilisée sur la durée si les réserves d'énergie du médecin le permettent. En gonflant sa consommation de chakra, l'utilisateur peut agrandir la zone d'application du jutsu."
     }
   ],
   "observations": [
@@ -34676,6 +34750,556 @@
       "url": "https://shinobi-rpg.ovh/3028/p2/gardien-et-braconniers.html#Msg32748",
       "year": null,
       "techniqueId": "842"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Tetsuko",
+        "profileId": "1282"
+      },
+      "message": "25573",
+      "url": "https://shinobi-rpg.ovh/2381/p1/ma-meilleure-amie-3.html#Msg25573",
+      "year": null,
+      "techniqueId": "70"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Tetsuko",
+        "profileId": "1282"
+      },
+      "message": "25573",
+      "url": "https://shinobi-rpg.ovh/2381/p1/ma-meilleure-amie-3.html#Msg25573",
+      "year": null,
+      "techniqueId": "1070"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "25636",
+      "url": "https://shinobi-rpg.ovh/2381/p1/ma-meilleure-amie-3.html#Msg25636",
+      "year": null,
+      "techniqueId": "1307"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Tetsuko",
+        "profileId": "1282"
+      },
+      "message": "31410",
+      "url": "https://shinobi-rpg.ovh/2935/p1/cocktails-plage-et-piscine.html#Msg31410",
+      "year": null,
+      "techniqueId": "1511"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "31828",
+      "url": "https://shinobi-rpg.ovh/2935/p1/cocktails-plage-et-piscine.html#Msg31828",
+      "year": null,
+      "techniqueId": "118"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "31995",
+      "url": "https://shinobi-rpg.ovh/2935/p2/cocktails-plage-et-piscine.html#Msg31995",
+      "year": null,
+      "techniqueId": "1361"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Tetsuko",
+        "profileId": "1282"
+      },
+      "message": "33541",
+      "url": "https://shinobi-rpg.ovh/2935/p2/cocktails-plage-et-piscine.html#Msg33541",
+      "year": null,
+      "techniqueId": "1517"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "34640",
+      "url": "https://shinobi-rpg.ovh/3197/p1/du-sang-ou-un-sort.html#Msg34640",
+      "year": null,
+      "techniqueId": "1482"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "34811",
+      "url": "https://shinobi-rpg.ovh/3197/p1/du-sang-ou-un-sort.html#Msg34811",
+      "year": null,
+      "techniqueId": "930"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "34811",
+      "url": "https://shinobi-rpg.ovh/3197/p1/du-sang-ou-un-sort.html#Msg34811",
+      "year": null,
+      "techniqueId": "936"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "34811",
+      "url": "https://shinobi-rpg.ovh/3197/p1/du-sang-ou-un-sort.html#Msg34811",
+      "year": null,
+      "techniqueId": "943"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "34811",
+      "url": "https://shinobi-rpg.ovh/3197/p1/du-sang-ou-un-sort.html#Msg34811",
+      "year": null,
+      "techniqueId": "944"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "34906",
+      "url": "https://shinobi-rpg.ovh/3197/p1/du-sang-ou-un-sort.html#Msg34906",
+      "year": null,
+      "techniqueId": "430"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "34906",
+      "url": "https://shinobi-rpg.ovh/3197/p1/du-sang-ou-un-sort.html#Msg34906",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "34906",
+      "url": "https://shinobi-rpg.ovh/3197/p1/du-sang-ou-un-sort.html#Msg34906",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "34906",
+      "url": "https://shinobi-rpg.ovh/3197/p1/du-sang-ou-un-sort.html#Msg34906",
+      "year": null,
+      "techniqueId": "842"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "34975",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg34975",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "34978",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg34978",
+      "year": null,
+      "techniqueId": "930"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "34978",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg34978",
+      "year": null,
+      "techniqueId": "934"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "34978",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg34978",
+      "year": null,
+      "techniqueId": "936"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "34978",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg34978",
+      "year": null,
+      "techniqueId": "938"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "34978",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg34978",
+      "year": null,
+      "techniqueId": "939"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "34978",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg34978",
+      "year": null,
+      "techniqueId": "941"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "34978",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg34978",
+      "year": null,
+      "techniqueId": "944"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "35035",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35035",
+      "year": null,
+      "techniqueId": "1482"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "35035",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35035",
+      "year": null,
+      "techniqueId": "1658"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "35035",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35035",
+      "year": null,
+      "techniqueId": "1660"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35041",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35041",
+      "year": null,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "35062",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35062",
+      "year": null,
+      "techniqueId": "934"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "35062",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35062",
+      "year": null,
+      "techniqueId": "936"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "35062",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35062",
+      "year": null,
+      "techniqueId": "938"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "35062",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35062",
+      "year": null,
+      "techniqueId": "939"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "35062",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35062",
+      "year": null,
+      "techniqueId": "944"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "35110",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35110",
+      "year": null,
+      "techniqueId": "1664"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "35168",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35168",
+      "year": null,
+      "techniqueId": "934"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "35168",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35168",
+      "year": null,
+      "techniqueId": "936"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "35176",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35176",
+      "year": null,
+      "techniqueId": "1422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Maïko",
+        "profileId": "1525"
+      },
+      "message": "35192",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35192",
+      "year": null,
+      "techniqueId": "936"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35210",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35210",
+      "year": null,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35210",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35210",
+      "year": null,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35210",
+      "url": "https://shinobi-rpg.ovh/3197/p2/du-sang-ou-un-sort.html#Msg35210",
+      "year": null,
+      "techniqueId": "663"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "35213",
+      "url": "https://shinobi-rpg.ovh/3197/p3/du-sang-ou-un-sort.html#Msg35213",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "35213",
+      "url": "https://shinobi-rpg.ovh/3197/p3/du-sang-ou-un-sort.html#Msg35213",
+      "year": null,
+      "techniqueId": "1658"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "35213",
+      "url": "https://shinobi-rpg.ovh/3197/p3/du-sang-ou-un-sort.html#Msg35213",
+      "year": null,
+      "techniqueId": "1663"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35227",
+      "url": "https://shinobi-rpg.ovh/3197/p3/du-sang-ou-un-sort.html#Msg35227",
+      "year": null,
+      "techniqueId": "209"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "35318",
+      "url": "https://shinobi-rpg.ovh/3261/p1/une-nouvelle-epine.html#Msg35318",
+      "year": null,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Shimazu",
+        "profileId": "212"
+      },
+      "message": "35328",
+      "url": "https://shinobi-rpg.ovh/3261/p1/une-nouvelle-epine.html#Msg35328",
+      "year": null,
+      "techniqueId": "67"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Shimazu",
+        "profileId": "212"
+      },
+      "message": "35328",
+      "url": "https://shinobi-rpg.ovh/3261/p1/une-nouvelle-epine.html#Msg35328",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Shimazu",
+        "profileId": "212"
+      },
+      "message": "35328",
+      "url": "https://shinobi-rpg.ovh/3261/p1/une-nouvelle-epine.html#Msg35328",
+      "year": null,
+      "techniqueId": "1464"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Akiko",
+        "profileId": "708"
+      },
+      "message": "39106",
+      "url": "https://shinobi-rpg.ovh/3620/p1/le-reveil-de-natsumi.html#Msg39106",
+      "year": null,
+      "techniqueId": "1361"
     }
   ],
   "review": []

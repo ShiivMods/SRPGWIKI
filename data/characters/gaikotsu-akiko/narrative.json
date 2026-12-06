@@ -1,0 +1,200 @@
+{
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9.3,
+    "Évolution idéologique": 9.2,
+    "Profondeur psychologique": 9.5,
+    "Qualité des relations": 9.3,
+    "Complexité morale": 9.4,
+    "Originalité": 9.4,
+    "Symbolisme": 9.4,
+    "Qualité d’écriture": 8.8,
+    "Intégration au lore": 9.3,
+    "Impact narratif": 9.1,
+    "Construction de l’arc narratif à ce jour": 9.2
+  },
+  "scoreProvenance": "Évaluation interprétative fondée sur les scènes disponibles ; douze critères non pondérés, sans pénaliser une absence de fin. Les années 1 à 5 restent non documentées dans cet export.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'enfant recueillie",
+      "period": "Ans -6 à -5 (probables)",
+      "description": "Adoption, cauchemars, famille et désir de devenir une héroïne.",
+      "rps": 4
+    },
+    {
+      "id": "II",
+      "label": "La princesse autoproclamée",
+      "period": "An -5 (probable)",
+      "description": "Ambition clanique, amitié avec Tetsuko, premières missions et pouvoir caché.",
+      "rps": 8
+    },
+    {
+      "id": "III",
+      "label": "Apprendre à devenir kunoichi",
+      "period": "Ans -4 à -2 (recoupements partiels)",
+      "description": "Secours, entraînement, Eikichi, Nami et Hikaru ; les limites de l'héroïsme.",
+      "rps": 7
+    },
+    {
+      "id": "IV",
+      "label": "Le monstre dans le miroir",
+      "period": "An -1 (probable)",
+      "description": "Mort de Maïko, crise contre Kanashisa et examen du subconscient.",
+      "rps": 5
+    },
+    {
+      "id": "V",
+      "label": "Survivre à sa propre puissance",
+      "period": "An 0",
+      "description": "Confrontation des réceptacles, intervention de Hao, culpabilité et recherche de soi.",
+      "rps": 4
+    },
+    {
+      "id": "VI",
+      "label": "Le refuge et la sœur de cœur",
+      "period": "Ans 6 à 7 (probables)",
+      "description": "Survie insulaire, Natsumi, phénomènes d'éclipse et recherche de secours.",
+      "rps": 3
+    },
+    {
+      "id": "VII",
+      "label": "Protéger à la manière d'Hinae",
+      "period": "An 8 (probable)",
+      "description": "Fuite, disparition de la protection maternelle, confiance contrainte et nouvelle responsabilité.",
+      "rps": 1
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -6,
+      "values": {
+        "Besoin de protéger": 9,
+        "Assurance affichée": 8,
+        "Crainte de perdre son identité": 3,
+        "Responsabilité assumée": 5
+      }
+    },
+    {
+      "era": "II",
+      "year": -5,
+      "values": {
+        "Besoin de protéger": 9,
+        "Assurance affichée": 9,
+        "Crainte de perdre son identité": 3,
+        "Responsabilité assumée": 6
+      }
+    },
+    {
+      "era": "III",
+      "year": -4,
+      "values": {
+        "Besoin de protéger": 8,
+        "Assurance affichée": 8,
+        "Crainte de perdre son identité": 5,
+        "Responsabilité assumée": 7
+      }
+    },
+    {
+      "era": "III",
+      "year": -2,
+      "values": {
+        "Besoin de protéger": 8,
+        "Assurance affichée": 7,
+        "Crainte de perdre son identité": 5,
+        "Responsabilité assumée": 7
+      }
+    },
+    {
+      "era": "IV",
+      "year": -1,
+      "values": {
+        "Besoin de protéger": 8,
+        "Assurance affichée": 3,
+        "Crainte de perdre son identité": 10,
+        "Responsabilité assumée": 8
+      }
+    },
+    {
+      "era": "V",
+      "year": 0,
+      "values": {
+        "Besoin de protéger": 9,
+        "Assurance affichée": 3,
+        "Crainte de perdre son identité": 9,
+        "Responsabilité assumée": 7
+      }
+    },
+    {
+      "era": "VI",
+      "year": 6,
+      "values": {
+        "Besoin de protéger": 9,
+        "Assurance affichée": 2,
+        "Crainte de perdre son identité": 8,
+        "Responsabilité assumée": 8
+      }
+    },
+    {
+      "era": "VI",
+      "year": 7,
+      "values": {
+        "Besoin de protéger": 9,
+        "Assurance affichée": 2,
+        "Crainte de perdre son identité": 9,
+        "Responsabilité assumée": 9
+      }
+    },
+    {
+      "era": "VII",
+      "year": 8,
+      "values": {
+        "Besoin de protéger": 10,
+        "Assurance affichée": 2,
+        "Crainte de perdre son identité": 9,
+        "Responsabilité assumée": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "identite": {
+      "type": "flow",
+      "items": [
+        [
+          "La princesse",
+          "S'affirmer pour ne pas être réduite à son origine"
+        ],
+        [
+          "Le miroir",
+          "Craindre de devenir l'agresseur"
+        ],
+        [
+          "La coexistence",
+          "Ne plus pouvoir isoler complètement les deux héritages"
+        ],
+        [
+          "La protectrice",
+          "Choisir ce qu'elle fait malgré l'incertitude sur ce qu'elle est"
+        ]
+      ]
+    },
+    "heritage": {
+      "type": "compare",
+      "items": [
+        [
+          "Masaru",
+          "Transmission imposée, peur, pouvoir et emprise"
+        ],
+        [
+          "Hinae",
+          "Adoption, protection des vulnérables et refus de l'exploitation"
+        ],
+        [
+          "Natsumi",
+          "Protection à son tour ; empathie fondée sur une expérience partagée"
+        ]
+      ]
+    }
+  }
+}

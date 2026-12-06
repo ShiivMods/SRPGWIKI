@@ -1,0 +1,41 @@
+{
+  "id": "gaikotsu-akiko",
+  "name": "Gaikotsu Akiko",
+  "aliases": [
+    "Shi no ōjo"
+  ],
+  "sex": "Féminin",
+  "age": "26 ans",
+  "height": "169 cm",
+  "weight": "47 kg",
+  "clan": "Gaikotsu",
+  "affiliation": "Kiri - Konoha - Indépendant",
+  "nindo": "Non renseigné",
+  "role": "Ancienne académicienne, Genin en observation, secouriste et élève d'Eikichi ; survivante indépendante",
+  "lifeStatus": "Vivante lors du dernier RP documenté",
+  "status": "review",
+  "rpsStudied": 32,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/708/Gaikotsu_Akiko",
+  "capabilities": [
+    [
+      "Gaikotsu",
+      "Dōbutsu no kokkaku (Rang C) et Shinda sensō no Jutsu (Rang B) ; animation et mobilisation de squelettes animaux, pouvoir longtemps dissimulé."
+    ],
+    [
+      "Suiton",
+      "Suishi no Jutsu, Mizuruki no Jutsu, KizameTama no Jutsu ; combat et secours."
+    ],
+    [
+      "Kenjutsu",
+      "Bokken, Ninjato, palier I ; Zen Shûchû no Kokyû et formes I, II, V, VI du Souffle de l'eau attestées."
+    ],
+    [
+      "Taijutsu et talents",
+      "Phase I, maîtrise du Shuriken, coup de pied bien placé, déplacements ninja et de branche en branche, L'art de pleurer."
+    ],
+    [
+      "Marque et identité",
+      "Sceau dorsal, interaction avec les fragments de Masaru ; nature et maîtrise non réductibles à une technique déclarée. Les perceptions de Natsumi ne sont pas les pouvoirs d'Akiko."
+    ]
+  ]
+}

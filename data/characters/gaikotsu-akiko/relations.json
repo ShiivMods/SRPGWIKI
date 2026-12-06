@@ -1,0 +1,297 @@
+{
+  "links": [
+    {
+      "target": "chikara-hinae",
+      "name": "Chikara Hinae",
+      "description": "Mère adoptive et modèle moral, accueille l'enfant, protège ses secrets ; blessée lors de la crise, puis couvre la fuite.",
+      "importance": 10
+    },
+    {
+      "target": "gaikotsu-masaru",
+      "name": "Gaikotsu Masaru",
+      "description": "Tortionnaire et source du sceau ; présence contestée puis décrite comme imbriquée à son identité.",
+      "importance": 10
+    },
+    {
+      "target": "uzumaki-kanashisa",
+      "name": "Uzumaki Kanashisa",
+      "description": "Autre porteuse de marque, d'abord assimilée à Masaru ; proposition de guérison et réévaluation après la crise.",
+      "importance": 9.8
+    },
+    {
+      "target": "kenketsu-natsumi",
+      "name": "Kenketsu Natsumi",
+      "description": "Sœur de cœur ; Akiko reconnaît sa propre confusion en elle, la protège de l'exploitation et de la traque.",
+      "importance": 9.8
+    },
+    {
+      "target": "uzumaki-tetsuko",
+      "name": "Uzumaki Tetsuko",
+      "description": "Meilleure amie, première confidente de ses pouvoirs ; source d'admiration, soutien et repère identitaire.",
+      "importance": 9.6
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "description": "Partenaire contre Maïko, soutien après la crise ; aide à formuler une recherche de son frère.",
+      "importance": 9
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "description": "Figure du sauvetage et de l'enquête sur le sceau ; intervient face à l'attaque de Kanashisa et demande l'examen mental.",
+      "importance": 9
+    },
+    {
+      "target": "chikara-hikaru",
+      "name": "Chikara Hikaru",
+      "description": "Admiration et amour d'enfance, soutien et entraînement ; déception face à son inaction lors de la fuite tardive.",
+      "importance": 8.9
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "description": "Camarade d'Eikichi et amie stabilisatrice ; la réussite de Nami contraste avec les ambitions abandonnées d'Akiko.",
+      "importance": 8.7
+    },
+    {
+      "target": "uzumaki-eikichi",
+      "name": "Uzumaki Eikichi",
+      "description": "Sensei qui insiste pour lui permettre de reprendre les missions et de ne pas s'enfermer dans la culpabilité.",
+      "importance": 8.8
+    },
+    {
+      "target": "gaikotsu-hiro",
+      "name": "Gaikotsu Hiro",
+      "description": "Cousin, rival domestique, compagnon des premières années ; témoin de ses blessures.",
+      "importance": 8.2
+    },
+    {
+      "target": "gaikotsu-mai",
+      "name": "Gaikotsu Mai",
+      "description": "Cousine, camarade de missions et de secours ; Akiko la défend et estime ses talents.",
+      "importance": 8.2
+    },
+    {
+      "target": "daichi",
+      "name": "Daichi",
+      "description": "Grand-père adoptif, restaurateur ; impose les tâches ordinaires à l'enfant qui se rêve princesse.",
+      "importance": 8.3
+    },
+    {
+      "target": "gaikotsu-bakura",
+      "name": "Gaikotsu Bakura",
+      "description": "Héroïne admirée à travers les récits d'Hinae ; modèle de compassion et de force.",
+      "importance": 7.8
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "description": "Hokage de référence dans l'enfance, puis recours politique envisagé avec réserves lors de la fuite.",
+      "importance": 8
+    },
+    {
+      "target": "chikara-shirona",
+      "name": "Chikara Shirona",
+      "description": "Explore son subconscient par Genjutsu ; l'expérience déstabilise profondément Akiko.",
+      "importance": 8.1
+    },
+    {
+      "target": "minashigo-maiko",
+      "name": "Minashigo Maïko",
+      "description": "Ennemie qu'elle voulait capturer ; sa mise à mort pour protéger Daiki provoque une fracture morale.",
+      "importance": 8.8
+    },
+    {
+      "target": "tama-hao",
+      "name": "Tama Hao",
+      "description": "Entité liée à une entreprise de fusion d'âmes ; le refus de fusion d'une partie de Masaru est formulé par Hao.",
+      "importance": 8.9
+    },
+    {
+      "target": "kirishitan-fumika",
+      "name": "Kirishitan Fumika",
+      "description": "Camarade de mission dont la bienveillance apaise la culpabilité et les peurs de la Gaikotsu.",
+      "importance": 7.6
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "description": "Adversaire lors de l'incident des chocolats ; l'affrontement montre les limites de sa maîtrise.",
+      "importance": 7
+    },
+    {
+      "target": "chikara-yuki",
+      "name": "Chikara Yuki",
+      "description": "Cousine et partenaire d'entraînement ; suscitant jalousie et admiration, l'amène à reconnaître son insuffisance.",
+      "importance": 7.3
+    },
+    {
+      "target": "chikara-matsuo",
+      "name": "Chikara Matsuo",
+      "description": "Première admiration sentimentale, remplacée par son intérêt pour Hikaru.",
+      "importance": 6.4
+    },
+    {
+      "target": "sekken-shonin",
+      "name": "Sekken Shônin",
+      "description": "Interlocutrice rencontrée pendant la crise insulaire ; envisage une aide à l'exfiltration.",
+      "importance": 7.6
+    },
+    {
+      "target": "kirishitan-utsuro",
+      "name": "Kirishitan Utsuro",
+      "description": "Propose de couvrir la fuite ; malgré sa méfiance initiale Akiko accepte de lui faire confiance.",
+      "importance": 8
+    },
+    {
+      "target": "red-monkey",
+      "name": "Red Monkey",
+      "description": "Protecteur potentiel de Natsumi, recherché pendant la fuite ; aucune exfiltration réussie n'est encore attestée.",
+      "importance": 8
+    },
+    {
+      "target": "gaikotsu-kaito",
+      "name": "Gaikotsu Kaito",
+      "description": "Partenaire des secours, intervient contre l'incendie avec Mai et Akiko.",
+      "importance": 6.8
+    },
+    {
+      "target": "kitto-kazumori",
+      "name": "Kitto Kazumori",
+      "description": "Chef Kitto critiqué pour son intervention et les priorités des secours.",
+      "importance": 6.9
+    },
+    {
+      "target": "chikara-heiwa",
+      "name": "Chikara Heiwa",
+      "description": "Hokage lors de la promotion des jeunes ; Akiko souhaite prouver que le métier peut faire le bien.",
+      "importance": 6.8
+    },
+    {
+      "target": "chikara-azukiyo",
+      "name": "Chikara Azukiyo",
+      "description": "Interlocuteur politique de l'enfant qui revendique le titre de dôno ; ne lui accorde pas la fonction.",
+      "importance": 6.9
+    },
+    {
+      "target": "kirishitan-moji",
+      "name": "Kirishitan Moji",
+      "description": "Nom lié au souvenir du sacrifice voulu par Masaru ; la confrontation elle-même n'est pas intégralement documentée.",
+      "importance": 7.1
+    },
+    {
+      "target": "frere-akiko",
+      "name": "Frère d'Akiko",
+      "description": "Frère dont elle ignore la situation ; espoir de comparer leurs énergies pour mieux comprendre le sceau.",
+      "importance": 7.5
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille choisie et repères",
+      "targets": [
+        "chikara-hinae",
+        "kenketsu-natsumi",
+        "uzumaki-tetsuko",
+        "kitto-daiki",
+        "chikara-hikaru",
+        "kitto-nami",
+        "gaikotsu-hiro",
+        "gaikotsu-mai",
+        "daichi",
+        "gaikotsu-bakura",
+        "chikara-yuki",
+        "chikara-matsuo",
+        "frere-akiko"
+      ]
+    },
+    {
+      "label": "Identité, autorités et blessures",
+      "targets": [
+        "gaikotsu-masaru",
+        "uzumaki-kanashisa",
+        "uzumaki-shimazu",
+        "chikara-shirona",
+        "minashigo-maiko",
+        "tama-hao",
+        "uzumaki-kimino",
+        "chikara-manjiro",
+        "kirishitan-moji",
+        "chikara-azukiyo",
+        "kitto-kazumori",
+        "chikara-heiwa"
+      ]
+    },
+    {
+      "label": "Entraînement, secours et fuite",
+      "targets": [
+        "uzumaki-eikichi",
+        "kirishitan-fumika",
+        "sekken-shonin",
+        "kirishitan-utsuro",
+        "red-monkey",
+        "gaikotsu-kaito"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "chikara-hinae",
+      "label": "Hinae",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 60
+    },
+    {
+      "target": "gaikotsu-masaru",
+      "label": "Masaru",
+      "category": "Antagonisme",
+      "x": 105,
+      "y": 130
+    },
+    {
+      "target": "uzumaki-kanashisa",
+      "label": "Kanashisa",
+      "category": "Antagonisme",
+      "x": 515,
+      "y": 130
+    },
+    {
+      "target": "kenketsu-natsumi",
+      "label": "Natsumi",
+      "category": "Affectif",
+      "x": 105,
+      "y": 265
+    },
+    {
+      "target": "uzumaki-tetsuko",
+      "label": "Tetsuko",
+      "category": "Affectif",
+      "x": 515,
+      "y": 265
+    },
+    {
+      "target": "kitto-daiki",
+      "label": "Daiki",
+      "category": "Affectif",
+      "x": 105,
+      "y": 435
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "label": "Shimazu",
+      "category": "Fondateur",
+      "x": 515,
+      "y": 435
+    },
+    {
+      "target": "chikara-hikaru",
+      "label": "Hikaru",
+      "category": "Affectif",
+      "x": 310,
+      "y": 550
+    }
+  ]
+}
