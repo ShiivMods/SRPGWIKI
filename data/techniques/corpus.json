@@ -161,6 +161,23 @@
       "exportComplete": false,
       "declarations": 89,
       "parseErrors": []
+    },
+    {
+      "name": "Kaguya Sayuri",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-06T00:12:06.473Z",
+      "topics": 22,
+      "pages": 42,
+      "messages": 423,
+      "ownMessages": 135,
+      "indexAnchorsMissing": [],
+      "exportErrors": 12,
+      "exportComplete": false,
+      "declarations": 168,
+      "added": 92,
+      "newTechniques": 11,
+      "parseErrors": [],
+      "correctedMultilineTitle": 318
     }
   ],
   "techniques": [
@@ -3635,6 +3652,83 @@
       "name": "Phase III - Taijutsu niveau Maitre",
       "rank": "Rang A",
       "description": "Votre personnage a atteint l’apogée du combat à mains nues sans recours au chakra. Chaque mouvement est parfaitement calculé : ses muscles se contractent et se relâchent au moment exact pour maximiser puissance, vitesse et équilibre. Il peut esquiver les attaques les plus rapides et puissantes presque par anticipation, et ses contre-attaques sont redoutables, capables de neutraliser un adversaire expérimenté en un seul mouvement. Il combine souplesse, explosivité et précision : sa posture, son centre de gravité et son souffle sont parfaitement contrôlés. Les projections, clés articulaires et frappes chirurgicales qu’il effectue semblent instinctives, et il peut enchaîner des techniques complexes tout en restant totalement mobile et équilibré. Il est également capable de réaliser des acrobaties extrêmement exigeantes (sauts, rotations, réceptions sur une seule jambe) tout en restant prêt à attaquer ou à se défendre. Bien qu'inférieur au Taijutsu 3 du ninja, ce niveau fait match."
+    },
+    {
+      "id": "29",
+      "category": "Onkyoton",
+      "name": "Kiku no Jutsu",
+      "rank": "Rang C",
+      "description": "En se concentrant, l'utilisateur peut écouter à distance, à 25 m max. Dans un village, il est impossible d'écouter sans observer la personne."
+    },
+    {
+      "id": "21",
+      "category": "Onkyoton",
+      "name": "Uketamawaru no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur est en capacité de créer un bruit stridant en sifflant. Cela a pour effet de destabiliser l'adversaire."
+    },
+    {
+      "id": "658",
+      "category": "Taijutsu",
+      "name": "Phase II – Suiken : préceptes de l’homme ivre",
+      "rank": "Rang B",
+      "description": "Selon les rumeurs, seules une ou deux écoles de Taijutsu dans le Yuukan enseigneraient la maîtrise du Suiken, le Taijutsu de l’homme ivre. Votre personnage est désormais spécialisé dans une maîtrise unique rendant ses mouvements totalement imprévisibles, et par la même occasion, extrêmement difficiles à contrer. Vos coups sont puissants et rapides. Vos mouvements uniques vous permettront d’esquiver d’une manière improbable les attaques de vos adversaires. Nécessite une alcoolisation brutale et nécessite un délai d’une heure avant de ressentir les pleins effets de l’alcool, qui vous permettront de déployer votre potentiel. Cette spécialité se base principalement sur l'imprévisibilité des mouvements, elle n'est nullement plus offensive ou défensive qu'une autre spécialisation. Ne peut être associée à une autre spécialisation de phase III."
+    },
+    {
+      "id": "1449",
+      "category": "Kemuri",
+      "name": "Kemuri no Pawā",
+      "rank": "Passif",
+      "description": "Un utilisateur du pouvoir Kemuri est insensible aux armes tranchantes. Malheureusement, ce pouvoir ne fonctionne pas si l'ennemi use d'une capacité permettant de recouvrir sa lame d'énergie spirituelle."
+    },
+    {
+      "id": "879",
+      "category": "Kamiton",
+      "name": "Kami no hogo",
+      "rank": "Rang B",
+      "description": "L'utilisateur est capable de repousser un adversaire via un simple mudra. Alors, une masse de papier se détache du ninja et fonce sur la cible. Celle-ci doit être proche. C'est un moyen efficace d'éloigner un ennemi trop puissant. Attention, vous ne pouvez pas utiliser ce jutsu trop rapidement (toutes les 2 minutes / tours max)."
+    },
+    {
+      "id": "1555",
+      "category": "Kijiton",
+      "name": "Henka suru no Jutsu",
+      "rank": "Rang D",
+      "description": "Suite à un unique signe incantatoire, le ninja peut créer un vêtement à partir d’un tissu existant. Il peut ainsi changer de vêtement à une vitesse ahurissante."
+    },
+    {
+      "id": "318",
+      "category": "Yoton",
+      "name": "Yōgan nami no Jutsu",
+      "rank": "Rang A",
+      "description": "Après 7 signes incantatoires, le Shinobi pose ses mains au sol et fait jaillir de la lave de la roche en ligne droite en direction de la cible."
+    },
+    {
+      "id": "907",
+      "category": "Hyoton",
+      "name": "Hyokori no Jutsu",
+      "rank": "Rang B",
+      "description": "Suite à peu de mudra, l'utilisateur est capable de créer une main de glace avec laquelle il peut attraper un ennemi, l'écraser ou même contrer une attaque. Pour chaque utilisation, il doit utiliser du Chakra et effectuer un mudra (elle est dépendante). Technique redoutable, mais la main ne peut pas se déplacer."
+    },
+    {
+      "id": "912",
+      "category": "Hyoton",
+      "name": "Mélange Futon/Hyoton",
+      "rank": "Rang B",
+      "description": "Dans chaque jutsu Futon, le ninja est capable de générer des petites billes de glace. Celle-ci peuvent arracher la peau de l'adversaire avec une grande aisance."
+    },
+    {
+      "id": "1525",
+      "category": "Yoton",
+      "name": "Maguma Jigoku no Jutsu",
+      "rank": "Rang A",
+      "description": "En posant ses mains sur le sol durant plus de deux heures et en dégageant une énergie spirituelle phénoménale, le Shinobi est capable de transformer un lieu de la taille d'un village en véritable enfer de lave ! Cette technique est progressive, les habitants ne tarderont pas à comprendre que quelque chose cloche (les plantes meurent, les bâtiments commencent à soudainement perdre en stabilité, la chaleur augmente, etc...)."
+    },
+    {
+      "id": "1510",
+      "category": "Miwaku",
+      "name": "OoMiwaku Henge no Jutsu",
+      "rank": "Rang S",
+      "description": "Une technique mêlant le Henge Miwaku et les bandelettes du clan. Afin de faciliter ses transformations, le Miwaku possède des bouts de tissu nécessaire pour la transformation du Henge. Il lui faudra injecter du chakra dans ce tissu pour qu’il le recouvre et puisse se transformer en la personne de son choix ou prendre son apparence. S’il est plus simple d’effectuer la transformation ultime du clan de cette façon, elle prend tout de même un peu de temps(joindre ses mains pendant 2 minutes en étant fixe). Il est possible de l’utiliser en mouvement (joindre ses mains pendant 5 minutes)."
     }
   ],
   "observations": [
@@ -26449,7 +26543,7 @@
       },
       "message": "38716",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38716",
-      "year": null,
+      "year": 0,
       "techniqueId": "612"
     },
     {
@@ -26460,7 +26554,7 @@
       },
       "message": "38716",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38716",
-      "year": null,
+      "year": 0,
       "techniqueId": "1699"
     },
     {
@@ -26471,7 +26565,7 @@
       },
       "message": "38724",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38724",
-      "year": null,
+      "year": 0,
       "techniqueId": "470"
     },
     {
@@ -26482,7 +26576,7 @@
       },
       "message": "38726",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38726",
-      "year": null,
+      "year": 0,
       "techniqueId": "52"
     },
     {
@@ -26493,7 +26587,7 @@
       },
       "message": "38757",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38757",
-      "year": null,
+      "year": 0,
       "techniqueId": "405"
     },
     {
@@ -26504,7 +26598,7 @@
       },
       "message": "38757",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38757",
-      "year": null,
+      "year": 0,
       "techniqueId": "524"
     },
     {
@@ -26515,7 +26609,7 @@
       },
       "message": "38757",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38757",
-      "year": null,
+      "year": 0,
       "techniqueId": "577"
     },
     {
@@ -26526,7 +26620,7 @@
       },
       "message": "38762",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38762",
-      "year": null,
+      "year": 0,
       "techniqueId": "15"
     },
     {
@@ -26537,7 +26631,7 @@
       },
       "message": "38762",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38762",
-      "year": null,
+      "year": 0,
       "techniqueId": "16"
     },
     {
@@ -26548,7 +26642,7 @@
       },
       "message": "38762",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38762",
-      "year": null,
+      "year": 0,
       "techniqueId": "52"
     },
     {
@@ -26559,7 +26653,7 @@
       },
       "message": "38762",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38762",
-      "year": null,
+      "year": 0,
       "techniqueId": "713"
     },
     {
@@ -26570,7 +26664,7 @@
       },
       "message": "38762",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38762",
-      "year": null,
+      "year": 0,
       "techniqueId": "716"
     },
     {
@@ -26581,7 +26675,7 @@
       },
       "message": "38763",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38763",
-      "year": null,
+      "year": 0,
       "techniqueId": "107"
     },
     {
@@ -26592,7 +26686,7 @@
       },
       "message": "38763",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38763",
-      "year": null,
+      "year": 0,
       "techniqueId": "405"
     },
     {
@@ -26603,7 +26697,7 @@
       },
       "message": "38763",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38763",
-      "year": null,
+      "year": 0,
       "techniqueId": "524"
     },
     {
@@ -26614,7 +26708,7 @@
       },
       "message": "38763",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38763",
-      "year": null,
+      "year": 0,
       "techniqueId": "577"
     },
     {
@@ -26625,7 +26719,7 @@
       },
       "message": "38768",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38768",
-      "year": null,
+      "year": 0,
       "techniqueId": "19"
     },
     {
@@ -26636,7 +26730,7 @@
       },
       "message": "38768",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38768",
-      "year": null,
+      "year": 0,
       "techniqueId": "611"
     },
     {
@@ -26647,7 +26741,7 @@
       },
       "message": "38768",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38768",
-      "year": null,
+      "year": 0,
       "techniqueId": "718"
     },
     {
@@ -26658,7 +26752,7 @@
       },
       "message": "38769",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38769",
-      "year": null,
+      "year": 0,
       "techniqueId": "100"
     },
     {
@@ -26669,7 +26763,7 @@
       },
       "message": "38769",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38769",
-      "year": null,
+      "year": 0,
       "techniqueId": "405"
     },
     {
@@ -26680,7 +26774,7 @@
       },
       "message": "38769",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38769",
-      "year": null,
+      "year": 0,
       "techniqueId": "524"
     },
     {
@@ -26691,7 +26785,7 @@
       },
       "message": "38769",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38769",
-      "year": null,
+      "year": 0,
       "techniqueId": "551"
     },
     {
@@ -26702,7 +26796,7 @@
       },
       "message": "38769",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38769",
-      "year": null,
+      "year": 0,
       "techniqueId": "566"
     },
     {
@@ -26713,7 +26807,7 @@
       },
       "message": "38771",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38771",
-      "year": null,
+      "year": 0,
       "techniqueId": "18"
     },
     {
@@ -26724,7 +26818,7 @@
       },
       "message": "38773",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38773",
-      "year": null,
+      "year": 0,
       "techniqueId": "346"
     },
     {
@@ -26735,7 +26829,7 @@
       },
       "message": "38773",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38773",
-      "year": null,
+      "year": 0,
       "techniqueId": "402"
     },
     {
@@ -26746,7 +26840,7 @@
       },
       "message": "38773",
       "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html#Msg38773",
-      "year": null,
+      "year": 0,
       "techniqueId": "524"
     },
     {
@@ -26757,7 +26851,7 @@
       },
       "message": "38786",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38786",
-      "year": null,
+      "year": 0,
       "techniqueId": "551"
     },
     {
@@ -26768,7 +26862,7 @@
       },
       "message": "38786",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38786",
-      "year": null,
+      "year": 0,
       "techniqueId": "819"
     },
     {
@@ -26779,7 +26873,7 @@
       },
       "message": "38786",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38786",
-      "year": null,
+      "year": 0,
       "techniqueId": "1241"
     },
     {
@@ -26790,7 +26884,7 @@
       },
       "message": "38805",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38805",
-      "year": null,
+      "year": 0,
       "techniqueId": "582"
     },
     {
@@ -26801,7 +26895,7 @@
       },
       "message": "38807",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38807",
-      "year": null,
+      "year": 0,
       "techniqueId": "685"
     },
     {
@@ -26812,7 +26906,7 @@
       },
       "message": "38809",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38809",
-      "year": null,
+      "year": 0,
       "techniqueId": "306"
     },
     {
@@ -26823,7 +26917,7 @@
       },
       "message": "38809",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38809",
-      "year": null,
+      "year": 0,
       "techniqueId": "317"
     },
     {
@@ -26834,7 +26928,7 @@
       },
       "message": "38830",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
-      "year": null,
+      "year": 0,
       "techniqueId": "233"
     },
     {
@@ -26845,7 +26939,7 @@
       },
       "message": "38830",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
-      "year": null,
+      "year": 0,
       "techniqueId": "239"
     },
     {
@@ -26856,7 +26950,7 @@
       },
       "message": "38830",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
-      "year": null,
+      "year": 0,
       "techniqueId": "240"
     },
     {
@@ -26867,7 +26961,7 @@
       },
       "message": "38830",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
-      "year": null,
+      "year": 0,
       "techniqueId": "244"
     },
     {
@@ -26878,7 +26972,7 @@
       },
       "message": "38830",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
-      "year": null,
+      "year": 0,
       "techniqueId": "908"
     },
     {
@@ -26889,7 +26983,7 @@
       },
       "message": "38830",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
-      "year": null,
+      "year": 0,
       "techniqueId": "913"
     },
     {
@@ -26900,7 +26994,7 @@
       },
       "message": "38830",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
-      "year": null,
+      "year": 0,
       "techniqueId": "925"
     },
     {
@@ -26911,7 +27005,7 @@
       },
       "message": "38830",
       "url": "https://shinobi-rpg.ovh/3578/p2/l-extinction-et-la-renaissance.html#Msg38830",
-      "year": null,
+      "year": 0,
       "techniqueId": "1655"
     },
     {
@@ -26922,7 +27016,7 @@
       },
       "message": "38844",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38844",
-      "year": null,
+      "year": 0,
       "techniqueId": "76"
     },
     {
@@ -26933,7 +27027,7 @@
       },
       "message": "38844",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38844",
-      "year": null,
+      "year": 0,
       "techniqueId": "675"
     },
     {
@@ -26944,7 +27038,7 @@
       },
       "message": "38844",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38844",
-      "year": null,
+      "year": 0,
       "techniqueId": "1518"
     },
     {
@@ -26955,7 +27049,7 @@
       },
       "message": "38844",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38844",
-      "year": null,
+      "year": 0,
       "techniqueId": "1519"
     },
     {
@@ -26966,7 +27060,7 @@
       },
       "message": "38844",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38844",
-      "year": null,
+      "year": 0,
       "techniqueId": "1524"
     },
     {
@@ -26977,7 +27071,7 @@
       },
       "message": "38844",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38844",
-      "year": null,
+      "year": 0,
       "techniqueId": "1527"
     },
     {
@@ -26988,7 +27082,7 @@
       },
       "message": "38868",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38868",
-      "year": null,
+      "year": 0,
       "techniqueId": "908"
     },
     {
@@ -26999,7 +27093,7 @@
       },
       "message": "38868",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38868",
-      "year": null,
+      "year": 0,
       "techniqueId": "914"
     },
     {
@@ -27010,7 +27104,7 @@
       },
       "message": "38868",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38868",
-      "year": null,
+      "year": 0,
       "techniqueId": "925"
     },
     {
@@ -27021,7 +27115,7 @@
       },
       "message": "38872",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38872",
-      "year": null,
+      "year": 0,
       "techniqueId": "312"
     },
     {
@@ -27032,7 +27126,7 @@
       },
       "message": "38872",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38872",
-      "year": null,
+      "year": 0,
       "techniqueId": "315"
     },
     {
@@ -27043,7 +27137,7 @@
       },
       "message": "38872",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38872",
-      "year": null,
+      "year": 0,
       "techniqueId": "577"
     },
     {
@@ -27054,7 +27148,7 @@
       },
       "message": "38872",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38872",
-      "year": null,
+      "year": 0,
       "techniqueId": "841"
     },
     {
@@ -27065,7 +27159,7 @@
       },
       "message": "38872",
       "url": "https://shinobi-rpg.ovh/3578/p3/l-extinction-et-la-renaissance.html#Msg38872",
-      "year": null,
+      "year": 0,
       "techniqueId": "1526"
     },
     {
@@ -27749,6 +27843,1018 @@
       "url": "https://shinobi-rpg.ovh/3565/p1/serendipite.html#Msg38590",
       "year": null,
       "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27311",
+      "url": "https://shinobi-rpg.ovh/2542/p1/petit-bourg-dans-l-obscurite.html#Msg27311",
+      "year": null,
+      "techniqueId": "117"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27311",
+      "url": "https://shinobi-rpg.ovh/2542/p1/petit-bourg-dans-l-obscurite.html#Msg27311",
+      "year": null,
+      "techniqueId": "607"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27456",
+      "url": "https://shinobi-rpg.ovh/2542/p1/petit-bourg-dans-l-obscurite.html#Msg27456",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27456",
+      "url": "https://shinobi-rpg.ovh/2542/p1/petit-bourg-dans-l-obscurite.html#Msg27456",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27456",
+      "url": "https://shinobi-rpg.ovh/2542/p1/petit-bourg-dans-l-obscurite.html#Msg27456",
+      "year": null,
+      "techniqueId": "607"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "27278",
+      "url": "https://shinobi-rpg.ovh/2542/p1/petit-bourg-dans-l-obscurite.html#Msg27278",
+      "year": null,
+      "techniqueId": "886"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "27335",
+      "url": "https://shinobi-rpg.ovh/2542/p1/petit-bourg-dans-l-obscurite.html#Msg27335",
+      "year": null,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "27335",
+      "url": "https://shinobi-rpg.ovh/2542/p1/petit-bourg-dans-l-obscurite.html#Msg27335",
+      "year": null,
+      "techniqueId": "883"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Doryakura",
+        "profileId": "1013"
+      },
+      "message": "27292",
+      "url": "https://shinobi-rpg.ovh/2542/p1/petit-bourg-dans-l-obscurite.html#Msg27292",
+      "year": null,
+      "techniqueId": "612"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Izumi",
+        "profileId": "1156"
+      },
+      "message": "27386",
+      "url": "https://shinobi-rpg.ovh/2557/p1/un-continent-sans-limites.html#Msg27386",
+      "year": null,
+      "techniqueId": "864"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "30756",
+      "url": "https://shinobi-rpg.ovh/2860/p2/une-escale-dans-un-bourg-kumojin.html#Msg30756",
+      "year": -4,
+      "techniqueId": "401"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "30930",
+      "url": "https://shinobi-rpg.ovh/2860/p2/une-escale-dans-un-bourg-kumojin.html#Msg30930",
+      "year": -4,
+      "techniqueId": "103"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Shindō",
+        "profileId": "1110"
+      },
+      "message": "30598",
+      "url": "https://shinobi-rpg.ovh/2860/p1/une-escale-dans-un-bourg-kumojin.html#Msg30598",
+      "year": -4,
+      "techniqueId": "29"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Shindō",
+        "profileId": "1110"
+      },
+      "message": "30739",
+      "url": "https://shinobi-rpg.ovh/2860/p2/une-escale-dans-un-bourg-kumojin.html#Msg30739",
+      "year": -4,
+      "techniqueId": "22"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Shindō",
+        "profileId": "1110"
+      },
+      "message": "30914",
+      "url": "https://shinobi-rpg.ovh/2860/p2/une-escale-dans-un-bourg-kumojin.html#Msg30914",
+      "year": -4,
+      "techniqueId": "21"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sakkaku",
+        "profileId": "1454"
+      },
+      "message": "31083",
+      "url": "https://shinobi-rpg.ovh/2900/p2/informe-moi.html#Msg31083",
+      "year": null,
+      "techniqueId": "225"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "31171",
+      "url": "https://shinobi-rpg.ovh/2900/p2/informe-moi.html#Msg31171",
+      "year": null,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "31454",
+      "url": "https://shinobi-rpg.ovh/2924/p1/un-lieu-ou-vivre.html#Msg31454",
+      "year": -4,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "31567",
+      "url": "https://shinobi-rpg.ovh/2948/p1/a-l-abri-des-regards.html#Msg31567",
+      "year": -4,
+      "techniqueId": "968"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "32198",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32198",
+      "year": null,
+      "techniqueId": "103"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "32198",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32198",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "32339",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32339",
+      "year": null,
+      "techniqueId": "103"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "32339",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32339",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "32339",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32339",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "32550",
+      "url": "https://shinobi-rpg.ovh/3000/p2/prendre-l-air.html#Msg32550",
+      "year": null,
+      "techniqueId": "103"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "32550",
+      "url": "https://shinobi-rpg.ovh/3000/p2/prendre-l-air.html#Msg32550",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "32550",
+      "url": "https://shinobi-rpg.ovh/3000/p2/prendre-l-air.html#Msg32550",
+      "year": null,
+      "techniqueId": "658"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "32550",
+      "url": "https://shinobi-rpg.ovh/3000/p2/prendre-l-air.html#Msg32550",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "32728",
+      "url": "https://shinobi-rpg.ovh/3000/p2/prendre-l-air.html#Msg32728",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Nori",
+        "profileId": "957"
+      },
+      "message": "32728",
+      "url": "https://shinobi-rpg.ovh/3000/p2/prendre-l-air.html#Msg32728",
+      "year": null,
+      "techniqueId": "1449"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "32296",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32296",
+      "year": null,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "32296",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32296",
+      "year": null,
+      "techniqueId": "883"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "32426",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32426",
+      "year": null,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "32426",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32426",
+      "year": null,
+      "techniqueId": "879"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "32426",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32426",
+      "year": null,
+      "techniqueId": "883"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "32549",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32549",
+      "year": null,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "32549",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32549",
+      "year": null,
+      "techniqueId": "883"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "32549",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32549",
+      "year": null,
+      "techniqueId": "884"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "32911",
+      "url": "https://shinobi-rpg.ovh/3000/p2/prendre-l-air.html#Msg32911",
+      "year": null,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "33153",
+      "url": "https://shinobi-rpg.ovh/3000/p4/prendre-l-air.html#Msg33153",
+      "year": null,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kuromoku Tomohiko",
+        "profileId": "409"
+      },
+      "message": "32902",
+      "url": "https://shinobi-rpg.ovh/3000/p2/prendre-l-air.html#Msg32902",
+      "year": null,
+      "techniqueId": "173"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Shindō",
+        "profileId": "1110"
+      },
+      "message": "32322",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32322",
+      "year": null,
+      "techniqueId": "1067"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Shindō",
+        "profileId": "1110"
+      },
+      "message": "32322",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32322",
+      "year": null,
+      "techniqueId": "1068"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Shindō",
+        "profileId": "1110"
+      },
+      "message": "32322",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32322",
+      "year": null,
+      "techniqueId": "1465"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Shindō",
+        "profileId": "1110"
+      },
+      "message": "32542",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32542",
+      "year": null,
+      "techniqueId": "26"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Shindō",
+        "profileId": "1110"
+      },
+      "message": "32542",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32542",
+      "year": null,
+      "techniqueId": "29"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Shindō",
+        "profileId": "1110"
+      },
+      "message": "32542",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32542",
+      "year": null,
+      "techniqueId": "108"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Shindō",
+        "profileId": "1110"
+      },
+      "message": "32542",
+      "url": "https://shinobi-rpg.ovh/3000/p1/prendre-l-air.html#Msg32542",
+      "year": null,
+      "techniqueId": "1068"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sakkaku",
+        "profileId": "1454"
+      },
+      "message": "34438",
+      "url": "https://shinobi-rpg.ovh/3142/p1/en-route-vers-konoha.html#Msg34438",
+      "year": null,
+      "techniqueId": "430"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sakkaku",
+        "profileId": "1454"
+      },
+      "message": "34500",
+      "url": "https://shinobi-rpg.ovh/3142/p2/en-route-vers-konoha.html#Msg34500",
+      "year": null,
+      "techniqueId": "225"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "34468",
+      "url": "https://shinobi-rpg.ovh/3142/p2/en-route-vers-konoha.html#Msg34468",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "34468",
+      "url": "https://shinobi-rpg.ovh/3142/p2/en-route-vers-konoha.html#Msg34468",
+      "year": null,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "34468",
+      "url": "https://shinobi-rpg.ovh/3142/p2/en-route-vers-konoha.html#Msg34468",
+      "year": null,
+      "techniqueId": "883"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Takehiko",
+        "profileId": "1482"
+      },
+      "message": "34959",
+      "url": "https://shinobi-rpg.ovh/3203/p1/droit-d-asile-et-message-a-delivrer.html#Msg34959",
+      "year": -3,
+      "techniqueId": "1555"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "34997",
+      "url": "https://shinobi-rpg.ovh/3215/p1/une-question-de-discretion.html#Msg34997",
+      "year": -4,
+      "techniqueId": "1656"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "35522",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg35522",
+      "year": -1,
+      "techniqueId": "195"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "35522",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg35522",
+      "year": -1,
+      "techniqueId": "317"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "36223",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36223",
+      "year": -1,
+      "techniqueId": "1524"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "36280",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36280",
+      "year": -1,
+      "techniqueId": "318"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "36280",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36280",
+      "year": -1,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "36280",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36280",
+      "year": -1,
+      "techniqueId": "583"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "36280",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36280",
+      "year": -1,
+      "techniqueId": "657"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "36280",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36280",
+      "year": -1,
+      "techniqueId": "1519"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "36295",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36295",
+      "year": -1,
+      "techniqueId": "312"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "36282",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36282",
+      "year": -1,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "36288",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36288",
+      "year": -1,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "36288",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36288",
+      "year": -1,
+      "techniqueId": "879"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "36307",
+      "url": "https://shinobi-rpg.ovh/3283/p2/la-guerre-des-immortels.html#Msg36307",
+      "year": -1,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "36307",
+      "url": "https://shinobi-rpg.ovh/3283/p2/la-guerre-des-immortels.html#Msg36307",
+      "year": -1,
+      "techniqueId": "883"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "36325",
+      "url": "https://shinobi-rpg.ovh/3283/p2/la-guerre-des-immortels.html#Msg36325",
+      "year": -1,
+      "techniqueId": "117"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "36325",
+      "url": "https://shinobi-rpg.ovh/3283/p2/la-guerre-des-immortels.html#Msg36325",
+      "year": -1,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "36325",
+      "url": "https://shinobi-rpg.ovh/3283/p2/la-guerre-des-immortels.html#Msg36325",
+      "year": -1,
+      "techniqueId": "883"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Sayuri",
+        "profileId": "1367"
+      },
+      "message": "36387",
+      "url": "https://shinobi-rpg.ovh/3283/p2/la-guerre-des-immortels.html#Msg36387",
+      "year": -1,
+      "techniqueId": "879"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Doryakura",
+        "profileId": "1013"
+      },
+      "message": "35521",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg35521",
+      "year": -1,
+      "techniqueId": "612"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Maitre du jeu",
+        "profileId": "147"
+      },
+      "message": "36226",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36226",
+      "year": -1,
+      "techniqueId": "914"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Maitre du jeu",
+        "profileId": "147"
+      },
+      "message": "36287",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36287",
+      "year": -1,
+      "techniqueId": "907"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Maitre du jeu",
+        "profileId": "147"
+      },
+      "message": "36287",
+      "url": "https://shinobi-rpg.ovh/3283/p1/la-guerre-des-immortels.html#Msg36287",
+      "year": -1,
+      "techniqueId": "912"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Kano",
+        "profileId": "1538"
+      },
+      "message": "37863",
+      "url": "https://shinobi-rpg.ovh/3508/p1/un-destin-bien-etrange.html#Msg37863",
+      "year": null,
+      "techniqueId": "17"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Kano",
+        "profileId": "1538"
+      },
+      "message": "37863",
+      "url": "https://shinobi-rpg.ovh/3508/p1/un-destin-bien-etrange.html#Msg37863",
+      "year": null,
+      "techniqueId": "713"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Kano",
+        "profileId": "1538"
+      },
+      "message": "37874",
+      "url": "https://shinobi-rpg.ovh/3508/p1/un-destin-bien-etrange.html#Msg37874",
+      "year": null,
+      "techniqueId": "17"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Kano",
+        "profileId": "1538"
+      },
+      "message": "37874",
+      "url": "https://shinobi-rpg.ovh/3508/p1/un-destin-bien-etrange.html#Msg37874",
+      "year": null,
+      "techniqueId": "713"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Kano",
+        "profileId": "1538"
+      },
+      "message": "37887",
+      "url": "https://shinobi-rpg.ovh/3508/p1/un-destin-bien-etrange.html#Msg37887",
+      "year": null,
+      "techniqueId": "17"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Kano",
+        "profileId": "1538"
+      },
+      "message": "37887",
+      "url": "https://shinobi-rpg.ovh/3508/p1/un-destin-bien-etrange.html#Msg37887",
+      "year": null,
+      "techniqueId": "713"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Kano",
+        "profileId": "1538"
+      },
+      "message": "37893",
+      "url": "https://shinobi-rpg.ovh/3508/p1/un-destin-bien-etrange.html#Msg37893",
+      "year": null,
+      "techniqueId": "17"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Kano",
+        "profileId": "1538"
+      },
+      "message": "37893",
+      "url": "https://shinobi-rpg.ovh/3508/p1/un-destin-bien-etrange.html#Msg37893",
+      "year": null,
+      "techniqueId": "713"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Kano",
+        "profileId": "1538"
+      },
+      "message": "37939",
+      "url": "https://shinobi-rpg.ovh/3508/p2/un-destin-bien-etrange.html#Msg37939",
+      "year": null,
+      "techniqueId": "17"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Kano",
+        "profileId": "1538"
+      },
+      "message": "37939",
+      "url": "https://shinobi-rpg.ovh/3508/p2/un-destin-bien-etrange.html#Msg37939",
+      "year": null,
+      "techniqueId": "713"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Kano",
+        "profileId": "1538"
+      },
+      "message": "37962",
+      "url": "https://shinobi-rpg.ovh/3508/p2/un-destin-bien-etrange.html#Msg37962",
+      "year": null,
+      "techniqueId": "17"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Kano",
+        "profileId": "1538"
+      },
+      "message": "37962",
+      "url": "https://shinobi-rpg.ovh/3508/p2/un-destin-bien-etrange.html#Msg37962",
+      "year": null,
+      "techniqueId": "713"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "38596",
+      "url": "https://shinobi-rpg.ovh/3561/p1/sang-d-aube-et-cendres-du-crepuscule.html#Msg38596",
+      "year": 0,
+      "techniqueId": "1525"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "38688",
+      "url": "https://shinobi-rpg.ovh/3561/p1/sang-d-aube-et-cendres-du-crepuscule.html#Msg38688",
+      "year": 0,
+      "techniqueId": "582"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "38688",
+      "url": "https://shinobi-rpg.ovh/3561/p1/sang-d-aube-et-cendres-du-crepuscule.html#Msg38688",
+      "year": 0,
+      "techniqueId": "1510"
     }
   ],
   "review": []
