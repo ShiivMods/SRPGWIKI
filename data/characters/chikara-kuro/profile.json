@@ -1,0 +1,39 @@
+{
+  "id": "chikara-kuro",
+  "name": "Chikara Kuro",
+  "aliases": [],
+  "sex": "Masculin",
+  "age": "29 ans",
+  "height": "167 cm",
+  "weight": "66 kg",
+  "clan": "Chikara",
+  "affiliation": "Konoha · Empire",
+  "nindo": "Quand une demoiselle est en danger, tu te dois d'accourir !",
+  "role": "Ancien genin de Konoha, stratège, assistant de l'Hokage puis combattant impérial",
+  "lifeStatus": "Dernier état connu : grièvement blessé",
+  "status": "review",
+  "rpsStudied": 16,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1180/Chikara_Kuro",
+  "capabilities": [
+    [
+      "Affinités",
+      "Sumiton : Ninpō - Chōjū Yoin, Nezumi, Hebi, Tori, Batto et Taka ; Inkutorēsu no Jutsu ; Sumi Bunshin no Jutsu."
+    ],
+    [
+      "Spécialisation",
+      "[G1] Utilisation de l'encre."
+    ],
+    [
+      "Taijutsu et Kenjutsu",
+      "Phase I – Taijutsu niveau Débutant, Déplacement ninja, Maîtrise basique du Kunai."
+    ],
+    [
+      "Capacité héréditaire",
+      "Absence de maîtrise innée du don Chikara affirmée à plusieurs reprises. Synchronisation et communication psychique étudiées avec son jumeau Shiroo ; utilisation ponctuelle de chakra transmis par celui-ci."
+    ],
+    [
+      "Autres compétences",
+      "Mémoire eidétique, analyse tactique, reconnaissance, dessin, transmission d'informations et pédagogie."
+    ]
+  ]
+}

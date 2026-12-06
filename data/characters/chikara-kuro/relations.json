@@ -1,0 +1,192 @@
+{
+  "links": [
+    {
+      "target": "chikara-shiroo",
+      "name": "Chikara Shiroo",
+      "description": "Jumeau, modèle et partenaire ; protection réciproque et comparaison permanente.",
+      "importance": 10
+    },
+    {
+      "target": "sekken-nasana",
+      "name": "Sekken Nasana",
+      "description": "Amie et personne aimée ; acceptation, espoir puis deuil.",
+      "importance": 10
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "description": "Ancien Hokage et cible de sa vengeance ; responsabilité alléguée dans la mort de Nasana.",
+      "importance": 9
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "description": "Compagnon de mission, ami et partenaire d'entraînement ; rapports à la violence opposés.",
+      "importance": 9
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "description": "Hokage, ancienne camarade, modèle de responsabilité ; offre de devenir son assistant.",
+      "importance": 9
+    },
+    {
+      "target": "chikara-tensai",
+      "name": "Chikara Tensaï",
+      "description": "Enseignant dont le jugement renforce son sentiment d'exclusion.",
+      "importance": 8.5
+    },
+    {
+      "target": "chikara-takehiko",
+      "name": "Chikara Takehiko",
+      "description": "Soutien au retour du coma, intermédiaire avec Tensaï.",
+      "importance": 8
+    },
+    {
+      "target": "kitto-jiken",
+      "name": "Kitto Jiken",
+      "description": "Ami proche surnommé Chicken ; soutien et acceptation.",
+      "importance": 8
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "description": "Premier compagnon de terrain et rival d'entraînement.",
+      "importance": 7.5
+    },
+    {
+      "target": "chikara-shirona",
+      "name": "Chikara Shirona",
+      "description": "Rencontre liée aux premiers dessins d'encre ; travaux domestiques.",
+      "importance": 7
+    },
+    {
+      "target": "gaikotsu-hiro",
+      "name": "Gaikotsu Hiro",
+      "description": "Partenaire d'entraînement, questionnement sur les origines.",
+      "importance": 6.5
+    },
+    {
+      "target": "uzumaki-kenshin",
+      "name": "Uzumaki Kenshin",
+      "description": "Blessé auquel Kuro vient en aide lors de la crise chez Yuko.",
+      "importance": 7
+    },
+    {
+      "target": "kitto-yuto",
+      "name": "Kitto Yüto",
+      "description": "Partenaire d'une mission de rang D à Kusa.",
+      "importance": 6
+    },
+    {
+      "target": "chikara-yuna",
+      "name": "Chikara Yuna",
+      "description": "Jeune combattante blessée lors de l'entraînement avec Manjiro.",
+      "importance": 7
+    },
+    {
+      "target": "kirishitan-sankei",
+      "name": "Kirishitan Sankei",
+      "description": "Interlocuteur lors de l'accueil de Nasana aux portes.",
+      "importance": 6
+    },
+    {
+      "target": "chikara-hikaru",
+      "name": "Chikara Hikaru",
+      "description": "Autre intervenant impérial lors de la libération de Miyuka.",
+      "importance": 6
+    }
+  ],
+  "groups": [
+    {
+      "label": "Liens personnels",
+      "targets": [
+        "chikara-shiroo",
+        "sekken-nasana",
+        "kitto-jiken",
+        "chikara-manjiro"
+      ]
+    },
+    {
+      "label": "Formation et responsabilités",
+      "targets": [
+        "kitto-nami",
+        "chikara-takehiko",
+        "chikara-tensai",
+        "kitto-daiki",
+        "chikara-shirona",
+        "gaikotsu-hiro",
+        "chikara-yuna",
+        "kirishitan-sankei"
+      ]
+    },
+    {
+      "label": "Dernières confrontations et missions",
+      "targets": [
+        "uzumaki-kimino",
+        "uzumaki-kenshin",
+        "kitto-yuto",
+        "chikara-hikaru"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "chikara-shiroo",
+      "label": "Shiroo",
+      "category": "Affectif",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "sekken-nasana",
+      "label": "Nasana",
+      "category": "Affectif",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "uzumaki-kimino",
+      "label": "Kimino",
+      "category": "Antagonisme",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "chikara-manjiro",
+      "label": "Manjiro",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "kitto-nami",
+      "label": "Nami",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "chikara-tensai",
+      "label": "Tensaï",
+      "category": "Antagonisme",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "chikara-takehiko",
+      "label": "Takehiko",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "kitto-jiken",
+      "label": "Jiken",
+      "category": "Affectif",
+      "x": 310,
+      "y": 450
+    }
+  ]
+}

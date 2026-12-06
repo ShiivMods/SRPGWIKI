@@ -1,0 +1,147 @@
+{
+  "scores": {
+    "Construction du personnage": 8.9,
+    "Cohérence psychologique": 9,
+    "Évolution idéologique": 8.5,
+    "Profondeur psychologique": 8.8,
+    "Qualité des relations": 9,
+    "Complexité morale": 8.8,
+    "Originalité": 9.1,
+    "Symbolisme": 8.7,
+    "Qualité d’écriture": 8.5,
+    "Intégration au lore": 8,
+    "Impact narratif": 7.8,
+    "Construction de l’arc narratif à ce jour": 8.6
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Grandir dans l'ombre de Shiroo",
+      "period": "Avant le coma",
+      "description": "Mémoire eidétique, premiers genins, recherche d'une complémentarité fraternelle.",
+      "rps": 4
+    },
+    {
+      "id": "II",
+      "label": "L'épreuve du coma",
+      "period": "Réveil et rééducation",
+      "description": "Sept mois de coma, sortie d'hôpital, apprentissage avec Takehiko et Tensaï.",
+      "rps": 2
+    },
+    {
+      "id": "III",
+      "label": "Trouver une voie personnelle",
+      "period": "Retour à la vie active",
+      "description": "Sumiton, Shirona, rencontre puis amitié avec Nasana.",
+      "rps": 3
+    },
+    {
+      "id": "IV",
+      "label": "Devenir un shinobi utile",
+      "period": "Vers l'an 0",
+      "description": "Jiken, secours, missions, Manjiro et apprentissage de la responsabilité auprès de Nami.",
+      "rps": 6
+    },
+    {
+      "id": "V",
+      "label": "Le deuil et le ralliement impérial",
+      "period": "An 8",
+      "description": "Confrontation avec Kimino, accusation concernant Nasana, blessure grave.",
+      "rps": 1
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": null,
+      "values": {
+        "Confiance en soi": 2,
+        "Dépendance affective": 9,
+        "Maîtrise émotionnelle": 5,
+        "Besoin de protéger": 7
+      }
+    },
+    {
+      "era": "II",
+      "year": null,
+      "values": {
+        "Confiance en soi": 2,
+        "Dépendance affective": 9,
+        "Maîtrise émotionnelle": 2,
+        "Besoin de protéger": 8
+      }
+    },
+    {
+      "era": "III",
+      "year": null,
+      "values": {
+        "Confiance en soi": 4,
+        "Dépendance affective": 9,
+        "Maîtrise émotionnelle": 3,
+        "Besoin de protéger": 9
+      }
+    },
+    {
+      "era": "IV",
+      "year": 0,
+      "dateStatus": "recoupee",
+      "values": {
+        "Confiance en soi": 6,
+        "Dépendance affective": 8,
+        "Maîtrise émotionnelle": 5,
+        "Besoin de protéger": 9
+      }
+    },
+    {
+      "era": "V",
+      "year": 8,
+      "dateStatus": "recoupee",
+      "values": {
+        "Confiance en soi": 7,
+        "Dépendance affective": 8,
+        "Maîtrise émotionnelle": 8,
+        "Besoin de protéger": 5
+      }
+    }
+  ],
+  "diagrams": {
+    "twins": {
+      "type": "compare",
+      "items": [
+        [
+          "Shiroo",
+          "Puissance et assurance ; reconnaissance familiale"
+        ],
+        [
+          "Kuro",
+          "Analyse, mémoire et stratégie"
+        ],
+        [
+          "Leur complémentarité",
+          "Partager le chakra, prévoir les mouvements, se protéger mutuellement"
+        ]
+      ]
+    },
+    "ink": {
+      "type": "flow",
+      "items": [
+        [
+          "L'ombre du frère",
+          "Observer sans pouvoir agir seul"
+        ],
+        [
+          "Le carnet",
+          "Donner une forme autonome à ses idées"
+        ],
+        [
+          "Le service",
+          "Rechercher, secourir, transmettre"
+        ],
+        [
+          "Le deuil",
+          "Transformer les mêmes outils en moyens de vengeance"
+        ]
+      ]
+    }
+  }
+}
