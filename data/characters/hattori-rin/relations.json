@@ -1,0 +1,279 @@
+{
+  "links": [
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 10,
+      "description": "Père, modèle divinisé puis reconnu comme homme ; étreinte dans les montagnes, promesse de le libérer du fardeau, reproches après son absence et à Ta."
+    },
+    {
+      "target": "tanuki-tiny",
+      "name": "Tanuki Tiny",
+      "importance": 10,
+      "description": "Meilleure amie, compagnon d'armes et part d'humanité explicitement nommée ; alliance librement choisie, protection réciproque et refuge affectif."
+    },
+    {
+      "target": "minashigo-gareki",
+      "name": "Minashigo Gareki",
+      "importance": 9.8,
+      "description": "Senseï et protecteur pendant l'éloignement du palais ; enseigne survie, méfiance, stratégie et dureté impériale ; rassure sur son défaut héréditaire."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 9.4,
+      "description": "Mère aimée, longtemps absente, retrouvée plus froide ; son gouvernement et ses agents encadrent la vie de Rin. Il ignore une partie de ses plans."
+    },
+    {
+      "target": "hattori-chizue",
+      "name": "Hattori Chizue",
+      "importance": 9.3,
+      "description": "Sœur et future épouse selon la tradition ; rivalité concernant le poison, querelle autour de Tiny, puis promesse de la protéger."
+    },
+    {
+      "target": "hattori-sakurako",
+      "name": "Hattori Sakurako",
+      "importance": 9.2,
+      "description": "Grand-mère et ancienne impératrice ; lui offre la tendresse que le palais ne lui donne plus, il souhaite la revoir et la protéger."
+    },
+    {
+      "target": "kuromoku-kalia",
+      "name": "Kuromoku Kalia",
+      "importance": 9,
+      "description": "Première étrangère à fasciner et tromper Rin ; interlocutrice recherchée plus tard pour comprendre les infections, coopération par-delà les camps."
+    },
+    {
+      "target": "yin",
+      "name": "Yin",
+      "importance": 8.5,
+      "description": "Ancien apprenti de Gareki devenu adversaire Kenketsu ; combat, blessures et enterrement, confrontation à l'ambiguïté du maître."
+    },
+    {
+      "target": "tanuki-shiro",
+      "name": "Tanuki Shiro",
+      "importance": 8.1,
+      "description": "Rencontré dans les montagnes ; le prince l'aide à retrouver les siens et l'associe à sa démarche auprès du peuple Tanuki."
+    },
+    {
+      "target": "tanuki-rakun",
+      "name": "Tanuki Rakun",
+      "importance": 7.9,
+      "description": "Interlocuteur qui refuse la conception impériale du territoire et de l'obéissance ; limite concrète de la diplomatie de Rin."
+    },
+    {
+      "target": "miwaku-kagero",
+      "name": "Miwaku Kagero",
+      "importance": 8.4,
+      "description": "Médecin combattant à Ta ; reconnaît son potentiel mais exige qu'il cesse de faire payer sa rivalité paternelle à ses compagnons."
+    },
+    {
+      "target": "kitto-jiken",
+      "name": "Kitto Jiken",
+      "importance": 8.1,
+      "description": "Voyageur à la recherche de son frère ; partage de nourriture, méfiance puis avertissement et encouragement malgré son appartenance à Konoha."
+    },
+    {
+      "target": "ito-atsuhito",
+      "name": "Ito Atsuhito",
+      "importance": 7.8,
+      "description": "Artiste masqué et utilisateur d'une ombre vivante ; stimule son désir enfantin d'apprendre et met à l'épreuve sa prudence."
+    },
+    {
+      "target": "kirishitan-moji",
+      "name": "Kirishitan Moji",
+      "importance": 7.7,
+      "description": "Opposition lors de la recherche de Kalia ; la rivalité entre Kumo et Konoha menace la coopération nécessaire."
+    },
+    {
+      "target": "kuromoku-gadendiraito",
+      "name": "Kuromoku Gādendiraito",
+      "importance": 8.6,
+      "description": "Ennemi lié à l'infection et aux spores contrôlant les civils ; pousse Rin à employer le Shakuton et à repenser ses moyens."
+    },
+    {
+      "target": "shinayaka-maeda",
+      "name": "Shinayaka Maeda",
+      "importance": 8.2,
+      "description": "Fuyard affronté lors de la traque ; la confrontation nourrit le doute sur le sens des exécutions."
+    },
+    {
+      "target": "shinayaka-kaemon",
+      "name": "Shinayaka Kaemon",
+      "importance": 7.2,
+      "description": "Autre figure de la mission de traque, à distinguer du combat personnel de Rin."
+    },
+    {
+      "target": "hattori-saikopasu",
+      "name": "Hattori Saikopasu",
+      "importance": 7.7,
+      "description": "Traître à la tête de Kenketsu contrôlés lors du rassemblement de guerre ; combat collectif dirigé par Masashi."
+    },
+    {
+      "target": "shinayaka-junichi",
+      "name": "Shinayaka Junichi",
+      "importance": 7.5,
+      "description": "Compagnon d'armes lors du rassemblement et à Ta, témoin des conséquences du combat."
+    },
+    {
+      "target": "la-pretresse",
+      "name": "La Prêtresse",
+      "importance": 7.8,
+      "description": "Présentée comme sauveuse de Shizuka ; source d'inquiétude tardive de Rin, qui soupçonne un lien avec la menace sans preuve."
+    },
+    {
+      "target": "kirishitan-seth",
+      "name": "Kirishitan Seth",
+      "importance": 7.1,
+      "description": "Présent lors de l'enterrement de Yin et de la confrontation entre Gareki et les Kirishitan."
+    },
+    {
+      "target": "kirishitan-kuma",
+      "name": "Kirishitan Kuma",
+      "importance": 7.1,
+      "description": "Rencontre en terre hostile ; échange tendu après le duel de Yin."
+    },
+    {
+      "target": "kaguya-hayate",
+      "name": "Kaguya Hayate",
+      "importance": 6.9,
+      "description": "Intervient avec Kyōta dans la grotte reptilienne."
+    },
+    {
+      "target": "kaguya-kyota",
+      "name": "Kaguya Kyōta",
+      "importance": 6.9,
+      "description": "Intervient dans la grotte, contribuant à dégager Rin et Tiny."
+    },
+    {
+      "target": "yuki",
+      "name": "Yuki",
+      "importance": 7.5,
+      "description": "Chat blanc de son enfance, premier motif documenté de la protection et de la honte de l'échec."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Fondateur",
+      "targets": [
+        "hattori-masashi",
+        "minashigo-gareki"
+      ]
+    },
+    {
+      "label": "Affectif",
+      "targets": [
+        "tanuki-tiny",
+        "hattori-shizuka",
+        "hattori-chizue",
+        "hattori-sakurako",
+        "yuki"
+      ]
+    },
+    {
+      "label": "Idéologique",
+      "targets": [
+        "kuromoku-kalia",
+        "tanuki-rakun",
+        "miwaku-kagero",
+        "kitto-jiken",
+        "ito-atsuhito",
+        "la-pretresse"
+      ]
+    },
+    {
+      "label": "Antagonisme",
+      "targets": [
+        "yin",
+        "kirishitan-moji",
+        "kuromoku-gadendiraito",
+        "shinayaka-maeda",
+        "shinayaka-kaemon",
+        "hattori-saikopasu"
+      ]
+    },
+    {
+      "label": "Compagnonnage",
+      "targets": [
+        "tanuki-shiro",
+        "shinayaka-junichi",
+        "kirishitan-seth",
+        "kirishitan-kuma",
+        "kaguya-hayate",
+        "kaguya-kyota"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 44
+    },
+    {
+      "target": "tanuki-tiny",
+      "label": "Tiny",
+      "category": "Affectif",
+      "x": 105,
+      "y": 108
+    },
+    {
+      "target": "minashigo-gareki",
+      "label": "Gareki",
+      "category": "Fondateur",
+      "x": 515,
+      "y": 108
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Affectif",
+      "x": 80,
+      "y": 220
+    },
+    {
+      "target": "hattori-chizue",
+      "label": "Chizue",
+      "category": "Affectif",
+      "x": 540,
+      "y": 220
+    },
+    {
+      "target": "hattori-sakurako",
+      "label": "Sakurako",
+      "category": "Affectif",
+      "x": 80,
+      "y": 360
+    },
+    {
+      "target": "kuromoku-kalia",
+      "label": "Kalia",
+      "category": "Idéologique",
+      "x": 540,
+      "y": 360
+    },
+    {
+      "target": "yin",
+      "label": "Yin",
+      "category": "Antagonisme",
+      "x": 120,
+      "y": 480
+    },
+    {
+      "target": "miwaku-kagero",
+      "label": "Kagero",
+      "category": "Idéologique",
+      "x": 500,
+      "y": 480
+    },
+    {
+      "target": "kitto-jiken",
+      "label": "Jiken",
+      "category": "Idéologique",
+      "x": 310,
+      "y": 550
+    }
+  ]
+}

@@ -300,6 +300,24 @@
       "addedOwn": 3,
       "newTechniques": 4,
       "parseErrors": []
+    },
+    {
+      "name": "Hattori Rin",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-06T02:56:59.980Z",
+      "topics": 21,
+      "pages": 34,
+      "messages": 327,
+      "ownMessages": 105,
+      "indexAnchorsMissing": [],
+      "exportErrors": 10,
+      "exportComplete": false,
+      "declarations": 98,
+      "ownDeclarations": 33,
+      "added": 98,
+      "addedOwn": 33,
+      "newTechniques": 12,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4376,6 +4394,90 @@
       "name": "Yusō tori no Jutsu",
       "rank": "Rang A",
       "description": "Après avoir absorbé de l'argile stocké et y avoir injecté un maximum de chakra, l'utilisateur crache une substance étrange et très collante des bouches dans ses mains. À partir de cet argile, le ninja peut créer un unique oiseau de taille importante. Il ne peut en faire qu'un seul simultanément. Celui-ci ne peut transporter que son créateur et est particulièrement rapide. Il est aussi très fragile car ses ailes sont très fines. Il permet néanmoins d'effectuer de longues distances en volant. Il peut voler jusqu'à 115 km/h en altitude seulement. Son explosion est relativement importante, mais il vole généralement en ligne droite, il est donc très prévisible. Cette création n'est pas faite pour voyager sur une longue distance, sa manière de se déplacer étant trop rigide (ligne droite uniquement). Malgré tout, vous pouvez l'utiliser pour vous déplacer sur des périodes définies (max 2h)."
+    },
+    {
+      "id": "1144",
+      "category": "Tanuki",
+      "name": "Kawaī katachi no Jutsu",
+      "rank": "Rang C",
+      "description": "Le Tanuki prend une forme mignonne, son poil devient alors plus soyeux et il se met à faire des yeux doux. Ce procédé est généralement utilisé pour prendre une forme \"Kawai\" et ainsi séduire les humains. Cette technique n'exige aucun mudra."
+    },
+    {
+      "id": "1096",
+      "category": "Tanuki",
+      "name": "Tanuki Henge no Jutsu",
+      "rank": "Rang B",
+      "description": "Une femme du clan Tanuki est bien meilleure dans l'art de la métamorphose qu'un homme. Elle peut ainsi prendre forme humaine plus longtemps. Les jeunes utilisatrices s'aident d'une feuille sur le haut du crâne pour se concentrer. Une femme n'a nullement besoin de se goinfrer pour tenir sa forme. Attention, ce jutsu ne possède pas pour objectif de prendre la forme d'un autre individu. Une femme Tanuki doit donc définir sa propre forme humaine et celle-ci peut la préserver le temps désiré. Certaines jeunes recrues aiment se pavaner avec des oreilles de Tanuki en forme humaine pour préservant un effet \"Kawaii\"."
+    },
+    {
+      "id": "1143",
+      "category": "Tanuki",
+      "name": "Wairudofōmu no Jutsu",
+      "rank": "Rang C",
+      "description": "Sans mudra, les poils du Tanuki s'hérissent et ses griffes s’agrandissent de quelques centimètres (max 10), il gagne aussi en mordant. Tant que ce style de combat est utilisé, le Tanuki se bat comme un véritable animal, sur quatres pattes."
+    },
+    {
+      "id": "1283",
+      "category": "Kuromoku",
+      "name": "Kuragekontorōru no Jutsu",
+      "rank": "Rang A",
+      "description": "En concentrant son énergie, le Shinobi est capable de faire pousser un champignon bien particulier en posant sa main sur le sol. Celui-ci s'ouvre quasi instantanément pour libérer une méduse flottant dans les airs. Celle-ci possède la particularité de libérer des spores sur la zone. Bien qu'ils ne peuvent tuer la cible, ils peuvent rendre confus les individus sans Chakra. Pire encore, le ninja pourrait même les contrôler momentanément sans qu'ils s'en rendent vraiment compte... Plus les victimes sont nombreuses, plus l'utilisateur doit se concentrer. On dit qu'un Kuromoku en phase avec la forêt peut contrôler jusqu'à 100 individus."
+    },
+    {
+      "id": "323",
+      "category": "Shakuton",
+      "name": "Shatama no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur est capable de créer une boule de chaleur. Au moindre contact avec un corps humain, elle en absorbe une partie de l'eau. La concentration en énergie Shakuton est basse. L'utilisateur peut la lancer."
+    },
+    {
+      "id": "324",
+      "category": "Shakuton",
+      "name": "Netsu no Jutsu | Stade I",
+      "rank": "Rang C",
+      "description": "Le corps de l'utilisateur se recouvre d'un aura rouge. Sous cette forme, il peut effectuer des techniques Shakuton sans réaliser le moindre signe incantatoire pour les techniques de rang C (et deux fois moins pour les rang B)."
+    },
+    {
+      "id": "1090",
+      "category": "Tanuki",
+      "name": "Shinjun no Jutsu",
+      "rank": "Rang C",
+      "description": "Suite à un certain temps de méditation (min. 5 minutes), un Tanuki peut prendre forme humaine. La forme est généralement imparfaite et sent l'animal... Qui plus est, le Tanuki est obligé de consommer énormément de nourriture pour préserver cette forme. Comme vous pouvez le comprendre, elle n'est pas faite pour voler l'apparence d'un individu, mais plutôt pour se faire passer pour un humain."
+    },
+    {
+      "id": "97",
+      "category": "Doton",
+      "name": "Tateishi no Jutsu",
+      "rank": "Rang B",
+      "description": "Plus énergivore que le Doroku Kaeshi no Jutsu, cette technique permet au ninja de protéger rapidement. Effectuant que peu de mudra, il peut cracher de la boue pour ensuite la transformer en un épais mur de pierre. Celui-ci est plutôt résistant, mais il possède l'énorme désavantage de ne protéger que des attaques frontales. Il est possible de le solidifier de nouveau et de se protéger des techniques de front en continuant d'insérer du Chakra dans le mur de pierre. Ne pouvant voir à travers, il ne peut donc pas deviner ce que son adversaire peut préparer..."
+    },
+    {
+      "id": "1087",
+      "category": "Tanuki",
+      "name": "Obujekuto no Jutsu",
+      "rank": "Rang C",
+      "description": "Le Tanuki prend un objet quelconque en main et donne à l'illusion à l'adversaire que celui-ci est autre chose. Ainsi, l'animal ninja peut aisément faire croire qu'un bâton est un sabre. Ceci exige bien évidemment un contact physique avec l'objet en question."
+    },
+    {
+      "id": "701",
+      "category": "Kirishitan",
+      "name": "KafunRamen no Jutsu",
+      "rank": "Rang C",
+      "description": "En survie, le Kafungan est un Dojutsu redoutable. Effectivement, le ninja est capable de faire naître des fleurs exceptionnelles. Sans le moindre mudra et via de simples graines, le ninja peut faire apparaître plusieurs plantes comportant un plat chaud totalement naturel. On dit souvent que ce plat est un mixte de la courge spaghetti et du Ramen."
+    },
+    {
+      "id": "705",
+      "category": "Talent",
+      "name": "Ribingushadou",
+      "rank": "Rang S",
+      "description": "L'ombre du porteur est vivante, qu'il peut contrôler en lui donnant des ordres. Celle-ci peut se matérialiser pour combattre. L'être possède une grande force et peut-être utile autant sur le plan offensif que défensif.\nAccessoiremment, l'utilisateur est en capacité de s'en séparer si l'ombre est en contact avec celle de l'adversaire. Une fois fait, l'ombre se révèle être un espion hors pair. Elle peut revenir à son propriétaire lorsque la nuit tombe.\nBien sûr, les capacités de combat ne fonctionnent que si l'ombre est accroché à l'utilisateur de cette capacité."
+    },
+    {
+      "id": "278",
+      "category": "Mokuton",
+      "name": "Mokukopi no Jutsu",
+      "rank": "Rang C",
+      "description": "Cette technique est beaucoup plus puissante que la plupart des autres techniques de clonage, le Moku Bunshin ne disparaît pas une fois touché. Il n'est possible que d'en créer un simultanément. La racine servant de lien entre l'utilisateur et le clone semble être l'énorme défaut de ce jutsu."
     }
   ],
   "observations": [
@@ -37752,6 +37854,1084 @@
       "url": "https://shinobi-rpg.ovh/259/p1/an-5-les-lames-soeurs.html#Msg3522",
       "year": null,
       "techniqueId": "139"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "38832",
+      "url": "https://shinobi-rpg.ovh/3585/p1/les-secrets-de-ta.html#Msg38832",
+      "year": 0,
+      "techniqueId": "1401"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "38838",
+      "url": "https://shinobi-rpg.ovh/3585/p1/les-secrets-de-ta.html#Msg38838",
+      "year": 0,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "38672",
+      "url": "https://shinobi-rpg.ovh/3573/p1/les-murmures-de-l-ombre-protectrice.html#Msg38672",
+      "year": 0,
+      "techniqueId": "164"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "38672",
+      "url": "https://shinobi-rpg.ovh/3573/p1/les-murmures-de-l-ombre-protectrice.html#Msg38672",
+      "year": 0,
+      "techniqueId": "405"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "38672",
+      "url": "https://shinobi-rpg.ovh/3573/p1/les-murmures-de-l-ombre-protectrice.html#Msg38672",
+      "year": 0,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "38672",
+      "url": "https://shinobi-rpg.ovh/3573/p1/les-murmures-de-l-ombre-protectrice.html#Msg38672",
+      "year": 0,
+      "techniqueId": "582"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "38672",
+      "url": "https://shinobi-rpg.ovh/3573/p1/les-murmures-de-l-ombre-protectrice.html#Msg38672",
+      "year": 0,
+      "techniqueId": "656"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "38019",
+      "url": "https://shinobi-rpg.ovh/3523/p1/a-la-recherche-d-un-frere-perdu.html#Msg38019",
+      "year": 0,
+      "techniqueId": "1144"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "37635",
+      "url": "https://shinobi-rpg.ovh/3480/p1/une-enquete-qui-s-embourbe.html#Msg37635",
+      "year": null,
+      "techniqueId": "1096"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "36755",
+      "url": "https://shinobi-rpg.ovh/3382/p1/la-traque-de-trop.html#Msg36755",
+      "year": null,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "36755",
+      "url": "https://shinobi-rpg.ovh/3382/p1/la-traque-de-trop.html#Msg36755",
+      "year": null,
+      "techniqueId": "1540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Shinayaka Maeda",
+        "profileId": "509"
+      },
+      "message": "36896",
+      "url": "https://shinobi-rpg.ovh/3382/p1/la-traque-de-trop.html#Msg36896",
+      "year": null,
+      "techniqueId": "479"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Shinayaka Maeda",
+        "profileId": "509"
+      },
+      "message": "36896",
+      "url": "https://shinobi-rpg.ovh/3382/p1/la-traque-de-trop.html#Msg36896",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "36902",
+      "url": "https://shinobi-rpg.ovh/3382/p1/la-traque-de-trop.html#Msg36902",
+      "year": null,
+      "techniqueId": "1096"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "37199",
+      "url": "https://shinobi-rpg.ovh/3382/p1/la-traque-de-trop.html#Msg37199",
+      "year": null,
+      "techniqueId": "91"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "37199",
+      "url": "https://shinobi-rpg.ovh/3382/p1/la-traque-de-trop.html#Msg37199",
+      "year": null,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "37199",
+      "url": "https://shinobi-rpg.ovh/3382/p1/la-traque-de-trop.html#Msg37199",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "37234",
+      "url": "https://shinobi-rpg.ovh/3382/p1/la-traque-de-trop.html#Msg37234",
+      "year": null,
+      "techniqueId": "1143"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "37349",
+      "url": "https://shinobi-rpg.ovh/3382/p2/la-traque-de-trop.html#Msg37349",
+      "year": null,
+      "techniqueId": "112"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "37376",
+      "url": "https://shinobi-rpg.ovh/3382/p2/la-traque-de-trop.html#Msg37376",
+      "year": null,
+      "techniqueId": "902"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "37384",
+      "url": "https://shinobi-rpg.ovh/3382/p2/la-traque-de-trop.html#Msg37384",
+      "year": null,
+      "techniqueId": "1096"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kuromoku Gādendiraito",
+        "profileId": "1314"
+      },
+      "message": "36565",
+      "url": "https://shinobi-rpg.ovh/3349/p1/de-la-theorie-a-la-pratique.html#Msg36565",
+      "year": null,
+      "techniqueId": "1283"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "36727",
+      "url": "https://shinobi-rpg.ovh/3349/p1/de-la-theorie-a-la-pratique.html#Msg36727",
+      "year": null,
+      "techniqueId": "1096"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "36932",
+      "url": "https://shinobi-rpg.ovh/3349/p1/de-la-theorie-a-la-pratique.html#Msg36932",
+      "year": null,
+      "techniqueId": "87"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "36932",
+      "url": "https://shinobi-rpg.ovh/3349/p1/de-la-theorie-a-la-pratique.html#Msg36932",
+      "year": null,
+      "techniqueId": "101"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "36932",
+      "url": "https://shinobi-rpg.ovh/3349/p1/de-la-theorie-a-la-pratique.html#Msg36932",
+      "year": null,
+      "techniqueId": "112"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "36932",
+      "url": "https://shinobi-rpg.ovh/3349/p1/de-la-theorie-a-la-pratique.html#Msg36932",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "37049",
+      "url": "https://shinobi-rpg.ovh/3349/p2/de-la-theorie-a-la-pratique.html#Msg37049",
+      "year": null,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "37072",
+      "url": "https://shinobi-rpg.ovh/3349/p2/de-la-theorie-a-la-pratique.html#Msg37072",
+      "year": null,
+      "techniqueId": "1143"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "37164",
+      "url": "https://shinobi-rpg.ovh/3349/p2/de-la-theorie-a-la-pratique.html#Msg37164",
+      "year": null,
+      "techniqueId": "323"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "37164",
+      "url": "https://shinobi-rpg.ovh/3349/p2/de-la-theorie-a-la-pratique.html#Msg37164",
+      "year": null,
+      "techniqueId": "324"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Moji",
+        "profileId": "404"
+      },
+      "message": "35940",
+      "url": "https://shinobi-rpg.ovh/3319/p1/en-peripherie.html#Msg35940",
+      "year": null,
+      "techniqueId": "594"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "35941",
+      "url": "https://shinobi-rpg.ovh/3319/p1/en-peripherie.html#Msg35941",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Moji",
+        "profileId": "404"
+      },
+      "message": "35943",
+      "url": "https://shinobi-rpg.ovh/3319/p1/en-peripherie.html#Msg35943",
+      "year": null,
+      "techniqueId": "1540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "35946",
+      "url": "https://shinobi-rpg.ovh/3319/p1/en-peripherie.html#Msg35946",
+      "year": null,
+      "techniqueId": "1143"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "36029",
+      "url": "https://shinobi-rpg.ovh/3319/p1/en-peripherie.html#Msg36029",
+      "year": null,
+      "techniqueId": "1143"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Moji",
+        "profileId": "404"
+      },
+      "message": "36071",
+      "url": "https://shinobi-rpg.ovh/3319/p1/en-peripherie.html#Msg36071",
+      "year": null,
+      "techniqueId": "594"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "34449",
+      "url": "https://shinobi-rpg.ovh/3124/p1/tanuk.html#Msg34449",
+      "year": null,
+      "techniqueId": "902"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Shiro",
+        "profileId": "1421"
+      },
+      "message": "34599",
+      "url": "https://shinobi-rpg.ovh/3124/p1/tanuk.html#Msg34599",
+      "year": null,
+      "techniqueId": "1090"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "31336",
+      "url": "https://shinobi-rpg.ovh/2928/p1/a-l-heure-de-la-pause-gouter.html#Msg31336",
+      "year": null,
+      "techniqueId": "1090"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "32210",
+      "url": "https://shinobi-rpg.ovh/2928/p1/a-l-heure-de-la-pause-gouter.html#Msg32210",
+      "year": null,
+      "techniqueId": "112"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "32210",
+      "url": "https://shinobi-rpg.ovh/2928/p1/a-l-heure-de-la-pause-gouter.html#Msg32210",
+      "year": null,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "32210",
+      "url": "https://shinobi-rpg.ovh/2928/p1/a-l-heure-de-la-pause-gouter.html#Msg32210",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "32287",
+      "url": "https://shinobi-rpg.ovh/2928/p2/a-l-heure-de-la-pause-gouter.html#Msg32287",
+      "year": null,
+      "techniqueId": "1090"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "28433",
+      "url": "https://shinobi-rpg.ovh/2617/p2/escapade-montagneuse.html#Msg28433",
+      "year": -5,
+      "techniqueId": "173"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "24477",
+      "url": "https://shinobi-rpg.ovh/2273/p1/on-ne-choisit-pas-sa-famille.html#Msg24477",
+      "year": null,
+      "techniqueId": "1144"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "25135",
+      "url": "https://shinobi-rpg.ovh/2273/p2/on-ne-choisit-pas-sa-famille.html#Msg25135",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Chizue",
+        "profileId": "1263"
+      },
+      "message": "25148",
+      "url": "https://shinobi-rpg.ovh/2273/p2/on-ne-choisit-pas-sa-famille.html#Msg25148",
+      "year": null,
+      "techniqueId": "139"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Chizue",
+        "profileId": "1263"
+      },
+      "message": "25148",
+      "url": "https://shinobi-rpg.ovh/2273/p2/on-ne-choisit-pas-sa-famille.html#Msg25148",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "25309",
+      "url": "https://shinobi-rpg.ovh/2273/p2/on-ne-choisit-pas-sa-famille.html#Msg25309",
+      "year": null,
+      "techniqueId": "97"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "25309",
+      "url": "https://shinobi-rpg.ovh/2273/p2/on-ne-choisit-pas-sa-famille.html#Msg25309",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Chizue",
+        "profileId": "1263"
+      },
+      "message": "25322",
+      "url": "https://shinobi-rpg.ovh/2273/p2/on-ne-choisit-pas-sa-famille.html#Msg25322",
+      "year": null,
+      "techniqueId": "139"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Chizue",
+        "profileId": "1263"
+      },
+      "message": "25322",
+      "url": "https://shinobi-rpg.ovh/2273/p2/on-ne-choisit-pas-sa-famille.html#Msg25322",
+      "year": null,
+      "techniqueId": "345"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "21431",
+      "url": "https://shinobi-rpg.ovh/1973/p1/un-serpent-un-tanuki-et-un-enfant.html#Msg21431",
+      "year": -5,
+      "techniqueId": "1143"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "21523",
+      "url": "https://shinobi-rpg.ovh/1973/p1/un-serpent-un-tanuki-et-un-enfant.html#Msg21523",
+      "year": -5,
+      "techniqueId": "113"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "21523",
+      "url": "https://shinobi-rpg.ovh/1973/p1/un-serpent-un-tanuki-et-un-enfant.html#Msg21523",
+      "year": -5,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "21523",
+      "url": "https://shinobi-rpg.ovh/1973/p1/un-serpent-un-tanuki-et-un-enfant.html#Msg21523",
+      "year": -5,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "21523",
+      "url": "https://shinobi-rpg.ovh/1973/p1/un-serpent-un-tanuki-et-un-enfant.html#Msg21523",
+      "year": -5,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "21595",
+      "url": "https://shinobi-rpg.ovh/1973/p1/un-serpent-un-tanuki-et-un-enfant.html#Msg21595",
+      "year": -5,
+      "techniqueId": "1087"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "21595",
+      "url": "https://shinobi-rpg.ovh/1973/p1/un-serpent-un-tanuki-et-un-enfant.html#Msg21595",
+      "year": -5,
+      "techniqueId": "1143"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Kyōta",
+        "profileId": "910"
+      },
+      "message": "22315",
+      "url": "https://shinobi-rpg.ovh/1973/p2/un-serpent-un-tanuki-et-un-enfant.html#Msg22315",
+      "year": -5,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Kyōta",
+        "profileId": "910"
+      },
+      "message": "22315",
+      "url": "https://shinobi-rpg.ovh/1973/p2/un-serpent-un-tanuki-et-un-enfant.html#Msg22315",
+      "year": -5,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Hayate",
+        "profileId": "1123"
+      },
+      "message": "22319",
+      "url": "https://shinobi-rpg.ovh/1973/p2/un-serpent-un-tanuki-et-un-enfant.html#Msg22319",
+      "year": -5,
+      "techniqueId": "33"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Hayate",
+        "profileId": "1123"
+      },
+      "message": "22319",
+      "url": "https://shinobi-rpg.ovh/1973/p2/un-serpent-un-tanuki-et-un-enfant.html#Msg22319",
+      "year": -5,
+      "techniqueId": "40"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Hayate",
+        "profileId": "1123"
+      },
+      "message": "22319",
+      "url": "https://shinobi-rpg.ovh/1973/p2/un-serpent-un-tanuki-et-un-enfant.html#Msg22319",
+      "year": -5,
+      "techniqueId": "656"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "22419",
+      "url": "https://shinobi-rpg.ovh/1973/p2/un-serpent-un-tanuki-et-un-enfant.html#Msg22419",
+      "year": -5,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "22419",
+      "url": "https://shinobi-rpg.ovh/1973/p2/un-serpent-un-tanuki-et-un-enfant.html#Msg22419",
+      "year": -5,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "19815",
+      "url": "https://shinobi-rpg.ovh/1818/p1/tanuk-tanuk-un-ami-pour-la-vie.html#Msg19815",
+      "year": null,
+      "techniqueId": "1087"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "19818",
+      "url": "https://shinobi-rpg.ovh/1818/p1/tanuk-tanuk-un-ami-pour-la-vie.html#Msg19818",
+      "year": null,
+      "techniqueId": "87"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "19818",
+      "url": "https://shinobi-rpg.ovh/1818/p1/tanuk-tanuk-un-ami-pour-la-vie.html#Msg19818",
+      "year": null,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "19818",
+      "url": "https://shinobi-rpg.ovh/1818/p1/tanuk-tanuk-un-ami-pour-la-vie.html#Msg19818",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "19819",
+      "url": "https://shinobi-rpg.ovh/1818/p1/tanuk-tanuk-un-ami-pour-la-vie.html#Msg19819",
+      "year": null,
+      "techniqueId": "148"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "19819",
+      "url": "https://shinobi-rpg.ovh/1818/p1/tanuk-tanuk-un-ami-pour-la-vie.html#Msg19819",
+      "year": null,
+      "techniqueId": "149"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "19819",
+      "url": "https://shinobi-rpg.ovh/1818/p1/tanuk-tanuk-un-ami-pour-la-vie.html#Msg19819",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Tanuki Tiny",
+        "profileId": "1024"
+      },
+      "message": "19831",
+      "url": "https://shinobi-rpg.ovh/1818/p1/tanuk-tanuk-un-ami-pour-la-vie.html#Msg19831",
+      "year": null,
+      "techniqueId": "1087"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "19882",
+      "url": "https://shinobi-rpg.ovh/1818/p1/tanuk-tanuk-un-ami-pour-la-vie.html#Msg19882",
+      "year": null,
+      "techniqueId": "345"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "19886",
+      "url": "https://shinobi-rpg.ovh/1818/p1/tanuk-tanuk-un-ami-pour-la-vie.html#Msg19886",
+      "year": null,
+      "techniqueId": "92"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Yin",
+        "profileId": "188"
+      },
+      "message": "17847",
+      "url": "https://shinobi-rpg.ovh/1648/p1/retrouvaille-en-terre-hostile.html#Msg17847",
+      "year": null,
+      "techniqueId": "18"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "17852",
+      "url": "https://shinobi-rpg.ovh/1648/p1/retrouvaille-en-terre-hostile.html#Msg17852",
+      "year": null,
+      "techniqueId": "97"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "17852",
+      "url": "https://shinobi-rpg.ovh/1648/p1/retrouvaille-en-terre-hostile.html#Msg17852",
+      "year": null,
+      "techniqueId": "402"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "17852",
+      "url": "https://shinobi-rpg.ovh/1648/p1/retrouvaille-en-terre-hostile.html#Msg17852",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Yin",
+        "profileId": "188"
+      },
+      "message": "17904",
+      "url": "https://shinobi-rpg.ovh/1648/p1/retrouvaille-en-terre-hostile.html#Msg17904",
+      "year": null,
+      "techniqueId": "48"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Yin",
+        "profileId": "188"
+      },
+      "message": "17904",
+      "url": "https://shinobi-rpg.ovh/1648/p1/retrouvaille-en-terre-hostile.html#Msg17904",
+      "year": null,
+      "techniqueId": "402"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Yin",
+        "profileId": "188"
+      },
+      "message": "17904",
+      "url": "https://shinobi-rpg.ovh/1648/p1/retrouvaille-en-terre-hostile.html#Msg17904",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "17905",
+      "url": "https://shinobi-rpg.ovh/1648/p1/retrouvaille-en-terre-hostile.html#Msg17905",
+      "year": null,
+      "techniqueId": "114"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Yin",
+        "profileId": "188"
+      },
+      "message": "17907",
+      "url": "https://shinobi-rpg.ovh/1648/p1/retrouvaille-en-terre-hostile.html#Msg17907",
+      "year": null,
+      "techniqueId": "14"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "17908",
+      "url": "https://shinobi-rpg.ovh/1648/p1/retrouvaille-en-terre-hostile.html#Msg17908",
+      "year": null,
+      "techniqueId": "112"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "17918",
+      "url": "https://shinobi-rpg.ovh/1648/p1/retrouvaille-en-terre-hostile.html#Msg17918",
+      "year": null,
+      "techniqueId": "89"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Seth",
+        "profileId": "703"
+      },
+      "message": "17943",
+      "url": "https://shinobi-rpg.ovh/1648/p2/retrouvaille-en-terre-hostile.html#Msg17943",
+      "year": null,
+      "techniqueId": "282"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Kuma",
+        "profileId": "931"
+      },
+      "message": "18008",
+      "url": "https://shinobi-rpg.ovh/1648/p2/retrouvaille-en-terre-hostile.html#Msg18008",
+      "year": null,
+      "techniqueId": "701"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Rin",
+        "profileId": "358"
+      },
+      "message": "18053",
+      "url": "https://shinobi-rpg.ovh/1648/p2/retrouvaille-en-terre-hostile.html#Msg18053",
+      "year": null,
+      "techniqueId": "91"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Seth",
+        "profileId": "703"
+      },
+      "message": "18067",
+      "url": "https://shinobi-rpg.ovh/1648/p2/retrouvaille-en-terre-hostile.html#Msg18067",
+      "year": null,
+      "techniqueId": "282"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "18072",
+      "url": "https://shinobi-rpg.ovh/1648/p2/retrouvaille-en-terre-hostile.html#Msg18072",
+      "year": null,
+      "techniqueId": "345"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Kuma",
+        "profileId": "931"
+      },
+      "message": "18088",
+      "url": "https://shinobi-rpg.ovh/1648/p2/retrouvaille-en-terre-hostile.html#Msg18088",
+      "year": null,
+      "techniqueId": "699"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Ito Atsuhito",
+        "profileId": "618"
+      },
+      "message": "17171",
+      "url": "https://shinobi-rpg.ovh/1441/p1/l-ombre-de-l-heritier.html#Msg17171",
+      "year": null,
+      "techniqueId": "705"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Ito Atsuhito",
+        "profileId": "618"
+      },
+      "message": "17820",
+      "url": "https://shinobi-rpg.ovh/1441/p1/l-ombre-de-l-heritier.html#Msg17820",
+      "year": null,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kuromoku Kalia",
+        "profileId": "475"
+      },
+      "message": "14141",
+      "url": "https://shinobi-rpg.ovh/1030/p1/entrainement-en-pleine-nature.html#Msg14141",
+      "year": null,
+      "techniqueId": "283"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kuromoku Kalia",
+        "profileId": "475"
+      },
+      "message": "14150",
+      "url": "https://shinobi-rpg.ovh/1030/p1/entrainement-en-pleine-nature.html#Msg14150",
+      "year": null,
+      "techniqueId": "278"
     }
   ],
   "review": []

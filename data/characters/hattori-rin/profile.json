@@ -1,0 +1,47 @@
+{
+  "id": "hattori-rin",
+  "name": "Hattori Rin",
+  "aliases": [
+    "Prince de Kumo",
+    "Héritier de l'Empire",
+    "Tirin"
+  ],
+  "sex": "Masculin",
+  "age": "24 ans",
+  "height": "176 cm",
+  "weight": "65 kg",
+  "clan": "Hattori",
+  "affiliation": "Kumo - Inconnu",
+  "nindo": "Non renseigné",
+  "role": "Fils de Masashi et Shizuka, héritier impérial, élève de Gareki ; combattant et enquêteur accompagné de Tiny",
+  "lifeStatus": "Vivant dans le dernier RP de cet export, sort ultérieur non établi par ces archives",
+  "status": "review",
+  "rpsStudied": 21,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/358/Hattori_Rin",
+  "capabilities": [
+    [
+      "Raiton",
+      "Raikiri, Rainu, Raisei, Raiton Senbon, Raikirihanasu : déclarations personnelles attestées."
+    ],
+    [
+      "Doton",
+      "Tateishi, Yurayura, Doroharu, Shinjû Zanshu et Anaakeki."
+    ],
+    [
+      "Shakuton",
+      "Shatama et Netsu stade I ; chaleur corporelle, neige fondue, déshydratation ; découverte et contrôle progressifs."
+    ],
+    [
+      "Héritage Hattori",
+      "Poche de poison atrophiée, insuffisante pour combattre selon le dialogue avec Masashi. Aucun jutsu clanique personnel déclaré."
+    ],
+    [
+      "Kenjutsu et Taijutsu",
+      "Ninjato ; phases I et II attestées. Kit de soin déclaré, sans expertise médicale présumée."
+    ],
+    [
+      "Limites",
+      "Ne ressent pas l'énergie à la manière de son père ; ne maîtrise pas le Mokuton. Les techniques de Tiny restent celles de Tiny."
+    ]
+  ]
+}

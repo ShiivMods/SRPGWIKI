@@ -1,0 +1,191 @@
+{
+  "scores": {
+    "Construction du personnage": 9.5,
+    "Cohérence psychologique": 9.4,
+    "Évolution idéologique": 9.3,
+    "Profondeur psychologique": 9.5,
+    "Qualité des relations": 9.6,
+    "Complexité morale": 9.4,
+    "Originalité": 9.2,
+    "Symbolisme": 9.5,
+    "Qualité d’écriture": 9,
+    "Intégration au lore": 9.4,
+    "Impact narratif": 9.1,
+    "Construction de l’arc narratif à ce jour": 9.4
+  },
+  "scoreProvenance": "Évaluation interprétative des douze critères communs, moyenne non pondérée ; limitée aux RPs disponibles, sans pénaliser l'absence de conclusion ni extrapoler après l'an 0.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'enfant et le héros",
+      "period": "An -12",
+      "description": "Le désir de protéger, la honte de l'impuissance et l'idéalisation du père.",
+      "rps": 1
+    },
+    {
+      "id": "II",
+      "label": "L'apprentissage de l'héritier",
+      "period": "Ans -7 à -5",
+      "description": "Survie, curiosité des pouvoirs, tromperies et apprentissage militaire avec Gareki.",
+      "rps": 4
+    },
+    {
+      "id": "III",
+      "label": "Tiny et le retour au palais",
+      "period": "An -5 (probable)",
+      "description": "Une amitié librement choisie, les reptiles, le retour de Shizuka.",
+      "rps": 4
+    },
+    {
+      "id": "IV",
+      "label": "La légitimité et la famille",
+      "period": "An -5",
+      "description": "Jalousie envers Chizue, révélation de la différence corporelle, réconciliation paternelle.",
+      "rps": 3
+    },
+    {
+      "id": "V",
+      "label": "Les frontières de l'Empire",
+      "period": "An -4 (probable)",
+      "description": "Le peuple Tanuki, la paix sous domination, les doutes devant la traque des fuyards.",
+      "rps": 3
+    },
+    {
+      "id": "VI",
+      "label": "La menace Kuromoku",
+      "period": "Vers l'an -1 (datation partiellement incertaine)",
+      "description": "Coopération avec Kalia, infection des civils, maîtrise du Shakuton et radicalisation.",
+      "rps": 3
+    },
+    {
+      "id": "VII",
+      "label": "Le fils face à l'empereur",
+      "period": "An 0",
+      "description": "Jiken, le retour de Masashi, Saikopasu, guerre à Ta et responsabilité envers les autres.",
+      "rps": 3
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -12,
+      "dateStatus": "recoupee",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Attachement aux proches": 9,
+        "Peur de l'impuissance": 8,
+        "Autonomie du jugement": 2
+      }
+    },
+    {
+      "era": "II",
+      "year": -7,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Attachement aux proches": 8,
+        "Peur de l'impuissance": 8,
+        "Autonomie du jugement": 4
+      }
+    },
+    {
+      "era": "II",
+      "year": -6,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 8,
+        "Attachement aux proches": 8,
+        "Peur de l'impuissance": 8,
+        "Autonomie du jugement": 5
+      }
+    },
+    {
+      "era": "III",
+      "year": -5,
+      "dateStatus": "recoupee",
+      "values": {
+        "Besoin de reconnaissance": 8,
+        "Attachement aux proches": 10,
+        "Peur de l'impuissance": 8,
+        "Autonomie du jugement": 5
+      }
+    },
+    {
+      "era": "V",
+      "year": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Attachement aux proches": 10,
+        "Peur de l'impuissance": 8,
+        "Autonomie du jugement": 6
+      }
+    },
+    {
+      "era": "VI",
+      "year": -1,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 8,
+        "Attachement aux proches": 9,
+        "Peur de l'impuissance": 7,
+        "Autonomie du jugement": 7
+      }
+    },
+    {
+      "era": "VII",
+      "year": 0,
+      "dateStatus": "recoupee",
+      "values": {
+        "Besoin de reconnaissance": 8,
+        "Attachement aux proches": 10,
+        "Peur de l'impuissance": 8,
+        "Autonomie du jugement": 8
+      }
+    }
+  ],
+  "diagrams": {
+    "heritage": {
+      "type": "flow",
+      "items": [
+        [
+          "Masashi idéalisé",
+          "La puissance comme devoir de protection"
+        ],
+        [
+          "Gareki",
+          "L'épreuve, la prudence et l'ordre impérial"
+        ],
+        [
+          "Tiny et Sakurako",
+          "La tendresse hors du protocole"
+        ],
+        [
+          "Chizue et Shakuton",
+          "La différence n'est pas l'indignité"
+        ],
+        [
+          "La guerre",
+          "Contester le père au nom de l'héritage"
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Protection",
+          "Désir sincère de préserver les êtres aimés"
+        ],
+        [
+          "Domination",
+          "Paix conditionnée à l'obéissance"
+        ],
+        [
+          "Héritage",
+          "Libérer le père de la charge en acceptant de la porter"
+        ]
+      ]
+    }
+  }
+}
