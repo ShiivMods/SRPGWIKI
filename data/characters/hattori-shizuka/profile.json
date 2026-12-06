@@ -1,0 +1,42 @@
+{
+  "id": "hattori-shizuka",
+  "name": "Hattori Shizuka",
+  "aliases": [
+    "Impératrice",
+    "Princesse de Kumo"
+  ],
+  "sex": "Féminin",
+  "age": "41 ans",
+  "height": "160 cm",
+  "weight": "50 kg",
+  "clan": "Hattori",
+  "affiliation": "Kumo - Empire Hattori",
+  "nindo": "Convertir ou Détruire",
+  "role": "Princesse de Kumo, épouse et sœur du Raikage ; impératrice, dirigeante politique et militaire ; transformée en Kenketsu durant sa disparition",
+  "lifeStatus": "Vivante lors du dernier RP documenté ; déclin de son immortalité, issue non établie",
+  "status": "review",
+  "rpsStudied": 34,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/190/Hattori_Shizuka",
+  "capabilities": [
+    [
+      "Hattori",
+      "Dokukumo no Jutsu (rang C), poison gazeux engourdissant ; entraînement avec Masashi et Misao."
+    ],
+    [
+      "Raiton",
+      "Rainu no Jutsu (rang B), RaiHamon no Jutsu (rang A)."
+    ],
+    [
+      "Kenjutsu",
+      "Uzume, sabre ancestral (rang A), déclaré dans Une bataille en approche et Un Empire à conquérir ; tantō, sabre de bois et shuriken décrits."
+    ],
+    [
+      "Condition Kenketsu",
+      "Transformation attestée dans Entrevue particulière ; vulnérabilité solaire, apparence dissimulée avec la Prêtresse, cendres et fin de l'immortalité liée au Prince. Aucun jutsu Kenketsu personnel déclaré dans cet export."
+    ],
+    [
+      "Autorité et stratégie",
+      "Renseignement, alliances, commandement, négociation et utilisation d'Uzume ; ne pas attribuer à Shizuka la réécriture mentale de la Prêtresse."
+    ]
+  ]
+}

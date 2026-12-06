@@ -282,6 +282,24 @@
       "addedOwn": 75,
       "newTechniques": 8,
       "parseErrors": []
+    },
+    {
+      "name": "Hattori Shizuka",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-06T02:26:48.025Z",
+      "topics": 34,
+      "pages": 56,
+      "messages": 513,
+      "ownMessages": 131,
+      "indexAnchorsMissing": [],
+      "exportErrors": 9,
+      "exportComplete": false,
+      "declarations": 216,
+      "ownDeclarations": 6,
+      "added": 30,
+      "addedOwn": 3,
+      "newTechniques": 4,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4330,6 +4348,34 @@
       "name": "Dokushitaku no Jutsu",
       "rank": "Rang B",
       "description": "L'utilisateur est capable de secréter un puissant poison. Celui-ci est mortel mais est très fragile. Effectivement, il ne peut tenir plus de 5 minutes à l'air libre. Mais attention, l'adversaire ne mourra pas sur le coup, sa mort prendra un certain temps (à déterminer par le staff). Au fil du temps, il perdra ses cheveux, sa peau deviendra pâle et ses jambes s'engourdiront jusqu'à l'impossibilité de se mouvoir."
+    },
+    {
+      "id": "1172",
+      "category": "Raiton",
+      "name": "Inazuma no tejō",
+      "rank": "Rang C",
+      "description": "Après deux mudras, le ninja pose ses mains sur celles de sa cible. Des menottes de foudre sont générés, rendant l'adversaire totalement incapables d'user de ses mains. Jutsu très pratique pour transporter un prisonnier. À moins de le surprendre, il est difficile de saisir les deux mains de son adversaire en plein combat."
+    },
+    {
+      "id": "1175",
+      "category": "Bakuton",
+      "name": "Te ni kuchi",
+      "rank": "Passif",
+      "description": "L'utilisateur possède une bouche dans chaque main, c'est une malformation souvent constatée chez les utilisateurs de Bakuton. Celle-ci permet l'accès de nouvelles techniques Bakuton..."
+    },
+    {
+      "id": "1179",
+      "category": "Bakuton",
+      "name": "Stockage de faible niveau",
+      "rank": "Stockage",
+      "description": "Le ninja stocke l'argile dans ses poches. Chaque poche permet de stocker l'équivalent de 5 boules d'argile, soit un total de 10. Chaque utilisation du Bakuton exige une dose d'argile. (Une boule pour un rang C, 2 pour un rang B, 3 pour un rang A et 4 pour un rang S). Vous pouvez cumuler ce stockage avec un autre existant. ATTENTION : Sans stockage d'argile, il est impensable d'utiliser le Bakuton !"
+    },
+    {
+      "id": "1188",
+      "category": "Bakuton",
+      "name": "Yusō tori no Jutsu",
+      "rank": "Rang A",
+      "description": "Après avoir absorbé de l'argile stocké et y avoir injecté un maximum de chakra, l'utilisateur crache une substance étrange et très collante des bouches dans ses mains. À partir de cet argile, le ninja peut créer un unique oiseau de taille importante. Il ne peut en faire qu'un seul simultanément. Celui-ci ne peut transporter que son créateur et est particulièrement rapide. Il est aussi très fragile car ses ailes sont très fines. Il permet néanmoins d'effectuer de longues distances en volant. Il peut voler jusqu'à 115 km/h en altitude seulement. Son explosion est relativement importante, mais il vole généralement en ligne droite, il est donc très prévisible. Cette création n'est pas faite pour voyager sur une longue distance, sa manière de se déplacer étant trop rigide (ligne droite uniquement). Malgré tout, vous pouvez l'utiliser pour vous déplacer sur des périodes définies (max 2h)."
     }
   ],
   "observations": [
@@ -37376,6 +37422,336 @@
       "url": "https://shinobi-rpg.ovh/3384/p1/que-sonne-le-glas.html#Msg37044",
       "year": null,
       "techniqueId": "1671"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33594",
+      "url": "https://shinobi-rpg.ovh/3113/p1/le-retour-du-nukenin-prodige.html#Msg33594",
+      "year": -4,
+      "techniqueId": "1172"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "33606",
+      "url": "https://shinobi-rpg.ovh/3113/p1/le-retour-du-nukenin-prodige.html#Msg33606",
+      "year": -4,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "33606",
+      "url": "https://shinobi-rpg.ovh/3113/p1/le-retour-du-nukenin-prodige.html#Msg33606",
+      "year": -4,
+      "techniqueId": "582"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Masashi",
+        "profileId": "96"
+      },
+      "message": "33606",
+      "url": "https://shinobi-rpg.ovh/3113/p1/le-retour-du-nukenin-prodige.html#Msg33606",
+      "year": -4,
+      "techniqueId": "1014"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Izumi",
+        "profileId": "1156"
+      },
+      "message": "33696",
+      "url": "https://shinobi-rpg.ovh/3113/p2/le-retour-du-nukenin-prodige.html#Msg33696",
+      "year": -4,
+      "techniqueId": "225"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Izumi",
+        "profileId": "1156"
+      },
+      "message": "31858",
+      "url": "https://shinobi-rpg.ovh/2980/p1/une-folie.html#Msg31858",
+      "year": null,
+      "techniqueId": "582"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Izumi",
+        "profileId": "1156"
+      },
+      "message": "31858",
+      "url": "https://shinobi-rpg.ovh/2980/p1/une-folie.html#Msg31858",
+      "year": null,
+      "techniqueId": "864"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "32846",
+      "url": "https://shinobi-rpg.ovh/2980/p1/une-folie.html#Msg32846",
+      "year": null,
+      "techniqueId": "147"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Gareki",
+        "profileId": "181"
+      },
+      "message": "32846",
+      "url": "https://shinobi-rpg.ovh/2980/p1/une-folie.html#Msg32846",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Izumi",
+        "profileId": "1156"
+      },
+      "message": "32850",
+      "url": "https://shinobi-rpg.ovh/2980/p1/une-folie.html#Msg32850",
+      "year": null,
+      "techniqueId": "225"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23709",
+      "url": "https://shinobi-rpg.ovh/2226/p1/rapport-imperial.html#Msg23709",
+      "year": null,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23727",
+      "url": "https://shinobi-rpg.ovh/2226/p1/rapport-imperial.html#Msg23727",
+      "year": null,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23790",
+      "url": "https://shinobi-rpg.ovh/2226/p1/rapport-imperial.html#Msg23790",
+      "year": null,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23800",
+      "url": "https://shinobi-rpg.ovh/2226/p1/rapport-imperial.html#Msg23800",
+      "year": null,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23812",
+      "url": "https://shinobi-rpg.ovh/2226/p1/rapport-imperial.html#Msg23812",
+      "year": null,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22752",
+      "url": "https://shinobi-rpg.ovh/2125/p1/un-avenir-radieux.html#Msg22752",
+      "year": null,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22752",
+      "url": "https://shinobi-rpg.ovh/2125/p1/un-avenir-radieux.html#Msg22752",
+      "year": null,
+      "techniqueId": "1179"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22752",
+      "url": "https://shinobi-rpg.ovh/2125/p1/un-avenir-radieux.html#Msg22752",
+      "year": null,
+      "techniqueId": "1188"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kazuna",
+        "profileId": "332"
+      },
+      "message": "9446",
+      "url": "https://shinobi-rpg.ovh/715/p2/une-nuit-de-nouvelle-lune.html#Msg9446",
+      "year": -12,
+      "techniqueId": "470"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shizuka",
+        "profileId": "190"
+      },
+      "message": "9462",
+      "url": "https://shinobi-rpg.ovh/715/p2/une-nuit-de-nouvelle-lune.html#Msg9462",
+      "year": -12,
+      "techniqueId": "345"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kazuna",
+        "profileId": "332"
+      },
+      "message": "9464",
+      "url": "https://shinobi-rpg.ovh/715/p2/une-nuit-de-nouvelle-lune.html#Msg9464",
+      "year": -12,
+      "techniqueId": "152"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kazuna",
+        "profileId": "332"
+      },
+      "message": "9464",
+      "url": "https://shinobi-rpg.ovh/715/p2/une-nuit-de-nouvelle-lune.html#Msg9464",
+      "year": -12,
+      "techniqueId": "468"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shizuka",
+        "profileId": "190"
+      },
+      "message": "9473",
+      "url": "https://shinobi-rpg.ovh/715/p2/une-nuit-de-nouvelle-lune.html#Msg9473",
+      "year": -12,
+      "techniqueId": "114"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kazuna",
+        "profileId": "332"
+      },
+      "message": "9476",
+      "url": "https://shinobi-rpg.ovh/715/p2/une-nuit-de-nouvelle-lune.html#Msg9476",
+      "year": -12,
+      "techniqueId": "143"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Natsumi",
+        "profileId": "216"
+      },
+      "message": "9483",
+      "url": "https://shinobi-rpg.ovh/715/p3/une-nuit-de-nouvelle-lune.html#Msg9483",
+      "year": -12,
+      "techniqueId": "19"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Hatsuharu",
+        "profileId": "223"
+      },
+      "message": "9496",
+      "url": "https://shinobi-rpg.ovh/715/p3/une-nuit-de-nouvelle-lune.html#Msg9496",
+      "year": -12,
+      "techniqueId": "15"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Hatsuharu",
+        "profileId": "223"
+      },
+      "message": "9496",
+      "url": "https://shinobi-rpg.ovh/715/p3/une-nuit-de-nouvelle-lune.html#Msg9496",
+      "year": -12,
+      "techniqueId": "98"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Hatsuharu",
+        "profileId": "223"
+      },
+      "message": "9528",
+      "url": "https://shinobi-rpg.ovh/715/p3/une-nuit-de-nouvelle-lune.html#Msg9528",
+      "year": -12,
+      "techniqueId": "15"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shizuka",
+        "profileId": "190"
+      },
+      "message": "3476",
+      "url": "https://shinobi-rpg.ovh/259/p1/an-5-les-lames-soeurs.html#Msg3476",
+      "year": null,
+      "techniqueId": "345"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Misao",
+        "profileId": "194"
+      },
+      "message": "3522",
+      "url": "https://shinobi-rpg.ovh/259/p1/an-5-les-lames-soeurs.html#Msg3522",
+      "year": null,
+      "techniqueId": "139"
     }
   ],
   "review": []

@@ -1,0 +1,349 @@
+{
+  "links": [
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 10,
+      "description": "Frère et époux ; soutien initial, protection et enfermement, deuil de sa disparition, co-règne puis opposition politique. Elle lui fait subir une malédiction selon Dépit et abdication, tout en ne voulant pas le perdre."
+    },
+    {
+      "target": "hattori-rin",
+      "name": "Hattori Rin",
+      "importance": 10,
+      "description": "Fils aîné ; maternité, éducation disputée avec Raiko, retrouvailles après la disparition ; sa survie prime finalement sur celle du clan."
+    },
+    {
+      "target": "hattori-chizue",
+      "name": "Hattori Chizue",
+      "importance": 10,
+      "description": "Fille et héritière ; naissance attendue pour la lignée, devient la raison de refuser la répétition du mariage dynastique et du confinement."
+    },
+    {
+      "target": "la-pretresse",
+      "name": "La Prêtresse",
+      "importance": 10,
+      "description": "Ancienne ennemie, alliée et confidente ; soutient le projet de purification, dissimule son état Kenketsu et promet un monde sans guerre. Shizuka craint sa manipulation et veut la doubler."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 9.8,
+      "description": "Ami d'enfance, captif recruté pour sa lumière, allié et force de la Marche ; revient malgré la colère de Masashi, reçoit une mission secrète."
+    },
+    {
+      "target": "hattori-misao",
+      "name": "Hattori Misao",
+      "importance": 9.8,
+      "description": "Meilleure amie, lame sœur et guerrière de confiance ; intimité réciproque, combat et fidélité durant la disparition. Sa mort nourrit l'hostilité envers les Kenketsu."
+    },
+    {
+      "target": "hattori-kazuna",
+      "name": "Hattori Kazuna",
+      "importance": 9.7,
+      "description": "Cousine et rivale ; organise le guet-apens avec Hatsuharu, déclenche la captivité ; devient la victime d'une punition publique lors du retour impérial."
+    },
+    {
+      "target": "miwaku-okasan",
+      "name": "Miwaku Chihiro (Okasan)",
+      "importance": 9.5,
+      "description": "Figure maternelle adoptive, enseignante et modèle ; son déclin et sa mort affectent Shizuka, sa réflexion sur les visions est encore citée tardivement."
+    },
+    {
+      "target": "kenketsu-hatsuharu",
+      "name": "Kenketsu Hatsuharu",
+      "importance": 9.5,
+      "description": "Ravisseur et sauveur paradoxal ; l'empêche de mourir, lui offre une nouvelle existence ; Shizuka le traite ensuite comme un sacrifice et utilise son renseignement."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9.4,
+      "description": "Okasan et interlocutrice protégée ; ses visions comptent pour le plan, son humanisme suscite la méfiance de Shizuka, qui lui témoigne cependant une affection sincère."
+    },
+    {
+      "target": "hattori-sakurako",
+      "name": "Hattori Sakurako",
+      "importance": 9.3,
+      "description": "Mère disparue dans l'enfance ; son absence et le souvenir de la tombe structurent la relation avec Masashi."
+    },
+    {
+      "target": "miwaku-asae",
+      "name": "Miwaku Asae",
+      "importance": 8.8,
+      "description": "Jeune héritière que Shizuka veut instruire et endurcir ; lui apprend à se faire confiance, reste inquiète de sa disparition."
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 8.6,
+      "description": "Élevé par Chihiro comme elle ; tente de confier l'éducation de Rin à Asae ; rapports de confiance et défiance, audience plus tardive."
+    },
+    {
+      "target": "hattori-yuhei",
+      "name": "Hattori Yūhei",
+      "importance": 8.9,
+      "description": "Fils de Buichi ; interlocuteur du pouvoir, chargé de prendre soin de Chizue. Sa chute réactive le conflit moral avec Masashi."
+    },
+    {
+      "target": "shinayaka-heiki",
+      "name": "Shinayaka Heiki",
+      "importance": 8.6,
+      "description": "Garde et femme de confiance ; Shizuka valorise sa fidélité, son calme et sa capacité à faire respecter les ordres."
+    },
+    {
+      "target": "kaguya-izumi",
+      "name": "Kaguya Izumi",
+      "importance": 8.5,
+      "description": "Protégée de l'impératrice, informatrice et aide ; son appartenance clanique n'empêche pas une alliance conditionnée à la fidélité."
+    },
+    {
+      "target": "kaguya-emi",
+      "name": "Kaguya Emi",
+      "importance": 8.4,
+      "description": "Adversaire de la guerre tardive ; la menace de la lave et de son armée est intégrée au pari de la Prêtresse."
+    },
+    {
+      "target": "miwaku-azamuku",
+      "name": "Miwaku Azamuku",
+      "importance": 8.1,
+      "description": "Élimine des infiltrations, reçoit une mission lointaine ; sa disparition crée un déficit de puissance offensive."
+    },
+    {
+      "target": "minashigo-gareki",
+      "name": "Minashigo Gareki",
+      "importance": 8,
+      "description": "Soupçons précoces, puissance reconnue ; oppose son autorité à celle de Shizuka lors de l'accueil d'Izumi."
+    },
+    {
+      "target": "hattori-shinichi",
+      "name": "Hattori Shinichi",
+      "importance": 7.8,
+      "description": "Général nommé par Masashi ; elle teste sa motivation et redoute une concentration excessive du commandement."
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa",
+      "importance": 8,
+      "description": "Espion et source de rapports sur les activités suspectes, les crimes attribués à Kumo et la force de l'Est."
+    },
+    {
+      "target": "hattori-buichi",
+      "name": "Hattori Buichi",
+      "importance": 7.5,
+      "description": "Ancienne Main ; soupçons et inquiétudes du couple royal, père de Yūhei."
+    },
+    {
+      "target": "kenketsu-natsumi",
+      "name": "Kenketsu Natsumi",
+      "importance": 7.4,
+      "description": "Présente lors de la capture ; admire la princesse mais défend Hatsuharu contre son Raiton."
+    },
+    {
+      "target": "prince-kenketsu",
+      "name": "Prince Kenketsu",
+      "importance": 9.1,
+      "description": "Souverain que Shizuka veut soumettre ou supplanter ; la mort du Prince signifie le terme de sa propre immortalité."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 7.4,
+      "description": "Participante à Représaille, témoin des conflits entre Kazuna, Genichi et les autorités."
+    },
+    {
+      "target": "hattori-takai",
+      "name": "Hattori Takai",
+      "importance": 7.3,
+      "description": "Transmet les rapports du front, perçoit que l'impératrice ne cherche plus à préserver sa propre vie."
+    },
+    {
+      "target": "hattori-hiroo",
+      "name": "Hattori Hiroo",
+      "importance": 7,
+      "description": "Impliqué dans le retour de Genichi et la négociation avec les parasites du secteur."
+    },
+    {
+      "target": "tanuki-tiny",
+      "name": "Tanuki Tiny",
+      "importance": 6.4,
+      "description": "Compagnon de Rin rencontré lors de leurs retrouvailles."
+    },
+    {
+      "target": "masako",
+      "name": "Masako",
+      "importance": 6.8,
+      "description": "Dame de compagnie chargée de veiller sur Rin ; scène domestique du Paon d'Or."
+    },
+    {
+      "target": "hattori-shin",
+      "name": "Hattori Shin",
+      "importance": 6.8,
+      "description": "Jeune homme curieux qui aide Shizuka à porter ses courses et l'interroge sur la puissance du Raikage."
+    },
+    {
+      "target": "hattori-yomei",
+      "name": "Hattori Yomei",
+      "importance": 6.7,
+      "description": "Responsable de Kiri reçu avec Masashi ; occasion de la divergence sur la conquête insulaire."
+    },
+    {
+      "target": "hattori-nori",
+      "name": "Hattori Nori",
+      "importance": 6.5,
+      "description": "Présent à l'audience urgente avec Raiko."
+    },
+    {
+      "target": "hattori-ashura",
+      "name": "Hattori Ashura",
+      "importance": 7.2,
+      "description": "Détenu auquel Shizuka propose une rédemption conditionnelle et un engagement militaire."
+    },
+    {
+      "target": "red-monkey",
+      "name": "Red Monkey",
+      "importance": 7.6,
+      "description": "Renégat jugé incapable de retrouver sa place ; son rôle auprès de Genichi est discuté."
+    },
+    {
+      "target": "hattori-reika",
+      "name": "Hattori Reika",
+      "importance": 7.3,
+      "description": "Combattante impériale dans la guerre finale documentée ; son affrontement avec Emi ne doit pas être attribué à Shizuka."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Fondateur",
+      "targets": [
+        "miwaku-genichi",
+        "miwaku-okasan",
+        "hattori-sakurako",
+        "miwaku-asae"
+      ]
+    },
+    {
+      "label": "Affectif",
+      "targets": [
+        "hattori-masashi",
+        "hattori-rin",
+        "hattori-chizue",
+        "hattori-misao",
+        "tanuki-tiny"
+      ]
+    },
+    {
+      "label": "Idéologique",
+      "targets": [
+        "la-pretresse",
+        "miwaku-kazuko",
+        "miwaku-raiko",
+        "minashigo-gareki",
+        "hattori-buichi",
+        "hattori-ashura"
+      ]
+    },
+    {
+      "label": "Antagonisme",
+      "targets": [
+        "hattori-kazuna",
+        "kenketsu-hatsuharu",
+        "kaguya-emi",
+        "kenketsu-natsumi",
+        "prince-kenketsu",
+        "red-monkey"
+      ]
+    },
+    {
+      "label": "Compagnonnage",
+      "targets": [
+        "hattori-yuhei",
+        "shinayaka-heiki",
+        "kaguya-izumi",
+        "miwaku-azamuku",
+        "hattori-shinichi",
+        "miwaku-nobuhisa",
+        "hattori-hidemi",
+        "hattori-takai",
+        "hattori-hiroo",
+        "masako",
+        "hattori-shin",
+        "hattori-yomei",
+        "hattori-nori",
+        "hattori-reika"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Affectif",
+      "x": 310,
+      "y": 44
+    },
+    {
+      "target": "hattori-rin",
+      "label": "Rin",
+      "category": "Affectif",
+      "x": 105,
+      "y": 108
+    },
+    {
+      "target": "hattori-chizue",
+      "label": "Chizue",
+      "category": "Affectif",
+      "x": 515,
+      "y": 108
+    },
+    {
+      "target": "la-pretresse",
+      "label": "Prêtresse",
+      "category": "Idéologique",
+      "x": 80,
+      "y": 220
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Fondateur",
+      "x": 540,
+      "y": 220
+    },
+    {
+      "target": "hattori-misao",
+      "label": "Misao",
+      "category": "Affectif",
+      "x": 80,
+      "y": 360
+    },
+    {
+      "target": "hattori-kazuna",
+      "label": "Kazuna",
+      "category": "Antagonisme",
+      "x": 540,
+      "y": 360
+    },
+    {
+      "target": "miwaku-okasan",
+      "label": "Chihiro",
+      "category": "Fondateur",
+      "x": 120,
+      "y": 480
+    },
+    {
+      "target": "kenketsu-hatsuharu",
+      "label": "Hatsuharu",
+      "category": "Antagonisme",
+      "x": 500,
+      "y": 480
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Idéologique",
+      "x": 310,
+      "y": 550
+    }
+  ]
+}

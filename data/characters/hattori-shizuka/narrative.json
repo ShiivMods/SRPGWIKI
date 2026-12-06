@@ -1,0 +1,213 @@
+{
+  "scores": {
+    "Construction du personnage": 9.6,
+    "Cohérence psychologique": 9.5,
+    "Évolution idéologique": 9.7,
+    "Profondeur psychologique": 9.7,
+    "Qualité des relations": 9.6,
+    "Complexité morale": 9.8,
+    "Originalité": 9.4,
+    "Symbolisme": 9.7,
+    "Qualité d’écriture": 9.1,
+    "Intégration au lore": 9.7,
+    "Impact narratif": 9.7,
+    "Construction de l’arc narratif à ce jour": 9.5
+  },
+  "scoreProvenance": "Évaluation interprétative des douze critères communs, moyenne non pondérée ; l'absence de fin n'est pas pénalisée. Les variations d'âge et les ellipses sont distinguées de la cohérence du personnage.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "La princesse avant le trône",
+      "period": "Enfance et avant le mariage",
+      "description": "Solitude, mort de Sakurako, Genichi, Masashi et Misao ; refus de la fragilité.",
+      "rps": 3
+    },
+    {
+      "id": "II",
+      "label": "L'épouse du Raikage",
+      "period": "Ans -14 à -12 (repères probables)",
+      "description": "Maternité, rôle de conseillère, éducation d'Asae et contradictions de la dynastie.",
+      "rps": 7
+    },
+    {
+      "id": "III",
+      "label": "La prisonnière des Kenketsu",
+      "period": "An -12",
+      "description": "Trahison de Kazuna, captivité et remise en question de sa condition.",
+      "rps": 2
+    },
+    {
+      "id": "IV",
+      "label": "La revenante",
+      "period": "Ans -7 à -6",
+      "description": "Transformation, recrutement de Genichi, coalition contre le Prince et revendication politique.",
+      "rps": 4
+    },
+    {
+      "id": "V",
+      "label": "L'impératrice de la purification",
+      "period": "An -5 (probable)",
+      "description": "Retour, châtiment de Kazuna, restauration de l'autorité et dépendance envers la Prêtresse.",
+      "rps": 7
+    },
+    {
+      "id": "VI",
+      "label": "La guerre des deux souverains",
+      "period": "An -4",
+      "description": "Rivalité avec Masashi, alliances, garde féminine et préparation de la Marche.",
+      "rps": 6
+    },
+    {
+      "id": "VII",
+      "label": "Le dernier pari",
+      "period": "Ans -1 à 0 (probables)",
+      "description": "Plans clandestins, déclin de l'immortalité, visions et choix de ses enfants avant le clan.",
+      "rps": 5
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -30,
+      "dateStatus": "probable",
+      "values": {
+        "Sentiment de fragilité": 9,
+        "Attachement familial": 9,
+        "Solitude": 6,
+        "Volonté de contrôle": 6
+      }
+    },
+    {
+      "era": "II",
+      "year": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Sentiment de fragilité": 7,
+        "Attachement familial": 10,
+        "Solitude": 4,
+        "Volonté de contrôle": 5
+      }
+    },
+    {
+      "era": "III",
+      "year": -12,
+      "dateStatus": "probable",
+      "values": {
+        "Sentiment de fragilité": 9,
+        "Attachement familial": 10,
+        "Solitude": 9,
+        "Volonté de contrôle": 9
+      }
+    },
+    {
+      "era": "IV",
+      "year": -7,
+      "dateStatus": "probable",
+      "values": {
+        "Sentiment de fragilité": 9,
+        "Attachement familial": 9,
+        "Solitude": 9,
+        "Volonté de contrôle": 9
+      }
+    },
+    {
+      "era": "IV",
+      "year": -6,
+      "dateStatus": "probable",
+      "values": {
+        "Sentiment de fragilité": 9,
+        "Attachement familial": 9,
+        "Solitude": 8,
+        "Volonté de contrôle": 10
+      }
+    },
+    {
+      "era": "V",
+      "year": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Sentiment de fragilité": 8,
+        "Attachement familial": 9,
+        "Solitude": 8,
+        "Volonté de contrôle": 10
+      }
+    },
+    {
+      "era": "VI",
+      "year": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Sentiment de fragilité": 9,
+        "Attachement familial": 9,
+        "Solitude": 9,
+        "Volonté de contrôle": 10
+      }
+    },
+    {
+      "era": "VII",
+      "year": -1,
+      "dateStatus": "probable",
+      "values": {
+        "Sentiment de fragilité": 9,
+        "Attachement familial": 9,
+        "Solitude": 9,
+        "Volonté de contrôle": 10
+      }
+    },
+    {
+      "era": "VII",
+      "year": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Sentiment de fragilité": 10,
+        "Attachement familial": 10,
+        "Solitude": 10,
+        "Volonté de contrôle": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "dynastie": {
+      "type": "flow",
+      "items": [
+        [
+          "Héritage reçu",
+          "Obligation de servir le clan"
+        ],
+        [
+          "Épouse et mère",
+          "Autorité indirecte, liberté limitée"
+        ],
+        [
+          "Captivité",
+          "Refus d'être un pion"
+        ],
+        [
+          "Impératrice",
+          "Domination et purification"
+        ],
+        [
+          "Dernier pari",
+          "Rin et Chizue avant le clan"
+        ]
+      ]
+    },
+    "contradictions": {
+      "type": "compare",
+      "items": [
+        [
+          "Paix",
+          "Conquête, épuration, coercition"
+        ],
+        [
+          "Émancipation",
+          "Soumission des autres à son autorité"
+        ],
+        [
+          "Lignée",
+          "Refus d'imposer son destin à Chizue"
+        ]
+      ]
+    }
+  }
+}
