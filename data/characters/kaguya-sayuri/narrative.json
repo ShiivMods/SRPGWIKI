@@ -1,0 +1,194 @@
+{
+  "scores": {
+    "Construction du personnage": 9.2,
+    "Cohérence psychologique": 9.3,
+    "Évolution idéologique": 9.1,
+    "Profondeur psychologique": 9.4,
+    "Qualité des relations": 9.5,
+    "Complexité morale": 9.3,
+    "Originalité": 9.1,
+    "Symbolisme": 8.9,
+    "Qualité d’écriture": 8.5,
+    "Intégration au lore": 9,
+    "Impact narratif": 8.7,
+    "Construction de l’arc narratif à ce jour": 9.1
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Une enfance rejetée à Kiri",
+      "period": "An -10 (probable) · 23 ans",
+      "description": "Origine mixte, violences du clan, amitié de Kyōta et vie domestique.",
+      "rps": 1
+    },
+    {
+      "id": "II",
+      "label": "L'exil et le foyer perdu",
+      "period": "Ans -8 à -5 (probable) · 25 à 28 ans",
+      "description": "Exil, Sakkaku, protection d'Itagami/Yû, Shōnin, Izumi, attaque du bourg avec Nowaki.",
+      "rps": 4
+    },
+    {
+      "id": "III",
+      "label": "Le pacte avec Emi",
+      "period": "An -4 · 29 ans",
+      "description": "Fuite, rassemblement du clan, éducation de Yû, affrontements et diplomatie.",
+      "rps": 8
+    },
+    {
+      "id": "IV",
+      "label": "Un refuge pour Yû",
+      "period": "An -3 · 30 ans",
+      "description": "Arrivée à Konoha, témoignage auprès de Takehiko et demande de protection.",
+      "rps": 1
+    },
+    {
+      "id": "V",
+      "label": "La guerre des Immortels",
+      "period": "An -1 · 32 ans",
+      "description": "Combat aux côtés d'Emi, sauvetage et refus de l'épuisement sacrificiel.",
+      "rps": 1
+    },
+    {
+      "id": "VI",
+      "label": "La résistance et le Kakusei",
+      "period": "An 0 · 33 ans",
+      "description": "Recrutement de Kenketsu, château, armée d'Emi et catastrophe.",
+      "rps": 5
+    },
+    {
+      "id": "VII",
+      "label": "La famille et la nouvelle quête",
+      "period": "An 8 · 41 ans",
+      "description": "Relation assumée avec Emi, nouvelle mission et disparition de Manjiro à Sarugami.",
+      "rps": 2
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -10,
+      "dateStatus": "probable",
+      "values": {
+        "Instinct protecteur": 8,
+        "Confiance envers les autres": 4,
+        "Culpabilité et peur de perdre": 6,
+        "Affirmation personnelle": 5
+      }
+    },
+    {
+      "era": "II",
+      "year": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Instinct protecteur": 10,
+        "Confiance envers les autres": 4,
+        "Culpabilité et peur de perdre": 10,
+        "Affirmation personnelle": 7
+      }
+    },
+    {
+      "era": "III",
+      "year": -4,
+      "dateStatus": "recoupee",
+      "values": {
+        "Instinct protecteur": 10,
+        "Confiance envers les autres": 5,
+        "Culpabilité et peur de perdre": 9,
+        "Affirmation personnelle": 7
+      }
+    },
+    {
+      "era": "IV",
+      "year": -3,
+      "dateStatus": "recoupee",
+      "values": {
+        "Instinct protecteur": 10,
+        "Confiance envers les autres": 7,
+        "Culpabilité et peur de perdre": 9,
+        "Affirmation personnelle": 8
+      }
+    },
+    {
+      "era": "V",
+      "year": -1,
+      "dateStatus": "recoupee",
+      "values": {
+        "Instinct protecteur": 10,
+        "Confiance envers les autres": 5,
+        "Culpabilité et peur de perdre": 9,
+        "Affirmation personnelle": 8
+      }
+    },
+    {
+      "era": "VI",
+      "year": 0,
+      "dateStatus": "recoupee",
+      "values": {
+        "Instinct protecteur": 10,
+        "Confiance envers les autres": 6,
+        "Culpabilité et peur de perdre": 8,
+        "Affirmation personnelle": 9
+      }
+    },
+    {
+      "era": "VII",
+      "year": 8,
+      "dateStatus": "recoupee",
+      "values": {
+        "Instinct protecteur": 10,
+        "Confiance envers les autres": 7,
+        "Culpabilité et peur de perdre": 8,
+        "Affirmation personnelle": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "protection": {
+      "type": "flow",
+      "items": [
+        [
+          "Kiri",
+          "Subir et refuser le modèle clanique"
+        ],
+        [
+          "Le foyer de Yû",
+          "Protéger et apprendre à aimer"
+        ],
+        [
+          "La perte du village",
+          "Survivre à l'échec de sa promesse"
+        ],
+        [
+          "Emi et la guerre",
+          "Protéger au sein d'une alliance dangereuse"
+        ],
+        [
+          "La famille",
+          "Choisir une vie au-delà de la guerre"
+        ]
+      ]
+    },
+    "contradictions": {
+      "type": "compare",
+      "items": [
+        [
+          "La mère",
+          "Épargner à Yû une enfance de combattante"
+        ],
+        [
+          "La guerrière",
+          "Lutter pour préserver les siens"
+        ],
+        [
+          "La compagne",
+          "Aimer Emi sans accepter chacun de ses choix"
+        ],
+        [
+          "La survivante",
+          "Refuser de rester à attendre une nouvelle perte"
+        ]
+      ]
+    }
+  }
+}

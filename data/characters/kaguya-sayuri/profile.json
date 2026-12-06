@@ -1,0 +1,37 @@
+{
+  "id": "kaguya-sayuri",
+  "name": "Kaguya Sayuri",
+  "aliases": [
+    "Sayuyu",
+    "Sayu"
+  ],
+  "sex": "Féminin",
+  "age": "41 ans",
+  "height": "170 cm",
+  "weight": "55 kg",
+  "clan": "Kaguya",
+  "affiliation": "Kiri · Exilée · Errante",
+  "role": "Protectrice de Yû, alliée puis compagne de Kaguya Emi",
+  "lifeStatus": "En vie",
+  "status": "review",
+  "rpsStudied": 22,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1367/Kaguya_Sayuri",
+  "capabilities": [
+    [
+      "Affinités",
+      "Kamiton (KamiCho no Jutsu, Pēpāransu no Jutsu, Kami Shuriken no Jutsu, Kami no hogo) ; Suiton (Kamikari no Jutsu, Teppoudama no Jutsu)."
+    ],
+    [
+      "Spécialisation",
+      "[G1] Kami no hāto : décomposition du corps en feuilles de papier."
+    ],
+    [
+      "Héritage Kaguya",
+      "Absence de don clanique explicitement affirmée par Sayuri. Aucune maîtrise personnelle de la manipulation osseuse établie."
+    ],
+    [
+      "Autres compétences",
+      "Origami, surveillance, protection de civils, survie en voyage, soins ordinaires, intendance, transmission de messages et négociation."
+    ]
+  ]
+}

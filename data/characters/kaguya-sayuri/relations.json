@@ -1,0 +1,227 @@
+{
+  "links": [
+    {
+      "target": "kaguya-emi",
+      "name": "Kaguya Emi",
+      "description": "Compagne, cheffe puis partenaire ; fidélité, désaccord et amour",
+      "importance": 10
+    },
+    {
+      "target": "yu",
+      "name": "Yû",
+      "description": "Fille adoptive ; raison de vivre, protection et autonomie",
+      "importance": 10
+    },
+    {
+      "target": "kaguya-nowaki",
+      "name": "Kaguya Nowaki",
+      "description": "Cousin et allié ; reconnaissance du clan, attaque du bourg et traumatisme",
+      "importance": 9
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "description": "Compagnon de mission, disciple d'Emi ; irritation et solidarité",
+      "importance": 8.5
+    },
+    {
+      "target": "chikara-takehiko",
+      "name": "Chikara Takehiko",
+      "description": "Interlocuteur diplomatique et protecteur de Yû",
+      "importance": 9
+    },
+    {
+      "target": "kaguya-kyota",
+      "name": "Kaguya Kyōta",
+      "description": "Cousin et ami, première exception au rejet des siens",
+      "importance": 8
+    },
+    {
+      "target": "kaguya-sakkaku",
+      "name": "Kaguya Sakkaku",
+      "description": "Frère d'Emi ; violence, défiance et contrainte",
+      "importance": 8
+    },
+    {
+      "target": "kokoru",
+      "name": "Kokoru",
+      "description": "Mère de Yû ; refuge offert et promesse de protection",
+      "importance": 9
+    },
+    {
+      "target": "sekken-shonin",
+      "name": "Sekken Shōnin",
+      "description": "Marchande ayant secouru Sayuri et Itagami",
+      "importance": 7.5
+    },
+    {
+      "target": "kenketsu-doryakura",
+      "name": "Kenketsu Doryakura",
+      "description": "Adversaire indirect puis allié de circonstance d'Emi",
+      "importance": 8
+    },
+    {
+      "target": "mitsuna-isao",
+      "name": "Mitsuna Isao",
+      "description": "Soins, proposition d'alliance",
+      "importance": 7
+    },
+    {
+      "target": "kuromoku-tomohiko",
+      "name": "Kuromoku Tomohiko",
+      "description": "Rencontre après l'attaque ; avertissement sur Emi et les vampires",
+      "importance": 7
+    },
+    {
+      "target": "uzumaki-kenshin",
+      "name": "Uzumaki Kenshin",
+      "description": "Interlocuteur de la quête de Manjiro à Sarugami",
+      "importance": 7
+    },
+    {
+      "target": "kaguya-izumi",
+      "name": "Kaguya Izumi",
+      "description": "Rencontre intime ; désir et confiance inégalement partagée",
+      "importance": 6.5
+    },
+    {
+      "target": "kaguya-kazumi",
+      "name": "Kaguya Kazumi",
+      "description": "Proche de Kyōta ; foyer auquel Sayuri souhaite apporter son aide",
+      "importance": 7
+    },
+    {
+      "target": "koba",
+      "name": "Koba",
+      "description": "Louveteau recueilli par Yû ; épreuve de son projet éducatif",
+      "importance": 7
+    },
+    {
+      "target": "hattori-nori",
+      "name": "Hattori Nori",
+      "description": "Poursuivant impérial ; violence et blessure grave",
+      "importance": 7.5
+    },
+    {
+      "target": "miwaku-shindo",
+      "name": "Miwaku Shindō",
+      "description": "Poursuivant aux côtés de Nori",
+      "importance": 7
+    },
+    {
+      "target": "kaguya-asemi",
+      "name": "Kaguya Asemi",
+      "description": "Consœur de la résistance ; discussions sur la discrétion",
+      "importance": 6.5
+    },
+    {
+      "target": "kenketsu-kano",
+      "name": "Kenketsu Kano",
+      "description": "Interlocuteur lors du recrutement de vampires",
+      "importance": 6.5
+    }
+  ],
+  "groups": [
+    {
+      "label": "Foyer et famille",
+      "targets": [
+        "kaguya-emi",
+        "yu",
+        "kokoru",
+        "koba",
+        "kaguya-kyota",
+        "kaguya-kazumi",
+        "kaguya-nowaki"
+      ]
+    },
+    {
+      "label": "Coopération",
+      "targets": [
+        "chikara-manjiro",
+        "chikara-takehiko",
+        "sekken-shonin",
+        "mitsuna-isao",
+        "kuromoku-tomohiko",
+        "uzumaki-kenshin",
+        "kaguya-asemi",
+        "kenketsu-kano",
+        "kaguya-izumi"
+      ]
+    },
+    {
+      "label": "Conflits",
+      "targets": [
+        "kaguya-sakkaku",
+        "kenketsu-doryakura",
+        "hattori-nori",
+        "miwaku-shindo"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "kaguya-emi",
+      "label": "Emi",
+      "category": "Affectif",
+      "x": 310,
+      "y": 50
+    },
+    {
+      "target": "yu",
+      "label": "Yû",
+      "category": "Affectif",
+      "x": 100,
+      "y": 125
+    },
+    {
+      "target": "kaguya-nowaki",
+      "label": "Nowaki",
+      "category": "Famille",
+      "x": 520,
+      "y": 125
+    },
+    {
+      "target": "chikara-manjiro",
+      "label": "Manjiro",
+      "category": "Compagnonnage",
+      "x": 100,
+      "y": 245
+    },
+    {
+      "target": "chikara-takehiko",
+      "label": "Takehiko",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 245
+    },
+    {
+      "target": "kaguya-kyota",
+      "label": "Kyōta",
+      "category": "Famille",
+      "x": 100,
+      "y": 370
+    },
+    {
+      "target": "kaguya-sakkaku",
+      "label": "Sakkaku",
+      "category": "Antagonisme",
+      "x": 520,
+      "y": 370
+    },
+    {
+      "target": "kokoru",
+      "label": "Kokoru",
+      "category": "Affectif",
+      "x": 100,
+      "y": 490
+    },
+    {
+      "target": "sekken-shonin",
+      "label": "Shōnin",
+      "category": "Compagnonnage",
+      "x": 520,
+      "y": 490
+    }
+  ]
+}
