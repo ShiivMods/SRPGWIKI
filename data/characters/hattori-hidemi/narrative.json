@@ -1,0 +1,214 @@
+{
+  "scores": {
+    "Construction du personnage": 9.2,
+    "Cohérence psychologique": 9.1,
+    "Évolution idéologique": 9,
+    "Profondeur psychologique": 9.2,
+    "Qualité des relations": 9.3,
+    "Complexité morale": 9.5,
+    "Originalité": 9.1,
+    "Symbolisme": 8.9,
+    "Qualité d’écriture": 8.7,
+    "Intégration au lore": 9.5,
+    "Impact narratif": 9.2,
+    "Construction de l’arc narratif à ce jour": 9
+  },
+  "scoreProvenance": "Évaluation provisoire fondée sur les scènes et contributions examinées dans les 84 sujets, non sur la quantité de RP ou l'existence d'une fin.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "Aux origines de l'obéissance",
+      "period": "Flashback ancien, date contradictoire",
+      "description": "Mission d'extermination avec Masashi et Buichi.",
+      "rps": 1
+    },
+    {
+      "id": "II",
+      "label": "L'ascension de l'intendante",
+      "period": "Vers l'an -13",
+      "description": "Organisation des missions, tournoi et formation de Genichi.",
+      "rps": 15
+    },
+    {
+      "id": "III",
+      "label": "Le renseignement et les crises intérieures",
+      "period": "Vers l'an -12",
+      "description": "Chihiro, masques rouges, meurtre de Yuna et opposition stratégique.",
+      "rps": 14
+    },
+    {
+      "id": "IV",
+      "label": "Une puissance menacée de l'extérieur",
+      "period": "Vers les ans -9 à -7",
+      "description": "Chizue, Borodari, prisonnières, crise Kirijin, répression et commerce.",
+      "rps": 18
+    },
+    {
+      "id": "V",
+      "label": "Former et discipliner",
+      "period": "Vers l'an -6",
+      "description": "Recrutement de Kazuko, prison, arrestation de Kazuna et agents infiltrés.",
+      "rps": 10
+    },
+    {
+      "id": "VI",
+      "label": "De la diplomatie à la répression",
+      "period": "Vers l'an -5",
+      "description": "Citadelle, rupture avec Asae, rôle de Kazuko, lutte contre les réseaux de Raiko.",
+      "rps": 13
+    },
+    {
+      "id": "VII",
+      "label": "Traquer les fractures de l'Empire",
+      "period": "Vers l'an -4",
+      "description": "Absence de Genichi, Urushi, les jumelles, recherche de Kohana et négociations.",
+      "rps": 6
+    },
+    {
+      "id": "VIII",
+      "label": "L'épreuve de la guerre",
+      "period": "An 0",
+      "description": "Réorganisation de l'armée, guerre et assauts Kenketsu.",
+      "rps": 6
+    },
+    {
+      "id": "IX",
+      "label": "Le service devenu conditionnel",
+      "period": "An 4",
+      "description": "Traqueuse, échange avec Manjiro, estime pour Emi et mémoire de Kazuna.",
+      "rps": 1
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": null,
+      "values": {
+        "Besoin de contrôle": 8,
+        "Attachement institutionnel": 9,
+        "Vulnérabilité exprimée": 2,
+        "Autonomie stratégique": 9
+      }
+    },
+    {
+      "era": "II",
+      "year": -13,
+      "values": {
+        "Besoin de contrôle": 9,
+        "Attachement institutionnel": 9,
+        "Vulnérabilité exprimée": 3,
+        "Autonomie stratégique": 9
+      }
+    },
+    {
+      "era": "III",
+      "year": -12,
+      "values": {
+        "Besoin de contrôle": 9,
+        "Attachement institutionnel": 9,
+        "Vulnérabilité exprimée": 5,
+        "Autonomie stratégique": 9
+      }
+    },
+    {
+      "era": "IV",
+      "year": -9,
+      "values": {
+        "Besoin de contrôle": 9,
+        "Attachement institutionnel": 9,
+        "Vulnérabilité exprimée": 5,
+        "Autonomie stratégique": 9
+      }
+    },
+    {
+      "era": "V",
+      "year": -6,
+      "values": {
+        "Besoin de contrôle": 9,
+        "Attachement institutionnel": 9,
+        "Vulnérabilité exprimée": 6,
+        "Autonomie stratégique": 9
+      }
+    },
+    {
+      "era": "VI",
+      "year": -5,
+      "values": {
+        "Besoin de contrôle": 9,
+        "Attachement institutionnel": 8,
+        "Vulnérabilité exprimée": 7,
+        "Autonomie stratégique": 9
+      }
+    },
+    {
+      "era": "VII",
+      "year": -4,
+      "values": {
+        "Besoin de contrôle": 9,
+        "Attachement institutionnel": 9,
+        "Vulnérabilité exprimée": 5,
+        "Autonomie stratégique": 9
+      }
+    },
+    {
+      "era": "VIII",
+      "year": 0,
+      "values": {
+        "Besoin de contrôle": 8,
+        "Attachement institutionnel": 8,
+        "Vulnérabilité exprimée": 6,
+        "Autonomie stratégique": 8
+      }
+    },
+    {
+      "era": "IX",
+      "year": 4,
+      "values": {
+        "Besoin de contrôle": 9,
+        "Attachement institutionnel": 7,
+        "Vulnérabilité exprimée": 6,
+        "Autonomie stratégique": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "institution": {
+      "type": "flow",
+      "items": [
+        [
+          "Servir",
+          "Se hisser dans une institution dominée par les hommes"
+        ],
+        [
+          "Organiser",
+          "Choisir, former, surveiller et discipliner"
+        ],
+        [
+          "Préserver",
+          "Défendre Kumo même en critiquant son souverain"
+        ],
+        [
+          "Négocier",
+          "Coopérer si l'intérêt demeure, conserver ses fidélités choisies"
+        ]
+      ]
+    },
+    "contrastes": {
+      "type": "compare",
+      "items": [
+        [
+          "Genichi",
+          "Protection, exigences et responsabilisation"
+        ],
+        [
+          "Kazuko",
+          "Transmission, confiance et pudeur affective"
+        ],
+        [
+          "Kazuna",
+          "Rivalité, répression et mémoire paradoxale"
+        ]
+      ]
+    }
+  }
+}

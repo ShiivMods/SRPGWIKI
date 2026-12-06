@@ -1,0 +1,41 @@
+{
+  "id": "hattori-hidemi",
+  "name": "Hattori Hidemi",
+  "aliases": [
+    "L'intendante"
+  ],
+  "sex": "Féminin",
+  "age": "51 ans",
+  "height": "174 cm",
+  "weight": "63 kg",
+  "clan": "Hattori",
+  "affiliation": "Kumo",
+  "nindo": "Non renseigné",
+  "role": "Ancienne intendante du Raikage, formatrice, responsable du renseignement et traqueuse",
+  "lifeStatus": "Vivante lors du dernier RP documenté (an 4)",
+  "status": "review",
+  "rpsStudied": 84,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/282/Hattori_Hidemi",
+  "capabilities": [
+    [
+      "Affinités",
+      "Fûton : Koubou no Jutsu, Kougeki no Jutsu, Hakujin no Jutsu, Shinkuuha no Jutsu, Kazetai no Jutsu, Shinkûjin no Jutsu, Fushuriken no Jutsu, Fūsoku no Jutsu, Kaze Yaiba no Jutsu, Fūton : Fūhakujun."
+    ],
+    [
+      "Senseur",
+      "Niveaux I et II ; identification et suivi du chakra, avec limites face à la dissimulation et au genjutsu."
+    ],
+    [
+      "Kenjutsu",
+      "Ryujin no Jutsu, lame articulée (rang A) ; Poison Hattori, Fusil de Piqûre d'Injection, maîtrise du Kunai et du Shuriken."
+    ],
+    [
+      "Autres déclarations",
+      "Élevage du Tokage et Vue longue portée. Les déclarations ne démontrent pas nécessairement une action réussie."
+    ],
+    [
+      "Compétences",
+      "Renseignement, interrogatoire, commandement, négociation, infiltration et formation."
+    ]
+  ]
+}

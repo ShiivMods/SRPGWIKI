@@ -1,0 +1,304 @@
+{
+  "links": [
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "description": "Souverain, supérieur, confiance stratégique et désaccord sur la conduite de l'Empire.",
+      "importance": 10
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "description": "Élève privilégié ; formation, secret, jugement pour meurtre, maladie et absence.",
+      "importance": 9.8
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "description": "Élève, interlocutrice et future Okasan ; admiration, protection et rapprochement personnel.",
+      "importance": 9.6
+    },
+    {
+      "target": "hattori-kazuna",
+      "name": "Hattori Kazuna",
+      "description": "Rivale politique, adversaire et souvenir d'une amie à travers Ryujin.",
+      "importance": 9.5
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "description": "Concurrent politique lié aux masques rouges et aux réseaux économiques ; cible de surveillance.",
+      "importance": 9
+    },
+    {
+      "target": "minashigo-gareki",
+      "name": "Minashigo Gareki",
+      "description": "Champion puis combattant sanctionné et réintégré ; son énergie inquiète Hidemi lors de la guerre.",
+      "importance": 8.7
+    },
+    {
+      "target": "gaikotsu-kioko",
+      "name": "Gaikotsu Kioko",
+      "description": "Prisonnière puis combattante recrutée et testée ; coopération sur le terrain.",
+      "importance": 9
+    },
+    {
+      "target": "miwaku-okasan",
+      "name": "Miwaku Chihiro (Okasan)",
+      "description": "Rivale intellectuelle et modèle d'une fidélité à Kumo compatible avec celle à son clan.",
+      "importance": 8.7
+    },
+    {
+      "target": "miwaku-asae",
+      "name": "Miwaku Asae",
+      "description": "Okasan et partenaire diplomatique devenue obstacle après la crise de la citadelle.",
+      "importance": 8.5
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "description": "Impératrice, autorité et partenaire de commandement ; visions de l'avenir distinctes.",
+      "importance": 8.5
+    },
+    {
+      "target": "hattori-buichi",
+      "name": "Hattori Buichi",
+      "description": "Ancien supérieur et menace pour Kumo après sa désertion.",
+      "importance": 8
+    },
+    {
+      "target": "hattori-kizaru",
+      "name": "Hattori Kizaru",
+      "description": "Frère né sans chakra, caché des registres ; gardien temporaire de Chizue.",
+      "importance": 8.5
+    },
+    {
+      "target": "hattori-chizue",
+      "name": "Hattori Chizue",
+      "description": "Enfant de Masashi récupérée lors d'une mission secrète.",
+      "importance": 7.8
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Hidetakadan Borodari",
+      "description": "Gouverneur rencontré lors du transport de Chizue, puis interlocuteur de la citadelle.",
+      "importance": 8
+    },
+    {
+      "target": "hattori-fumi",
+      "name": "Hattori Fumi",
+      "description": "Kunoichi à qui elle confie missions et soupçons sur Raiko.",
+      "importance": 7.5
+    },
+    {
+      "target": "hattori-reika",
+      "name": "Hattori Reika",
+      "description": "Combattante mobilisée pour la diplomatie et les traques ; différend au sujet de Buichiro.",
+      "importance": 7.5
+    },
+    {
+      "target": "hattori-raika",
+      "name": "Hattori Raika",
+      "description": "Partenaire de missions et de traques.",
+      "importance": 7.2
+    },
+    {
+      "target": "hattori-shina",
+      "name": "Hattori Shina",
+      "description": "Combattante impliquée dans le conflit avec Hiroo et les opérations militaires.",
+      "importance": 7.2
+    },
+    {
+      "target": "kaguya-emi",
+      "name": "Kaguya Emi",
+      "description": "Estime tardive fondée sur une parole tenue ; présence dans la lutte contre les Kenketsu.",
+      "importance": 8
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "description": "Rencontre à Kagenami ; intimidation, repas et discussion sur Emi et l'Empire.",
+      "importance": 7
+    },
+    {
+      "target": "kenketsu-doryakura",
+      "name": "Kenketsu Doryakura",
+      "description": "Adversaire souhaitant la capturer pour atteindre la Prêtresse.",
+      "importance": 8
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa",
+      "description": "Collaborateur dans la surveillance de Raiko et la guerre.",
+      "importance": 7.5
+    },
+    {
+      "target": "hattori-reiko",
+      "name": "Hattori Reiko",
+      "description": "Interlocuteur politique qu'elle pousse à exercer son pouvoir et prendre des décisions.",
+      "importance": 7.8
+    },
+    {
+      "target": "hattori-urushi",
+      "name": "Hattori Urushi",
+      "description": "Agent sollicitée pour une mission de rapprochement et de tromperie.",
+      "importance": 6.5
+    },
+    {
+      "target": "hattori-aiji",
+      "name": "Hattori Aiji",
+      "description": "Recrue testée et encouragée dans des recherches controversées.",
+      "importance": 7
+    },
+    {
+      "target": "hattori-kokujo",
+      "name": "Hattori Kokujo",
+      "description": "Ancien élève qui l'accuse d'avoir organisé son assassinat ; elle nie.",
+      "importance": 6.8
+    },
+    {
+      "target": "mitsuna-buichiro",
+      "name": "Mitsuna Buichiro",
+      "description": "Prisonnier et combattant d'arène dont elle veut exploiter la valeur.",
+      "importance": 7
+    },
+    {
+      "target": "miwaku-law",
+      "name": "Miwaku Law",
+      "description": "Jeune Miwaku mis à l'épreuve ; enjeu de son affinité métallique.",
+      "importance": 7.3
+    },
+    {
+      "target": "hattori-usagi",
+      "name": "Hattori Usagi",
+      "description": "Ninja au dossier mystérieux recruté pour la traque de Buichi.",
+      "importance": 6.8
+    },
+    {
+      "target": "hattori-misao",
+      "name": "Hattori Misao",
+      "description": "Agent interrogée au retour du convoi et mobilisée en mission.",
+      "importance": 6.8
+    },
+    {
+      "target": "miwaku-sonju",
+      "name": "Miwaku Sonju",
+      "description": "Interlocuteur sur le passé et la mobilisation des ressources de Kumo.",
+      "importance": 6.3
+    },
+    {
+      "target": "hattori-hiroo",
+      "name": "Hattori Hiroo",
+      "description": "Combattant qu'elle confronte au sujet de sa conduite et du commandement.",
+      "importance": 7.4
+    }
+  ],
+  "groups": [
+    {
+      "label": "Les liens fondateurs",
+      "targets": [
+        "hattori-masashi",
+        "miwaku-genichi",
+        "miwaku-kazuko",
+        "hattori-kazuna",
+        "hattori-kizaru",
+        "hattori-chizue",
+        "miwaku-okasan"
+      ]
+    },
+    {
+      "label": "L'Empire et ses fractures",
+      "targets": [
+        "miwaku-raiko",
+        "miwaku-asae",
+        "hattori-shizuka",
+        "hattori-buichi",
+        "hattori-reiko",
+        "hidetakadan-borodari",
+        "kenketsu-doryakura"
+      ]
+    },
+    {
+      "label": "Élèves, agents et alliés",
+      "targets": [
+        "minashigo-gareki",
+        "gaikotsu-kioko",
+        "hattori-fumi",
+        "hattori-reika",
+        "hattori-raika",
+        "hattori-shina",
+        "kaguya-emi",
+        "chikara-manjiro",
+        "miwaku-nobuhisa",
+        "hattori-urushi",
+        "hattori-aiji",
+        "hattori-kokujo",
+        "mitsuna-buichiro",
+        "miwaku-law",
+        "hattori-usagi",
+        "hattori-misao",
+        "miwaku-sonju",
+        "hattori-hiroo"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 60
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Affectif",
+      "x": 105,
+      "y": 130
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Affectif",
+      "x": 515,
+      "y": 130
+    },
+    {
+      "target": "hattori-kazuna",
+      "label": "Kazuna",
+      "category": "Antagonisme",
+      "x": 105,
+      "y": 265
+    },
+    {
+      "target": "miwaku-raiko",
+      "label": "Raiko",
+      "category": "Antagonisme",
+      "x": 515,
+      "y": 265
+    },
+    {
+      "target": "gaikotsu-kioko",
+      "label": "Kioko",
+      "category": "Compagnonnage",
+      "x": 105,
+      "y": 435
+    },
+    {
+      "target": "miwaku-okasan",
+      "label": "Chihiro",
+      "category": "Idéologique",
+      "x": 515,
+      "y": 435
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Compagnonnage",
+      "x": 310,
+      "y": 550
+    }
+  ]
+}

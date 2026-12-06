@@ -1,0 +1,842 @@
+[
+  {
+    "id": "527",
+    "title": "[FB] Extermination.",
+    "url": "https://shinobi-rpg.ovh/527/p1/fb-extermination.html",
+    "postsStudied": 4,
+    "era": "Ère I",
+    "year": null,
+    "dateStatus": "contradictoire",
+    "dateNote": "Âge FB 6 ans, incompatible avec la narration qui la dit déjà Chuunin ; année non établie."
+  },
+  {
+    "id": "348",
+    "title": "Retour du convoi diplomatique",
+    "url": "https://shinobi-rpg.ovh/348/p1/retour-du-convoi-diplomatique.html",
+    "postsStudied": 3,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "351",
+    "title": "C'est parti pour une nouvelle mission",
+    "url": "https://shinobi-rpg.ovh/351/p1/c-est-parti-pour-une-nouvelle-mission.html",
+    "postsStudied": 3,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "386",
+    "title": "Rencontre dans un café",
+    "url": "https://shinobi-rpg.ovh/386/p1/rencontre-dans-un-cafe.html",
+    "postsStudied": 5,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "402",
+    "title": "Recherche de Buichi",
+    "url": "https://shinobi-rpg.ovh/402/p1/recherche-de-buichi.html",
+    "postsStudied": 7,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "415",
+    "title": "Convocation",
+    "url": "https://shinobi-rpg.ovh/415/p1/convocation.html",
+    "postsStudied": 7,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "425",
+    "title": "Rapport de mission : recherche de Shin",
+    "url": "https://shinobi-rpg.ovh/425/p1/rapport-de-mission-recherche-de-shin.html",
+    "postsStudied": 3,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "438",
+    "title": "Côté Spectateur : Qazea VS Gareki",
+    "url": "https://shinobi-rpg.ovh/438/p1/cote-spectateur-qazea-vs-gareki.html",
+    "postsStudied": 5,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "462",
+    "title": "TDC - Voyage jusqu'au tournoi",
+    "url": "https://shinobi-rpg.ovh/462/p1/tdc-voyage-jusqu-au-tournoi.html",
+    "postsStudied": 4,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "454",
+    "title": "TDC - Rencontre vainqueurs / défaits",
+    "url": "https://shinobi-rpg.ovh/454/p1/tdc-rencontre-vainqueurs-defaits.html",
+    "postsStudied": 4,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "460",
+    "title": "DTC - Entre Kumojins...",
+    "url": "https://shinobi-rpg.ovh/460/p1/dtc-entre-kumojins.html",
+    "postsStudied": 2,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "495",
+    "title": "Une étrange spécialité...",
+    "url": "https://shinobi-rpg.ovh/495/p1/une-etrange-specialite.html",
+    "postsStudied": 7,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "452",
+    "title": "TDC - Okami VS Qazea",
+    "url": "https://shinobi-rpg.ovh/452/p1/tdc-okami-vs-qazea.html",
+    "postsStudied": 6,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "492",
+    "title": "Avant qu'il ne puisse...",
+    "url": "https://shinobi-rpg.ovh/492/p1/avant-qu-il-ne-puisse.html",
+    "postsStudied": 6,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "504",
+    "title": "Retour du tournoi",
+    "url": "https://shinobi-rpg.ovh/504/p1/retour-du-tournoi.html",
+    "postsStudied": 1,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "501",
+    "title": "Appréhension d'une affinité",
+    "url": "https://shinobi-rpg.ovh/501/p1/apprehension-d-une-affinite.html",
+    "postsStudied": 18,
+    "era": "Ère II",
+    "year": -13,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 30 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "517",
+    "title": "Deux partis. Une discussion.",
+    "url": "https://shinobi-rpg.ovh/517/p1/deux-partis-une-discussion.html",
+    "postsStudied": 3,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "544",
+    "title": "Sélection Chuunin",
+    "url": "https://shinobi-rpg.ovh/544/p1/selection-chuunin.html",
+    "postsStudied": 3,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "555",
+    "title": "Le prisonnier et l'ombre.",
+    "url": "https://shinobi-rpg.ovh/555/p1/le-prisonnier-et-l-ombre.html",
+    "postsStudied": 1,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "564",
+    "title": "Dangereuse prolifération",
+    "url": "https://shinobi-rpg.ovh/564/p1/dangereuse-proliferation.html",
+    "postsStudied": 1,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "562",
+    "title": "Cérémonie d'adieu",
+    "url": "https://shinobi-rpg.ovh/562/p1/ceremonie-d-adieu.html",
+    "postsStudied": 3,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "601",
+    "title": "La disparition de Yuna",
+    "url": "https://shinobi-rpg.ovh/601/p1/la-disparition-de-yuna.html",
+    "postsStudied": 1,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "582",
+    "title": "Un manque d'hasard",
+    "url": "https://shinobi-rpg.ovh/582/p1/un-manque-d-hasard.html",
+    "postsStudied": 8,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "639",
+    "title": "Enquête...",
+    "url": "https://shinobi-rpg.ovh/639/p1/enquete.html",
+    "postsStudied": 10,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "645",
+    "title": "Jugement pour meurtre!",
+    "url": "https://shinobi-rpg.ovh/645/p1/jugement-pour-meurtre.html",
+    "postsStudied": 1,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "676",
+    "title": "Une bonne vieille rencontre...",
+    "url": "https://shinobi-rpg.ovh/676/p1/une-bonne-vieille-rencontre.html",
+    "postsStudied": 4,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "678",
+    "title": "Un rapport sordide",
+    "url": "https://shinobi-rpg.ovh/678/p1/un-rapport-sordide.html",
+    "postsStudied": 4,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "700",
+    "title": "Séjour à l'hôpital",
+    "url": "https://shinobi-rpg.ovh/700/p1/sejour-a-l-hopital.html",
+    "postsStudied": 8,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "711",
+    "title": "Retour au village",
+    "url": "https://shinobi-rpg.ovh/711/p1/retour-au-village.html",
+    "postsStudied": 2,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "755",
+    "title": "Prolifération.",
+    "url": "https://shinobi-rpg.ovh/755/p1/proliferation.html",
+    "postsStudied": 8,
+    "era": "Ère III",
+    "year": -12,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 31 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "963",
+    "title": "La fête de la première nuit d'été [LIBRE]",
+    "url": "https://shinobi-rpg.ovh/963/p1/la-fete-de-la-premiere-nuit-d-ete-libre.html",
+    "postsStudied": 3,
+    "era": "Ère IV",
+    "year": -9,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 34 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1055",
+    "title": "Une femme bien informée...",
+    "url": "https://shinobi-rpg.ovh/1055/p1/une-femme-bien-informee.html",
+    "postsStudied": 6,
+    "era": "Ère IV",
+    "year": -9,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 34 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "832",
+    "title": "Départ en mission",
+    "url": "https://shinobi-rpg.ovh/832/p1/depart-en-mission.html",
+    "postsStudied": 3,
+    "era": "Ère IV",
+    "year": -8,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 35 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "844",
+    "title": "Interrogation surprise autour d'un feu",
+    "url": "https://shinobi-rpg.ovh/844/p1/interrogation-surprise-autour-d-un-feu.html",
+    "postsStudied": 2,
+    "era": "Ère IV",
+    "year": -8,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 35 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "855",
+    "title": "Une visite intempestive",
+    "url": "https://shinobi-rpg.ovh/855/p1/une-visite-intempestive.html",
+    "postsStudied": 8,
+    "era": "Ère IV",
+    "year": -8,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 35 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "925",
+    "title": "Retour de la princesse",
+    "url": "https://shinobi-rpg.ovh/925/p1/retour-de-la-princesse.html",
+    "postsStudied": 1,
+    "era": "Ère IV",
+    "year": -8,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 35 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "960",
+    "title": "Un rouquin et un vêtement de seconde main...",
+    "url": "https://shinobi-rpg.ovh/960/p1/un-rouquin-et-un-vetement-de-seconde-main.html",
+    "postsStudied": 7,
+    "era": "Ère IV",
+    "year": -8,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 35 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "837",
+    "title": "Combat #2 : Kioko VS ?? : bats toi ou me",
+    "url": "https://shinobi-rpg.ovh/837/p1/combat-2-kioko-vs-bats-toi-ou-me.html",
+    "postsStudied": 1,
+    "era": "Ère IV",
+    "year": -8,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 35 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "979",
+    "title": "Luxieuse prison",
+    "url": "https://shinobi-rpg.ovh/979/p1/luxieuse-prison.html",
+    "postsStudied": 8,
+    "era": "Ère IV",
+    "year": -8,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 35 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1027",
+    "title": "Un ancien élève",
+    "url": "https://shinobi-rpg.ovh/1027/p1/un-ancien-eleve.html",
+    "postsStudied": 4,
+    "era": "Ère IV",
+    "year": -8,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 35 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1633",
+    "title": "Qui faut-il trahir ?",
+    "url": "https://shinobi-rpg.ovh/1633/p1/qui-faut-il-trahir.html",
+    "postsStudied": 6,
+    "era": "Ère IV",
+    "year": -8,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 35 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1231",
+    "title": "Le mystérieux attaquant",
+    "url": "https://shinobi-rpg.ovh/1231/p1/le-mysterieux-attaquant.html",
+    "postsStudied": 1,
+    "era": "Ère IV",
+    "year": -7,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 36 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1232",
+    "title": "Singeresse escapade",
+    "url": "https://shinobi-rpg.ovh/1232/p1/singeresse-escapade.html",
+    "postsStudied": 1,
+    "era": "Ère IV",
+    "year": -7,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 36 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1257",
+    "title": "Fin de l'invasion",
+    "url": "https://shinobi-rpg.ovh/1257/p1/fin-de-l-invasion.html",
+    "postsStudied": 1,
+    "era": "Ère IV",
+    "year": -7,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 36 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1265",
+    "title": "Fusion des forces",
+    "url": "https://shinobi-rpg.ovh/1265/p1/fusion-des-forces.html",
+    "postsStudied": 1,
+    "era": "Ère IV",
+    "year": -7,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 36 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1289",
+    "title": "Représaille",
+    "url": "https://shinobi-rpg.ovh/1289/p1/represaille.html",
+    "postsStudied": 8,
+    "era": "Ère IV",
+    "year": -7,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 36 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1347",
+    "title": "Sordide requête",
+    "url": "https://shinobi-rpg.ovh/1347/p1/sordide-requete.html",
+    "postsStudied": 1,
+    "era": "Ère IV",
+    "year": -7,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 36 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1348",
+    "title": "Une audience pour un pachyderme",
+    "url": "https://shinobi-rpg.ovh/1348/p1/une-audience-pour-un-pachyderme.html",
+    "postsStudied": 3,
+    "era": "Ère IV",
+    "year": -7,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 36 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1428",
+    "title": "Le cas Kazuna",
+    "url": "https://shinobi-rpg.ovh/1428/p1/le-cas-kazuna.html",
+    "postsStudied": 2,
+    "era": "Ère V",
+    "year": -6,
+    "dateStatus": "recoupee",
+    "dateNote": "Âge FB 37 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1493",
+    "title": "Un peu de distraction",
+    "url": "https://shinobi-rpg.ovh/1493/p1/un-peu-de-distraction.html",
+    "postsStudied": 4,
+    "era": "Ère V",
+    "year": -6,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 37 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1500",
+    "title": "Hotel et spa 5 étoiles.",
+    "url": "https://shinobi-rpg.ovh/1500/p1/hotel-et-spa-5-etoiles.html",
+    "postsStudied": 2,
+    "era": "Ère V",
+    "year": -6,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 37 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1488",
+    "title": "Représentation transcendante",
+    "url": "https://shinobi-rpg.ovh/1488/p1/representation-transcendante.html",
+    "postsStudied": 10,
+    "era": "Ère V",
+    "year": -6,
+    "dateStatus": "recoupee",
+    "dateNote": "Âge FB 37 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1512",
+    "title": "Combat de monstres",
+    "url": "https://shinobi-rpg.ovh/1512/p1/combat-de-monstres.html",
+    "postsStudied": 2,
+    "era": "Ère V",
+    "year": -6,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 37 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1524",
+    "title": "Un nouveau cachot...",
+    "url": "https://shinobi-rpg.ovh/1524/p1/un-nouveau-cachot.html",
+    "postsStudied": 4,
+    "era": "Ère V",
+    "year": -6,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 37 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1536",
+    "title": "Un traître à Kumo",
+    "url": "https://shinobi-rpg.ovh/1536/p1/un-traitre-a-kumo.html",
+    "postsStudied": 1,
+    "era": "Ère V",
+    "year": -6,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 37 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1585",
+    "title": "La grandeur de l’Empire",
+    "url": "https://shinobi-rpg.ovh/1585/p1/la-grandeur-de-l-empire.html",
+    "postsStudied": 2,
+    "era": "Ère V",
+    "year": -6,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 37 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1513",
+    "title": "Fin de la récréation",
+    "url": "https://shinobi-rpg.ovh/1513/p1/fin-de-la-recreation.html",
+    "postsStudied": 7,
+    "era": "Ère V",
+    "year": -6,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 37 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "2259",
+    "title": "Coucou, moi c'est Riku.",
+    "url": "https://shinobi-rpg.ovh/2259/p1/coucou-moi-c-est-riku.html",
+    "postsStudied": 2,
+    "era": "Ère V",
+    "year": -6,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 37 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1743",
+    "title": "Misérable quartier",
+    "url": "https://shinobi-rpg.ovh/1743/p1/miserable-quartier.html",
+    "postsStudied": 6,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "recoupee",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1681",
+    "title": "Un Empire à conquérir",
+    "url": "https://shinobi-rpg.ovh/1681/p1/un-empire-a-conquerir.html",
+    "postsStudied": 1,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1775",
+    "title": "Un petit matin bucolique",
+    "url": "https://shinobi-rpg.ovh/1775/p1/un-petit-matin-bucolique.html",
+    "postsStudied": 2,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1785",
+    "title": "Voyager, mais avec confort !",
+    "url": "https://shinobi-rpg.ovh/1785/p1/voyager-mais-avec-confort.html",
+    "postsStudied": 3,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1932",
+    "title": "Repas à l'auberge",
+    "url": "https://shinobi-rpg.ovh/1932/p1/repas-a-l-auberge.html",
+    "postsStudied": 8,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1457",
+    "title": "Garderie ou convocation ?",
+    "url": "https://shinobi-rpg.ovh/1457/p1/garderie-ou-convocation.html",
+    "postsStudied": 7,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "1997",
+    "title": "Situation tendue à la citadelle",
+    "url": "https://shinobi-rpg.ovh/1997/p1/situation-tendue-a-la-citadelle.html",
+    "postsStudied": 5,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "recoupee",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "2196",
+    "title": "La véritable mission",
+    "url": "https://shinobi-rpg.ovh/2196/p1/la-veritable-mission.html",
+    "postsStudied": 1,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "2193",
+    "title": "Une fin précipitée",
+    "url": "https://shinobi-rpg.ovh/2193/p1/une-fin-precipitee.html",
+    "postsStudied": 3,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "recoupee",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "2342",
+    "title": "Retour tumultueux",
+    "url": "https://shinobi-rpg.ovh/2342/p1/retour-tumultueux.html",
+    "postsStudied": 1,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "2577",
+    "title": "Une mission pour des harpies",
+    "url": "https://shinobi-rpg.ovh/2577/p1/une-mission-pour-des-harpies.html",
+    "postsStudied": 3,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "2595",
+    "title": "Désaccord au sommet",
+    "url": "https://shinobi-rpg.ovh/2595/p1/desaccord-au-sommet.html",
+    "postsStudied": 1,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "recoupee",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "2594",
+    "title": "Pour qui sonne le glas...",
+    "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html",
+    "postsStudied": 4,
+    "era": "Ère VI",
+    "year": -5,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 38 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "2796",
+    "title": "Distribution des cartes",
+    "url": "https://shinobi-rpg.ovh/2796/p1/distribution-des-cartes.html",
+    "postsStudied": 2,
+    "era": "Ère VII",
+    "year": -4,
+    "dateStatus": "recoupee",
+    "dateNote": "Âge FB 39 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "2816",
+    "title": "Visite sans enthousiasme",
+    "url": "https://shinobi-rpg.ovh/2816/p1/visite-sans-enthousiasme.html",
+    "postsStudied": 4,
+    "era": "Ère VII",
+    "year": -4,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 39 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "2909",
+    "title": "De retour à Kumo",
+    "url": "https://shinobi-rpg.ovh/2909/p1/de-retour-a-kumo.html",
+    "postsStudied": 4,
+    "era": "Ère VII",
+    "year": -4,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 39 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "2936",
+    "title": "Un ongle de trop...",
+    "url": "https://shinobi-rpg.ovh/2936/p1/un-ongle-de-trop.html",
+    "postsStudied": 3,
+    "era": "Ère VII",
+    "year": -4,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 39 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "2996",
+    "title": "Fouillez-nous si vous osez !",
+    "url": "https://shinobi-rpg.ovh/2996/p1/fouillez-nous-si-vous-osez.html",
+    "postsStudied": 5,
+    "era": "Ère VII",
+    "year": -4,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 39 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "3168",
+    "title": "Dans de beaux draps...",
+    "url": "https://shinobi-rpg.ovh/3168/p1/dans-de-beaux-draps.html",
+    "postsStudied": 2,
+    "era": "Ère VII",
+    "year": -4,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 39 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "3330",
+    "title": "Le sang, la ruelle et l'Homme",
+    "url": "https://shinobi-rpg.ovh/3330/p1/le-sang-la-ruelle-et-l-homme.html",
+    "postsStudied": 2,
+    "era": "Ère VIII",
+    "year": 0,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 43 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "3394",
+    "title": "L’art de la cuisine. [Ouvert à tous ]",
+    "url": "https://shinobi-rpg.ovh/3394/p1/l-art-de-la-cuisine-ouvert-a-tous.html",
+    "postsStudied": 6,
+    "era": "Ère VIII",
+    "year": 0,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 43 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "3391",
+    "title": "Sauvé ?",
+    "url": "https://shinobi-rpg.ovh/3391/p1/sauve.html",
+    "postsStudied": 9,
+    "era": "Ère VIII",
+    "year": 0,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 43 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "3561",
+    "title": "Sang d’aube et cendres du crépuscule",
+    "url": "https://shinobi-rpg.ovh/3561/p1/sang-d-aube-et-cendres-du-crepuscule.html",
+    "postsStudied": 1,
+    "era": "Ère VIII",
+    "year": 0,
+    "dateStatus": "recoupee",
+    "dateNote": "Âge FB 43 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "3571",
+    "title": "L'Armée Kumojin",
+    "url": "https://shinobi-rpg.ovh/3571/p1/l-armee-kumojin.html",
+    "postsStudied": 1,
+    "era": "Ère VIII",
+    "year": 0,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 43 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "3577",
+    "title": "L'Instinct de l'ombre : L'Épreuve d'Hidemi",
+    "url": "https://shinobi-rpg.ovh/3577/p1/l-instinct-de-l-ombre-l-epreuve-d-hidemi.html",
+    "postsStudied": 3,
+    "era": "Ère VIII",
+    "year": 0,
+    "dateStatus": "probable",
+    "dateNote": "Âge FB 43 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  },
+  {
+    "id": "3656",
+    "title": "Traque de sel et de sang",
+    "url": "https://shinobi-rpg.ovh/3656/p1/traque-de-sel-et-de-sang.html",
+    "postsStudied": 2,
+    "era": "Ère IX",
+    "year": 4,
+    "dateStatus": "recoupee",
+    "dateNote": "Âge FB 47 ans ; année déduite des repères 43 ans/an 0 et 47 ans/an 4."
+  }
+]
