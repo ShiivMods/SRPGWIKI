@@ -6,8 +6,7 @@
     "era": "Ère I",
     "postsStudied": 7,
     "year": -10,
-    "dateStatus": "probable",
-    "dateNote": "Âge FB : 23 ans."
+    "dateStatus": "probable"
   },
   {
     "id": "2900",
@@ -16,8 +15,7 @@
     "era": "Ère II",
     "postsStudied": 11,
     "year": -8,
-    "dateStatus": "probable",
-    "dateNote": "Âge FB : 25 ans."
+    "dateStatus": "probable"
   },
   {
     "id": "2547",
@@ -26,8 +24,7 @@
     "era": "Ère II",
     "postsStudied": 6,
     "year": -5,
-    "dateStatus": "probable",
-    "dateNote": "Âge FB : 28 ans."
+    "dateStatus": "probable"
   },
   {
     "id": "2557",
@@ -36,8 +33,7 @@
     "era": "Ère II",
     "postsStudied": 2,
     "year": -5,
-    "dateStatus": "probable",
-    "dateNote": "Âge FB : 28 ans."
+    "dateStatus": "probable"
   },
   {
     "id": "2542",
@@ -46,8 +42,7 @@
     "era": "Ère II",
     "postsStudied": 5,
     "year": -5,
-    "dateStatus": "probable",
-    "dateNote": "Âge FB : 28 ans."
+    "dateStatus": "probable"
   },
   {
     "id": "2860",
@@ -56,8 +51,7 @@
     "era": "Ère III",
     "postsStudied": 4,
     "year": -4,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge FB : 29 ans."
+    "dateStatus": "recoupee"
   },
   {
     "id": "2882",
@@ -66,8 +60,7 @@
     "era": "Ère III",
     "postsStudied": 9,
     "year": -4,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge FB : 29 ans."
+    "dateStatus": "recoupee"
   },
   {
     "id": "2924",
@@ -76,8 +69,7 @@
     "era": "Ère III",
     "postsStudied": 5,
     "year": -4,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge FB : 29 ans."
+    "dateStatus": "recoupee"
   },
   {
     "id": "2948",
@@ -86,8 +78,7 @@
     "era": "Ère III",
     "postsStudied": 5,
     "year": -4,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge FB : 29 ans."
+    "dateStatus": "recoupee"
   },
   {
     "id": "3000",
@@ -96,8 +87,7 @@
     "era": "Ère III",
     "postsStudied": 17,
     "year": -4,
-    "dateStatus": "probable",
-    "dateNote": "Âge FB : 29 ans."
+    "dateStatus": "probable"
   },
   {
     "id": "3040",
@@ -106,8 +96,7 @@
     "era": "Ère III",
     "postsStudied": 3,
     "year": -4,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge FB : 29 ans."
+    "dateStatus": "recoupee"
   },
   {
     "id": "3215",
@@ -116,8 +105,7 @@
     "era": "Ère III",
     "postsStudied": 4,
     "year": -4,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge FB : 29 ans."
+    "dateStatus": "recoupee"
   },
   {
     "id": "3142",
@@ -126,8 +114,7 @@
     "era": "Ère III",
     "postsStudied": 11,
     "year": -4,
-    "dateStatus": "probable",
-    "dateNote": "Âge FB : 29 ans."
+    "dateStatus": "probable"
   },
   {
     "id": "3203",
@@ -136,8 +123,7 @@
     "era": "Ère IV",
     "postsStudied": 15,
     "year": -3,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge FB : 30 ans."
+    "dateStatus": "recoupee"
   },
   {
     "id": "3283",
@@ -146,8 +132,7 @@
     "era": "Ère V",
     "postsStudied": 6,
     "year": -1,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge FB : 32 ans."
+    "dateStatus": "recoupee"
   },
   {
     "id": "3462",
@@ -156,8 +141,7 @@
     "era": "Ère VI",
     "postsStudied": 6,
     "year": 0,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge FB : 33 ans."
+    "dateStatus": "recoupee"
   },
   {
     "id": "3508",
@@ -166,8 +150,7 @@
     "era": "Ère VI",
     "postsStudied": 6,
     "year": 0,
-    "dateStatus": "probable",
-    "dateNote": "Âge FB : 33 ans."
+    "dateStatus": "probable"
   },
   {
     "id": "3512",
@@ -176,8 +159,7 @@
     "era": "Ère VI",
     "postsStudied": 3,
     "year": 0,
-    "dateStatus": "probable",
-    "dateNote": "Âge FB : 33 ans."
+    "dateStatus": "probable"
   },
   {
     "id": "3561",
@@ -186,8 +168,7 @@
     "era": "Ère VI",
     "postsStudied": 2,
     "year": 0,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge FB : 33 ans."
+    "dateStatus": "recoupee"
   },
   {
     "id": "3578",
@@ -196,8 +177,7 @@
     "era": "Ère VI",
     "postsStudied": 1,
     "year": 0,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge FB : 33 ans."
+    "dateStatus": "recoupee"
   },
   {
     "id": "3657",
@@ -206,8 +186,7 @@
     "era": "Ère VII",
     "postsStudied": 2,
     "year": 8,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge affiché : 41 ans ; année recoupée avec les RPs communs."
+    "dateStatus": "recoupee"
   },
   {
     "id": "3662",
@@ -216,7 +195,6 @@
     "era": "Ère VII",
     "postsStudied": 5,
     "year": 8,
-    "dateStatus": "recoupee",
-    "dateNote": "Âge affiché : 41 ans ; année recoupée avec les RPs communs."
+    "dateStatus": "recoupee"
   }
 ]
