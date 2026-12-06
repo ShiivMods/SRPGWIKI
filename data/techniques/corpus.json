@@ -178,6 +178,22 @@
       "newTechniques": 11,
       "parseErrors": [],
       "correctedMultilineTitle": 318
+    },
+    {
+      "name": "Chikara Kuro",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-06T00:36:23.101Z",
+      "topics": 16,
+      "pages": 37,
+      "messages": 343,
+      "ownMessages": 112,
+      "indexAnchorsMissing": [],
+      "exportErrors": 9,
+      "exportComplete": false,
+      "declarations": 113,
+      "added": 46,
+      "newTechniques": 2,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -3729,6 +3745,20 @@
       "name": "OoMiwaku Henge no Jutsu",
       "rank": "Rang S",
       "description": "Une technique mêlant le Henge Miwaku et les bandelettes du clan. Afin de faciliter ses transformations, le Miwaku possède des bouts de tissu nécessaire pour la transformation du Henge. Il lui faudra injecter du chakra dans ce tissu pour qu’il le recouvre et puisse se transformer en la personne de son choix ou prendre son apparence. S’il est plus simple d’effectuer la transformation ultime du clan de cette façon, elle prend tout de même un peu de temps(joindre ses mains pendant 2 minutes en étant fixe). Il est possible de l’utiliser en mouvement (joindre ses mains pendant 5 minutes)."
+    },
+    {
+      "id": "58",
+      "category": "Fuinjutsu",
+      "name": "Biru no Jutsu",
+      "rank": "Rang C",
+      "description": "Dans un parchemin généralement imposant, l'utilisateur est en capacité de stocker des objets. Un être vivant ne peut pas y être envoyé (comprenant un cadavre). Bien que pratique, ce jutsu doit servir à transporter des armes ou des objets imposants. Il est difficilement utilisable en plein combat pour invoquer des Shuriken. C'est pour cette raison qu'une variante existe pour les armes légères."
+    },
+    {
+      "id": "1134",
+      "category": "Abura",
+      "name": "Ageabura no Jutsu",
+      "rank": "Rang B",
+      "description": "Si l'utilisateur concentre une grande quantité de son chakra dans son huile, celle-ci s'enflamme au moment de toucher l'adversaire ! Ce jutsu se cumule à n'importe quel autre jutsu du clan."
     }
   ],
   "observations": [
@@ -28855,6 +28885,512 @@
       "url": "https://shinobi-rpg.ovh/3561/p1/sang-d-aube-et-cendres-du-crepuscule.html#Msg38688",
       "year": 0,
       "techniqueId": "1510"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "36210",
+      "url": "https://shinobi-rpg.ovh/3318/p3/visite-de-tonton-kenshin.html#Msg36210",
+      "year": null,
+      "techniqueId": "495"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36270",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36270",
+      "year": null,
+      "techniqueId": "67"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36278",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36278",
+      "year": null,
+      "techniqueId": "58"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36278",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36278",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36278",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36278",
+      "year": null,
+      "techniqueId": "675"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36278",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36278",
+      "year": null,
+      "techniqueId": "1466"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36299",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36299",
+      "year": null,
+      "techniqueId": "91"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36299",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36299",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36299",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36299",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36299",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36299",
+      "year": null,
+      "techniqueId": "1466"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36299",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36299",
+      "year": null,
+      "techniqueId": "1655"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36313",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36313",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36313",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36313",
+      "year": null,
+      "techniqueId": "1466"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36331",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36331",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36331",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36331",
+      "year": null,
+      "techniqueId": "1466"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "36276",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36276",
+      "year": null,
+      "techniqueId": "495"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "36276",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36276",
+      "year": null,
+      "techniqueId": "992"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "36285",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36285",
+      "year": null,
+      "techniqueId": "495"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "36285",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36285",
+      "year": null,
+      "techniqueId": "992"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "36285",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36285",
+      "year": null,
+      "techniqueId": "1134"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Kuro",
+        "profileId": "1180"
+      },
+      "message": "36343",
+      "url": "https://shinobi-rpg.ovh/3318/p4/visite-de-tonton-kenshin.html#Msg36343",
+      "year": null,
+      "techniqueId": "633"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Yushiro",
+        "profileId": "1537"
+      },
+      "message": "35774",
+      "url": "https://shinobi-rpg.ovh/3303/p1/une-convalescence-a-envisager.html#Msg35774",
+      "year": 0,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shoto",
+        "profileId": "1575"
+      },
+      "message": "35818",
+      "url": "https://shinobi-rpg.ovh/3303/p1/une-convalescence-a-envisager.html#Msg35818",
+      "year": 0,
+      "techniqueId": "223"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shoto",
+        "profileId": "1575"
+      },
+      "message": "35818",
+      "url": "https://shinobi-rpg.ovh/3303/p1/une-convalescence-a-envisager.html#Msg35818",
+      "year": 0,
+      "techniqueId": "608"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Jundo",
+        "profileId": "1576"
+      },
+      "message": "35942",
+      "url": "https://shinobi-rpg.ovh/3303/p1/une-convalescence-a-envisager.html#Msg35942",
+      "year": 0,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Kuro",
+        "profileId": "1180"
+      },
+      "message": "35944",
+      "url": "https://shinobi-rpg.ovh/3303/p2/une-convalescence-a-envisager.html#Msg35944",
+      "year": 0,
+      "techniqueId": "633"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Sekken Nasana",
+        "profileId": "1328"
+      },
+      "message": "34453",
+      "url": "https://shinobi-rpg.ovh/3179/p1/un-moment-de-doute.html#Msg34453",
+      "year": null,
+      "techniqueId": "875"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Sekken Nasana",
+        "profileId": "1328"
+      },
+      "message": "34518",
+      "url": "https://shinobi-rpg.ovh/3179/p1/un-moment-de-doute.html#Msg34518",
+      "year": null,
+      "techniqueId": "118"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Sekken Nasana",
+        "profileId": "1328"
+      },
+      "message": "32766",
+      "url": "https://shinobi-rpg.ovh/3052/p1/step-by-step.html#Msg32766",
+      "year": null,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22322",
+      "url": "https://shinobi-rpg.ovh/2084/p1/des-evenements-suspects.html#Msg22322",
+      "year": null,
+      "techniqueId": "543"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22322",
+      "url": "https://shinobi-rpg.ovh/2084/p1/des-evenements-suspects.html#Msg22322",
+      "year": null,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22322",
+      "url": "https://shinobi-rpg.ovh/2084/p1/des-evenements-suspects.html#Msg22322",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "22338",
+      "url": "https://shinobi-rpg.ovh/2084/p1/des-evenements-suspects.html#Msg22338",
+      "year": null,
+      "techniqueId": "406"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "22338",
+      "url": "https://shinobi-rpg.ovh/2084/p1/des-evenements-suspects.html#Msg22338",
+      "year": null,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24089",
+      "url": "https://shinobi-rpg.ovh/2084/p2/des-evenements-suspects.html#Msg24089",
+      "year": null,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24089",
+      "url": "https://shinobi-rpg.ovh/2084/p2/des-evenements-suspects.html#Msg24089",
+      "year": null,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24089",
+      "url": "https://shinobi-rpg.ovh/2084/p2/des-evenements-suspects.html#Msg24089",
+      "year": null,
+      "techniqueId": "571"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24089",
+      "url": "https://shinobi-rpg.ovh/2084/p2/des-evenements-suspects.html#Msg24089",
+      "year": null,
+      "techniqueId": "572"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "24350",
+      "url": "https://shinobi-rpg.ovh/2084/p2/des-evenements-suspects.html#Msg24350",
+      "year": null,
+      "techniqueId": "140"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "24350",
+      "url": "https://shinobi-rpg.ovh/2084/p2/des-evenements-suspects.html#Msg24350",
+      "year": null,
+      "techniqueId": "383"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "24058",
+      "url": "https://shinobi-rpg.ovh/2195/p1/confrontation-inattendu.html#Msg24058",
+      "year": null,
+      "techniqueId": "382"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "24058",
+      "url": "https://shinobi-rpg.ovh/2195/p1/confrontation-inattendu.html#Msg24058",
+      "year": null,
+      "techniqueId": "383"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Shiroo",
+        "profileId": "1183"
+      },
+      "message": "24058",
+      "url": "https://shinobi-rpg.ovh/2195/p1/confrontation-inattendu.html#Msg24058",
+      "year": null,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24092",
+      "url": "https://shinobi-rpg.ovh/2195/p1/confrontation-inattendu.html#Msg24092",
+      "year": null,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24092",
+      "url": "https://shinobi-rpg.ovh/2195/p1/confrontation-inattendu.html#Msg24092",
+      "year": null,
+      "techniqueId": "571"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24092",
+      "url": "https://shinobi-rpg.ovh/2195/p1/confrontation-inattendu.html#Msg24092",
+      "year": null,
+      "techniqueId": "821"
     }
   ],
   "review": []
