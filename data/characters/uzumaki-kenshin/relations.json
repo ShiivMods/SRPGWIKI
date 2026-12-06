@@ -1,0 +1,262 @@
+{
+  "links": [
+    {
+      "target": "abura-yuko",
+      "name": "Abura Yuko",
+      "description": "De l'hostilité à une confiance familiale ; il défend son foyer et tente de lui rendre le goût de vivre.",
+      "importance": 9.8
+    },
+    {
+      "target": "uzumaki-universa",
+      "name": "Uzumaki Universa",
+      "description": "Commandant ANBU et père des filles de Yuko ; Kenshin lui rend compte de l'agression de son foyer.",
+      "importance": 8.5
+    },
+    {
+      "target": "amaterasu",
+      "name": "Amaterasu (Ama)",
+      "description": "Fille de Yuko, qu'il traite comme une nièce et protège ; surnom de tonton Kenshin.",
+      "importance": 9.6
+    },
+    {
+      "target": "tsukuyomi",
+      "name": "Tsukuyomi (Tsu)",
+      "description": "Fille de Yuko, joueuse et attachée à Kenshin ; au cœur de son engagement protecteur.",
+      "importance": 9.6
+    },
+    {
+      "target": "gaikotsu-mai",
+      "name": "Gaikotsu Mai",
+      "description": "Élève devenue interlocutrice affective ; hommage à Mitchi, écoute de son passé et transmission.",
+      "importance": 9
+    },
+    {
+      "target": "okita",
+      "name": "Okita",
+      "description": "Sensei à l'origine de son épreuve auprès des Saru ; clan non établi.",
+      "importance": 8.8
+    },
+    {
+      "target": "mitchi",
+      "name": "Mitchi",
+      "description": "Ami de promotion mort en mission qu'il n'a pu sauver ; souvenir entretenu par un hommage annuel.",
+      "importance": 9
+    },
+    {
+      "target": "minashigo-oku",
+      "name": "Minashigo Oku",
+      "description": "Grandes quenottes, tigre intelligent sauvé des braconniers ; accord moral et coexistence.",
+      "importance": 8.9
+    },
+    {
+      "target": "kitto-kotaro",
+      "name": "Kitto Kotaro",
+      "description": "Kame, partenaire ANBU puis associé Kazuma durant l'infiltration à Tsuyo.",
+      "importance": 9.2
+    },
+    {
+      "target": "kirishitan-utsuro",
+      "name": "Kirishitan Utsuro",
+      "description": "Kitsune, partenaire d'escorte ; fidélité à l'anonymat et coopération prudente.",
+      "importance": 8.5
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "description": "Dôno rencontré lors de l'escorte de Tetsuko puis soutien qui lui offre une nouvelle chance.",
+      "importance": 9
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "description": "Jeune médecin rencontrée à la bibliothèque ; complicité, puis divergence après dissolution de l'ANBU.",
+      "importance": 8
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "description": "Amie de Nami ; excursion en forêt et débat indirect sur la possibilité de retrouver la vue.",
+      "importance": 6.7
+    },
+    {
+      "target": "uzumaki-kawaki",
+      "name": "Uzumaki Kawaki",
+      "description": "Neveu auquel il propose des entraînements et transmet le goût de vivre.",
+      "importance": 8
+    },
+    {
+      "target": "chikara-heiwa",
+      "name": "Chikara Heiwa",
+      "description": "Hokage qu'il admire et dont il exécute les missions sous le masque de Ryu.",
+      "importance": 7.8
+    },
+    {
+      "target": "uzumaki-tetsuko",
+      "name": "Uzumaki Tetsuko",
+      "description": "Jeune kunoichi qu'il doit escorter et dont il refuse de négliger la sécurité.",
+      "importance": 7.6
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "description": "Okasan étrangère qu'il protège ; ses visions orientent l'intervention auprès du Hokage.",
+      "importance": 8.2
+    },
+    {
+      "target": "uzumaki-eikichi",
+      "name": "Uzumaki Eikichi",
+      "description": "Interlocuteur lors de la crise de la disparition du Hokage.",
+      "importance": 7
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "name": "Uzumaki Miyuka",
+      "description": "Rencontre à Tsuyo où les jeux de séduction et l'influence brouillent les frontières de la couverture.",
+      "importance": 7.8
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "description": "Source d'informations suspectes à Tsuyo ; il surveille la rencontre avec Kotaro sans prendre part au dialogue.",
+      "importance": 7.4
+    },
+    {
+      "target": "kaguya-sayuri",
+      "name": "Kaguya Sayuri",
+      "description": "Interlocutrice méfiante après la disparition de Manjiro ; coopération autour du pacte Saru.",
+      "importance": 7.5
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "description": "Jeune homme envoyé dans le Royaume Sarugami à la suite d'une rencontre avec Kōkan ; retour et obligation imposée par la reine.",
+      "importance": 7.8
+    },
+    {
+      "target": "saru",
+      "name": "Saru (macaque compagnon)",
+      "description": "Partenaire d'invocation, messager, soutien tactique et garde ; lien prolongé jusque dans l'isolement.",
+      "importance": 9
+    },
+    {
+      "target": "chikara-takehiko",
+      "name": "Chikara Takehiko",
+      "description": "Ami marchand ; discussions sur la vie et les nouvelles du monde.",
+      "importance": 6.5
+    },
+    {
+      "target": "kitto-hegi",
+      "name": "Kitto Hegi",
+      "description": "San'yo qui confie aux ANBU la mission de Tsuyo.",
+      "importance": 7
+    },
+    {
+      "target": "chikara-kuro",
+      "name": "Chikara Kuro",
+      "description": "Croise Kenshin blessé à la suite de l'agression du foyer de Yuko.",
+      "importance": 6.4
+    }
+  ],
+  "groups": [
+    {
+      "label": "Les proches et la transmission",
+      "targets": [
+        "abura-yuko",
+        "amaterasu",
+        "tsukuyomi",
+        "uzumaki-universa",
+        "uzumaki-kawaki",
+        "mitchi",
+        "gaikotsu-mai",
+        "okita",
+        "saru",
+        "minashigo-oku",
+        "chikara-takehiko"
+      ]
+    },
+    {
+      "label": "L'ANBU et le village",
+      "targets": [
+        "kitto-kotaro",
+        "kirishitan-utsuro",
+        "uzumaki-shimazu",
+        "chikara-heiwa",
+        "uzumaki-tetsuko",
+        "miwaku-kazuko",
+        "uzumaki-eikichi",
+        "kitto-hegi",
+        "chikara-kuro"
+      ]
+    },
+    {
+      "label": "Rencontres et crises",
+      "targets": [
+        "kitto-nami",
+        "kitto-eiko",
+        "uzumaki-miyuka",
+        "kitto-kyoko",
+        "kaguya-sayuri",
+        "chikara-manjiro"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "abura-yuko",
+      "label": "Yuko",
+      "category": "Affectif",
+      "x": 310,
+      "y": 60
+    },
+    {
+      "target": "amaterasu",
+      "label": "Ama",
+      "category": "Affectif",
+      "x": 105,
+      "y": 130
+    },
+    {
+      "target": "tsukuyomi",
+      "label": "Tsu",
+      "category": "Affectif",
+      "x": 515,
+      "y": 130
+    },
+    {
+      "target": "gaikotsu-mai",
+      "label": "Mai",
+      "category": "Affectif",
+      "x": 105,
+      "y": 265
+    },
+    {
+      "target": "kitto-kotaro",
+      "label": "Kotaro",
+      "category": "Compagnonnage",
+      "x": 515,
+      "y": 265
+    },
+    {
+      "target": "minashigo-oku",
+      "label": "Oku",
+      "category": "Idéologique",
+      "x": 105,
+      "y": 435
+    },
+    {
+      "target": "saru",
+      "label": "Saru",
+      "category": "Affectif",
+      "x": 515,
+      "y": 435
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "label": "Shimazu",
+      "category": "Idéologique",
+      "x": 310,
+      "y": 550
+    }
+  ]
+}

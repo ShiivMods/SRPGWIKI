@@ -228,6 +228,24 @@
       "addedOwn": 43,
       "newTechniques": 50,
       "parseErrors": []
+    },
+    {
+      "name": "Uzumaki Kenshin",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-06T01:14:52.242Z",
+      "topics": 28,
+      "pages": 54,
+      "messages": 567,
+      "ownMessages": 202,
+      "indexAnchorsMissing": [],
+      "exportErrors": 17,
+      "exportComplete": false,
+      "declarations": 169,
+      "ownDeclarations": 102,
+      "added": 106,
+      "addedOwn": 66,
+      "newTechniques": 3,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4143,6 +4161,27 @@
       "name": "Kumo Kemuri no Jutsu",
       "rank": "Rang C",
       "description": "Le Shinobi se recroqueville sur lui-même et peut voyager sous forme de petit nuage volant à une vitesse de croisière de 30 km/h. Le nuage de fumée lévite à 1 mètre du sol. La véritable force de cette technique est l'incompréhension qu'elle peut créer..."
+    },
+    {
+      "id": "724",
+      "category": "Kenjutsu",
+      "name": "Hachiman",
+      "rank": "Rang A",
+      "description": "L'Épée Tronçonneuse est comme son nom l'indique une lame incorporant une tronçonneuse. Hachiman est capable détruire les autres épées avec un système proche de celle de la tronçonneuse. La contrer revient donc à perdre son arme. Il suffit à l'utilisateur de lui transmettre son Chakra pour activer un complexe mécanisme."
+    },
+    {
+      "id": "589",
+      "category": "Kenjutsu",
+      "name": "Maîtrise du Sansetsukon",
+      "rank": "Rang A",
+      "description": "Constituée de trois morceaux de bois ou de métal, reliés entre eux par une corde ou des anneaux métalliques, c'est une version plus grande et plus complexe que le nunchaku. Cette arme permet de frapper à de plus longues distances que le nunchaku. Le combattant peut en outre se protéger avec cette arme en lui faisant décrire deux cercles sur ses côtés."
+    },
+    {
+      "id": "1136",
+      "category": "Abura",
+      "name": "Shintō shita abura yogore no Jutsu",
+      "rank": "Rang C",
+      "description": "L’utilisateur sécrète un jet d’huile sur son adversaire. Si celui-ci est touché il, pourra être pister par l’Abura. Pour pouvoir se débarrasser de cette tâche visqueuse, la victime devra se rendre au bord d’un point d’eau pour chauffer cette-même eau ou une source d’eau chaude."
     }
   ],
   "observations": [
@@ -33471,6 +33510,1172 @@
       "url": "https://shinobi-rpg.ovh/351/p2/c-est-parti-pour-une-nouvelle-mission.html#Msg4599",
       "year": null,
       "techniqueId": "139"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Shimazu",
+        "profileId": "212"
+      },
+      "message": "38165",
+      "url": "https://shinobi-rpg.ovh/3534/p1/une-nouvelle-legende.html#Msg38165",
+      "year": null,
+      "techniqueId": "724"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "37535",
+      "url": "https://shinobi-rpg.ovh/3471/p1/depart-sans-masque.html#Msg37535",
+      "year": null,
+      "techniqueId": "58"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Kotaro",
+        "profileId": "152"
+      },
+      "message": "37314",
+      "url": "https://shinobi-rpg.ovh/3441/p1/a-l-aube-d-un-monde-nouveau.html#Msg37314",
+      "year": null,
+      "techniqueId": "1540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Hegi",
+        "profileId": "1420"
+      },
+      "message": "37347",
+      "url": "https://shinobi-rpg.ovh/3441/p2/a-l-aube-d-un-monde-nouveau.html#Msg37347",
+      "year": null,
+      "techniqueId": "1540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36596",
+      "url": "https://shinobi-rpg.ovh/3362/p1/apres-la-chute.html#Msg36596",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36641",
+      "url": "https://shinobi-rpg.ovh/3362/p2/apres-la-chute.html#Msg36641",
+      "year": null,
+      "techniqueId": "896"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36641",
+      "url": "https://shinobi-rpg.ovh/3362/p2/apres-la-chute.html#Msg36641",
+      "year": null,
+      "techniqueId": "1499"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36542",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36542",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36542",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36542",
+      "year": null,
+      "techniqueId": "842"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36542",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36542",
+      "year": null,
+      "techniqueId": "1464"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36542",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36542",
+      "year": null,
+      "techniqueId": "1485"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36544",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36544",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36544",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36544",
+      "year": null,
+      "techniqueId": "1464"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36544",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36544",
+      "year": null,
+      "techniqueId": "1485"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36545",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36545",
+      "year": null,
+      "techniqueId": "91"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36545",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36545",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36545",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36545",
+      "year": null,
+      "techniqueId": "676"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36545",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36545",
+      "year": null,
+      "techniqueId": "1464"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36545",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36545",
+      "year": null,
+      "techniqueId": "1485"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36547",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36547",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36547",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36547",
+      "year": null,
+      "techniqueId": "1464"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36547",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36547",
+      "year": null,
+      "techniqueId": "1485"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36548",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36548",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36548",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36548",
+      "year": null,
+      "techniqueId": "675"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36548",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36548",
+      "year": null,
+      "techniqueId": "1464"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "36548",
+      "url": "https://shinobi-rpg.ovh/3355/p1/flashback-le-pacte.html#Msg36548",
+      "year": null,
+      "techniqueId": "1485"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "35637",
+      "url": "https://shinobi-rpg.ovh/3289/p1/a-l-aube-d-un-nouvel-avenir.html#Msg35637",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "35637",
+      "url": "https://shinobi-rpg.ovh/3289/p1/a-l-aube-d-un-nouvel-avenir.html#Msg35637",
+      "year": null,
+      "techniqueId": "1485"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "35670",
+      "url": "https://shinobi-rpg.ovh/3289/p1/a-l-aube-d-un-nouvel-avenir.html#Msg35670",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "35670",
+      "url": "https://shinobi-rpg.ovh/3289/p1/a-l-aube-d-un-nouvel-avenir.html#Msg35670",
+      "year": null,
+      "techniqueId": "1485"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "35728",
+      "url": "https://shinobi-rpg.ovh/3289/p1/a-l-aube-d-un-nouvel-avenir.html#Msg35728",
+      "year": null,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "35728",
+      "url": "https://shinobi-rpg.ovh/3289/p1/a-l-aube-d-un-nouvel-avenir.html#Msg35728",
+      "year": null,
+      "techniqueId": "699"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "35737",
+      "url": "https://shinobi-rpg.ovh/3289/p1/a-l-aube-d-un-nouvel-avenir.html#Msg35737",
+      "year": null,
+      "techniqueId": "1192"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "35868",
+      "url": "https://shinobi-rpg.ovh/3289/p2/a-l-aube-d-un-nouvel-avenir.html#Msg35868",
+      "year": null,
+      "techniqueId": "699"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "34858",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg34858",
+      "year": null,
+      "techniqueId": "699"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "34910",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg34910",
+      "year": null,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "34910",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg34910",
+      "year": null,
+      "techniqueId": "699"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34947",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg34947",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34947",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg34947",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34947",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg34947",
+      "year": null,
+      "techniqueId": "1192"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34947",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg34947",
+      "year": null,
+      "techniqueId": "1466"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34947",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg34947",
+      "year": null,
+      "techniqueId": "1655"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "34984",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg34984",
+      "year": null,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "34984",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg34984",
+      "year": null,
+      "techniqueId": "699"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Tetsuko",
+        "profileId": "1282"
+      },
+      "message": "35031",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg35031",
+      "year": null,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "35032",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg35032",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "35032",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg35032",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "35032",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg35032",
+      "year": null,
+      "techniqueId": "1466"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "35045",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg35045",
+      "year": null,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "35045",
+      "url": "https://shinobi-rpg.ovh/3219/p1/l-escorte.html#Msg35045",
+      "year": null,
+      "techniqueId": "699"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "35142",
+      "url": "https://shinobi-rpg.ovh/3219/p2/l-escorte.html#Msg35142",
+      "year": null,
+      "techniqueId": "1062"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "35239",
+      "url": "https://shinobi-rpg.ovh/3219/p2/l-escorte.html#Msg35239",
+      "year": null,
+      "techniqueId": "1192"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Kotaro",
+        "profileId": "152"
+      },
+      "message": "34697",
+      "url": "https://shinobi-rpg.ovh/3209/p1/traque-dans-le-desert.html#Msg34697",
+      "year": null,
+      "techniqueId": "1192"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "34704",
+      "url": "https://shinobi-rpg.ovh/3209/p1/traque-dans-le-desert.html#Msg34704",
+      "year": null,
+      "techniqueId": "699"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Seika",
+        "profileId": "1036"
+      },
+      "message": "34709",
+      "url": "https://shinobi-rpg.ovh/3209/p1/traque-dans-le-desert.html#Msg34709",
+      "year": null,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34733",
+      "url": "https://shinobi-rpg.ovh/3209/p1/traque-dans-le-desert.html#Msg34733",
+      "year": null,
+      "techniqueId": "58"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34733",
+      "url": "https://shinobi-rpg.ovh/3209/p1/traque-dans-le-desert.html#Msg34733",
+      "year": null,
+      "techniqueId": "585"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kirishitan Utsuro",
+        "profileId": "1287"
+      },
+      "message": "34470",
+      "url": "https://shinobi-rpg.ovh/3176/p1/depart-pour-le-desert.html#Msg34470",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Kotaro",
+        "profileId": "152"
+      },
+      "message": "34521",
+      "url": "https://shinobi-rpg.ovh/3176/p1/depart-pour-le-desert.html#Msg34521",
+      "year": null,
+      "techniqueId": "842"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Kotaro",
+        "profileId": "152"
+      },
+      "message": "34521",
+      "url": "https://shinobi-rpg.ovh/3176/p1/depart-pour-le-desert.html#Msg34521",
+      "year": null,
+      "techniqueId": "1192"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34524",
+      "url": "https://shinobi-rpg.ovh/3176/p1/depart-pour-le-desert.html#Msg34524",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34524",
+      "url": "https://shinobi-rpg.ovh/3176/p1/depart-pour-le-desert.html#Msg34524",
+      "year": null,
+      "techniqueId": "842"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "34524",
+      "url": "https://shinobi-rpg.ovh/3176/p1/depart-pour-le-desert.html#Msg34524",
+      "year": null,
+      "techniqueId": "1192"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Seika",
+        "profileId": "1036"
+      },
+      "message": "34555",
+      "url": "https://shinobi-rpg.ovh/3176/p1/depart-pour-le-desert.html#Msg34555",
+      "year": null,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Seika",
+        "profileId": "1036"
+      },
+      "message": "34555",
+      "url": "https://shinobi-rpg.ovh/3176/p1/depart-pour-le-desert.html#Msg34555",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Seika",
+        "profileId": "1036"
+      },
+      "message": "34555",
+      "url": "https://shinobi-rpg.ovh/3176/p1/depart-pour-le-desert.html#Msg34555",
+      "year": null,
+      "techniqueId": "842"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "32548",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32548",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32551",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32551",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32551",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32551",
+      "year": null,
+      "techniqueId": "1464"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32551",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32551",
+      "year": null,
+      "techniqueId": "1485"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Jiken",
+        "profileId": "1462"
+      },
+      "message": "32633",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32633",
+      "year": null,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Jiken",
+        "profileId": "1462"
+      },
+      "message": "32633",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32633",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Jiken",
+        "profileId": "1462"
+      },
+      "message": "32791",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32791",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32806",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32806",
+      "year": null,
+      "techniqueId": "58"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "32931",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32931",
+      "year": null,
+      "techniqueId": "495"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "32931",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32931",
+      "year": null,
+      "techniqueId": "1138"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32965",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32965",
+      "year": null,
+      "techniqueId": "589"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32965",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32965",
+      "year": null,
+      "techniqueId": "675"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32965",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32965",
+      "year": null,
+      "techniqueId": "1465"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "32995",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32995",
+      "year": null,
+      "techniqueId": "494"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "32995",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32995",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "32995",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32995",
+      "year": null,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "32995",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32995",
+      "year": null,
+      "techniqueId": "1138"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32998",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32998",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32998",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32998",
+      "year": null,
+      "techniqueId": "589"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32998",
+      "url": "https://shinobi-rpg.ovh/3033/p1/braver-le-froid-c-est-pour-les-leves-tot.html#Msg32998",
+      "year": null,
+      "techniqueId": "1465"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "33049",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33049",
+      "year": null,
+      "techniqueId": "58"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "33105",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33105",
+      "year": null,
+      "techniqueId": "91"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "33105",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33105",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "33105",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33105",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "33122",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33122",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "33122",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33122",
+      "year": null,
+      "techniqueId": "992"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "33122",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33122",
+      "year": null,
+      "techniqueId": "1136"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "33145",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33145",
+      "year": null,
+      "techniqueId": "71"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "33145",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33145",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "33145",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33145",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "33157",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33157",
+      "year": null,
+      "techniqueId": "992"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Abura Yuko",
+        "profileId": "1031"
+      },
+      "message": "33157",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33157",
+      "year": null,
+      "techniqueId": "1135"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "33230",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33230",
+      "year": null,
+      "techniqueId": "71"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "33230",
+      "url": "https://shinobi-rpg.ovh/3033/p2/braver-le-froid-c-est-pour-les-leves-tot.html#Msg33230",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Minashigo Oku",
+        "profileId": "1511"
+      },
+      "message": "32541",
+      "url": "https://shinobi-rpg.ovh/3028/p1/gardien-et-braconniers.html#Msg32541",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32543",
+      "url": "https://shinobi-rpg.ovh/3028/p1/gardien-et-braconniers.html#Msg32543",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32543",
+      "url": "https://shinobi-rpg.ovh/3028/p1/gardien-et-braconniers.html#Msg32543",
+      "year": null,
+      "techniqueId": "1464"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32543",
+      "url": "https://shinobi-rpg.ovh/3028/p1/gardien-et-braconniers.html#Msg32543",
+      "year": null,
+      "techniqueId": "1485"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32748",
+      "url": "https://shinobi-rpg.ovh/3028/p2/gardien-et-braconniers.html#Msg32748",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kenshin",
+        "profileId": "1510"
+      },
+      "message": "32748",
+      "url": "https://shinobi-rpg.ovh/3028/p2/gardien-et-braconniers.html#Msg32748",
+      "year": null,
+      "techniqueId": "842"
     }
   ],
   "review": []

@@ -1,0 +1,42 @@
+{
+  "id": "uzumaki-kenshin",
+  "name": "Uzumaki Kenshin",
+  "aliases": [
+    "Ryu",
+    "Watanabe"
+  ],
+  "sex": "Masculin",
+  "age": "48 ans",
+  "height": "182 cm",
+  "weight": "81 kg",
+  "clan": "Uzumaki",
+  "affiliation": "Konoha - Inconnu",
+  "nindo": "Non renseigné",
+  "role": "Ancien forestier, Chûnin et ANBU (Ryu) ; traqueur des anciens Konohajins devenus Minashigo",
+  "lifeStatus": "Vivant lors du dernier RP documenté (an 8)",
+  "status": "review",
+  "rpsStudied": 28,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1510/Uzumaki_Kenshin",
+  "capabilities": [
+    [
+      "Kenjutsu",
+      "Katana, yari (Art de la lance), Sansetsukon, couteau de combat ; maîtrise I et II. Hachiman : arme proposée, maîtrise non attestée."
+    ],
+    [
+      "Doton",
+      "Pikishi no Jutsu, Doroharu no Jutsu, Doroku Kaeshi no Jutsu, Doryû Taiga no Jutsu."
+    ],
+    [
+      "Fuinjutsu",
+      "Biru no Jutsu, Uzushuutai no Jutsu, Kan'shouchi no Jutsu. Séquelles tardives d'un sceau dont l'origine reste incertaine."
+    ],
+    [
+      "Kuchiyose",
+      "Pacte Saru signé à 26 ans, invocation [C1] SaruNinja, relation avec le Royaume Sarugami."
+    ],
+    [
+      "Capacités complémentaires",
+      "Transmission de sentiments, Cryptage, communication gestuelle et langue des signes, Taijutsu phase I, déplacements ninja et de branche en branche."
+    ]
+  ]
+}

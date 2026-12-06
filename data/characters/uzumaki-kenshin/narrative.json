@@ -1,0 +1,173 @@
+{
+  "scores": {
+    "Construction du personnage": 8.8,
+    "Cohérence psychologique": 9,
+    "Évolution idéologique": 8.7,
+    "Profondeur psychologique": 8.7,
+    "Qualité des relations": 9.1,
+    "Complexité morale": 8.8,
+    "Originalité": 8.5,
+    "Symbolisme": 8.6,
+    "Qualité d’écriture": 8.2,
+    "Intégration au lore": 8.7,
+    "Impact narratif": 8.4,
+    "Construction de l’arc narratif à ce jour": 8.7
+  },
+  "scoreProvenance": "Évaluation interprétative des contributions disponibles ; ne pénalise ni le nombre de RP ni l'absence de conclusion. L'ellipse après l'an 0 reste non documentée.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "Apprendre à protéger",
+      "period": "Ans -14 à -12 (probables)",
+      "description": "Pacte des Saru et rencontre avec Oku.",
+      "rps": 2
+    },
+    {
+      "id": "II",
+      "label": "Le forestier et les liens choisis",
+      "period": "An -4",
+      "description": "Entraînements, transmission, amitiés et rapprochement avec Yuko.",
+      "rps": 9
+    },
+    {
+      "id": "III",
+      "label": "Le dragon masqué",
+      "period": "An -4",
+      "description": "Entrée documentée dans l'ANBU et escorte de Tetsuko.",
+      "rps": 5
+    },
+    {
+      "id": "IV",
+      "label": "Le village et la famille en péril",
+      "period": "An 0",
+      "description": "Disparition du Hokage, visions de Kazuko et agression du foyer de Yuko.",
+      "rps": 6
+    },
+    {
+      "id": "V",
+      "label": "Derrière le dernier masque",
+      "period": "An 0",
+      "description": "Mission à Tsuyo et nouvelle responsabilité proposée par Shimazu après dissolution.",
+      "rps": 5
+    },
+    {
+      "id": "VI",
+      "label": "La dernière mission",
+      "period": "An 8",
+      "description": "Traque des anciens Konohajins transformés, séquelles du sceau et retour du Royaume Sarugami.",
+      "rps": 1
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -14,
+      "values": {
+        "Bienveillance active": 7,
+        "Insouciance apparente": 6,
+        "Devoir de protection": 6,
+        "Disposition au sacrifice": 4
+      }
+    },
+    {
+      "era": "I",
+      "year": -12,
+      "values": {
+        "Bienveillance active": 8,
+        "Insouciance apparente": 7,
+        "Devoir de protection": 7,
+        "Disposition au sacrifice": 4
+      }
+    },
+    {
+      "era": "II",
+      "year": -4,
+      "values": {
+        "Bienveillance active": 9,
+        "Insouciance apparente": 9,
+        "Devoir de protection": 6,
+        "Disposition au sacrifice": 4
+      }
+    },
+    {
+      "era": "III",
+      "year": -4,
+      "values": {
+        "Bienveillance active": 8,
+        "Insouciance apparente": 5,
+        "Devoir de protection": 9,
+        "Disposition au sacrifice": 7
+      }
+    },
+    {
+      "era": "IV",
+      "year": 0,
+      "values": {
+        "Bienveillance active": 9,
+        "Insouciance apparente": 3,
+        "Devoir de protection": 10,
+        "Disposition au sacrifice": 9
+      }
+    },
+    {
+      "era": "V",
+      "year": 0,
+      "values": {
+        "Bienveillance active": 8,
+        "Insouciance apparente": 5,
+        "Devoir de protection": 9,
+        "Disposition au sacrifice": 7
+      }
+    },
+    {
+      "era": "VI",
+      "year": 8,
+      "values": {
+        "Bienveillance active": 5,
+        "Insouciance apparente": 2,
+        "Devoir de protection": 10,
+        "Disposition au sacrifice": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "masques": {
+      "type": "flow",
+      "items": [
+        [
+          "Kenshin",
+          "Forestier, humour et liberté de jugement"
+        ],
+        [
+          "Ryu",
+          "Anonymat et discipline au service de Konoha"
+        ],
+        [
+          "Watanabe",
+          "Couverture civile mêlée à sa personnalité réelle"
+        ],
+        [
+          "Traqueur",
+          "Fidélité aux personnes sans cadre institutionnel établi"
+        ]
+      ]
+    },
+    "contrastes": {
+      "type": "compare",
+      "items": [
+        [
+          "Oku",
+          "Épargner un Minashigo capable de tenir parole"
+        ],
+        [
+          "Yuko et ses filles",
+          "Protéger jusqu'à la violence et l'épuisement"
+        ],
+        [
+          "Anciens Konohajins",
+          "Abréger une existence transformée, par devoir de mémoire"
+        ]
+      ]
+    }
+  }
+}
