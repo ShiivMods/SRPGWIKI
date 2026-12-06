@@ -1,0 +1,426 @@
+{
+  "links": [
+    {
+      "target": "kaguya-mishi",
+      "name": "Kaguya Mishi",
+      "importance": 10,
+      "description": "Grand-père, maître et modèle initial ; son refus de la relique, sa conduite à Kumo et sa mort provoquent la rupture avec l'héritage des anciens."
+    },
+    {
+      "target": "kaguya-etsu",
+      "name": "Kaguya Etsu",
+      "importance": 10,
+      "description": "Ami, compagnon de mission et interlocuteur intellectuel ; la mémoire d'Etsu poursuit Nowaki, qui le retrouve sous forme spectrale lors de la transmission à Emi."
+    },
+    {
+      "target": "kaguya-samara",
+      "name": "Kaguya Samara",
+      "importance": 10,
+      "description": "Sœur aînée, transmet la marche sur l'eau ; sa mort du Chakrasme fonde un deuil jamais achevé."
+    },
+    {
+      "target": "kaguya-inoiya",
+      "name": "Kaguya Inoiya",
+      "importance": 9.8,
+      "description": "Confidente dès Kiri, partenaire d'évasion et cheffe de l'île grâce à sa victoire soutenue par Nowaki ; leur projet commun est la survie des rescapés."
+    },
+    {
+      "target": "kaguya-gochiro",
+      "name": "Kaguya Gochiro",
+      "importance": 9.8,
+      "description": "Mizukage, supérieur, mentor possible puis cible du ressentiment de Nowaki après la défaite et la captivité."
+    },
+    {
+      "target": "kaguya-emi",
+      "name": "Kaguya Emi",
+      "importance": 9.7,
+      "description": "Ancienne déserteuse qu'il approche comme alliée ; combat Doryakura avec elle et lui transmet finalement la connaissance de l'ancien monde."
+    },
+    {
+      "target": "gaikotsu-bakura",
+      "name": "Gaikotsu Bakura",
+      "importance": 9.5,
+      "description": "Personne à ramener à Kiri puis interlocutrice morale ; réapparaît lors de la bataille finale, s'oppose à sa lecture de la fuite."
+    },
+    {
+      "target": "red-monkey",
+      "name": "Red Monkey / Gaikotsu Kitai",
+      "importance": 9.4,
+      "description": "Ancien sacrifié retrouvé lors de l'évasion, adversaire puis compagnon ; leur débat sur la guerre Kenketsu confronte vengeance et survie."
+    },
+    {
+      "target": "gaikotsu-kioko",
+      "name": "Gaikotsu Kioko",
+      "importance": 9.1,
+      "description": "Relation intime et source de trouble ; Nowaki promet de la protéger, partage missions et inquiétudes avant le départ vers Konoha."
+    },
+    {
+      "target": "kaguya-soren",
+      "name": "Kaguya Soren",
+      "importance": 9.2,
+      "description": "Collègue et interlocutrice sur les sacrifices ; participe à la dernière défense, meurt sous les yeux de Nowaki."
+    },
+    {
+      "target": "kaguya-eilera",
+      "name": "Kaguya Eilera",
+      "importance": 9,
+      "description": "Élève et protégée ; Nowaki lui enseigne l'art et la nécessité des liens, puis cherche à la sauver de l'exécution."
+    },
+    {
+      "target": "kaizoku-kagami",
+      "name": "Kaizoku Kagami",
+      "importance": 9.4,
+      "description": "Alliance maritime motivée par la Marche et le sort des Kaguya ; détenteur d'un pouvoir ancien lié au passage entre les mondes."
+    },
+    {
+      "target": "kaguya-dohko",
+      "name": "Kaguya Dohko",
+      "importance": 8.6,
+      "description": "Révolté contre les sacrifices ; modèle contradictoire du courage et de la guerre mal préparée, mort dont Nowaki reproche à Raion l'absence."
+    },
+    {
+      "target": "kaguya-kazumi",
+      "name": "Kaguya Kazumi",
+      "importance": 8.9,
+      "description": "Veuve de Kyôta, survivante que Nowaki recherche par promesse ; remet la clé de la relique sans être contrainte de rejoindre l'île."
+    },
+    {
+      "target": "kaguya-shun",
+      "name": "Kaguya Shun",
+      "importance": 8.1,
+      "description": "Enfant de Kazumi, symbole de la continuité du clan ; Nowaki l'aide à canaliser le calcium."
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 8.7,
+      "description": "Protecteur contraint dans les arènes ; permet une récupération et des entraînements mais traite les prisonniers comme instruments."
+    },
+    {
+      "target": "hattori-kokujo",
+      "name": "Hattori Kokujo",
+      "importance": 8.5,
+      "description": "Adversaire d'entraînement puis conspirateur contre Kumo ; Nowaki accepte une coopération conditionnelle."
+    },
+    {
+      "target": "kaguya-raion",
+      "name": "Kaguya Raion",
+      "importance": 8,
+      "description": "Frère ; conflit sur l'absence auprès de Dohko et les responsabilités familiales."
+    },
+    {
+      "target": "kaguya-okami",
+      "name": "Kaguya Okami",
+      "importance": 7.9,
+      "description": "Chef de l'équipe de la prison ; conflit d'ordres après la mort de Yasuo, puis rencontre de réconciliation possible."
+    },
+    {
+      "target": "chikara-yasuo",
+      "name": "Chikara Yasuo",
+      "importance": 8,
+      "description": "Hokage emprisonné et exécuté ; met à l'épreuve le rapport de Nowaki aux ordres et à la légitimité."
+    },
+    {
+      "target": "gaikotsu-naoki",
+      "name": "Gaikotsu Naoki",
+      "importance": 7.9,
+      "description": "Élève pacifiste, soumis à une pédagogie sévère qui vise à lui enseigner les contraintes de la guerre."
+    },
+    {
+      "target": "gaikotsu-ichiro",
+      "name": "Gaikotsu Ichiro",
+      "importance": 7.8,
+      "description": "Ami, frère de Bakura ; Nowaki le soupçonne puis avoue son erreur et lui promet de retrouver sa sœur."
+    },
+    {
+      "target": "kaguya-sayuri",
+      "name": "Kaguya Sayuri",
+      "importance": 7.8,
+      "description": "Rencontrée dans une crise liée aux Kenketsu ; sa détresse face aux victimes donne une autre perspective au combat."
+    },
+    {
+      "target": "kenketsu-doryakura",
+      "name": "Kenketsu Doryakura",
+      "importance": 8.6,
+      "description": "Adversaire lié aux violences sur les Kaguya et à l'appropriation de leurs ossements ; affronté avec Emi."
+    },
+    {
+      "target": "kenketsu-chujitsu",
+      "name": "Kenketsu Chūjitsu",
+      "importance": 7.9,
+      "description": "Rencontré en voyage puis impliqué dans le combat avec Doryakura."
+    },
+    {
+      "target": "abura-ahori",
+      "name": "Abura Ahori",
+      "importance": 7.7,
+      "description": "Rencontre éphémère ; Nowaki reconnaît sa volonté de défendre son peuple, abrège son agonie et l'enterre."
+    },
+    {
+      "target": "hattori-shinichi",
+      "name": "Hattori Shinichi",
+      "importance": 8.5,
+      "description": "Général affronté sur le navire ; son illusion mobilise les souvenirs de Nowaki, qui survit à la mer de justesse."
+    },
+    {
+      "target": "shinayaka-junko",
+      "name": "Shinayaka Junko",
+      "importance": 7.8,
+      "description": "Adversaire du combat naval, blesse gravement Nowaki."
+    },
+    {
+      "target": "kaguya-busaiku",
+      "name": "Kaguya Busaiku",
+      "importance": 8,
+      "description": "Retrouve Nowaki au bord de l'épuisement avec Otojiro ; son devenir demeure une interrogation tardive."
+    },
+    {
+      "target": "kaguya-otojiro",
+      "name": "Kaguya Otojiro",
+      "importance": 8,
+      "description": "Secours après la traversée ; son absence lors du passage préoccupe encore Nowaki."
+    },
+    {
+      "target": "kaguya-ichigoya",
+      "name": "Kaguya Ichigoya",
+      "importance": 8.3,
+      "description": "Recherche Nowaki ; désaccord sur la vengeance, puis défense de l'île et stratégie militaire."
+    },
+    {
+      "target": "hattori-reika",
+      "name": "Hattori Reika",
+      "importance": 8.5,
+      "description": "Adversaire lors du dernier combat ; tue Soren et s'oppose à la disparition de Nowaki."
+    },
+    {
+      "target": "minashigo-gareki",
+      "name": "Minashigo Gareki",
+      "importance": 8.1,
+      "description": "Adversaire impérial qui assiste à la dissolution finale."
+    },
+    {
+      "target": "kaguya-hayate",
+      "name": "Kaguya Hayate",
+      "importance": 8.4,
+      "description": "Ancien frère passé à Kumo, accuse Nowaki de la mort de leurs compatriotes lors de la dernière bataille."
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "importance": 8.1,
+      "description": "Étranger aux rites, disciple d'Emi ; Nowaki autorise son accueil et demande à Etsu de s'occuper de lui."
+    },
+    {
+      "target": "hattori-usagi",
+      "name": "Hattori Usagi",
+      "importance": 7.3,
+      "description": "Protégé de représailles injustes dans sa jeunesse ; recroisé dans la fuite de Kumo."
+    },
+    {
+      "target": "la-pretresse",
+      "name": "La Prêtresse",
+      "importance": 8.4,
+      "description": "Propose une guerre contre le fléau Kenketsu ; Nowaki ne lui accorde qu'une confiance conditionnelle."
+    },
+    {
+      "target": "prince-kenketsu",
+      "name": "Prince Kenketsu",
+      "importance": 8.4,
+      "description": "Adversaire de la bataille qui confirme les limites du projet de vengeance et l'intérêt d'un repli."
+    },
+    {
+      "target": "mitsuna-mesaki",
+      "name": "Mitsuna Mesaki",
+      "importance": 7.8,
+      "description": "Adversaire contraint aux arènes, Nowaki veut limiter la violence entre compatriotes."
+    },
+    {
+      "target": "kaguya-kosai",
+      "name": "Kaguya Kosai",
+      "importance": 6.9,
+      "description": "Rencontre sur la route ; leurs itinéraires et leurs ambitions ne coïncident pas."
+    },
+    {
+      "target": "kaguya-katakuna",
+      "name": "Kaguya Katakuna",
+      "importance": 7.1,
+      "description": "Élève à l'entraînement, jugé imprudent et indiscipliné."
+    },
+    {
+      "target": "kaguya-kitsune",
+      "name": "Kaguya Kitsune",
+      "importance": 7.4,
+      "description": "Interlocutrice de jeunesse et figure des souvenirs de Soren."
+    },
+    {
+      "target": "gaikotsu-yin",
+      "name": "Gaikotsu Yin",
+      "importance": 6.7,
+      "description": "Rencontre après une mission marquée par la misère, favorise la curiosité pour les autres clans."
+    },
+    {
+      "target": "gaikotsu-genji",
+      "name": "Gaikotsu Genji",
+      "importance": 7,
+      "description": "Confrontation au bar sur l'image des shinobis et la légitimité du pouvoir."
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "importance": 7.1,
+      "description": "Ancien sacrifié dont Nowaki recherche la trace pour Mishi."
+    },
+    {
+      "target": "kaguya-kyota",
+      "name": "Kaguya Kyôta",
+      "importance": 8.1,
+      "description": "Cousin resté prisonnier ; la promesse de retrouver sa femme motive la visite à Kazumi."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Fondateur",
+      "targets": [
+        "kaguya-mishi",
+        "kaguya-etsu",
+        "kaguya-inoiya",
+        "kaguya-eilera",
+        "kaguya-shun",
+        "gaikotsu-naoki",
+        "kaguya-katakuna"
+      ]
+    },
+    {
+      "label": "Affectif",
+      "targets": [
+        "kaguya-samara",
+        "gaikotsu-kioko",
+        "kaguya-soren",
+        "kaguya-kazumi",
+        "kaguya-raion",
+        "kaguya-kyota"
+      ]
+    },
+    {
+      "label": "Idéologique",
+      "targets": [
+        "kaguya-gochiro",
+        "gaikotsu-bakura",
+        "kaguya-dohko",
+        "kaguya-okami",
+        "kaguya-ichigoya",
+        "la-pretresse",
+        "gaikotsu-genji"
+      ]
+    },
+    {
+      "label": "Antagonisme",
+      "targets": [
+        "miwaku-raiko",
+        "chikara-yasuo",
+        "kenketsu-doryakura",
+        "kenketsu-chujitsu",
+        "hattori-shinichi",
+        "shinayaka-junko",
+        "hattori-reika",
+        "minashigo-gareki",
+        "kaguya-hayate",
+        "prince-kenketsu"
+      ]
+    },
+    {
+      "label": "Compagnonnage",
+      "targets": [
+        "kaguya-emi",
+        "red-monkey",
+        "kaizoku-kagami",
+        "hattori-kokujo",
+        "gaikotsu-ichiro",
+        "kaguya-sayuri",
+        "abura-ahori",
+        "kaguya-busaiku",
+        "kaguya-otojiro",
+        "chikara-manjiro",
+        "hattori-usagi",
+        "mitsuna-mesaki",
+        "kaguya-kosai",
+        "kaguya-kitsune",
+        "gaikotsu-yin",
+        "uzumaki-shimazu"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "kaguya-mishi",
+      "label": "Mishi",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 44
+    },
+    {
+      "target": "kaguya-etsu",
+      "label": "Etsu",
+      "category": "Fondateur",
+      "x": 105,
+      "y": 108
+    },
+    {
+      "target": "kaguya-samara",
+      "label": "Samara",
+      "category": "Affectif",
+      "x": 515,
+      "y": 108
+    },
+    {
+      "target": "kaguya-inoiya",
+      "label": "Inoiya",
+      "category": "Fondateur",
+      "x": 80,
+      "y": 220
+    },
+    {
+      "target": "kaguya-gochiro",
+      "label": "Gochiro",
+      "category": "Idéologique",
+      "x": 540,
+      "y": 220
+    },
+    {
+      "target": "kaguya-emi",
+      "label": "Emi",
+      "category": "Compagnonnage",
+      "x": 80,
+      "y": 360
+    },
+    {
+      "target": "red-monkey",
+      "label": "Kitai",
+      "category": "Compagnonnage",
+      "x": 540,
+      "y": 360
+    },
+    {
+      "target": "gaikotsu-bakura",
+      "label": "Bakura",
+      "category": "Idéologique",
+      "x": 120,
+      "y": 480
+    },
+    {
+      "target": "kaguya-soren",
+      "label": "Soren",
+      "category": "Affectif",
+      "x": 500,
+      "y": 480
+    },
+    {
+      "target": "kaizoku-kagami",
+      "label": "Kagami",
+      "category": "Compagnonnage",
+      "x": 310,
+      "y": 550
+    }
+  ]
+}

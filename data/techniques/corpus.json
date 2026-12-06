@@ -264,6 +264,24 @@
       "addedOwn": 18,
       "newTechniques": 8,
       "parseErrors": []
+    },
+    {
+      "name": "Kaguya Nowaki",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-06T01:57:56.929Z",
+      "topics": 61,
+      "pages": 120,
+      "messages": 1122,
+      "ownMessages": 316,
+      "indexAnchorsMissing": [],
+      "exportErrors": 27,
+      "exportComplete": false,
+      "declarations": 373,
+      "ownDeclarations": 125,
+      "added": 182,
+      "addedOwn": 75,
+      "newTechniques": 8,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4256,6 +4274,62 @@
       "name": "Janna no Jutsu",
       "rank": "Rang A",
       "description": "Un chakra vert émane du ninja médecin, formant un dôme d'un diamètre de 5 mètres autour de lui. Les blessures légères de toutes les personnes présentes dans la zone sont soignées. Cette technique nécessite une série de mudras, une canalisation de 45 secondes et l'immobilisation de son utilisateur. Elle consomme énormément de chakra, mais elle peut-être utilisée sur la durée si les réserves d'énergie du médecin le permettent. En gonflant sa consommation de chakra, l'utilisateur peut agrandir la zone d'application du jutsu."
+    },
+    {
+      "id": "536",
+      "category": "Mitsuna",
+      "name": "Mitsushinai no Jutsu",
+      "rank": "Rang C",
+      "description": "Les écailles des paumes des mains du ninja sont très épaisses. Il peut ainsi saisir une lame. Attention, cela ne concerne que les mains du ninja..."
+    },
+    {
+      "id": "193",
+      "category": "Yoton",
+      "name": "Yousamuke no Jutsu",
+      "rank": "Rang C",
+      "description": "En usant d'une technique de lave et de ce jutsu (un unique mûdra), l'utilisateur est capable de créer une lave éphémère. Celle-ci se durcit suite au lancement de la technique. La roche volcanique reste tout de même brûlante. Ceci peut lui permettre de potentiellement se défendre avec une technique offensive. Encore chaude, la roche volcanique est relativement fragile."
+    },
+    {
+      "id": "666",
+      "category": "Katon",
+      "name": "Bakufuu Ranbu no Jutsu",
+      "rank": "Rang B",
+      "description": "L'utilisateur malaxe du chakra dans son corps et le convertit en feu, qui est ensuite expulsé par la bouche dans un grand flux. Le brasier prend la forme d'une spirale, qui va engouffrer l'adversaire dans un grand vortex. Jutsu particulièrement difficile à éviter. Aussi coûteux qu'un jutsu de rang A en terme de consommation énergétique..."
+    },
+    {
+      "id": "199",
+      "category": "Yoton",
+      "name": "Youryu no Jutsu",
+      "rank": "Rang B",
+      "description": "L'utilisateur crache un dragon de roche chaude. Il peut contrôler les mouvements du monstre mais, il ne peut pas se mouvoir et le faire en même temps."
+    },
+    {
+      "id": "519",
+      "category": "Shinayaka",
+      "name": "GomuRocket no Jutsu",
+      "rank": "Rang C",
+      "description": "Suite à un seul mudra, l'utilisateur allonge ses bras et s'accroche à un objet, pour finalement se projeter sur son ennemi."
+    },
+    {
+      "id": "1417",
+      "category": "Suiton",
+      "name": "Mizu Amaiken no Jutsu",
+      "rank": "Rang C",
+      "description": "Le Shinobi est capable de s’entourer d’une petite quantité d’eau, celle-ci lui permet de se protéger des offensives faibles ou de s’aider de celle-ci pour réaliser des mouvements difficiles. Cette quantité d’eau peut ainsi vous aider à prendre appui en plein saut pour réaliser un second saut (un max)."
+    },
+    {
+      "id": "482",
+      "category": "Shinayaka",
+      "name": "Gomuami no Jutsu",
+      "rank": "Rang C",
+      "description": "Suite à peu de mudras, l’utilisateur use de ses doigts comme d’un filet."
+    },
+    {
+      "id": "347",
+      "category": "Hattori",
+      "name": "Dokushitaku no Jutsu",
+      "rank": "Rang B",
+      "description": "L'utilisateur est capable de secréter un puissant poison. Celui-ci est mortel mais est très fragile. Effectivement, il ne peut tenir plus de 5 minutes à l'air libre. Mais attention, l'adversaire ne mourra pas sur le coup, sa mort prendra un certain temps (à déterminer par le staff). Au fil du temps, il perdra ses cheveux, sa peau deviendra pâle et ses jambes s'engourdiront jusqu'à l'impossibilité de se mouvoir."
     }
   ],
   "observations": [
@@ -35300,6 +35374,2008 @@
       "url": "https://shinobi-rpg.ovh/3620/p1/le-reveil-de-natsumi.html#Msg39106",
       "year": null,
       "techniqueId": "1361"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "902",
+      "url": "https://shinobi-rpg.ovh/104/p1/quartier-kaguya-l-heure-est-venue.html#Msg902",
+      "year": null,
+      "techniqueId": "39"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Mishi",
+        "profileId": "189"
+      },
+      "message": "904",
+      "url": "https://shinobi-rpg.ovh/104/p2/quartier-kaguya-l-heure-est-venue.html#Msg904",
+      "year": null,
+      "techniqueId": "32"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Soren",
+        "profileId": "245"
+      },
+      "message": "3094",
+      "url": "https://shinobi-rpg.ovh/274/p1/ce-n-est-pas-personnel.html#Msg3094",
+      "year": null,
+      "techniqueId": "119"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "3108",
+      "url": "https://shinobi-rpg.ovh/274/p1/ce-n-est-pas-personnel.html#Msg3108",
+      "year": null,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Okami",
+        "profileId": "235"
+      },
+      "message": "3154",
+      "url": "https://shinobi-rpg.ovh/274/p1/ce-n-est-pas-personnel.html#Msg3154",
+      "year": null,
+      "techniqueId": "39"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Etsu",
+        "profileId": "192"
+      },
+      "message": "3166",
+      "url": "https://shinobi-rpg.ovh/274/p1/ce-n-est-pas-personnel.html#Msg3166",
+      "year": null,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "3262",
+      "url": "https://shinobi-rpg.ovh/274/p2/ce-n-est-pas-personnel.html#Msg3262",
+      "year": null,
+      "techniqueId": "39"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "3262",
+      "url": "https://shinobi-rpg.ovh/274/p2/ce-n-est-pas-personnel.html#Msg3262",
+      "year": null,
+      "techniqueId": "41"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Etsu",
+        "profileId": "192"
+      },
+      "message": "5412",
+      "url": "https://shinobi-rpg.ovh/365/p2/une-mission-bien-speciale.html#Msg5412",
+      "year": null,
+      "techniqueId": "408"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Etsu",
+        "profileId": "192"
+      },
+      "message": "5990",
+      "url": "https://shinobi-rpg.ovh/365/p4/une-mission-bien-speciale.html#Msg5990",
+      "year": null,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Kioko",
+        "profileId": "306"
+      },
+      "message": "6363",
+      "url": "https://shinobi-rpg.ovh/499/p1/a-l-abordage.html#Msg6363",
+      "year": null,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Etsu",
+        "profileId": "192"
+      },
+      "message": "6370",
+      "url": "https://shinobi-rpg.ovh/499/p1/a-l-abordage.html#Msg6370",
+      "year": null,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "6389",
+      "url": "https://shinobi-rpg.ovh/499/p1/a-l-abordage.html#Msg6389",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "6389",
+      "url": "https://shinobi-rpg.ovh/499/p1/a-l-abordage.html#Msg6389",
+      "year": null,
+      "techniqueId": "132"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Kioko",
+        "profileId": "306"
+      },
+      "message": "6444",
+      "url": "https://shinobi-rpg.ovh/499/p1/a-l-abordage.html#Msg6444",
+      "year": null,
+      "techniqueId": "429"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "6485",
+      "url": "https://shinobi-rpg.ovh/499/p2/a-l-abordage.html#Msg6485",
+      "year": null,
+      "techniqueId": "39"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "6485",
+      "url": "https://shinobi-rpg.ovh/499/p2/a-l-abordage.html#Msg6485",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "7841",
+      "url": "https://shinobi-rpg.ovh/638/p2/avant-le-grand-depart.html#Msg7841",
+      "year": null,
+      "techniqueId": "39"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "7841",
+      "url": "https://shinobi-rpg.ovh/638/p2/avant-le-grand-depart.html#Msg7841",
+      "year": null,
+      "techniqueId": "132"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Aohime",
+        "profileId": "203"
+      },
+      "message": "7869",
+      "url": "https://shinobi-rpg.ovh/638/p2/avant-le-grand-depart.html#Msg7869",
+      "year": null,
+      "techniqueId": "36"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Aohime",
+        "profileId": "203"
+      },
+      "message": "7869",
+      "url": "https://shinobi-rpg.ovh/638/p2/avant-le-grand-depart.html#Msg7869",
+      "year": null,
+      "techniqueId": "132"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Naoki",
+        "profileId": "342"
+      },
+      "message": "7875",
+      "url": "https://shinobi-rpg.ovh/638/p2/avant-le-grand-depart.html#Msg7875",
+      "year": null,
+      "techniqueId": "132"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Kioko",
+        "profileId": "306"
+      },
+      "message": "7878",
+      "url": "https://shinobi-rpg.ovh/638/p2/avant-le-grand-depart.html#Msg7878",
+      "year": null,
+      "techniqueId": "132"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Kioko",
+        "profileId": "306"
+      },
+      "message": "7878",
+      "url": "https://shinobi-rpg.ovh/638/p2/avant-le-grand-depart.html#Msg7878",
+      "year": null,
+      "techniqueId": "399"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "7885",
+      "url": "https://shinobi-rpg.ovh/638/p2/avant-le-grand-depart.html#Msg7885",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "7885",
+      "url": "https://shinobi-rpg.ovh/638/p2/avant-le-grand-depart.html#Msg7885",
+      "year": null,
+      "techniqueId": "395"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Naoki",
+        "profileId": "342"
+      },
+      "message": "8004",
+      "url": "https://shinobi-rpg.ovh/638/p2/avant-le-grand-depart.html#Msg8004",
+      "year": null,
+      "techniqueId": "126"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Naoki",
+        "profileId": "342"
+      },
+      "message": "8004",
+      "url": "https://shinobi-rpg.ovh/638/p2/avant-le-grand-depart.html#Msg8004",
+      "year": null,
+      "techniqueId": "429"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Gaikotsu Kioko",
+        "profileId": "306"
+      },
+      "message": "8054",
+      "url": "https://shinobi-rpg.ovh/638/p3/avant-le-grand-depart.html#Msg8054",
+      "year": null,
+      "techniqueId": "124"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Hito",
+        "profileId": "364"
+      },
+      "message": "9859",
+      "url": "https://shinobi-rpg.ovh/763/p1/entrainement-kaguya.html#Msg9859",
+      "year": null,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Katakuna",
+        "profileId": "335"
+      },
+      "message": "9874",
+      "url": "https://shinobi-rpg.ovh/763/p1/entrainement-kaguya.html#Msg9874",
+      "year": null,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Hito",
+        "profileId": "364"
+      },
+      "message": "9875",
+      "url": "https://shinobi-rpg.ovh/763/p1/entrainement-kaguya.html#Msg9875",
+      "year": null,
+      "techniqueId": "39"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Katakuna",
+        "profileId": "335"
+      },
+      "message": "9876",
+      "url": "https://shinobi-rpg.ovh/763/p1/entrainement-kaguya.html#Msg9876",
+      "year": null,
+      "techniqueId": "122"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Katakuna",
+        "profileId": "335"
+      },
+      "message": "9876",
+      "url": "https://shinobi-rpg.ovh/763/p1/entrainement-kaguya.html#Msg9876",
+      "year": null,
+      "techniqueId": "430"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Mitsuna Mesaki",
+        "profileId": "361"
+      },
+      "message": "10298",
+      "url": "https://shinobi-rpg.ovh/821/p1/combat-1-kaguya-contre-mitsuna.html#Msg10298",
+      "year": null,
+      "techniqueId": "532"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Mitsuna Mesaki",
+        "profileId": "361"
+      },
+      "message": "10298",
+      "url": "https://shinobi-rpg.ovh/821/p1/combat-1-kaguya-contre-mitsuna.html#Msg10298",
+      "year": null,
+      "techniqueId": "536"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "10300",
+      "url": "https://shinobi-rpg.ovh/821/p1/combat-1-kaguya-contre-mitsuna.html#Msg10300",
+      "year": null,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "10300",
+      "url": "https://shinobi-rpg.ovh/821/p1/combat-1-kaguya-contre-mitsuna.html#Msg10300",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Mitsuna Mesaki",
+        "profileId": "361"
+      },
+      "message": "10305",
+      "url": "https://shinobi-rpg.ovh/821/p1/combat-1-kaguya-contre-mitsuna.html#Msg10305",
+      "year": null,
+      "techniqueId": "430"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Mitsuna Mesaki",
+        "profileId": "361"
+      },
+      "message": "10305",
+      "url": "https://shinobi-rpg.ovh/821/p1/combat-1-kaguya-contre-mitsuna.html#Msg10305",
+      "year": null,
+      "techniqueId": "532"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Mitsuna Mesaki",
+        "profileId": "361"
+      },
+      "message": "10305",
+      "url": "https://shinobi-rpg.ovh/821/p1/combat-1-kaguya-contre-mitsuna.html#Msg10305",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "10314",
+      "url": "https://shinobi-rpg.ovh/821/p1/combat-1-kaguya-contre-mitsuna.html#Msg10314",
+      "year": null,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "10314",
+      "url": "https://shinobi-rpg.ovh/821/p1/combat-1-kaguya-contre-mitsuna.html#Msg10314",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Mitsuna Mesaki",
+        "profileId": "361"
+      },
+      "message": "10327",
+      "url": "https://shinobi-rpg.ovh/821/p1/combat-1-kaguya-contre-mitsuna.html#Msg10327",
+      "year": null,
+      "techniqueId": "532"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Mitsuna Mesaki",
+        "profileId": "361"
+      },
+      "message": "10327",
+      "url": "https://shinobi-rpg.ovh/821/p1/combat-1-kaguya-contre-mitsuna.html#Msg10327",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Mitsuna Mesaki",
+        "profileId": "361"
+      },
+      "message": "10350",
+      "url": "https://shinobi-rpg.ovh/821/p1/combat-1-kaguya-contre-mitsuna.html#Msg10350",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kokujo",
+        "profileId": "437"
+      },
+      "message": "13555",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13555",
+      "year": null,
+      "techniqueId": "108"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kokujo",
+        "profileId": "437"
+      },
+      "message": "13555",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13555",
+      "year": null,
+      "techniqueId": "470"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "13559",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13559",
+      "year": null,
+      "techniqueId": "45"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "13559",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13559",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "13559",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13559",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "13559",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13559",
+      "year": null,
+      "techniqueId": "607"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kokujo",
+        "profileId": "437"
+      },
+      "message": "13561",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13561",
+      "year": null,
+      "techniqueId": "103"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kokujo",
+        "profileId": "437"
+      },
+      "message": "13561",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13561",
+      "year": null,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kokujo",
+        "profileId": "437"
+      },
+      "message": "13561",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13561",
+      "year": null,
+      "techniqueId": "398"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kokujo",
+        "profileId": "437"
+      },
+      "message": "13561",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13561",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "13581",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13581",
+      "year": null,
+      "techniqueId": "31"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "13581",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13581",
+      "year": null,
+      "techniqueId": "39"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kokujo",
+        "profileId": "437"
+      },
+      "message": "13588",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13588",
+      "year": null,
+      "techniqueId": "103"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kokujo",
+        "profileId": "437"
+      },
+      "message": "13588",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13588",
+      "year": null,
+      "techniqueId": "398"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kokujo",
+        "profileId": "437"
+      },
+      "message": "13588",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13588",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "13592",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13592",
+      "year": null,
+      "techniqueId": "41"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "13592",
+      "url": "https://shinobi-rpg.ovh/1154/p1/un-entrainement-pre-organise.html#Msg13592",
+      "year": null,
+      "techniqueId": "395"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Maitre du jeu",
+        "profileId": "147"
+      },
+      "message": "17131",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17131",
+      "year": null,
+      "techniqueId": "40"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Maitre du jeu",
+        "profileId": "147"
+      },
+      "message": "17131",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17131",
+      "year": null,
+      "techniqueId": "41"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Maitre du jeu",
+        "profileId": "147"
+      },
+      "message": "17131",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17131",
+      "year": null,
+      "techniqueId": "45"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Inoiya",
+        "profileId": "629"
+      },
+      "message": "17140",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17140",
+      "year": null,
+      "techniqueId": "117"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Inoiya",
+        "profileId": "629"
+      },
+      "message": "17140",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17140",
+      "year": null,
+      "techniqueId": "126"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Inoiya",
+        "profileId": "629"
+      },
+      "message": "17140",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17140",
+      "year": null,
+      "techniqueId": "136"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Maitre du jeu",
+        "profileId": "147"
+      },
+      "message": "17152",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17152",
+      "year": null,
+      "techniqueId": "31"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Inoiya",
+        "profileId": "629"
+      },
+      "message": "17161",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17161",
+      "year": null,
+      "techniqueId": "136"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Inoiya",
+        "profileId": "629"
+      },
+      "message": "17161",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17161",
+      "year": null,
+      "techniqueId": "429"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Maitre du jeu",
+        "profileId": "147"
+      },
+      "message": "17186",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17186",
+      "year": null,
+      "techniqueId": "395"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Inoiya",
+        "profileId": "629"
+      },
+      "message": "17190",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17190",
+      "year": null,
+      "techniqueId": "40"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Inoiya",
+        "profileId": "629"
+      },
+      "message": "17190",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17190",
+      "year": null,
+      "techniqueId": "136"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Maitre du jeu",
+        "profileId": "147"
+      },
+      "message": "17219",
+      "url": "https://shinobi-rpg.ovh/1498/p1/re-decouverte-d-un-clan.html#Msg17219",
+      "year": null,
+      "techniqueId": "396"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Inoiya",
+        "profileId": "629"
+      },
+      "message": "17275",
+      "url": "https://shinobi-rpg.ovh/1498/p2/re-decouverte-d-un-clan.html#Msg17275",
+      "year": null,
+      "techniqueId": "41"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Inoiya",
+        "profileId": "629"
+      },
+      "message": "17275",
+      "url": "https://shinobi-rpg.ovh/1498/p2/re-decouverte-d-un-clan.html#Msg17275",
+      "year": null,
+      "techniqueId": "543"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "17311",
+      "url": "https://shinobi-rpg.ovh/1498/p2/re-decouverte-d-un-clan.html#Msg17311",
+      "year": null,
+      "techniqueId": "394"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "17311",
+      "url": "https://shinobi-rpg.ovh/1498/p2/re-decouverte-d-un-clan.html#Msg17311",
+      "year": null,
+      "techniqueId": "706"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Inoiya",
+        "profileId": "629"
+      },
+      "message": "17320",
+      "url": "https://shinobi-rpg.ovh/1498/p2/re-decouverte-d-un-clan.html#Msg17320",
+      "year": null,
+      "techniqueId": "40"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Kazumi",
+        "profileId": "915"
+      },
+      "message": "21798",
+      "url": "https://shinobi-rpg.ovh/2016/p1/un-nouvel-ordre-kaguya.html#Msg21798",
+      "year": null,
+      "techniqueId": "220"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "21839",
+      "url": "https://shinobi-rpg.ovh/2016/p1/un-nouvel-ordre-kaguya.html#Msg21839",
+      "year": null,
+      "techniqueId": "1192"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Kazumi",
+        "profileId": "915"
+      },
+      "message": "22526",
+      "url": "https://shinobi-rpg.ovh/2016/p1/un-nouvel-ordre-kaguya.html#Msg22526",
+      "year": null,
+      "techniqueId": "1192"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Kazumi",
+        "profileId": "915"
+      },
+      "message": "22604",
+      "url": "https://shinobi-rpg.ovh/2016/p2/un-nouvel-ordre-kaguya.html#Msg22604",
+      "year": null,
+      "techniqueId": "220"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Kazumi",
+        "profileId": "915"
+      },
+      "message": "22604",
+      "url": "https://shinobi-rpg.ovh/2016/p2/un-nouvel-ordre-kaguya.html#Msg22604",
+      "year": null,
+      "techniqueId": "868"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Kazumi",
+        "profileId": "915"
+      },
+      "message": "22779",
+      "url": "https://shinobi-rpg.ovh/2016/p2/un-nouvel-ordre-kaguya.html#Msg22779",
+      "year": null,
+      "techniqueId": "220"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Kazumi",
+        "profileId": "915"
+      },
+      "message": "22779",
+      "url": "https://shinobi-rpg.ovh/2016/p2/un-nouvel-ordre-kaguya.html#Msg22779",
+      "year": null,
+      "techniqueId": "1192"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "23301",
+      "url": "https://shinobi-rpg.ovh/2185/p1/dans-la-plaine-terrible-plaine.html#Msg23301",
+      "year": null,
+      "techniqueId": "45"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "23301",
+      "url": "https://shinobi-rpg.ovh/2185/p1/dans-la-plaine-terrible-plaine.html#Msg23301",
+      "year": null,
+      "techniqueId": "607"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "25304",
+      "url": "https://shinobi-rpg.ovh/2185/p3/dans-la-plaine-terrible-plaine.html#Msg25304",
+      "year": null,
+      "techniqueId": "31"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Kosai",
+        "profileId": "1322"
+      },
+      "message": "25851",
+      "url": "https://shinobi-rpg.ovh/2405/p1/a-l-aventure-joyeux-luron.html#Msg25851",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "26515",
+      "url": "https://shinobi-rpg.ovh/2405/p1/a-l-aventure-joyeux-luron.html#Msg26515",
+      "year": null,
+      "techniqueId": "39"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27954",
+      "url": "https://shinobi-rpg.ovh/2612/p1/les-rites-sanguinaires.html#Msg27954",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27954",
+      "url": "https://shinobi-rpg.ovh/2612/p1/les-rites-sanguinaires.html#Msg27954",
+      "year": null,
+      "techniqueId": "607"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27959",
+      "url": "https://shinobi-rpg.ovh/2616/p1/les-enseignements-du-passe.html#Msg27959",
+      "year": null,
+      "techniqueId": "39"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27959",
+      "url": "https://shinobi-rpg.ovh/2616/p1/les-enseignements-du-passe.html#Msg27959",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27959",
+      "url": "https://shinobi-rpg.ovh/2616/p1/les-enseignements-du-passe.html#Msg27959",
+      "year": null,
+      "techniqueId": "607"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Eilera",
+        "profileId": "1399"
+      },
+      "message": "27960",
+      "url": "https://shinobi-rpg.ovh/2616/p1/les-enseignements-du-passe.html#Msg27960",
+      "year": null,
+      "techniqueId": "41"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Eilera",
+        "profileId": "1399"
+      },
+      "message": "27960",
+      "url": "https://shinobi-rpg.ovh/2616/p1/les-enseignements-du-passe.html#Msg27960",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27988",
+      "url": "https://shinobi-rpg.ovh/2616/p1/les-enseignements-du-passe.html#Msg27988",
+      "year": null,
+      "techniqueId": "39"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27988",
+      "url": "https://shinobi-rpg.ovh/2616/p1/les-enseignements-du-passe.html#Msg27988",
+      "year": null,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27988",
+      "url": "https://shinobi-rpg.ovh/2616/p1/les-enseignements-du-passe.html#Msg27988",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "27988",
+      "url": "https://shinobi-rpg.ovh/2616/p1/les-enseignements-du-passe.html#Msg27988",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "28014",
+      "url": "https://shinobi-rpg.ovh/2616/p1/les-enseignements-du-passe.html#Msg28014",
+      "year": null,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "28014",
+      "url": "https://shinobi-rpg.ovh/2616/p1/les-enseignements-du-passe.html#Msg28014",
+      "year": null,
+      "techniqueId": "657"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "29910",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29910",
+      "year": -4,
+      "techniqueId": "45"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "29910",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29910",
+      "year": -4,
+      "techniqueId": "607"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "29928",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29928",
+      "year": -4,
+      "techniqueId": "193"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "29928",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29928",
+      "year": -4,
+      "techniqueId": "968"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Doryakura",
+        "profileId": "1013"
+      },
+      "message": "29965",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29965",
+      "year": -4,
+      "techniqueId": "17"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Doryakura",
+        "profileId": "1013"
+      },
+      "message": "29965",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29965",
+      "year": -4,
+      "techniqueId": "612"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Doryakura",
+        "profileId": "1013"
+      },
+      "message": "29965",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29965",
+      "year": -4,
+      "techniqueId": "715"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "29966",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29966",
+      "year": -4,
+      "techniqueId": "39"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "29966",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29966",
+      "year": -4,
+      "techniqueId": "44"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "29966",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29966",
+      "year": -4,
+      "techniqueId": "195"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "29966",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29966",
+      "year": -4,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "29966",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29966",
+      "year": -4,
+      "techniqueId": "968"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Doryakura",
+        "profileId": "1013"
+      },
+      "message": "29972",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29972",
+      "year": -4,
+      "techniqueId": "14"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Doryakura",
+        "profileId": "1013"
+      },
+      "message": "29972",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29972",
+      "year": -4,
+      "techniqueId": "15"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Doryakura",
+        "profileId": "1013"
+      },
+      "message": "29972",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29972",
+      "year": -4,
+      "techniqueId": "715"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "29973",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29973",
+      "year": -4,
+      "techniqueId": "41"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "29973",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg29973",
+      "year": -4,
+      "techniqueId": "306"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Doryakura",
+        "profileId": "1013"
+      },
+      "message": "30134",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg30134",
+      "year": -4,
+      "techniqueId": "715"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "30140",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg30140",
+      "year": -4,
+      "techniqueId": "41"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Chūjitsu",
+        "profileId": "1109"
+      },
+      "message": "30171",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg30171",
+      "year": -4,
+      "techniqueId": "52"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Chūjitsu",
+        "profileId": "1109"
+      },
+      "message": "30171",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg30171",
+      "year": -4,
+      "techniqueId": "666"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30172",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg30172",
+      "year": -4,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30172",
+      "url": "https://shinobi-rpg.ovh/2766/p1/fin-d-une-tyrannie.html#Msg30172",
+      "year": -4,
+      "techniqueId": "607"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "30175",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30175",
+      "year": -4,
+      "techniqueId": "41"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "30175",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30175",
+      "year": -4,
+      "techniqueId": "312"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "30175",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30175",
+      "year": -4,
+      "techniqueId": "315"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Chūjitsu",
+        "profileId": "1109"
+      },
+      "message": "30262",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30262",
+      "year": -4,
+      "techniqueId": "17"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Chūjitsu",
+        "profileId": "1109"
+      },
+      "message": "30262",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30262",
+      "year": -4,
+      "techniqueId": "675"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kenketsu Chūjitsu",
+        "profileId": "1109"
+      },
+      "message": "30262",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30262",
+      "year": -4,
+      "techniqueId": "716"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30263",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30263",
+      "year": -4,
+      "techniqueId": "124"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30263",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30263",
+      "year": -4,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30263",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30263",
+      "year": -4,
+      "techniqueId": "607"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "30267",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30267",
+      "year": -4,
+      "techniqueId": "199"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30272",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30272",
+      "year": -4,
+      "techniqueId": "394"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30272",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30272",
+      "year": -4,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30272",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30272",
+      "year": -4,
+      "techniqueId": "657"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30272",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30272",
+      "year": -4,
+      "techniqueId": "706"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Emi",
+        "profileId": "1392"
+      },
+      "message": "30274",
+      "url": "https://shinobi-rpg.ovh/2766/p2/fin-d-une-tyrannie.html#Msg30274",
+      "year": -4,
+      "techniqueId": "199"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30572",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30572",
+      "year": null,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30572",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30572",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shinichi",
+        "profileId": "242"
+      },
+      "message": "30575",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30575",
+      "year": null,
+      "techniqueId": "221"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shinichi",
+        "profileId": "242"
+      },
+      "message": "30575",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30575",
+      "year": null,
+      "techniqueId": "349"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shinichi",
+        "profileId": "242"
+      },
+      "message": "30575",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30575",
+      "year": null,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Shinayaka Junko",
+        "profileId": "1440"
+      },
+      "message": "30586",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30586",
+      "year": null,
+      "techniqueId": "519"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Shinayaka Junko",
+        "profileId": "1440"
+      },
+      "message": "30586",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30586",
+      "year": null,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30599",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30599",
+      "year": null,
+      "techniqueId": "131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30599",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30599",
+      "year": null,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30599",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30599",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30599",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30599",
+      "year": null,
+      "techniqueId": "1417"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30599",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30599",
+      "year": null,
+      "techniqueId": "1464"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Shinayaka Junko",
+        "profileId": "1440"
+      },
+      "message": "30603",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30603",
+      "year": null,
+      "techniqueId": "481"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Shinayaka Junko",
+        "profileId": "1440"
+      },
+      "message": "30603",
+      "url": "https://shinobi-rpg.ovh/2862/p1/un-depart-vers-les-iles.html#Msg30603",
+      "year": null,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shinichi",
+        "profileId": "242"
+      },
+      "message": "30696",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30696",
+      "year": null,
+      "techniqueId": "228"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30697",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30697",
+      "year": null,
+      "techniqueId": "124"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Shinayaka Junko",
+        "profileId": "1440"
+      },
+      "message": "30704",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30704",
+      "year": null,
+      "techniqueId": "482"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Shinayaka Junko",
+        "profileId": "1440"
+      },
+      "message": "30704",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30704",
+      "year": null,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shinichi",
+        "profileId": "242"
+      },
+      "message": "30851",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30851",
+      "year": null,
+      "techniqueId": "224"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shinichi",
+        "profileId": "242"
+      },
+      "message": "30851",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30851",
+      "year": null,
+      "techniqueId": "347"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shinichi",
+        "profileId": "242"
+      },
+      "message": "30851",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30851",
+      "year": null,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shinichi",
+        "profileId": "242"
+      },
+      "message": "30851",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30851",
+      "year": null,
+      "techniqueId": "1464"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30853",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30853",
+      "year": null,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30853",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30853",
+      "year": null,
+      "techniqueId": "396"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30853",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30853",
+      "year": null,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30853",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30853",
+      "year": null,
+      "techniqueId": "607"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30853",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30853",
+      "year": null,
+      "techniqueId": "1397"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "30853",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30853",
+      "year": null,
+      "techniqueId": "1484"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Shinayaka Junko",
+        "profileId": "1440"
+      },
+      "message": "30872",
+      "url": "https://shinobi-rpg.ovh/2862/p2/un-depart-vers-les-iles.html#Msg30872",
+      "year": null,
+      "techniqueId": "519"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "31350",
+      "url": "https://shinobi-rpg.ovh/2934/p1/scene-familiale-autour-du-lac-sachiko.html#Msg31350",
+      "year": null,
+      "techniqueId": "1511"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "35106",
+      "url": "https://shinobi-rpg.ovh/3241/p1/l-attente-du-combattant.html#Msg35106",
+      "year": null,
+      "techniqueId": "124"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "35106",
+      "url": "https://shinobi-rpg.ovh/3241/p1/l-attente-du-combattant.html#Msg35106",
+      "year": null,
+      "techniqueId": "1671"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "36065",
+      "url": "https://shinobi-rpg.ovh/3308/p1/enfin.html#Msg36065",
+      "year": null,
+      "techniqueId": "1671"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "36183",
+      "url": "https://shinobi-rpg.ovh/3308/p1/enfin.html#Msg36183",
+      "year": null,
+      "techniqueId": "607"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "36183",
+      "url": "https://shinobi-rpg.ovh/3308/p1/enfin.html#Msg36183",
+      "year": null,
+      "techniqueId": "1671"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Ichigoya",
+        "profileId": "1508"
+      },
+      "message": "36188",
+      "url": "https://shinobi-rpg.ovh/3308/p1/enfin.html#Msg36188",
+      "year": null,
+      "techniqueId": "30"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "36758",
+      "url": "https://shinobi-rpg.ovh/3384/p1/que-sonne-le-glas.html#Msg36758",
+      "year": null,
+      "techniqueId": "1671"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kaguya Nowaki",
+        "profileId": "191"
+      },
+      "message": "37044",
+      "url": "https://shinobi-rpg.ovh/3384/p1/que-sonne-le-glas.html#Msg37044",
+      "year": null,
+      "techniqueId": "1671"
     }
   ],
   "review": []

@@ -1,0 +1,231 @@
+{
+  "scores": {
+    "Construction du personnage": 9.6,
+    "Cohérence psychologique": 9.5,
+    "Évolution idéologique": 9.6,
+    "Profondeur psychologique": 9.6,
+    "Qualité des relations": 9.4,
+    "Complexité morale": 9.6,
+    "Originalité": 9.5,
+    "Symbolisme": 9.8,
+    "Qualité d’écriture": 9.1,
+    "Intégration au lore": 9.8,
+    "Impact narratif": 9.7,
+    "Construction de l’arc narratif à ce jour": 9.7
+  },
+  "scoreProvenance": "Évaluation interprétative des 12 critères communs, moyenne non pondérée ; ne pas confondre importance dans le lore et qualité du récit. Les dates et les motivations restent distinguées de la preuve textuelle.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "Le lac et la promesse",
+      "period": "Enfance (non datée)",
+      "description": "Samara, la famille, l'apprentissage et la première perte.",
+      "rps": 1
+    },
+    {
+      "id": "II",
+      "label": "Le soldat de la brume",
+      "period": "Ans -15 à -13 (probables)",
+      "description": "Mishi, devoir, sacrifices, amitié et premiers conflits avec la hiérarchie.",
+      "rps": 20
+    },
+    {
+      "id": "III",
+      "label": "Servir un village condamné",
+      "period": "An -12 (probable)",
+      "description": "Réhabilitation de Bakura, transmission aux élèves et préparation à la guerre.",
+      "rps": 12
+    },
+    {
+      "id": "IV",
+      "label": "Le martyr des arènes",
+      "period": "Ans -8 à -7",
+      "description": "Captivité, perte de confiance, survie puis fuite avec les rescapés.",
+      "rps": 5
+    },
+    {
+      "id": "V",
+      "label": "Une patrie pour les survivants",
+      "period": "Ans -7 à -5",
+      "description": "Trois lacs, bataille Kenketsu, refuge insulaire, Inoiya, transmission et clé.",
+      "rps": 8
+    },
+    {
+      "id": "VI",
+      "label": "Le chasseur et la relique",
+      "period": "Ans -5 à -4",
+      "description": "Menace d'extinction, Emi, Sayuri, chasse aux ossements, mer et sauvetage.",
+      "rps": 8
+    },
+    {
+      "id": "VII",
+      "label": "L'in-courbable et l'île",
+      "period": "Ans -4 à 0 (ordre interne incertain)",
+      "description": "Transcendance, alliance avec Kagami, défense et dissolution corporelle.",
+      "rps": 6
+    },
+    {
+      "id": "VIII",
+      "label": "L'héritage au-delà du corps",
+      "period": "An 8 (recoupé)",
+      "description": "Manifestation de Nowaki, exil des siens et transmission à Emi.",
+      "rps": 1
+    }
+  ],
+  "psychology": [
+    {
+      "era": "II",
+      "year": -15,
+      "values": {
+        "Poids du deuil": 5,
+        "Sens du devoir": 9,
+        "Isolement": 4,
+        "Volonté de protéger": 8
+      }
+    },
+    {
+      "era": "II",
+      "year": -13,
+      "values": {
+        "Poids du deuil": 6,
+        "Sens du devoir": 9,
+        "Isolement": 5,
+        "Volonté de protéger": 8
+      }
+    },
+    {
+      "era": "III",
+      "year": -12,
+      "values": {
+        "Poids du deuil": 7,
+        "Sens du devoir": 9,
+        "Isolement": 6,
+        "Volonté de protéger": 9
+      }
+    },
+    {
+      "era": "IV",
+      "year": -8,
+      "values": {
+        "Poids du deuil": 9,
+        "Sens du devoir": 9,
+        "Isolement": 9,
+        "Volonté de protéger": 8
+      }
+    },
+    {
+      "era": "IV",
+      "year": -7,
+      "values": {
+        "Poids du deuil": 9,
+        "Sens du devoir": 10,
+        "Isolement": 9,
+        "Volonté de protéger": 10
+      }
+    },
+    {
+      "era": "V",
+      "year": -6,
+      "values": {
+        "Poids du deuil": 9,
+        "Sens du devoir": 10,
+        "Isolement": 8,
+        "Volonté de protéger": 9
+      }
+    },
+    {
+      "era": "V",
+      "year": -5,
+      "values": {
+        "Poids du deuil": 9,
+        "Sens du devoir": 10,
+        "Isolement": 9,
+        "Volonté de protéger": 9
+      }
+    },
+    {
+      "era": "VI",
+      "year": -4,
+      "values": {
+        "Poids du deuil": 10,
+        "Sens du devoir": 10,
+        "Isolement": 10,
+        "Volonté de protéger": 10
+      }
+    },
+    {
+      "era": "VII",
+      "year": -3,
+      "values": {
+        "Poids du deuil": 10,
+        "Sens du devoir": 10,
+        "Isolement": 10,
+        "Volonté de protéger": 10
+      }
+    },
+    {
+      "era": "VII",
+      "year": 0,
+      "values": {
+        "Poids du deuil": 10,
+        "Sens du devoir": 10,
+        "Isolement": 10,
+        "Volonté de protéger": 10
+      }
+    },
+    {
+      "era": "VIII",
+      "year": 8,
+      "values": {
+        "Poids du deuil": 9,
+        "Sens du devoir": 10,
+        "Isolement": 9,
+        "Volonté de protéger": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "heritage": {
+      "type": "flow",
+      "items": [
+        [
+          "Mishi et Samara",
+          "Transmission, savoir et perte"
+        ],
+        [
+          "Kiri et Kumo",
+          "Défaite du modèle institutionnel"
+        ],
+        [
+          "Inoiya et les rescapés",
+          "Reconstruction et refuge"
+        ],
+        [
+          "La clé",
+          "Lien avec les morts et l'île"
+        ],
+        [
+          "Emi",
+          "Transmission au lieu de domination"
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Survivre",
+          "Se soumettre, fuir, reconstruire"
+        ],
+        [
+          "Sauver",
+          "Faire passer les siens au-delà du monde connu"
+        ],
+        [
+          "Renoncer à soi",
+          "Demeurer le lien sans pouvoir franchir le passage"
+        ]
+      ]
+    }
+  }
+}

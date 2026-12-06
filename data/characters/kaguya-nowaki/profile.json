@@ -1,0 +1,41 @@
+{
+  "id": "kaguya-nowaki",
+  "name": "Kaguya Nowaki",
+  "aliases": [
+    "L'In-courbable"
+  ],
+  "sex": "Masculin",
+  "age": "Mort à 38 ans",
+  "height": "177 cm",
+  "weight": "77 kg",
+  "clan": "Kaguya",
+  "affiliation": "Kiri - Kaguya indépendants (île ancestrale)",
+  "nindo": "L'abandon est réservé aux chanceux.",
+  "role": "Chuunin de Kiri, garde et senseï ; ancien gladiateur de Kumo ; bras droit d'Inoiya, protecteur et relais de l'île Kaguya",
+  "lifeStatus": "Décédé (38 ans selon la fiche fournie) ; dissolution corporelle à 30 ans dans Au sommet de l'échelle, manifestation spectrale ultérieure à 38 ans, lié à l'île.",
+  "status": "review",
+  "rpsStudied": 61,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/191/Kaguya_Nowaki",
+  "capabilities": [
+    [
+      "Kaguya",
+      "Mai, Kagushi, Hessendan, OoMai, Teikou, Zou, Kaguya Bunshin, KaguMawasu, KanPekiMai, [T2] KaguyaMi ; création du Kōkarushiumukesshō no Jutsu (rang A)."
+    ],
+    [
+      "Suiton",
+      "Kamikari, Houmatsu Rappa, Suiryuudan, Teppoudama, Mizu Amaiken."
+    ],
+    [
+      "Taijutsu et Kenjutsu",
+      "Phases I et II, Amaiken défensif, Ninjato, maîtrise du shuriken, geta, déplacements et marche sur l'eau approximative."
+    ],
+    [
+      "Talents",
+      "Jutsu à une main, communication gestuelle et langue des signes, méditation salvatrice, vol de chakra ; vue longue portée (évènement)."
+    ],
+    [
+      "Karushiumu gijutsu",
+      "Kinjutsu attesté après la transcendance ; lien avec le calcium de l'île, perception des Kaguya et support des fronts ; consommation limitée. Le passage vers l'autre monde relève aussi de la relique et de Kagami."
+    ]
+  ]
+}
