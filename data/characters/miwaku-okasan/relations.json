@@ -1,0 +1,225 @@
+{
+  "links": [
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 10,
+      "description": "Fils biologique, dit illégitime ; renié et aimé, adversaire moral et partenaire politique potentiel. La réconciliation ne suffit pas à empêcher ses actes contre Asae."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 10,
+      "description": "Protégé élevé comme un fils, Raikage dont elle connaît l'enfance et la blessure ; confiance, service, opposition à la haine et inquiétude pour son avenir."
+    },
+    {
+      "target": "miwaku-asae",
+      "name": "Miwaku Asae",
+      "importance": 10,
+      "description": "Élue parmi trois femmes, fille de cœur et successeure désignée. Formation des arts, de la tromperie, de la diplomatie et de l'autonomie ; avenir compromis par Raiko."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 9.6,
+      "description": "Fils spirituel, agent formé par Hidemi ; leçons du jugement, de l'identité et de la métamorphose, refus de l'euthanasie et derniers adieux."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 9.5,
+      "description": "Rivale dans le gouvernement de Kumo, éducatrice de Genichi ; Chihiro veut préserver leur humanité et critique le contrôle du futur. Reconnaissance aux funérailles sans conversion complète."
+    },
+    {
+      "target": "hattori-misao",
+      "name": "Hattori Misao",
+      "importance": 9.2,
+      "description": "Garde du dernier convoi ; protège les diplomates, confidente de l'auberge, proposée comme garde attitrée."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9,
+      "description": "Enfant défendue contre deux Miwaku ; conseil de s'aimer, de se battre pour devenir soi et de s'entraîner discrètement. Désignée comme appui potentiel d'Asae."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 8.5,
+      "description": "Princesse dont Chihiro suit la famille et les moments d'enfance ; instruit Asae selon Misao, épouse de Masashi."
+    },
+    {
+      "target": "minashigo-gareki",
+      "name": "Minashigo Gareki",
+      "importance": 7.9,
+      "description": "Protecteur officiel habituel ; indisponible pour le voyage, Chihiro propose Misao comme remplaçante."
+    },
+    {
+      "target": "uzumaki-kazami",
+      "name": "Uzumaki Kazami",
+      "importance": 8.1,
+      "description": "Interlocutrice diplomatique qui conduit une partie de la négociation ; intelligence et pureté d'esprit reconnues par Chihiro."
+    },
+    {
+      "target": "uzumaki-gekido",
+      "name": "Uzumaki Gekido",
+      "importance": 8,
+      "description": "Chef Uzumaki et Hokage ; interlocuteur officiel, jugé trop influençable et peu autonome par Chihiro."
+    },
+    {
+      "target": "chikara-sayan",
+      "name": "Chikara Sayan",
+      "importance": 7.7,
+      "description": "Opposant lors de la visite de Konoha ; confirme sa méfiance envers les Chikara et figure parmi les menaces à signaler."
+    },
+    {
+      "target": "yin",
+      "name": "Yin",
+      "importance": 7.4,
+      "description": "Opposant masqué au retour de Konoha, hostile au régime et à une alliance ; mentionné au Raikage."
+    },
+    {
+      "target": "miwaku-haiko",
+      "name": "Miwaku Haïko",
+      "importance": 7.2,
+      "description": "Geisha chargée de former Asae à l'art de la tromperie ; relation évoquée, pas de scène directe dans cet export."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Familial",
+      "targets": [
+        "miwaku-raiko",
+        "hattori-masashi",
+        "hattori-shizuka"
+      ]
+    },
+    {
+      "label": "Transmission",
+      "targets": [
+        "miwaku-asae",
+        "miwaku-genichi",
+        "miwaku-kazuko",
+        "miwaku-haiko"
+      ]
+    },
+    {
+      "label": "Politique",
+      "targets": [
+        "hattori-hidemi",
+        "uzumaki-kazami",
+        "uzumaki-gekido"
+      ]
+    },
+    {
+      "label": "Protection",
+      "targets": [
+        "hattori-misao",
+        "minashigo-gareki"
+      ]
+    },
+    {
+      "label": "Conflit",
+      "targets": [
+        "chikara-sayan",
+        "yin"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "II",
+      "year": -14,
+      "values": {
+        "Miwaku Raiko": 9,
+        "Hattori Masashi": 10,
+        "Miwaku Asae": 9,
+        "Hattori Misao": 7
+      }
+    },
+    {
+      "era": "IV",
+      "year": -13,
+      "values": {
+        "Miwaku Raiko": 9.5,
+        "Hattori Masashi": 10,
+        "Miwaku Asae": 10,
+        "Miwaku Genichi": 9,
+        "Hattori Hidemi": 8,
+        "Miwaku Kazuko": 8.5,
+        "Hattori Misao": 9
+      }
+    },
+    {
+      "era": "V",
+      "year": -12,
+      "values": {
+        "Miwaku Raiko": 10,
+        "Hattori Masashi": 10,
+        "Miwaku Asae": 10,
+        "Miwaku Genichi": 9.6,
+        "Hattori Hidemi": 9.5,
+        "Miwaku Kazuko": 9,
+        "Hattori Misao": 9.2
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "miwaku-raiko",
+      "label": "Raiko",
+      "category": "Familial",
+      "x": 310,
+      "y": 70
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Familial",
+      "x": 469,
+      "y": 137
+    },
+    {
+      "target": "miwaku-asae",
+      "label": "Asae",
+      "category": "Transmission",
+      "x": 535,
+      "y": 300
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Transmission",
+      "x": 469,
+      "y": 463
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Politique",
+      "x": 310,
+      "y": 530
+    },
+    {
+      "target": "hattori-misao",
+      "label": "Misao",
+      "category": "Protection",
+      "x": 151,
+      "y": 463
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Transmission",
+      "x": 85,
+      "y": 300
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Familial",
+      "x": 151,
+      "y": 137
+    }
+  ]
+}

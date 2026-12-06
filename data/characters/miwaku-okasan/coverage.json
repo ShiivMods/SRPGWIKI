@@ -1,0 +1,250 @@
+{
+  "topics": 21,
+  "pages": 40,
+  "messages": 400,
+  "authoredMessages": 360,
+  "ownMessages": 104,
+  "scope": "21 sujets issus de deux pages d'index ; tous les ancrages d'index retrouvés dans les pages exportées. Lecture des interventions du compte Okasan, des échanges significatifs et inventaire des déclarations techniques de tous les auteurs. Le compte contient parfois les répliques d'Asae et de la narration posthume ; 104 messages du compte, non 104 actions personnelles. Onze pages demandées ont retourné un contenu ne correspondant pas à la demande ; couverture des pages refusées non certifiable.",
+  "exportComplete": false,
+  "exportErrors": 11,
+  "indexAnchorsMissing": [],
+  "exportedAt": "2026-12-06T05:02:38.138Z",
+  "audit": [
+    {
+      "id": "110",
+      "title": "FB : Notre destinée.. Notre rencontre",
+      "year": null,
+      "era": "I",
+      "ownMessages": 1,
+      "messages": 17,
+      "pages": 2,
+      "exportErrors": 1,
+      "contribution": "Souvenir de l'enfance royale : après la mort de Hirumi, Chihiro constate le retrait de Masashi, le chagrin du père et la joie retrouvée de Shizuka."
+    },
+    {
+      "id": "49",
+      "title": "Le souffle d'une nouvelle génération",
+      "year": -14,
+      "era": "II",
+      "ownMessages": 6,
+      "messages": 13,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "Choisit Asae parmi trois apprenties ; explique la soumission protectrice, la double identité, la transmission et l'amour ; remet le savoir des Hoppang."
+    },
+    {
+      "id": "58",
+      "title": "Une vie si courte",
+      "year": -14,
+      "era": "II",
+      "ownMessages": 5,
+      "messages": 22,
+      "pages": 2,
+      "exportErrors": 1,
+      "contribution": "Présente Asae à Masashi, accepte le diagnostic fatal, reconnaît Usagi sous son masque et confie la formation à la tromperie à Haïko."
+    },
+    {
+      "id": "90",
+      "title": "La réalité du genre humain",
+      "year": -14,
+      "era": "II",
+      "ownMessages": 5,
+      "messages": 11,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "Préparation de la mission demandée par Masashi : commerce des Uzumaki, asymétrie diplomatique et formation d'Asae à l'usage des apparences."
+    },
+    {
+      "id": "120",
+      "title": "Maison de débauche [fermé]",
+      "year": -14,
+      "era": "II",
+      "ownMessages": 5,
+      "messages": 19,
+      "pages": 2,
+      "exportErrors": 1,
+      "contribution": "Présente Asae à Raiko, annonce sa mort, oppose la dignité des geishas au commerce sexuel ; reconnaît les capacités stratégiques du fils rejeté."
+    },
+    {
+      "id": "145",
+      "title": "L'importance de la croyance",
+      "year": -14,
+      "era": "II",
+      "ownMessages": 2,
+      "messages": 5,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "Rassure Asae après la rencontre avec Raiko ; l'erreur comme apprentissage et la confiance en soi comme protection."
+    },
+    {
+      "id": "153",
+      "title": "Telle mère, tel [...]",
+      "year": -14,
+      "era": "II",
+      "ownMessages": 7,
+      "messages": 16,
+      "pages": 2,
+      "exportErrors": 1,
+      "contribution": "Reconsidère sa faute envers Raiko, accepte leur complémentarité et exprime sa fierté ; dernière mission pour ses enfants plutôt que pour une abstraction."
+    },
+    {
+      "id": "189",
+      "title": "Départ pour Konoha: Mission diplomatique",
+      "year": -14,
+      "era": "III",
+      "ownMessages": 2,
+      "messages": 6,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "Gareki indisponible, Misao escorte la matriarche et Asae ; les médicaments permettent le départ."
+    },
+    {
+      "id": "193",
+      "title": "Les frontières: Mission diplomatique",
+      "year": -14,
+      "era": "III",
+      "ownMessages": 2,
+      "messages": 6,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "Bandit à la frontière neutralisé par Misao ; Chihiro remercie la garde, organise une halte sûre."
+    },
+    {
+      "id": "199",
+      "title": "La forêt : Mission diplomatique",
+      "year": -14,
+      "era": "III",
+      "ownMessages": 1,
+      "messages": 4,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "Voyage rapide, observation de la surveillance des Konohajins et exigence de courtoisie."
+    },
+    {
+      "id": "202",
+      "title": "Arrivée: Mission diplomatique",
+      "year": -14,
+      "era": "III",
+      "ownMessages": 9,
+      "messages": 102,
+      "pages": 8,
+      "exportErrors": 1,
+      "contribution": "Accueil à Konoha, protocole de sécurité, fouille par Kazami, incident avec Sayan ; présage de sang et départ précipité ; le combat est celui des autres."
+    },
+    {
+      "id": "249",
+      "title": "Diplomatiquement votre..",
+      "year": -14,
+      "era": "III",
+      "ownMessages": 11,
+      "messages": 29,
+      "pages": 3,
+      "exportErrors": 1,
+      "contribution": "Négocie au nom de Kumo, propose un échange autour d'un Uzumaki, observe le rôle de Kazami, les divisions de Konoha et les liens avec Kiri."
+    },
+    {
+      "id": "293",
+      "title": "Retour de Konoha",
+      "year": -14,
+      "era": "III",
+      "ownMessages": 11,
+      "messages": 33,
+      "pages": 3,
+      "exportErrors": 1,
+      "contribution": "Confidences à Misao, offre de devenir garde officielle, maladie et retour de huit jours ; interruption du convoi par Yin, volonté de rapporter les menaces."
+    },
+    {
+      "id": "348",
+      "title": "Retour du convoi diplomatique",
+      "year": -13,
+      "era": "III",
+      "ownMessages": 1,
+      "messages": 10,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "Retour sous alerte médicale ; Chihiro transportée sur civière, Misao et Masako adressées à Hidemi."
+    },
+    {
+      "id": "353",
+      "title": "Rapport à sa majesté",
+      "year": -13,
+      "era": "IV",
+      "ownMessages": 5,
+      "messages": 11,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "Rapport sur Konoha et Yin ; demande à Masashi d'unir les nations et de ne pas céder à la haine, puis reconnaît son autonomie et sa propre fierté maternelle."
+    },
+    {
+      "id": "1576",
+      "title": "Une promenade anodine",
+      "year": -13,
+      "era": "IV",
+      "ownMessages": 4,
+      "messages": 8,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "Protège Kazuko des châtiments, conseille l'autonomie et l'entraînement discret, annonce à Asae la valeur future de cette enfant ; regrette le retard de succession."
+    },
+    {
+      "id": "474",
+      "title": "[FB] Transmission du savoir",
+      "year": -13,
+      "era": "IV",
+      "ownMessages": 12,
+      "messages": 26,
+      "pages": 2,
+      "exportErrors": 1,
+      "contribution": "Transmet à Genichi les rapports entre clans, la diplomatie et la nécessité d'avoir une vie, une identité et un jugement au-delà des ordres."
+    },
+    {
+      "id": "495",
+      "title": "Une étrange spécialité...",
+      "year": -13,
+      "era": "IV",
+      "ownMessages": 5,
+      "messages": 25,
+      "pages": 2,
+      "exportErrors": 1,
+      "contribution": "Enseigne la psychologie de la métamorphose et de l'espionnage sans maîtriser le jutsu ; Hidemi fournit la technique."
+    },
+    {
+      "id": "517",
+      "title": "Deux partis. Une discussion.",
+      "year": -12,
+      "era": "V",
+      "ownMessages": 8,
+      "messages": 19,
+      "pages": 2,
+      "exportErrors": 1,
+      "contribution": "Confronte Hidemi à son rapport au futur, demande de préserver l'humanité de Genichi ; refuse qu'il abrège sa vie ; adieux et transmission à Asae."
+    },
+    {
+      "id": "561",
+      "title": "Mort de l'Okasan",
+      "year": -12,
+      "era": "V",
+      "ownMessages": 1,
+      "messages": 2,
+      "pages": 1,
+      "exportErrors": 0,
+      "contribution": "Mort naturelle après la maladie ; chute de la plume et de l'encre, deuil et disparition temporaire d'Asae."
+    },
+    {
+      "id": "562",
+      "title": "Cérémonie d'adieu",
+      "year": -12,
+      "era": "V",
+      "ownMessages": 1,
+      "messages": 16,
+      "pages": 2,
+      "exportErrors": 1,
+      "contribution": "Funérailles publiques, aveux de Hidemi, deuil de Raiko et de Genichi ; attaque des masques rouges, mort de Hino, nouvelle orientation de Masashi."
+    }
+  ],
+  "techniques": {
+    "ownDeclarations": 0,
+    "ownDistinctTechniques": 0,
+    "archiveDeclarations": 18
+  }
+}

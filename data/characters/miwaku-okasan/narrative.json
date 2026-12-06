@@ -1,0 +1,140 @@
+{
+  "scores": {
+    "Construction du personnage": 9.6,
+    "Cohérence psychologique": 9.5,
+    "Évolution idéologique": 9.5,
+    "Profondeur psychologique": 9.6,
+    "Qualité des relations": 9.7,
+    "Complexité morale": 9.7,
+    "Originalité": 9.5,
+    "Symbolisme": 9.6,
+    "Qualité d’écriture": 9.2,
+    "Intégration au lore": 9.7,
+    "Impact narratif": 9.5,
+    "Construction de l’arc narratif à ce jour": 9.7
+  },
+  "scoreProvenance": "Évaluation interprétative des douze critères communs ; moyenne arithmétique non pondérée. Évolution fondée sur les scènes observables, pas sur les décennies hors corpus. La mort et les funérailles sont attestées ; le volume de RPs n'est pas un critère.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "Avant la succession de Masashi",
+      "period": "Date non établie",
+      "description": "Éducation de la famille royale ; deuil de Hirumi, rôle maternel et formation des convictions.",
+      "rps": 1
+    },
+    {
+      "id": "II",
+      "label": "L'héritage à préparer",
+      "period": "Vers l'an -14",
+      "description": "Annonce de la maladie, choix d'Asae, rapport aux Hattori et réconciliation avec Raiko.",
+      "rps": 6
+    },
+    {
+      "id": "III",
+      "label": "Le dernier voyage",
+      "period": "Vers les ans -14 à -13",
+      "description": "Diplomatie à Konoha, tensions et épreuves du retour ; mise en pratique de sa philosophie.",
+      "rps": 7
+    },
+    {
+      "id": "IV",
+      "label": "Transmettre avant de disparaître",
+      "period": "Vers l'an -13",
+      "description": "Rapport au Raikage, protection de Kazuko, leçons d'identité à Genichi.",
+      "rps": 4
+    },
+    {
+      "id": "V",
+      "label": "L'acceptation et les adieux",
+      "period": "An -12",
+      "description": "Confrontation avec Hidemi, refus de mourir de la main de Genichi, décès et funérailles.",
+      "rps": 3
+    }
+  ],
+  "psychology": [
+    {
+      "era": "II",
+      "year": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Attachement maternel": 9,
+        "Responsabilité clanique": 9,
+        "Acceptation de la mort": 8,
+        "Maîtrise des apparences": 9,
+        "Remise en question": 6
+      }
+    },
+    {
+      "era": "IV",
+      "year": -13,
+      "dateStatus": "probable",
+      "values": {
+        "Attachement maternel": 10,
+        "Responsabilité clanique": 10,
+        "Acceptation de la mort": 9,
+        "Maîtrise des apparences": 8,
+        "Remise en question": 8
+      }
+    },
+    {
+      "era": "V",
+      "year": -12,
+      "dateStatus": "recoupee",
+      "values": {
+        "Attachement maternel": 10,
+        "Responsabilité clanique": 10,
+        "Acceptation de la mort": 10,
+        "Maîtrise des apparences": 7,
+        "Remise en question": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "equilibre": {
+      "type": "compare",
+      "items": [
+        [
+          "Soumission",
+          "Préserver les Miwaku au prix d'une hiérarchie injuste"
+        ],
+        [
+          "Liberté",
+          "Faire émerger le jugement personnel et la capacité de se défendre"
+        ],
+        [
+          "Paix",
+          "Négocier, tout en acceptant la violence et les sacrifices de Kumo"
+        ],
+        [
+          "Destin",
+          "Accepter la fin sans renoncer à choisir ses actes"
+        ]
+      ]
+    },
+    "transmission": {
+      "type": "flow",
+      "items": [
+        [
+          "La mère de substitution",
+          "Éduquer, protéger, transmettre les secrets"
+        ],
+        [
+          "La matriarche",
+          "Former Asae et préparer la continuité"
+        ],
+        [
+          "La diplomate",
+          "Rapporter les fractures du monde"
+        ],
+        [
+          "La femme mourante",
+          "Reconnaître ses erreurs et préserver l'humain"
+        ],
+        [
+          "L'héritage",
+          "Les survivants choisissent ce qu'ils feront du savoir reçu"
+        ]
+      ]
+    }
+  }
+}

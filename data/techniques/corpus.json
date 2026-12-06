@@ -336,6 +336,24 @@
       "addedOwn": 0,
       "newTechniques": 1,
       "parseErrors": []
+    },
+    {
+      "name": "Miwaku Okasan",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-06T05:02:38.138Z",
+      "topics": 21,
+      "pages": 40,
+      "messages": 400,
+      "ownMessages": 104,
+      "indexAnchorsMissing": [],
+      "exportErrors": 11,
+      "exportComplete": false,
+      "declarations": 18,
+      "ownDeclarations": 0,
+      "added": 17,
+      "addedOwn": 0,
+      "newTechniques": 2,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4503,6 +4521,20 @@
       "name": "Kyūai no gishiki",
       "rank": "Rang C",
       "description": "Un Tanuki ninja possède un organe qui n'est pas présent chez un individu normal. En y injectant du Chakra, l'animal peut produire une lumière dans son ventre. Jutsu généralement utilisé pour communiquer à grande distance en écrivant sur son ventre. En ouvrant la bouche et en inspirant de l'air, le Tanuki peut modeler temporairement la taille de son ventre (2 secondes et de façon modérée) Les mâles usent généralement de cette technique lors des parades nuptiales ! ;)"
+    },
+    {
+      "id": "163",
+      "category": "Katon",
+      "name": "Enkei no Jutsu",
+      "rank": "Rang C",
+      "description": "Ce jutsu n'est pas spécialement puissant de base, il possède néanmoins comme intérêt principal le fait de pouvoir amplifier les flammes présentes. Attention, cette fumée combustible ne flotte pas bien longtemps en l'air, elle ne peut donc pas servir à améliorer un Katon suivant la technique. Le gros désavantage de cette technique est sa volatilité, il est donc difficile d'en user parfaitement en extérieur."
+    },
+    {
+      "id": "61",
+      "category": "Fuinjutsu",
+      "name": "Gizoukaisou no Jutsu",
+      "rank": "Rang B",
+      "description": "Sur une personne consentante ou étant incapable d'exprimer (en combat) son refus, le Uzumaki est capable de créer et d'insérer des souvenirs à l'opposant."
     }
   ],
   "observations": [
@@ -38979,6 +39011,193 @@
       "url": "https://shinobi-rpg.ovh/2279/p1/petite-visite.html#Msg24450",
       "year": null,
       "techniqueId": "1144"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Sayan",
+        "profileId": "156"
+      },
+      "message": "3526",
+      "url": "https://shinobi-rpg.ovh/202/p6/arrivee-mission-diplomatique.html#Msg3526",
+      "year": null,
+      "techniqueId": "89"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Sayan",
+        "profileId": "156"
+      },
+      "message": "3526",
+      "url": "https://shinobi-rpg.ovh/202/p6/arrivee-mission-diplomatique.html#Msg3526",
+      "year": null,
+      "techniqueId": "91"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Gekido",
+        "profileId": "149"
+      },
+      "message": "3541",
+      "url": "https://shinobi-rpg.ovh/202/p6/arrivee-mission-diplomatique.html#Msg3541",
+      "year": null,
+      "techniqueId": "162"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Gekido",
+        "profileId": "149"
+      },
+      "message": "3541",
+      "url": "https://shinobi-rpg.ovh/202/p6/arrivee-mission-diplomatique.html#Msg3541",
+      "year": null,
+      "techniqueId": "163"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Sayan",
+        "profileId": "156"
+      },
+      "message": "3546",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3546",
+      "year": null,
+      "techniqueId": "72"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Sayan",
+        "profileId": "156"
+      },
+      "message": "3546",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3546",
+      "year": null,
+      "techniqueId": "89"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Sayan",
+        "profileId": "156"
+      },
+      "message": "3546",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3546",
+      "year": null,
+      "techniqueId": "381"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Sayan",
+        "profileId": "156"
+      },
+      "message": "3546",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3546",
+      "year": null,
+      "techniqueId": "383"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kazami",
+        "profileId": "183"
+      },
+      "message": "3548",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3548",
+      "year": null,
+      "techniqueId": "62"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Gekido",
+        "profileId": "149"
+      },
+      "message": "3573",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3573",
+      "year": null,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Chikara Sayan",
+        "profileId": "156"
+      },
+      "message": "3574",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3574",
+      "year": null,
+      "techniqueId": "72"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Gekido",
+        "profileId": "149"
+      },
+      "message": "3640",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3640",
+      "year": null,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Gekido",
+        "profileId": "149"
+      },
+      "message": "3640",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3640",
+      "year": null,
+      "techniqueId": "420"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kazami",
+        "profileId": "183"
+      },
+      "message": "3734",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3734",
+      "year": null,
+      "techniqueId": "61"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kazami",
+        "profileId": "183"
+      },
+      "message": "3734",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3734",
+      "year": null,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kazami",
+        "profileId": "183"
+      },
+      "message": "3734",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3734",
+      "year": null,
+      "techniqueId": "213"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kazami",
+        "profileId": "183"
+      },
+      "message": "3734",
+      "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3734",
+      "year": null,
+      "techniqueId": "412"
     }
   ],
   "review": []

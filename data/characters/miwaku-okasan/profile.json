@@ -1,0 +1,43 @@
+{
+  "id": "miwaku-okasan",
+  "name": "Miwaku Okasan",
+  "aliases": [
+    "Miwaku Chihiro",
+    "Chihiro",
+    "Oka-san"
+  ],
+  "sex": "Féminin",
+  "age": "62 ans (au décès)",
+  "height": "168 cm",
+  "weight": "45 kg",
+  "clan": "Miwaku",
+  "affiliation": "Kumo · Clan Miwaku",
+  "role": "Ancienne Okasan, matriarche des Miwaku, diplomate et éducatrice de la famille royale",
+  "lifeStatus": "Décédée de maladie (an -12, par recoupement)",
+  "nindo": "Non renseigné textuellement ; transmission de sa volonté et philosophie de l'équilibre attestées.",
+  "status": "review",
+  "rpsStudied": 21,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/164/Miwaku_Okasan",
+  "capabilities": [
+    [
+      "Diplomatie",
+      "Négociation, protocole, observation des rapports de force, préparation des voyages, collecte et transmission d'informations."
+    ],
+    [
+      "Arts de la geisha",
+      "Flûte, musique et divertissement, conversation, maîtrise des apparences, cuisine (Hoppang), formation d'apprenties."
+    ],
+    [
+      "Connaissance du clan",
+      "Prévisions et visions évoquées comme héritage Miwaku ; ne voit plus l'avenir dans le RP 90. Aucun effet surnaturel individuel déclaré dans le corpus."
+    ],
+    [
+      "Renseignement",
+      "Connaissance théorique de la métamorphose et de ses contraintes psychologiques ; elle précise ne pas maîtriser ce jutsu."
+    ],
+    [
+      "Combat et limites",
+      "Se décrit comme mauvaise combattante, incapable de répandre son chakra dans son corps ; garde un poignard de précaution. Aucune déclaration de jutsu personnelle attestée. Rang B affiché, non preuve d'une capacité combattante."
+    ]
+  ]
+}
