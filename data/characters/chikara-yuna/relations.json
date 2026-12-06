@@ -1,0 +1,150 @@
+{
+  "links": [
+    {
+      "target": "chikara-hikari",
+      "name": "Chikara Hikari",
+      "description": "Mère, négligence et violences racontées par Yuna ; décès rapporté avant son entraînement.",
+      "importance": 9.5
+    },
+    {
+      "target": "uzumaki-ikazuki",
+      "name": "Uzumaki Ikazuki",
+      "description": "Rencontre aux bains, repas, confidences et visite du domicile ; propose l'adoption d'un chat errant.",
+      "importance": 9
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "description": "Client lors de la vente de cookies puis adversaire ; sa brutalité fait remonter les souvenirs de Hikari.",
+      "importance": 9
+    },
+    {
+      "target": "kirishitan-azami",
+      "name": "Kirishitan Azami",
+      "description": "Kunoichi bienveillante qui lui propose de l'accompagner avant l'alarme.",
+      "importance": 7
+    },
+    {
+      "target": "chikara-kuro",
+      "name": "Chikara Kuro",
+      "description": "Tente de la protéger de Manjiro, puis la porte vers l'hôpital.",
+      "importance": 7
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "description": "Interrompt l'affrontement, soigne Yuna et organise son transport.",
+      "importance": 7
+    },
+    {
+      "target": "uzumaki-suzuna",
+      "name": "Uzumaki Suzuna",
+      "description": "Partenaire désignée lors de la mission de recherche d'un chat.",
+      "importance": 5.5
+    },
+    {
+      "target": "chikara-jundo",
+      "name": "Chikara Jundo",
+      "description": "Invitation au repas non désirée, présence indirecte lors de la vente de cookies.",
+      "importance": 5
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "description": "Hokage provisoire observé lors d'une discussion avec Tensaï.",
+      "importance": 3
+    },
+    {
+      "target": "chikara-tensai",
+      "name": "Chikara Tensaï",
+      "description": "Dirigeant Chikara dont elle écoute la conversation avec Shimazu.",
+      "importance": 3
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille et relations personnelles",
+      "targets": [
+        "chikara-hikari",
+        "uzumaki-ikazuki"
+      ]
+    },
+    {
+      "label": "Rencontres et apprentissage",
+      "targets": [
+        "chikara-manjiro",
+        "kirishitan-azami",
+        "chikara-kuro",
+        "kitto-nami",
+        "uzumaki-suzuna",
+        "chikara-jundo"
+      ]
+    },
+    {
+      "label": "Figures observées",
+      "targets": [
+        "uzumaki-shimazu",
+        "chikara-tensai"
+      ]
+    }
+  ],
+  "timeline": [],
+  "network": [
+    {
+      "target": "chikara-hikari",
+      "label": "Hikari",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 55
+    },
+    {
+      "target": "uzumaki-ikazuki",
+      "label": "Ikazuki",
+      "category": "Compagnonnage",
+      "x": 115,
+      "y": 155
+    },
+    {
+      "target": "chikara-manjiro",
+      "label": "Manjiro",
+      "category": "Antagonisme",
+      "x": 505,
+      "y": 155
+    },
+    {
+      "target": "kirishitan-azami",
+      "label": "Azami",
+      "category": "Compagnonnage",
+      "x": 105,
+      "y": 290
+    },
+    {
+      "target": "chikara-kuro",
+      "label": "Kuro",
+      "category": "Compagnonnage",
+      "x": 515,
+      "y": 290
+    },
+    {
+      "target": "kitto-nami",
+      "label": "Nami",
+      "category": "Compagnonnage",
+      "x": 115,
+      "y": 445
+    },
+    {
+      "target": "uzumaki-suzuna",
+      "label": "Suzuna",
+      "category": "Compagnonnage",
+      "x": 505,
+      "y": 445
+    },
+    {
+      "target": "chikara-jundo",
+      "label": "Jundo",
+      "category": "Antagonisme",
+      "x": 310,
+      "y": 550
+    }
+  ]
+}

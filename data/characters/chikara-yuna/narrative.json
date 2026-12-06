@@ -1,0 +1,102 @@
+{
+  "scores": {
+    "Construction du personnage": 8.4,
+    "Cohérence psychologique": 8.8,
+    "Évolution idéologique": 7.1,
+    "Profondeur psychologique": 8.5,
+    "Qualité des relations": 8.2,
+    "Complexité morale": 8.2,
+    "Originalité": 8.7,
+    "Symbolisme": 8.5,
+    "Qualité d’écriture": 8.1,
+    "Intégration au lore": 7.6,
+    "Impact narratif": 7.3,
+    "Construction de l’arc narratif à ce jour": 8.1
+  },
+  "scoreProvenance": "Appréciation provisoire des six sujets indexés et des scènes accessibles ; aucune pénalisation pour le nombre de RP ou l'absence de dénouement.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "Grandir seule et entrer dans le monde ninja",
+      "period": "Enfance, puis vers l’an -4 (13 ans)",
+      "description": "Enfance évoquée rétrospectivement ; mission de recherche d'un chat avec Suzuna.",
+      "rps": 1
+    },
+    {
+      "id": "II",
+      "label": "Apprendre les autres sans se reconnaître en eux",
+      "period": "Vers l’an 0 (17 ans)",
+      "description": "Ikazuki, Azami, observation des dirigeants, vente de cookies et rencontre de Manjiro.",
+      "rps": 4
+    },
+    {
+      "id": "III",
+      "label": "Éprouver le corps et affronter la violence",
+      "period": "An 0 (17 ans)",
+      "description": "Décès de Hikari déjà survenu, forêt brûlée, confrontation avec Manjiro et intervention de Nami.",
+      "rps": 1
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -4,
+      "values": {
+        "Imitation sociale": 7,
+        "Besoin d'autonomie": 6,
+        "Recherche du combat": null,
+        "Compréhension des émotions": 3
+      }
+    },
+    {
+      "era": "II",
+      "year": 0,
+      "values": {
+        "Imitation sociale": 9,
+        "Besoin d'autonomie": 8,
+        "Recherche du combat": 8,
+        "Compréhension des émotions": 3
+      }
+    }
+  ],
+  "diagrams": {
+    "imitation": {
+      "type": "flow",
+      "items": [
+        [
+          "Observer",
+          "Repérer les gestes, les mots et les réactions attendus"
+        ],
+        [
+          "Reproduire",
+          "Sourire, rire, remercier, paraître sage"
+        ],
+        [
+          "Se heurter à l'imprévu",
+          "Contact, colère, bienveillance ou deuil"
+        ],
+        [
+          "Revenir au concret",
+          "Questionner, fuir, combattre ou sentir la douleur"
+        ]
+      ]
+    },
+    "contraste": {
+      "type": "compare",
+      "items": [
+        [
+          "Hikari",
+          "Violence subie, indifférence déclarée au deuil"
+        ],
+        [
+          "La forêt",
+          "Destruction vécue comme intolérable"
+        ],
+        [
+          "Manjiro",
+          "La douleur réactive les souvenirs et provoque une colère explicite"
+        ]
+      ]
+    }
+  }
+}

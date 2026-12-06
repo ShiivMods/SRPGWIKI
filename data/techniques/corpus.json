@@ -194,6 +194,22 @@
       "added": 46,
       "newTechniques": 2,
       "parseErrors": []
+    },
+    {
+      "name": "Chikara Yuna",
+      "mode": "Archives RP JSON fournies",
+      "exportedAt": "2026-12-06T00:51:51.004Z",
+      "topics": 6,
+      "pages": 11,
+      "messages": 109,
+      "ownMessages": 33,
+      "indexAnchorsMissing": [],
+      "exportErrors": 3,
+      "exportComplete": false,
+      "declarations": 28,
+      "added": 3,
+      "newTechniques": 0,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -29391,6 +29407,39 @@
       "url": "https://shinobi-rpg.ovh/2195/p1/confrontation-inattendu.html#Msg24092",
       "year": null,
       "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Ikazuki",
+        "profileId": "1553"
+      },
+      "message": "36052",
+      "url": "https://shinobi-rpg.ovh/3314/p1/eh-oh-du-bateau-ouvert-a-tous.html#Msg36052",
+      "year": null,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Ikazuki",
+        "profileId": "1553"
+      },
+      "message": "36052",
+      "url": "https://shinobi-rpg.ovh/3314/p1/eh-oh-du-bateau-ouvert-a-tous.html#Msg36052",
+      "year": null,
+      "techniqueId": "842"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Ikazuki",
+        "profileId": "1553"
+      },
+      "message": "36577",
+      "url": "https://shinobi-rpg.ovh/3314/p3/eh-oh-du-bateau-ouvert-a-tous.html#Msg36577",
+      "year": null,
+      "techniqueId": "580"
     }
   ],
   "review": []

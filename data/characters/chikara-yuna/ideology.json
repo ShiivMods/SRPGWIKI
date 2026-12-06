@@ -1,0 +1,45 @@
+{
+  "current": {
+    "Humanisme": 3,
+    "Liberté": 7,
+    "Ordre": 3,
+    "Loyauté": 3,
+    "Pragmatisme": 5,
+    "Radicalisme": 6,
+    "Transcendance": null,
+    "Collectivisme": 3
+  },
+  "currentYear": 0,
+  "timeline": [
+    {
+      "era": "I",
+      "year": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Humanisme": null,
+        "Liberté": 5,
+        "Ordre": 5,
+        "Loyauté": null,
+        "Pragmatisme": 5,
+        "Radicalisme": null,
+        "Transcendance": null,
+        "Collectivisme": null
+      }
+    },
+    {
+      "era": "III",
+      "year": 0,
+      "dateStatus": "recoupee",
+      "values": {
+        "Humanisme": 3,
+        "Liberté": 7,
+        "Ordre": 3,
+        "Loyauté": 3,
+        "Pragmatisme": 5,
+        "Radicalisme": 6,
+        "Transcendance": null,
+        "Collectivisme": 3
+      }
+    }
+  ]
+}

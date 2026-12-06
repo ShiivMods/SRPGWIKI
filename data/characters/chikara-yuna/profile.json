@@ -1,0 +1,31 @@
+{
+  "id": "chikara-yuna",
+  "name": "Chikara Yuna",
+  "aliases": [],
+  "sex": "Féminin",
+  "age": "25 ans",
+  "height": "160 cm",
+  "weight": "46 kg",
+  "clan": "Chikara",
+  "affiliation": "Konoha · Inconnu",
+  "nindo": "Quand tu tombes, ca fait mal.",
+  "role": "Genin de Konoha dans les scènes antérieures au Kakusei",
+  "lifeStatus": "Sort après le Kakusei inconnu",
+  "status": "review",
+  "rpsStudied": 6,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1578/Chikara_Yuna",
+  "capabilities": [
+    [
+      "Affinités",
+      "Katon : Hitai no Jutsu (rang C)."
+    ],
+    [
+      "Taijutsu",
+      "Phase I, niveau Débutant ; Déplacement ninja (rang C)."
+    ],
+    [
+      "Autres compétences",
+      "Entraînement physique régulier, observation et imitation des comportements sociaux. Difficultés déclarées de concentration du chakra sous les pieds. Aucun don héréditaire Chikara démontré dans ce corpus."
+    ]
+  ]
+}

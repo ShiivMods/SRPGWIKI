@@ -1,0 +1,94 @@
+{
+  "topics": 6,
+  "pages": 11,
+  "messages": 109,
+  "authoredMessages": 98,
+  "ownMessages": 33,
+  "scope": "Six sujets indexés et tous les 33 messages attribués à Yuna examinés, avec les interventions contextuelles utiles ; 11 entrées sans auteur exclues du décompte narratif. Deux réponses successives d'Ikazuki présentent un contenu très proche. Export non complet : trois demandes de pages rejetées ; tous les liens d'ancrage de l'index sont néanmoins retrouvés. Aucune affirmation d'exhaustivité au-delà de l'archive.",
+  "indexAnchorsMissing": [],
+  "exportComplete": false,
+  "exportErrors": [
+    {
+      "topic": 3509,
+      "page": 3
+    },
+    {
+      "topic": 3408,
+      "page": 3
+    },
+    {
+      "topic": 3314,
+      "page": 5
+    }
+  ],
+  "exportedAt": "2026-12-06T00:51:51.004Z",
+  "audit": [
+    {
+      "id": "3369",
+      "title": "À la recherche du chat perdu",
+      "ownMessages": 1,
+      "messages": 2,
+      "pages": 1,
+      "contribution": "Premier rendez-vous de mission avec Uzumaki Suzuna ; l'âge FB affiché est de 13 ans. Aucun résultat de recherche attesté.",
+      "year": -4,
+      "dateStatus": "probable"
+    },
+    {
+      "id": "3314",
+      "title": "Eh oh ! Du bateau ! [Ouvert à tous]",
+      "ownMessages": 18,
+      "messages": 38,
+      "pages": 4,
+      "contribution": "Enfance et Hikari, rapport au contact, imitation, rencontre avec Ikazuki, chat errant. Deux messages successifs d'Ikazuki très proches ; erreur de pagination p5.",
+      "year": 0,
+      "dateStatus": "probable"
+    },
+    {
+      "id": "3335",
+      "title": "Un drôle de sentiment [LIBRE]",
+      "ownMessages": 5,
+      "messages": 9,
+      "pages": 1,
+      "contribution": "Rencontre avec Azami durant le passage de l'Okasan ; dissimulation du désir de combattre, alarme et mise en garde.",
+      "year": 0,
+      "dateStatus": "probable"
+    },
+    {
+      "id": "3383",
+      "title": "Une prise de pouvoir ?",
+      "ownMessages": 2,
+      "messages": 6,
+      "pages": 1,
+      "contribution": "Observation de Shimazu et Tensaï ; pas d'adhésion politique démontrée.",
+      "year": 0,
+      "dateStatus": "probable"
+    },
+    {
+      "id": "3408",
+      "title": "Le revirement d'un blondinet",
+      "ownMessages": 3,
+      "messages": 21,
+      "pages": 2,
+      "contribution": "Vente de cookies ; rencontre avec Manjiro et interruption fortuite d'une réunion ; erreur de pagination p3.",
+      "year": 0,
+      "dateStatus": "recoupee"
+    },
+    {
+      "id": "3509",
+      "title": "Entrainement enflammé",
+      "ownMessages": 4,
+      "messages": 22,
+      "pages": 2,
+      "contribution": "Mort de Hikari déjà rapportée, forêt brûlée, combat contre Manjiro, secours de Nami et Kuro ; erreur de pagination p3.",
+      "year": 0,
+      "dateStatus": "recoupee"
+    }
+  ],
+  "techniques": {
+    "ownDeclarations": 5,
+    "ownDistinctTechniques": 3,
+    "archiveDeclarations": 28,
+    "alreadyPresent": 25,
+    "added": 3
+  }
+}
