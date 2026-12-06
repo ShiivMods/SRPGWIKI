@@ -39,14 +39,15 @@ export function validateData(p,n,i,r,refs,method) {
     check(obj && typeof obj==='object'&&!Array.isArray(obj),'notes manquantes');
     for(const [k,v] of Object.entries(obj)) check(keys.includes(k)&&(v===null||isScore(v)),'note invalide : '+k);
   }
-  for(const [rows,keys] of [[i.timeline,method.axes],[n.psychology,null],[r.timeline,null]]){
+  for(const [rows,keys,kind] of [[i.timeline,method.axes,'idéologie'],[n.psychology,null,'psychologie'],[r.timeline,null,'relations']]){
     check(Array.isArray(rows),'chronologie invalide');
     for(const row of rows){
       check(Number.isInteger(row.year)||(typeof row.era==='string'&&row.era.trim()),'date ou ère nécessaire');
       check(row.values&&typeof row.values==='object','valeurs manquantes');
       for(const [k,v] of Object.entries(row.values)) check((!keys||keys.includes(k))&&(v===null||isScore(v)),'valeur chronologique invalide : '+k);
     }
-    annual(rows,keys||[...new Set(rows.flatMap(x=>Object.keys(x.values)))]);
+    try { annual(rows,keys||[...new Set(rows.flatMap(x=>Object.keys(x.values)))]); }
+    catch (error) { throw new Error(p.name+': '+kind+' : '+error.message,{cause:error}); }
   }
   check(Array.isArray(refs),'références invalides');
   check(Array.isArray(r.links),'relations invalides');

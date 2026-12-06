@@ -80,14 +80,15 @@
       }
     },
     {
-      "era": "II",
-      "year": -4,
+      "era": "II (an -4, première phase)",
+      "year": null,
       "values": {
         "Bienveillance active": 9,
         "Insouciance apparente": 9,
         "Devoir de protection": 6,
         "Disposition au sacrifice": 4
-      }
+      },
+      "historicalYear": -4
     },
     {
       "era": "III",
@@ -100,14 +101,15 @@
       }
     },
     {
-      "era": "IV",
-      "year": 0,
+      "era": "IV (an 0, première phase)",
+      "year": null,
       "values": {
         "Bienveillance active": 9,
         "Insouciance apparente": 3,
         "Devoir de protection": 10,
         "Disposition au sacrifice": 9
-      }
+      },
+      "historicalYear": 0
     },
     {
       "era": "V",

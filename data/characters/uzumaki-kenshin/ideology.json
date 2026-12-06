@@ -42,8 +42,8 @@
       }
     },
     {
-      "era": "II",
-      "year": -4,
+      "era": "II (an -4, première phase)",
+      "year": null,
       "dateStatus": "recoupee",
       "values": {
         "Humanisme": 9,
@@ -54,7 +54,8 @@
         "Radicalisme": 2,
         "Transcendance": 2,
         "Collectivisme": 7
-      }
+      },
+      "historicalYear": -4
     },
     {
       "era": "III",
@@ -72,8 +73,8 @@
       }
     },
     {
-      "era": "IV",
-      "year": 0,
+      "era": "IV (an 0, première phase)",
+      "year": null,
       "dateStatus": "recoupee",
       "values": {
         "Humanisme": 8,
@@ -84,7 +85,8 @@
         "Radicalisme": 7,
         "Transcendance": 3,
         "Collectivisme": 9
-      }
+      },
+      "historicalYear": 0
     },
     {
       "era": "V",

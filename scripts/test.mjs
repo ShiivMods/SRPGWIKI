@@ -174,3 +174,20 @@ test('les personnages à venir sont accessibles sans analyse ni statut de lectur
   assert.doesNotMatch(html,/chart-data|Note narrative générale|data-read-id=|id="capacites-connues"/);
  }
 });
+
+
+test('Kenshin conserve ses phases intra-annuelles sans doubler les points des graphiques',()=>{
+ const ideology=JSON.parse(readFileSync(new URL('../data/characters/uzumaki-kenshin/ideology.json',import.meta.url),'utf8'));
+ const narrative=JSON.parse(readFileSync(new URL('../data/characters/uzumaki-kenshin/narrative.json',import.meta.url),'utf8'));
+ for(const rows of [ideology.timeline,narrative.psychology]){
+  assert.equal(rows.length,7);
+  for(const [year,first,last] of [[-4,'II','III'],[0,'IV','V']]){
+   const earlier=rows.find(p=>p.historicalYear===year);
+   assert.ok(earlier && earlier.year===null && earlier.era.startsWith(first+' '));
+   const later=rows.filter(p=>p.year===year);
+   assert.equal(later.length,1);
+   assert.equal(later[0].era,last);
+   assert.deepEqual(annual(rows,Object.keys(later[0].values)).find(p=>p.year===year).values,later[0].values);
+  }
+ }
+});
