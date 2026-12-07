@@ -1,0 +1,412 @@
+{
+  "links": [
+    {
+      "target": "hattori-nokutisu",
+      "name": "Hattori Nokutisu",
+      "importance": 10,
+      "type": "Amour",
+      "description": "Jumeau, amour exclusif puis trahison affective, rupture et mort lors de leur duel."
+    },
+    {
+      "target": "hattori-haru",
+      "name": "Hattori Haru",
+      "importance": 10,
+      "type": "Famille",
+      "description": "Fils élevé seul ; son avenir et sa liberté de choix deviennent une priorité."
+    },
+    {
+      "target": "hattori-aiko",
+      "name": "Hattori Aïko",
+      "importance": 9.6,
+      "type": "Amitié",
+      "description": "Amie de jeunesse, complice de son émancipation puis partenaire d'escorte."
+    },
+    {
+      "target": "hattori-itsuke",
+      "name": "Itsuke",
+      "importance": 9.1,
+      "type": "Confiance",
+      "description": "Garde et domestique de la famille ; initiateur à l'élevage du Tokage, complice d'opérations secrètes."
+    },
+    {
+      "target": "hattori-chizue",
+      "name": "Hattori Chizue",
+      "importance": 9.5,
+      "type": "Loyauté",
+      "description": "Reine dont elle assure la garde et la stabilité politique."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 9.1,
+      "type": "Autorité",
+      "description": "Intendante, autorité contestée à propos de Hiroo et de la purification de Kumo."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9,
+      "type": "Alliance",
+      "description": "Okasan escortée puis sollicitée pour une rencontre secrète ; inquiétude commune."
+    },
+    {
+      "target": "hattori-atsuro",
+      "name": "Hattori Atsuro",
+      "importance": 9.3,
+      "type": "Antagonisme",
+      "description": "Manipulateur de la mission avec Miyu, recherché puis capturé par Shina."
+    },
+    {
+      "target": "hattori-miyu",
+      "name": "Hattori Miyu",
+      "importance": 8.6,
+      "type": "Compagnonnage",
+      "description": "Coéquipière dans l'affaire des Kemuri et de la patrouille ; désaccord sur le document détruit."
+    },
+    {
+      "target": "hattori-hiroo",
+      "name": "Hattori Hiroo",
+      "importance": 8.9,
+      "type": "Rivalité",
+      "description": "Limier considéré comme traître ; affrontement et désaccord avec l'Intendante."
+    },
+    {
+      "target": "hattori-nori",
+      "name": "Hattori Nori",
+      "importance": 8.3,
+      "type": "Compagnonnage",
+      "description": "Escorte et partenaire d'entraînement ; aide lors de la maîtrise du Shiden."
+    },
+    {
+      "target": "hattori-reika",
+      "name": "Hattori Reika",
+      "importance": 8.1,
+      "type": "Rivalité",
+      "description": "Coéquipière dont elle condamne les méthodes lors de la traque d'un Kaguya."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 8.7,
+      "type": "Loyauté",
+      "description": "Figure historique des Hattori ; sa captivité motive l'alliance secrète."
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "importance": 8.8,
+      "type": "Alliance",
+      "description": "Alliance tactique et désaccord philosophique sur le chakra, la souveraineté et la légitimité."
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Hidetakadan Borodari",
+      "importance": 8.5,
+      "type": "Opposition",
+      "description": "Souverain de Teikoku, considéré comme menace et usurpateur par Shina."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 8.2,
+      "type": "Loyauté",
+      "description": "Impératrice avant Kakusei ; ordres et autorité institutionnelle."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 7.5,
+      "type": "Compagnonnage",
+      "description": "Puissance reconnue, loyauté et réputation contestées pendant l'escorte."
+    },
+    {
+      "target": "kaguya-gin",
+      "name": "Kaguya Gin",
+      "importance": 7.7,
+      "type": "Rencontre",
+      "description": "Kirijin épargné malgré les ordres d'arrestation ; illustration du refus du génocide."
+    },
+    {
+      "target": "miwaku-law",
+      "name": "Miwaku Law",
+      "importance": 7,
+      "type": "Compagnonnage",
+      "description": "Rencontre lors de la prise en charge d'Atsuro."
+    },
+    {
+      "target": "gaikotsu-kioko",
+      "name": "Gaikotsu Kioko",
+      "importance": 6.5,
+      "type": "Compagnonnage",
+      "description": "Présente lors de la rencontre avec Hidemi et au rassemblement de l'armée."
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "importance": 6.5,
+      "type": "Mission",
+      "description": "Sœur de Kazuko recherchée lors de la mission à Konoha."
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "importance": 6,
+      "type": "Mission",
+      "description": "Interlocutrice de la délégation à Konoha."
+    },
+    {
+      "target": "kitto-jiken",
+      "name": "Kitto Jiken",
+      "importance": 6,
+      "type": "Mission",
+      "description": "Intervient durant la mission de la délégation à Konoha."
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "importance": 6,
+      "type": "Mission",
+      "description": "Intervient durant la mission diplomatique de Kazuko."
+    },
+    {
+      "target": "chikara-tensai",
+      "name": "Chikara Tensaï",
+      "importance": 6,
+      "type": "Mission",
+      "description": "Intervient durant la mission diplomatique de Kazuko."
+    },
+    {
+      "target": "kirishitan-yushiro",
+      "name": "Kirishitan Yushiro",
+      "importance": 6,
+      "type": "Mission",
+      "description": "Intervient lors de la mission diplomatique à Konoha."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille et attachements",
+      "targets": [
+        "hattori-nokutisu",
+        "hattori-haru",
+        "hattori-aiko",
+        "hattori-itsuke"
+      ]
+    },
+    {
+      "label": "Kumo, autorités et alliances",
+      "targets": [
+        "hattori-chizue",
+        "hattori-hidemi",
+        "miwaku-kazuko",
+        "hattori-masashi",
+        "kitto-kyoko",
+        "hidetakadan-borodari",
+        "hattori-shizuka"
+      ]
+    },
+    {
+      "label": "Missions et oppositions",
+      "targets": [
+        "hattori-atsuro",
+        "hattori-miyu",
+        "hattori-hiroo",
+        "hattori-nori",
+        "hattori-reika",
+        "miwaku-genichi",
+        "kaguya-gin",
+        "miwaku-law",
+        "gaikotsu-kioko",
+        "miwaku-kohana",
+        "kitto-nami",
+        "kitto-jiken",
+        "chikara-manjiro",
+        "chikara-tensai",
+        "kirishitan-yushiro"
+      ]
+    }
+  ],
+  "network": [
+    {
+      "target": "hattori-nokutisu",
+      "label": "Nokutisu",
+      "category": "Affectif",
+      "x": 80,
+      "y": 55
+    },
+    {
+      "target": "hattori-haru",
+      "label": "Haru",
+      "category": "Affectif",
+      "x": 235,
+      "y": 55
+    },
+    {
+      "target": "hattori-aiko",
+      "label": "Aïko",
+      "category": "Affectif",
+      "x": 385,
+      "y": 55
+    },
+    {
+      "target": "hattori-itsuke",
+      "label": "Itsuke",
+      "category": "Fondateur",
+      "x": 540,
+      "y": 55
+    },
+    {
+      "target": "hattori-chizue",
+      "label": "Chizue",
+      "category": "Fondateur",
+      "x": 80,
+      "y": 150
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Idéologique",
+      "x": 540,
+      "y": 150
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Compagnonnage",
+      "x": 80,
+      "y": 250
+    },
+    {
+      "target": "hattori-atsuro",
+      "label": "Atsuro",
+      "category": "Antagonisme",
+      "x": 540,
+      "y": 250
+    },
+    {
+      "target": "hattori-miyu",
+      "label": "Miyu",
+      "category": "Compagnonnage",
+      "x": 80,
+      "y": 380
+    },
+    {
+      "target": "hattori-hiroo",
+      "label": "Hiroo",
+      "category": "Antagonisme",
+      "x": 540,
+      "y": 380
+    },
+    {
+      "target": "hattori-nori",
+      "label": "Nori",
+      "category": "Compagnonnage",
+      "x": 80,
+      "y": 480
+    },
+    {
+      "target": "hattori-reika",
+      "label": "Reika",
+      "category": "Idéologique",
+      "x": 540,
+      "y": 480
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Fondateur",
+      "x": 80,
+      "y": 565
+    },
+    {
+      "target": "kitto-kyoko",
+      "label": "Kyoko",
+      "category": "Idéologique",
+      "x": 235,
+      "y": 565
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "label": "Borodari",
+      "category": "Antagonisme",
+      "x": 385,
+      "y": 565
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Fondateur",
+      "x": 540,
+      "y": 565
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "year": -14,
+      "values": {
+        "Hattori Nokutisu": 10,
+        "Hattori Aïko": 9.5,
+        "Itsuke": 9
+      },
+      "dateStatus": "probable"
+    },
+    {
+      "era": "II",
+      "year": -9,
+      "values": {
+        "Hattori Nokutisu": 10,
+        "Hattori Aïko": 9.5,
+        "Hattori Nori": 8.3,
+        "Hattori Reika": 8
+      },
+      "dateStatus": "probable"
+    },
+    {
+      "era": "III",
+      "year": -4,
+      "values": {
+        "Hattori Nokutisu": 10,
+        "Hattori Aïko": 9.5,
+        "Itsuke": 9.2,
+        "Hattori Miyu": 8.6,
+        "Hattori Atsuro": 8.5
+      },
+      "dateStatus": "probable"
+    },
+    {
+      "era": "IV",
+      "historicalYear": 0,
+      "values": {
+        "Hattori Nokutisu": 9.5,
+        "Hattori Atsuro": 9.3,
+        "Hattori Hidemi": 9.1,
+        "Hattori Hiroo": 8.9,
+        "Miwaku Kazuko": 9
+      },
+      "dateStatus": "probable"
+    },
+    {
+      "era": "V",
+      "year": 0,
+      "values": {
+        "Hattori Nokutisu": 10,
+        "Hattori Hidemi": 9.1
+      },
+      "dateStatus": "probable"
+    },
+    {
+      "era": "VI",
+      "year": 8,
+      "values": {
+        "Hattori Haru": 10,
+        "Hattori Chizue": 9.5,
+        "Hattori Masashi": 8.7,
+        "Kitto Kyoko": 8.8,
+        "Hidetakadan Borodari": 8.5
+      },
+      "dateStatus": "recoupee"
+    }
+  ],
+  "networkNote": "16 relations structurantes représentées. Les autres liens sont recensés dans les groupes. Les cibles sans fiche ne constituent pas des pages fictives."
+}
