@@ -1,0 +1,162 @@
+{
+  "topics": 16,
+  "pages": 37,
+  "messages": 380,
+  "exportComplete": false,
+  "exportErrors": 9,
+  "indexAnchorsMissing": [],
+  "exportedAt": "2026-12-06T00:36:23.101Z",
+  "scope": "Registre reconstitué à partir des index et statistiques de l'export original. Les identifiants concordent avec les références du Wiki. La pagination rejetée reste non certifiée ; le contenu intégral et les contributions individuelles ne sont pas revalidés par ce contrôle.",
+  "retrievalErrors": [
+    {
+      "url": "/3524/p4/savoir-s-affirmer.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3509/p3/entrainement-enflamme.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3318/p6/visite-de-tonton-kenshin.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3303/p4/une-convalescence-a-envisager.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3179/p3/un-moment-de-doute.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3138/p3/un-nouveau-jour.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2918/p4/liberte.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2084/p3/des-evenements-suspects.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2195/p3/confrontation-inattendu.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    }
+  ],
+  "audit": [
+    {
+      "id": "2078",
+      "title": "Des Genins prometteurs",
+      "year": null,
+      "era": "I",
+      "exportErrors": 0
+    },
+    {
+      "id": "2084",
+      "title": "Des évènements suspects",
+      "year": null,
+      "era": "I",
+      "exportErrors": 1
+    },
+    {
+      "id": "2100",
+      "title": "Consultation en cachette",
+      "year": null,
+      "era": "I",
+      "exportErrors": 0
+    },
+    {
+      "id": "2195",
+      "title": "Confrontation inattendu",
+      "year": null,
+      "era": "I",
+      "exportErrors": 1
+    },
+    {
+      "id": "2886",
+      "title": "Après un terrible cauchemar...",
+      "year": null,
+      "era": "II",
+      "exportErrors": 0
+    },
+    {
+      "id": "2918",
+      "title": "Liberté !",
+      "year": null,
+      "era": "II",
+      "exportErrors": 1
+    },
+    {
+      "id": "3052",
+      "title": "Step by step",
+      "year": null,
+      "era": "III",
+      "exportErrors": 0
+    },
+    {
+      "id": "3138",
+      "title": "Un nouveau jour",
+      "year": null,
+      "era": "III",
+      "exportErrors": 1
+    },
+    {
+      "id": "3179",
+      "title": "Un moment de doute.",
+      "year": null,
+      "era": "III",
+      "exportErrors": 1
+    },
+    {
+      "id": "3303",
+      "title": "Une convalescence à envisager",
+      "year": 0,
+      "era": "IV",
+      "exportErrors": 1
+    },
+    {
+      "id": "3318",
+      "title": "Visite de tonton Kenshin",
+      "year": null,
+      "era": "IV",
+      "exportErrors": 1
+    },
+    {
+      "id": "3380",
+      "title": "Un grain de riz",
+      "year": null,
+      "era": "IV",
+      "exportErrors": 0
+    },
+    {
+      "id": "3433",
+      "title": "Mission rang C : Espionner | P1",
+      "year": 0,
+      "era": "IV",
+      "exportErrors": 0
+    },
+    {
+      "id": "3509",
+      "title": "Entrainement enflammé",
+      "year": 0,
+      "era": "IV",
+      "exportErrors": 1
+    },
+    {
+      "id": "3524",
+      "title": "Savoir s'affirmer",
+      "year": 0,
+      "era": "IV",
+      "exportErrors": 1
+    },
+    {
+      "id": "3619",
+      "title": "Libération de Miyuka",
+      "year": 8,
+      "era": "V",
+      "exportErrors": 0
+    }
+  ]
+}
