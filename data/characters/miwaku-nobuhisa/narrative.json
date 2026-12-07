@@ -1,0 +1,226 @@
+{
+  "scores": {
+    "Construction du personnage": 9.2,
+    "Cohérence psychologique": 9.1,
+    "Évolution idéologique": 8.8,
+    "Profondeur psychologique": 9,
+    "Qualité des relations": 9.3,
+    "Complexité morale": 9.5,
+    "Originalité": 9,
+    "Symbolisme": 8.8,
+    "Qualité d’écriture": 8.2,
+    "Intégration au lore": 9.2,
+    "Impact narratif": 8.8,
+    "Construction de l’arc narratif à ce jour": 9
+  },
+  "scoreProvenance": "Évaluation initiale provisoire, fondée sur les scènes disponibles. Les courbes sont interprétatives, non des mesures objectives ; années antérieures estimées.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "Une enfance entre deux familles",
+      "period": "Vers -21 à -16",
+      "description": "Une enfance entre deux familles",
+      "rps": 3
+    },
+    {
+      "id": "II",
+      "label": "Première mission et première revanche",
+      "period": "Vers -11",
+      "description": "Première mission et première revanche",
+      "rps": 1
+    },
+    {
+      "id": "III",
+      "label": "Premiers contacts et alternatives au quartier des plaisirs",
+      "period": "Vers -6",
+      "description": "Premiers contacts et alternatives au quartier des plaisirs",
+      "rps": 2
+    },
+    {
+      "id": "IV",
+      "label": "L'Ombre Blanche : apprentissage adulte et renseignement",
+      "period": "Vers -5",
+      "description": "L'Ombre Blanche : apprentissage adulte et renseignement",
+      "rps": 23
+    },
+    {
+      "id": "V",
+      "label": "La lutte contre les menaces intérieures",
+      "period": "Vers -5",
+      "description": "La lutte contre les menaces intérieures",
+      "rps": 14
+    },
+    {
+      "id": "VI",
+      "label": "Du pouvoir intérieur à l'infiltration extérieure",
+      "period": "Vers -4",
+      "description": "Du pouvoir intérieur à l'infiltration extérieure",
+      "rps": 7
+    },
+    {
+      "id": "VII",
+      "label": "Au cœur de la guerre et du Kakusei",
+      "period": "An 0",
+      "description": "Au cœur de la guerre et du Kakusei",
+      "rps": 2
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -21,
+      "dateStatus": "probable",
+      "values": {
+        "Attachement à Yūhei": 7,
+        "Besoin de reconnaissance": 7,
+        "Maîtrise sociale": 2,
+        "Impulsivité": 4,
+        "Cruauté assumée": 1
+      }
+    },
+    {
+      "era": "I",
+      "year": -17,
+      "dateStatus": "probable",
+      "values": {
+        "Attachement à Yūhei": 9,
+        "Besoin de reconnaissance": 9,
+        "Maîtrise sociale": 4,
+        "Impulsivité": 5,
+        "Cruauté assumée": 2
+      }
+    },
+    {
+      "era": "I",
+      "year": -16,
+      "dateStatus": "probable",
+      "values": {
+        "Attachement à Yūhei": 10,
+        "Besoin de reconnaissance": 9,
+        "Maîtrise sociale": 4,
+        "Impulsivité": 8,
+        "Cruauté assumée": 3
+      }
+    },
+    {
+      "era": "II",
+      "year": -11,
+      "dateStatus": "probable",
+      "values": {
+        "Attachement à Yūhei": 10,
+        "Besoin de reconnaissance": 9,
+        "Maîtrise sociale": 6,
+        "Impulsivité": 6,
+        "Cruauté assumée": 6
+      }
+    },
+    {
+      "era": "III",
+      "year": -6,
+      "dateStatus": "probable",
+      "values": {
+        "Attachement à Yūhei": 9,
+        "Besoin de reconnaissance": 7,
+        "Maîtrise sociale": 8,
+        "Impulsivité": 5,
+        "Cruauté assumée": 4
+      }
+    },
+    {
+      "era": "IV",
+      "year": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Attachement à Yūhei": 10,
+        "Besoin de reconnaissance": 8,
+        "Maîtrise sociale": 9,
+        "Impulsivité": 7,
+        "Cruauté assumée": 5
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Attachement à Yūhei": 10,
+        "Besoin de reconnaissance": 8,
+        "Maîtrise sociale": 9,
+        "Impulsivité": 9,
+        "Cruauté assumée": 9
+      }
+    },
+    {
+      "era": "VI",
+      "year": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Attachement à Yūhei": 10,
+        "Besoin de reconnaissance": 8,
+        "Maîtrise sociale": 9,
+        "Impulsivité": 6,
+        "Cruauté assumée": 6
+      }
+    },
+    {
+      "era": "VII",
+      "year": 0,
+      "dateStatus": "recoupee",
+      "values": {
+        "Attachement à Yūhei": 9,
+        "Besoin de reconnaissance": 7,
+        "Maîtrise sociale": 10,
+        "Impulsivité": 3,
+        "Cruauté assumée": 5
+      }
+    }
+  ],
+  "diagrams": {
+    "attachment": {
+      "type": "flow",
+      "items": [
+        [
+          "Rejet familial",
+          "Pauvreté et naissance stigmatisée"
+        ],
+        [
+          "Protection de Yūhei",
+          "Place à mériter au manoir"
+        ],
+        [
+          "Renseignement",
+          "Utilité, reconnaissance et indépendance relative"
+        ],
+        [
+          "Défense de l'Empire",
+          "Loyauté et reproduction de l'ordre"
+        ],
+        [
+          "Infiltration",
+          "Séparation et identité empruntée"
+        ]
+      ]
+    },
+    "contradictions": {
+      "type": "compare",
+      "items": [
+        [
+          "Liberté",
+          "Refus affiché des castes"
+        ],
+        [
+          "Contrôle",
+          "Liberté factice acceptée pour le clan"
+        ],
+        [
+          "Sollicitude",
+          "Protection des proches et exploités"
+        ],
+        [
+          "Cruauté",
+          "Manipulation et violence assumée"
+        ]
+      ]
+    }
+  }
+}
