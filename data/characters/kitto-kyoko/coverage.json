@@ -588,5 +588,79 @@
       "reference": "https://shinobi-rpg.ovh/3664/p1/la-reponse-de-l-empire.html",
       "coverage": "indexé et référencé ; lecture intégrale à confirmer"
     }
-  ]
+  ],
+  "editorialAudit": {
+    "date": "2026-12-07",
+    "branch": "dev",
+    "status": "partiel : contrôle éditorial et sondages de sources, pas de relecture exhaustive",
+    "distinctReferenceIds": 83,
+    "distinctBiographyIds": 83,
+    "anchorOccurrences": 299,
+    "eraCounts": [
+      {
+        "id": "I",
+        "rps": 4
+      },
+      {
+        "id": "II",
+        "rps": 27
+      },
+      {
+        "id": "III",
+        "rps": 17
+      },
+      {
+        "id": "IV",
+        "rps": 8
+      },
+      {
+        "id": "V",
+        "rps": 4
+      },
+      {
+        "id": "VI",
+        "rps": 11
+      },
+      {
+        "id": "VII",
+        "rps": 4
+      },
+      {
+        "id": "VIII",
+        "rps": 8
+      }
+    ],
+    "eraAssignmentNote": "2926 est affecté à III, 3564 à VI, malgré leurs rappels dans les ères précédentes ; une seule affectation par RP.",
+    "sourceChecks": [
+      {
+        "topic": "3439",
+        "scope": "extrait de l'échange avec Itsuki sur la culpabilité et la vie ordinaire"
+      },
+      {
+        "topic": "3638",
+        "scope": "message 39339, transmission choisie et liberté de disposer de l'arme"
+      },
+      {
+        "topic": "3599",
+        "scope": "message de Masashi sur la divergence de leurs projets et la bague"
+      },
+      {
+        "topic": "3643",
+        "scope": "extraits des visions et de la réflexion finale de Kyoko, dont message 39482"
+      }
+    ],
+    "chartRestoration": {
+      "fromCommit": "507d30539bc03da50457a44a5fc22c790f1536b2",
+      "psychologyPoints": 12,
+      "earlyPoints": 6,
+      "ideologyPoints": 12,
+      "notes": "Valeurs historiques restaurées, sans renotation."
+    },
+    "limitations": [
+      "Export original de 20 753 352 octets indexé, mais copie brute non autorisée ; seules des portions ont pu être consultées.",
+      "Concordance des trois ensembles internes, pas une nouvelle comparaison indépendante avec l'index officiel.",
+      "Les liens ajoutés hors des sondages s'appuient sur la biographie existante ; ne constituent pas une preuve de lecture intégrale.",
+      "Build, tests et rendu navigateur non exécutés : accès réseau au dépôt depuis le conteneur indisponible."
+    ]
+  }
 }
