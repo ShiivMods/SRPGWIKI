@@ -10,7 +10,7 @@
       "target": "hattori-hiroo",
       "name": "Hattori Hiroo",
       "importance": 9.8,
-      "description": "Ancien adversaire devenu mentor et partenaire ; le sauve et se retrouve avec lui en situation de désertion."
+      "description": "Ancien adversaire devenu mentor et partenaire ; le sauve et se retrouve avec lui en situation de désertion. Law affirme lui accorder la plus grande considération après l'Okasan (3391)."
     },
     {
       "target": "miwaku-azamuku",
@@ -46,7 +46,7 @@
       "target": "hattori-shizuka",
       "name": "Hattori Shizuka",
       "importance": 8.9,
-      "description": "Impératrice qu'il apprécie malgré son ressentiment envers d'autres dirigeants."
+      "description": "D'abord inquiétante pour le clan (3296), puis admirée et jugée plus stratégique et conciliante que Masashi (3334)."
     },
     {
       "target": "miwaku-nobuhisa",
@@ -94,7 +94,7 @@
       "target": "kaguya-kaiya",
       "name": "Kaguya Kaiya",
       "importance": 7.4,
-      "description": "Confrontation et contacts dans la zone industrielle."
+      "description": "Law l'aide sincèrement et affirme que les Kirijins de Kumo appartiennent à sa communauté ; il refuse une dette en retour (2801)."
     },
     {
       "target": "kaguya-shin",
@@ -113,6 +113,36 @@
       "name": "Hattori Masashi",
       "importance": 8.3,
       "description": "Présence associée à l'épisode de dépossession dans les souvenirs de Law."
+    },
+    {
+      "target": "hattori-kazuki",
+      "name": "Hattori Kazuki",
+      "importance": 5.2,
+      "description": "Aborde Law au printemps ; celui-ci lui donne son prénom en omettant son clan (3013)."
+    },
+    {
+      "target": "hattori-fusamune",
+      "name": "Hattori Fusamune",
+      "importance": 5.8,
+      "description": "Client du bar ; leur échange illustre le professionnalisme acquis par Lewis (2785)."
+    },
+    {
+      "target": "hattori-urushi",
+      "name": "Hattori Urushi",
+      "importance": 5.8,
+      "description": "Law la rassure et lui présente le bar (2834)."
+    },
+    {
+      "target": "hattori-rima",
+      "name": "Hattori Rima",
+      "importance": 6.4,
+      "description": "Personne à retrouver lors du sauvetage, dont Law reconnaît ne pouvoir assurer seul la protection (3216)."
+    },
+    {
+      "target": "hattori-kuraso",
+      "name": "Hattori Kuraso",
+      "importance": 6.2,
+      "description": "Willston est son suppléant selon le souvenir de Law ; Kuraso est associé au sauvetage de Kazuko et Kohana (3391)."
     }
   ],
   "groups": [
@@ -156,7 +186,8 @@
     {
       "label": "Alliance",
       "targets": [
-        "miwaku-soshi"
+        "miwaku-soshi",
+        "hattori-rima"
       ]
     },
     {
@@ -170,7 +201,10 @@
       "label": "Rencontre",
       "targets": [
         "hattori-reika",
-        "kaguya-kaiya"
+        "kaguya-kaiya",
+        "hattori-kazuki",
+        "hattori-fusamune",
+        "hattori-urushi"
       ]
     },
     {
@@ -183,6 +217,12 @@
       "label": "Hiérarchie / conflit",
       "targets": [
         "hattori-masashi"
+      ]
+    },
+    {
+      "label": "Lien indirect",
+      "targets": [
+        "hattori-kuraso"
       ]
     }
   ],
@@ -280,127 +320,162 @@
       "target": "hattori-hiroo",
       "label": "Hiroo",
       "category": "Mentorat / protection",
-      "x": 386.3043752631006,
-      "y": 87.73294820035085
+      "x": 371,
+      "y": 83
     },
     {
       "target": "miwaku-azamuku",
       "label": "Azamuku",
       "category": "Mentorat / rupture",
-      "x": 454.33998748207193,
-      "y": 124.55198029184751
+      "x": 428,
+      "y": 106
     },
     {
       "target": "willston",
       "label": "Willston",
       "category": "Mentorat / protection",
-      "x": 506.7341223916942,
-      "y": 181.4671828412297
+      "x": 476,
+      "y": 144
     },
     {
       "target": "hattori-hidemi",
       "label": "Hidemi",
       "category": "Conflit",
-      "x": 537.8090624957426,
-      "y": 252.31091052191218
+      "x": 514,
+      "y": 192
     },
     {
       "target": "miwaku-kohana",
       "label": "Kohana",
       "category": "Affection / clan",
-      "x": 544.1973558565674,
-      "y": 329.40614618599807
+      "x": 537,
+      "y": 249
     },
     {
       "target": "gaikotsu-kioko",
       "label": "Kioko",
       "category": "Conflit",
-      "x": 525.2067317639385,
-      "y": 404.3984247934478
+      "x": 545,
+      "y": 310
     },
     {
       "target": "hattori-shizuka",
       "label": "Shizuka",
       "category": "Hiérarchie / confiance",
-      "x": 482.895119008186,
-      "y": 469.1611693320491
+      "x": 537,
+      "y": 371
     },
     {
       "target": "miwaku-nobuhisa",
       "label": "Nobuhisa",
       "category": "Affection / clan",
-      "x": 421.8476373637123,
-      "y": 516.676331533525
+      "x": 514,
+      "y": 427
     },
     {
       "target": "hattori-ashura",
       "label": "Ashura",
       "category": "Conflit",
-      "x": 348.6797287159725,
-      "y": 541.7949062996397
+      "x": 476,
+      "y": 476
     },
     {
       "target": "miwaku-soshi",
       "label": "Soshi",
       "category": "Alliance",
-      "x": 271.32027128402757,
-      "y": 541.7949062996397
+      "x": 428,
+      "y": 514
     },
     {
       "target": "hattori-nokutisu",
       "label": "Nokutisu",
       "category": "Conflit",
-      "x": 198.15236263628782,
-      "y": 516.676331533525
+      "x": 371,
+      "y": 537
     },
     {
       "target": "miwaku-kagero",
       "label": "Kagero",
       "category": "Protection",
-      "x": 137.10488099181407,
-      "y": 469.16116933204916
+      "x": 310,
+      "y": 545
     },
     {
       "target": "hattori-reika",
       "label": "Reika",
       "category": "Rencontre",
-      "x": 94.79326823606146,
-      "y": 404.3984247934477
+      "x": 249,
+      "y": 537
     },
     {
       "target": "miwaku-iwata",
       "label": "Iwata",
       "category": "Affection / clan",
-      "x": 75.80264414343259,
-      "y": 329.4061461859982
+      "x": 193,
+      "y": 514
     },
     {
       "target": "kaguya-kaiya",
       "label": "Kaiya",
       "category": "Rencontre",
-      "x": 82.19093750425733,
-      "y": 252.3109105219123
+      "x": 144,
+      "y": 476
     },
     {
       "target": "kaguya-shin",
       "label": "Shin",
       "category": "Protection",
-      "x": 113.26587760830574,
-      "y": 181.46718284122974
+      "x": 106,
+      "y": 428
     },
     {
       "target": "hattori-shina",
       "label": "Shina",
       "category": "Méfiance",
-      "x": 165.66001251792818,
-      "y": 124.55198029184743
+      "x": 83,
+      "y": 371
     },
     {
       "target": "hattori-masashi",
       "label": "Masashi",
       "category": "Hiérarchie / conflit",
-      "x": 233.69562473689933,
-      "y": 87.73294820035085
+      "x": 75,
+      "y": 310
+    },
+    {
+      "target": "hattori-kazuki",
+      "label": "Kazuki",
+      "category": "Rencontre",
+      "x": 83,
+      "y": 249
+    },
+    {
+      "target": "hattori-fusamune",
+      "label": "Fusamune",
+      "category": "Rencontre",
+      "x": 106,
+      "y": 192
+    },
+    {
+      "target": "hattori-urushi",
+      "label": "Urushi",
+      "category": "Rencontre",
+      "x": 144,
+      "y": 144
+    },
+    {
+      "target": "hattori-rima",
+      "label": "Rima",
+      "category": "Alliance",
+      "x": 192,
+      "y": 106
+    },
+    {
+      "target": "hattori-kuraso",
+      "label": "Kuraso",
+      "category": "Lien indirect",
+      "x": 249,
+      "y": 83
     }
   ]
 }
