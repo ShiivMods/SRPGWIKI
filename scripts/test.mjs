@@ -367,3 +367,20 @@ test('Saru, invocation de Kenshin, ne renvoie pas à Red Monkey',()=>{
  assert.match(local,/<p>Saru et <a href="\/personnages\/red-monkey\/">Red Monkey<\/a><\/p>/);
  assert.match(markdown('Saru',[red,k],'miwaku-soshi').html,/<a href="\/personnages\/red-monkey\/">Saru<\/a>/);
 });
+
+test('le Système Impérial est accessible et ses schémas sont rendus',()=>{
+ const html=readFileSync(new URL('../dist/systeme-imperial/index.html',import.meta.url),'utf8');
+ const home=readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');
+ assert.match(home,/href="\/systeme-imperial\//);
+ assert.match(html,/href="\/systeme-imperial\/" aria-current="page"/);
+ assert.match(html,/<h1>Système Impérial<\/h1>/);
+ assert.match(html,/id="les-cinq-ministeres"/);
+ assert.match(html,/id="le-vote-et-le-droit-de-veto"/);
+ assert.match(html,/href="#les-magistrats"/);
+ assert.match(html,/href="\/personnages\/mikito-tan\//);
+ assert.match(html,/href="\/personnages\/hidetakadan-borodari\//);
+ assert.match(html,/href="https:\/\/shinobi-rpg\.ovh\/3650\/p1\/l-assemblee-en-crise\.html#msg39357"/);
+ assert.equal((html.match(/<figure class="editorial-diagram">/g)||[]).length,3);
+ assert.doesNotMatch(html,/data-viz="imperial-/);
+ assert.match(html,/ratification non montrée/);
+});
