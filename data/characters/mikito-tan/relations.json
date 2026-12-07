@@ -10,25 +10,25 @@
       "target": "chikara-saori",
       "name": "Chikara Saori",
       "importance": 9.4,
-      "description": "Partenaire de mission ; sacrifice de mémoire et confiance progressivement reconnue"
+      "description": "Partenaire de mission ; sacrifice de mémoire, confiance de Tan et interrogations persistantes de Saori."
     },
     {
       "target": "uzumaki-miyuka",
       "name": "Uzumaki Miyuka",
       "importance": 9.5,
-      "description": "Ancienne connaissance, protégée puis libérée ; opposition sur le prix de la paix"
+      "description": "Ancienne connaissance ; convictions divergentes, respect du choix et protection d'une proche de Kyoko."
     },
     {
       "target": "hidetakadan-borodari",
       "name": "Hidetakadan Borodari",
       "importance": 9,
-      "description": "Souverain et fondement de l'autorité ministérielle ; loyauté politique"
+      "description": "Souverain, autorité ministérielle et savoir sur le chakra ; fidélité politique et défense de son image publique."
     },
     {
       "target": "akiba-kaido",
       "name": "Akiba Kaïdo",
       "importance": 9.1,
-      "description": "Ministre des États-Civils, double veto et compromis politique"
+      "description": "Ministre des États-Civils ; s'oppose à l'exécution des impériaux et à la destitution de Tan, compromis et faveur à rendre."
     },
     {
       "target": "uzumaki-kimino",
@@ -113,93 +113,93 @@
     {
       "target": "kitto-kyoko",
       "label": "Kyoko",
-      "category": "Fidélités et confiance",
-      "x": 310,
-      "y": 80
+      "category": "Fondateur",
+      "x": 80,
+      "y": 55
     },
     {
       "target": "chikara-saori",
       "label": "Saori",
-      "category": "Fidélités et confiance",
-      "x": 415,
-      "y": 106
+      "category": "Compagnonnage",
+      "x": 235,
+      "y": 55
     },
     {
       "target": "uzumaki-miyuka",
       "label": "Miyuka",
-      "category": "Fidélités et confiance",
-      "x": 495,
-      "y": 177
+      "category": "Idéologique",
+      "x": 385,
+      "y": 55
     },
     {
       "target": "hidetakadan-borodari",
       "label": "Borodari",
-      "category": "Empire et arbitrage",
-      "x": 533,
-      "y": 278
+      "category": "Fondateur",
+      "x": 540,
+      "y": 55
     },
     {
       "target": "akiba-kaido",
       "label": "Kaïdo",
-      "category": "Empire et arbitrage",
-      "x": 520,
-      "y": 385
+      "category": "Compagnonnage",
+      "x": 80,
+      "y": 155
     },
     {
       "target": "uzumaki-kimino",
       "label": "Kimino",
-      "category": "Opposition et recherche",
-      "x": 459,
-      "y": 473
+      "category": "Antagonisme",
+      "x": 540,
+      "y": 155
     },
     {
       "target": "kitto-kotaro",
       "label": "Kotaro",
-      "category": "Opposition et recherche",
-      "x": 364,
-      "y": 523
+      "category": "Idéologique",
+      "x": 80,
+      "y": 265
     },
     {
       "target": "miwaku-kohana",
       "label": "Kohana",
-      "category": "Fidélités et confiance",
-      "x": 256,
-      "y": 523
+      "category": "Compagnonnage",
+      "x": 540,
+      "y": 265
     },
     {
       "target": "uzumaki-shimazu",
       "label": "Shimazu",
-      "category": "Opposition et recherche",
-      "x": 161,
-      "y": 473
+      "category": "Compagnonnage",
+      "x": 80,
+      "y": 380
     },
     {
       "target": "chikara-shirona",
       "label": "Shirona",
-      "category": "Empire et arbitrage",
-      "x": 100,
-      "y": 385
+      "category": "Compagnonnage",
+      "x": 540,
+      "y": 380
     },
     {
       "target": "chikara-kuro",
       "label": "Kuro",
-      "category": "Empire et arbitrage",
-      "x": 87,
-      "y": 278
+      "category": "Compagnonnage",
+      "x": 80,
+      "y": 490
     },
     {
       "target": "gaikotsu-mai",
       "label": "Mai",
-      "category": "Empire et arbitrage",
-      "x": 125,
-      "y": 177
+      "category": "Compagnonnage",
+      "x": 310,
+      "y": 555
     },
     {
       "target": "byakuren-renzo",
       "label": "Renzō",
-      "category": "Empire et arbitrage",
-      "x": 205,
-      "y": 106
+      "category": "Compagnonnage",
+      "x": 540,
+      "y": 490
     }
   ],
   "timeline": [
@@ -225,7 +225,6 @@
     },
     {
       "era": "III",
-      "historicalYear": 8,
       "values": {
         "Kitto Kyoko": 10,
         "Chikara Saori": 9.4,
@@ -233,7 +232,8 @@
         "Kitto Kotaro": 8.8,
         "Miwaku Kohana": 7.5,
         "Uzumaki Shimazu": 6.5
-      }
+      },
+      "year": 8
     }
   ]
 }
