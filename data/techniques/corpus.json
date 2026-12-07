@@ -387,6 +387,23 @@
       "addedOwn": 94,
       "newTechniques": 3,
       "parseErrors": []
+    },
+    {
+      "name": "Mikito Tan",
+      "mode": "Archive RP JSON fournie - déclarations du compte 1794 uniquement",
+      "exportedAt": "2026-12-07T15:43:52.974Z",
+      "topics": 5,
+      "pages": 5,
+      "messages": 31,
+      "ownMessages": 18,
+      "indexAnchorsMissing": [],
+      "exportErrors": 0,
+      "exportComplete": true,
+      "ownDeclarations": 0,
+      "distinctTechniques": 0,
+      "addedOwn": 0,
+      "newTechniques": 0,
+      "parseErrors": []
     }
   ],
   "techniques": [
