@@ -280,7 +280,7 @@ Son pragmatisme tardif ne signifie pas une adhésion à tous les moyens de survi
 
 **Daichi, Gaikotsu Hiro et Gaikotsu Mai.** Le grand-père adoptif ramène la princesse à ses responsabilités domestiques. Hiro partage le quotidien du restaurant et les premières difficultés du clan ; sa connaissance du passé d'Akiko lui permet de comprendre certaines réactions. Mai bénéficie de son soutien face au rejet, puis participe aux secours et intervient lors des crises. Ces relations permettent de ne pas réduire l'enfance d'Akiko à l'exclusivité de son lien maternel.
 
-**Gaikotsu Bakura.** Modèle transmis par les récits d'Hinae. Akiko admire sa compassion et sa force sans qu'une relation directe approfondie soit documentée dans cet export. Elle représente un autre héritage possible des Gaikotsu.
+**Gaikotsu Bakura.** Modèle transmis par les récits d'Hinae. Akiko admire sa compassion et sa force sans qu'une relation directe approfondie soit documentée dans les événements connus. Elle représente un autre héritage possible des Gaikotsu.
 
 **Minashigo Maïko.** Adversaire qu'Akiko voulait arrêter sans nécessairement la tuer. La mise à mort provoque une interrogation durable sur la légitimité de ses choix. Le souvenir déformé de Maïko dans le Genjutsu relie cette expérience à la peur d'être elle-même un monstre.
 
