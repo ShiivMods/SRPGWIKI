@@ -68,7 +68,7 @@ Conscient que les reproches d'Azamuku ne sont pas infondés, il sollicite Kaguya
 
 #### Ouverture O Bar'hik [ouvert à tous]
 
-Il rejoint Yūhei dans le nouveau bar de Kuraso et affiche ostensiblement sa proximité avec lui. La soirée, avec Nori et Kazuko, mêle privilèges, alcool et représentation sociale. L'espion se sert de son apparence familière pour évoluer dans un espace public sans révéler son travail. [Ouverture O Bar'hik [ouvert à tous]](#rp-1721)
+Il rejoint Yūhei dans le nouveau bar de Kuraso et affiche ostensiblement sa proximité avec lui. La soirée, avec Nori et Kazuko, mêle privilèges, alcool et représentation sociale. L'espion se sert de son apparence familière pour évoluer dans un espace public sans révéler son travail. [Ouverture O Bar'hik](#rp-1721)
 
 #### Nettoyage nocturne
 
@@ -285,7 +285,7 @@ La protection de Hidemitsu, l'aide apportée à Sensyu, Shindō et Iwata ou son 
 
 **Hanabi.** Gouvernante, instructrice et grande sœur de cœur. Elle intervient dans son extraction du foyer familial, le forme et lui impose des limites. Il lui attribue une place affective supérieure à celle de nombreux parents de sang. [Un vent de désir](#rp-1666) · [Souvenirs d'adaptation](#rp-2075) · [Apprentissage en cours](#rp-1768)
 
-**Hidemitsu et son père.** Son demi-frère et son père sont les liens préservés de sa famille d'origine. Il protège le premier enfant et accepte de partir pour améliorer leur situation. Le retour au marché confirme qu'il ne rompt pas définitivement avec eux, même si son foyer principal est devenu le manoir. [Un vent de désir](#rp-1666) · [Nouveau copain](#rp-1758)
+**Hidemitsu et son père.** Son demi-frère et son père sont les liens préservés de sa famille d'origine. Il protège son cadet et accepte de partir pour améliorer leur situation. Le retour au marché confirme qu'il ne rompt pas définitivement avec eux, même si son foyer principal est devenu le manoir. [Un vent de désir](#rp-1666) · [Nouveau copain](#rp-1758)
 
 **Hattori Buichi.** Père de Yūhei et figure du système de domination au manoir. Ses corrections et son jugement envers les deux garçons entretiennent le sentiment de devoir prouver sa valeur. [Souvenirs d'adaptation](#rp-2075) · [Apprentissage en cours](#rp-1768)
 
