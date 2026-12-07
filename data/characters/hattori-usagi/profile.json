@@ -1,0 +1,44 @@
+{
+  "id": "hattori-usagi",
+  "name": "Hattori Usagi",
+  "aliases": [
+    "Uzumaki Usagi",
+    "Rabbit",
+    "Usagi",
+    "Le Lapin"
+  ],
+  "sex": "Masculin",
+  "age": "38 ans (au décès)",
+  "height": "185 cm",
+  "weight": "180 kg",
+  "clan": "Uzumaki (origine) · Hattori (identité de couverture)",
+  "affiliation": "Kumo",
+  "role": "Ninja médecin, chercheur, responsable d'une équipe clandestine",
+  "lifeStatus": "Décédé (profil) ; disparition lors du scellement, vers l'an -7",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 31,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/150/Hattori_Usagi",
+  "capabilities": [
+    [
+      "Médecine et expérimentation",
+      "Iroukizu no Jutsu (C), Irousaku no Jutsu (B), Meizuru no Jutsu (B). Étude de la physiologie, du poison neurologique, des hérédités et du vampirisme. Les expériences ne constituent pas une preuve de réussite."
+    ],
+    [
+      "Raiton",
+      "Raishashou no Jutsu (C), Raitaosu no Jutsu (B). Association attestée au scalpel de chakra dans les RPs 672, 977 et 1232."
+    ],
+    [
+      "Taijutsu",
+      "Phase I, niveau débutant (C). Se décrit avant tout comme médecin, pas comme combattant."
+    ],
+    [
+      "Fuinjutsu Uzumaki",
+      "Créateur du Kenketsu Janaï no Jutsu (RP 1232, message 14219), sceau régulant le sang Kenketsu ; sa description mentionne un vieillissement cellulaire possible. Un autre sceau, non nommé dans le RP 1231, enferme la créature dans une jarre en liant le chakra d'Usagi au sien."
+    ],
+    [
+      "Renseignement et commandement",
+      "Identités de couverture, imitation, analyse d'adversaires, encadrement de Saru et Genichi ; sait organiser une mission sans être invulnérable. La Macarena est une plaisanterie explicitement distinguée d'un jutsu."
+    ]
+  ]
+}

@@ -22883,7 +22883,7 @@
       },
       "message": "11967",
       "url": "https://shinobi-rpg.ovh/977/p1/sanguine-rencontre.html#Msg11967",
-      "year": null,
+      "year": -8,
       "techniqueId": "212"
     },
     {
@@ -22894,7 +22894,7 @@
       },
       "message": "11967",
       "url": "https://shinobi-rpg.ovh/977/p1/sanguine-rencontre.html#Msg11967",
-      "year": null,
+      "year": -8,
       "techniqueId": "398"
     },
     {
@@ -22905,7 +22905,7 @@
       },
       "message": "11967",
       "url": "https://shinobi-rpg.ovh/977/p1/sanguine-rencontre.html#Msg11967",
-      "year": null,
+      "year": -8,
       "techniqueId": "576"
     },
     {
@@ -23741,7 +23741,7 @@
       },
       "message": "14219",
       "url": "https://shinobi-rpg.ovh/1232/p2/singeresse-escapade.html#Msg14219",
-      "year": null,
+      "year": -7,
       "techniqueId": "212"
     },
     {
@@ -23752,7 +23752,7 @@
       },
       "message": "14219",
       "url": "https://shinobi-rpg.ovh/1232/p2/singeresse-escapade.html#Msg14219",
-      "year": null,
+      "year": -7,
       "techniqueId": "398"
     },
     {
@@ -23763,7 +23763,7 @@
       },
       "message": "14219",
       "url": "https://shinobi-rpg.ovh/1232/p2/singeresse-escapade.html#Msg14219",
-      "year": null,
+      "year": -7,
       "techniqueId": "576"
     },
     {
@@ -23774,7 +23774,7 @@
       },
       "message": "14219",
       "url": "https://shinobi-rpg.ovh/1232/p2/singeresse-escapade.html#Msg14219",
-      "year": null,
+      "year": -7,
       "techniqueId": "707"
     },
     {
@@ -24005,7 +24005,7 @@
       },
       "message": "10841",
       "url": "https://shinobi-rpg.ovh/882/p1/l-enfer-est-de-retour-a-kumo.html#Msg10841",
-      "year": null,
+      "year": -8,
       "techniqueId": "212"
     },
     {
@@ -24016,7 +24016,7 @@
       },
       "message": "10841",
       "url": "https://shinobi-rpg.ovh/882/p1/l-enfer-est-de-retour-a-kumo.html#Msg10841",
-      "year": null,
+      "year": -8,
       "techniqueId": "576"
     },
     {
@@ -24082,7 +24082,7 @@
       },
       "message": "10949",
       "url": "https://shinobi-rpg.ovh/882/p1/l-enfer-est-de-retour-a-kumo.html#Msg10949",
-      "year": null,
+      "year": -8,
       "techniqueId": "398"
     },
     {
@@ -24390,7 +24390,7 @@
       },
       "message": "8301",
       "url": "https://shinobi-rpg.ovh/672/p1/equipe-speciale-en-action.html#Msg8301",
-      "year": null,
+      "year": -12,
       "techniqueId": "212"
     },
     {
@@ -24423,7 +24423,7 @@
       },
       "message": "8330",
       "url": "https://shinobi-rpg.ovh/672/p1/equipe-speciale-en-action.html#Msg8330",
-      "year": null,
+      "year": -12,
       "techniqueId": "212"
     },
     {
@@ -24434,7 +24434,7 @@
       },
       "message": "8330",
       "url": "https://shinobi-rpg.ovh/672/p1/equipe-speciale-en-action.html#Msg8330",
-      "year": null,
+      "year": -12,
       "techniqueId": "398"
     },
     {
@@ -24643,7 +24643,7 @@
       },
       "message": "8569",
       "url": "https://shinobi-rpg.ovh/672/p3/equipe-speciale-en-action.html#Msg8569",
-      "year": null,
+      "year": -12,
       "techniqueId": "204"
     },
     {
@@ -24852,7 +24852,7 @@
       },
       "message": "7419",
       "url": "https://shinobi-rpg.ovh/611/p1/des-animaux-en-cage.html#Msg7419",
-      "year": null,
+      "year": -12,
       "techniqueId": "111"
     },
     {
@@ -24885,7 +24885,7 @@
       },
       "message": "7464",
       "url": "https://shinobi-rpg.ovh/611/p1/des-animaux-en-cage.html#Msg7464",
-      "year": null,
+      "year": -12,
       "techniqueId": "212"
     },
     {
@@ -24907,7 +24907,7 @@
       },
       "message": "7516",
       "url": "https://shinobi-rpg.ovh/611/p2/des-animaux-en-cage.html#Msg7516",
-      "year": null,
+      "year": -12,
       "techniqueId": "207"
     },
     {
@@ -39198,6 +39198,17 @@
       "url": "https://shinobi-rpg.ovh/202/p7/arrivee-mission-diplomatique.html#Msg3734",
       "year": null,
       "techniqueId": "412"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Usagi",
+        "profileId": "150"
+      },
+      "message": "7170",
+      "url": "https://shinobi-rpg.ovh/590/p1/kitai-veux-tu-jouer-avec-moi.html#Msg7170",
+      "year": -12,
+      "techniqueId": "204"
     }
   ],
   "review": []

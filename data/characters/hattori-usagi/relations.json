@@ -1,0 +1,277 @@
+{
+  "links": [
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 10,
+      "description": "Enfance partagée, rupture après la révélation des origines, dette envers sa famille, amitié non réciproque et fidélité jusqu'au scellement."
+    },
+    {
+      "target": "red-monkey",
+      "name": "Red Monkey",
+      "importance": 10,
+      "description": "Kitai devenu Saru : prisonnier, expérience, disciple puis ami. Usagi voit en lui son propre passé et une revanche contre Kumo ; il lui transmet un sceau pour retrouver une possibilité de choix."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 9,
+      "description": "Le cafard, équipier et sujet de recherche ; Usagi soigne sa maladie et éprouve ses capacités, admire son improvisation et regrette son départ de l'équipe."
+    },
+    {
+      "target": "uzumaki-soma",
+      "name": "Uzumaki Soma",
+      "importance": 9.1,
+      "description": "Paria qu'il protège et choisit comme héritier possible de son Fuinjutsu. Il lui dévoile son origine et sa stratégie de survie par l'utilité."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 8.6,
+      "description": "Responsable opérationnelle qui le teste et lui ouvre l'accès aux missions. Il apprend à imiter grâce à elle ; la trompe sur le sort de Saru."
+    },
+    {
+      "target": "shinayaka-choichiro",
+      "name": "Shinayaka Choichiro",
+      "importance": 7.8,
+      "description": "Chef adverse tué durant la mission spéciale. Usagi demande de rapporter son corps ; le fils de Choichiro pleure et Saru s'excuse. Aucun lien familial avec Usagi n'est établi."
+    },
+    {
+      "target": "kaguya-nowaki",
+      "name": "Kaguya Nowaki",
+      "importance": 8.2,
+      "description": "Ami rencontré lors du voyage pour les graines, ensuite adversaire choisi pour éprouver Saru ; aide involontairement à son émancipation."
+    },
+    {
+      "target": "hattori-kazuna",
+      "name": "Hattori Kazuna",
+      "importance": 8,
+      "description": "Jugée dangereuse pour le village ; s'oppose à elle et protège Soma de ses menaces."
+    },
+    {
+      "target": "kenketsu-izuna",
+      "name": "Kenketsu Izuna",
+      "importance": 7.5,
+      "description": "Prisonnier et sujet expérimental ; la violence de l'interrogatoire débouche sur sa mort et sur des observations utiles au projet pour Saru."
+    },
+    {
+      "target": "miwaku-okasan",
+      "name": "Miwaku Okasan",
+      "importance": 7.4,
+      "description": "Connaît le lapin et son ancien entourage royal ; la rencontre avec Asae contraste avec le confinement de Rabbit."
+    },
+    {
+      "target": "miwaku-asae",
+      "name": "Miwaku Asae",
+      "importance": 6.4,
+      "description": "Rencontre ponctuelle ; il cherche à obtenir un gâteau et de l'attention auprès d'elle."
+    },
+    {
+      "target": "minashigo-gareki",
+      "name": "Minashigo Gareki",
+      "importance": 7.3,
+      "description": "Camarade de la mission à la scierie, déconcerté par l'excentricité du médecin ; Usagi reconnaît sa valeur pour Kumo."
+    },
+    {
+      "target": "hattori-fumi",
+      "name": "Hattori Fumi",
+      "importance": 7.2,
+      "description": "Coéquipière lors de la recherche de Buichi, interroge sa familiarité avec les projets de ce dernier."
+    },
+    {
+      "target": "gaikotsu-kioko",
+      "name": "Gaikotsu Kioko",
+      "importance": 6.8,
+      "description": "Interlocutrice à Kiri ; hospitalité et intérêt pour son compagnon captif."
+    },
+    {
+      "target": "hattori-shinichi",
+      "name": "Hattori Shinichi",
+      "importance": 6.8,
+      "description": "Chef de mission à Kiri, jugé excessivement autoritaire et peu fiable par Usagi."
+    },
+    {
+      "target": "shinayaka-maeda",
+      "name": "Shinayaka Maeda",
+      "importance": 6.5,
+      "description": "Gardien de Kazuna, interlocuteur accepté par Usagi dans son plan politique."
+    },
+    {
+      "target": "hattori-buichi",
+      "name": "Hattori Buichi",
+      "importance": 8.3,
+      "description": "Ses recherches sur la longévité et une armée vampirique sont connues du médecin et constituent un objet de mission."
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 7.3,
+      "description": "Intervient dans les affaires du village ; Usagi dit qu'il lui interdisait de jouer avec Nowaki."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Amitié / loyauté",
+      "targets": [
+        "hattori-masashi"
+      ]
+    },
+    {
+      "label": "Amitié / transmission",
+      "targets": [
+        "red-monkey"
+      ]
+    },
+    {
+      "label": "Équipe",
+      "targets": [
+        "miwaku-genichi",
+        "minashigo-gareki",
+        "hattori-fumi"
+      ]
+    },
+    {
+      "label": "Transmission",
+      "targets": [
+        "uzumaki-soma"
+      ]
+    },
+    {
+      "label": "Politique",
+      "targets": [
+        "hattori-hidemi",
+        "hattori-shinichi",
+        "shinayaka-maeda",
+        "miwaku-raiko"
+      ]
+    },
+    {
+      "label": "Amitié / conflit",
+      "targets": [
+        "kaguya-nowaki"
+      ]
+    },
+    {
+      "label": "Conflit",
+      "targets": [
+        "hattori-kazuna",
+        "hattori-buichi",
+        "shinayaka-choichiro"
+      ]
+    },
+    {
+      "label": "Expérimentation",
+      "targets": [
+        "kenketsu-izuna"
+      ]
+    },
+    {
+      "label": "Entourage",
+      "targets": [
+        "miwaku-okasan",
+        "miwaku-asae",
+        "gaikotsu-kioko"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "year": -14,
+      "values": {
+        "Hattori Masashi": 10,
+        "Kaguya Nowaki": 6,
+        "Miwaku Okasan": 7
+      }
+    },
+    {
+      "era": "III",
+      "year": -12,
+      "values": {
+        "Hattori Masashi": 10,
+        "Red Monkey": 9,
+        "Miwaku Genichi": 9,
+        "Hattori Hidemi": 8
+      }
+    },
+    {
+      "era": "IV",
+      "year": -8,
+      "values": {
+        "Hattori Masashi": 10,
+        "Red Monkey": 10,
+        "Miwaku Genichi": 9,
+        "Uzumaki Soma": 9.1,
+        "Hattori Kazuna": 8
+      }
+    },
+    {
+      "era": "V",
+      "year": -7,
+      "values": {
+        "Hattori Masashi": 10,
+        "Red Monkey": 10,
+        "Hattori Hidemi": 8.6,
+        "Kaguya Nowaki": 8.2
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Amitié / loyauté",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "red-monkey",
+      "label": "Monkey",
+      "category": "Amitié / transmission",
+      "x": 469,
+      "y": 141
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Équipe",
+      "x": 535,
+      "y": 300
+    },
+    {
+      "target": "uzumaki-soma",
+      "label": "Soma",
+      "category": "Transmission",
+      "x": 469,
+      "y": 459
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Politique",
+      "x": 310,
+      "y": 525
+    },
+    {
+      "target": "shinayaka-choichiro",
+      "label": "Choichiro",
+      "category": "Conflit",
+      "x": 151,
+      "y": 459
+    },
+    {
+      "target": "kaguya-nowaki",
+      "label": "Nowaki",
+      "category": "Amitié / conflit",
+      "x": 85,
+      "y": 300
+    },
+    {
+      "target": "hattori-kazuna",
+      "label": "Kazuna",
+      "category": "Conflit",
+      "x": 151,
+      "y": 141
+    }
+  ]
+}

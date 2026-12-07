@@ -1,0 +1,173 @@
+{
+  "scores": {
+    "Construction du personnage": 9.7,
+    "Cohérence psychologique": 9.5,
+    "Évolution idéologique": 9.4,
+    "Profondeur psychologique": 9.7,
+    "Qualité des relations": 9.8,
+    "Complexité morale": 9.8,
+    "Originalité": 9.7,
+    "Symbolisme": 9.8,
+    "Qualité d’écriture": 9.1,
+    "Intégration au lore": 9.6,
+    "Impact narratif": 9.6,
+    "Construction de l’arc narratif à ce jour": 9.7
+  },
+  "scoreProvenance": "Évaluation interprétative des douze critères communs, sans bonus pour la mort ou le nombre de RP. Moyenne arithmétique non pondérée.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "Le masque et la dette",
+      "period": "Vers l'an -14",
+      "description": "Le laboratoire, les premières missions, l'affection inaccessible et le retour volontaire auprès de Masashi.",
+      "rps": 7
+    },
+    {
+      "id": "II",
+      "label": "Sortir du terrier",
+      "period": "Vers l'an -13",
+      "description": "Intégration aux missions, recherche de Buichi, délégation à Kiri et intérêt pour les hérédités.",
+      "rps": 4
+    },
+    {
+      "id": "III",
+      "label": "La famille des parias",
+      "period": "Vers l'an -12",
+      "description": "Captivité et formation de Saru, Genichi, équipe spéciale, confrontation avec Choichiro et missions clandestines.",
+      "rps": 9
+    },
+    {
+      "id": "IV",
+      "label": "L'utilité et l'émancipation",
+      "period": "Vers l'an -8",
+      "description": "Défense de Kumo, expériences, voyage du Nord, mise en question des chaînes et transmission à Soma.",
+      "rps": 9
+    },
+    {
+      "id": "V",
+      "label": "Redevenir Uzumaki Usagi",
+      "period": "Vers l'an -7",
+      "description": "Libération de Saru, aveu à Masashi et sacrifice de scellement.",
+      "rps": 2
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin d'affection": 9,
+        "Dissimulation": 10,
+        "Dépendance à Masashi": 10,
+        "Attachement aux parias": 3,
+        "Autonomie revendiquée": 3,
+        "Acceptation de soi": 2
+      }
+    },
+    {
+      "era": "II",
+      "year": -13,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin d'affection": 9,
+        "Dissimulation": 9,
+        "Dépendance à Masashi": 9,
+        "Attachement aux parias": 4,
+        "Autonomie revendiquée": 4,
+        "Acceptation de soi": 3
+      }
+    },
+    {
+      "era": "III",
+      "year": -12,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin d'affection": 9,
+        "Dissimulation": 9,
+        "Dépendance à Masashi": 9,
+        "Attachement aux parias": 9,
+        "Autonomie revendiquée": 5,
+        "Acceptation de soi": 4
+      }
+    },
+    {
+      "era": "IV",
+      "year": -8,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin d'affection": 9,
+        "Dissimulation": 8,
+        "Dépendance à Masashi": 8,
+        "Attachement aux parias": 10,
+        "Autonomie revendiquée": 8,
+        "Acceptation de soi": 7
+      }
+    },
+    {
+      "era": "V",
+      "year": -7,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin d'affection": 9,
+        "Dissimulation": 3,
+        "Dépendance à Masashi": 7,
+        "Attachement aux parias": 10,
+        "Autonomie revendiquée": 9,
+        "Acceptation de soi": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "masque": {
+      "type": "flow",
+      "items": [
+        [
+          "Purge",
+          "Survivre grâce au souverain responsable de la mort de ses parents"
+        ],
+        [
+          "Rejet",
+          "Cacher ses origines et devenir indispensable"
+        ],
+        [
+          "Rabbit",
+          "Transformer la stigmatisation en rôle social"
+        ],
+        [
+          "Saru et Soma",
+          "Reproduire puis infléchir sa propre histoire"
+        ],
+        [
+          "Uzumaki Usagi",
+          "Réaffirmer son nom et choisir la transmission"
+        ]
+      ]
+    },
+    "contradictions": {
+      "type": "compare",
+      "items": [
+        [
+          "Servir Kumo",
+          "Refuser de déserter, protéger les civils et maintenir la puissance du village"
+        ],
+        [
+          "Revanche contre Kumo",
+          "Offrir une vie à un être que l'institution juge indésirable"
+        ],
+        [
+          "Affection",
+          "Reconnaître les parias et vouloir être aimé"
+        ],
+        [
+          "Contrôle",
+          "Expérimenter, conditionner et instrumentaliser les personnes"
+        ],
+        [
+          "Liberté",
+          "Accorder à ses proches une possibilité de choisir, sans résoudre sa propre dépendance"
+        ]
+      ]
+    }
+  }
+}
