@@ -7,19 +7,19 @@
     "Yaru"
   ],
   "sex": "Masculin",
-  "age": "23 ans (an 0)",
+  "age": "31 ans (au décès)",
   "height": "186 cm",
   "weight": "74 kg",
   "clan": "Miwaku",
   "affiliation": "Kumo · Nukenin · Kumo (Empire Hattori)",
   "postKakuseiCamp": "Inconnu",
   "role": "Ninja de l'ombre, membre de l'équipe secrète, agent de Shizuka",
-  "lifeStatus": "Corps détruit dans Énigmes du Désert (an 0)",
+  "lifeStatus": "Décédé à 31 ans",
   "nindo": "Non renseigné",
   "status": "review",
   "rpsStudied": 99,
   "profileUrl": "https://shinobi-rpg.ovh/profil/305/Miwaku_Genichi",
-  "affiliationNote": "Kumo, désertion après l'abandon de Kuraso, retour volontaire auprès de Shizuka. Ne pas confondre l'Empire Hattori et Teikoku post-Kakusei. Âge FB de 23 ans dans les derniers RP, taille et poids selon le profil embarqué ; avatars et Nindō en attente.",
+  "affiliationNote": "Kumo, désertion après l'abandon de Kuraso, retour volontaire auprès de Shizuka. Ne pas confondre l'Empire Hattori et Teikoku post-Kakusei. Âge au décès, taille et poids confirmés lors de la relecture. Les anciens âges FB (23 ans dans Énigmes du Désert) ne sont pas l'âge canonique au décès ; chronologie relative conservée par recoupement.",
   "capabilities": [
     [
       "Hikariton",
@@ -43,7 +43,7 @@
     ],
     [
       "Limites",
-      "Fanatisme : chakra excessivement pur détruisant progressivement son corps ; répit attribué au fūinjutsu d'Usagi, non guérison complète."
+      "Chakrasme (maladie du chakra, appelée fanitique dans les premiers RP) : chakra excessivement pur détruisant progressivement son corps ; répit attribué au fūinjutsu d'Usagi, non guérison complète."
     ]
   ]
 }
