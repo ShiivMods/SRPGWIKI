@@ -1,13 +1,13 @@
 const search=document.querySelector('#search');
 if(search){
  const entries=[...document.querySelectorAll('.index-entry')], count=document.querySelector('#search-count'), sort=document.querySelector('#character-sort'), list=document.querySelector('.index-list');
- const modeButtons=[...document.querySelectorAll('[data-catalog-mode]')],filterButtons=[...document.querySelectorAll('[data-catalog-filter]')],panels=[...document.querySelectorAll('[data-catalog-panel]')],sortControl=document.querySelector('#catalog-sort-control'),heading=document.querySelector('#catalog-results-title'),empty=document.querySelector('#catalog-empty');
- let mode='pre',selection='all',previousSort=sort?.value||'name-asc';
+ const modeButtons=[...document.querySelectorAll('[data-catalog-mode]')],filterButtons=[...document.querySelectorAll('[data-catalog-filter]')],panels=[...document.querySelectorAll('[data-catalog-panel]')],heading=document.querySelector('#catalog-results-title'),empty=document.querySelector('#catalog-empty');
+ let mode='pre',selection='all';
  const normalize=s=>s.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase();
  const byName=(a,b)=>a.dataset.sortName.localeCompare(b.dataset.sortName,'fr');
- function filter(){const q=normalize(search.value.trim());let n=0;for(const row of entries){const matches=mode==='scores'||selection==='all'||(mode==='pre'?row.dataset.origin:row.dataset.camp)===selection;row.hidden=!matches||!normalize(row.dataset.name).includes(q);if(!row.hidden)n++;}count.textContent=n+' personnage'+(n>1?'s':'');if(empty)empty.hidden=n!==0;}
+ function filter(){const q=normalize(search.value.trim());let n=0;for(const row of entries){const matches=selection==='all'||(mode==='pre'?row.dataset.origin:row.dataset.camp)===selection;row.hidden=!matches||!normalize(row.dataset.name).includes(q);if(!row.hidden)n++;}count.textContent=n+' personnage'+(n>1?'s':'');if(empty)empty.hidden=n!==0;}
  function reorder(){
-  const [key,direction]=(mode==='scores'?'score-desc':sort?.value||'name-asc').split('-'), sign=direction==='desc'?-1:1;
+  const [key,direction]=(sort?.value||'name-asc').split('-'), sign=direction==='desc'?-1:1;
   entries.sort((a,b)=>{
    if(key==='name')return sign*byName(a,b);
    const av=a.dataset[key],bv=b.dataset[key],am=av===''||av===undefined,bm=bv===''||bv===undefined;
@@ -21,15 +21,12 @@ if(search){
   for(const button of modeButtons)button.setAttribute('aria-pressed',String(button.dataset.catalogMode===mode));
   for(const panel of panels)panel.hidden=panel.dataset.catalogPanel!==mode;
   for(const button of filterButtons)button.setAttribute('aria-pressed',String(button.dataset.filterMode===mode&&button.dataset.catalogFilter===selection));
-  if(sortControl)sortControl.hidden=mode==='scores';
-  if(heading)heading.textContent=mode==='scores'?'Classement narratif':selection==='all'?'Tous les personnages':selection;
+  if(heading)heading.textContent=selection==='all'?'Tous les personnages':selection;
   reorder();filter();
  }
  for(const button of modeButtons)button.addEventListener('click',()=>{
   const next=button.dataset.catalogMode;if(next===mode)return;
-  if(mode!=='scores')previousSort=sort?.value||'name-asc';
   mode=next;selection='all';
-  if(sort)sort.value=mode==='scores'?'score-desc':previousSort;
   search.value='';sync();
  });
  for(const button of filterButtons)button.addEventListener('click',()=>{

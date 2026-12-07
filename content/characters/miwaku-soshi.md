@@ -266,7 +266,7 @@ Les déclarations techniques attestent le Doton, le Suiton, le Futon, le Kenjuts
 
 ## Appartenances et fonctions
 
-Miwaku par naissance, Soshi sert l'ancien Kumo et l'Empire Hattori à travers les tunnels, la couverture chez Kazuna, puis l'équipe clandestine de la Nouvelle Lune et les missions de Hidemi. Son engagement auprès de Kazuko privilégie progressivement la protection des Miwaku. Après le Kakusei, elle demeure liée au royaume de Kumo sous Shizue, et dit explicitement que l'acquisition d'une capacité rare par l'Empire menacerait le royaume. Elle relève donc de la catégorie Indépendants dans la navigation du Wiki, au sens d'une affiliation à une entité distincte de Teikoku, pas d'une kunoïchi sans allégeance.
+Miwaku par naissance, Soshi sert l'ancien Kumo et l'Empire Hattori à travers les tunnels, la couverture chez Kazuna, puis l'équipe clandestine de la Nouvelle Lune et les missions de Hidemi. Son engagement auprès de Kazuko privilégie progressivement la protection des Miwaku. Après le Kakusei, elle demeure liée au royaume de Kumo sous Shizue, et dit explicitement que l'acquisition d'une capacité rare par l'Empire menacerait le royaume. Elle relève donc de la catégorie Kumo dans la navigation post-Kakusei, distincte de l'Empire de Teikoku.
 
 ## Symbolisme et construction narrative
 

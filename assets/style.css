@@ -101,7 +101,7 @@ h1,h2,h3,h4,h5,h6{scroll-margin-top:0}
 /* Era-aware character catalog; existing reading state and score sorting stay shared. */
 .catalog-navigation{margin:1.5rem 0 1.8rem;border:1px solid var(--rule);background:var(--panel);padding:1rem;border-radius:.35rem}
 .catalog-navigation [hidden],#catalog-sort-control[hidden],#catalog-empty[hidden],.index-entry[hidden]{display:none!important}
-.catalog-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.catalog-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
 .catalog-modes button,.catalog-filter{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:.3rem;cursor:pointer;text-align:left}
 .catalog-modes button{padding:.75rem .85rem;display:flex;flex-direction:column;gap:.12rem}
 .catalog-modes strong{font:600 .98rem/1.35 system-ui,sans-serif}

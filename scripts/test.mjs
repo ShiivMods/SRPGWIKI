@@ -241,25 +241,33 @@ test('les origines et camps ne se confondent pas',()=>{
  assert.equal(postCamp({affiliation:'Kumo · Déserteuse · Konoha · Rébellion'}),'Rébellion');
  assert.equal(postCamp({affiliation:'Kiri · Inconnue'}),'Inconnu');
  assert.equal(postCamp({affiliation:'Kumo - Empire Hattori'}),'Inconnu');
- assert.equal(postCamp({id:'hattori-chizue',affiliation:'Kumo'}),'Indépendants');
+ assert.equal(postCamp({id:'hattori-chizue',affiliation:'Kumo',postKakuseiCamp:'Kumo'}),'Kumo');
+ assert.equal(postCamp({affiliation:'Kumo · Royaume de Kumo'}),'Kumo');
+ assert.equal(postCamp({affiliation:'Kumo'}),'Inconnu');
+ assert.equal(postCamp({affiliation:'Kumo · Empire',postKakuseiCamp:'Kumo'}),'Kumo');
+ assert.equal(postCamp({affiliation:'Royaume de Kumo',postKakuseiCamp:'Inconnu'}),'Inconnu');
  assert.equal(postCamp({id:'sekken-kano'}),'Civil');
 });
-test('les trois modes et toutes les catégories figurent au catalogue sans duplication',()=>{
+test('les deux modes et toutes les catégories figurent au catalogue sans duplication',()=>{
  const html=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');
- for(const mode of ['pre','post','scores'])assert.match(html,new RegExp('data-catalog-mode="'+mode+'"'));
+ for(const mode of ['pre','post'])assert.match(html,new RegExp('data-catalog-mode="'+mode+'"'));
+ assert.doesNotMatch(html,/data-catalog-(?:mode|panel)="scores"/);
+ assert.equal((html.match(/data-catalog-mode=/g)||[]).length,2);
+ for(const name of ['Hattori Chizue','Hattori Hidemi','Hattori Masashi','Miwaku Kazuko','Miwaku Soshi'])assert.match(html,new RegExp('data-sort-name="'+name+'"[^>]*data-camp="Kumo"'));
+ assert.match(html,/data-sort-name="Hattori Usagi"[^>]*data-camp="Inconnu"/);
  for(const label of [...originGroups.flatMap(([label,clans])=>[label,...clans]),...camps])assert.ok(html.includes(label),label);
  assert.match(html,/data-sort-name="Hattori Usagi"[^>]*data-origin="Uzumaki" data-camp="Inconnu"/);
  assert.match(html,/data-sort-name="Gaikotsu Mai"[^>]*data-origin="Gaikotsu" data-camp="Empire"/);
  const names=[...html.matchAll(/data-sort-name="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(names).size,names.length);
 });
-test('navigation par époque : filtres, recherche et classement général décroissant',()=>{
+test('navigation par époque : filtres, recherche et tri narratif conservé',()=>{
  const html=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');
  const entries=[...html.matchAll(/data-name="([^"]*)" data-sort-name="([^"]*)" data-age="([^"]*)" data-score="([^"]*)" data-origin="([^"]*)" data-camp="([^"]*)"/g)].map(([,name,sortName,age,score,origin,camp])=>({dataset:{name,sortName,age,score,origin,camp}}));
  assert.ok(entries.length>20);
  const button=dataset=>({dataset,setAttribute(k,v){this[k]=v},addEventListener(k,fn){this[k]=fn}});
- const modes=['pre','post','scores'].map(catalogMode=>button({catalogMode}));
- const filters=[button({filterMode:'pre',catalogFilter:'Uzumaki'}),button({filterMode:'post',catalogFilter:'Empire'})];
- const panels=['pre','post','scores'].map(catalogPanel=>({dataset:{catalogPanel}}));
+ const modes=['pre','post'].map(catalogMode=>button({catalogMode}));
+ const filters=[button({filterMode:'pre',catalogFilter:'Uzumaki'}),button({filterMode:'post',catalogFilter:'Empire'}),button({filterMode:'post',catalogFilter:'Kumo'})];
+ const panels=['pre','post'].map(catalogPanel=>({dataset:{catalogPanel}}));
  const search=button({}),sort=button({});search.value='';sort.value='name-asc';
  const visible=[],list={append(row){const i=visible.indexOf(row);if(i>=0)visible.splice(i,1);visible.push(row)}};
  const count={},sortControl={},heading={},empty={};
@@ -270,7 +278,8 @@ test('navigation par époque : filtres, recherche et classement général décro
  filters[0].click();assert.ok(entries.filter(x=>!x.hidden).every(x=>x.dataset.origin==='Uzumaki'));assert.ok(entries.some(x=>x.dataset.sortName==='Hattori Usagi'&&!x.hidden));
  modes[1].click();filters[1].click();assert.ok(entries.filter(x=>!x.hidden).every(x=>x.dataset.camp==='Empire'));
  search.value='zzz-absent';search.input();assert.equal(empty.hidden,false);
- modes[2].click();assert.equal(search.value,'');assert.equal(sortControl.hidden,true);assert.ok(entries.every(x=>!x.hidden));
+ search.value='';search.input();filters[2].click();assert.equal(entries.filter(x=>!x.hidden).length,5);assert.ok(entries.filter(x=>!x.hidden).every(x=>x.dataset.camp==='Kumo'));
+ sort.value='score-desc';sort.change();
  const rated=visible.filter(x=>x.dataset.score!=='');assert.ok(rated.every((x,i)=>!i||Number(rated[i-1].dataset.score)>=Number(x.dataset.score)));assert.ok(visible.slice(rated.length).every(x=>x.dataset.score===''));
- modes[0].click();assert.equal(sortControl.hidden,false);assert.equal(sort.value,'name-asc');assert.ok(entries.every(x=>!x.hidden));
+ modes[0].click();assert.equal(sort.value,'score-desc');assert.ok(entries.every(x=>!x.hidden));
 });
