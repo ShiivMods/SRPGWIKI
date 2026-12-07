@@ -25,7 +25,8 @@ test('full effects are readable outside the detail link, including individual pr
  assert.ok(category.includes('Fin intégrale &lt;test&gt;.'));
  assert.ok(category.includes('class="tx-detail-link"'));
  assert.ok(category.indexOf('class="tx-effect"')<category.indexOf('class="tx-detail-link"'));
- assert.ok(personal.includes('Fin intégrale &lt;test&gt;.'));
+ assert.ok(!personal.includes('<article class="tx-card"'));
+ assert.ok(pages.get('personnages/personnage-test/techniques/capacites-utilisees/affinites-de-base/doton/index.html').includes('Fin intégrale &lt;test&gt;.'));
  assert.ok(!category.includes('<a class="tx-card"'));
 });
 
@@ -58,14 +59,19 @@ test('individual technical pages share the encyclopedia catalog and preserve per
  const rows=validateEvidence([evidence(900011,'Doton','Exemple utilisé','usage-rp','Test'),evidence(900012,'Mokuton','Exemple connu','connaissance','Test'),evidence(900013,'Katon','Autre utilisateur','usage-rp','Autre')]);
  const pages=new Map();techniquePages(rows,[{id:'test',name:'Test',aliases:[]}],(_,body)=>'<head></head>'+body,pages);
  const personal=pages.get('personnages/test/techniques/index.html');
- assert.equal((personal.match(/data-tx-catalog/g)||[]).length,2);
- assert.equal((personal.match(/<article class="tx-card"/g)||[]).length,2);
+ const root='personnages/test/techniques/';
+ const used=pages.get(root+'capacites-utilisees/affinites-de-base/doton/index.html');
+ const known=pages.get(root+'connaissances-attestees/affinites-rares-ou-hereditaires/mokuton/index.html');
  assert.ok(personal.includes('id="capacites-utilisees"')&&personal.includes('id="connaissances-attestees"'));
- assert.ok(personal.includes('data-tx-search')&&personal.includes('data-tx-rank'));
- assert.ok(personal.includes('Message 900011')&&personal.includes('Message 900012'));
- assert.ok(personal.includes('Voir la fiche technique : Exemple utilisé'));
- assert.ok(!personal.includes('Voir la fiche technique : Exemple connu')&&!personal.includes('Autre utilisateur'));
- assert.ok(!personal.includes('href="undefined"'));
+ assert.ok(!personal.includes('data-tx-catalog')&&!personal.includes('<article class="tx-card"'));
+ assert.ok(personal.includes('href="/'+root+'capacites-utilisees/affinites-de-base/"'));
+ assert.ok(personal.includes('href="/'+root+'capacites-utilisees/affinites-de-base/doton/"'));
+ assert.ok(pages.get(root+'capacites-utilisees/affinites-de-base/index.html').includes('Doton'));
+ assert.ok(used.includes('data-tx-search')&&used.includes('data-tx-rank'));
+ assert.ok(used.includes('Message 900011')&&known.includes('Message 900012'));
+ assert.ok(used.includes('Voir la fiche technique : Exemple utilisé'));
+ assert.ok(!known.includes('Voir la fiche technique : Exemple connu')&&!used.includes('Autre utilisateur'));
+ assert.ok(![...pages.values()].some(html=>html.includes('href="undefined"')));
 });
 
 test('armes nommées : famille indépendante, équipement et techniques génériques restent en Kenjutsu',()=>{
@@ -78,4 +84,15 @@ test('armes nommées : famille indépendante, équipement et techniques généri
  assert.ok(pages.get(url+'837/index.html')?.includes('Effet intact.'));
  assert.ok(pages.get('techniques/techniques-martiales/kenjutsu/837/index.html')?.includes('href="/'+url+'837/"'));
  assert.ok(pages.get('personnages/test/techniques/index.html')?.includes('Armes légendaires / uniques'));
+});
+
+
+test('individual Katon variants remain local to the character',()=>{
+ const evidence=(id,category,name)=>({kind:'usage-rp',actor:{name:'Test'},message:String(id),url:'https://shinobi-rpg.ovh/999999/p1/exemple.html',technique:{id:String(id),category,name,rank:'Rang C',description:'Effet fictif.'}});
+ const pages=new Map();techniquePages(validateEvidence([evidence(900021,'Katon','Flamme classique'),evidence(900022,'Katon-Hito','Flamme Hito'),evidence(900023,'Raiton','[U] Katon Shiro')]),[{id:'test',name:'Test',aliases:[]}],(_,body)=>'<head></head>'+body,pages);
+ const base='personnages/test/techniques/capacites-utilisees/affinites-de-base/katon/';
+ for(const v of ['classique','hito','shiro'])assert.ok(pages.get(base+'index.html').includes('href="/'+base+v+'/"'));
+ assert.ok(pages.get(base+'hito/index.html').includes('Flamme Hito'));
+ assert.ok(!pages.get(base+'hito/index.html').includes('Flamme classique'));
+ assert.ok(pages.get(base+'shiro/index.html').includes('Katon Shiro'));
 });

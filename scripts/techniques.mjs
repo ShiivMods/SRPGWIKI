@@ -34,7 +34,7 @@ export function techniquePages(rows,characters,layout,pages){
  const stat=(n,label)=>`<div class="tx-stat"><strong>${num(n)}</strong><span>${esc(label)}</span></div>`;
  const section=(title,body,id='')=>`<section class="tx-section"${id?` id="${id}"`:''}><h2>${esc(title)}</h2>${body}</section>`;
  const header=(eyebrow,title,description,stats='',ico='')=>`<div class="tx-hero"><div>${ico}<div class="tx-kicker">${esc(eyebrow)}</div><h1>${esc(title)}</h1><p>${esc(description)}</p></div>${stats?`<div class="tx-stats">${stats}</div>`:''}</div>`;
- const categoryCards=(cats,g)=>`<div class="tx-categories">${ordered(cats).map(([c,v])=>`<a class="tx-category" href="${base+slug(g)+'/'+slug(c)}/">${symbol(c)}<span><strong>${esc(c)}</strong><small>${plural(v.length,'technique')}${key(c)==='mokuton'?' · Clan Kirishitan':''}</small></span><span aria-hidden="true">›</span></a>`).join('')}</div>`;
+ const categoryCards=(cats,g,root=base)=>`<div class="tx-categories">${ordered(cats).map(([c,v])=>`<a class="tx-category" href="${root+slug(g)+'/'+slug(c)}/">${symbol(c)}<span><strong>${esc(c)}</strong><small>${plural(v.length,'technique')}${key(c)==='mokuton'?' · Clan Kirishitan':''}</small></span><span aria-hidden="true">›</span></a>`).join('')}</div>`;
  const effect=description=>`<div class="tx-effect"><span class="tx-effect-label">Effets</span>${description?.trim()?`<p>${esc(description)}</p>`:'<p class="tx-effect-missing">Effets non renseignés dans le corpus.</p>'}</div>`;
  const card=(x,evidence=null)=>`<article class="tx-card" data-name="${esc(x.t.name)}" data-group="${esc(x.g)}" data-category="${esc(x.c)}" data-rank="${esc(rank(x.t))}" data-rank-order="${rankOrder(x.t.rank)}" data-search="${esc([x.t.name,x.c,x.g,rank(x.t),x.variant||'',x.description].join(' '))}"><div class="tx-card-heading">${symbol(x.c)}<div class="tx-card-title"><small>${esc(x.c)}${x.variant?' · '+esc(x.variant):''}${x.clan?' · Clan '+esc(x.clan):''}</small><h3>${esc(x.t.name)}</h3></div><span class="tx-rank">${esc(rank(x.t))}</span></div>${effect(x.description)}${evidence||routes.has(x.t.id)?`<div class="tx-card-foot">${evidence?refs(evidence):''}${routes.has(x.t.id)?`<a class="tx-detail-link" href="${routes.get(x.t.id)}" aria-label="Voir la fiche technique : ${esc(x.t.name)}">Voir la fiche technique <span aria-hidden="true">→</span></a>`:''}</div>`:''}</article>`;
  const opts=(arr,all)=>`<option value="">${all}</option>${[...new Set(arr)].sort((a,b)=>a.localeCompare(b,'fr')).map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('')}`;
@@ -70,7 +70,26 @@ export function techniquePages(rows,characters,layout,pages){
  }
  for(const {p} of actorCards){
   const own=rows.filter(e=>actorFor(e.actor)?.id===p.id),uses=groupRows(own.filter(e=>e.kind!=='connaissance')),known=groupRows(own.filter(e=>e.kind==='connaissance'));
-  const personal=(list,title,id)=>list.length?catalog(list.map(x=>{const {group:g,category:c,variant,clan}=classifyTechnique(x.t,clans);return {...x,g,c,variant,clan,description:x.rows.find(e=>e.technique.description?.trim())?.technique.description||allById.get(x.t.id)?.find(e=>e.technique.description?.trim())?.technique.description||x.t.description||''};}),{title,id,personal:true}):section(title,'<p class="tx-muted">Aucune preuve intégrée pour cette rubrique.</p>',id);
-  put('/personnages/'+p.id+'/techniques/','Fiche technique : '+p.name,crumbs(['/personnages/'+p.id+'/',p.name])+header('Fiche technique individuelle',p.name,'Capacités et connaissances attestées dans les archives RP.',stat(uses.length,'Techniques utilisées')+stat(known.length,'Connaissances attestées'),portrait(p.name,p))+personal(uses,'Capacités utilisées en RP','capacites-utilisees')+personal(known,'Connaissances attestées par le texte','connaissances-attestees')+note);
+  const root='/personnages/'+p.id+'/techniques/';
+  const personCrumbs=[['/personnages/'+p.id+'/',p.name],[root,'Fiche technique']];
+  const personal=(list,title,id)=>{
+   const items=list.map(x=>{const {group:g,category:c,variant,clan}=classifyTechnique(x.t,clans);return {...x,g,c,variant,clan,description:x.rows.find(e=>e.technique.description?.trim())?.technique.description||allById.get(x.t.id)?.find(e=>e.technique.description?.trim())?.technique.description||x.t.description||''};});
+   if(!items.length)return section(title,'<p class="tx-muted">Aucune preuve intégrée pour cette rubrique.</p>',id);
+   const scope=root+id+'/',families=new Map();
+   for(const x of items){if(!families.has(x.g))families.set(x.g,new Map());const cats=families.get(x.g);if(!cats.has(x.c))cats.set(x.c,[]);cats.get(x.c).push(x);}
+   const trail=[...personCrumbs,[root+'#'+id,title]];
+   for(const [g,cats] of ordered(families)){
+    const gu=scope+slug(g)+'/',familyItems=[...cats.values()].flat();
+    put(gu,p.name+' · '+g,crumbs(...trail,[null,g])+header(p.name,g,title,stat(familyItems.length,'Techniques')+stat(cats.size,'Catégories'))+section('Catégories',categoryCards(cats,g,scope))+note);
+    for(const [c,categoryItems] of ordered(cats)){
+     const cu=gu+slug(c)+'/',variants=c==='Katon'?[...new Set(categoryItems.map(x=>x.variant||'Classique'))].sort((a,b)=>['Classique','Hito','Shiro'].indexOf(a)-['Classique','Hito','Shiro'].indexOf(b)):null;
+     const nav=variants?'<div class="tx-categories">'+variants.map(v=>'<a class="tx-category" href="'+cu+slug(v)+'/">'+symbol(c)+'<span><strong>Katon '+esc(v)+'</strong><small>'+plural(categoryItems.filter(x=>(x.variant||'Classique')===v).length,'technique')+'</small></span><span aria-hidden="true">›</span></a>').join('')+'</div>':'';
+     put(cu,p.name+' · '+c,crumbs(...trail,[gu,g],[null,c])+header(p.name+' · '+g,c,title,stat(categoryItems.length,'Techniques'),symbol(c))+(variants?section('Variantes du Katon',nav):catalog(categoryItems,{personal:true}))+note);
+     if(variants)for(const v of variants){const subset=categoryItems.filter(x=>(x.variant||'Classique')===v);put(cu+slug(v)+'/',p.name+' · Katon '+v,crumbs(...trail,[gu,g],[cu,c],[null,v])+header(p.name+' · Variante du Katon','Katon '+v,title,stat(subset.length,'Techniques'),symbol(c))+catalog(subset,{personal:true})+note);}
+    }
+   }
+   return section(title,`<div class="tx-families">${ordered(families).map(([g,cats])=>`<div class="tx-family"><div class="tx-family-head"><h3>${link(scope+slug(g)+'/',g)}</h3><span>${plural([...cats.values()].flat().length,'technique')}</span></div>${categoryCards(cats,g,scope)}</div>`).join('')}</div>`,id);
+  };
+  put(root,'Fiche technique : '+p.name,crumbs(['/personnages/'+p.id+'/',p.name],[null,'Fiche technique'])+header('Fiche technique individuelle',p.name,'Explorez les capacités et connaissances attestées par famille et catégorie.',stat(uses.length,'Techniques utilisées')+stat(known.length,'Connaissances attestées'),portrait(p.name,p))+'<nav class="tx-jumps" aria-label="Explorer"><a href="#capacites-utilisees">Capacités utilisées en RP</a><a href="#connaissances-attestees">Connaissances attestées</a></nav>'+personal(uses,'Capacités utilisées en RP','capacites-utilisees')+personal(known,'Connaissances attestées par le texte','connaissances-attestees')+note);
  }
 }
