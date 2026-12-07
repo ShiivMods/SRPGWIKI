@@ -404,7 +404,7 @@ La vision de Konohanasakuya apporte un contre-exemple à l'idée que la suppress
 
 **Kitto Hegi.** Mère de Kyoko, elle est attentive à l'éducation et à la sécurité de ses enfants, tout en imposant des limites à la conduite de sa fille. Le secret relatif à Shizure et la désertion mettent en évidence l'opposition entre la protection recherchée par Hegi et le besoin de vérité de Kyoko. Leur rencontre de l'an -1 se déroule dans un contexte de méfiance et de blessures. [La perte d'un père.](#rp-2455) · [Rendez-vous à 14h.](#rp-2538) · [Vivre ou laisser mourir.](#rp-3442)
 
-**Kitto Eiko.** Petite sœur de Kyoko, elle privilégie le soin et n'éprouve pas la même fascination pour le combat. Kyoko cherche à faciliter sa formation et s'inquiète des conséquences de sa désertion sur leur relation. Le papillon qu'elle fait remettre à Eiko illustre sa volonté de préserver ce lien malgré leur séparation. [Un joli cadeau.](#rp-2531) · [J'aurais préférée rester dormir...](#rp-2812) · [Se connaître soi-même](#rp-2993) · [« Contournes l'ogre ! »](#rp-2951)
+**Kitto Eiko.** Petite sœur de Kyoko, elle privilégie le soin et n'éprouve pas la même fascination pour le combat. Kyoko cherche à faciliter sa formation et s'inquiète des conséquences de sa désertion sur leur relation. Le papillon qu'elle fait remettre à Eiko illustre sa volonté de préserver ce lien malgré leur séparation. [Un joli cadeau.](#rp-2531) · [J'aurais préférée rester dormir...](#rp-2812) · [Se connaître soi-même](#rp-2993) · [Vivre ou laisser mourir](#rp-3442)
 
 **Kitto Wattan.** Grande sœur de cœur et repère affectif. Sa rencontre avec Kyoko intervient après la disparition de Shizure, puis leur relation s'approfondit jusqu'à son intervention lors de la désertion. Le sacrifice que Kyoko lui attribue devient un motif de poursuite de ses recherches. La confrontation de l'an 8 réunit cette mémoire, son rejet des Minashigo et sa volonté de rendre le repos à Wattan. [La perte d'un père.](#rp-2455) · [Encore une de moins.](#rp-2452) · [Cinq ans plus tard...](#rp-2460) · [« Contournes l'ogre ! »](#rp-2951) · [La fin du périple](#rp-3643)
 
@@ -484,11 +484,11 @@ L'identité exacte des armes ne doit pas être déduite d'une simple ressemblanc
 
 | Période | Appartenance et rôle |
 | --- | --- |
-| Enfance et jeunesse, jusqu'à l'an -4 | Clan Kitto, Konoha ; élève de l'académie puis genin et disciple de Heiwa. |
-| À partir de l'an -4 | Nukenin ; séjour sous surveillance à Koya, puis déplacements et collaborations indépendantes. |
-| An 0 | Activités avec Miyuka, Kohana et Saori ; recherches sur les anomalies du chakra et opérations liées aux adversaires de Konoha. |
-| Au plus tard en l'an 6 | Empire ; exécutrice, épéiste et formatrice. |
-| An 8 | Responsabilités militaires impériales et investigations personnelles sur le Kakusei et ses origines. |
+| Enfance et jeunesse, jusqu'à l'an -4 | Clan Kitto, Konoha ; élève de l'académie puis genin et disciple de Heiwa. [Passer le flambeau](#rp-2442), [Un nouveau départ](#rp-2441), [Croiser les lames](#rp-2464). |
+| À partir de l'an -4 | Nukenin ; séjour sous surveillance à Koya, puis déplacements et collaborations indépendantes. [Le choix d'une vie](#rp-2913), [Désert déprimant](#rp-3062). |
+| An 0 | Activités avec Miyuka, Kohana et Saori ; recherches sur les anomalies du chakra et opérations liées aux adversaires de Konoha. [Un banal échange](#rp-3548), [Mission rang B](#rp-3464), [Le destin des uns](#rp-3551). |
+| Au plus tard en l'an 6 | Empire ; exécutrice, épéiste et formatrice. [Les dures Lois de l'Empire](#rp-3596), [Les Disciples d'une Kitto](#rp-3665). |
+| An 8 | Responsabilités militaires impériales et investigations personnelles sur le Kakusei et ses origines. [Artisans du monde](#rp-3611), [La fin du périple](#rp-3643), [La réponse de l'Empire](#rp-3664). |
 
 ## Symbolisme et construction narrative
 
@@ -569,3 +569,20 @@ La réussite narrative de Kyoko ne dépend donc ni de son rang ni de l'ampleur d
 ## Évaluation narrative
 
 [[viz:scores]]
+
+Les notes ci-dessus reprennent l'évaluation harmonisée antérieure, sans nouvelle notation. Les justifications suivantes explicitent les qualités et les limites observables dans les scènes retenues.
+
+| Critère | Justification |
+| --- | --- |
+| Construction du personnage | Le serment familial donne à Kyoko un cadre initial dont elle se détache progressivement, sans perdre entièrement les valeurs reçues. Son retour à la question de l'héritage avec Kohana transforme le motif plutôt que de l'abandonner. [Passer le flambeau](#rp-2442), [Héritage familial](#rp-3638). |
+| Cohérence psychologique | Son désir d'émancipation, sa culpabilité et son besoin d'agir restent identifiables à travers les changements de camp. Son refus d'une vie ordinaire devant Itsuki éclaire le passage vers une logique de sacrifice ; il ne rend pas toutes ses décisions nécessairement rationnelles. [Au fil des nuits](#rp-2960), [Question d'avenir](#rp-3439). |
+| Évolution idéologique | La fidélité initiale à Konoha cède la place au jugement individuel, puis à une critique du chakra et du déterminisme. L'adhésion impériale produit une tension entre liberté et ordre au lieu d'annuler la trajectoire antérieure. [Une rencontre inattendue](#rp-2478), [Une vision différente](#rp-2946), [Les dures Lois de l'Empire](#rp-3596), [La fin du périple](#rp-3643). |
+| Profondeur psychologique | Les pertes ne sont pas uniquement des événements extérieurs : Kyoko leur attribue un sens qui modifie son rapport au bonheur et à l'action. Le contraste entre ses souvenirs et son identité adulte permet de distinguer ses convictions de la vie qu'elle aurait souhaitée. [Question d'avenir](#rp-3439), [La fin du périple](#rp-3643). |
+| Qualité des relations | Wattan, Minori, Masashi et Kohana occupent des fonctions affectives et intellectuelles distinctes. Les liens ne sont pas interchangeables et la persistance de sentiments ne garantit ni accord idéologique ni réciprocité égale dans toutes les relations. [Cinq ans plus tard](#rp-2460), [Question d'avenir](#rp-3439), [Quand l'échiquier se referme](#rp-3599), [Héritage familial](#rp-3638). |
+| Complexité morale | L'exécutrice promet une liberté qu'elle soumet elle-même à des conditions impériales. Sa conduite envers Miyuka montre que compassion et coercition peuvent coexister, sans que la première efface la seconde. [Les dures Lois de l'Empire](#rp-3596), [Retrouvailles](#rp-3594). |
+| Originalité | Le passage d'une tradition de sabre à une réflexion sur la structure du chakra et du temps crée une association singulière entre épopée martiale et interrogation métaphysique. Cette originalité résulte de l'articulation des motifs plutôt que de la seule rareté des pouvoirs. [Passer le flambeau](#rp-2442), [Une rencontre automnale](#rp-3458), [La fin du périple](#rp-3643). |
+| Symbolisme | Le sabre transmis, le papillon confié à Wattan puis associé à Eiko et la bague de Masashi matérialisent la transmission, la séparation et la mémoire. L'héritage choisi de Kohana répond à celui qui fut imposé à l'enfant. [Encore une de moins](#rp-2452), [Vivre ou laisser mourir](#rp-3442), [Héritage familial](#rp-3638), [Quand l'échiquier se referme](#rp-3599). |
+| Qualité d’écriture | Le contraste entre les scènes quotidiennes de jeunesse et la narration introspective de l'an 8 donne un relief particulier à la perte d'insouciance. Le retour des souvenirs dans la scène finale connue construit un écho avec les premiers épisodes ; l'évaluation globale du style reste à confronter à l'intégralité des messages. [Un an de plus](#rp-2741), [La fin du périple](#rp-3643). |
+| Intégration au lore | Le parcours relie les conflits entre villages, les Rihatsu, les anomalies du chakra et les recherches sur le Kakusei. Ces liens sont narrativement féconds sans faire de Kyoko l'origine de tous les événements ni transformer ses interprétations en vérités omniscientes. [Énigmes du Désert](#rp-3426), [Le destin des uns](#rp-3551), [Artisans du monde](#rp-3611). |
+| Impact narratif | La désertion change ses rapports avec Konoha, tandis que son action dans l'Empire affecte notamment le destin de ses interlocutrices et la formation de Kohana. La portée du personnage se mesure ici à ces conséquences concrètes, et non à son seul rang. [Le choix d'une vie](#rp-2913), [Les dures Lois de l'Empire](#rp-3596), [Héritage familial](#rp-3638). |
+| Construction de l’arc narratif à ce jour | La question du choix traverse le serment, la désertion, les contraintes impériales puis le refus des voies divines. La dernière étape attestée reformule cette question à une autre échelle sans la résoudre ; elle n'est pas assimilée à une conclusion définitive. [Passer le flambeau](#rp-2442), [Le choix d'une vie](#rp-2913), [La fin du périple](#rp-3643), [La réponse de l'Empire](#rp-3664). |
