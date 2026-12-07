@@ -1,0 +1,52 @@
+[
+  {
+    "id": "3627",
+    "title": "Marche Mortuaire",
+    "url": "https://shinobi-rpg.ovh/3627/p1/marche-mortuaire.html",
+    "year": 8,
+    "era": "Ère I",
+    "dateStatus": "probable",
+    "dateNote": "An 8 par proximité narrative avec la crise de Kinchū et les huit ans mentionnés dans En quête d'un Kitto ; chronologie relative, non date de publication.",
+    "postsStudied": 7
+  },
+  {
+    "id": "3640",
+    "title": "Le luxe du choix",
+    "url": "https://shinobi-rpg.ovh/3640/p1/le-luxe-du-choix.html",
+    "year": 8,
+    "era": "Ère II",
+    "dateStatus": "recoupee",
+    "dateNote": "An 8, concordance avec la référence de Miyuka et le dialogue sur les huit années depuis le Kakusei.",
+    "postsStudied": 8
+  },
+  {
+    "id": "3650",
+    "title": "L'Assemblée en Crise",
+    "url": "https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html",
+    "year": 8,
+    "era": "Ère II",
+    "dateStatus": "probable",
+    "dateNote": "An 8 par proximité narrative avec la crise de Kinchū et les huit ans mentionnés dans En quête d'un Kitto ; chronologie relative, non date de publication.",
+    "postsStudied": 5
+  },
+  {
+    "id": "3666",
+    "title": "En quête d'un Kitto",
+    "url": "https://shinobi-rpg.ovh/3666/p1/en-quete-d-un-kitto.html",
+    "year": 8,
+    "era": "Ère III",
+    "dateStatus": "probable",
+    "dateNote": "An 8 par proximité narrative avec la crise de Kinchū et les huit ans mentionnés dans En quête d'un Kitto ; chronologie relative, non date de publication.",
+    "postsStudied": 8
+  },
+  {
+    "id": "3667",
+    "title": "Kako ga Egaku Mirai",
+    "url": "https://shinobi-rpg.ovh/3667/p1/kako-ga-egaku-mirai.html",
+    "year": 8,
+    "era": "Ère III",
+    "dateStatus": "probable",
+    "dateNote": "An 8 par proximité narrative avec la crise de Kinchū et les huit ans mentionnés dans En quête d'un Kitto ; chronologie relative, non date de publication.",
+    "postsStudied": 3
+  }
+]
