@@ -1,0 +1,294 @@
+{
+  "scores": {
+    "Construction du personnage": 9.5,
+    "Cohérence psychologique": 9.4,
+    "Évolution idéologique": 9.5,
+    "Profondeur psychologique": 9.5,
+    "Qualité des relations": 9.6,
+    "Complexité morale": 9.7,
+    "Originalité": 9.4,
+    "Symbolisme": 9.6,
+    "Qualité d’écriture": 8.6,
+    "Intégration au lore": 9.4,
+    "Impact narratif": 9.3,
+    "Construction de l’arc narratif à ce jour": 9.6
+  },
+  "scoreProvenance": "Évaluation initiale provisoire ; courbes interprétatives par phases, avec recoupements des âges FB. Lecture analytique continue à compléter.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "Apprendre à devenir une ombre",
+      "rps": 10,
+      "period": "Enfance ; vers -13",
+      "description": "Isolement, Hidemi, Chihiro et obéissance à Masashi."
+    },
+    {
+      "id": "II",
+      "label": "Le meurtre de Yuna et la naissance du Cafard",
+      "rps": 19,
+      "period": "Vers -12",
+      "description": "Yuna, pardon de Masashi, équipe secrète, maladie et amitié."
+    },
+    {
+      "id": "III",
+      "label": "L'arme accomplie et la transmission du masque",
+      "rps": 26,
+      "period": "Vers -9 à -8",
+      "description": "Missions, Hikariton, protection de Chizue et formation de Soshi."
+    },
+    {
+      "id": "IV",
+      "label": "Les guerres de Kumo et le choix de Shizuka",
+      "rps": 10,
+      "period": "Vers -7 à -6",
+      "description": "Conflits Kenketsu et choix de Shizuka."
+    },
+    {
+      "id": "V",
+      "label": "La Marche de l'Empire et la rupture",
+      "rps": 8,
+      "period": "Vers -5",
+      "description": "La Marche, Saru, désaccord et abandon de Kuraso."
+    },
+    {
+      "id": "VI",
+      "label": "Yaru, Nasana et le prix de la paix",
+      "rps": 12,
+      "period": "Vers -5",
+      "description": "Errance, adoption de Nasana, critique de la guerre et de la violence."
+    },
+    {
+      "id": "VII",
+      "label": "Le père en quête et le retour du déserteur",
+      "rps": 8,
+      "period": "Vers -4",
+      "description": "Recherche de Nasana, meurtre de Nagisa, retour volontaire à Kumo."
+    },
+    {
+      "id": "VIII",
+      "label": "Le dernier service et le désert",
+      "rps": 6,
+      "period": "Vers -1 à 0",
+      "description": "Mission secrète, tentative d'assassinat de Kimino, désert."
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -13,
+      "dateStatus": "probable",
+      "values": {
+        "Identité d'arme": 9,
+        "Autonomie de jugement": 3,
+        "Attachement personnel": 3,
+        "Goût du combat": 7,
+        "Vide et culpabilité": 5
+      }
+    },
+    {
+      "era": "II",
+      "year": -12,
+      "dateStatus": "probable",
+      "values": {
+        "Identité d'arme": 10,
+        "Autonomie de jugement": 4,
+        "Attachement personnel": 5,
+        "Goût du combat": 8,
+        "Vide et culpabilité": 8
+      }
+    },
+    {
+      "era": "III",
+      "year": -9,
+      "dateStatus": "probable",
+      "values": {
+        "Identité d'arme": 9,
+        "Autonomie de jugement": 4,
+        "Attachement personnel": 6,
+        "Goût du combat": 9,
+        "Vide et culpabilité": 6
+      }
+    },
+    {
+      "era": "III",
+      "year": -8,
+      "dateStatus": "probable",
+      "values": {
+        "Identité d'arme": 9,
+        "Autonomie de jugement": 5,
+        "Attachement personnel": 6,
+        "Goût du combat": 9,
+        "Vide et culpabilité": 5
+      }
+    },
+    {
+      "era": "IV",
+      "year": -7,
+      "dateStatus": "probable",
+      "values": {
+        "Identité d'arme": 9,
+        "Autonomie de jugement": 5,
+        "Attachement personnel": 7,
+        "Goût du combat": 9,
+        "Vide et culpabilité": 6
+      }
+    },
+    {
+      "era": "IV",
+      "year": -6,
+      "dateStatus": "probable",
+      "values": {
+        "Identité d'arme": 9,
+        "Autonomie de jugement": 6,
+        "Attachement personnel": 8,
+        "Goût du combat": 8,
+        "Vide et culpabilité": 6
+      }
+    },
+    {
+      "era": "V",
+      "year": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Identité d'arme": 8,
+        "Autonomie de jugement": 7,
+        "Attachement personnel": 7,
+        "Goût du combat": 8,
+        "Vide et culpabilité": 8
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Identité d'arme": 7,
+        "Autonomie de jugement": 9,
+        "Attachement personnel": 9,
+        "Goût du combat": 8,
+        "Vide et culpabilité": 7
+      }
+    },
+    {
+      "era": "VII",
+      "year": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Identité d'arme": 8,
+        "Autonomie de jugement": 8,
+        "Attachement personnel": 10,
+        "Goût du combat": 8,
+        "Vide et culpabilité": 9
+      }
+    },
+    {
+      "era": "VIII",
+      "year": -1,
+      "dateStatus": "probable",
+      "values": {
+        "Identité d'arme": 9,
+        "Autonomie de jugement": 6,
+        "Attachement personnel": 9,
+        "Goût du combat": 8,
+        "Vide et culpabilité": 7
+      }
+    },
+    {
+      "era": "VIII",
+      "year": 0,
+      "dateStatus": "recoupee",
+      "values": {
+        "Identité d'arme": 8,
+        "Autonomie de jugement": 7,
+        "Attachement personnel": 10,
+        "Goût du combat": 9,
+        "Vide et culpabilité": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "identity": {
+      "type": "flow",
+      "items": [
+        [
+          "Arme de Kumo",
+          "Formation et masque"
+        ],
+        [
+          "Rupture morale",
+          "Yuna, pardon, maladie"
+        ],
+        [
+          "Amitié et transmission",
+          "Usagi, Saru, Soshi"
+        ],
+        [
+          "Errance et paternité",
+          "Nasana questionne la guerre"
+        ],
+        [
+          "Retour choisi",
+          "Shizuka, dette et protection"
+        ],
+        [
+          "Dernier choix",
+          "Le devoir et l'affection dans le désert"
+        ]
+      ]
+    },
+    "contradictions": {
+      "type": "compare",
+      "items": [
+        [
+          "La paix",
+          "Unification et critique des villages militaires"
+        ],
+        [
+          "La violence",
+          "Massacres et meurtre de Nagisa"
+        ],
+        [
+          "Le devoir",
+          "Corps offert à l'Empire"
+        ],
+        [
+          "Le lien",
+          "Fille adoptive et amis irremplaçables"
+        ]
+      ]
+    },
+    "mask": {
+      "type": "branch",
+      "center": "Genichi : qui est derrière le masque ?",
+      "items": [
+        [
+          "Le Cafard",
+          "Identité opérationnelle",
+          [
+            "Discipline",
+            "Anonymat",
+            "Équipe secrète"
+          ]
+        ],
+        [
+          "Yaru",
+          "Identité d'errance",
+          [
+            "Survie",
+            "Transmission",
+            "Paternité"
+          ]
+        ],
+        [
+          "Genichi",
+          "Identité personnelle",
+          [
+            "Doute",
+            "Attachement",
+            "Choix"
+          ]
+        ]
+      ]
+    }
+  }
+}
