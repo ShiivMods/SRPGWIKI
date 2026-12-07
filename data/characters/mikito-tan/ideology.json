@@ -43,7 +43,6 @@
     },
     {
       "era": "III",
-      "historicalYear": 8,
       "dateStatus": "probable",
       "values": {
         "Humanisme": 7,
@@ -54,7 +53,8 @@
         "Radicalisme": 7,
         "Transcendance": 2,
         "Collectivisme": 9
-      }
+      },
+      "year": 8
     }
   ],
   "interpretation": "Trois phases de l'an 8 ; notes argumentées dans la fiche, pas de série annuelle antérieure."
