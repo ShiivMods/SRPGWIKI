@@ -15,108 +15,150 @@
   "retrievalErrors": [
     {
       "id": "3578",
-      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/3578/p4/l-extinction-et-la-renaissance.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 4,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2957",
-      "url": "https://shinobi-rpg.ovh/2957/p1/shin-akai-kamen.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2957/p4/shin-akai-kamen.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 4,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2389",
-      "url": "https://shinobi-rpg.ovh/2389/p1/prisoner.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2389/p3/prisoner.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 3,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2594",
-      "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2594/p3/pour-qui-sonne-le-glas.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 3,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2588",
-      "url": "https://shinobi-rpg.ovh/2588/p1/mais-qui-voila.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2588/p4/mais-qui-voila.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 4,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2256",
-      "url": "https://shinobi-rpg.ovh/2256/p1/une-petite-conversation.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2256/p3/une-petite-conversation.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 3,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2278",
-      "url": "https://shinobi-rpg.ovh/2278/p1/retour-a-la-maison.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2278/p3/retour-a-la-maison.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 3,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2298",
-      "url": "https://shinobi-rpg.ovh/2298/p1/la-chaudasse-et-le-beau-gosse.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2298/p3/la-chaudasse-et-le-beau-gosse.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 3,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2241",
-      "url": "https://shinobi-rpg.ovh/2241/p1/inspection-surprise.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2241/p4/inspection-surprise.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 4,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2005",
-      "url": "https://shinobi-rpg.ovh/2005/p1/guide-touristique.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2005/p3/guide-touristique.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 3,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2248",
-      "url": "https://shinobi-rpg.ovh/2248/p1/et-c-est-la-chute.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2248/p4/et-c-est-la-chute.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 4,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2178",
-      "url": "https://shinobi-rpg.ovh/2178/p1/acquisition-forcee.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2178/p3/acquisition-forcee.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 3,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2133",
-      "url": "https://shinobi-rpg.ovh/2133/p1/911-what-s-your-emergency.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2133/p4/911-what-s-your-emergency.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 4,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2115",
-      "url": "https://shinobi-rpg.ovh/2115/p1/les-chats-et-la-souris.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2115/p4/les-chats-et-la-souris.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 4,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2151",
-      "url": "https://shinobi-rpg.ovh/2151/p1/la-cours-des-comptes.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2151/p3/la-cours-des-comptes.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 3,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "1768",
-      "url": "https://shinobi-rpg.ovh/1768/p1/apprentissage-en-cours.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/1768/p3/apprentissage-en-cours.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 3,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "1958",
-      "url": "https://shinobi-rpg.ovh/1958/p1/decouvertes-de-boissons-magiques.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/1958/p3/decouvertes-de-boissons-magiques.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 3,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2057",
-      "url": "https://shinobi-rpg.ovh/2057/p1/nettoyage-nocturne.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2057/p5/nettoyage-nocturne.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 5,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "2019",
-      "url": "https://shinobi-rpg.ovh/2019/p1/eyes-of-the-tiger.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/2019/p4/eyes-of-the-tiger.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 4,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "1905",
-      "url": "https://shinobi-rpg.ovh/1905/p1/en-quete-d-informateurs.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/1905/p3/en-quete-d-informateurs.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 3,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     },
     {
       "id": "1758",
-      "url": "https://shinobi-rpg.ovh/1758/p1/nouveau-copain.html",
-      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+      "url": "https://shinobi-rpg.ovh/1758/p3/nouveau-copain.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée.",
+      "page": 3,
+      "note": "Erreur sur la page qui suit immédiatement la dernière page récupérée ; toutes les ancres d'index sont présentes. Compatible avec un artefact de pagination, sans preuve indépendante du nombre total de posts."
     }
   ],
   "audit": [
@@ -300,7 +342,7 @@
       "proof": [
         "msg19526"
       ],
-      "contribution": "Il rejoint Yūhei dans le nouveau bar de Kuraso et affiche ostensiblement sa proximité avec lui. La soirée, avec Nori et Kazuko, mêle privilèges, alcool et représentation sociale. L'espion se sert de son apparence familière pour évoluer dans un espace public sans révéler son travail.",
+      "contribution": "Il rejoint Yūhei dans le nouveau bar de Kuraso et affiche ostensiblement sa proximité avec lui. La soirée, avec Nori et Kazuko, mêle privilèges, alcool et représentation sociale. L'espion se sert de son apparence familière pour évoluer dans un espace public sans révéler son travail. [Ouverture O Bar'hik",
       "coverage": "contrôle par passages sources"
     },
     {
@@ -624,7 +666,7 @@
         "msg27571",
         "msg27600"
       ],
-      "contribution": "Alors qu'il surveille deux fidèles de Raiko, Hidemi intervient et tue l'un d'eux. Nobuhisa la suit dans l'action, neutralise l'autre et utilise ses outils sensoriels et ses bandelettes. Il voit en l'intendante une alliée temporaire de poids ; il ne faut pas confondre cette convergence avec une affection personnelle.",
+      "contribution": "Alors qu'il surveille deux fidèles de Raiko, Hidemi intervient et tue l'un d'eux. Nobuhisa la suit dans l'action, retrouve le second homme grâce à sa sensorialité et le tue avec du poison, utilisant également ses bandelettes. La scène atteste sa disposition à tuer de manière délibérée pendant une opération de renseignement. Il voit en l'intendante une alliée temporaire de poids ; il ne faut pas confondre cette convergence avec une affection personnelle.",
       "coverage": "contrôle par passages sources"
     },
     {
@@ -678,9 +720,11 @@
       "proof": [
         "msg28387",
         "msg29043",
-        "msg31609"
+        "msg31609",
+        "msg31682",
+        "msg31819"
       ],
-      "contribution": "Nobuhisa intervient pour sauver Riku. Lorsque Hosoroshi menace également Yūhei, sa colère prend le dessus : il cherche d'abord à immobiliser son adversaire, puis lui impose un Tsukuyomi de torture et revendique sa satisfaction devant sa souffrance. Le dernier message personnel montre une cruauté volontaire et non un simple geste défensif. Le sort définitif de l'adversaire ne doit pas être déduit de cette seule intervention.",
+      "contribution": "Nobuhisa intervient pour sauver Riku. Lorsque Hosoroshi menace également Yūhei, sa colère prend le dessus : il cherche d'abord à immobiliser son adversaire, puis lui impose un Tsukuyomi de torture et revendique sa satisfaction devant sa souffrance. Le dernier message personnel montre une cruauté volontaire et non un simple geste défensif. Le dénouement est attesté par les deux partenaires : Yūhei porte le coup de grâce (message 31682) et Hosoroshi confirme sa mort dans son dernier message, 31819. Ce n'est donc pas Nobuhisa seul qui tue Hosoroshi. Leur vengeance commune fait passer la protection des proches avant un jugement par les institutions de Kumo.",
       "coverage": "contrôle par passages sources"
     },
     {
@@ -722,9 +766,12 @@
         "msg28485",
         "msg28494",
         "msg28506",
-        "msg28779"
+        "msg28779",
+        "msg28806",
+        "msg28915",
+        "msg28944"
       ],
-      "contribution": "L'opération contre Raiko réunit Nobuhisa, Soshi, Hidemi et Yūhei. Le plan rencontre une résistance et un adversaire invisible ; blessé au dos et à l'abdomen, Nobuhisa s'obstine à atteindre Raiko. Il l'entraîne dans une chute et lui injecte du poison, puis perd ses forces et demande que Kagero soit trouvée chez les Kaguya. L'équipe met fin à la confrontation ; la récupération ultérieure atteste la survie de Nobuhisa. Sa propre narration attribue une issue mortelle au poison ou à la chute de Raiko, sans que cela autorise à inventer d'autres circonstances.",
+      "contribution": "L'opération contre Raiko réunit Nobuhisa, Soshi, Hidemi et Yūhei. Le plan rencontre une résistance et un adversaire invisible ; blessé au dos et à l'abdomen, Nobuhisa s'obstine à atteindre Raiko. Il l'entraîne dans une chute et lui injecte du poison, puis perd ses forces et demande que Kagero soit trouvée chez les Kaguya. La suite précise le partage des actes : Soshi achève l'adversaire invisible, Yūhei constate que Raiko vit encore et lui porte les coups mortels avant d'emporter son frère. Soshi confirme sa mort dans le message 28915 ; le message 28806 de Yūhei explique sa vengeance devant les blessures de Nobuhisa. La récupération ultérieure atteste la survie de Nobuhisa. L'intervention du maître Hattori dans l'achèvement de Raiko nuance la volonté initiale de régler le problème à l'intérieur du clan Miwaku.",
       "coverage": "contrôle par passages sources"
     },
     {
@@ -790,7 +837,7 @@
       "proof": [
         "msg31512"
       ],
-      "contribution": "Il retrouve Hayate au gymnase et lui expose une proposition dont les termes restent partiellement dissimulés. Le Kaguya consent à participer ; Nobuhisa, inhabituellement pressé, doit faire primer sa mission sur son goût pour le jeu social.",
+      "contribution": "Il retrouve Hayate au gymnase et lui expose une proposition dont les termes restent partiellement dissimulés. Hayate demande des précisions ; Nobuhisa interprète cette question comme un assentiment, sans que le Kaguya formule un accord explicite dans ce passage. Nobuhisa, inhabituellement pressé, doit faire primer sa mission sur son goût pour le jeu social.",
       "coverage": "contrôle par passages sources"
     },
     {
@@ -852,5 +899,21 @@
       "contribution": "Toujours sous couverture au front, il attend de pouvoir transmettre les informations nécessaires au plan de Shizuka. Il reconnaît la supériorité martiale d'Emi et refuse un duel suicidaire. L'énergie inhabituelle lui donne l'impression d'un surcroît de puissance ; il se prépare à alerter les senseurs. Ses dernières interventions ne fixent ni le résultat de cette action ni sa survie au Kakusei.",
       "coverage": "contrôle par passages sources"
     }
-  ]
+  ],
+  "techniques": {
+    "observations": 130,
+    "distinctTechniques": 32,
+    "addedObservations": 94,
+    "alreadyPresentObservations": 36,
+    "newTechniques": 3,
+    "scope": "Uniquement les déclarations de techniques dans les messages attribués au compte 961, dédupliquées par compte, message et identifiant de technique."
+  },
+  "reviewStatus": {
+    "status": "Intégration initiale sur dev, à relire",
+    "date": "2026-12-07",
+    "sourceCoverage": "Index inclus concordant, 52 sujets et 52 ancres finales présentes ; 21 erreurs sur pages terminales surnuméraires présumées, absence de messages supplémentaires non démontrée",
+    "editorial": "Contrôle analytique ciblé sur chaque sujet, notamment ses interventions et les interventions partenaires déterminantes. Lecture continue intégrale des 768 messages non certifiée.",
+    "profile": "En attente des avatars et informations complémentaires",
+    "tests": "Non exécutés ; pas de validation de rendu."
+  }
 }
