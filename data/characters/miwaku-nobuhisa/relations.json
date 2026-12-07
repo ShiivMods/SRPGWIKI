@@ -4,13 +4,13 @@
       "target": "hattori-yuhei",
       "name": "Hattori Yūhei",
       "importance": 10,
-      "description": "Frère de cœur, maître initial et fidélité première"
+      "description": "Frère de cœur, maître initial et fidélité première ; confiance réciproque, Yūhei venge ses blessures contre Raiko"
     },
     {
       "target": "hanabi",
       "name": "Hanabi",
       "importance": 9.3,
-      "description": "Gouvernante, instructrice et sœur de cœur"
+      "description": "Gouvernante, instructrice en genjutsu et figure à la fois fraternelle et maternelle"
     },
     {
       "target": "miwaku-hidemitsu",
@@ -34,7 +34,7 @@
       "target": "miwaku-raiko",
       "name": "Miwaku Raiko",
       "importance": 9.5,
-      "description": "Rival politique et cible de l'opération contre les cartels"
+      "description": "Rival politique et économique ; blessé et empoisonné par Nobuhisa, achevé par Yūhei"
     },
     {
       "target": "hattori-hosoroshi",
@@ -58,7 +58,7 @@
       "target": "miwaku-kagero",
       "name": "Miwaku Kagero",
       "importance": 8.8,
-      "description": "Médecin et alliée politique contestataire"
+      "description": "Médecin, dépositaire d'une dette et d'une promesse autour du tantō familial ; désaccord sur la réforme des cartels"
     },
     {
       "target": "miwaku-soshi",
@@ -76,7 +76,7 @@
       "target": "miwaku-law",
       "name": "Miwaku Law",
       "importance": 8.3,
-      "description": "Ancien apprenti d'Azamuku, intérêt et intimidation"
+      "description": "Ancien apprenti d'Azamuku ; complicité dans la plaisanterie qui détruit sa maison, puis défiance exprimée par Law"
     },
     {
       "target": "miwaku-kohana",
@@ -118,19 +118,19 @@
       "target": "kaguya-hayate",
       "name": "Kaguya Hayate",
       "importance": 8.3,
-      "description": "Entraîneur puis recruté pour la mission"
+      "description": "Entraîneur puis collaborateur de la mission des nouveaux Masques rouges"
     },
     {
       "target": "kaguya-kaiya",
       "name": "Kaguya Kaiya",
       "importance": 8.5,
-      "description": "Interlocutrice et collaboratrice sous couverture"
+      "description": "Collaboratrice de couverture, soupçonne Nobuhisa avant de se rendre avec les siens"
     },
     {
       "target": "kaguya-gin",
       "name": "Kaguya Gin",
       "importance": 7.5,
-      "description": "Libéré pour la couverture des Masques rouges"
+      "description": "Libéré pour la couverture ; sa solidarité avec les Kaguya contraste avec le calcul de Nobuhisa"
     },
     {
       "target": "kaguya-kyota",
