@@ -1,0 +1,216 @@
+{
+  "topics": 22,
+  "pages": 42,
+  "messages": 423,
+  "exportComplete": false,
+  "exportErrors": 12,
+  "indexAnchorsMissing": [],
+  "exportedAt": "2026-12-06T00:12:06.473Z",
+  "scope": "Registre reconstitué à partir des index et statistiques de l'export original. Les identifiants concordent avec les références du Wiki. La pagination rejetée reste non certifiée ; le contenu intégral et les contributions individuelles ne sont pas revalidés par ce contrôle.",
+  "retrievalErrors": [
+    {
+      "url": "/3662/p3/fruits-amers-et-verites-pourries.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3578/p4/l-extinction-et-la-renaissance.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3512/p4/l-heritage-du-prince.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3508/p3/un-destin-bien-etrange.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3283/p3/la-guerre-des-immortels.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3203/p4/droit-d-asile-et-message-a-delivrer.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3142/p3/en-route-vers-konoha.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3000/p5/prendre-l-air.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2860/p3/une-escale-dans-un-bourg-kumojin.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2900/p3/informe-moi.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2882/p3/il-est-temps-de-prendre-la-route.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2547/p3/un-chemin-vers-l-inconnu.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    }
+  ],
+  "audit": [
+    {
+      "id": "2541",
+      "title": "Il n'y a pas que la barbarie en ce monde",
+      "year": -10,
+      "era": "I",
+      "exportErrors": 0
+    },
+    {
+      "id": "2900",
+      "title": "Informe moi !",
+      "year": -8,
+      "era": "II",
+      "exportErrors": 1
+    },
+    {
+      "id": "2547",
+      "title": "Un chemin vers l'inconnu",
+      "year": -5,
+      "era": "II",
+      "exportErrors": 1
+    },
+    {
+      "id": "2557",
+      "title": "Un continent sans limites",
+      "year": -5,
+      "era": "II",
+      "exportErrors": 0
+    },
+    {
+      "id": "2542",
+      "title": "Petit bourg dans l'obscurité",
+      "year": -5,
+      "era": "II",
+      "exportErrors": 0
+    },
+    {
+      "id": "2860",
+      "title": "Une escale dans un bourg Kumojin",
+      "year": -4,
+      "era": "III",
+      "exportErrors": 1
+    },
+    {
+      "id": "2882",
+      "title": "Il est temps de prendre la route",
+      "year": -4,
+      "era": "III",
+      "exportErrors": 1
+    },
+    {
+      "id": "2924",
+      "title": "Un lieu où vivre.",
+      "year": -4,
+      "era": "III",
+      "exportErrors": 0
+    },
+    {
+      "id": "2948",
+      "title": "À l'abri des regards",
+      "year": -4,
+      "era": "III",
+      "exportErrors": 0
+    },
+    {
+      "id": "3000",
+      "title": "Prendre l'air",
+      "year": -4,
+      "era": "III",
+      "exportErrors": 1
+    },
+    {
+      "id": "3040",
+      "title": "Recherche & Information",
+      "year": -4,
+      "era": "III",
+      "exportErrors": 0
+    },
+    {
+      "id": "3215",
+      "title": "Une question de discrétion",
+      "year": -4,
+      "era": "III",
+      "exportErrors": 0
+    },
+    {
+      "id": "3142",
+      "title": "En route vers Konoha.",
+      "year": -4,
+      "era": "III",
+      "exportErrors": 1
+    },
+    {
+      "id": "3203",
+      "title": "Droit d'asile et message à délivrer",
+      "year": -3,
+      "era": "IV",
+      "exportErrors": 1
+    },
+    {
+      "id": "3283",
+      "title": "La guerre des Immortels",
+      "year": -1,
+      "era": "V",
+      "exportErrors": 1
+    },
+    {
+      "id": "3462",
+      "title": "Le choix d'un avenir",
+      "year": 0,
+      "era": "VI",
+      "exportErrors": 0
+    },
+    {
+      "id": "3508",
+      "title": "Un destin bien étrange...",
+      "year": 0,
+      "era": "VI",
+      "exportErrors": 1
+    },
+    {
+      "id": "3512",
+      "title": "L'héritage du Prince",
+      "year": 0,
+      "era": "VI",
+      "exportErrors": 1
+    },
+    {
+      "id": "3561",
+      "title": "Sang d’aube et cendres du crépuscule",
+      "year": 0,
+      "era": "VI",
+      "exportErrors": 0
+    },
+    {
+      "id": "3578",
+      "title": "L'Extinction et la renaissance",
+      "year": 0,
+      "era": "VI",
+      "exportErrors": 1
+    },
+    {
+      "id": "3657",
+      "title": "Promesse brisée, avenir à sauver",
+      "year": 8,
+      "era": "VII",
+      "exportErrors": 0
+    },
+    {
+      "id": "3662",
+      "title": "Fruits amers et vérités pourries",
+      "year": 8,
+      "era": "VII",
+      "exportErrors": 1
+    }
+  ]
+}
