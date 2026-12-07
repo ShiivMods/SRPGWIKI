@@ -6,7 +6,7 @@
     "Lewis"
   ],
   "sex": "Masculin",
-  "age": "Non renseigné",
+  "age": "27 ans",
   "height": "178 cm",
   "weight": "57 kg",
   "clan": "Miwaku",
@@ -29,7 +29,7 @@
     ],
     [
       "Miwaku et armes",
-      "Sutorippu janpu no Jutsu et Rianahoippu no Jutsu (C) ; bandelettes de combat, ninjato, maîtrise du shuriken et shuriken camouflé."
+      "Sutorippu janpu no Jutsu et Rianahoippu no Jutsu (C) ; bandelettes de combat, ninjato, maîtrise du shuriken et shuriken camouflé. Bandelettes de combat : art ancestral ; shuriken camouflé : rang B."
     ],
     [
       "Talent",
@@ -38,6 +38,11 @@
     [
       "Limites",
       "Allergie au métal attestée dès 1447, vulnérabilité aux poisons et au surmenage."
+    ],
+    [
+      "Évènement",
+      "Cartes informatives (D), déclarées dans le RP 3037, message 32656."
     ]
-  ]
+  ],
+  "affiliationNote": "Désertion déclarée par Hiroo vers l'an 0 ; Law affirme rester fidèle à Kumo. Aucun camp post-Kakusei établi."
 }
