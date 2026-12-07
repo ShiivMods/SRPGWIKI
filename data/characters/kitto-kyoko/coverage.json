@@ -4,7 +4,7 @@
   "topicsWithPages": 83,
   "distinctMessages": 1477,
   "indexCountsMatch": true,
-  "reviewScope": "Index complet et extraits des sujets consultés ; lecture intégrale de chaque message et nouvelle notation non achevées.",
+  "reviewScope": "Contrôle indépendant du corpus original (7 pages d'index, 83 sujets, 1477 messages distincts) et approfondissement éditorial ciblé. Lecture analytique intégrale de tous les messages non certifiée.",
   "publicArticle": "Première rédaction encyclopédique à vérifier et approfondir",
   "topics": [
     {
@@ -12,590 +12,839 @@
       "year": -16,
       "title": "Passer le flambeau.",
       "reference": "https://shinobi-rpg.ovh/2442/p1/passer-le-flambeau.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 1,
+      "extractedMessageCount": 1,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2455",
       "year": -16,
       "title": "La perte d'un père.",
       "reference": "https://shinobi-rpg.ovh/2455/p1/la-perte-d-un-pere.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 16,
+      "extractedMessageCount": 16,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2758",
       "year": -12,
       "title": "Naissance d'une rivalité.",
       "reference": "https://shinobi-rpg.ovh/2758/p1/naissance-d-une-rivalite.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 9,
+      "extractedMessageCount": 9,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2452",
       "year": -10,
       "title": "Encore une de moins.",
       "reference": "https://shinobi-rpg.ovh/2452/p1/encore-une-de-moins.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 10,
+      "extractedMessageCount": 10,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2439",
       "year": -7,
       "title": "Le temps est au changement.",
       "reference": "https://shinobi-rpg.ovh/2439/p1/le-temps-est-au-changement.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 17,
+      "extractedMessageCount": 17,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2458",
       "year": -7,
       "title": "Rencontre de l'Automne",
       "reference": "https://shinobi-rpg.ovh/2458/p1/rencontre-de-l-automne.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 15,
+      "extractedMessageCount": 15,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2532",
       "year": -7,
       "title": "Bienvenue ! Vous pouvez m'aider ?",
       "reference": "https://shinobi-rpg.ovh/2532/p1/bienvenue-vous-pouvez-m-aider.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 38,
+      "extractedMessageCount": 38,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2478",
       "year": -5,
       "title": "Une rencontre inattendue.",
       "reference": "https://shinobi-rpg.ovh/2478/p1/une-rencontre-inattendue.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 12,
+      "extractedMessageCount": 12,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2440",
       "year": -5,
       "title": "Souris et tais-toi...",
       "reference": "https://shinobi-rpg.ovh/2440/p1/souris-et-tais-toi.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 16,
+      "extractedMessageCount": 16,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2441",
       "year": -5,
       "title": "Un nouveau départ.",
       "reference": "https://shinobi-rpg.ovh/2441/p1/un-nouveau-depart.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 9,
+      "extractedMessageCount": 9,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2451",
       "year": -5,
       "title": "Blanc comme neige",
       "reference": "https://shinobi-rpg.ovh/2451/p1/blanc-comme-neige.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 25,
+      "extractedMessageCount": 25,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2454",
       "year": -5,
       "title": "Vision particulière",
       "reference": "https://shinobi-rpg.ovh/2454/p1/vision-particuliere.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 16,
+      "extractedMessageCount": 16,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2460",
       "year": -5,
       "title": "Cinq ans plus tard...",
       "reference": "https://shinobi-rpg.ovh/2460/p1/cinq-ans-plus-tard.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 46,
+      "extractedMessageCount": 46,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2464",
       "year": -5,
       "title": "Croiser les lames",
       "reference": "https://shinobi-rpg.ovh/2464/p1/croiser-les-lames.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 14,
+      "extractedMessageCount": 14,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2480",
       "year": -5,
       "title": "Rivalitée entraînante",
       "reference": "https://shinobi-rpg.ovh/2480/p1/rivalitee-entrainante.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 22,
+      "extractedMessageCount": 22,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2531",
       "year": -5,
       "title": "Un joli cadeau.",
       "reference": "https://shinobi-rpg.ovh/2531/p1/un-joli-cadeau.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 7,
+      "extractedMessageCount": 7,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2538",
       "year": -5,
       "title": "Rendez-vous à 14h.",
       "reference": "https://shinobi-rpg.ovh/2538/p1/rendez-vous-a-14h.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 31,
+      "extractedMessageCount": 31,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2562",
       "year": -5,
       "title": "Un esprit sur le fil",
       "reference": "https://shinobi-rpg.ovh/2562/p1/un-esprit-sur-le-fil.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 25,
+      "extractedMessageCount": 25,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2563",
       "year": -5,
       "title": "L'Artiste et la Guerrière",
       "reference": "https://shinobi-rpg.ovh/2563/p1/l-artiste-et-la-guerriere.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 21,
+      "extractedMessageCount": 21,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2569",
       "year": -5,
       "title": "Une nouvelle première fois",
       "reference": "https://shinobi-rpg.ovh/2569/p1/une-nouvelle-premiere-fois.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 62,
+      "extractedMessageCount": 62,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2582",
       "year": -5,
       "title": "[ Nous te souhaitons un joyeux anniversaire ]",
       "reference": "https://shinobi-rpg.ovh/2582/p1/nous-te-souhaitons-un-joyeux-anniversaire.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 8,
+      "extractedMessageCount": 8,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2583",
       "year": -5,
       "title": "Entraînement à 3",
       "reference": "https://shinobi-rpg.ovh/2583/p1/entrainement-a-3.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 35,
+      "extractedMessageCount": 35,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2669",
       "year": -5,
       "title": "Demander pardon.",
       "reference": "https://shinobi-rpg.ovh/2669/p1/demander-pardon.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 9,
+      "extractedMessageCount": 9,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2676",
       "year": -5,
       "title": "Entraînement étincelant",
       "reference": "https://shinobi-rpg.ovh/2676/p1/entrainement-etincelant.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 23,
+      "extractedMessageCount": 23,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2702",
       "year": -5,
       "title": "Retour à l'envoyeur",
       "reference": "https://shinobi-rpg.ovh/2702/p1/retour-a-l-envoyeur.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 21,
+      "extractedMessageCount": 21,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2719",
       "year": -5,
       "title": "Maîtrise d'un don",
       "reference": "https://shinobi-rpg.ovh/2719/p1/maitrise-d-un-don.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 7,
+      "extractedMessageCount": 7,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2722",
       "year": -5,
       "title": "Au rapport !",
       "reference": "https://shinobi-rpg.ovh/2722/p1/au-rapport.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 3,
+      "extractedMessageCount": 3,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2723",
       "year": -5,
       "title": "Vieux pas copains d'académie",
       "reference": "https://shinobi-rpg.ovh/2723/p1/vieux-pas-copains-d-academie.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 24,
+      "extractedMessageCount": 24,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2730",
       "year": -5,
       "title": "Maitrise d'un don [Partie 2]",
       "reference": "https://shinobi-rpg.ovh/2730/p1/maitrise-d-un-don-partie-2.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 15,
+      "extractedMessageCount": 15,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2760",
       "year": -5,
       "title": "A un cheveu près...",
       "reference": "https://shinobi-rpg.ovh/2760/p1/a-un-cheveu-pres.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 3,
+      "extractedMessageCount": 3,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2812",
       "year": -5,
       "title": "J'aurais préférée rester dormir...",
       "reference": "https://shinobi-rpg.ovh/2812/p1/j-aurais-preferee-rester-dormir.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 3,
+      "extractedMessageCount": 3,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2741",
       "year": -4,
       "title": "Un an de plus.",
       "reference": "https://shinobi-rpg.ovh/2741/p1/un-an-de-plus.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 27,
+      "extractedMessageCount": 27,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2755",
       "year": -4,
       "title": "Un nouveau jour de printemps.",
       "reference": "https://shinobi-rpg.ovh/2755/p1/un-nouveau-jour-de-printemps.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 30,
+      "extractedMessageCount": 30,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2787",
       "year": -4,
       "title": "Maladresse, quand tu nous tiens",
       "reference": "https://shinobi-rpg.ovh/2787/p1/maladresse-quand-tu-nous-tiens.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 8,
+      "extractedMessageCount": 8,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2788",
       "year": -4,
       "title": "Après 6 ans",
       "reference": "https://shinobi-rpg.ovh/2788/p1/apres-6-ans.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 23,
+      "extractedMessageCount": 23,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2798",
       "year": -4,
       "title": "Faiblesse",
       "reference": "https://shinobi-rpg.ovh/2798/p1/faiblesse.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 22,
+      "extractedMessageCount": 22,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2830",
       "year": -4,
       "title": "Un passage à débloquer",
       "reference": "https://shinobi-rpg.ovh/2830/p1/un-passage-a-debloquer.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 15,
+      "extractedMessageCount": 15,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2837",
       "year": -4,
       "title": "Comme un sentiment de revanche...",
       "reference": "https://shinobi-rpg.ovh/2837/p1/comme-un-sentiment-de-revanche.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 15,
+      "extractedMessageCount": 15,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2879",
       "year": -4,
       "title": "Professeur d'un jour",
       "reference": "https://shinobi-rpg.ovh/2879/p1/professeur-d-un-jour.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 20,
+      "extractedMessageCount": 20,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2890",
       "year": -4,
       "title": "Retour à la réalité",
       "reference": "https://shinobi-rpg.ovh/2890/p1/retour-a-la-realite.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 15,
+      "extractedMessageCount": 15,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2946",
       "year": -4,
       "title": "Une vision différente",
       "reference": "https://shinobi-rpg.ovh/2946/p1/une-vision-differente.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 9,
+      "extractedMessageCount": 9,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2913",
       "year": -4,
       "title": "Le choix d'une vie.",
       "reference": "https://shinobi-rpg.ovh/2913/p1/le-choix-d-une-vie.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 39,
+      "extractedMessageCount": 39,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2926",
       "year": -4,
       "title": "L'Art de l'épéiste",
       "reference": "https://shinobi-rpg.ovh/2926/p1/l-art-de-l-epeiste.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 18,
+      "extractedMessageCount": 18,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2951",
       "year": -4,
       "title": "« Contournes l'ogre ! »",
       "reference": "https://shinobi-rpg.ovh/2951/p1/contournes-l-ogre.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 2,
+      "extractedMessageCount": 2,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2960",
       "year": -4,
       "title": "Au fil des nuits...",
       "reference": "https://shinobi-rpg.ovh/2960/p1/au-fil-des-nuits.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 1,
+      "extractedMessageCount": 1,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2984",
       "year": -4,
       "title": "Un territoire inconnu",
       "reference": "https://shinobi-rpg.ovh/2984/p1/un-territoire-inconnu.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 23,
+      "extractedMessageCount": 23,
+      "sourceInventoryVerified": true
     },
     {
       "id": "2993",
       "year": -4,
       "title": "Se connaître soi-même",
       "reference": "https://shinobi-rpg.ovh/2993/p1/se-connaitre-soi-meme.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 19,
+      "extractedMessageCount": 19,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3030",
       "year": -4,
       "title": "La médecin aux cheveux roses.",
       "reference": "https://shinobi-rpg.ovh/3030/p1/la-medecin-aux-cheveux-roses.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 11,
+      "extractedMessageCount": 11,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3062",
       "year": -4,
       "title": "Désert déprimant",
       "reference": "https://shinobi-rpg.ovh/3062/p1/desert-deprimant.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 20,
+      "extractedMessageCount": 20,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3083",
       "year": -4,
       "title": "Un vieil héritage",
       "reference": "https://shinobi-rpg.ovh/3083/p1/un-vieil-heritage.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 2,
+      "extractedMessageCount": 2,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3112",
       "year": -4,
       "title": "Professeur remplaçant",
       "reference": "https://shinobi-rpg.ovh/3112/p1/professeur-remplacant.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 13,
+      "extractedMessageCount": 13,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3128",
       "year": -4,
       "title": "Destins croisés",
       "reference": "https://shinobi-rpg.ovh/3128/p1/destins-croises.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 20,
+      "extractedMessageCount": 20,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3559",
       "year": -4,
       "title": "Des Rihatsu pas comme les autres",
       "reference": "https://shinobi-rpg.ovh/3559/p1/des-rihatsu-pas-comme-les-autres.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 12,
+      "extractedMessageCount": 12,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3567",
       "year": -4,
       "title": "Là, où tout a commencé",
       "reference": "https://shinobi-rpg.ovh/3567/p1/la-ou-tout-a-commence.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 5,
+      "extractedMessageCount": 5,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3217",
       "year": -3,
       "title": "On a vite soif ici dis-donc",
       "reference": "https://shinobi-rpg.ovh/3217/p1/on-a-vite-soif-ici-dis-donc.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 39,
+      "extractedMessageCount": 39,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3412",
       "year": -3,
       "title": "La philosophie d'un village",
       "reference": "https://shinobi-rpg.ovh/3412/p1/la-philosophie-d-un-village.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 18,
+      "extractedMessageCount": 18,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3458",
       "year": -3,
       "title": "Une rencontre automnale",
       "reference": "https://shinobi-rpg.ovh/3458/p1/une-rencontre-automnale.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 27,
+      "extractedMessageCount": 27,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3586",
       "year": -3,
       "title": "Sous l'arbre au sang",
       "reference": "https://shinobi-rpg.ovh/3586/p1/sous-l-arbre-au-sang.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 2,
+      "extractedMessageCount": 2,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3439",
       "year": -1,
       "title": "Question d'avenir",
       "reference": "https://shinobi-rpg.ovh/3439/p1/question-d-avenir.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 9,
+      "extractedMessageCount": 9,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3442",
       "year": -1,
       "title": "Vivre ou laisser mourir.",
       "reference": "https://shinobi-rpg.ovh/3442/p1/vivre-ou-laisser-mourir.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 13,
+      "extractedMessageCount": 13,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3482",
       "year": 0,
       "title": "Deux marchands à Tsuyo",
       "reference": "https://shinobi-rpg.ovh/3482/p1/deux-marchands-a-tsuyo.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 59,
+      "extractedMessageCount": 59,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3527",
       "year": 0,
       "title": "Vérité subjective",
       "reference": "https://shinobi-rpg.ovh/3527/p1/verite-subjective.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 19,
+      "extractedMessageCount": 19,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3426",
       "year": 0,
       "title": "Énigmes du Désert",
       "reference": "https://shinobi-rpg.ovh/3426/p1/enigmes-du-desert.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 58,
+      "extractedMessageCount": 58,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3464",
       "year": 0,
       "title": "Mission rang B : A la recherche de la cohorte",
       "reference": "https://shinobi-rpg.ovh/3464/p1/mission-rang-b-a-la-recherche-de-la-cohorte.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 21,
+      "extractedMessageCount": 21,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3478",
       "year": 0,
       "title": "Psychopathe, hédoniste et meurtrière",
       "reference": "https://shinobi-rpg.ovh/3478/p1/psychopathe-hedoniste-et-meurtriere.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 24,
+      "extractedMessageCount": 24,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3548",
       "year": 0,
       "title": "Un banal échange...",
       "reference": "https://shinobi-rpg.ovh/3548/p1/un-banal-echange.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 15,
+      "extractedMessageCount": 15,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3551",
       "year": 0,
       "title": "Le destin des uns...",
       "reference": "https://shinobi-rpg.ovh/3551/p1/le-destin-des-uns.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 15,
+      "extractedMessageCount": 15,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3556",
       "year": 0,
       "title": "... La Lutte des autres",
       "reference": "https://shinobi-rpg.ovh/3556/p1/la-lutte-des-autres.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 28,
+      "extractedMessageCount": 28,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3564",
       "year": 0,
       "title": "Dans la gueule du loup",
       "reference": "https://shinobi-rpg.ovh/3564/p1/dans-la-gueule-du-loup.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 27,
+      "extractedMessageCount": 27,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3570",
       "year": 0,
       "title": "Vestige d'un monde",
       "reference": "https://shinobi-rpg.ovh/3570/p1/vestige-d-un-monde.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 12,
+      "extractedMessageCount": 12,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3642",
       "year": 0,
       "title": "Le Lac des Prières",
       "reference": "https://shinobi-rpg.ovh/3642/p1/le-lac-des-prieres.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 34,
+      "extractedMessageCount": 34,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3596",
       "year": 6,
       "title": "Les dures Lois de l'Empire",
       "reference": "https://shinobi-rpg.ovh/3596/p1/les-dures-lois-de-l-empire.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 21,
+      "extractedMessageCount": 21,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3638",
       "year": 6,
       "title": "Héritage familial",
       "reference": "https://shinobi-rpg.ovh/3638/p1/heritage-familial.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 18,
+      "extractedMessageCount": 18,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3665",
       "year": 6,
       "title": "Les Disciples d'une Kitto",
       "reference": "https://shinobi-rpg.ovh/3665/p1/les-disciples-d-une-kitto.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 2,
+      "extractedMessageCount": 2,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3593",
       "year": 7,
       "title": "L'Ombre du renouveau",
       "reference": "https://shinobi-rpg.ovh/3593/p1/l-ombre-du-renouveau.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 15,
+      "extractedMessageCount": 15,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3594",
       "year": 8,
       "title": "Retrouvailles",
       "reference": "https://shinobi-rpg.ovh/3594/p1/retrouvailles.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 13,
+      "extractedMessageCount": 13,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3599",
       "year": 8,
       "title": "Quand l’échiquier se referme",
       "reference": "https://shinobi-rpg.ovh/3599/p1/quand-l-echiquier-se-referme.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 13,
+      "extractedMessageCount": 13,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3611",
       "year": 8,
       "title": "Artisans du monde",
       "reference": "https://shinobi-rpg.ovh/3611/p1/artisans-du-monde.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 12,
+      "extractedMessageCount": 12,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3615",
       "year": 8,
       "title": "Sous la plume de Chikara Hikaru",
       "reference": "https://shinobi-rpg.ovh/3615/p1/sous-la-plume-de-chikara-hikaru.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 4,
+      "extractedMessageCount": 4,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3622",
       "year": 8,
       "title": "Sur les rails",
       "reference": "https://shinobi-rpg.ovh/3622/p1/sur-les-rails.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 11,
+      "extractedMessageCount": 11,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3631",
       "year": 8,
       "title": "La femme au grand coeur",
       "reference": "https://shinobi-rpg.ovh/3631/p1/la-femme-au-grand-coeur.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 5,
+      "extractedMessageCount": 5,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3643",
       "year": 8,
       "title": "La fin du périple",
       "reference": "https://shinobi-rpg.ovh/3643/p1/la-fin-du-periple.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 10,
+      "extractedMessageCount": 10,
+      "sourceInventoryVerified": true
     },
     {
       "id": "3664",
       "year": 8,
       "title": "La réponse de l'Empire",
       "reference": "https://shinobi-rpg.ovh/3664/p1/la-reponse-de-l-empire.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer"
+      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "indexMessageCount": 1,
+      "extractedMessageCount": 1,
+      "sourceInventoryVerified": true
     }
   ],
   "editorialAudit": {
     "date": "2026-12-07",
     "branch": "dev",
-    "status": "partiel : contrôle éditorial et sondages de sources, pas de relecture exhaustive",
+    "status": "corpus contrôlé intégralement par comptage et identifiants ; analyse narrative approfondie ciblée",
     "distinctReferenceIds": 83,
     "distinctBiographyIds": 83,
-    "anchorOccurrences": 299,
+    "anchorOccurrences": 319,
     "eraCounts": [
       {
         "id": "I",
@@ -647,6 +896,54 @@
       {
         "topic": "3643",
         "scope": "extraits des visions et de la réflexion finale de Kyoko, dont message 39482"
+      },
+      {
+        "topic": "2451",
+        "scope": "lien de cousinage Kaito/Yuki"
+      },
+      {
+        "topic": "2926",
+        "scope": "entraînement Tetsuko, mention rétrospective de Kazuki"
+      },
+      {
+        "topic": "2993",
+        "scope": "orientation de Nami et refus de promotion"
+      },
+      {
+        "topic": "3030",
+        "scope": "présentation de Nami à Tsubomi"
+      },
+      {
+        "topic": "3426",
+        "scope": "message 38113, refus d'affronter Hikaru et Tetsuko ; Kohana est déjà alliée"
+      },
+      {
+        "topic": "3527",
+        "scope": "message 38257, guerre après le chakra et projet d'unification"
+      },
+      {
+        "topic": "3556",
+        "scope": "message 38572, mort de l'enfant et épuisement moral"
+      },
+      {
+        "topic": "3593",
+        "scope": "messages 38913 et 39038, passe-droit et éloignement de Kohana"
+      },
+      {
+        "topic": "3594",
+        "scope": "refus de Miyuka, conditions impériales et déception"
+      },
+      {
+        "topic": "3622",
+        "scope": "messages 39077 et 39087, complémentarité avec Borodari et refus de gouverner"
+      },
+      {
+        "topic": "3642",
+        "scope": "message 39496, Liya et Heiwa"
+      },
+      {
+        "topic": "3596",
+        "scope": "message 39305, reddition, loyauté et conflit avec les intérêts de Kohana"
       }
     ],
     "chartRestoration": {
@@ -657,10 +954,25 @@
       "notes": "Valeurs historiques restaurées, sans renotation."
     },
     "limitations": [
-      "Export original de 20 753 352 octets indexé, mais copie brute non autorisée ; seules des portions ont pu être consultées.",
-      "Concordance des trois ensembles internes, pas une nouvelle comparaison indépendante avec l'index officiel.",
-      "Les liens ajoutés hors des sondages s'appuient sur la biographie existante ; ne constituent pas une preuve de lecture intégrale.",
-      "Build, tests et rendu navigateur non exécutés : accès réseau au dépôt depuis le conteneur indisponible."
+      "Les 1477 messages ont été extraits et inventoriés ; toutes leurs interprétations narratives n'ont pas fait l'objet d'une relecture individuelle exhaustive.",
+      "Build et rendu navigateur non vérifiés."
     ]
+  },
+  "sourceVerification": {
+    "date": "2026-12-07",
+    "file": "SRPG-Kyoko-2026-12-02T18-32-23-079Z(2).json",
+    "indexPages": 7,
+    "indexTopics": 83,
+    "extractedTopics": 83,
+    "indexMessages": 1477,
+    "extractedMessages": 1477,
+    "characterMessages": 592,
+    "partnerMessages": 885,
+    "missingTopics": [],
+    "messageCountMismatches": [],
+    "yearMismatches": [],
+    "redirectAlerts": 47,
+    "interpretation": "Chaque sujet contient le nombre de messages annoncé par l'index. Les 47 alertes sont des redirections, sans déficit constaté ; elles ne constituent pas 47 sujets manquants.",
+    "method": "Extraction des éléments lastRPs_rp et fieldset.leMessage[id] dans le HTML brut, dédoublonnage par identifiant de message dans chaque sujet, comparaison des identifiants et années à references.json."
   }
 }
