@@ -12,6 +12,8 @@ La rencontre avec Nasana donne un contenu affectif particulièrement fort à cet
 
 ### Grandir dans l'ombre de son jumeau
 
+La relation avec Shiroo définit très tôt la manière dont Kuro juge sa propre valeur. Son désir de combattre aux côtés de son jumeau se heurte à des capacités différentes et aux douleurs que lui impose la recherche d'une technique commune.
+
 #### Une différence qui devient à la fois un don et un obstacle
 
 Depuis l'enfance, Kuro considère Shiroo comme un modèle de courage et de puissance. Ils ont promis de devenir forts ensemble, mais cette ambition ne se traduit pas par les mêmes progrès. Kuro se juge incapable de maîtriser les techniques élémentaires qui semblent naturelles à son frère. Il observe régulièrement son dos, se place en retrait et s'appuie sur lui pour traverser les espaces qui le fatiguent. Sa mémoire lui permet d'enregistrer un paysage avec une précision qu'il compare à une photographie ; l'accumulation des informations et des raisonnements lui occasionne en revanche des douleurs qui limitent sa concentration.
@@ -36,6 +38,8 @@ Il retrouve Daiki lors d'un entraînement, en présence de Gaikotsu Hiro. Intrig
 
 ### Le coma et la recherche d'une nouvelle voie
 
+Le coma interrompt brutalement les efforts de Kuro pour suivre la voie qu'il s'était fixée. Son réveil et les rencontres avec les membres de son clan l'obligent à reconstruire une identité de shinobi qui ne dépende pas entièrement de la comparaison avec Shiroo.
+
 #### Le réveil et l'impossibilité de retrouver immédiatement son ancienne vie
 
 Les efforts entrepris pour développer le ninjutsu aboutissent à un accident. Kuro se réveille à l'hôpital, désorienté, après sept mois de coma. Il ne se souvient que de la présence de son frère avant sa perte de connaissance. Ses cheveux ont poussé, son corps a perdu une grande partie de ses forces et l'environnement lui semble étranger. Il appelle Shiroo en criant, s'inquiète du temps écoulé et veut quitter l'établissement.
@@ -54,6 +58,8 @@ Les premières séances sont difficiles. Kuro demande à revoir les bases, réus
 
 ### L'encre et les relations choisies
 
+La découverte du Sumiton permet à Kuro de développer un moyen d'action qui lui appartient. Ses échanges avec Nasana donnent une dimension affective à cette recherche d'autonomie en l'invitant à ne plus réduire chacune de ses maladresses à un échec personnel.
+
 #### Apprendre à donner une forme à ses idées
 
 Le retour de Kuro à la vie active se manifeste notamment lors de son service aux portes de Konoha. Il y rencontre Sekken Nasana, dont la présence le déstabilise immédiatement. Malgré ses réactions disproportionnées et l'admiration qu'il exprime pour elle, il doit appliquer un protocole renforcé. Il demande l'intervention de ses supérieurs et sollicite Kirishitan Sankei pour s'assurer des conditions de son admission. Il s'efforce d'expliquer que les tests exigés ne constituent pas une accusation personnelle. Le jeune homme est capable d'assumer une tâche officielle, même lorsqu'il peine à maîtriser ses émotions. [Step by step](#rp-3052)
@@ -69,6 +75,8 @@ Il finit par lui confier ce qu'il considère comme les raisons de ses maladresse
 Leurs échanges ne deviennent pas immédiatement sereins. Les cris de Kuro irritent un client du café, obligeant Nasana à intervenir. Le jeune homme se sent humilié, demande pardon et se compare une nouvelle fois à Shiroo. La Sekken refuse toutefois de le laisser poursuivre cette dévalorisation. Kuro reconnaît que sa volonté de tout anticiper l'empêche parfois de profiter de moments simples. Il lui demande timidement la permission de la considérer comme son amie. Lorsqu'il la raccompagne, il lui propose son aide pour améliorer son confort et lui montre un raccourci dans le village. La journée lui laisse le sentiment d'avoir rencontré quelqu'un auprès de qui il peut rire, se tromper et être apprécié sans devoir constamment justifier sa valeur. [Un moment de doute.](#rp-3179)
 
 ### Devenir un shinobi utile à Konoha
+
+Le retour au service actif confronte Kuro à des responsabilités qu'il doit assumer malgré ses incertitudes. Les secours, les missions et la rencontre avec Manjiro déplacent son désir de reconnaissance vers l'apprentissage de décisions utiles à Konoha.
 
 #### L'amitié et les secours
 

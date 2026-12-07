@@ -14,6 +14,8 @@ Le nindô communiqué pour sa fiche, « L'abandon est réservé aux chanceux »,
 
 ### Le lac et la promesse
 
+Les souvenirs familiaux de Nowaki donnent une origine concrète à son attachement au clan. Samara incarne d'abord l'apprentissage et la protection, avant que la perte ne transforme cette promesse en un devoir de continuité.
+
 #### Samara, premier apprentissage et première perte
 
 Le souvenir du lac Sachiko présente un Nowaki enfant, entouré de sa famille lors d'un repas. Sa mère lui demande d'aller chercher du wasabi. Sa sœur Samara l'interrompt et lui montre qu'il peut traverser l'eau en concentrant son énergie dans les pieds. Il admire sa démonstration, puis tombe à l'eau lors de sa propre tentative. La scène est légère, au milieu des rires, mais Samara sait qu'elle souffre du Chakrasme et qu'elle ne le verra probablement pas devenir adulte.
@@ -21,6 +23,8 @@ Le souvenir du lac Sachiko présente un Nowaki enfant, entouré de sa famille lo
 Mishi vient lui rappeler la nécessité de garder la tête haute et l'image des Kaguya comme une flotte qui continuera de naviguer pour elle. La jeune fille promet à son frère de reprendre l'entraînement. Lorsque Nowaki réussit enfin, plusieurs mois plus tard, Samara est décédée. Ce souvenir explique combien la réussite peut se trouver privée de sens si elle arrive trop tard pour être partagée avec quelqu'un. Il revient dans la trajectoire adulte sous la forme de la voix de sa sœur et du regret de ne pas avoir sauvé les siens. L'âge 0 indiqué par l'interface est un repère technique, pas un âge littéral : l'enfant marche, parle et s'entraîne. [Scène familiale autour du lac Sachiko](#rp-2934)
 
 ### Le soldat de la brume
+
+Le jeune soldat apprend à interpréter la protection du peuple à travers l'obéissance, le sacrifice et les enseignements de Mishi. Ses rencontres avec Etsu, Yasuo et Kioko montrent cependant que l'ordre auquel il adhère expose également les siens à des violences qu'il ne peut ignorer.
 
 #### Le disciple de Mishi
 
@@ -74,6 +78,8 @@ Dans la traque, l'environnement hostile et la brume rendent les forces en prése
 
 ### Servir un village condamné
 
+À mesure que Kiri s'affaiblit, Nowaki continue de concevoir le service du village comme une obligation. Il doit transmettre à d'autres ce qu'il a appris, alors que les préparatifs militaires ne lui permettent pas de leur garantir un avenir.
+
 #### Réintégration et préparatifs
 
 Gochiro accueille Nowaki dans un cadre moins formel. Le Kaguya conserve son protocole, s'étonne de la simplicité du Mizukage et finit par quitter l'entretien pour rejoindre Mishi, dont il estime l'annonce prioritaire. Cette hiérarchie personnelle témoigne d'une loyauté familiale supérieure à l'étiquette. [Accueil d'un ami](#rp-513)
@@ -96,6 +102,8 @@ Enfin, il rapporte à Mishi les renseignements concernant Uzumaki Shimazu, que K
 
 ### Le martyr des arènes
 
+La chute de Kiri prive Nowaki de son cadre politique et de son maître. La captivité puis la fuite le confrontent à des compromis avec l'ennemi et font de la survie des Kaguya un objectif distinct de la fidélité à un village disparu.
+
 #### La perte du village et du maître
 
 Les scènes suivantes présentent Nowaki à Kumo, plusieurs années après les événements de Kiri. La défaite est déjà consommée : la totalité du passage de la guerre à l'emprisonnement n'est pas racontée dans les sujets disponibles. Il est contraint de combattre d'autres prisonniers, dont Mitsuna Mesaki. Il annonce ne pas vouloir offrir le spectacle d'une violence entre compatriotes, mais la situation le contraint à riposter. Son épuisement final et l'accusation adressée à Gochiro rendent perceptible la rupture avec le Mizukage auquel il avait fait confiance. [Combat #1 : Kaguya contre Mitsuna](#rp-821)
@@ -115,6 +123,8 @@ Lors de l'évasion, Nowaki a donné sa parole et n'intervient pas pour sauver Mi
 Red se révèle être Gaikotsu Kitai, autrefois sacrifié à Kumo. Nowaki comprend que l'homme porte désormais le poids d'une existence que Kiri lui avait imposée. Il affirme que la vengeance n'est plus à la portée de son peuple et que les survivants veulent enfin sortir du système qui les a écrasés. Il se décrit comme shinobi plutôt que comme simple Kirijin ou Kaguya. À la fin de la confrontation, il emporte Kitai et s'éloigne avec Inoiya. Sa transformation s'épuise et il reconnaît qu'il risque de devenir un poids pour les autres. L'évasion ne lui restitue pas sa patrie : elle lui impose de trouver une autre maison. [Singeresse escapade](#rp-1232)
 
 ### Une patrie pour les survivants
+
+Libéré de l'ancien cadre militaire, Nowaki cherche un territoire et des conditions de vie pour les survivants. L'île, ses élèves et les compagnons qu'il rencontre donnent à ce projet une dimension collective, au-delà de sa seule revanche contre les responsables de la chute.
 
 #### Les trois lacs et la guerre des autres
 
@@ -148,6 +158,8 @@ Avant de partir, il demande à Kazumi la clé de la relique ancestrale. Mishi av
 
 ### Le chasseur et la relique
 
+La protection des Kaguya se heurte désormais à la traque de son peuple et aux incertitudes liées à des forces anciennes. Le rapprochement avec Emi et les recherches autour de la relique ouvrent une perspective qui dépasse les frontières de l'ancien conflit entre villages.
+
 #### Un peuple devenu gibier
 
 Nowaki découvre le corps de Sanma, ancien camarade de classe, et constate l'activité inquiétante des Kenketsu dans la région. La recherche d'un adversaire qui s'en prend aux Kaguya devient une priorité. [Un chasseur sachant chasser](#rp-2181)
@@ -173,6 +185,8 @@ Kazumi n'est plus à son lieu de résidence ; Nowaki entend des rumeurs de captu
 Busaiku et Otojiro le retrouvent épuisé. Il pense à la clé et à Eilera, demande qu'on la sauve et entend la voix de son père lui rappelant que Mishi et Gochiro sont morts. Il est physiquement incapable de répondre à toutes les responsabilités qu'il croit devoir assumer. Le récit ne permet pas de confirmer le sauvetage d'Eilera par ces deux hommes. [Où es-tu mon poto ?!!](#rp-2884)
 
 ### L'in-courbable et l'île
+
+Le rapport de Nowaki à la survie évolue vers une interrogation sur la transmission et la transcendance. Ses préparatifs sur l'île et les événements qui conduisent à la disparition de son corps font de l'héritage laissé aux autres un enjeu aussi important que sa propre existence.
 
 #### Transcendance
 
@@ -203,6 +217,8 @@ Soren est tuée par Reika. Nowaki, déjà profondément diminué, perd sa capaci
 L'âge affiché est alors 30 ans. Le passage marque la fin de son corps combattant, mais le dernier RP interdit de considérer cette scène comme la fin de toute présence de Nowaki. [Au sommet de l'échelle...](#rp-3475)
 
 ### L'héritage au-delà du corps
+
+La disparition corporelle ne met pas immédiatement fin à l'influence de Nowaki sur les survivants. Les récits du passage et les révélations transmises à Emi déplacent son rôle vers la sauvegarde d'un savoir, dont les implications restent ouvertes.
 
 #### Le passage et le prix du salut
 

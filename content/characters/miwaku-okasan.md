@@ -18,9 +18,9 @@ Cette intervention unique éclaire la profondeur historique de son rapport aux H
 
 ### L'héritage à préparer
 
-#### Choisir une héritière et préparer la succession
+La maladie rend désormais urgente la continuité de la fonction d'Okasan. Chihiro doit préparer une héritière capable de défendre les Miwaku sans réduire leur avenir à une soumission inconditionnelle aux Hattori ; ses choix de transmission prolongent ainsi sa conception politique du clan.
 
-La maladie rend désormais urgente la continuité de la fonction d'Okasan.
+#### Choisir une héritière et préparer la succession
 
 La mort d'Ito Miwaku et l'aggravation de la maladie de Chihiro la poussent à réunir trois apprenties susceptibles de devenir geishas. Elle juge sa génération trop âgée pour répondre aux exigences d'un nouveau souverain, tout en trouvant les jeunes femmes parfois indisciplinées. Le récit à la première personne révèle immédiatement l'écart entre le discours institutionnel et la pensée privée : la soumission aux Hattori est pour elle une condition de survie et l'alliance doit être maintenue, même si elle est en partie factice.
 
@@ -58,9 +58,9 @@ Le dernier geste de tendresse, la main serrée, et la métaphore de l'arbre qui 
 
 ### Le dernier voyage
 
-#### Sur les routes du pays du Feu
+La négociation préparée avec Masashi constitue l'une des dernières grandes missions de Chihiro. Le voyage vers Konoha met à l'épreuve sa santé et sa conviction que la diplomatie peut encore contenir les rivalités entre puissances.
 
-La négociation préparée avec Masashi constitue l'une des dernières grandes missions de Chihiro.
+#### Sur les routes du pays du Feu
 
 Gareki, protecteur officiel de la matriarche, est indisponible. Hattori Misao prend sa place et rejoint Chihiro et Asae. La vieille femme ressent déjà les limites de son traitement ; elle se rassure toutefois en constatant la gentillesse et l'ouverture de l'escorte. Elle apprécie le sifflement de Misao et la musique durant le voyage. Le moment installe une relation qui dépassera le simple contrat de protection. [Départ pour Konoha: Mission diplomatique](#rp-189)
 
@@ -96,9 +96,9 @@ Le trajet, bien plus difficile que l'aller, dure huit jours. Yin intercepte ensu
 
 ### Transmettre avant de disparaître
 
-#### Rendre compte et préparer Asae
+De retour à Kumo, Chihiro s'attache à transmettre ce qu'elle ne pourra pas accomplir elle-même. Ses échanges avec Masashi, Asae et Genichi abordent des formes complémentaires de responsabilité : gouverner, succéder et apprendre à décider en son propre nom.
 
-De retour au village, la matriarche cherche à prolonger son action au-delà de sa propre présence.
+#### Rendre compte et préparer Asae
 
 De retour à Kumo, Chihiro convoque Masashi à son chevet. Elle estime Konoha beau et ses habitants agréables, mais décrit un système politique fragilisé. Elle relève l'absence du Hokage Chikara, la place de Kazami et les réactions hostiles. Elle rapporte la proposition d'échange de soldats et l'attaque de Yin. Sa prévision d'une conflagration découle ici de sa lecture politique et de son inquiétude, non d'une preuve de prophétie.
 
@@ -128,9 +128,9 @@ La difficulté n'est pas seulement de tromper, mais de survivre psychologiquemen
 
 ### L'acceptation et les adieux
 
-#### Les divergences au sein du pouvoir
+La dégradation de sa santé accélère les adieux sans faire disparaître les divergences au sein du pouvoir. Chihiro cherche encore à limiter l'expansion militaire, tout en encourageant ceux qu'elle a formés à ne pas sacrifier leur existence à la seule fonction.
 
-La perspective de sa disparition donne une urgence nouvelle aux désaccords politiques de Chihiro.
+#### Les divergences au sein du pouvoir
 
 La santé de Chihiro s'est profondément dégradée. Elle rencontre Hidemi, dont elle craint les projets et l'influence sur Masashi, mais elle refuse de réduire leur entretien à une confrontation politique. Elle souhaite que Genichi puisse conserver une part humaine. Elle reproche à Hidemi de vivre uniquement pour construire son lendemain et l'invite à apprécier le présent, à ne pas traiter le bonheur comme une donnée calculable. Elle voit en sa rivale une personne blessée qui mérite également d'être heureuse.
 

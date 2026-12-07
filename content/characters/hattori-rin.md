@@ -14,6 +14,8 @@ Son amitié avec Tanuki Tiny joue un rôle majeur. Rencontrée alors qu'il vit �
 
 ### L'enfant et le héros
 
+Le désir de protéger apparaît chez Rin bien avant les responsabilités militaires de l'héritier. Sa tentative de sauver Yuki révèle combien l'enfant associe déjà la faiblesse physique à l'incapacité de remplir le rôle qu'il s'impose.
+
 #### La première guerre de Rin
 
 Dans la cour du palais, Rin intervient lorsqu'un chat blanc nommé Yuki est menacé par d'autres félins. Il chasse un premier adversaire, puis se trouve face à un animal beaucoup plus imposant. Il tente de le repousser avec un bâton, se blesse à la main et s'enfuit en pleurant. L'événement pourrait n'être qu'un incident domestique. Pour l'enfant, il constitue déjà une bataille perdue et une humiliation.
@@ -25,6 +27,8 @@ Le dialogue s'étend au mariage dynastique. Rin ne connaît pas encore sa future
 Quand il finit par avouer la vérité, son inquiétude porte moins sur sa propre blessure que sur Yuki. Il conclut qu'il ne pourra sauver personne s'il n'est pas capable de sauver un chat. Il présente Masashi comme un héros presque divin, mais lui reproche déjà son absence. Le besoin d'apprendre à protéger les autres et le désir de bénéficier lui-même de la présence protectrice de son père se trouvent réunis dès ce premier RP. L'âge FB indique quatre ans, tandis qu'un passage évoque six ans ; le repère an -12 est celui déjà retenu dans le dossier Masashi, non une correction de cette contradiction. [La guerre !](#rp-747)
 
 ### L'apprentissage de l'héritier
+
+L'éloignement du palais et l'enseignement de Gareki confrontent Rin à la survie, à la méfiance et à des capacités qu'il ne maîtrise pas. Son intérêt pour le Mokuton et les épreuves du voyage lui apprennent que le statut de prince ne suffit pas à lui garantir ni la puissance ni la vérité.
 
 #### Les montagnes et l'impossible Mokuton
 
@@ -60,6 +64,8 @@ Gareki exerce ainsi une double fonction : il donne à son élève des moyens de 
 
 ### Tiny et le retour au palais
 
+La rencontre avec Tiny permet à Rin de construire un lien qui ne dépend pas de son rang. Leur apprentissage commun donne une dimension concrète à son désir de protéger, tandis que le retour de Shizuka le ramène aux obligations familiales.
+
 #### Une rencontre hors de la dynastie
 
 En Kusa, loin de son maître, Rin manipule son chakra et regrette de ne pouvoir développer le pouvoir de bois. Un bruit dans la végétation l'amène à lancer un kunai, puis à découvrir un petit animal recroquevillé. Il s'approche pour le rassurer. La rencontre se transforme rapidement en échange affectueux : il demande à Tiny où se trouvent ses parents, lui offre des biscuits au miel et propose de l'aider à les retrouver.
@@ -85,6 +91,8 @@ Rin arrive à Kumo avec Gareki et Tiny. La reconnaissance du fils de l'empereur 
 Rin reconnaît la beauté de Shizuka mais perçoit une froideur nouvelle. Il court vers elle. Son retour lui rend une figure essentielle de son enfance, sans lui expliquer toute la transformation survenue pendant son absence. Shizuka présente la Prêtresse comme la personne à laquelle elle doit la vie ; Tiny réagit avec jalousie. La coexistence de l'attachement ancien et de celui qu'il a construit pendant son exil devient l'un des ressorts de la scène. Le fils ne connaît pas nécessairement les raisons politiques et métaphysiques que le récit de Shizuka expose ailleurs. [Le retour d'un Prince](#rp-2199)
 
 ### La légitimité et la famille
+
+Le retour auprès des siens place Rin face à la question de sa légitimité. La confrontation avec Chizue et la difficulté d'accéder à l'héritage corporel des Hattori ébranlent une identité jusque-là largement définie par sa place dans la succession.
 
 #### Chizue et la blessure de l'héritier
 
@@ -114,6 +122,8 @@ La réponse du père rompt avec le rôle qu'il lui attribuait. Masashi prend Rin
 
 ### Les frontières de l'Empire
 
+Les rencontres avec les Tanuki et les épreuves hors du village obligent Rin à confronter son idéal de paix à la souveraineté d'autres peuples. Sa volonté de sécuriser les frontières de l'ancien Empire Hattori révèle autant son sens des responsabilités que les limites de son regard territorial.
+
 #### Le Tanuki des montagnes
 
 Rin entreprend une nouvelle excursion vers la demeure de Sakurako avec Tiny. La rencontre avec Shiro, un Tanuki imposant, commence sous le signe de la méfiance. Il se prépare à attaquer, rassemble son Raiton, puis interrompt sa technique lorsque la nature de l'interlocuteur devient visible. Sa réaction comique n'annule pas sa prudence : il demande surtout à Tiny si elle est en danger.
@@ -142,6 +152,8 @@ Tiny lui offre une présence rassurante, mais Rin ne trouve pas de réponse déf
 
 ### La menace Kuromoku
 
+Les phénomènes associés aux Kuromoku déplacent l'apprentissage de Rin vers une enquête dont dépend la sécurité de son peuple. Il cherche à comprendre une énergie et une infection qui ne se laissent pas réduire à un adversaire ordinaire, sans disposer encore de toutes les réponses.
+
 #### Retrouver la femme au bois
 
 Rin recherche Kalia depuis plus d'un mois, afin de comprendre une menace qui concerne la sécurité de son peuple. Il affronte l'hostilité de Kirishitan Moji, qui l'attaque dans une zone civile. Le prince invoque son identité, la neutralité du territoire et le risque que l'incident déclenche un conflit beaucoup plus large. Il affirme que Kalia lui doit un service, ce qui n'est pas littéralement établi par leur première rencontre.
@@ -169,6 +181,8 @@ Il se demande également si la Prêtresse pourrait être informée ou à l'origi
 La progression de Rin ne s'effectue donc pas uniquement vers davantage de tolérance. Alors qu'il coopère avec Kalia et veut sauver des civils, la peur de la propagation l'amène à envisager la destruction d'un groupe entier. La menace collective réactive la logique impériale dans laquelle il a été formé. [Une enquête qui s'embourbe](#rp-3480)
 
 ### Le fils face à l'empereur
+
+Les absences de Masashi rendent de plus en plus difficile la conciliation entre le devoir de l'héritier et le besoin de reconnaissance du fils. La rencontre avec Jiken puis les événements de Ta confrontent Rin à la valeur des liens familiaux qu'il avait appris à subordonner à sa mission.
 
 #### Kitto Jiken et la valeur d'un frère
 
@@ -266,13 +280,13 @@ Plus tard, il accuse Masashi d'abandonner l'héritage et se déclare honoré de 
 
 **Hattori Sakurako.** Grand-mère et ancienne impératrice, dont Rin ignorait l'existence. Elle lui offre une proximité familiale spontanée, hors du protocole. Il s'inquiète de sa santé et souhaite lui rendre visite. Son retrait protège également un symbole impérial, selon Masashi. Rin découvre donc une autre personne dont la fonction a limité la liberté de vivre auprès de sa famille.
 
-**Kuromoku Kalia.** Première interlocutrice qui exploite sa fascination pour le Mokuton. Leur rapport se transforme lorsque Rin sollicite ses connaissances pour résoudre l'infection. Il doit surmonter la mauvaise expérience initiale et la tension avec Moji. Elle contribue indirectement à la compréhension de sa propre affinité thermique, sans lui transmettre le Mokuton. Son identification clanique dans les paroles anciennes et son nom d'auteur dans l'export doivent être distingués.
+**Kuromoku Kalia.** Première interlocutrice qui exploite sa fascination pour le Mokuton. Leur rapport se transforme lorsque Rin sollicite ses connaissances pour résoudre l'infection. Il doit surmonter la mauvaise expérience initiale et la tension avec Moji. Elle contribue indirectement à la compréhension de sa propre affinité thermique, sans lui transmettre le Mokuton. Son identification clanique dans les paroles anciennes et son nom d'auteur dans le récit doivent être distingués.
 
 **Yin.** Ancien élève de Gareki et adversaire du prince. Rin se voit contraint d'exploiter ses avantages tactiques face à sa supériorité physique. L'enterrement demandé par Gareki introduit la question de la valeur d'un ennemi qui a autrefois été un proche. Rin ne dispose pas de tous les éléments expliquant le deuil de son maître.
 
 **Tanuki Shiro et Tanuki Rakun.** La rencontre de Shiro aboutit à une aide et à un projet de contact avec le peuple Tanuki. Rakun s'oppose à la logique d'obéissance impériale. Rin ne renonce pas à sa conception de l'ordre territorial mais se refuse à provoquer un conflit immédiat. Ces personnages éclairent les limites politiques de l'ouverture que lui apporte Tiny.
 
-**Miwaku Kagero.** Compagnon d'armes à la fin de l'export, elle reconnaît son pouvoir et sa dispersion intérieure. Elle l'interpelle sur les conséquences du conflit avec Masashi. Son reproche constitue un déplacement important : Rin n'est pas seulement le fils qui attend la protection de son père, mais un combattant dont d'autres personnes attendent la leur.
+**Miwaku Kagero.** Compagnon d'armes dans les derniers événements connus, elle reconnaît son pouvoir et sa dispersion intérieure. Elle l'interpelle sur les conséquences du conflit avec Masashi. Son reproche constitue un déplacement important : Rin n'est pas seulement le fils qui attend la protection de son père, mais un combattant dont d'autres personnes attendent la leur.
 
 **Kitto Jiken.** Leur rencontre est brève mais significative. Rin analyse les mensonges possibles, partage son repas et questionne la recherche du frère disparu. Il lui souhaite pourtant du courage et l'avertit du danger. Jiken lui offre un miroir indirect de son propre désir de retrouver Masashi, sans que le récit suppose une amitié durable entre eux.
 

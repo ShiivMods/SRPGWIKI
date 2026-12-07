@@ -14,6 +14,8 @@ Lorsque sa condition Kenketsu se dégrade après la mort du Prince, la survie de
 
 ### La princesse avant le trône
 
+Avant de revendiquer le pouvoir, Shizuka grandit dans un environnement qui lui assigne une place précise au sein de la dynastie Hattori. La perte maternelle, l'attachement à Masashi et les rencontres avec Genichi et Misao nourrissent sa crainte de devenir une personne incapable d'agir par elle-même.
+
 #### L'enfance et la peur de la faiblesse
 
 La rencontre entre Shizuka et Miwaku Genichi, alors enfants, contient déjà l'un des ressorts de leur relation future. La petite princesse s'approche d'un garçon isolé dont elle ne comprend pas le besoin de dissimuler son visage. Elle se présente comme celle qui doit attraper les méchants ; le jeu s'interrompt lorsqu'elle se blesse en le percutant. Elle proteste contre l'idée qu'elle serait fragile, et contre le traitement que lui réservent les garçons. Il ne s'agit pas encore d'une doctrine politique élaborée, mais d'une première manifestation de son refus d'être réduite à une position d'impuissance.
@@ -31,6 +33,8 @@ L'entraînement avec Hattori Misao fournit un contrepoint à l'éducation de la 
 La scène se poursuit dans une intimité qui ne relève plus seulement de la compétition ou de la solidarité entre sœurs d'armes. Shizuka s'interroge sur la nature de leur relation, sur le mariage prévu avec Masashi et sur le caractère acceptable de ce rapprochement. L'attirance réciproque ne suffit pas à définir une identité intime qui ne serait jamais explicitée par le personnage, mais elle montre un espace de liberté que la fonction dynastique ne lui offre pas. Misao est une femme avec laquelle Shizuka peut éprouver une proximité sans passer par les obligations du trône. Le titre mentionne un an -5, mais le contenu se situe avant le mariage et le profil affiche 19 ans ; ce repère n'est pas forcé dans le calendrier normalisé. [Les lames sœurs](#rp-259)
 
 ### L'épouse du Raikage
+
+Le mariage avec Masashi et la naissance de ses enfants donnent à Shizuka une fonction centrale dans la continuité dynastique, sans lui conférer la même autorité politique. Elle cherche déjà à peser sur les décisions et à préserver des relations qui ne se réduisent pas à son rôle d'épouse.
 
 #### La vie quotidienne et la place de l'épouse
 
@@ -76,6 +80,8 @@ Après la mort de Chihiro, Raiko vient retrouver Shizuka. La jeune mère lui ann
 
 ### La prisonnière des Kenketsu
 
+La trahison de Kazuna fait de la proximité familiale un instrument de contrainte. Captive des Kenketsu, Shizuka doit affronter précisément ce qu'elle redoute depuis l'enfance : dépendre de la volonté d'autrui et devenir un moyen de pression sur les siens.
+
 #### Kazuna, la trahison de la famille
 
 Kazuna convoque sa cousine de nuit sous prétexte de parler de Masashi. Shizuka se montre d'abord sûre d'elle. Elle conteste le diagnostic politique et personnel que Kazuna fait de son époux, se moque de sa nervosité et tente de ramener l'entretien à une rencontre entre cousines. Lorsqu'elle est insultée et giflée, elle refuse de se laisser entraîner dans un accès de colère ; elle rappelle les conséquences d'un affront à la famille régnante. Cette confiance repose toutefois sur un système d'autorité qui ne la protège pas lorsque Kazuna décide de s'en affranchir.
@@ -93,6 +99,8 @@ Hatsuharu la nourrit et la protège dans un environnement dont elle ignore les r
 Elle a peur de la mort après sa tentative de suicide. Cette peur nuance l'image de la femme qui prétend pouvoir sacrifier sa propre vie. Les événements ultérieurs ne permettent pas de reconstituer chaque étape de sa conversion : le corpus passe ensuite plusieurs années plus tard à une Shizuka transformée, qui décrit Hatsuharu comme son sauveur. Il faut préserver cette ellipse. [Mésestime](#rp-754)
 
 ### La revenante
+
+La survie clandestine et la transformation de Shizuka ouvrent une période de rupture avec son ancienne place. Elle renouvelle ses liens avec Genichi et cherche des alliances, mais sa volonté de retrouver le pouvoir s'accompagne désormais d'une instrumentalisation croissante des autres.
 
 #### Une nouvelle existence et un ancien ami
 
@@ -119,6 +127,8 @@ Après cette guerre, Shizuka explique à Genichi ce qu'elle souhaite faire à Ku
 Elle veut reprendre le pouvoir, mettre fin à la corruption, soumettre les figures politiques et multiplier les pendaisons. Elle ne veut pas que les alliés de la Prêtresse lui fournissent le pouvoir par la seule force. Elle projette de se présenter devant Masashi et de lui demander de se soumettre à son autorité ou de la tuer. Le caractère absolu de cette alternative est essentiel : elle ne conçoit pas encore de coexistence durable entre deux visions incompatibles du gouvernement, même si son affection pour son frère n'a pas disparu. [L'auberge des vérités](#rp-1494)
 
 ### L'impératrice de la purification
+
+En revenant auprès de Masashi, Shizuka revendique une place de souveraine et un projet de refondation de Kumo. La purification intérieure et l'extension de l'ordre impérial prolongent cette ambition, qui entre progressivement en tension avec ses liens familiaux.
 
 #### Le retour à Kumo
 
@@ -153,6 +163,8 @@ Elle dit se sentir utilisée par sa confidente, par les autres et par son frère
 Shizuka finit par reconnaître que Masashi n'est, selon elle, pas fait pour gouverner cet Empire. Elle ne veut cependant pas mettre sa vie en danger. Elle décide de l'écarter, de réformer l'armée et d'entreprendre la conquête des territoires environnants. L'opposition entre le sentiment privé et la décision politique devient désormais explicite. [Accusation aux chandelles](#rp-2698)
 
 ### La guerre des deux souverains
+
+Le pouvoir partagé révèle deux conceptions de la stabilité : celle de Masashi, soucieux de contenir l'expansion, et celle de Shizuka, qui veut poursuivre la transformation de l'Empire Hattori. Les visions de Kazuko, le sort de l'île Kaguya et le retour de Genichi s'inscrivent dans cette divergence.
 
 #### Kazuko et la difficulté de prévoir
 
@@ -193,6 +205,8 @@ Son intérêt pour le pouvoir de Genichi demeure déterminant. La Prêtresse lui
 La double dimension du lien avec Genichi est manifeste. Il est un ami dont elle souhaite retrouver la présence et un moyen d'établir sa propre autorité. Elle lui accorde une maison et sa confiance tout en lui assignant un rôle qui dépasse sa personne. Le texte ne permet pas de réduire l'un de ces deux aspects à un simple mensonge. [Le retour du Nukenin prodige](#rp-3113)
 
 ### Le dernier pari
+
+À l'approche du Kakusei, Shizuka cherche encore les ressources et les alliances susceptibles de rendre son projet irréversible. Sa confiance en la purification et dans les possibilités du chakra l'amène à multiplier les paris politiques, alors que les pertes et les divisions réduisent ses marges de décision.
 
 #### Convertir les parias
 

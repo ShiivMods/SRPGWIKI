@@ -12,6 +12,8 @@ Le dernier épisode documenté la montre grièvement éprouvée par un entraîne
 
 ### Grandir seule et entrer dans le monde ninja
 
+L'enfance de Yuna est marquée par l'absence de repères familiaux stables et par sa difficulté à comprendre ce qui la relie aux autres. Son entrée dans le monde ninja lui offre des tâches précises et un cadre dans lequel elle peut agir sans maîtriser tous les codes affectifs qui l'entourent.
+
 #### Une enfance sans repère familial stable
 
 Au cours d'une conversation avec Ikazuki, Yuna explique être née de Chikara Hikari, dont elle décrit l'ancienne activité de prostitution, et d'un père dont elle ignore l'identité. Elle présente sa naissance comme non désirée. Jusqu'à ses dix ans, elle dit avoir été considérée par sa mère comme un enfant dont celle-ci aurait préféré ne pas avoir la charge. Elle aurait été régulièrement confiée à des inconnus, sans continuité dans les personnes chargées de s'occuper d'elle. Son père est décrit comme absent ; elle ne se connaît aucun frère ni aucune sœur.
@@ -27,6 +29,8 @@ Préférant être dehors, Yuna se prépare rapidement et arrive longtemps avant 
 La partenaire est Uzumaki Suzuna, récemment promue genin, dont l'enthousiasme tranche avec la manière très concrète dont Yuna aborde la mission. Le RP ne montre pas la recherche elle-même ni son résultat. La datation antérieure aux autres scènes repose sur l'âge FB affiché et demeure probable. [À la recherche du chat perdu](#rp-3369)
 
 ### Apprendre les autres sans se reconnaître en eux
+
+Les rencontres avec Ikazuki, Jundo et d'autres habitants de Konoha confrontent Yuna aux comportements qu'elle observe sans toujours les partager. Ses tentatives de comprendre la sociabilité et de se faire accepter alternent entre curiosité, inconfort et formes de bienveillance.
 
 #### Les bains et une invitation qu'elle n'a pas choisie
 
@@ -77,6 +81,8 @@ Elle frappe à une demeure où Chikara Manjiro et son frère Jundo se trouvent e
 Il achète plusieurs boîtes, laisse un billet généreux et lui annonce qu'ils se reverront avant de refermer la porte. Yuna est surprise par ce changement brusque de comportement et voudrait lui rendre sa monnaie. Elle poursuit néanmoins sa tournée et se demande si les enfants accepteront enfin de passer du temps avec elle. Le lecteur sait que Manjiro la soupçonne d'être une espionne, mais ses propres messages présentent la vente comme une tentative sincère de sociabilisation. [Le revirement d'un blondinet](#rp-3408)
 
 ### Éprouver le corps et affronter la violence
+
+La recherche de résistance physique devient un moyen de répondre aux menaces que Yuna perçoit. Ses affrontements et la confrontation avec Manjiro révèlent cependant que la force ne résout pas nécessairement les difficultés à reconnaître et à exprimer ce qu'elle éprouve.
 
 #### La forêt détruite et l'endurcissement
 
