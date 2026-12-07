@@ -16,26 +16,6 @@ Cette période est principalement connue à travers les confidences faites à Sa
 
 ### Le masque et la dette
 
-
-
-### Sortir du terrier
-
-
-
-### La famille des parias
-
-
-
-### L'utilité et l'émancipation
-
-
-
-### Redevenir Uzumaki Usagi
-
-
-
-### Le masque et la dette
-
 #### Dans les tréfonds de la terre
 
 Dans les profondeurs de Kumo, Usagi travaille sous l'autorité de Masashi. Il présente au jeune souverain ses résultats sur un poison neurologique et la difficulté d'extraire un pouvoir héréditaire de son porteur. Le dernier Tama, dont les semblables ont perdu la raison, attire l'attention du Raikage. Usagi comprend qu'exploiter l'homme peut être plus utile que reproduire sa capacité. Un Hattori est dans le coma à la suite des recherches. Son laboratoire est à la fois un refuge et un lieu de violence institutionnelle : la confiance du chef lui donne accès à des personnes qui ne disposent pas du même droit de refuser. [Dans les tréfonds de la terre](#rp-40)

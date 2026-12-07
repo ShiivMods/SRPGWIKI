@@ -3,6 +3,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {mean,scoreTotal,annual,validateData,isScore} from './model.mjs';
 import {markdown,esc} from './markdown.mjs';
+import {validateEditorialStructure} from './editorial-validation.mjs';
 import {editorialSource,renderEditorial,relationsHeader} from './editorial.mjs';
 import {loadSecondary,renderSecondary} from './secondary.mjs';
 import {readButton} from './reading.mjs';
@@ -64,6 +65,7 @@ for(const p of characters){
   continue;
  }
  const md=editorialSource(await (p.hasContent?fs.readFile(p.content,'utf8'):Promise.resolve('## Résumé\n\n*Cette fiche sera rédigée à partir des RPs sources.*')),p);
+ if(p.hasContent)validateEditorialStructure(md,p.name);
  const inlineVisuals=md.includes('[[viz:');
  // The editorial summary is placed before the visualizations, immediately after identity.
  const summaryHeading=/^#{1,6}\s+Résumé\s*$/im;

@@ -299,3 +299,22 @@ test('Chihiro renvoie à la fiche canonique Miwaku Okasan',()=>{
   assert.match(html,/href="\/personnages\/miwaku-okasan\/"[^]*?<span class="mini-name">Miwaku Okasan<\/span>/);
  }
 });
+
+import {validateEditorialStructure} from './editorial-validation.mjs';
+test('une analyse ne peut pas contenir de sections vides ou de titres frères dupliqués',()=>{
+ assert.throws(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\n### Ère II\n\nTexte.'),/section vide/);
+ assert.throws(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\nTexte.\n\n### Ère I\n\nAutre texte.'),/titre dupliqué/);
+ assert.throws(()=>validateEditorialStructure('## Biographie\n\n### Dernière période\n'),/section vide/);
+ assert.doesNotThrow(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\n#### Premier RP\n\nTexte.\n\n## Graphiques\n\n[[viz:eras]]'));
+});
+test('Usagi : cinq ères uniques, chacune contenant son analyse',()=>{
+ const source=readFileSync(new URL('../content/characters/hattori-usagi.md',import.meta.url),'utf8');
+ const narrative=JSON.parse(readFileSync(new URL('../data/characters/hattori-usagi/narrative.json',import.meta.url),'utf8'));
+ validateEditorialStructure(source,'Usagi');
+ const html=readFileSync(new URL('../dist/personnages/hattori-usagi/index.html',import.meta.url),'utf8');
+ for(const era of narrative.eras){
+  const id=slug(era.label);
+  assert.equal((html.match(new RegExp('<h3 id="'+id+'">','g'))||[]).length,1,era.label);
+  assert.doesNotMatch(html,new RegExp('<h3 id="'+id+'-[0-9]+">'));
+ }
+});
