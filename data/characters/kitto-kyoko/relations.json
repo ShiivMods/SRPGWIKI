@@ -23,7 +23,7 @@
     {
       "target": "miwaku-kohana",
       "name": "Miwaku Kohana",
-      "description": "Famille choisie et disciple"
+      "description": "D'abord otage potentielle, puis disciple, agente de confiance et famille choisie"
     },
     {
       "target": "rihatsu-minori",
@@ -43,7 +43,7 @@
     {
       "target": "hattori-masashi",
       "name": "Hattori Masashi",
-      "description": "Guide intellectuel et spirituel"
+      "description": "Guide intellectuel ; divergence sur la transformation du destin"
     },
     {
       "target": "kitto-mamoru",
@@ -73,7 +73,7 @@
     {
       "target": "uzumaki-miyuka",
       "name": "Uzumaki Miyuka",
-      "description": "Ancienne alliée et compagne"
+      "description": "Ancienne amie et alliée ; dette de survie, rupture et refus de la rejoindre"
     },
     {
       "target": "chikara-saori",
@@ -104,6 +104,36 @@
       "target": "gaikotsu-mai",
       "name": "Gaikotsu Mai",
       "description": "Collègue de l’Empire"
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Hidetakadan Borodari",
+      "description": "Souverain et partenaire politique ; complémentarité entre dirigeant et guerrière"
+    },
+    {
+      "target": "chikara-shirona",
+      "name": "Chikara Shirona",
+      "description": "Adversaire poursuivie par l'Empire puis soumise à une offre de serment"
+    },
+    {
+      "target": "chikara-sora",
+      "name": "Chikara Sora",
+      "description": "Ancienne kunoïchi poursuivie puis invitée à prêter serment"
+    },
+    {
+      "target": "uzumaki-kenshin",
+      "name": "Uzumaki Kenshin",
+      "description": "Interlocuteur lors de l'infiltration de Tsuyo"
+    },
+    {
+      "target": "sekken-kano",
+      "name": "Sekken Kano",
+      "description": "Hôte à Awa Heiwa ; rapport au chakra et sécurité du village"
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "description": "Orientation vers la médecine et échange sur les responsabilités du grade"
     }
   ],
   "groups": [
@@ -133,7 +163,8 @@
       "label": "Maîtres et enseignements",
       "targets": [
         "chikara-heiwa",
-        "hattori-masashi"
+        "hattori-masashi",
+        "kitto-nami"
       ]
     },
     {
@@ -155,7 +186,12 @@
         "kitto-kotaro",
         "uzumaki-kimino",
         "miwaku-kazuko",
-        "gaikotsu-mai"
+        "gaikotsu-mai",
+        "hidetakadan-borodari",
+        "chikara-shirona",
+        "chikara-sora",
+        "uzumaki-kenshin",
+        "sekken-kano"
       ]
     }
   ],
