@@ -241,6 +241,10 @@ test('les origines et camps ne se confondent pas',()=>{
  assert.equal(postCamp({affiliation:'Kumo · Déserteuse · Konoha · Rébellion'}),'Rébellion');
  assert.equal(postCamp({affiliation:'Kiri · Inconnue'}),'Inconnu');
  assert.equal(postCamp({affiliation:'Kumo - Empire Hattori'}),'Inconnu');
+ assert.equal(postCamp({affiliation:'Kumo · Empire'}),'Inconnu');
+ assert.equal(postCamp({affiliation:'Kumo · Teikoku'}),'Empire');
+ assert.equal(postCamp({affiliation:'Kumo · Empire de Teikoku'}),'Empire');
+ assert.equal(postCamp({affiliation:'Kumo · Déserteuse · Konoha · Déserteuse · Empire'}),'Empire');
  assert.equal(postCamp({id:'hattori-chizue',affiliation:'Kumo',postKakuseiCamp:'Kumo'}),'Kumo');
  assert.equal(postCamp({affiliation:'Kumo · Royaume de Kumo'}),'Kumo');
  assert.equal(postCamp({affiliation:'Kumo'}),'Inconnu');
@@ -256,6 +260,7 @@ test('les deux modes et toutes les catégories figurent au catalogue sans duplic
  for(const name of ['Hattori Chizue','Hattori Hidemi','Hattori Masashi','Miwaku Kazuko','Miwaku Soshi'])assert.match(html,new RegExp('data-sort-name="'+name+'"[^>]*data-camp="Kumo"'));
  assert.match(html,/data-sort-name="Hattori Usagi"[^>]*data-camp="Inconnu"/);
  for(const label of [...originGroups.flatMap(([label,clans])=>[label,...clans]),...camps])assert.ok(html.includes(label),label);
+ assert.ok(html.includes('Empire de Teikoku')&&html.includes('Royaume de Kumo'));
  assert.match(html,/data-sort-name="Hattori Usagi"[^>]*data-origin="Uzumaki" data-camp="Inconnu"/);
  assert.match(html,/data-sort-name="Gaikotsu Mai"[^>]*data-origin="Gaikotsu" data-camp="Empire"/);
  const names=[...html.matchAll(/data-sort-name="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(names).size,names.length);

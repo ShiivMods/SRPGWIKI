@@ -63,6 +63,7 @@ Notes sur 10, moyenne arithmétique non pondérée sur douze, arrondie au dixiè
 - Recenser uniquement les techniques utilisées de manière attestée, avec preuve RP/message, attribution exacte, rang et classification ; ne pas recopier une FT entière comme usages attestés. Distinguer armes nommées, techniques et effets non nommés.
 - Ordre D, C, B, A, S, Kinjutsu. Affinités de base : Doton, Futon, Katon, Raiton, Suiton. Mokuton reste une affinité héréditaire Kirishitan. Katon-Hito et Katon Shiro sont des variantes du Katon. Respecter les classifications héréditaires validées. Aucun emoji pour les icônes de techniques.
 - Ne pas réintroduire les utilisateurs/usages dans la vue globale si l'auteur les a retirés. Préserver les preuves internes nécessaires à la vérification.
+- Les fiches techniques individuelles reprennent la navigation de l'encyclopédie : familles, catégories et variantes du Katon. Aucun catalogue global sur leur page d'entrée. Conserver les rubriques d'usages attestés et de connaissances distinctes, les effets visibles dans les cartes, le tri par rang, la recherche et les références RP personnelles. Les fiches de personnages secondaires n'ont pas de fiche technique individuelle.
 
 ## 7. Contrôles bloquants avant livraison
 - [ ] Corpus comparé à l'index ; limites et sources manquantes déclarées.
