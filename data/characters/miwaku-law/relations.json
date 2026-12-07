@@ -1,0 +1,406 @@
+{
+  "links": [
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9.7,
+      "description": "Amie d'enfance, partenaire d'entraînement puis Okasan ; figure majeure de confiance et de protection."
+    },
+    {
+      "target": "hattori-hiroo",
+      "name": "Hattori Hiroo",
+      "importance": 9.8,
+      "description": "Ancien adversaire devenu mentor et partenaire ; le sauve et se retrouve avec lui en situation de désertion."
+    },
+    {
+      "target": "miwaku-azamuku",
+      "name": "Miwaku Azamuku",
+      "importance": 9.2,
+      "description": "Premier mentor, apprentissage et endurcissement ; disparition et sentiment d'abandon."
+    },
+    {
+      "target": "willston",
+      "name": "Willston",
+      "importance": 9.3,
+      "description": "Tomi-san, gérant du bar, hébergement et formation à la conduite du gentleman."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 9.5,
+      "description": "Autorité associée à la perte de son pouvoir et à sa vengeance durable."
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "importance": 8,
+      "description": "Compagne de jeunesse, rivalité dans les entraînements et inquiétude envers son évolution."
+    },
+    {
+      "target": "gaikotsu-kioko",
+      "name": "Gaikotsu Kioko",
+      "importance": 8.8,
+      "description": "Associée à l'humiliation de la convocation et à la dépossession de son don ; le souvenir resurgit à la fin."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 8.9,
+      "description": "Impératrice qu'il apprécie malgré son ressentiment envers d'autres dirigeants."
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa",
+      "importance": 8.3,
+      "description": "Aide matérielle et interlocuteur ambigu, également source d'intimidation."
+    },
+    {
+      "target": "hattori-ashura",
+      "name": "Hattori Ashura",
+      "importance": 8.3,
+      "description": "Acteur du contexte de capture et des plans que Law dit avoir déjoués."
+    },
+    {
+      "target": "miwaku-soshi",
+      "name": "Miwaku Soshi",
+      "importance": 7.8,
+      "description": "Contact au bar puis transmission discrète d'indications pour joindre l'Okasan."
+    },
+    {
+      "target": "hattori-nokutisu",
+      "name": "Hattori Nokutisu",
+      "importance": 8.5,
+      "description": "Chef de mission contesté, adversaire du dernier arc militaire."
+    },
+    {
+      "target": "miwaku-kagero",
+      "name": "Miwaku Kagero",
+      "importance": 7.4,
+      "description": "Secours médical durant l'entraînement en montagne."
+    },
+    {
+      "target": "hattori-reika",
+      "name": "Hattori Reika",
+      "importance": 6.9,
+      "description": "Première rencontre provocatrice autour de ses sculptures et d'un repas."
+    },
+    {
+      "target": "miwaku-iwata",
+      "name": "Miwaku Iwata",
+      "importance": 7.3,
+      "description": "Cohabitation et échanges dans le cadre du bar."
+    },
+    {
+      "target": "kaguya-kaiya",
+      "name": "Kaguya Kaiya",
+      "importance": 7.4,
+      "description": "Confrontation et contacts dans la zone industrielle."
+    },
+    {
+      "target": "kaguya-shin",
+      "name": "Kaguya Shin",
+      "importance": 7.2,
+      "description": "Enfant en qui Law reconnaît sa jeunesse et qu'il tente de ménager."
+    },
+    {
+      "target": "hattori-shina",
+      "name": "Hattori Shina",
+      "importance": 7.2,
+      "description": "Arrive chez le médecin avec Atsuro ; sa parenté avec l'adversaire inquiète Law."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 8.3,
+      "description": "Présence associée à l'épisode de dépossession dans les souvenirs de Law."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Affection / clan",
+      "targets": [
+        "miwaku-kazuko",
+        "miwaku-kohana",
+        "miwaku-nobuhisa",
+        "miwaku-iwata"
+      ]
+    },
+    {
+      "label": "Mentorat / protection",
+      "targets": [
+        "hattori-hiroo",
+        "willston"
+      ]
+    },
+    {
+      "label": "Mentorat / rupture",
+      "targets": [
+        "miwaku-azamuku"
+      ]
+    },
+    {
+      "label": "Conflit",
+      "targets": [
+        "hattori-hidemi",
+        "gaikotsu-kioko",
+        "hattori-ashura",
+        "hattori-nokutisu"
+      ]
+    },
+    {
+      "label": "Hiérarchie / confiance",
+      "targets": [
+        "hattori-shizuka"
+      ]
+    },
+    {
+      "label": "Alliance",
+      "targets": [
+        "miwaku-soshi"
+      ]
+    },
+    {
+      "label": "Protection",
+      "targets": [
+        "miwaku-kagero",
+        "kaguya-shin"
+      ]
+    },
+    {
+      "label": "Rencontre",
+      "targets": [
+        "hattori-reika",
+        "kaguya-kaiya"
+      ]
+    },
+    {
+      "label": "Méfiance",
+      "targets": [
+        "hattori-shina"
+      ]
+    },
+    {
+      "label": "Hiérarchie / conflit",
+      "targets": [
+        "hattori-masashi"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "year": -6,
+      "dateStatus": "probable",
+      "values": {
+        "Miwaku Kazuko": 9.7,
+        "Miwaku Kohana": 8,
+        "Hattori Reika": 6.9
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Miwaku Azamuku": 9.2,
+        "Hattori Hidemi": 9.5,
+        "Gaikotsu Kioko": 8.8,
+        "Miwaku Nobuhisa": 8.3,
+        "Miwaku Kagero": 7.4
+      }
+    },
+    {
+      "era": "III",
+      "year": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Willston": 9.3,
+        "Miwaku Nobuhisa": 8.3,
+        "Miwaku Iwata": 7.3
+      }
+    },
+    {
+      "era": "IV",
+      "year": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Miwaku Kazuko": 9.7,
+        "Hattori Hiroo": 9.8,
+        "Willston": 9.3,
+        "Hattori Ashura": 8.3,
+        "Miwaku Soshi": 7.8,
+        "Kaguya Kaiya": 7.4
+      }
+    },
+    {
+      "era": "V",
+      "year": -1,
+      "dateStatus": "probable",
+      "values": {
+        "Hattori Hidemi": 9.5,
+        "Hattori Shizuka": 8.9
+      }
+    },
+    {
+      "era": "VI",
+      "year": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Miwaku Kazuko": 9.7,
+        "Hattori Hiroo": 9.8,
+        "Miwaku Azamuku": 9.2,
+        "Willston": 9.3,
+        "Hattori Hidemi": 9.5,
+        "Miwaku Kohana": 8,
+        "Gaikotsu Kioko": 8.8,
+        "Hattori Shizuka": 8.9,
+        "Miwaku Nobuhisa": 8.3,
+        "Hattori Ashura": 8.3,
+        "Miwaku Soshi": 7.8,
+        "Hattori Nokutisu": 8.5,
+        "Miwaku Kagero": 7.4,
+        "Hattori Reika": 6.9,
+        "Miwaku Iwata": 7.3,
+        "Kaguya Kaiya": 7.4,
+        "Kaguya Shin": 7.2,
+        "Hattori Shina": 7.2,
+        "Hattori Masashi": 8.3
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Affection / clan",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "hattori-hiroo",
+      "label": "Hiroo",
+      "category": "Mentorat / protection",
+      "x": 386.3043752631006,
+      "y": 87.73294820035085
+    },
+    {
+      "target": "miwaku-azamuku",
+      "label": "Azamuku",
+      "category": "Mentorat / rupture",
+      "x": 454.33998748207193,
+      "y": 124.55198029184751
+    },
+    {
+      "target": "willston",
+      "label": "Willston",
+      "category": "Mentorat / protection",
+      "x": 506.7341223916942,
+      "y": 181.4671828412297
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Conflit",
+      "x": 537.8090624957426,
+      "y": 252.31091052191218
+    },
+    {
+      "target": "miwaku-kohana",
+      "label": "Kohana",
+      "category": "Affection / clan",
+      "x": 544.1973558565674,
+      "y": 329.40614618599807
+    },
+    {
+      "target": "gaikotsu-kioko",
+      "label": "Kioko",
+      "category": "Conflit",
+      "x": 525.2067317639385,
+      "y": 404.3984247934478
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Hiérarchie / confiance",
+      "x": 482.895119008186,
+      "y": 469.1611693320491
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "label": "Nobuhisa",
+      "category": "Affection / clan",
+      "x": 421.8476373637123,
+      "y": 516.676331533525
+    },
+    {
+      "target": "hattori-ashura",
+      "label": "Ashura",
+      "category": "Conflit",
+      "x": 348.6797287159725,
+      "y": 541.7949062996397
+    },
+    {
+      "target": "miwaku-soshi",
+      "label": "Soshi",
+      "category": "Alliance",
+      "x": 271.32027128402757,
+      "y": 541.7949062996397
+    },
+    {
+      "target": "hattori-nokutisu",
+      "label": "Nokutisu",
+      "category": "Conflit",
+      "x": 198.15236263628782,
+      "y": 516.676331533525
+    },
+    {
+      "target": "miwaku-kagero",
+      "label": "Kagero",
+      "category": "Protection",
+      "x": 137.10488099181407,
+      "y": 469.16116933204916
+    },
+    {
+      "target": "hattori-reika",
+      "label": "Reika",
+      "category": "Rencontre",
+      "x": 94.79326823606146,
+      "y": 404.3984247934477
+    },
+    {
+      "target": "miwaku-iwata",
+      "label": "Iwata",
+      "category": "Affection / clan",
+      "x": 75.80264414343259,
+      "y": 329.4061461859982
+    },
+    {
+      "target": "kaguya-kaiya",
+      "label": "Kaiya",
+      "category": "Rencontre",
+      "x": 82.19093750425733,
+      "y": 252.3109105219123
+    },
+    {
+      "target": "kaguya-shin",
+      "label": "Shin",
+      "category": "Protection",
+      "x": 113.26587760830574,
+      "y": 181.46718284122974
+    },
+    {
+      "target": "hattori-shina",
+      "label": "Shina",
+      "category": "Méfiance",
+      "x": 165.66001251792818,
+      "y": 124.55198029184743
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Hiérarchie / conflit",
+      "x": 233.69562473689933,
+      "y": 87.73294820035085
+    }
+  ]
+}
