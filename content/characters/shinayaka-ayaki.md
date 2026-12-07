@@ -121,3 +121,16 @@ Ayaki veut être une arme sans volonté égoïste, mais possède une volonté mo
 [[viz:scores]]
 
 La complexité morale, le symbolisme et la cohérence psychologique sont les points les plus solides : l'idéal de pureté est mis à l'épreuve dans des situations concrètes, et l'épisode de pénitence répond aux actes antérieurs. La couverture réussie et la relation avec Kazuko nuancent une figure qui pourrait sembler monolithique. L'évolution idéologique reste limitée à une correction des moyens et du comportement, sans remise en cause durable de la hiérarchie. Certaines répétitions, les aspérités formelles et la portée encore locale des conséquences réduisent la force de quelques dimensions. L'évaluation porte sur l'arc observable, sans pénaliser la quantité de RPs ni l'absence de conclusion définitive.
+
+- **Construction du personnage (8,8/10).** l'idéal de pureté et le service militaire définissent un conflit intérieur identifiable.
+- **Cohérence psychologique (9,0/10).** colère, culpabilité et pénitence se répondent dans les situations observées.
+- **Évolution idéologique (8,2/10).** la correction des moyens reste plus marquée que la remise en question de la hiérarchie.
+- **Profondeur psychologique (8,8/10).** l'ascèse et les préjugés révèlent une tension entre discipline et jugement personnel.
+- **Qualité des relations (8,5/10).** Raiko, Kazuko, Teppei et Azamuku éprouvent différents aspects de sa doctrine.
+- **Complexité morale (9,1/10).** la protection revendiquée peut devenir une violence sans mandat.
+- **Originalité (8,7/10).** la figure du moine guerrier gagne sa singularité dans le rapport à la pureté impériale.
+- **Symbolisme (9,1/10).** la parabole, la pénitence et la pureté structurent les échos entre scènes.
+- **Qualité d’écriture (8,1/10).** répétitions et aspérités formelles limitent ponctuellement la précision du récit.
+- **Intégration au lore (8,8/10).** le temple et la fidélité aux Hattori inscrivent ses convictions dans Kumo.
+- **Impact narratif (8,1/10).** les conséquences attestées restent surtout locales et relationnelles.
+- **Construction de l’arc narratif à ce jour (8,6/10).** la transgression puis l'expiation dessinent une progression cohérente, sans nécessiter de fin définitive.
