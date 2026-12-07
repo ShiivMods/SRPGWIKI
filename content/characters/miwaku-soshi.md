@@ -14,6 +14,8 @@ Les souvenirs de Soshi commencent dans les tunnels, mais ne constituent pas une 
 
 ### Le Caméléon des souterrains
 
+Dans les souterrains, l'identité du Caméléon se construit autour de l'obéissance, de la maîtrise de soi et de la violence du dressage. Les liens avec Usagi, Genichi et Saru introduisent pourtant des attachements que la logique de l'équipe ne suffit pas à expliquer.
+
 #### L'éducation du Lapin et la découverte de Saru
 
 Dans les tunnels, l'attachement à son geôlier et le désir de réussir sa première mission se confondent encore.
@@ -39,6 +41,8 @@ Les moments d'affection qu'elle partage avec Saru débouchent sur un espoir de v
 Soshi retrouve Saru, lui fait part de son manque et travaille avec lui le Suiton et le sabre. Elle décrit la manière dont elle ressent les différentes affinités, et s'efforce de partager un moment intime qui lui appartiendrait. Saru doit passer voir Usagi ; elle prépare leur rendez-vous, mais il ne revient pas. Le lendemain, elle apprend le départ de Saru et la mort d'Usagi. Le Cafard est lui-même absent. Cette attente transforme un espoir amoureux en nouvelle expérience d'abandon. Cette attente appartient à la période qui précède sa couverture auprès de Kazuna. [Avant l'escapade](#rp-2447)
 
 ### Le masque de Kazuna
+
+L'infiltration de la maison close de Kazuna oblige Soshi à construire une personnalité destinée à tromper ses interlocuteurs. Les liens noués avec Maeda et Reika, puis la révélation de son identité, montrent que cette couverture ne peut contenir toute son existence.
 
 #### Une couverture qui devient une nouvelle captivité
 
@@ -68,6 +72,8 @@ La maison close a brûlé ; Soshi considère que sa mission d'infiltration a pri
 
 ### Retrouver Kaya
 
+L'abandon de la couverture rend possible une recherche plus personnelle. Les retrouvailles avec les siens et les révélations sur Kaya ne lui rendent pas sa mémoire, mais l'obligent à interroger l'identité qu'elle avait tenue pour certaine.
+
 #### Les relations au-delà de la mission
 
 La disparition de la maison close ne signifie pas la disparition immédiate des liens qui s'y sont noués.
@@ -87,6 +93,8 @@ Soshi retrouve Genichi après plusieurs années, lui raconte sa couverture et lu
 En quête d'informations, Soshi rencontre Kagero, qui la reconnaît comme sa fille disparue, Kaya. Elle n'accepte pas immédiatement cette identité ; elle la questionne, la réduit au silence par son pouvoir et demande à voir des preuves. La maison, les objets, la chambre et les témoignages familiaux lui procurent des impressions de familiarité sans restitution complète de sa mémoire. Elle rencontre sa sœur Miwaku Kyoko et sa grand-mère Kaede ; l'épreuve brutale organisée par la cadette révèle combien celle-ci a également été façonnée par la disparition de son aînée. Soshi se heurte aux attentes affectives de sa mère et explique les limites de ses émotions après les expériences. Une photographie de son père déclenche des larmes inattendues ; une image de sa famille où elle semble avoir quatorze ans contredit définitivement son enfance souterraine. Lorsqu'elle enlace sa mère, une douleur dans le dos interrompt brutalement ses émotions : le narrateur l'attribue à un autre sceau d'Usagi. Elle demande ensuite à Kagero de l'appeler Soshi plutôt que Kaya, un prénom auquel elle ne parvient plus à s'identifier. Les retrouvailles lui révèlent également que le Suiton, le Doton et le Futon étaient des acquis antérieurs à son enlèvement et non des créations du Lapin. Elle apprend l'histoire de son père défunt, envisage de rechercher les responsables et reçoit la possibilité d'un foyer. Elle rejette toutefois l'idée de se révolter contre Kumo et distingue le tort d'Usagi de son appartenance politique. À la fin, elle possède une famille et une histoire, mais pas les souvenirs qui devraient leur correspondre. [Sans racines](#rp-1934)
 
 ### Une arme qui choisit ses cibles
+
+De retour au service, Soshi n'est plus uniquement une exécutante soumise à une identité imposée. Le recrutement, l'évaluation et les opérations clandestines lui donnent davantage d'initiative, tout en maintenant la tension entre ses compétences et les violences qu'elles permettent.
 
 #### Devenir celle qui évalue et recrute
 
@@ -131,6 +139,8 @@ Avant la mission contre Raiko, Yomei charge Soshi d'évaluer Shinayaka Junichi, 
 Soshi et Nobuhisa participent à l'opération contre Miwaku Raiko. Elle souhaite que les Miwaku règlent eux-mêmes leurs affaires plutôt que laisser Yūhei intervenir. Le combat met en évidence sa maîtrise élémentaire, ses armes, sa discipline et la règle de détachement inculquée par Genichi. Cependant, Yūhei intervient et achève Raiko avant d'emporter son frère Nobuhisa ; Hidemi observe le résultat et considère sa mission accomplie. Soshi ne peut pas revendiquer personnellement la mort de Raiko. Le dénouement mine sa confiance dans la capacité du clan à agir sans ingérence Hattori, et sa narration ultérieure témoigne de son isolement après cette mission. [Pour qui sonne le glas...](#rp-2594)
 
 ### La cause des Miwaku
+
+La défense des Miwaku donne à Soshi une cause qui ne se confond plus entièrement avec les intérêts de la hiérarchie Hattori. Son soutien à Kazuko et son refus de certaines ambitions internes au clan montrent que ses fidélités deviennent progressivement choisies.
 
 #### La mobilisation autour de Kazuko
 

@@ -8,8 +8,6 @@ Sa trajectoire n'est ni celle d'un loyaliste sans réserve ni celle d'un désert
 
 [[viz:eras]]
 
-Les âges en flashback permettent une chronologie relative ; les années sont estimées à partir des scènes communes à Kazuko. Le profil fourni confirme 27 ans à l'an 8 ; les âges en flashback sont donc compatibles avec les estimations de -6 à 0, sans constituer une datation exacte des événements.
-
 ### L'enfance et la liberté rêvée
 
 Law sculpte des kunai en bois pour contourner son allergie aux métaux. Reika éprouve brutalement leur solidité, puis l'invite à manger. Le garçon répond aux provocations par l'humour et tient à sa dignité plutôt qu'à la valeur marchande de ses créations. [T'es qui toi ? Une vieille femme ?](#rp-1447)

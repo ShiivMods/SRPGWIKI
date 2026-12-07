@@ -8,8 +8,6 @@ Son projet d'unification du Yuukan sous l'Empire Hattori naît du désir de réd
 
 [[viz:eras]]
 
-Les années reposent sur les âges FB et les recoupements des RPs communs, notamment Masashi, Hidemi, Soshi et Kazuko : les fiches de Kyoko et Kenshin situent les derniers événements à l'an 0. Les âges FB historiques (23 ans dans le désert) ne correspondent pas à l'âge officiel au décès, 31 ans. Ils servent de repères relatifs, sans imposer une année de naissance. Les années sont estimées lorsque la source ne fixe pas explicitement l'année. Les flashbacks sont replacés selon l'âge indiqué et leur articulation narrative ; le souvenir enfantin de Shizuka précède la formation documentée sans datation précise.
-
 ### I. Apprendre à devenir une ombre
 
 Enfance et formation, vers l'an -13.

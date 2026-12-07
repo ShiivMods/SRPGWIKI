@@ -6,13 +6,13 @@ Mikito Tan, Teikoku Daijin et ministre des Sciences de l'Empire, occupe une posi
 
 [[viz:eras]]
 
-Les cinq RPs du compte Tan appartiennent à l'an 8 ou à son voisinage immédiat, par recoupement avec la crise de Kinchū et les huit années écoulées depuis le Kakusei. Les trois ères distinguent des phases narratives d'une même année, non trois années différentes. Les rétrospectives ne constituent pas des scènes supplémentaires.
-
 ### I. La protection du secret
 
 Sur ordre de Kyoko, Saori dérobe un cadavre à la morgue de Kinchū et le remet à Tan dans un bâtiment discret du quartier administratif. La Chikara a reçu une consigne différée et des renseignements précis, mais ignore encore les implications du plan. Cette compartimentation ne relève donc pas de Tan seule : elle prolonge une méthode déjà adoptée par Kyoko. La ministre prend le relais : elle lui demande de s'injecter le produit contenu dans une aiguille fournie par Kyoko afin d'oublier les dix dernières minutes, donc leur rencontre. Elle se tient prête à l'imposer si nécessaire, car elle redoute les interrogatoires impériaux et notamment les genjutsu de Chikara Shirona. Saori hésite, envisage de se défendre, puis accepte. Tan regrette cette contrainte tout en la justifiant par la sécurité de l'opération et de sa partenaire. La réflexion devant son propre reflet révèle que son engagement auprès de Kyoko procède moins d'une confiance ou d'une amitié ordinaire que d'une découverte du monde et du chakra, suivie d'une décision qu'elle considère irréparable. Elle constate qu'elle obéit depuis presque aveuglément. Elle quitte enfin le bâtiment pour poursuivre l'exfiltration du corps : sa destination et la réussite de cette seconde étape ne sont pas racontées. L'identité du cadavre n'est pas donnée dans ce sujet. [Marche Mortuaire](#rp-3627)
 
 ### II. La crise de Kinchū : choisir et arbitrer
+
+L'attaque du train confronte Tan aux conséquences humaines et politiques de la sécurité impériale. Entre sa décision concernant Miyuka et son intervention à l'Assemblée, elle doit arbitrer entre la loyauté envers Teikoku, la protection des anciens shinobis ralliés et la maîtrise des informations sensibles.
 
 #### Une prisonnière à laquelle elle rend le choix
 
@@ -27,6 +27,8 @@ Sa narration admet que l'Empire repose sur des mensonges et que sa propagande re
 Les deux scènes se répondent : Tan désobéit à l'intérêt immédiat de la surveillance impériale en laissant partir Miyuka, puis défend l'Empire en empêchant une mesure qui punirait indistinctement ses alliés. Le mensonge préserve une personne ; le discours officiel vise à préserver un équilibre politique fragile. Rien ne démontre qu'elle soutienne la rébellion.
 
 ### III. Science, héritage et recherche des Kitto
+
+La recherche scientifique se prolonge dans une enquête qui exige de retrouver les savoirs et les héritiers des anciens clans. Tan doit concilier le projet de neutralisation du chakra avec sa dépendance envers ceux qui en connaissent le mieux les mécanismes.
 
 #### De l'hypothèse scientifique à la mission
 

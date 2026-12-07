@@ -10,8 +10,6 @@ Dans son dernier RP, Asae reconnaît ses erreurs et transmet la perle de l'Okasa
 
 [[viz:eras]]
 
-Les repères chronologiques sont déduits des âges FB et des scènes communes à Kazuko et Hidemi. Asae a 26 ans dans les RPs de Tsuyo, situés vers l'an -5 selon la chronologie existante. Les RPs antérieurs sont donc placés approximativement aux ans -14, -12 et -7. Les scènes à 17 ans ne permettent pas toujours un ordre interne certain : Inspections et préparatifs contient notamment une mention de 19 ans malgré ses métadonnées à 17 ans. L'âge de 39 ans fourni sur le profil ne démontre ni survie effective jusqu'à l'an 8 ni participation au Kakusei.
-
 ### L'apprentie geisha
 
 Son apprentissage révèle dès l'origine une tension entre l'obéissance attendue et l'ambition personnelle.
@@ -23,6 +21,8 @@ En quittant son entretien avec Chihiro, Asae souhaite acheter de quoi préparer 
 Asae accompagne Chihiro auprès de Hattori Masashi. Elle a préparé des hoppang pour lui, et redoute que sa présentation ne soit maladroite. Hattori Usagi, l'homme au masque de lapin, perturbe les codes de la visite en réclamant le présent. Asae hausse spontanément le ton, puis s'excuse, surprise que cette transgression ne soit pas sanctionnée. Masashi accepte son cadeau ; elle offre ce qui reste à Usagi. La discussion des aînés autour de la santé, du temps et du Chakrasme l'intrigue, mais elle n'a pas encore les moyens de tout comprendre. L'entretien montre une admiration sincère pour le Raikage et une déférence apprise, avec déjà des écarts entre le protocole et le comportement spontané. [Une vie si courte](#rp-58)
 
 ### L'ambition derrière le maquillage
+
+La formation de geisha donne à Asae un accès aux lieux de décision de Kumo. Elle découvre que la maîtrise du protocole et de la parole peut devenir une source d'influence, mais que l'ambition d'une Miwaku reste étroitement encadrée par les rapports de pouvoir.
 
 #### Le rôle diplomatique de la geisha
 
@@ -43,6 +43,8 @@ Raiko suit Asae lors de l'inspection du chariot destiné à la mission. Sous une
 Hattori Shizuka et Hattori Misao rendent visite à Asae, candidate pressentie à la succession de Chihiro. Elle reçoit une broche précieuse, sert le thé et tente de montrer sa maîtrise de l'hospitalité. Elle affirme vouloir maintenir la paix entre les deux clans, reconnaissant toutefois les rancœurs Miwaku. Shizuka propose de l'aider dans sa formation et l'interroge sur ses compétences et son éducation ; Asae évoque les bases transmises par sa mère, la cuisine et la musique. Elle joue devant les deux femmes, qui réagissent différemment, et Misao la rassure. L'entretien révèle sa difficulté à prendre la parole face à la famille impériale et son désir d'obtenir une reconnaissance autre que sa beauté. Le lien avec Misao devient personnel, tandis que Shizuka incarne une protection que la future Okasan espère conserver. [A travers le maquillage](#rp-123)
 
 ### Le monde au-delà de Kumo
+
+Les déplacements hors de Kumo mettent l'idéal diplomatique à l'épreuve des dangers et des divisions politiques. Asae découvre les limites de la protection que lui procure sa fonction et les contradictions d'une paix dépendante des puissances militaires.
 
 #### La route et l'expérience de la violence
 
@@ -83,6 +85,8 @@ Devenue Okasan et mutilée, Asae confie à Misao une arme unique appartenant au 
 Quelques heures après la mort de Kazuna, Asae se fait conduire auprès de son corps. Elle raille l'ancienne tortionnaire, lui reproche d'avoir anéanti son projet de rendre Kumo meilleur, de sortir les Miwaku de la pauvreté et d'honorer Chihiro. Elle maltraite le cadavre et affirme avoir été privée de la vengeance qu'elle estimait devoir accomplir elle-même. Elle en veut désormais à Shizuka, qu'elle considère responsable de lui avoir volé cette mort, et à Misao, dont elle estime avoir été le jouet. Le texte mentionne un réseau clandestin croissant. Le décès de Kazuna ne libère donc pas Asae : il déplace le ressentiment vers les autres figures Hattori et rend sa quête plus difficile à borner. [Le supplice](#rp-1750)
 
 ### La rupture de Tsuyo
+
+La mission de Tsuyo transforme l'ambition de protéger les Miwaku en une confrontation qui menace leur sécurité. En cherchant à imposer sa volonté à Borodari, Asae s'éloigne des méthodes de Chihiro et compromet la position qu'elle entendait défendre.
 
 #### La diplomatie devenue intimidation
 
@@ -180,7 +184,7 @@ Asae reconnaît dans Kazuko son propre caractère avant la captivité. Elle tent
 
 ### Genichi, Gareki et les autres liens
 
-Genichi intervient dans le sauvetage qu'Asae rapporte à Kazuko ; faute de scène directe dans cet export, son action n'est pas détaillée. Gareki incarne une rencontre de jeunesse où l'aide reçue ne dépend pas immédiatement d'une exigence hiérarchique. Usagi perturbe les attentes protocolaires durant l'entrevue avec Masashi. Haïko enseigne les techniques sociales de la geisha. Yin provoque un épisode de sidération au retour de Konoha. Gekido et Kazami sont surtout des interlocuteurs de la mission conduite par Chihiro. Leur présence enrichit le contexte sans leur attribuer une intimité non attestée avec Asae.
+Genichi intervient dans le sauvetage qu'Asae rapporte à Kazuko ; les circonstances de son intervention demeurent inconnues. Gareki incarne une rencontre de jeunesse où l'aide reçue ne dépend pas immédiatement d'une exigence hiérarchique. Usagi perturbe les attentes protocolaires durant l'entrevue avec Masashi. Haïko enseigne les techniques sociales de la geisha. Yin provoque un épisode de sidération au retour de Konoha. Gekido et Kazami sont surtout des interlocuteurs de la mission conduite par Chihiro. Leur présence enrichit le contexte sans leur attribuer une intimité non attestée avec Asae.
 
 [[viz:transmission]]
 

@@ -20,6 +20,8 @@ Soma est encore un esclave domestique de Hattori Agon. Il quitte la maison pour 
 
 ### La servitude et la liberté promise
 
+L'apprentissage des arts ninja ouvre à Soma la possibilité d'une autre fonction que celle de domestique. La perspective de la liberté se heurte toutefois à la dépendance envers ses maîtres et à sa propre difficulté à se concevoir autrement que dans le service.
+
 #### La découverte des arts ninja
 
 Auprès de Kazuna, les compétences domestiques ne suffisent plus à satisfaire les exigences de sa maîtresse.
@@ -37,6 +39,8 @@ La désertion de Kazuna lui ouvre une possibilité de liberté dont il ne sait p
 Le voyage mène Kazuna et Soma à un oasis. Kazuna insiste sur son nouveau statut d'homme libre et de disciple plutôt que d'esclave ; Soma reste incapable de s'affranchir spontanément de ses habitudes de soumission et de sa crainte de la sanction. Leur rapprochement affectif, dans un rapport marqué par l'ancienne domination, ne débouche pas sur une relation durable : elle lui laisse une lettre d'adieu et disparaît. Il se retrouve seul et en larmes. Le RP marque la première rupture entre la liberté promise et la sécurité affective qu'il recherchait.  [Début du voyage.](#rp-757)
 
 ### L'affranchissement sous Masashi
+
+L'affranchissement accordé par Masashi ne signifie pas que Soma abandonne son attachement à Kumo. Il souhaite désormais devenir utile par choix et recherche une formation susceptible de transformer son dévouement en capacité d'action.
 
 #### Le retour à la servitude et la défense de Kumo
 
@@ -65,6 +69,8 @@ Dans les prisons, Soma rencontre Hattori Usagi, qui dévoile son origine Uzumaki
 Soma rencontre Saru dans le Terrier et retrouve l'adversaire qui lui avait échappé au marché. Le singe l'entraîne dans un duel pour tester son niveau. Soma oppose son Fuinjutsu et ses armes aux capacités de Saru, mais un coup le met hors de combat. Il lui remet un antidote au poison qu'il a utilisé, puis révèle le projet d'Usagi : devenir son successeur. Saru remet en question les intentions de leur maître et la capacité du nouveau venu à tenir ce rôle. Soma admet qu'il pourrait n'être qu'un jouet, pourvu qu'il soit utile. Cette confession montre que le statut de membre de l'équipe ne suffit pas à lui donner une estime indépendante. [Singe. Rat et Nid.](#rp-1651)
 
 ### Entre l'homme et le masque
+
+L'identité de Nezumi fournit à Soma une place et des moyens nouveaux, sans résoudre la question de sa liberté intérieure. Son rapport à la prisonnière et aux autres membres de l'équipe révèle les contradictions d'un ancien esclave devenu capable de disposer du sort d'autrui.
 
 #### La prisonnière et le pouvoir de disposer d'autrui
 
