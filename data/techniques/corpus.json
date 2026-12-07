@@ -423,6 +423,25 @@
       "correctedExisting": 62,
       "previousOutsideExport": 0,
       "parseErrors": []
+    },
+    {
+      "name": "Hattori Shina",
+      "mode": "Archive RP JSON fournie - déclarations du compte 1522 uniquement",
+      "exportedAt": "2026-12-07T16:26:55.759Z",
+      "topics": 21,
+      "pages": 39,
+      "messages": 355,
+      "ownMessages": 141,
+      "indexAnchorsMissing": [],
+      "exportErrors": 10,
+      "exportComplete": false,
+      "ownDeclarations": 38,
+      "distinctTechniques": 13,
+      "addedOwn": 32,
+      "newTechniques": 3,
+      "correctedExisting": 6,
+      "previousOutsideExport": 0,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4674,6 +4693,27 @@
       "name": "Meshii no Jutsu",
       "rank": "Rang C",
       "description": "Suite à quelques mudras, l'utilise pose sa main sur la figure de son adversaire. Il peut ainsi le rendre aveugle. Ce jutsu exige que votre opposant soit en impossibilité de bouger ou bien en accord."
+    },
+    {
+      "id": "472",
+      "category": "Hattori",
+      "name": "Dokujigoku no Jutsu",
+      "rank": "Rang B",
+      "description": "L’utilisateur crache une énorme quantité de poison sous forme gazeuse. Au sein de cet enfer, des cloques semblent envahir le corps des victimes. Ils se mettent aussi à suer et des maux de crâne importants vont les distraire. Le gaz prenant une large zone, le poison est peu concentré, les effets se présentent ainsi petit à petit…"
+    },
+    {
+      "id": "738",
+      "category": "Raiton",
+      "name": "Raiton Shiden",
+      "rank": "Rang A",
+      "description": "Le Raiton Shiden (ou Raiton Purple) est une couleur de Chakra Raiton relativement rare qui s'obtient après de pénibles entraînement sur des monts lors des orages. Ainsi, l'utilisateur devient capable d'user de la foudre afin d'économiser son propre Chakra et d'augmenter la puissance de ses techniques. Pour autant, les orages ne sont pas constants et le Raiton Shiden permet justement de générer un orage au fil de son utilisation du Raiton. Lorsqu'un ninja use du « Raiton Purple », il fabrique lentement un puissant orage. Pour mieux l'expliquer, on estime qu'il faut marquer 10 points pour créer un orage. Un jutsu de rang C rapportant 1 pt, un rang B 2 pts et un rang A 3 pts. Chaque jutsu Raiton utilisé après l'activation du Raiton Shiden est d'une couleur violette (impossible d'user d'un Raiton noir, jaune ou vert)."
+    },
+    {
+      "id": "1207",
+      "category": "Raiton",
+      "name": "Jōka furasshu no Jutsu",
+      "rank": "Rang A",
+      "description": "Après de nombreux mudras, le Shinobi pose sa main droite sur le sol, il y injecte son énergie spirituelle afin d'attirer des éclairs. Il peut ensuite faire tomber de violents éclairs en tentant de cibler son adversaire.\nLe Shinobi doit garder sa main au sol pour injecter du Chakra et ainsi marquer la position de l'adversaire. Ce jutsu peut ne pas avoir de fin, ceci dépendra du Chakra restant."
     }
   ],
   "observations": [
@@ -30469,7 +30509,7 @@
       },
       "message": "37082",
       "url": "https://shinobi-rpg.ovh/3391/p1/sauve.html#Msg37082",
-      "year": null,
+      "year": 0,
       "techniqueId": "1393"
     },
     {
@@ -30667,7 +30707,7 @@
       },
       "message": "37417",
       "url": "https://shinobi-rpg.ovh/3391/p3/sauve.html#Msg37417",
-      "year": null,
+      "year": 0,
       "techniqueId": "114"
     },
     {
@@ -30788,7 +30828,7 @@
       },
       "message": "37589",
       "url": "https://shinobi-rpg.ovh/3391/p3/sauve.html#Msg37589",
-      "year": null,
+      "year": 0,
       "techniqueId": "107"
     },
     {
@@ -30799,7 +30839,7 @@
       },
       "message": "37589",
       "url": "https://shinobi-rpg.ovh/3391/p3/sauve.html#Msg37589",
-      "year": null,
+      "year": 0,
       "techniqueId": "112"
     },
     {
@@ -30986,7 +31026,7 @@
       },
       "message": "37667",
       "url": "https://shinobi-rpg.ovh/3391/p3/sauve.html#Msg37667",
-      "year": null,
+      "year": 0,
       "techniqueId": "112"
     },
     {
@@ -30997,7 +31037,7 @@
       },
       "message": "37667",
       "url": "https://shinobi-rpg.ovh/3391/p3/sauve.html#Msg37667",
-      "year": null,
+      "year": 0,
       "techniqueId": "371"
     },
     {
@@ -42032,6 +42072,358 @@
       "url": "https://shinobi-rpg.ovh/573/p1/rencontre-de-deux-miwaku.html#Msg6971",
       "year": -12,
       "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38722",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38722",
+      "year": 0,
+      "techniqueId": "101"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38722",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38722",
+      "year": 0,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38722",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38722",
+      "year": 0,
+      "techniqueId": "472"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38722",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38722",
+      "year": 0,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38775",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38775",
+      "year": 0,
+      "techniqueId": "101"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38775",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38775",
+      "year": 0,
+      "techniqueId": "114"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38775",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38775",
+      "year": 0,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38780",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38780",
+      "year": 0,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38780",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38780",
+      "year": 0,
+      "techniqueId": "371"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38780",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38780",
+      "year": 0,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38865",
+      "url": "https://shinobi-rpg.ovh/3574/p2/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38865",
+      "year": 0,
+      "techniqueId": "114"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38865",
+      "url": "https://shinobi-rpg.ovh/3574/p2/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38865",
+      "year": 0,
+      "techniqueId": "470"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38865",
+      "url": "https://shinobi-rpg.ovh/3574/p2/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38865",
+      "year": 0,
+      "techniqueId": "738"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38865",
+      "url": "https://shinobi-rpg.ovh/3574/p2/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38865",
+      "year": 0,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38865",
+      "url": "https://shinobi-rpg.ovh/3574/p2/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38865",
+      "year": 0,
+      "techniqueId": "1207"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "37031",
+      "url": "https://shinobi-rpg.ovh/3418/p1/cache-cache-avec-la-mort.html#Msg37031",
+      "year": 0,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "37036",
+      "url": "https://shinobi-rpg.ovh/3418/p1/cache-cache-avec-la-mort.html#Msg37036",
+      "year": 0,
+      "techniqueId": "112"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "37036",
+      "url": "https://shinobi-rpg.ovh/3418/p1/cache-cache-avec-la-mort.html#Msg37036",
+      "year": 0,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "37036",
+      "url": "https://shinobi-rpg.ovh/3418/p1/cache-cache-avec-la-mort.html#Msg37036",
+      "year": 0,
+      "techniqueId": "1207"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "37036",
+      "url": "https://shinobi-rpg.ovh/3418/p1/cache-cache-avec-la-mort.html#Msg37036",
+      "year": 0,
+      "techniqueId": "1393"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "35228",
+      "url": "https://shinobi-rpg.ovh/3254/p1/maitriser-l-orage.html#Msg35228",
+      "year": -9,
+      "techniqueId": "101"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "35228",
+      "url": "https://shinobi-rpg.ovh/3254/p1/maitriser-l-orage.html#Msg35228",
+      "year": -9,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "35228",
+      "url": "https://shinobi-rpg.ovh/3254/p1/maitriser-l-orage.html#Msg35228",
+      "year": -9,
+      "techniqueId": "1207"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "35439",
+      "url": "https://shinobi-rpg.ovh/3254/p1/maitriser-l-orage.html#Msg35439",
+      "year": -9,
+      "techniqueId": "108"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "35439",
+      "url": "https://shinobi-rpg.ovh/3254/p1/maitriser-l-orage.html#Msg35439",
+      "year": -9,
+      "techniqueId": "738"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34891",
+      "url": "https://shinobi-rpg.ovh/3163/p2/chasse-a-l-homme.html#Msg34891",
+      "year": -4,
+      "techniqueId": "107"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34891",
+      "url": "https://shinobi-rpg.ovh/3163/p2/chasse-a-l-homme.html#Msg34891",
+      "year": -4,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34891",
+      "url": "https://shinobi-rpg.ovh/3163/p2/chasse-a-l-homme.html#Msg34891",
+      "year": -4,
+      "techniqueId": "1207"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34791",
+      "url": "https://shinobi-rpg.ovh/3204/p1/ca-va-pas-etre-de-la-tarte.html#Msg34791",
+      "year": -10,
+      "techniqueId": "108"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34791",
+      "url": "https://shinobi-rpg.ovh/3204/p1/ca-va-pas-etre-de-la-tarte.html#Msg34791",
+      "year": -10,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34333",
+      "url": "https://shinobi-rpg.ovh/3115/p2/un-soupcon-de-danger.html#Msg34333",
+      "year": -11,
+      "techniqueId": "108"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34435",
+      "url": "https://shinobi-rpg.ovh/3115/p3/un-soupcon-de-danger.html#Msg34435",
+      "year": -11,
+      "techniqueId": "101"
     }
   ],
   "review": []
