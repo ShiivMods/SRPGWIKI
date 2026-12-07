@@ -230,3 +230,47 @@ test('tri des notes : ordre inverse exact des personnages notés, non notés tou
  sort.value='score-asc';callbacks.change();
  assert.deepEqual(rated().map(r=>r.dataset.sortName),asc.map(r=>r.dataset.sortName));
 });
+
+import {originClan,postCamp,originGroups,camps} from './character-catalog.mjs';
+test('les origines et camps ne se confondent pas',()=>{
+ assert.equal(originClan({name:'Hattori Usagi',clan:'Uzumaki (origine) · Hattori (identité de couverture)'}),'Uzumaki');
+ assert.equal(originClan({name:'Red Monkey',clan:'Gaikotsu'}),'Gaikotsu');
+ assert.equal(originClan({name:'Chikara Jundo'}),'Chikara');
+ assert.equal(originClan({name:'Byakuren Renzō'}),'Non renseigné');
+ assert.equal(postCamp({affiliation:'Konoha · Indépendante · Empire'}),'Empire');
+ assert.equal(postCamp({affiliation:'Kumo · Déserteuse · Konoha · Rébellion'}),'Rébellion');
+ assert.equal(postCamp({affiliation:'Kiri · Inconnue'}),'Inconnu');
+ assert.equal(postCamp({affiliation:'Kumo - Empire Hattori'}),'Inconnu');
+ assert.equal(postCamp({id:'hattori-chizue',affiliation:'Kumo'}),'Indépendants');
+ assert.equal(postCamp({id:'sekken-kano'}),'Civil');
+});
+test('les trois modes et toutes les catégories figurent au catalogue sans duplication',()=>{
+ const html=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');
+ for(const mode of ['pre','post','scores'])assert.match(html,new RegExp('data-catalog-mode="'+mode+'"'));
+ for(const label of [...originGroups.flatMap(([label,clans])=>[label,...clans]),...camps])assert.ok(html.includes(label),label);
+ assert.match(html,/data-sort-name="Hattori Usagi"[^>]*data-origin="Uzumaki" data-camp="Inconnu"/);
+ assert.match(html,/data-sort-name="Gaikotsu Mai"[^>]*data-origin="Gaikotsu" data-camp="Empire"/);
+ const names=[...html.matchAll(/data-sort-name="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(names).size,names.length);
+});
+test('navigation par époque : filtres, recherche et classement général décroissant',()=>{
+ const html=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');
+ const entries=[...html.matchAll(/data-name="([^"]*)" data-sort-name="([^"]*)" data-age="([^"]*)" data-score="([^"]*)" data-origin="([^"]*)" data-camp="([^"]*)"/g)].map(([,name,sortName,age,score,origin,camp])=>({dataset:{name,sortName,age,score,origin,camp}}));
+ assert.ok(entries.length>20);
+ const button=dataset=>({dataset,setAttribute(k,v){this[k]=v},addEventListener(k,fn){this[k]=fn}});
+ const modes=['pre','post','scores'].map(catalogMode=>button({catalogMode}));
+ const filters=[button({filterMode:'pre',catalogFilter:'Uzumaki'}),button({filterMode:'post',catalogFilter:'Empire'})];
+ const panels=['pre','post','scores'].map(catalogPanel=>({dataset:{catalogPanel}}));
+ const search=button({}),sort=button({});search.value='';sort.value='name-asc';
+ const visible=[],list={append(row){const i=visible.indexOf(row);if(i>=0)visible.splice(i,1);visible.push(row)}};
+ const count={},sortControl={},heading={},empty={};
+ const selectors={'#search':search,'#search-count':count,'#character-sort':sort,'.index-list':list,'#catalog-sort-control':sortControl,'#catalog-results-title':heading,'#catalog-empty':empty};
+ const lists={'.index-entry':entries,'[data-catalog-mode]':modes,'[data-catalog-filter]':filters,'[data-catalog-panel]':panels};
+ const document={querySelector:s=>selectors[s]??null,querySelectorAll:s=>lists[s]??[],documentElement:{style:{setProperty(){}}}};
+ runInNewContext(readFileSync(new URL('../assets/site.js',import.meta.url),'utf8'),{document,window:{addEventListener(){}}});
+ filters[0].click();assert.ok(entries.filter(x=>!x.hidden).every(x=>x.dataset.origin==='Uzumaki'));assert.ok(entries.some(x=>x.dataset.sortName==='Hattori Usagi'&&!x.hidden));
+ modes[1].click();filters[1].click();assert.ok(entries.filter(x=>!x.hidden).every(x=>x.dataset.camp==='Empire'));
+ search.value='zzz-absent';search.input();assert.equal(empty.hidden,false);
+ modes[2].click();assert.equal(search.value,'');assert.equal(sortControl.hidden,true);assert.ok(entries.every(x=>!x.hidden));
+ const rated=visible.filter(x=>x.dataset.score!=='');assert.ok(rated.every((x,i)=>!i||Number(rated[i-1].dataset.score)>=Number(x.dataset.score)));assert.ok(visible.slice(rated.length).every(x=>x.dataset.score===''));
+ modes[0].click();assert.equal(sortControl.hidden,false);assert.equal(sort.value,'name-asc');assert.ok(entries.every(x=>!x.hidden));
+});

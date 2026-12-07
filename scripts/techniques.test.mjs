@@ -67,3 +67,15 @@ test('individual technical pages share the encyclopedia catalog and preserve per
  assert.ok(!personal.includes('Voir la fiche technique : Exemple connu')&&!personal.includes('Autre utilisateur'));
  assert.ok(!personal.includes('href="undefined"'));
 });
+
+test('armes nommées : famille indépendante, équipement et techniques génériques restent en Kenjutsu',()=>{
+ for(const id of ['708','724','837','901','950','994','1541','1791'])assert.deepEqual(classifyTechnique({id,category:'Kenjutsu',name:'Arme'}),{category:'Armes légendaires / uniques',group:'Armes légendaires et uniques',variant:null,clan:null});
+ for(const id of ['551','660','1793','1466'])assert.equal(classifyTechnique({id,category:'Kenjutsu',name:'Équipement'}).group,'Techniques martiales');
+ const row=validateEvidence([{kind:'usage-rp',actor:{name:'Test',profileId:'999999'},message:'1',url:'https://shinobi-rpg.ovh/999999/p1/exemple.html',technique:{id:'837',category:'Kenjutsu',name:"Keiken, l'épée de lumière",rank:'Rang A',description:'Effet intact.'}}]);
+ const pages=new Map();techniquePages(row,[{id:'test',name:'Test',aliases:[]}],(_,body)=>'<head></head>'+body,pages);
+ const url='techniques/armes-legendaires-et-uniques/armes-legendaires-uniques/';
+ assert.ok(pages.get(url+'index.html')?.includes('Keiken'));
+ assert.ok(pages.get(url+'837/index.html')?.includes('Effet intact.'));
+ assert.ok(pages.get('techniques/techniques-martiales/kenjutsu/837/index.html')?.includes('href="/'+url+'837/"'));
+ assert.ok(pages.get('personnages/test/techniques/index.html')?.includes('Armes légendaires / uniques'));
+});
