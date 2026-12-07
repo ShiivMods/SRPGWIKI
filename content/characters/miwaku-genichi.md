@@ -8,13 +8,9 @@ Son projet d'unification du Yuukan sous l'Empire Hattori naît du désir de réd
 
 [[viz:eras]]
 
-Les années reposent sur les âges FB et les recoupements des RPs communs, notamment Masashi, Hidemi, Soshi et Kazuko : les fiches de Kyoko et Kenshin situent les derniers événements à l'an 0. Les âges FB historiques (23 ans dans le désert) ne correspondent pas à l'âge officiel au décès, 31 ans. Ils servent de repères relatifs, sans imposer une année de naissance. Les années sont estimées lorsque la source ne fixe pas explicitement l'année. Les flashbacks sont replacés selon l'âge indiqué et leur articulation narrative ; le souvenir enfantin de Shizuka précède la formation documentée sans datation précise.
-
 ### I. Apprendre à devenir une ombre
 
-Enfance et formation, vers l'an -13.
-
-Enfant élevé à l'écart de ses semblables, Genichi rencontre Shizuka dans un parc lors d'une rare permission de sortir. Il lui confie son prénom mais refuse de retirer son masque, même pour la princesse : le secret relève d'un ordre qu'il ne conçoit pas pouvoir transgresser. Leur jeu et sa peur d'être grondé lorsqu'elle pleure révèlent un enfant derrière l'identité d'assassin. L'âge FB négatif affiché par le forum ne permet pas de dater précisément cette scène. [Rencontre entre petits bouts](#rp-648)
+Enfance et formation, vers l'an -13. Enfant élevé à l'écart de ses semblables, Genichi rencontre Shizuka dans un parc lors d'une rare permission de sortir. Il lui confie son prénom mais refuse de retirer son masque, même pour la princesse : le secret relève d'un ordre qu'il ne conçoit pas pouvoir transgresser. Leur jeu et sa peur d'être grondé lorsqu'elle pleure révèlent un enfant derrière l'identité d'assassin. L'âge FB négatif affiché par le forum ne permet pas de dater précisément cette scène. [Rencontre entre petits bouts](#rp-648)
 
 Masashi lui confie la surveillance discrète de l'équipe du tournoi, particulièrement de Gareki. Repris pour être parti sans en avoir reçu l'autorisation, Genichi renouvelle son serment d'obéissance. L'utilité pour le Raikage est déjà son principal critère de réussite. [Mission périeuse](#rp-472)
 
@@ -36,9 +32,7 @@ Il demande à Hidemi comment développer plusieurs affinités, considérant leur
 
 ### II. Le meurtre de Yuna et la naissance du Cafard
 
-Vers l'an -12.
-
-Lors de leur nouvelle entrevue, l'Okasan lui demande de mieux comprendre ses émotions et sa place. Il lui offre d'abréger ses souffrances, pensant agir avec compassion ; elle l'invite à distinguer ses propres sentiments de ceux d'autrui. Il quitte la discussion troublé, avec l'intention de poursuivre ses recherches. La scène n'établit pas qu'il tue l'Okasan. [Deux partis. Une discussion](#rp-517)
+Vers l'an -12. Lors de leur nouvelle entrevue, l'Okasan lui demande de mieux comprendre ses émotions et sa place. Il lui offre d'abréger ses souffrances, pensant agir avec compassion ; elle l'invite à distinguer ses propres sentiments de ceux d'autrui. Il quitte la discussion troublé, avec l'intention de poursuivre ses recherches. La scène n'établit pas qu'il tue l'Okasan. [Deux partis. Une discussion](#rp-517)
 
 Il assiste en retrait à l'évaluation de jeunes genins par Hidemi et se montre peu convaincu par la relève. L'observation du niveau des autres confirme sa tendance à juger chacun selon son aptitude à servir. [Sélection Chuunin](#rp-544)
 
@@ -78,9 +72,7 @@ Il sollicite Saru pour essayer de survivre à la maladie, qui couvre déjà une 
 
 ### III. L'arme accomplie et la transmission du masque
 
-Vers les ans -9 à -8.
-
-Genichi retrouve Reiko et constate que les taches ne progressent plus, même lorsqu'il pousse son chakra très loin. Il en conclut à tort qu'il n'a jamais été atteint de la maladie du chakra ; dans le désert il reconnaîtra qu'Usagi avait seulement ralenti sa progression, tandis que ses organes étaient atteints et que l'usage du ninjutsu lui causait une douleur extrême. Reiko l'encourage à vivre en dehors des missions. Il reconnaît la pauvreté de sa vie sociale et sa dette envers ceux qui lui ont épargné la mort, tout en réaffirmant son désir de servir. [Erreur de diagnostic](#rp-861)
+Vers les ans -9 à -8. Genichi retrouve Reiko et constate que les taches ne progressent plus, même lorsqu'il pousse son chakra très loin. Il en conclut à tort qu'il n'a jamais été atteint de la maladie du chakra ; dans le désert il reconnaîtra qu'Usagi avait seulement ralenti sa progression, tandis que ses organes étaient atteints et que l'usage du ninjutsu lui causait une douleur extrême. Reiko l'encourage à vivre en dehors des missions. Il reconnaît la pauvreté de sa vie sociale et sa dette envers ceux qui lui ont épargné la mort, tout en réaffirmant son désir de servir. [Erreur de diagnostic](#rp-861)
 
 Le duel d'entraînement avec Saru met en évidence leurs progrès respectifs et les dangers de la lumière. Genichi arrête avant de mettre son ami en danger, le félicite et lui parle de leur éducation différente. Le dialogue de Red fait aussi intervenir Kitaï : cette voix ne doit pas être confondue avec les paroles consciemment assumées par Genichi. [Un singe et un Cafard](#rp-959)
 
@@ -134,9 +126,7 @@ Il prépare un repas pour Soshi et lui offre une journée hors entraînement. Il
 
 ### IV. Les guerres de Kumo et le choix de Shizuka
 
-Vers les ans -7 à -6.
-
-Il croise Saru accompagné de Kaguya Inoiya, découvre les changements de son ancien partenaire et s'étonne qu'il sorte sans masque. Il se montre hostile envers la Renarde, mais laisse les deux poursuivre leur route et retourne vers Kumo, qui pourrait avoir besoin de lui. [Nouveau départ](#rp-1250)
+Vers les ans -7 à -6. Il croise Saru accompagné de Kaguya Inoiya, découvre les changements de son ancien partenaire et s'étonne qu'il sorte sans masque. Il se montre hostile envers la Renarde, mais laisse les deux poursuivre leur route et retourne vers Kumo, qui pourrait avoir besoin de lui. [Nouveau départ](#rp-1250)
 
 Il participe aux suites de la fuite des Kaguya et reçoit de Hidemi l'ordre de surveiller Kazuna. Il distingue le plaisir de donner la mort de la torture, puis escorte la Hattori jusqu'à sa demeure. Sa discipline n'efface pas sa fascination pour l'efficacité meurtrière. [Fin de l'invasion](#rp-1257)
 
@@ -158,9 +148,7 @@ Shizuka lui annonce son ambition de régner sur Kumo. Genichi choisit de souteni
 
 ### V. La Marche de l'Empire et la rupture
 
-Vers l'an -5, avant l'errance.
-
-Il revient avec Shizuka dans les rapports de force de Kumo et transmet ses demandes à Hidemi et Raiko. Sa présence relie le projet de l'Impératrice à l'ancienne équipe et à la noblesse locale, sans lui conférer la maîtrise des décisions du conseil. [Un Empire à conquérir](#rp-1681)
+Vers l'an -5, avant l'errance. Il revient avec Shizuka dans les rapports de force de Kumo et transmet ses demandes à Hidemi et Raiko. Sa présence relie le projet de l'Impératrice à l'ancienne équipe et à la noblesse locale, sans lui conférer la maîtrise des décisions du conseil. [Un Empire à conquérir](#rp-1681)
 
 Il retrouve Soshi désormais hors des tunnels et la félicite pour ses progrès. Il condamne la désertion de Saru, puis lui confie avoir reconnu quelque chose de familier dans son visage et soupçonner l'intervention d'Usagi dans les sceaux qui la concernent. Il n'a pas trouvé de preuve concluante et lui demande de ne pas se laisser ronger par cette hypothèse. La relation devient plus horizontale. [Plus une élève](#rp-1752)
 
@@ -178,9 +166,7 @@ Genichi reproche à Kuraso son attaque et défend la valeur des années de servi
 
 ### VI. Yaru, Nasana et le prix de la paix
 
-Vers l'an -5, pendant l'errance.
-
-Il rencontre Akaname, un vampire lui proposant une collaboration contre les siens. Il lui expose son projet et teste la confiance possible, mais la rencontre finit par un combat : Genichi tue Akaname après avoir estimé qu'il ne pouvait le laisser conserver une trace de lui. Il conclut qu'il devra désormais dissimuler ses plans plutôt que les exposer directement. [Rejoindre le nord](#rp-2375)
+Vers l'an -5, pendant l'errance. Il rencontre Akaname, un vampire lui proposant une collaboration contre les siens. Il lui expose son projet et teste la confiance possible, mais la rencontre finit par un combat : Genichi tue Akaname après avoir estimé qu'il ne pouvait le laisser conserver une trace de lui. Il conclut qu'il devra désormais dissimuler ses plans plutôt que les exposer directement. [Rejoindre le nord](#rp-2375)
 
 Sous le nom de Yaru à Aisu, il recueille Nasana après l'avoir surprise en train de voler de la nourriture. Il lui offre à manger et un toit en échange d'un apprentissage exigeant. Il lui explique le chakra, les villages et les affinités, découvre son potentiel et décide de la former. Nasana lui demande de ne pas mourir inutilement ; l'enfant qu'il croit pouvoir utiliser devient une présence auprès de laquelle il s'engage. [L'errant et la voleuse](#rp-2407)
 
@@ -206,9 +192,7 @@ Il rejoint l'auberge en urgence et demande à Nasana de préparer leurs affaires
 
 ### VII. Le père en quête et le retour du déserteur
 
-Vers l'an -4.
-
-Il interroge Nasana sur la manière dont Nagisa a appris son véritable nom. Il accepte l'explication de sa fille, affirme sa confiance envers elle, mais maintient sa méfiance envers la religieuse et la menace de mort s'il estime leur sécurité compromise. Nasana reste attachée à Nagisa, ce qui annonce un conflit entre ses deux figures protectrices. [Un sentiment de trahison](#rp-2856)
+Vers l'an -4. Il interroge Nasana sur la manière dont Nagisa a appris son véritable nom. Il accepte l'explication de sa fille, affirme sa confiance envers elle, mais maintient sa méfiance envers la religieuse et la menace de mort s'il estime leur sécurité compromise. Nasana reste attachée à Nagisa, ce qui annonce un conflit entre ses deux figures protectrices. [Un sentiment de trahison](#rp-2856)
 
 La disparition de Nasana le plonge dans une colère dirigée contre le monde entier. Nagisa cherche à l'empêcher de céder au désespoir et à la violence ; il lui interdit de considérer l'enfant comme perdue. Sa raison de poursuivre s'est déplacée du projet abstrait de paix vers une personne singulière. [Nasana où es tu](#rp-2831)
 
@@ -226,9 +210,7 @@ Il retrouve Soshi et s'excuse de son absence, qu'il reconnaît comme sa propre f
 
 ### VIII. Le dernier service et le désert
 
-Vers l'an -1 et l'an 0.
-
-Avant l'escorte vers Konoha, Shizuka lui confie une mission secrète sans en informer entièrement l'Okasan. Il doit renouer un lien de la Prêtresse avec les Kitto par l'intermédiaire d'un objet, un mouchoir rouge, remis à un membre susceptible de douter de Konoha. Il affirme que son corps appartient à l'Empire. La mission et ses moyens sont établis ; le fonctionnement du lien reste attribué à Shizuka. [Le plan de l'ombre](#rp-3299)
+Vers l'an -1 et l'an 0. Avant l'escorte vers Konoha, Shizuka lui confie une mission secrète sans en informer entièrement l'Okasan. Il doit renouer un lien de la Prêtresse avec les Kitto par l'intermédiaire d'un objet, un mouchoir rouge, remis à un membre susceptible de douter de Konoha. Il affirme que son corps appartient à l'Empire. La mission et ses moyens sont établis ; le fonctionnement du lien reste attribué à Shizuka. [Le plan de l'ombre](#rp-3299)
 
 Il rejoint Kazuko, Shina et Aïko pour escorter l'Okasan vers Konoha afin qu'elle puisse retrouver sa sœur. Il prévient que son visage et sa réputation sont connus des Konohajins et s'engage à protéger sa supérieure. L'escorte officielle masque la mission parallèle confiée par Shizuka. [Il est temps de partir](#rp-3213)
 
@@ -334,7 +316,7 @@ Les scores par phase représentent des tendances interprétatives, non des mesur
 
 **Chikara Nagisa.** Religieuse qui cherche à reconnaître en lui un sauveur de lumière. Elle partage temporairement la quête et la protection de Nasana ; lui reste sceptique et méfiant. Lorsqu'elle refuse de participer à l'élimination de témoins innocents, il la tue en considérant la sécurité de Nasana comme supérieure à sa vie. Le dernier message de Nagisa confirme sa mort et son sentiment d'avoir cru à tort en lui. Leur relation mêle instrumentalisation, désaccord moral et trahison ; le rôle parental qu'elle revendique devant des témoins ne prouve pas un mariage. [Des rencontres du bout du monde](#rp-2366) · [La fin d'un doute](#rp-2662) · [Un sentiment de trahison](#rp-2856) · [Nasana où es tu](#rp-2831) · [À prendre ou à laisser](#rp-2847)
 
-**Hattori Kuraso.** Partenaire de mission et interlocuteur politique. Genichi lui reproche ses impulsions et ses affaires de pègre, tout en lui laissant une part d'initiative. Après le conflit avec Saru, leurs visions de la loyauté et du projet de paix divergent. Genichi le laisse pour mort ; le corpus de Kuraso dans le même RP montre pourtant sa survie. Cette différence entre ce que sait le lecteur et ce que croit Genichi est essentielle à la culpabilité de l'errance. [L'impératrice nous convoque](#rp-1751) · [De retour sur les routes](#rp-1761) · [En route pour Suna](#rp-1769) · [En route pour Suna](#rp-1786) · [De la boue, des armes et du sang](#rp-1790) · [Nous devons continuer](#rp-1832) · [À prendre ou à laisser](#rp-2847) · [Nos chemins se croisent de nouveau](#rp-3018)
+**Hattori Kuraso.** Partenaire de mission et interlocuteur politique. Genichi lui reproche ses impulsions et ses affaires de pègre, tout en lui laissant une part d'initiative. Après le conflit avec Saru, leurs visions de la loyauté et du projet de paix divergent. Genichi le laisse pour mort ; Kuraso survit pourtant à cet affrontement. Cette différence entre ce que sait le lecteur et ce que croit Genichi est essentielle à la culpabilité de l'errance. [L'impératrice nous convoque](#rp-1751) · [De retour sur les routes](#rp-1761) · [En route pour Suna](#rp-1769) · [En route pour Suna](#rp-1786) · [De la boue, des armes et du sang](#rp-1790) · [Nous devons continuer](#rp-1832) · [À prendre ou à laisser](#rp-2847) · [Nos chemins se croisent de nouveau](#rp-3018)
 
 ### Alliés, interlocuteurs et adversaires
 
@@ -380,7 +362,7 @@ Le catalogue technique retient les déclarations du compte de Genichi, pas celle
 
 Il est d'abord ninja de Kumo au service de Masashi, puis membre de l'équipe secrète d'Usagi (Cafard/Gokiburi). Son service parallèle pour Raiko est une faute personnelle, pas une désertion formalisée. Shizuka devient ensuite la figure centrale de son allégeance à l'Empire Hattori. Après l'abandon de Kuraso, il devient nukenin et vit sous le nom de Yaru ; il continue de croire à Kumo tout en remettant en cause certains fondements militaires. Il revient à l'an -4 et reprend son service auprès de Shizuka. [Jugement pour meurtre](#rp-645) · [Sous-sol lugubre](#rp-652) · [L'auberge des vérités](#rp-1494) · [Nous devons continuer](#rp-1832) · [L'errant et la voleuse](#rp-2407) · [Nos chemins se croisent de nouveau](#rp-3018) · [Le retour du Nukenin prodige](#rp-3113)
 
-En l'an 0, il agit pour l'Empire Hattori de Kumo, et non pour le Teikoku post-Kakusei de Borodari. Sa dernière scène du désert décrit la destruction de son corps. Son décès à 31 ans est confirmé par sa fiche officielle communiquée lors de la relecture ; aucune appartenance post-Kakusei n'est attestée. [Le plan de l'ombre](#rp-3299) · [La rencontre tant attendue](#rp-3341) · [Énigmes du Désert](#rp-3426)
+En l'an 0, il agit pour l'Empire Hattori de Kumo, et non pour le Teikoku post-Kakusei de Borodari. Sa dernière scène du désert décrit la destruction de son corps. Il meurt à 31 ans, avant l'établissement du nouvel Empire. [Le plan de l'ombre](#rp-3299) · [La rencontre tant attendue](#rp-3341) · [Énigmes du Désert](#rp-3426)
 
 ## Symbolisme et construction narrative
 
@@ -424,7 +406,7 @@ Le retour à Kumo ne résout pas cette contradiction. Le dernier affrontement me
 
 [[viz:scores]]
 
-- **Construction du personnage (9,5/10).** Le rapport entre formation, masque, maladie et identité personnelle traverse l'ensemble du corpus ; certains passages de mission sont plus fonctionnels. [Transmission du savoir](#rp-474) · [Sous-sol lugubre](#rp-652) · [Aujourd'hui, ca sera plus doux](#rp-1745) · [Énigmes du Désert](#rp-3426)
+- **Construction du personnage (9,5/10).** Le rapport entre formation, masque, maladie et identité personnelle traverse l'ensemble de son parcours ; certains passages de mission sont plus fonctionnels. [Transmission du savoir](#rp-474) · [Sous-sol lugubre](#rp-652) · [Aujourd'hui, ca sera plus doux](#rp-1745) · [Énigmes du Désert](#rp-3426)
 - **Cohérence psychologique (9,4/10).** La fidélité, la honte, le plaisir du combat et la recherche de liens expliquent ses décisions contradictoires. Les changements rapides d'objectifs à l'an -5 demandent une lecture attentive de leur contexte. [Enquête](#rp-639) · [Nous devons continuer](#rp-1832) · [Legion Zerstörungswitterung](#rp-2474) · [Nos chemins se croisent de nouveau](#rp-3018)
 - **Évolution idéologique (9,5/10).** L'obéissance initiale devient projet impérial de paix, puis critique des villages militaires et retour choisi à Kumo. Le dernier RP explicite les limites de cet idéal. [Transmission du savoir](#rp-474) · [Nous devons continuer](#rp-1832) · [Legion Zerstörungswitterung](#rp-2474) · [Énigmes du Désert](#rp-3426)
 - **Profondeur psychologique (9,5/10).** Le vide, le besoin d'être utile, la maladie et la paternité sont articulés à des actes concrets, y compris ses propres échecs. [Séjour à l'hôpital](#rp-700) · [Un ami fortuné](#rp-671) · [L'errant et la voleuse](#rp-2407) · [Nasana où es tu](#rp-2831) · [Énigmes du Désert](#rp-3426)

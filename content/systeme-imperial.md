@@ -2,6 +2,8 @@
 
 ## La naissance d'un nouvel ordre
 
+Teikoku ne constitue pas la continuation de l'ancien Empire Hattori, qui reposait sur le pouvoir militaire des shinobis de Kumo avant le Kakusei. Le nouvel Empire de Borodari prend au contraire appui sur la population civile. Après la catastrophe, Kumo subsiste comme royaume, sous une autorité propre, malgré le rapport de force qui le lie à Teikoku.
+
 Bien avant le Kakusei, Hidetakadan Borodari, alors gouverneur de Tsuyo, cherchait à affranchir les populations civiles de leur dépendance envers les villages militaires. Les guerres entre shinobis avaient longtemps fait des villes et de leurs habitants les victimes de conflits auxquels ils ne prenaient pas part.
 
 Devenu Empereur de Teikoku après la catastrophe, Borodari poursuit cet idéal à travers un État centralisé, doté de ses propres armées et d'une administration civile. La paix, l'unité et le progrès occupent une place essentielle dans le discours impérial. Leur préservation justifie toutefois une surveillance étroite de ceux qui disposent encore du chakra.

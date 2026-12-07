@@ -12,6 +12,8 @@ La recherche d'un refuge pour Yû à Konoha, les affrontements menés aux côté
 
 ### Kiri et le rejet de son propre clan (vers l'an -10)
 
+Le rejet familial et clanique précède la rupture de Sayuri avec Kiri. La discrimination liée à son ascendance et à sa condition de femme fait de son lien avec Kyōta l'une des rares possibilités d'imaginer une appartenance qui ne repose pas sur la pureté du sang.
+
 #### Une enfant à laquelle on refuse une place
 
 Sayuri grandit au sein d'une famille que les Kaguya considèrent comme impure : si son père appartient au clan, sa mère en est extérieure. La hiérarchie du sang se conjugue avec celle du sexe et des capacités. Sayuri ne manifeste pas le don que ses congénères attendent d'elle. Les insultes, les coups, les agressions sexuelles et la mise à l'écart de ses parents lui apprennent très tôt que l'appartenance clanique ne garantit aucune protection. Elle souhaite devenir suffisamment forte pour ne plus subir ces violences, tout en sachant qu'une réaction brutale pourrait se retourner contre sa famille.
@@ -27,6 +29,8 @@ Le déplacement à travers le quartier rappelle néanmoins la précarité de sa 
 Ses parents l'encouragent à se rapprocher des habitants et à envisager un jour une relation ou des enfants. Sayuri n'en fait pas encore une priorité. Elle découvre néanmoins, auprès de Kyōta et de Kazumi, que certains Kaguya peuvent vivre autrement que ceux qui la persécutent. Cette exception devient importante lorsqu'elle devra choisir de venir en aide aux survivants du clan. [Il n'y a pas que la barbarie en ce monde](#rp-2541)
 
 ### L'exil et la perte des personnes qui l'ont accueillie (vers les ans -8 à -5)
+
+La perte de son foyer et la chute de Kiri rendent la liberté de Sayuri précaire. Les personnes qui lui offrent un abri, notamment Kokoru, lui donnent des raisons de construire une nouvelle vie, mais les violences de la guerre menacent continuellement cet équilibre.
 
 #### La liberté précaire de l'errance
 
@@ -61,6 +65,8 @@ La narration du maître du jeu la montre bouleversée par la mort des habitants 
 Lors de ses confidences ultérieures à Takehiko, Sayuri associe la venue de son cousin blessé et des créatures qui le poursuivaient à la destruction du village de Kokoru. Elle se reproche d'avoir cru être assez forte pour sauver ses habitants. Yû est la seule personne qu'elle dit avoir pu préserver. L'échec ne signifie pas seulement la perte d'un lieu où vivre : il l'oblige à assumer seule la promesse qu'elle avait faite aux parents de l'enfant. [Petit bourg dans l'obscurité](#rp-2542) [Droit d'asile et message à délivrer](#rp-3203)
 
 ### Le rapprochement avec Emi et la résistance Kaguya (an -4)
+
+L'alliance avec Emi donne à Sayuri une perspective de reconstruction collective sans effacer son besoin de protéger Yû et de préserver une vie ordinaire. Les attaques, les divergences stratégiques et la recherche d'un refuge mettent à l'épreuve la loyauté qu'elle choisit.
 
 #### Une alliance que Sayuri entend limiter
 
@@ -108,6 +114,8 @@ La menace qui pèse sur Yû finit par l'emporter. Ne voulant pas poursuivre la v
 
 ### Le droit d'asile et la recherche d'un avenir pour Yû (an -3)
 
+Le recours à Konoha répond d'abord au besoin de mettre Yû à l'abri. L'accueil de Takehiko permet à Sayuri de confronter ses craintes de rejet à une autre manière de recevoir les survivants et de raconter les violences qui ont marqué son parcours.
+
 #### La première visite à Konoha
 
 Sayuri atteint les portes de Konoha avec Yû. L'enfant se réjouit de découvrir un grand village, tandis que sa mère adoptive redoute que son apparence et son origine provoquent un rejet comparable à celui qu'elle a connu dans l'Empire. Elle se présente comme une émissaire d'Emi et insiste sur ses intentions diplomatiques. Ayana lui offre son aide et les conduit jusqu'aux formalités d'entrée. Sayuri accepte de se soumettre au contrôle des armes malgré le comportement d'un garde qui la met mal à l'aise.
@@ -136,6 +144,8 @@ Les forces adverses finissent par disparaître. Emi lui indique que l'affronteme
 
 ### L'alliance avec les Kenketsu et l'approche du Kakusei (an 0)
 
+À l'approche du Kakusei, Sayuri choisit de maintenir son engagement envers Emi malgré les risques que l'alliance avec les Kenketsu représente pour elle. La protection de Yû et le sort des prisonniers soulignent les contradictions d'une lutte qu'elle ne confond pas avec une adhésion inconditionnelle à la violence.
+
 #### Choisir de rester auprès d'Emi
 
 À trente-trois ans, Sayuri remercie Takehiko par courrier de continuer à prendre soin de Yû. Elle écrit que l'enfant représente leur fierté et leur bonheur. Lorsqu'elle retrouve Emi, elle refuse que celle-ci la remercie de l'avoir sauvée et préfère obtenir la promesse qu'elle fera davantage attention à elle. Les rumeurs de l'arrivée des prisonniers Kaguya au port de Minato et d'une nouvelle attaque de l'île expliquent l'urgence des démarches de la cheffe. Nowaki est parti protéger les siens.
@@ -161,6 +171,8 @@ Elle voudrait demander à Emi de partir pour donner à Yû la vie dont elle rêv
 Lors des événements du Kakusei, Sayuri vient prendre la relève d'Emi en sa qualité de bras droit. Elle observe la terreur des anciens prisonniers, dont l'attitude contraste avec l'assurance que les Kaguya affichaient autrefois envers les plus faibles du clan. Elle ordonne aux nouvelles recrues de se mettre en formation et surveille les abords du passage emprunté par Emi pendant les cinq minutes dont elles disposent, sans savoir qu'un traître se trouve dans leurs rangs. Les combats et les événements qui bouleversent le monde se poursuivent autour de cette position ; l'intervention de Sayuri dans le sujet est limitée à ce rôle de soutien. La suite de son existence confirme qu'elle a survécu au Kakusei, mais ne permet pas de reconstituer chaque étape de sa survie. [L'Extinction et la renaissance](#rp-3578)
 
 ### Le foyer après le Kakusei et le retour à l'aventure (an 8)
+
+Les années qui suivent le Kakusei rendent possible une vie affective plus stable auprès d'Emi et de Yû. La disparition de Manjiro et les nouvelles menaces liées au royaume Sarugami rouvrent cependant la tension entre le foyer que Sayuri souhaite préserver et les responsabilités qu'elle accepte.
 
 #### Une relation devenue amoureuse
 

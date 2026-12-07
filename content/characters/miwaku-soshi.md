@@ -14,6 +14,8 @@ Les souvenirs de Soshi commencent dans les tunnels, mais ne constituent pas une 
 
 ### Le Caméléon des souterrains
 
+Dans les souterrains, l'identité du Caméléon se construit autour de l'obéissance, de la maîtrise de soi et de la violence du dressage. Les liens avec Usagi, Genichi et Saru introduisent pourtant des attachements que la logique de l'équipe ne suffit pas à expliquer.
+
 #### L'éducation du Lapin et la découverte de Saru
 
 Dans les tunnels, l'attachement à son geôlier et le désir de réussir sa première mission se confondent encore.
@@ -39,6 +41,8 @@ Les moments d'affection qu'elle partage avec Saru débouchent sur un espoir de v
 Soshi retrouve Saru, lui fait part de son manque et travaille avec lui le Suiton et le sabre. Elle décrit la manière dont elle ressent les différentes affinités, et s'efforce de partager un moment intime qui lui appartiendrait. Saru doit passer voir Usagi ; elle prépare leur rendez-vous, mais il ne revient pas. Le lendemain, elle apprend le départ de Saru et la mort d'Usagi. Le Cafard est lui-même absent. Cette attente transforme un espoir amoureux en nouvelle expérience d'abandon. Cette attente appartient à la période qui précède sa couverture auprès de Kazuna. [Avant l'escapade](#rp-2447)
 
 ### Le masque de Kazuna
+
+L'infiltration de la maison close de Kazuna oblige Soshi à construire une personnalité destinée à tromper ses interlocuteurs. Les liens noués avec Maeda et Reika, puis la révélation de son identité, montrent que cette couverture ne peut contenir toute son existence.
 
 #### Une couverture qui devient une nouvelle captivité
 
@@ -68,6 +72,8 @@ La maison close a brûlé ; Soshi considère que sa mission d'infiltration a pri
 
 ### Retrouver Kaya
 
+L'abandon de la couverture rend possible une recherche plus personnelle. Les retrouvailles avec les siens et les révélations sur Kaya ne lui rendent pas sa mémoire, mais l'obligent à interroger l'identité qu'elle avait tenue pour certaine.
+
 #### Les relations au-delà de la mission
 
 La disparition de la maison close ne signifie pas la disparition immédiate des liens qui s'y sont noués.
@@ -87,6 +93,8 @@ Soshi retrouve Genichi après plusieurs années, lui raconte sa couverture et lu
 En quête d'informations, Soshi rencontre Kagero, qui la reconnaît comme sa fille disparue, Kaya. Elle n'accepte pas immédiatement cette identité ; elle la questionne, la réduit au silence par son pouvoir et demande à voir des preuves. La maison, les objets, la chambre et les témoignages familiaux lui procurent des impressions de familiarité sans restitution complète de sa mémoire. Elle rencontre sa sœur Miwaku Kyoko et sa grand-mère Kaede ; l'épreuve brutale organisée par la cadette révèle combien celle-ci a également été façonnée par la disparition de son aînée. Soshi se heurte aux attentes affectives de sa mère et explique les limites de ses émotions après les expériences. Une photographie de son père déclenche des larmes inattendues ; une image de sa famille où elle semble avoir quatorze ans contredit définitivement son enfance souterraine. Lorsqu'elle enlace sa mère, une douleur dans le dos interrompt brutalement ses émotions : le narrateur l'attribue à un autre sceau d'Usagi. Elle demande ensuite à Kagero de l'appeler Soshi plutôt que Kaya, un prénom auquel elle ne parvient plus à s'identifier. Les retrouvailles lui révèlent également que le Suiton, le Doton et le Futon étaient des acquis antérieurs à son enlèvement et non des créations du Lapin. Elle apprend l'histoire de son père défunt, envisage de rechercher les responsables et reçoit la possibilité d'un foyer. Elle rejette toutefois l'idée de se révolter contre Kumo et distingue le tort d'Usagi de son appartenance politique. À la fin, elle possède une famille et une histoire, mais pas les souvenirs qui devraient leur correspondre. [Sans racines](#rp-1934)
 
 ### Une arme qui choisit ses cibles
+
+De retour au service, Soshi n'est plus uniquement une exécutante soumise à une identité imposée. Le recrutement, l'évaluation et les opérations clandestines lui donnent davantage d'initiative, tout en maintenant la tension entre ses compétences et les violences qu'elles permettent.
 
 #### Devenir celle qui évalue et recrute
 
@@ -132,6 +140,8 @@ Soshi et Nobuhisa participent à l'opération contre Miwaku Raiko. Elle souhaite
 
 ### La cause des Miwaku
 
+La défense des Miwaku donne à Soshi une cause qui ne se confond plus entièrement avec les intérêts de la hiérarchie Hattori. Son soutien à Kazuko et son refus de certaines ambitions internes au clan montrent que ses fidélités deviennent progressivement choisies.
+
 #### La mobilisation autour de Kazuko
 
 L'issue de l'affaire Raiko l'amène à repenser l'objet de sa loyauté.
@@ -164,7 +174,7 @@ Soshi accompagne Kazuko et les autres membres du groupe pour retrouver des enfan
 
 Les crises qui entourent le Kakusei replacent Soshi aux côtés de Hidemi.
 
-Autour du Kakusei, Soshi combat aux côtés de Hidemi et d'une partenaire Gaikotsu dans une confrontation avec des Kenketsu. Elle ne s'estime pas une combattante d'exception et cherche à ne pas ralentir l'intendante. Elle utilise le Doton contre les adversaires qui se multiplient. L'apparition de figures partageant une énergie identique inquiète Hidemi. Soshi participe à l'affrontement sans en être le moteur principal et le corpus ne permet pas de lui attribuer une victoire personnelle. L'épisode confirme sa présence lors des crises du monde ninja. [L'Instinct de l'ombre : L'Épreuve d'Hidemi](#rp-3577)
+Autour du Kakusei, Soshi combat aux côtés de Hidemi et d'une partenaire Gaikotsu dans une confrontation avec des Kenketsu. Elle ne s'estime pas une combattante d'exception et cherche à ne pas ralentir l'intendante. Elle utilise le Doton contre les adversaires qui se multiplient. L'apparition de figures partageant une énergie identique inquiète Hidemi. Soshi participe à l'affrontement sans en être le moteur principal et elle ne remporte pas de victoire personnelle attestée. L'épisode confirme sa présence lors des crises du monde ninja. [L'Instinct de l'ombre : L'Épreuve d'Hidemi](#rp-3577)
 
 ### Le droit de vivre
 
@@ -190,7 +200,7 @@ La révélation de Kaya n'annule pas Soshi. La mère se rappelle une enfant que 
 
 Le rendez-vous manqué avec Saru, les absences de Genichi, les tensions avec Maeda et les pertes évoquées à l'âge adulte alimentent une peur de rester seule. Soshi répond souvent en maîtrisant l'échange, en cachant son émotion ou en se montrant brusque. Dans Abandonné elle formule enfin ce reproche à Genichi. La reconnaissance qu'il lui offre touche une part d'elle que ni une mission réussie ni un rang ne pouvaient satisfaire. Le récit de Kazuko lui demandant de prendre soin d'elle joue un rôle comparable.
 
-Ses déclarations sur l'impossibilité de ressentir des sentiments forts ne doivent pas être prises comme une absence objective d'émotions. Le corpus contient au contraire de la jalousie, de la tendresse, de la colère, de l'attirance et de la peur. La difficulté ne relève cependant pas uniquement de leur identification ou de leur expression : dans Sans racines, le narrateur décrit le sceau qui interrompt les sentiments de Soshi lorsqu'elle étreint sa mère. Ce mécanisme fictif et les séquelles de son conditionnement doivent rester distingués, sans diagnostic clinique. Sa stérilisation forcée et la prostitution imposée s'inscrivent dans cette même privation du droit de disposer de son corps.
+Ses déclarations sur l'impossibilité de ressentir des sentiments forts ne doivent pas être prises comme une absence objective d'émotions. Son parcours témoigne au contraire de la jalousie, de la tendresse, de la colère, de l'attirance et de la peur. La difficulté ne relève cependant pas uniquement de leur identification ou de leur expression : dans Sans racines, le narrateur décrit le sceau qui interrompt les sentiments de Soshi lorsqu'elle étreint sa mère. Ce mécanisme fictif et les séquelles de son conditionnement doivent rester distingués, sans diagnostic clinique. Sa stérilisation forcée et la prostitution imposée s'inscrivent dans cette même privation du droit de disposer de son corps.
 
 ### La conquête d'une vie ordinaire
 
@@ -226,7 +236,7 @@ Usagi donne au Caméléon une fonction et une identité, mais ses expériences e
 
 ### Saru : le premier attachement et la promesse manquée
 
-Saru est le premier compagnon qui lui offre une présence proche de la sienne. Dans Sans racines, Soshi le désigne explicitement comme son premier amour et s'interroge sur la possibilité d'en éprouver un autre. L'apprentissage partagé, le contact et le souhait de se retrouver construisent son attirance. Elle distingue fortement Saru de Red, et la chasse met cette distinction à l'épreuve. Dans Avant l'escapade, elle attend en vain un rendez-vous préparé avec soin ; l'annonce de son départ et de la mort d'Usagi laisse une rupture sans explication directe. Elle revient encore sur cette disparition plusieurs années après. Ce lien a un poids durable sans que le corpus atteste un couple établi ou des retrouvailles postérieures.
+Saru est le premier compagnon qui lui offre une présence proche de la sienne. Dans Sans racines, Soshi le désigne explicitement comme son premier amour et s'interroge sur la possibilité d'en éprouver un autre. L'apprentissage partagé, le contact et le souhait de se retrouver construisent son attirance. Elle distingue fortement Saru de Red, et la chasse met cette distinction à l'épreuve. Dans Avant l'escapade, elle attend en vain un rendez-vous préparé avec soin ; l'annonce de son départ et de la mort d'Usagi laisse une rupture sans explication directe. Elle revient encore sur cette disparition plusieurs années après. Ce lien a un poids durable sans qu'un couple établi ou des retrouvailles postérieures soient confirmés.
 
 ### Maeda et Reika : l'affection derrière la couverture
 

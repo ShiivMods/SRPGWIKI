@@ -8,13 +8,11 @@ Après le Kakusei, Shina est la garde personnelle de la reine Chizue et élève 
 
 ## Biographie
 
-Les scènes anciennes sont datées à partir des âges FB, avec 31 ans en l'an 0 et 39 ans en l'an 8, repères compatibles avec les missions communes de Kazuko, Genichi, Hidemi et Kyoko. Les années intermédiaires restent des estimations. Les scènes d'une même année sont ordonnées selon les continuités explicites plutôt que selon leur publication.
-
 [[viz:eras]]
 
 ### I. La fille exemplaire et la liberté découverte
 
-Vers l'an -14.
+Vers l'an -14. À dix-sept ans, l'exil de Nokutisu prive Shina de son principal repère affectif. Ses rencontres avec Aïko et son apprentissage auprès de l'éleveur de Tokage ouvrent un espace d'autonomie en dehors de l'éducation familiale, sans mettre fin à son attachement au jumeau.
 
 #### Une éducation qui devient une cage
 
@@ -26,7 +24,7 @@ Un mois après l'exil, Shina confie sa solitude et son manque de relations à It
 
 ### II. La diplomate apprend la violence
 
-Vers les ans -11 à -9.
+Vers les ans -11 à -9. Au contact des missions et de l'entraînement, Shina découvre que son rôle de diplomate ne la dispense ni de combattre ni de prendre des risques. Son désaccord avec Reika et l'acquisition du Shiden révèlent deux facettes de sa volonté de maîtrise : limiter les pertes et développer les moyens d'agir par elle-même.
 
 #### Le refus du massacre gratuit
 
@@ -38,11 +36,11 @@ Envoyée à Tetsu avec Reika pour retrouver un déserteur Kaguya, Shina s'identi
 
 Au sommet de la montagne, Shina découvre un traité décrivant l'usage de la foudre naturelle. Le vieux Hattori doute de son âge et de ses capacités ; elle lui démontre la puissance de son Raiton et de ses flammes blanches, puis insiste pour obtenir son enseignement. L'attente des orages, les tâches ingrates et les contraintes de l'entraînement bousculent son confort habituel. Avec Nori, elle oscille entre provocation et volonté de rendre leur cohabitation supportable. Cette confrontation avec deux hommes peu sensibles à son rang constitue aussi une expérience d'autonomie. [Ca va pas être de la tarte !](#rp-3204)
 
-Après une première tentative dangereuse, Shina affronte à nouveau l'orage. Le récit insiste sur la peur de l'échec, la nécessité de contrôler son chakra et le risque corporel. Elle survit à la foudre, constate la coloration violette de son énergie et comprend qu'elle a atteint son objectif. Son système nerveux reste éprouvé et elle doit accepter l'aide de Nori. Elle célèbre ensuite l'aboutissement d'un séjour que leurs échanges décrivent comme ayant duré deux ans, malgré l'écart d'un an entre les âges FB affichés. L'exploit ne supprime donc ni sa vulnérabilité physique ni la valeur de l'entraide. [Maîtriser l'orage](#rp-3254)
+Après une première tentative dangereuse, Shina affronte à nouveau l'orage. Le récit insiste sur la peur de l'échec, la nécessité de contrôler son chakra et le risque corporel. Elle survit à la foudre, constate la coloration violette de son énergie et comprend qu'elle a atteint son objectif. Son système nerveux reste éprouvé et elle doit accepter l'aide de Nori. Elle célèbre ensuite l'aboutissement d'un séjour que leurs échanges décrivent comme ayant duré deux ans, bien que la durée exacte reste incertaine. L'exploit ne supprime donc ni sa vulnérabilité physique ni la valeur de l'entraide. [Maîtriser l'orage](#rp-3254)
 
 ### III. La loyauté sous condition
 
-Vers les ans -5 et -4.
+Vers les ans -5 et -4. Le retour de Nokutisu semble d'abord réconcilier ses ambitions personnelles et son service à Kumo. Pourtant, la clémence envers Gin et la manipulation d'Atsuro montrent qu'elle ne dispose pas toujours de la même liberté face aux ordres : son discernement dépend aussi de sa capacité à résister à la pression hiérarchique.
 
 #### Le discernement contre l'ordre reçu
 
@@ -56,11 +54,11 @@ Nokutisu revient après dix ans d'exil. Les retrouvailles sont vécues comme la 
 
 Avec Miyu, Shina part sur une enquête dans les plaines. Sa formation diplomatique et ses connaissances des codes anciens se révèlent utiles dans un tombeau où les deux femmes rencontrent un homme se présentant sous un faux nom. Elle identifie un chiffrement associé aux Kemuri, clan qu'elle croit exterminé par les Hattori. L'homme leur demande d'intervenir contre une patrouille kumojin en invoquant une opération secrète. Shina soupçonne une manipulation et souhaite limiter les victimes, mais la crainte des conséquences d'un refus l'emporte. Le dernier message révèle au lecteur qu'Atsuro exploite effectivement leur peur de la hiérarchie pour obtenir un document et affaiblir Kumo. Shina ne dispose pas encore de cette confirmation. [Pas de fumée sans feu](#rp-3082)
 
-Dans la suite de l'enquête, Shina veut protéger les habitants d'un village qu'elle connaît depuis sa jeunesse. Elle et Miyu élaborent une couverture, recueillent des renseignements puis éliminent une patrouille de compatriotes. Shina hésite, mais passe à l'acte ; elle se considère comme un pion dont la hiérarchie pourrait disposer. Lorsqu'elle découvre que la relique est un document chiffré, elle le détruit sans consulter Miyu, refusant de le livrer à un ennemi potentiel et revendiquant seule la responsabilité de sa décision. Miyu lui reproche son impulsivité tout en comprenant son raisonnement. Leur retour auprès du faux Mitsurigi est infructueux, comme le précise la fin HRP du sujet. Le malaise et les remords de Shina ne rendent pas les victimes à la vie ; ils préparent son initiative ultérieure. [Chasse à l'homme](#rp-3163)
+Dans la suite de l'enquête, Shina veut protéger les habitants d'un village qu'elle connaît depuis sa jeunesse. Elle et Miyu élaborent une couverture, recueillent des renseignements puis éliminent une patrouille de compatriotes. Shina hésite, mais passe à l'acte ; elle se considère comme un pion dont la hiérarchie pourrait disposer. Lorsqu'elle découvre que la relique est un document chiffré, elle le détruit sans consulter Miyu, refusant de le livrer à un ennemi potentiel et revendiquant seule la responsabilité de sa décision. Miyu lui reproche son impulsivité tout en comprenant son raisonnement. Leur retour auprès du faux Mitsurigi est infructueux. Le malaise et les remords de Shina ne rendent pas les victimes à la vie ; ils préparent son initiative ultérieure. [Chasse à l'homme](#rp-3163)
 
 ### IV. Le devoir, la faute et l'Empire divisé
 
-Vers les ans -1 et 0.
+Vers les ans -1 et 0. Shina tente de rétablir sa conception du devoir après la mort de ses compatriotes. L'escorte de Kazuko, la vengeance contre Atsuro et sa défiance envers Hiroo l'amènent à s'opposer à certaines décisions de l'ancien Empire Hattori sans rompre publiquement avec lui.
 
 #### La mission diplomatique de l'Okasan
 
@@ -78,7 +76,7 @@ Quelques semaines plus tard, Shina, dissimulée sous une capuche, aborde Kazuko 
 
 ### V. La rupture avec Nokutisu
 
-An 0.
+An 0. Le conflit affectif avec Nokutisu devient une rupture militaire et morale. Shina utilise sa maîtrise des codes de l'armée pour échapper à la logique collective du front et confronter celui dont elle avait longtemps fait le centre de son existence.
 
 #### L'ordre militaire détourné
 
@@ -88,7 +86,7 @@ Entraînant Nokutisu loin du camp sous couvert de reconnaissance, Shina lui rév
 
 ### VI. La mère et la protectrice du Royaume
 
-An 8.
+An 8. Huit ans après le Kakusei, la protection de Haru et celle du royaume de Kumo redéfinissent ses priorités. Son service auprès de Chizue et son entente ponctuelle avec Kyoko montrent qu'elle cherche à préserver une souveraineté fragilisée sans reproduire pour son fils l'enfermement de sa jeunesse.
 
 #### Transmettre sans reproduire
 
@@ -141,7 +139,7 @@ Shina est une patriote de Kumo, attachée à la continuité de la nation et à s
 
 **Pragmatisme.** Ses talents de négociation, son analyse du laissez-passer, le choix de limiter un conflit et l'acceptation d'alliances imparfaites lui permettent de poursuivre des objectifs concrets. La colère peut toutefois prendre le pas sur ce calcul, notamment lorsqu'elle détruit la relique sans concertation et lors de son duel familial. [Une dernière chance !](#rp-3046) · [Chasse à l'homme](#rp-3163) · [Sur les rails](#rp-3622)
 
-**Radicalisme.** Elle condamne la violence gratuite mais accepte des moyens extrêmes lorsqu'elle juge un individu déloyal ou lorsqu'elle se sent humiliée. Son radicalisme culmine dans les représailles contre Atsuro et Nokutisu. Après le Kakusei, le corpus montre davantage de calcul et de dissuasion ; il ne démontre pas une renonciation définitive à la violence. [Cache-cache avec la mort](#rp-3418) · [L'Amour, le plus grand des champs de bataille](#rp-3574) · [Sur les rails](#rp-3622)
+**Radicalisme.** Elle condamne la violence gratuite mais accepte des moyens extrêmes lorsqu'elle juge un individu déloyal ou lorsqu'elle se sent humiliée. Son radicalisme culmine dans les représailles contre Atsuro et Nokutisu. Après le Kakusei, son parcours montre davantage de calcul et de dissuasion ; il ne démontre pas une renonciation définitive à la violence. [Cache-cache avec la mort](#rp-3418) · [L'Amour, le plus grand des champs de bataille](#rp-3574) · [Sur les rails](#rp-3622)
 
 **Transcendance.** Son rapport au chakra est essentiellement pratique, à la fois martial et social. La recherche d'une technique rare ne constitue pas une quête divine ; son discours sur la technologie et les soins privilégie l'utilité humaine. Aucun engagement spirituel majeur n'est établi. [Maîtriser l'orage](#rp-3254) · [Sur les rails](#rp-3622)
 
@@ -172,7 +170,7 @@ Shina aime son fils et souhaite qu'il ait la possibilité de choisir une existen
 
 ### Aïko, Itsuke et le cercle intime
 
-Aïko est la première véritable amie dont les scènes de jeunesse montrent la construction. Leurs différences rendent leur amitié stimulante : Aïko introduit Shina à un monde qui lui était interdit, tandis que Shina l'interroge sur sa dépendance envers son frère. La confiance se confirme lors de la journée d'essayages ; plusieurs années plus tard, la perspective de l'accompagner en mission réjouit toujours Shina. Le corpus ne montre pas la situation d'Aïko après le Kakusei. [Rencontre avec la décadence](#rp-3066) · [Une journée à Kumo](#rp-3088) · [Il est temps de partir](#rp-3213)
+Aïko est la première véritable amie dont les scènes de jeunesse montrent la construction. Leurs différences rendent leur amitié stimulante : Aïko introduit Shina à un monde qui lui était interdit, tandis que Shina l'interroge sur sa dépendance envers son frère. La confiance se confirme lors de la journée d'essayages ; plusieurs années plus tard, la perspective de l'accompagner en mission réjouit toujours Shina. Le sort d'Aïko après le Kakusei demeure inconnu. [Rencontre avec la décadence](#rp-3066) · [Une journée à Kumo](#rp-3088) · [Il est temps de partir](#rp-3213)
 
 Itsuke, domestique et garde de confiance, assure sa surveillance pour son père, mais lui offre également un accès à une liberté contrôlée en organisant son apprentissage auprès d'un éleveur de Tokage. Elle s'appuie sur leur proximité pour épargner Gin contre son avis. Plus tard, il devient un complice de son opération contre Atsuro, jusqu'à tuer l'informateur. Leur lien révèle que la confiance personnelle peut servir aussi bien la protection que la violence clandestine. Toggy, d'abord animal de compagnie, devient un auxiliaire et une présence affective durable. [Un peu de compagnie](#rp-3264) · [Une dernière chance !](#rp-3046) · [Cache-cache avec la mort](#rp-3418) · [Sauvé ?](#rp-3391)
 
@@ -202,7 +200,7 @@ Shina est formée pour négocier et obtenir des résultats favorables à Kumo. E
 
 ### Raiton, Katon Shiro et Shiden
 
-Le corpus atteste les déclarations de Raikatsu, Raisei, Raikaita, Raiton Senbon, Raikiri, Rainu et Raiton no jutsu, ainsi que l'affinité Katon Shiro et Jōka furasshu. Shina emploie des flammes et de la foudre blanchâtres, puis acquiert le Raiton Shiden après son entraînement auprès du vieux Hattori. Elle utilise ce dernier contre Nokutisu. Le Shiden violet et les effets du Katon Shiro ne doivent pas être confondus : ce sont des capacités distinctes dont le récit montre une alternance. L'affinité est déclarée dans les messages, sans qu'elle constitue à chaque fois un sort offensif autonome. [Un soupçon de danger](#rp-3115) · [Ca va pas être de la tarte !](#rp-3204) · [Maîtriser l'orage](#rp-3254) · [Chasse à l'homme](#rp-3163) · [Sauvé ?](#rp-3391) · [L'Amour, le plus grand des champs de bataille](#rp-3574)
+Ses capacités documentées comprennent Raikatsu, Raisei, Raikaita, Raiton Senbon, Raikiri, Rainu et Raiton no jutsu, ainsi que l'affinité Katon Shiro et Jōka furasshu. Shina emploie des flammes et de la foudre blanchâtres, puis acquiert le Raiton Shiden après son entraînement auprès du vieux Hattori. Elle utilise ce dernier contre Nokutisu. Le Shiden violet et les effets du Katon Shiro ne doivent pas être confondus : ce sont des capacités distinctes dont le récit montre une alternance. L'affinité est déclarée dans les messages, sans qu'elle constitue à chaque fois un sort offensif autonome. [Un soupçon de danger](#rp-3115) · [Ca va pas être de la tarte !](#rp-3204) · [Maîtriser l'orage](#rp-3254) · [Chasse à l'homme](#rp-3163) · [Sauvé ?](#rp-3391) · [L'Amour, le plus grand des champs de bataille](#rp-3574)
 
 ### Techniques héréditaires et Tokage
 
@@ -238,9 +236,9 @@ Après le Kakusei, elle représente une position conservatrice et pragmatique : 
 
 ## Intrigues en cours
 
-- Les conséquences exactes de la mort de Nokutisu, de l'empoisonnement de Shina et de son mensonge à Hidemi ne sont pas racontées dans le corpus. [L'Amour, le plus grand des champs de bataille](#rp-3574)
-- La rencontre privée proposée à Kazuko et les suites du sort d'Atsuro restent non documentées dans les sujets étudiés. [L'heure de la réunion clanique](#rp-3547) · [Sauvé ?](#rp-3391)
-- L'avenir de Haru, les conditions de sa naissance et l'identité explicite de son père ne sont pas entièrement établis dans ce corpus. [Dans la tête des enfants](#rp-3600)
+- Les conséquences exactes de la mort de Nokutisu, de l'empoisonnement de Shina et de son mensonge à Hidemi ne sont pas racontées dans le récit. [L'Amour, le plus grand des champs de bataille](#rp-3574)
+- La rencontre privée proposée à Kazuko et les suites du sort d'Atsuro restent non documentées dans le récit. [L'heure de la réunion clanique](#rp-3547) · [Sauvé ?](#rp-3391)
+- L'avenir de Haru, les conditions de sa naissance et l'identité explicite de son père ne sont pas entièrement établis dans le récit. [Dans la tête des enfants](#rp-3600)
 - Les conséquences politiques de la captivité de Masashi, du rapprochement avec Kyoko et de la vulnérabilité du Royaume restent ouvertes. [Sur les rails](#rp-3622)
 
 ## Conclusion

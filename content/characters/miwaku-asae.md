@@ -4,13 +4,11 @@ Miwaku Asae est une geisha de Kumo formée par Miwaku Chihiro pour succéder à 
 
 La mission à Konoha l'expose à un monde plus violent et complexe que celui de sa formation. Enlevée par les Masques rouges, torturée et mutilée, elle survit avec l'aide de Genichi selon son témoignage ultérieur. Devenue Okasan, elle consacre une part croissante de son action à venger Chihiro et à faire souffrir Kazuna. La mort de cette dernière ne suffit pas à la délivrer de sa haine : elle reporte son ressentiment sur Shizuka et entreprend un complot à Tsuyo. L'échec de cette entreprise la laisse aveugle et prisonnière.
 
-Dans son dernier RP, Asae reconnaît ses erreurs et transmet la perle de l'Okasan à Kazuko. Elle lui demande de gouverner avec les siens, de s'opposer aux entraves du conseil et de ne pas reproduire sa solitude. Elle retrouve dans cette transmission une partie de l'idéal dont elle s'était éloignée. Kazuko obtient de Borodari la promesse qu'elle restera en vie et recevra des soins ; son destin après cette scène n'est pas établi par le corpus.
+Dans son dernier RP, Asae reconnaît ses erreurs et transmet la perle de l'Okasan à Kazuko. Elle lui demande de gouverner avec les siens, de s'opposer aux entraves du conseil et de ne pas reproduire sa solitude. Elle retrouve dans cette transmission une partie de l'idéal dont elle s'était éloignée. Kazuko obtient de Borodari la promesse qu'elle restera en vie et recevra des soins ; son destin ultérieur demeure inconnu.
 
 ## Biographie
 
 [[viz:eras]]
-
-Les repères chronologiques sont déduits des âges FB et des scènes communes à Kazuko et Hidemi. Asae a 26 ans dans les RPs de Tsuyo, situés vers l'an -5 selon la chronologie existante. Les RPs antérieurs sont donc placés approximativement aux ans -14, -12 et -7. Les scènes à 17 ans ne permettent pas toujours un ordre interne certain : Inspections et préparatifs contient notamment une mention de 19 ans malgré ses métadonnées à 17 ans. L'âge de 39 ans fourni sur le profil ne démontre ni survie effective jusqu'à l'an 8 ni participation au Kakusei.
 
 ### L'apprentie geisha
 
@@ -23,6 +21,8 @@ En quittant son entretien avec Chihiro, Asae souhaite acheter de quoi préparer 
 Asae accompagne Chihiro auprès de Hattori Masashi. Elle a préparé des hoppang pour lui, et redoute que sa présentation ne soit maladroite. Hattori Usagi, l'homme au masque de lapin, perturbe les codes de la visite en réclamant le présent. Asae hausse spontanément le ton, puis s'excuse, surprise que cette transgression ne soit pas sanctionnée. Masashi accepte son cadeau ; elle offre ce qui reste à Usagi. La discussion des aînés autour de la santé, du temps et du Chakrasme l'intrigue, mais elle n'a pas encore les moyens de tout comprendre. L'entretien montre une admiration sincère pour le Raikage et une déférence apprise, avec déjà des écarts entre le protocole et le comportement spontané. [Une vie si courte](#rp-58)
 
 ### L'ambition derrière le maquillage
+
+La formation de geisha donne à Asae un accès aux lieux de décision de Kumo. Elle découvre que la maîtrise du protocole et de la parole peut devenir une source d'influence, mais que l'ambition d'une Miwaku reste étroitement encadrée par les rapports de pouvoir.
 
 #### Le rôle diplomatique de la geisha
 
@@ -38,11 +38,13 @@ Chihiro révèle à Asae que Raiko est son fils et la met en garde contre ses am
 
 La mise en garde de Chihiro ne suffit pas à protéger Asae de l'influence de Raiko.
 
-Raiko suit Asae lors de l'inspection du chariot destiné à la mission. Sous une courtoisie insistante, il obtient des informations, la déstabilise et l'interroge sur sa vision de son établissement et du pouvoir. Lorsqu'il la traite de stupide, elle sort brutalement de sa réserve : elle exige le respect dû à la future Okasan et refuse d'être prise pour une poupée. Sa honte succède aussitôt à la colère. Raiko l'embrasse alors qu'elle se sent incapable de repousser son geste ; son trouble ne permet pas de déduire un consentement libre. Elle reçoit une arme et décide de suivre son enseignement malgré sa peur. L'image de Raiko marchant dans la lumière clôt la scène : son désir de rayonner devient une soif de pouvoir. Les métadonnées indiquent 17 ans, mais un passage parle de dix-neuf ans ; ce désaccord est conservé. [Inspections et préparatifs (ouvert)](#rp-134)
+Raiko suit Asae lors de l'inspection du chariot destiné à la mission. Sous une courtoisie insistante, il obtient des informations, la déstabilise et l'interroge sur sa vision de son établissement et du pouvoir. Lorsqu'il la traite de stupide, elle sort brutalement de sa réserve : elle exige le respect dû à la future Okasan et refuse d'être prise pour une poupée. Sa honte succède aussitôt à la colère. Raiko l'embrasse alors qu'elle se sent incapable de repousser son geste ; son trouble ne permet pas de déduire un consentement libre. Elle reçoit une arme et décide de suivre son enseignement malgré sa peur. L'image de Raiko marchant dans la lumière clôt la scène : son désir de rayonner devient une soif de pouvoir. [Inspections et préparatifs (ouvert)](#rp-134)
 
 Hattori Shizuka et Hattori Misao rendent visite à Asae, candidate pressentie à la succession de Chihiro. Elle reçoit une broche précieuse, sert le thé et tente de montrer sa maîtrise de l'hospitalité. Elle affirme vouloir maintenir la paix entre les deux clans, reconnaissant toutefois les rancœurs Miwaku. Shizuka propose de l'aider dans sa formation et l'interroge sur ses compétences et son éducation ; Asae évoque les bases transmises par sa mère, la cuisine et la musique. Elle joue devant les deux femmes, qui réagissent différemment, et Misao la rassure. L'entretien révèle sa difficulté à prendre la parole face à la famille impériale et son désir d'obtenir une reconnaissance autre que sa beauté. Le lien avec Misao devient personnel, tandis que Shizuka incarne une protection que la future Okasan espère conserver. [A travers le maquillage](#rp-123)
 
 ### Le monde au-delà de Kumo
+
+Les déplacements hors de Kumo mettent l'idéal diplomatique à l'épreuve des dangers et des divisions politiques. Asae découvre les limites de la protection que lui procure sa fonction et les contradictions d'une paix dépendante des puissances militaires.
 
 #### La route et l'expérience de la violence
 
@@ -84,6 +86,8 @@ Quelques heures après la mort de Kazuna, Asae se fait conduire auprès de son c
 
 ### La rupture de Tsuyo
 
+La mission de Tsuyo transforme l'ambition de protéger les Miwaku en une confrontation qui menace leur sécurité. En cherchant à imposer sa volonté à Borodari, Asae s'éloigne des méthodes de Chihiro et compromet la position qu'elle entendait défendre.
+
 #### La diplomatie devenue intimidation
 
 La mission vers Tsuyo révèle à quel point cette quête a pris le pas sur l'idéal diplomatique de sa jeunesse.
@@ -102,7 +106,7 @@ Le désaccord sur la conduite des négociations se prolonge dans une confrontati
 
 La détention prive Asae de ses moyens d'action, mais lui laisse la possibilité de reconsidérer la fonction qu'elle voulait incarner.
 
-Aveugle et gravement blessée en prison, Asae reconnaît avoir trahi la mémoire de Chihiro, frappé la mauvaise cible et mis son clan en péril. Elle raconte à Kazuko son enlèvement, les mutilations subies et le sauvetage par Genichi. Elle rattache son sentiment d'impuissance à des visions, dont une cité d'or et une femme vêtue de blanc associée à une clé dorée, qu'elle rapproche de l'entourage de Shizuka. Elle transmet la perle, symbole de légitimité auprès des trois anciennes du conseil, et demande à Kazuko de réformer la fonction d'Okasan. Elle renie la guerre comme solution et comprend qu'elle aurait dû partager son malheur au lieu d'agir seule. Kazuko refuse sa mort, négocie auprès de Borodari et obtient la possibilité de rester pour apprendre auprès d'elle ; le gouverneur promet des soins et sa survie, et Hidemi accepte le séjour sous conditions. Le RP s'achève sans montrer sa mort, sa guérison ni son retour à Kumo. La transmission constitue la dernière action directe d'Asae dans cet export. [Une fin précipitée](#rp-2193)
+Aveugle et gravement blessée en prison, Asae reconnaît avoir trahi la mémoire de Chihiro, frappé la mauvaise cible et mis son clan en péril. Elle raconte à Kazuko son enlèvement, les mutilations subies et le sauvetage par Genichi. Elle rattache son sentiment d'impuissance à des visions, dont une cité d'or et une femme vêtue de blanc associée à une clé dorée, qu'elle rapproche de l'entourage de Shizuka. Elle transmet la perle, symbole de légitimité auprès des trois anciennes du conseil, et demande à Kazuko de réformer la fonction d'Okasan. Elle renie la guerre comme solution et comprend qu'elle aurait dû partager son malheur au lieu d'agir seule. Kazuko refuse sa mort, négocie auprès de Borodari et obtient la possibilité de rester pour apprendre auprès d'elle ; le gouverneur promet des soins et sa survie, et Hidemi accepte le séjour sous conditions. Le RP s'achève sans montrer sa mort, sa guérison ni son retour à Kumo. La transmission constitue sa dernière action connue. [Une fin précipitée](#rp-2193)
 
 ## Personnalité
 
@@ -156,7 +160,7 @@ Les notes idéologiques et psychologiques sont des estimations interprétatives.
 
 ### Chihiro : la source de l'idéal et le deuil interrompu
 
-Chihiro est la maîtresse que l'apprentie veut imiter et dépasser. Son enseignement donne à Asae une place dans le clan, une possibilité de rencontrer Masashi et une conception du sacrifice collectif. L'affection dépasse une simple obéissance : Asae se trouble à l'idée de sa disparition et reconnaît plus tard l'avoir aimée de tout son cœur. Le corpus ne suffit pas à déterminer si cet amour relève d'une relation romantique. La mort de Chihiro donne à la vengeance une dimension morale : Asae estime agir en son nom alors même que ses moyens contredisent la finalité de l'enseignement reçu. En prison, elle comprend qu'elle a déshonoré sa mémoire. La transmission à Kazuko réactive le lien entre les trois générations d'Okasan.
+Chihiro est la maîtresse que l'apprentie veut imiter et dépasser. Son enseignement donne à Asae une place dans le clan, une possibilité de rencontrer Masashi et une conception du sacrifice collectif. L'affection dépasse une simple obéissance : Asae se trouble à l'idée de sa disparition et reconnaît plus tard l'avoir aimée de tout son cœur. La nature romantique de cet amour demeure incertaine. La mort de Chihiro donne à la vengeance une dimension morale : Asae estime agir en son nom alors même que ses moyens contredisent la finalité de l'enseignement reçu. En prison, elle comprend qu'elle a déshonoré sa mémoire. La transmission à Kazuko réactive le lien entre les trois générations d'Okasan.
 
 ### Raiko : l'ambition sous une nouvelle autorité
 
@@ -180,7 +184,7 @@ Asae reconnaît dans Kazuko son propre caractère avant la captivité. Elle tent
 
 ### Genichi, Gareki et les autres liens
 
-Genichi intervient dans le sauvetage qu'Asae rapporte à Kazuko ; faute de scène directe dans cet export, son action n'est pas détaillée. Gareki incarne une rencontre de jeunesse où l'aide reçue ne dépend pas immédiatement d'une exigence hiérarchique. Usagi perturbe les attentes protocolaires durant l'entrevue avec Masashi. Haïko enseigne les techniques sociales de la geisha. Yin provoque un épisode de sidération au retour de Konoha. Gekido et Kazami sont surtout des interlocuteurs de la mission conduite par Chihiro. Leur présence enrichit le contexte sans leur attribuer une intimité non attestée avec Asae.
+Genichi intervient dans le sauvetage qu'Asae rapporte à Kazuko ; les circonstances de son intervention demeurent inconnues. Gareki incarne une rencontre de jeunesse où l'aide reçue ne dépend pas immédiatement d'une exigence hiérarchique. Usagi perturbe les attentes protocolaires durant l'entrevue avec Masashi. Haïko enseigne les techniques sociales de la geisha. Yin provoque un épisode de sidération au retour de Konoha. Gekido et Kazami sont surtout des interlocuteurs de la mission conduite par Chihiro. Leur présence enrichit le contexte sans leur attribuer une intimité non attestée avec Asae.
 
 [[viz:transmission]]
 
@@ -208,7 +212,7 @@ L'écriture passe d'une focalisation sur les sensations, le regard et les hésit
 
 ## Place dans le lore
 
-Asae éclaire les structures politiques de l'ancien Kumo : la subordination des Miwaku, la fonction de l'Okasan, les ambitions de Raiko, la diplomatie de Chihiro et la fracture entre les Masques rouges et Masashi. La mission de Konoha la place en observatrice des négociations et des tensions entre clans, tandis que sa captivité en fait une victime directe des luttes internes de Kumo. Son initiative à Tsuyo a des conséquences sur les rapports entre le monde civil et l'Empire Hattori ; elle contribue directement à la prise de fonction de Kazuko. Les avertissements sur les visions et la clé dorée sont un antécédent important pour l'arc de Kazuko, qui les réévoque dans sa propre histoire. La portée cosmologique exacte des visions d'Asae n'est cependant pas résolue dans cet export.
+Asae éclaire les structures politiques de l'ancien Kumo : la subordination des Miwaku, la fonction de l'Okasan, les ambitions de Raiko, la diplomatie de Chihiro et la fracture entre les Masques rouges et Masashi. La mission de Konoha la place en observatrice des négociations et des tensions entre clans, tandis que sa captivité en fait une victime directe des luttes internes de Kumo. Son initiative à Tsuyo a des conséquences sur les rapports entre le monde civil et l'Empire Hattori ; elle contribue directement à la prise de fonction de Kazuko. Les avertissements sur les visions et la clé dorée sont un antécédent important pour l'arc de Kazuko, qui les réévoque dans sa propre histoire. La portée cosmologique exacte des visions d'Asae demeure cependant inconnue.
 
 ## Intrigues en cours
 

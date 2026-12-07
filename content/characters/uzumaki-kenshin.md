@@ -12,6 +12,8 @@ Après la dissolution de l'ANBU, Shimazu reconnaît ses qualités et lui propose
 
 ### Apprendre à protéger
 
+La formation de Kenshin confronte très tôt son désir de protéger à la difficulté de maîtriser ses moyens. Les épreuves liées aux Saru et les rencontres de cette période font de la protection une responsabilité concrète plutôt qu'une simple aspiration.
+
 #### L'épreuve des Saru
 
 À vingt-six ans, Kenshin se rend, sur les indications de son sensei Okita, dans un lieu où il doit clarifier son esprit. Il est accueilli par des singes ninjas qui connaissent déjà sa réputation de coureur de jupons et d'élève peu assidu. Okita est lui-même détenteur de leur pacte. Kenshin découvre que l'accès à ce pouvoir ne dépend pas d'une simple signature : il doit faire la preuve de ses aptitudes au combat.
@@ -29,6 +31,8 @@ Le problème se pose également pour les braconniers. Kenshin ne tue pas sans ra
 Il reconnaît expressément qu'il aurait dû éliminer le tigre s'il avait appliqué les ordres à la lettre. Son jugement est différent : celui-ci ne se comporte pas comme un prédateur aveugle et ne constitue pas selon lui une menace pour Konoha tant que leur accord est respecté. Il assume donc la responsabilité d'une exception. Ce choix devient un repère essentiel pour comprendre sa future traque des Minashigo : sa première réponse à leur existence n'est pas la mise à mort systématique. [Gardien et braconniers](#rp-3028)
 
 ### Le forestier et les liens choisis
+
+Le travail de forestier et les relations qu'il construit à Konoha donnent à Kenshin des responsabilités en dehors des seules missions. Mai et Yuko occupent une place importante dans cette évolution vers la transmission et la famille choisie.
 
 #### Une vie au rythme de Konoha
 
@@ -72,6 +76,8 @@ Il ne considère pas l'espace forestier uniquement comme une zone militaire à s
 
 ### Le dragon masqué
 
+L'identité de Ryu inscrit Kenshin dans une nouvelle forme de service du village. Le masque et les responsabilités de protection lui imposent de concilier son attachement aux personnes avec les exigences du secret et de l'escorte.
+
 #### Une responsabilité nouvelle
 
 À la même période, Kenshin apparaît parmi les ANBU convoqués par Chikara Heiwa sous le nom de Ryu. La date de son recrutement n'est pas donnée. Heiwa souhaite renouer le contact avec Uzumaki Shimazu, présent dans le désert, et confie à Uzumaki Tetsuko un rôle à visage découvert. Une partie des ANBU doit assurer sa protection tandis que les autres traquent des Nukenin.
@@ -89,6 +95,8 @@ Lors d'une attaque de loups du désert, il cherche d'abord à éviter un affront
 Cette scène montre la manière dont il articule désormais discipline et jugement personnel. L'autorité ne lui suffit pas à justifier l'abandon immédiat d'une personne placée sous sa protection. Mais contrairement au forestier qui déroge seul à ses consignes, Ryu recherche une décision compatible avec ses obligations et avec celles de ses partenaires. [L’escorte](#rp-3219) [A l'aube d'un nouvel avenir](#rp-3289)
 
 ### Le village et la famille en péril
+
+Les menaces qui pèsent sur Konoha touchent également la sphère familiale de Kenshin. La garde de l'Okasan, la disparition du Hokage et la rupture de sa vie quotidienne révèlent combien ses responsabilités publiques et ses attachements sont devenus indissociables.
 
 #### La garde de l'Okasan
 
@@ -130,6 +138,8 @@ Au retour d'Uzumaki Universa, Kenshin lui fait rapport de la disparition du Hoka
 
 ### Derrière le dernier masque
 
+Dans un monde où ses anciens repères militaires sont fragilisés, Kenshin doit composer avec les limites de l'anonymat. Ses rencontres à Tsuyo et ses échanges avec Shimazu mettent à l'épreuve la confiance qui accompagne son identité de Hachiman.
+
 #### Une mission qui exige l'abandon de l'anonymat
 
 À la demande de Kitto Hegi, Kame et Ryu acceptent une mission à Tsuyo. Kenshin est réticent devant la nécessité de retirer son masque : l'anonymat constitue à ses yeux l'essence même de l'ANBU. Il consent cependant à cette entorse parce qu'il juge le service de Konoha prioritaire. L'équipe doit recueillir des renseignements et envisage la capture d'une cible dangereuse ; les deux agents reconnaissent que la neutralisation pourrait devenir définitive en cas d'échec.
@@ -157,6 +167,8 @@ Kenshin s'interroge toutefois sur la raison de ce choix : il ne se considère pa
 Le forestier de jadis reçoit ainsi une nouvelle possibilité au moment où son identité institutionnelle vient de disparaître. Il accepte la mission et annonce qu'il se présentera au départ. En revanche, aucun résultat de cette expédition ni maîtrise effective de Hachiman ne sont établis dans le corpus. [Une nouvelle légende](#rp-3534)
 
 ### La dernière mission
+
+L'ancien Konohajin poursuit son engagement alors que le village et l'ordre qu'il a connus ne constituent plus le même cadre. Ses rencontres avec Sayuri et Manjiro inscrivent sa mission dans les enjeux du royaume Sarugami.
 
 #### Un ancien Konohajin au milieu des ruines
 

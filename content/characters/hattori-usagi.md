@@ -16,6 +16,8 @@ Cette période est principalement connue à travers les confidences faites à Sa
 
 ### Le masque et la dette
 
+Le service de Masashi offre à Usagi une fonction dans un village qui a rejeté son origine. Le masque et le laboratoire lui permettent de transformer son savoir en utilité politique, tout en prolongeant la dette qui l'attache à la famille Hattori.
+
 #### Le laboratoire et le service du souverain
 
 L'identité Hattori lui ouvre un espace où son savoir médical devient une condition de sa survie et de sa reconnaissance.
@@ -40,6 +42,8 @@ Au retour de son absence, Usagi affirme à Masashi qu'il aurait pu quitter Kumo,
 
 ### Sortir du terrier
 
+Les missions hors du laboratoire exposent Usagi à des situations où son expertise médicale et sa prudence ne suffisent pas à déterminer ses choix. Il doit composer avec les autres combattants et les intérêts de Kumo, tout en protégeant le secret de son identité.
+
 #### Les missions et la reconnaissance de son expertise
 
 La confiance du souverain commence à ouvrir à Usagi un accès plus direct à l'appareil militaire.
@@ -57,6 +61,8 @@ Usagi rejoint la délégation vers Kiri en remplacement d'Agon, dont la maladie 
 La délégation poursuit ses échanges avec les Kirijins. L'hospitalité de Kioko, notamment la nourriture offerte, fait écho à l'accueil de Nowaki. Usagi tente de rassurer la jeune femme quant au sort de son camarade, qu'il ne souhaite pas voir exécuté. Ses intentions ne sont toutefois pas purement altruistes : il veut préserver le résultat de recherches dont il attend une utilité pour Kumo et pour lui-même. Il supporte mal la marge d'autonomie de Shinichi, qui risque selon lui de compromettre ces intérêts. [Une équipe pas commode ...](#rp-493)
 
 ### La famille des parias
+
+La constitution de l'équipe clandestine ouvre un espace de transmission entre individus marginalisés. Kitai, Saru et Genichi permettent à Usagi de confronter sa conception de l'utilité à des formes d'attachement et de responsabilité qui dépassent le seul service du souverain.
 
 #### Kitai, de la captivité à l'apprentissage
 
@@ -91,6 +97,8 @@ Usagi assiste à un nouvel épisode d'expérimentation conduit par Genichi. Il r
 La constitution de cette famille clandestine concerne aussi Miwaku Soshi, bien que les deux scènes qui documentent ce lien ne comportent pas d'intervention directement jouée par Usagi. Dans [Caméléon et Singe](https://shinobi-rpg.ovh/1409/p1/fb-cameleon-et-singe.html#Msg15821), elle raconte les injections et les marques imposées par celui qu'elle appelle papa Lapin, qui lui ordonne d'éprouver Saru. Le récit de [Sans racines](https://shinobi-rpg.ovh/1934/p1/sans-racines.html#Msg21248) précise rétrospectivement que ses souvenirs réels ont été bloqués et une fausse enfance implantée par des techniques associées aux sceaux Uzumaki ; un autre sceau interrompt ses émotions lorsqu'elle retrouve sa mère. Soshi rapporte également que Kumo l'a stérilisée pour en faire une arme et qu'Usagi lui avait affirmé que sa famille l'avait vendue. Ces éléments éclairent l'autre versant du Terrier : à côté du projet d'émancipation de Saru, la fabrication d'une agente peut aller jusqu'à la privation de l'histoire personnelle, des sentiments et de l'autonomie corporelle. L'identité du responsable matériel de la stérilisation n'est pas précisée.
 
 ### L'utilité et l'émancipation
+
+La fidélité à Kumo demeure, mais Usagi cherche à protéger ses compagnons et à leur laisser des possibilités que lui-même n'a pas toujours connues. La transmission à Soma inscrit cette évolution dans une perspective de continuité au-delà du masque.
 
 #### Protéger Kumo et préserver ses compagnons
 
@@ -156,7 +164,7 @@ Loyauté et collectivisme dominent son système de valeurs : Kumo constitue la c
 
 Son humanisme est sélectif. Il sait reconnaître la souffrance de Saru, de Soma et de Genichi ; il ne reconnaît pas la même dignité aux prisonniers transformés en matériel de recherche. Sa défense de Kumo n'est pas pacifiste, et la mort d'Izuna interdit de confondre sa compassion envers ses proches avec un respect universel des personnes. La radicalité de ses moyens demeure élevée, même lorsque son objectif devient émancipateur.
 
-Le pragmatisme apparaît dès le laboratoire : un porteur exploitable vaut parfois mieux qu'une hérédité copiée. Il cherche ensuite à exploiter les intérêts de Masashi pour obtenir une place à Saru. La liberté, longtemps décrite comme une notion illusoire ou dangereuse, devient pour lui la possibilité de choisir sa manière de servir. L'offre de départ faite à Saru, puis l'idée de vivre sous terre volontairement, marquent ce déplacement. La transcendance reste d'abord faible : il étudie les corps, puis aspire à survivre symboliquement par les accomplissements des autres et lie finalement son chakra à un sceau. Ces valeurs sont des lectures du corpus, non des mesures objectives.
+Le pragmatisme apparaît dès le laboratoire : un porteur exploitable vaut parfois mieux qu'une hérédité copiée. Il cherche ensuite à exploiter les intérêts de Masashi pour obtenir une place à Saru. La liberté, longtemps décrite comme une notion illusoire ou dangereuse, devient pour lui la possibilité de choisir sa manière de servir. L'offre de départ faite à Saru, puis l'idée de vivre sous terre volontairement, marquent ce déplacement. La transcendance reste d'abord faible : il étudie les corps, puis aspire à survivre symboliquement par les accomplissements des autres et lie finalement son chakra à un sceau.
 
 [[viz:contradictions]]
 

@@ -12,6 +12,8 @@ Après la chute de Konoha, Akiko vit clandestinement avec Hinae dans les îles. 
 
 ### L'enfant recueillie
 
+L'accueil d'Akiko par une nouvelle famille lui offre une sécurité qui ne s'accompagne pas immédiatement d'une maîtrise de ses relations. Son comportement de petite princesse traduit sa manière d'éprouver les limites de l'affection et de l'autorité qui lui sont offertes.
+
 #### Une famille reconstruite
 
 Akiko perd ses premiers parents lors du départ des armées de Kiri pour Kumo. Accueillie par Chikara Hinae, elle retrouve un environnement familial dans lequel elle peut exprimer sa joie, ses caprices et ses ambitions. Daichi, le restaurateur qu'elle appelle son grand-père, participe à cette éducation quotidienne. La relation ne repose pas sur une simple protection administrative : Akiko remercie explicitement Hinae de l'avoir recueillie et se considère comme sa fille.
@@ -29,6 +31,8 @@ Avec Gaikotsu Hiro, son cousin, elle se montre autoritaire et jalouse de l'affec
 Son objectif devient plus explicite lorsqu'elle dit vouloir devenir la seule et unique Gaikotsu Akiko de Konoha, puis une grande Hokage comme Tsubasa. Elle veut aussi défendre sa mère contre les personnes qui la critiquent. Lorsque la conversation revient sur Masaru, son assurance se fissure. Le cousin qui la connaît comprend que ce sujet n'est pas un simple désagrément. [Premier jour](#rp-2149)
 
 ### La princesse autoproclamée
+
+Akiko cherche à définir sa place dans le village par ses ambitions et par les capacités qu'elle associe à son clan. Les rencontres, les missions et les relations sentimentales confrontent progressivement cette identité revendiquée au regard des autres.
 
 #### Une place à conquérir
 
@@ -62,6 +66,8 @@ Akiko est nommée Genin en observation, statut distinct d'une intégration milit
 
 ### Apprendre à devenir kunoichi
 
+La formation de kunoichi donne à Akiko l'occasion de mesurer la distance entre le désir de puissance et l'utilité réelle pour autrui. L'expérience des missions et de l'équipe d'Eikichi révèle ses possibilités de progression autant que les limites de son assurance.
+
 #### Le bien que peut faire une ninja
 
 À quatorze ans, Akiko se présente pour obtenir le grade de Genin. Elle sait que Hinae ne partage pas entièrement son enthousiasme pour le métier de shinobi, mais veut lui démontrer qu'il est possible d'accomplir de belles choses par cette voie. Cette motivation donne une portée morale à son ambition politique antérieure. Il ne suffit plus de devenir Hokage ; elle veut prouver la valeur de l'activité qui pourrait l'y conduire. [Un Avenir Radieux](#rp-2759)
@@ -88,6 +94,8 @@ Ce quotidien constitue un repère important avant les crises ultérieures. Le li
 
 ### Le monstre dans le miroir
 
+Les événements liés à la Minashigo et aux réceptacles bouleversent l'image qu'Akiko se fait de ses propres capacités. Elle doit distinguer ce qu'elle a observé, ce qu'elle redoute d'être et ce que les autres porteurs peuvent lui apprendre, sans disposer d'une explication certaine.
+
 #### La ferme et la Minashigo
 
 À dix-sept ans, Akiko est dépêchée avec Kitto Daiki sur le lieu d'un crime. Une ferme est ravagée, des corps sont éventrés et un animal présente une morsure inquiétante. La Gaikotsu ne supporte pas facilement la vue des cadavres, mais essaie de comprendre ce qu'ils révèlent. Elle porte un Bokken, arme d'entraînement qui l'aide à compenser ses lacunes au corps à corps ; elle craint désormais de tuer son adversaire.
@@ -96,7 +104,7 @@ La rencontre avec Maïko, une Minashigo redoutable, fait disparaître la distanc
 
 La confrontation dépasse ses capacités habituelles. Elle est blessée, son Bokken se brise et Daiki demeure en danger. Akiko se remémore la demande de sa mère de cacher son pouvoir et choisit néanmoins d'invoquer des squelettes pour intervenir. Elle présente intérieurement ses excuses à Hinae. L'interdit familial entre ici en conflit direct avec sa volonté de sauver un proche.
 
-Elle finit par dégainer sa véritable lame, un Ninjato qu'elle évite habituellement d'utiliser, et décapite Maïko. Le RP suivant de Daiki et la réaction d'Akiko confirment la mort, au-delà de la formulation conditionnelle HRP de l'offensive. La victoire ne lui apporte aucun soulagement durable. Elle se demande de quel droit elle a décidé de la mort de l'autre et se reproche son incapacité à sauver son adversaire. Daiki la soigne et le retour au village se fait dans un registre amer.
+Elle finit par dégainer sa véritable lame, un Ninjato qu'elle évite habituellement d'utiliser, et décapite Maïko. La réaction ultérieure d'Akiko et celle de Daiki confirment la mort de Maïko. La victoire ne lui apporte aucun soulagement durable. Elle se demande de quel droit elle a décidé de la mort de l'autre et se reproche son incapacité à sauver son adversaire. Daiki la soigne et le retour au village se fait dans un registre amer.
 
 Ce combat marque une fracture : la jeune fille qui désirait protéger les innocents doit admettre que le métier qu'elle a choisi peut l'amener à prendre une vie. La violence de son aura inquiète également Daiki. Le récit ne permet pas de décider que tous ses gestes ont été imposés par Masaru ; précisément, c'est cette incertitude qui va la travailler. [Du sang ou un sort !](#rp-3197)
 
@@ -117,6 +125,8 @@ Chikara Shirona intervient par Genjutsu. Akiko revit des fragments de son enfanc
 Akiko sait que certaines de ces scènes ne se sont pas déroulées ainsi. Elle conteste le meurtre imaginaire de Tetsuko, se réveille en hurlant et demande si elle est réellement Masaru. Elle finit par supplier ses interlocuteurs de l'aider. L'examen ne doit pas être interprété comme un enregistrement exact du passé : le RP oppose explicitement les souvenirs reconnus, les images modifiées et les paroles des figures mentales. Il n'établit pas non plus qu'Akiko a tué Tetsuko. Il établit la violence de la peur de perdre son identité. [Une mémoire à scruter](#rp-3293)
 
 ### Survivre à sa propre puissance
+
+Après les actes violents auxquels elle a participé, Akiko tente de renouer avec les autres sans se soustraire à la question de sa responsabilité. La confrontation des réceptacles et la recherche d'un frère deviennent des moyens de comprendre l'énergie qui menace son identité.
 
 #### Reprendre une place auprès des autres
 
@@ -140,7 +150,7 @@ Le RP évolue ensuite vers une confrontation impliquant Tama Hao, dont le discou
 
 Akiko rencontre Daiki dans un moment d'isolement. Elle cherche à dissimuler sa démarche douloureuse, prétend que tout va bien et craint d'être observée. Le Kitto lui propose de parler. Elle finit par revenir sur Kanashisa, les personnes blessées par son ninjutsu et sa mère. Elle décrit une pression mentale, une sensation que ses pensées ne lui appartiennent plus, mais ajoute qu'elle ne sait pas si elle était contrôlée ou si elle refusait d'assumer ses actes.
 
-Ce passage est essentiel : Akiko n'utilise pas Masaru comme excuse définitive. Elle veut obtenir une réponse et propose de retrouver son frère pour comparer leurs énergies. Elle ne connaît pas sa situation actuelle et demande l'aide de Daiki. Le projet reste ouvert ; aucun résultat n'est attesté dans cet export. [Le temps de se poser](#rp-3468)
+Ce passage est essentiel : Akiko n'utilise pas Masaru comme excuse définitive. Elle veut obtenir une réponse et propose de retrouver son frère pour comparer leurs énergies. Elle ne connaît pas sa situation actuelle et demande l'aide de Daiki. Le projet reste ouvert ; aucun résultat n'est attesté dans le récit. [Le temps de se poser](#rp-3468)
 
 Une mission avec Kirishitan Fumika montre une autre étape de sa reconstruction. Akiko est encore affectée par les conséquences de la blessure d'Hinae, désormais incapable de parler. La forêt réveille les souvenirs de ses crises. Elle dit ne plus ressentir Masaru, tandis que son pouvoir clanique semble sommeiller. Elle reconnaît enfin que Kanashisa n'est pas à l'origine de ses problèmes et qu'elle a elle-même subi les actes de Masaru.
 
@@ -148,9 +158,11 @@ La bienveillance de Fumika rend possible une conversation ordinaire. Akiko parti
 
 ### Le refuge et la sœur de cœur
 
+Le refuge auprès d'Hinae et les liens affectifs qu'Akiko construit lui offrent une autre conception de la puissance. Elle découvre une manière de protéger et de comprendre les êtres qui ne repose pas sur l'exploitation systématique de leurs capacités.
+
 #### Une autre idée de la force
 
-À vingt-quatre ans, Akiko vit sur une petite île où Hinae a trouvé refuge après la chute de Konoha. Les circonstances précises de leur départ et des années intermédiaires ne sont pas racontées dans cet export. Les rêves de devenir Hokage ou cheffe Gaikotsu ont disparu avec le village. Akiko sort la nuit, repère systématiquement des échappatoires et évite d'attirer l'attention. Le monde n'est plus l'espace familier qu'elle pouvait parcourir sous son masque de justicière.
+À vingt-quatre ans, Akiko vit sur une petite île où Hinae a trouvé refuge après la chute de Konoha. Les circonstances précises de leur départ et des années intermédiaires ne sont pas racontées dans les événements connus. Les rêves de devenir Hokage ou cheffe Gaikotsu ont disparu avec le village. Akiko sort la nuit, repère systématiquement des échappatoires et évite d'attirer l'attention. Le monde n'est plus l'espace familier qu'elle pouvait parcourir sous son masque de justicière.
 
 Elle contemple pourtant un modèle qui subsiste : Hinae continue d'accueillir les personnes vulnérables et de leur offrir un abri. Akiko comprend progressivement que la force peut consister à se sacrifier pour les plus faibles. L'idée de devenir une héroïne se transforme en responsabilité réelle, sans public ni récompense.
 
@@ -167,6 +179,8 @@ Lorsque Natsumi prononce le nom de Masaru et affirme percevoir son chakra, Akiko
 Elle explique à Shônin qu'elle cherche à exfiltrer une enfant dont le pouvoir est trop visible, et que les procédures légales ne constituent plus une protection pour elles. Elle envisage de transmettre une lettre dissimulée dans un transport et de recevoir une couverture. Le projet n'est pas encore une exfiltration accomplie. La différence avec l'enfant qui voulait s'imposer au conseil est frappante : la clandestinité a remplacé la recherche de légitimité officielle. [Le réveil de Natsumi](#rp-3620)
 
 ### Protéger à la manière d'Hinae
+
+La chute de Konoha et la séparation d'avec sa mère obligent Akiko à éprouver par elle-même les valeurs qu'elle a reçues. Son action se tourne davantage vers la protection d'autrui, sans effacer les contradictions ni les dangers de son propre pouvoir.
 
 #### Fuir sans sa mère
 
@@ -266,7 +280,7 @@ Son pragmatisme tardif ne signifie pas une adhésion à tous les moyens de survi
 
 **Daichi, Gaikotsu Hiro et Gaikotsu Mai.** Le grand-père adoptif ramène la princesse à ses responsabilités domestiques. Hiro partage le quotidien du restaurant et les premières difficultés du clan ; sa connaissance du passé d'Akiko lui permet de comprendre certaines réactions. Mai bénéficie de son soutien face au rejet, puis participe aux secours et intervient lors des crises. Ces relations permettent de ne pas réduire l'enfance d'Akiko à l'exclusivité de son lien maternel.
 
-**Gaikotsu Bakura.** Modèle transmis par les récits d'Hinae. Akiko admire sa compassion et sa force sans qu'une relation directe approfondie soit documentée dans cet export. Elle représente un autre héritage possible des Gaikotsu.
+**Gaikotsu Bakura.** Modèle transmis par les récits d'Hinae. Akiko admire sa compassion et sa force sans qu'une relation directe approfondie soit documentée dans les événements connus. Elle représente un autre héritage possible des Gaikotsu.
 
 **Minashigo Maïko.** Adversaire qu'Akiko voulait arrêter sans nécessairement la tuer. La mise à mort provoque une interrogation durable sur la légitimité de ses choix. Le souvenir déformé de Maïko dans le Genjutsu relie cette expérience à la peur d'être elle-même un monstre.
 
@@ -302,7 +316,7 @@ Akiko observe les phénomènes lumineux associés à Natsumi, mais le don de per
 
 Akiko appartient au clan Gaikotsu. Originaire de Kiri, elle grandit à Konoha auprès d'Hinae. Elle revendique enfant la direction du clan sans obtenir de nomination attestée. Elle devient Genin en observation, participe aux secours et apparaît comme élève d'Eikichi. Les restrictions temporaires liées à sa situation ne constituent pas une preuve d'exclusion définitive de Konoha.
 
-La dernière période se situe après la chute du village. Akiko vit de manière clandestine puis prend la fuite avec Natsumi. L'appartenance Kiri - Konoha - Indépendant est conservée conformément à la fiche fournie. Le surnom Shi no ōjo apparaît dans les interventions et dans les données de profil intégrées aux messages. Aucun nindô officiel n'est inventé.
+La dernière période se situe après la chute du village. Akiko vit de manière clandestine puis prend la fuite avec Natsumi. Son parcours la conduit de Kiri à Konoha, puis à l'indépendance. Elle est aussi connue sous le nom de Shi no ōjo.
 
 ## Symbolisme et construction narrative
 

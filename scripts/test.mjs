@@ -241,6 +241,10 @@ test('les origines et camps ne se confondent pas',()=>{
  assert.equal(postCamp({affiliation:'Kumo · Déserteuse · Konoha · Rébellion'}),'Rébellion');
  assert.equal(postCamp({affiliation:'Kiri · Inconnue'}),'Inconnu');
  assert.equal(postCamp({affiliation:'Kumo - Empire Hattori'}),'Inconnu');
+ assert.equal(postCamp({affiliation:'Kumo · Empire'}),'Inconnu');
+ assert.equal(postCamp({affiliation:'Kumo · Teikoku'}),'Empire');
+ assert.equal(postCamp({affiliation:'Kumo · Empire de Teikoku'}),'Empire');
+ assert.equal(postCamp({affiliation:'Kumo · Déserteuse · Konoha · Déserteuse · Empire'}),'Empire');
  assert.equal(postCamp({id:'hattori-chizue',affiliation:'Kumo',postKakuseiCamp:'Kumo'}),'Kumo');
  assert.equal(postCamp({affiliation:'Kumo · Royaume de Kumo'}),'Kumo');
  assert.equal(postCamp({affiliation:'Kumo'}),'Inconnu');
@@ -256,6 +260,7 @@ test('les deux modes et toutes les catégories figurent au catalogue sans duplic
  for(const name of ['Hattori Chizue','Hattori Hidemi','Hattori Masashi','Miwaku Kazuko','Miwaku Soshi'])assert.match(html,new RegExp('data-sort-name="'+name+'"[^>]*data-camp="Kumo"'));
  assert.match(html,/data-sort-name="Hattori Usagi"[^>]*data-camp="Inconnu"/);
  for(const label of [...originGroups.flatMap(([label,clans])=>[label,...clans]),...camps])assert.ok(html.includes(label),label);
+ assert.ok(html.includes('Empire de Teikoku')&&html.includes('Royaume de Kumo'));
  assert.match(html,/data-sort-name="Hattori Usagi"[^>]*data-origin="Uzumaki" data-camp="Inconnu"/);
  assert.match(html,/data-sort-name="Gaikotsu Mai"[^>]*data-origin="Gaikotsu" data-camp="Empire"/);
  const names=[...html.matchAll(/data-sort-name="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(names).size,names.length);
@@ -302,12 +307,19 @@ test('Chihiro renvoie à la fiche canonique Miwaku Okasan',()=>{
  }
 });
 
-import {validateEditorialStructure} from './editorial-validation.mjs';
+import {validateEditorialStructure,validatePublicProfile,legacyEditorialIds} from './editorial-validation.mjs';
 test('une analyse ne peut pas contenir de sections vides ou de titres frères dupliqués',()=>{
  assert.throws(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\n### Ère II\n\nTexte.'),/section vide/);
  assert.throws(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\nTexte.\n\n### Ère I\n\nAutre texte.'),/titre dupliqué/);
  assert.throws(()=>validateEditorialStructure('## Biographie\n\n### Dernière période\n'),/section vide/);
- assert.doesNotThrow(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\n#### Premier RP\n\nTexte.\n\n## Graphiques\n\n[[viz:eras]]'));
+ assert.throws(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\nVers l\'an -14.\n\n#### Premier RP\n\nTexte.'),/ère réduite à une date/);
+ assert.throws(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\n#### Premier RP\n\nTexte.'),/ère sans introduction narrative/);
+ assert.throws(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\nAn 0.'),/ère réduite à une date/);
+ assert.throws(()=>validateEditorialStructure('## Méthodologie\n\nTexte.'),/rubrique éditoriale publique/);
+ assert.throws(()=>validateEditorialStructure('## Biographie\n\nLes métadonnées indiquent 17 ans.'),/note éditoriale publique/);
+ assert.throws(()=>validatePublicProfile({name:'Test',affiliationNote:'Âge confirmé lors de la relecture.'},{eras:[]}),/annotation éditoriale/);
+ assert.doesNotThrow(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\nVers l\'an -14, le personnage découvre une nouvelle façon de servir.\n\n#### Premier RP\n\nTexte.\n\n## Graphiques\n\n[[viz:eras]]'));
+ assert.doesNotThrow(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\n#### Premier RP\n\nTexte.','Ancienne fiche',{legacy:true}));
 });
 test('Usagi : cinq ères uniques, chacune contenant son analyse',()=>{
  const source=readFileSync(new URL('../content/characters/hattori-usagi.md',import.meta.url),'utf8');
@@ -323,7 +335,7 @@ test('Usagi : cinq ères uniques, chacune contenant son analyse',()=>{
 
 test('audit des intégrations du 6 et 7 décembre : structure, références et biographie continue',()=>{
  // Older manually integrated analyses retain their original approved formatting.
- const legacy=new Set(["chikara-heiwa","chikara-manjiro","chikara-shirona","chikara-sora","gaikotsu-bakura","gaikotsu-mai","hattori-masashi","hidetakadan-borodari","kaguya-emi","kirishitan-fumika","kitto-eiko","kitto-jiken","kitto-kyoko","kitto-nami","miwaku-kazuko","miwaku-kohana","red-monkey","sekken-kano","uzumaki-miyuka"]);
+ const legacy=legacyEditorialIds;
  const ids=readdirSync(new URL('../content/characters/',import.meta.url)).filter(name=>name.endsWith('.md')).map(name=>name.slice(0,-3)).filter(id=>!legacy.has(id));
  const method=JSON.parse(readFileSync(new URL('../data/methodology.json',import.meta.url),'utf8'));
  for(const id of ids){
@@ -332,6 +344,8 @@ test('audit des intégrations du 6 et 7 décembre : structure, références et b
   const source=readFileSync(new URL('../content/characters/'+id+'.md',import.meta.url),'utf8');
   const html=readFileSync(new URL('../dist/personnages/'+id+'/index.html',import.meta.url),'utf8');
   validateEditorialStructure(source,id);
+  validatePublicProfile(p,n);
+  assert.doesNotMatch(html,/<p>\s*(?:Vers\s+)?(?:l&#39;an|les ans|An)\s+[-−]?\d+(?:\s+(?:à|et)\s+[-−]?\d+)?\.?\s*<\/p>/i,id+' : date isolée');
   // Use explicit section boundaries, not a match ending at the first blank line.
   const body=source.slice(source.indexOf('## Biographie\n'),source.indexOf('\n## Personnalité'));
   assert.ok(body.startsWith('## Biographie')&&body.length>1000,id);

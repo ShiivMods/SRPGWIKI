@@ -8,9 +8,9 @@ Devenu adulte, il exploite les illusions, la transformation et la sensorialité 
 
 [[viz:eras]]
 
-Les années précédant le Kakusei sont estimées à partir des âges flashback : 26 ans dans les scènes de guerre de l'an 0, ce qui concorde avec l'âge de 34 ans communiqué pour l'an 8. L'âge de cinq ans lors de son départ du foyer situe ainsi la scène vers l'an -21. Les années antérieures restent des estimations, recoupées autant que possible avec les fiches partenaires. L'ordre des scènes d'une même année est thématique lorsque leur succession exacte n'est pas attestée.
-
 ### Une enfance entre deux familles
+
+Le départ du foyer maternel et la protection offerte par la famille Hattori placent Nobuhisa à la jonction de deux milieux. Les liens qu'il conserve avec les Miwaku et la dette affective envers ses protecteurs éclairent sa loyauté ultérieure, sans faire disparaître les inégalités dont il a fait l'expérience.
 
 #### Protection, séparation et dette affective
 
@@ -22,7 +22,7 @@ Hanabi entraîne les deux garçons. Nobuhisa, provoqué sur son statut, perd son
 
 ### Première mission et première revanche
 
-À quinze ans selon le profil FB, sa première mission avec Yūhei lui cause une forte anxiété. Il infiltre un établissement exploitant des jeunes et découvre la marchandisation des personnes dans un milieu qui rappelle ses origines. Il utilise sa couverture pour permettre l'intervention policière ; après les arrestations, il prend sa revanche sur un agresseur. La réussite n'efface pas l'humiliation ni sa satisfaction devant la punition. Lors des arrestations, sa narration décrit l'éveil progressif de son sadisme ; il éprouve également de la satisfaction en voyant Yūhei punir le responsable de l'établissement. Sa cruauté n'apparaît donc pas pour la première fois lors de l'affaire Hosoroshi. [Gotta charm them all!](#rp-2146)
+À quinze ans, sa première mission avec Yūhei lui cause une forte anxiété. Il infiltre un établissement exploitant des jeunes et découvre la marchandisation des personnes dans un milieu qui rappelle ses origines. Il utilise sa couverture pour permettre l'intervention policière ; après les arrestations, il prend sa revanche sur un agresseur. La réussite n'efface pas l'humiliation ni sa satisfaction devant la punition. Lors des arrestations, sa narration décrit l'éveil progressif de son sadisme ; il éprouve également de la satisfaction en voyant Yūhei punir le responsable de l'établissement. Sa cruauté n'apparaît donc pas pour la première fois lors de l'affaire Hosoroshi. [Gotta charm them all!](#rp-2146)
 
 ### Premiers contacts et alternatives au quartier des plaisirs
 
@@ -245,9 +245,9 @@ La protection de Hidemitsu, l'aide apportée à Sensyu, Shindō et Iwata ou son 
 
 ## Capacités et compétences
 
-L'espion privilégie les illusions, le renseignement et la neutralisation à distance. Son entraînement auprès de Hayate et Hanabi établit des limites physiques qu'il connaît lui-même. Les déclarations techniques des messages attestent notamment le genjutsu de sommeil (Nehan shoja), Genkakuzu, Genikari, Genhabuku, Genjama, Korokoro, Henge et les deux kinjutsu Ai no Genjutsu et Tsukuyomi. Les transformations claniques Miwaku Henge et OoMiwaku Henge sont déclarées dans les missions de couverture, jusqu'à l'incarnation de Kaguya Inoiya. [Eyes of the tiger](#rp-2019) · [Nettoyage nocturne](#rp-2057) · [Prisoner](#rp-2389) · [Rapport Impérial](#rp-2226) · [Sang d'aube et cendres du crépuscule](#rp-3561)
+L'espion privilégie les illusions, le renseignement et la neutralisation à distance. Son entraînement auprès de Hayate et Hanabi établit des limites physiques qu'il connaît lui-même. Parmi ses techniques employées ou déclarées figurent le genjutsu de sommeil (Nehan shoja), Genkakuzu, Genikari, Genhabuku, Genjama, Korokoro, Henge et les deux kinjutsu Ai no Genjutsu et Tsukuyomi. Les transformations claniques Miwaku Henge et OoMiwaku Henge sont déclarées dans les missions de couverture, jusqu'à l'incarnation de Kaguya Inoiya. [Eyes of the tiger](#rp-2019) · [Nettoyage nocturne](#rp-2057) · [Prisoner](#rp-2389) · [Rapport Impérial](#rp-2226) · [Sang d'aube et cendres du crépuscule](#rp-3561)
 
-Sa sensorialité évolue du niveau I au niveau II puis III, avec la déclaration d'expertise en traque. Il combine les bandelettes Miwaku, les aiguilles et le kunai avec le raiton et des poisons Hattori auxquels son milieu lui donne accès. Les usages déclarés ne sont pas un inventaire de sa fiche technique complète et ne suffisent pas à lui attribuer les pouvoirs de Yūhei. [Nouvelle perception](#rp-2426) · [Mère de sureté](#rp-2519) · [Filature](#rp-2523) · [Pour qui sonne le glas](#rp-2594)
+Sa sensorialité évolue du niveau I au niveau II puis III, avec la déclaration d'expertise en traque. Il combine les bandelettes Miwaku, les aiguilles et le kunai avec le raiton et des poisons Hattori auxquels son milieu lui donne accès. Les capacités observées ne suffisent pas à lui attribuer les pouvoirs de Yūhei. [Nouvelle perception](#rp-2426) · [Mère de sureté](#rp-2519) · [Filature](#rp-2523) · [Pour qui sonne le glas](#rp-2594)
 
 Ses difficultés incluent le coût des transformations prolongées, l'épuisement après de longues recherches et l'incapacité revendiquée à affronter seul un adversaire de la puissance d'Emi. Il recherche volontairement des combattants complémentaires. [Rapport Impérial](#rp-2226) · [Convocation inquiétante](#rp-2817) · [Shin Akai Kamen](#rp-2957) · [L'Extinction et la renaissance](#rp-3578)
 

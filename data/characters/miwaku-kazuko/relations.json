@@ -21,7 +21,7 @@
     {
       "target": "hattori-masashi",
       "name": "Hattori Masashi",
-      "description": "Empereur puis ancien empereur ; confiance, héritage et invitation à agir",
+      "description": "Empereur de Kumo avant le Kakusei, puis ancien empereur ; confiance, héritage et invitation à agir",
       "importance": 9.8
     },
     {
@@ -57,13 +57,13 @@
     {
       "target": "hidetakadan-borodari",
       "name": "Hidetakadan Borodari",
-      "description": "Gouverneur, compromis, diplomatie et danger perçu",
+      "description": "Gouverneur de Tsuyo lors des négociations pré-Kakusei, futur fondateur de Teikoku ; diplomatie et danger perçu",
       "importance": 9.5
     },
     {
       "target": "hattori-shizuka",
       "name": "Hattori Shizuka",
-      "description": "Impératrice, interlocutrice sur les visions et autorité à ménager",
+      "description": "Impératrice de l'ancien Empire Hattori ; visions et autorité à ménager",
       "importance": 9.2
     },
     {
@@ -123,7 +123,7 @@
     {
       "target": "hattori-chizue",
       "name": "Hattori Chizue",
-      "description": "Enfant accompagnée et figure impériale tardive",
+      "description": "Enfant accompagnée avant le Kakusei, puis reine du royaume de Kumo",
       "importance": 8.5
     },
     {
@@ -135,7 +135,7 @@
     {
       "target": "kitto-kyoko",
       "name": "Kitto Kyoko",
-      "description": "Échange post-Kakusei, soins à Kohana, clémence et recherche de la Prêtresse",
+      "description": "Commandante de Teikoku ; échange post-Kakusei, soins à Kohana, clémence et recherche de la Prêtresse",
       "importance": 9
     },
     {
@@ -278,11 +278,10 @@
       ]
     },
     {
-      "label": "Empire",
+      "label": "Empire Hattori et royaume de Kumo",
       "targets": [
         "hattori-masashi",
         "hattori-kuraso",
-        "hidetakadan-borodari",
         "hattori-shizuka",
         "hattori-ashura",
         "hattori-aiko",
@@ -302,11 +301,17 @@
       ]
     },
     {
+      "label": "Tsuyo et Teikoku",
+      "targets": [
+        "hidetakadan-borodari",
+        "kitto-kyoko"
+      ]
+    },
+    {
       "label": "Diplomatie",
       "targets": [
         "uzumaki-kimino",
         "kitto-nami",
-        "kitto-kyoko",
         "chikara-seishiro",
         "uzumaki-kenshin",
         "kirishitan-utsuro",

@@ -38,7 +38,7 @@ La note moyenne reste visible en haut de la fiche, l'évaluation détaillée en 
 - Les ères sont des phases narratives, non des années obligatoirement distinctes. Conserver plusieurs ères d'une même année sans dupliquer les points annuels ; respecter le schéma year/historicalYear existant.
 - Vérifier que la somme des RP par ère correspond au corpus étudié et que chaque RP est affecté une fois.
 - Maintenir les courbes psychologiques, schémas, répartition des RP et graphiques idéologiques. Huit axes sur 10 : humanisme, liberté, ordre, loyauté, pragmatisme, radicalisme, transcendance, collectivisme. Les scores sont des interprétations argumentées, pas des faits objectifs.
-- Séparer Kumo et Empire post-Kakusei ; aucune affiliation post-Kakusei déduite automatiquement d'une affiliation passée.
+- Distinguer strictement l'Empire Hattori (ou Empire Kumojin), puissance shinobi pré-Kakusei, et l'Empire de Teikoku fondé par Borodari après le Kakusei à partir de la population civile. Après le Kakusei, Kumo est un royaume, pas un empire. Une relation diplomatique, une dépendance ou une coopération ne constitue pas un ralliement à Teikoku. Aucune affiliation post-Kakusei ne doit être déduite automatiquement d'une affiliation passée ; préciser l'entité et la période dans les groupes relationnels, les profils et les récits.
 
 ## 5. Évaluation narrative
 Utiliser exactement les douze clés de narrative.json :
@@ -63,11 +63,13 @@ Notes sur 10, moyenne arithmétique non pondérée sur douze, arrondie au dixiè
 - Recenser uniquement les techniques utilisées de manière attestée, avec preuve RP/message, attribution exacte, rang et classification ; ne pas recopier une FT entière comme usages attestés. Distinguer armes nommées, techniques et effets non nommés.
 - Ordre D, C, B, A, S, Kinjutsu. Affinités de base : Doton, Futon, Katon, Raiton, Suiton. Mokuton reste une affinité héréditaire Kirishitan. Katon-Hito et Katon Shiro sont des variantes du Katon. Respecter les classifications héréditaires validées. Aucun emoji pour les icônes de techniques.
 - Ne pas réintroduire les utilisateurs/usages dans la vue globale si l'auteur les a retirés. Préserver les preuves internes nécessaires à la vérification.
+- Les fiches techniques individuelles reprennent la navigation de l'encyclopédie : familles, catégories et variantes du Katon. Aucun catalogue global sur leur page d'entrée. Conserver les rubriques d'usages attestés et de connaissances distinctes, les effets visibles dans les cartes, le tri par rang, la recherche et les références RP personnelles. Les fiches de personnages secondaires n'ont pas de fiche technique individuelle.
 
 ## 7. Contrôles bloquants avant livraison
 - [ ] Corpus comparé à l'index ; limites et sources manquantes déclarées.
 - [ ] Tous les RP lus, chaque contribution intégrée et reliée à une référence valide ; couverture par ensemble d'identifiants, pas uniquement par comptage.
-- [ ] Douze sections non vides, pas de titres dupliqués ni de sous-sections artificielles.
+- [ ] Douze sections non vides, pas de titres dupliqués ni de sous-sections artificielles. Chaque ère récente ou nouvelle comporte sa propre introduction narrative avant ses sous-chapitres, avec les enjeux spécifiques de la période. Une date seule ne constitue jamais une introduction. Vérifier également les paragraphes affichés, pas uniquement la présence de descendants.
+- [ ] Aucune méthodologie, note de relecture, indication de JSON/export/HRP ou métadonnée technique dans les pages publiques, y compris les encadrés d'identité, les ères et leurs descriptions. Conserver les incertitudes diégétiques, capacités et références RP ; déplacer les notes de travail vers docs/.
 - [ ] Profil, références, coverage, narrative, ideology, relations et encyclopédie cohérents entre eux.
 - [ ] Ères, années, graphiques et scores contrôlés ; douze justifications individuelles.
 - [ ] Identités, liens, avatars, relations et camps vérifiés.

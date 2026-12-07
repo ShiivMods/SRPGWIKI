@@ -6,13 +6,13 @@ Mikito Tan, Teikoku Daijin et ministre des Sciences de l'Empire, occupe une posi
 
 [[viz:eras]]
 
-Les cinq RPs du compte Tan appartiennent à l'an 8 ou à son voisinage immédiat, par recoupement avec la crise de Kinchū et les huit années écoulées depuis le Kakusei. Les trois ères distinguent des phases narratives d'une même année, non trois années différentes. Les rétrospectives ne constituent pas des scènes supplémentaires.
-
 ### I. La protection du secret
 
 Sur ordre de Kyoko, Saori dérobe un cadavre à la morgue de Kinchū et le remet à Tan dans un bâtiment discret du quartier administratif. La Chikara a reçu une consigne différée et des renseignements précis, mais ignore encore les implications du plan. Cette compartimentation ne relève donc pas de Tan seule : elle prolonge une méthode déjà adoptée par Kyoko. La ministre prend le relais : elle lui demande de s'injecter le produit contenu dans une aiguille fournie par Kyoko afin d'oublier les dix dernières minutes, donc leur rencontre. Elle se tient prête à l'imposer si nécessaire, car elle redoute les interrogatoires impériaux et notamment les genjutsu de Chikara Shirona. Saori hésite, envisage de se défendre, puis accepte. Tan regrette cette contrainte tout en la justifiant par la sécurité de l'opération et de sa partenaire. La réflexion devant son propre reflet révèle que son engagement auprès de Kyoko procède moins d'une confiance ou d'une amitié ordinaire que d'une découverte du monde et du chakra, suivie d'une décision qu'elle considère irréparable. Elle constate qu'elle obéit depuis presque aveuglément. Elle quitte enfin le bâtiment pour poursuivre l'exfiltration du corps : sa destination et la réussite de cette seconde étape ne sont pas racontées. L'identité du cadavre n'est pas donnée dans ce sujet. [Marche Mortuaire](#rp-3627)
 
 ### II. La crise de Kinchū : choisir et arbitrer
+
+L'attaque du train confronte Tan aux conséquences humaines et politiques de la sécurité impériale. Entre sa décision concernant Miyuka et son intervention à l'Assemblée, elle doit arbitrer entre la loyauté envers Teikoku, la protection des anciens shinobis ralliés et la maîtrise des informations sensibles.
 
 #### Une prisonnière à laquelle elle rend le choix
 
@@ -27,6 +27,8 @@ Sa narration admet que l'Empire repose sur des mensonges et que sa propagande re
 Les deux scènes se répondent : Tan désobéit à l'intérêt immédiat de la surveillance impériale en laissant partir Miyuka, puis défend l'Empire en empêchant une mesure qui punirait indistinctement ses alliés. Le mensonge préserve une personne ; le discours officiel vise à préserver un équilibre politique fragile. Rien ne démontre qu'elle soutienne la rébellion.
 
 ### III. Science, héritage et recherche des Kitto
+
+La recherche scientifique se prolonge dans une enquête qui exige de retrouver les savoirs et les héritiers des anciens clans. Tan doit concilier le projet de neutralisation du chakra avec sa dépendance envers ceux qui en connaissent le mieux les mécanismes.
 
 #### De l'hypothèse scientifique à la mission
 
@@ -100,7 +102,7 @@ Les courbes distinguent trois moments d'un même ensemble de convictions : l'acc
 
 ### Autorité et compromis politiques
 
-**Hidetakadan Borodari.** Souverain auquel Tan doit sa position. Elle reconnaît son talent pour s'entourer, son autorité décisionnaire et la solidité de l'administration qu'il a créée. Elle protège son image de sauveur tout en sachant que l'Empire repose sur des mensonges. Le corpus ne donne pas de dialogue direct entre eux : cette fidélité est établie par les déclarations et décisions de Tan, non par une réciprocité affective. Elle reconnaît également ses connaissances personnelles sur le chakra, autrefois surprenantes pour un civil. [L'Assemblée en Crise](#rp-3650) · [En quête d'un Kitto](#rp-3666)
+**Hidetakadan Borodari.** Souverain auquel Tan doit sa position. Elle reconnaît son talent pour s'entourer, son autorité décisionnaire et la solidité de l'administration qu'il a créée. Elle protège son image de sauveur tout en sachant que l'Empire repose sur des mensonges. Aucun dialogue direct entre eux n'est connu : cette fidélité se manifeste dans les déclarations et décisions de Tan, non par une réciprocité affective. Elle reconnaît également ses connaissances personnelles sur le chakra, autrefois surprenantes pour un civil. [L'Assemblée en Crise](#rp-3650) · [En quête d'un Kitto](#rp-3666)
 
 **Akiba Kaïdo.** Ministre des États-Civils, allié institutionnel modéré. Il oppose son veto à la destitution de Tan et soutient le maintien des anciens ninjas impériaux. Il souhaite cependant étendre la chasse aux renégats, contrairement à elle. Tan accepte leur compromis et lui demande de contenir les décisions les plus meurtrières durant son absence. Leur relation repose sur une convergence politique concrète et une dette de faveur, non sur une identité d'opinion. [L'Assemblée en Crise](#rp-3650) · [En quête d'un Kitto](#rp-3666)
 
@@ -110,11 +112,11 @@ Les courbes distinguent trois moments d'un même ensemble de convictions : l'acc
 
 **Kitto Kotaro.** Ancien dôno recherché pour ses connaissances éventuelles et sa capacité à retrouver d'autres Kitto. Tan respecte son choix de vivre en paix mais envisage de mettre à profit son attachement familial. Aucun échange direct entre eux n'apparaît dans les cinq RPs. Elle considère son ancien exil, lorsqu'il a guidé les Kitto hors de Konoha, comme un moyen de retrouver d'autres membres du clan. Il s'agit donc d'une relation recherchée, non d'une alliance établie. [En quête d'un Kitto](#rp-3666) · [Kako ga Egaku Mirai](#rp-3667)
 
-**Miwaku Kohana et Uzumaki Shimazu.** Kohana est une autre fidèle de Kyoko, dont Tan interroge la connaissance réelle des projets. Elle sait que la recherche de Shimazu sert aussi à l'éloigner de sa sœur. Shimazu représente une piste de connaissances, sans rencontre attestée avec Tan dans ce corpus. [Marche Mortuaire](#rp-3627) · [En quête d'un Kitto](#rp-3666)
+**Miwaku Kohana et Uzumaki Shimazu.** Kohana est une autre fidèle de Kyoko, dont Tan interroge la connaissance réelle des projets. Elle sait que la recherche de Shimazu sert aussi à l'éloigner de sa sœur. Shimazu représente une piste de connaissances, sans rencontre attestée avec Tan dans les événements connus. [Marche Mortuaire](#rp-3627) · [En quête d'un Kitto](#rp-3666)
 
 **Chikara Shirona, Chikara Kuro, Gaikotsu Mai et Byakuren Renzō.** Ils apparaissent dans le fonctionnement militaire et sécuritaire qu'elle décrit : le genjutsu de Shirona constitue un risque de révélation des secrets, Kuro est envoyé face aux intrus, Mai et Renzō doivent rendre des rapports. Leur évocation n'établit ni amitié ni hostilité personnelle. [Marche Mortuaire](#rp-3627) · [Le luxe du choix](#rp-3640) · [L'Assemblée en Crise](#rp-3650)
 
-**Kaguya non identifiée.** Tan affirme avoir pris en charge sa capture après avoir réorienté sa garde vers le troisième intrus. Elle annonce un interrogatoire à venir. L'identité précise et les circonstances de l'arrestation ne sont pas établies dans son propre corpus. [Le luxe du choix](#rp-3640) · [L'Assemblée en Crise](#rp-3650)
+**Kaguya non identifiée.** Tan affirme avoir pris en charge sa capture après avoir réorienté sa garde vers le troisième intrus. Elle annonce un interrogatoire à venir. L'identité précise et les circonstances de l'arrestation ne sont pas établies dans son parcours. [Le luxe du choix](#rp-3640) · [L'Assemblée en Crise](#rp-3650)
 
 ## Capacités et compétences
 
@@ -134,7 +136,7 @@ Elle siège parmi les cinq ministres désignés par Borodari, aux côtés de mag
 
 ### Le miroir et la dissimulation
 
-Le miroir de Marche Mortuaire est le motif le plus révélateur du corpus. Tan s'interroge sur la loyauté des autres avant que son propre reflet ne lui rappelle qu'elle partage leur situation. Le regard extérieur porté sur l'entourage de Kyoko devient une interrogation intérieure, interrompue au moment où elle revient à son devoir. La raison profonde de son engagement est volontairement laissée dans l'ombre. Le sceau des Sciences et sa réputation d'humilité auprès des soldats lui confèrent une légitimité dont elle sait également se servir pour dissimuler ses actes. [Marche Mortuaire](#rp-3627) · [Le luxe du choix](#rp-3640) · [En quête d'un Kitto](#rp-3666)
+Le miroir de Marche Mortuaire est un motif révélateur de son parcours. Tan s'interroge sur la loyauté des autres avant que son propre reflet ne lui rappelle qu'elle partage leur situation. Le regard extérieur porté sur l'entourage de Kyoko devient une interrogation intérieure, interrompue au moment où elle revient à son devoir. La raison profonde de son engagement est volontairement laissée dans l'ombre. Le sceau des Sciences et sa réputation d'humilité auprès des soldats lui confèrent une légitimité dont elle sait également se servir pour dissimuler ses actes. [Marche Mortuaire](#rp-3627) · [Le luxe du choix](#rp-3640) · [En quête d'un Kitto](#rp-3666)
 
 ### Le sabre et le veto
 
@@ -160,7 +162,7 @@ Son intervention dans l'évasion de Miyuka et la crise qui suit donne une porté
 
 La recherche de Kotaro reste ouverte, de même que celle de Shimazu confiée à Kohana. La maîtrise du Shōmetsu Kekkei Genkai, son existence effective, sa transmission et les résultats des expériences sur le métal ne sont pas résolus. Il n'est pas établi que Tan ait rencontré Kotaro ou que les enfants de ce dernier aient subi une pression. [En quête d'un Kitto](#rp-3666) · [Kako ga Egaku Mirai](#rp-3667)
 
-La destination du cadavre récupéré par Saori, le résultat de l'interrogatoire de la Kaguya capturée et les conséquences de la décision de laisser partir Miyuka ne sont pas racontés dans le corpus de ce compte. L'ancienne identification erronée de Kimino menace politiquement le département des Sciences, sans que le rôle précis de Tan soit démontré. [Marche Mortuaire](#rp-3627) · [Le luxe du choix](#rp-3640) · [L'Assemblée en Crise](#rp-3650)
+La destination du cadavre récupéré par Saori, le résultat de l'interrogatoire de la Kaguya capturée et les conséquences de la décision de laisser partir Miyuka ne sont pas racontés dans les événements connus. L'ancienne identification erronée de Kimino menace politiquement le département des Sciences, sans que le rôle précis de Tan soit démontré. [Marche Mortuaire](#rp-3627) · [Le luxe du choix](#rp-3640) · [L'Assemblée en Crise](#rp-3650)
 
 Les motifs intimes de son ralliement restent partiellement tus, tout comme l'évolution de la santé de Kyoko et la capacité de Tan à préserver ses principes au sein d'un Empire plus dur envers les renégats. [Marche Mortuaire](#rp-3627) · [En quête d'un Kitto](#rp-3666)
 

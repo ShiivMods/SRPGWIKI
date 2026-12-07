@@ -12,6 +12,8 @@ Les crises des masques rouges, les conflits autour de Kazuna et Raiko, la diplom
 
 ### Aux origines de l'obéissance
 
+L'expérience des violences infligées aux autres clans et les fractures de sa propre famille éclairent la conception de la fidélité que Hidemi développera. Elle apprend à dissocier le service de Kumo de l'obéissance aveugle aux liens du sang.
+
 #### L'extermination et la première confrontation des fidélités
 
 Lors d'une ancienne opération menée avec Hattori Masashi et Hattori Buichi, Hidemi accompagne les combattants chargés d'exécuter des ordres d'extermination. Le récit la présente déjà comme Chuunin et comme une stratège qui monte en grade grâce à son intelligence. Elle reproche à Masashi sa volonté d'épargner les survivantes, estimant que la pitié d'aujourd'hui peut devenir le danger de demain.
@@ -25,6 +27,8 @@ Bien plus tard, Hidemi explique à Genichi que sa mère a donné naissance à un
 Ce secret familial donne un éclairage particulier à ses futurs discours sur la génétique, les institutions et la nécessité de dissimuler certaines personnes pour les préserver. Elle connaît intimement le pouvoir que les normes du clan exercent sur une famille. [Une visite intempestive](#rp-855)
 
 ### L'ascension de l'intendante
+
+En accédant aux responsabilités d'intendante, Hidemi construit une autorité fondée sur l'évaluation des individus et la sélection de leurs capacités. La menace représentée par Buichi et la formation de Genichi montrent que le contrôle des hommes constitue pour elle un enjeu politique central.
 
 #### Une fonction construite par l'examen des hommes
 
@@ -57,6 +61,8 @@ Avec l'aide de Miwaku Chihiro, elle travaille sur les capacités d'imitation et 
 Sa formation élémentaire obéit à la même logique. Ayant identifié le Raiton de Genichi, elle l'amène auprès de Buichi, dont elle reconnaît la maîtrise de cette affinité. Les difficultés de la rencontre l'amènent à reprendre elle-même l'apprentissage, à lui expliquer les oppositions élémentaires, à utiliser le vent pour lui montrer les limites de ses attaques et à insister sur l'analyse. Elle lui rappelle que son appartenance au corps militaire prévaut sur la fierté de son clan. Elle valorise la possibilité d'associer des capacités contradictoires et de recourir à des alliés improbables. [Une étrange spécialité](#rp-495) [Appréhension d'une affinité](#rp-501)
 
 ### Le renseignement et les crises intérieures
+
+Les crises internes de Kumo donnent au renseignement une place croissante dans l'exercice de son pouvoir. La disparition prochaine de Chihiro, les Masques rouges et les difficultés de Genichi l'amènent à conjuguer surveillance, transmission et opposition aux ambitions concurrentes.
 
 #### Chihiro et l'obligation de continuer
 
@@ -92,6 +98,8 @@ Le désaccord est important : Hidemi ne souhaite pas nécessairement renverser M
 
 ### Une puissance menacée de l'extérieur
 
+Au-delà des tensions internes, Hidemi doit répondre aux menaces militaires et économiques qui fragilisent Kumo. La récupération de Chizue, le sort des prisonniers et les représailles contre les puissances étrangères montrent les différentes formes de la protection qu'elle entend organiser.
+
 #### Une femme en dehors du bureau
 
 Au cours d'une fête estivale, Hidemi se montre alcoolisée, plaisante avec Miwaku Niatari et lui demande ce qu'elle souhaite pour son avenir. Elle porte un toast à Kumo, mais ne s'exprime plus avec la maîtrise et la distance caractéristiques de son travail. La scène ne constitue pas un changement d'allégeance ; elle révèle la possibilité d'une sociabilité que les missions habituelles lui laissent peu de temps d'exercer. [La fête de la première nuit d'été](#rp-963)
@@ -124,6 +132,8 @@ Son travail n'est pas limité à la guerre. Lors d'une audience accordée au mar
 
 ### Former et discipliner
 
+La formation et la discipline deviennent des outils de stabilisation de l'ancien Empire Hattori. Hidemi oppose à la clémence de Masashi une conception plus exigeante de la neutralisation des menaces, tandis que son rapport à Kazuko révèle une volonté de transmettre qui dépasse la simple coercition.
+
 #### Kazuna, la rivalité et les limites de la clémence
 
 Hidemi demande explicitement à Masashi la mort de Hattori Kazuna, qu'elle soupçonne de chercher à fédérer de nouveau des opposants. Elle reconnaît la politique de stabilisation du Raikage mais estime qu'elle ne peut suffire si cette femme continue à représenter une menace. Elle promet d'agir en cas de récidive.
@@ -147,6 +157,8 @@ Elle lui expose son jugement sur les cachots et le contrôle de la population, p
 Dans une autre scène, Hidemi retrouve Kazuko en compagnie de Hattori Riku. L'intendante, habituellement si maîtresse de son discours, hésite et lui demande de rester avec elle pour boire quelque chose. La jeune Miwaku accepte. Il s'agit d'une proximité personnelle attestée, dont la nature ne doit pas être prolongée en une relation amoureuse établie sans autre preuve. [Représentation transcendante](#rp-1488) [Coucou, moi c'est Riku](#rp-2259)
 
 ### De la diplomatie à la répression
+
+La mission de la citadelle de Tsuyo expose les limites d'un renseignement insuffisant face aux ambitions civiles de Borodari. De retour aux crises de Kumo, Hidemi continue de sélectionner les individus utiles et de combattre les menaces internes, au prix de nouvelles fractures.
 
 #### Le voyage vers la citadelle
 
@@ -172,6 +184,8 @@ Elle demande à Masashi d'accepter que Raiko disparaisse, tout en expliquant que
 
 ### Traquer les fractures de l'Empire
 
+Les disparitions d'agents et les désertions éprouvent un système reposant sur la maîtrise de l'information. Les recherches autour de Genichi et de Kohana obligent Hidemi à négocier avec d'autres puissances tout en défendant sa conception de la purification de Kumo.
+
 #### Les agents et les disparitions
 
 Une traque infructueuse conduit Hidemi à discuter de nouveau avec Masashi du risque de voir des mouvements adverses exploiter les tensions du clan Miwaku. Elle observe que certaines révoltes semblent se reproduire sous des formes différentes. Elle sollicite Hattori Urushi afin qu'elle se rapproche d'un jeune homme ayant possédé une affinité métallique et gagne sa confiance. Urushi se montre réticente devant la tromperie ; Hidemi lui rappelle que sa première obligation est de ne pas désobéir à l'Empire.
@@ -185,6 +199,8 @@ Hidemi et les jumelles parcourent les régions extérieures à la recherche de d
 Auprès des autorités étrangères, elle présente sa recherche comme une affaire de purification interne à l'Empire et décrit notamment une jeune fille aux yeux vairons et aux cheveux roses, Kohana. Elle accepte une entrevue en échange de la possibilité pour ses partenaires de questionner d'autres interlocuteurs. Dans la discussion avec Rihatsu Harumune, les pratiques impériales sont à leur tour mises en accusation : les moyens de pression, les violences et les meurtres allégués d'une femme et d'un enfant sont évoqués. Hidemi demande des précisions plutôt que de reconnaître immédiatement les faits. L'échange ne permet pas de conclure à l'issue de la recherche. [Un ongle de trop](#rp-2936) [Fouillez-nous si vous osez](#rp-2996) [Dans de beaux draps](#rp-3168)
 
 ### L'épreuve de la guerre
+
+À l'approche du Kakusei, l'intendante doit coordonner une armée dont la cohésion et les ressources sont fragilisées. Les affrontements et les revers militaires révèlent les limites d'un pouvoir qui avait longtemps prétendu anticiper et maîtriser les menaces.
 
 #### Réorganiser une puissance fragilisée
 
@@ -209,6 +225,8 @@ Lorsque les ennemis affluent, elle donne l'ordre de se regrouper et de repousser
 Blessée à l'épaule, elle voit le groupe repousser temporairement les assaillants. Le retour apparent des forces ennemies, dont les corps ont disparu, remet toutefois en cause le résultat du combat. L'affrontement demeure ouvert. [L'Instinct de l'ombre : L'Épreuve d'Hidemi](#rp-3577)
 
 ### Le service devenu conditionnel
+
+Après le Kakusei, Hidemi n'occupe plus la position d'autorité qui structurait son existence. Sa rencontre avec Manjiro montre qu'elle conserve ses capacités de jugement et de traque, mais qu'elle n'accorde désormais sa coopération à Teikoku que lorsqu'elle y trouve un intérêt.
 
 #### Une ancienne intendante devenue traqueuse
 
@@ -332,7 +350,7 @@ Sa compétence la plus constante demeure l'exploitation des informations. Elle i
 
 Hidemi appartient à Kumo et porte le nom Hattori. Elle est présentée comme Chuunin dans le flashback ancien, dont la date demeure incohérente. Elle exerce ensuite pendant de nombreuses années la fonction d'intendante du Raikage. Ses responsabilités documentées couvrent le renseignement, l'attribution des missions, la formation, la surveillance des prisonniers, la diplomatie et des opérations militaires. Elle rend compte à Masashi puis à Shizuka selon les situations.
 
-Dans la dernière scène, elle est appelée ancienne intendante et traqueuse. Elle dispose d'hommes sur un navire et coopère avec l'Empire sous conditions. L'appartenance Kumo est conservée conformément à sa fiche fournie ; aucun changement administratif non documenté n'est ajouté. Son nindô n'est pas renseigné.
+Dans la dernière scène, elle est appelée ancienne intendante et traqueuse. Elle dispose d'hommes sur un navire et coopère avec l'Empire sous conditions. Elle demeure liée à Kumo, sans que cette coopération ponctuelle avec Teikoku constitue un changement d'allégeance.
 
 ## Symbolisme et construction narrative
 

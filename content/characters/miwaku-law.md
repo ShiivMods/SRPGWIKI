@@ -8,8 +8,6 @@ Sa trajectoire n'est ni celle d'un loyaliste sans réserve ni celle d'un désert
 
 [[viz:eras]]
 
-Les âges en flashback permettent une chronologie relative ; les années sont estimées à partir des scènes communes à Kazuko. Le profil fourni confirme 27 ans à l'an 8 ; les âges en flashback sont donc compatibles avec les estimations de -6 à 0, sans constituer une datation exacte des événements.
-
 ### L'enfance et la liberté rêvée
 
 Law sculpte des kunai en bois pour contourner son allergie aux métaux. Reika éprouve brutalement leur solidité, puis l'invite à manger. Le garçon répond aux provocations par l'humour et tient à sa dignité plutôt qu'à la valeur marchande de ses créations. [T'es qui toi ? Une vieille femme ?](#rp-1447)
@@ -234,7 +232,7 @@ La réciprocité doit être distinguée de l'importance subjective : Hiroo manif
 
 Le Kinton est explicitement déclaré dans les scènes de capture, d'évasion et de combat. Sa maîtrise est compatible avec une allergie au contact du métal : produire ou déplacer du métal par chakra ne prouve pas une disparition de cette allergie. Le Raiton apparaît dès la convocation et lors de la revanche contre les bandits. Les bandelettes Miwaku, armes et shuriken complètent une pratique qui privilégie mobilité et contrôle de l'adversaire.
 
-Les déclarations recensées incluent Sakyoukai no Jutsu (B), Sumitomo no Jutsu, Satetsu no Suna, Dangan no Jutsu, Raisaku no Jutsu, Sutorippu janpu no Jutsu, Rianahoippu no Jutsu, ninjato, maîtrise du shuriken, shuriken camouflé, Cartes informatives et Méditation salvatrice. Les effets effectivement réalisés doivent être distingués des intentions annoncées dans les messages HRP. Les poisons d'Hiroo, les blessures de survie et la fatigue grave montrent les limites de ses moyens.
+Les déclarations recensées incluent Sakyoukai no Jutsu (B), Sumitomo no Jutsu, Satetsu no Suna, Dangan no Jutsu, Raisaku no Jutsu, Sutorippu janpu no Jutsu, Rianahoippu no Jutsu, ninjato, maîtrise du shuriken, shuriken camouflé, Cartes informatives et Méditation salvatrice. Certaines de ces techniques sont annoncées sans que leur réussite soit établie. Les poisons d'Hiroo, les blessures de survie et la fatigue grave montrent les limites de ses moyens.
 
 ## Appartenances et fonctions
 
