@@ -12,7 +12,7 @@
       "name": "Hattori Haru",
       "importance": 10,
       "type": "Famille",
-      "description": "Fils élevé seul ; son avenir et sa liberté de choix deviennent une priorité."
+      "description": "Fils élevé seul ; son avenir et sa liberté deviennent prioritaires. Il remarque sa mélancolie et cherche à lui apporter du bonheur."
     },
     {
       "target": "hattori-aiko",
@@ -26,14 +26,14 @@
       "name": "Itsuke",
       "importance": 9.1,
       "type": "Confiance",
-      "description": "Garde et domestique de la famille ; initiateur à l'élevage du Tokage, complice d'opérations secrètes."
+      "description": "Garde et domestique de la famille ; organise l'apprentissage du Tokage auprès d'un éleveur, complice d'opérations secrètes."
     },
     {
       "target": "hattori-chizue",
       "name": "Hattori Chizue",
       "importance": 9.5,
       "type": "Loyauté",
-      "description": "Reine dont elle assure la garde et la stabilité politique."
+      "description": "Reine dont elle assure la garde ; conseil exigeant, confiance et projet de restaurer les droits de Kumo."
     },
     {
       "target": "hattori-hidemi",
@@ -96,7 +96,7 @@
       "name": "Kitto Kyoko",
       "importance": 8.8,
       "type": "Alliance",
-      "description": "Alliance tactique et désaccord philosophique sur le chakra, la souveraineté et la légitimité."
+      "description": "Alliance tactique sans confiance réciproque ; désaccord sur le chakra, la souveraineté et la légitimité."
     },
     {
       "target": "hidetakadan-borodari",
