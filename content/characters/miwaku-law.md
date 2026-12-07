@@ -8,7 +8,7 @@ Sa trajectoire n'est ni celle d'un loyaliste sans réserve ni celle d'un désert
 
 [[viz:eras]]
 
-Les âges en flashback permettent une chronologie relative ; les années sont estimées à partir des scènes communes à Kazuko. L'âge actuel n'est pas établi.
+Les âges en flashback permettent une chronologie relative ; les années sont estimées à partir des scènes communes à Kazuko. Le profil fourni confirme 27 ans à l'an 8 ; les âges en flashback sont donc compatibles avec les estimations de -6 à 0, sans constituer une datation exacte des événements.
 
 ### L'enfance et la liberté rêvée
 
@@ -22,9 +22,9 @@ Les repas et entraînements avec Kazuko et Kohana dessinent un foyer affectif. L
 
 ### L'humiliation et l'apprentissage
 
-Convoqué par Hidemi, il est soumis à une épreuve sous menace de mort et confronté à Kioko. Son Raiton et ses armes ne suffisent pas à préserver son intégrité ; le récit ultérieur rattache à cette scène la perte de son pouvoir et son ressentiment. [Garderie ou convocation ?](#rp-1457)
+Convoqué par Hidemi, Law refuse d'être traité comme une arme, même si sa maîtrise du Kinton intéresse l'Empire. Son allergie et son insolence sont exploitées lors de l'épreuve : il utilise notamment Raisaku et des shuriken de bois. Kioko acquiert son affinité ; le témoignage ultérieur de Law attribue à Hidemi l'ordre de cette dépossession sans consentement. Il ne faut pas réduire la scène à un simple échec technique : c'est une atteinte à son identité. [Garderie ou convocation ?](#rp-1457)
 
-Law raconte l'humiliation à Azamuku, nomme Hidemi et formule son désir de vengeance. Le mentor potentiel interroge la responsabilité impériale et le conduit à envisager une formation plutôt qu'une riposte immédiate. [L'éveil de l'enfant](#rp-1981)
+À son réveil, Law pleure, sculpte une effigie de Kioko et décrit à Azamuku la perte forcée du Kinton. Il veut tuer celle qui lui a pris son don, se souvient du nom de Hidemi et ne sait pas si l'empereur a donné l'ordre. Il rejette d'abord la compassion de son interlocuteur, puis avoue être perdu et sollicite son enseignement. Il veut défendre les siens sans aggraver la persécution de son clan ; à ce stade il en exclut Hattori et prisonniers. [L'éveil de l'enfant](#rp-1981)
 
 Azamuku éprouve sa ponctualité, son observation, son endurance et son aptitude à obéir. Law révèle ses compétences de lancer, le sabre paternel et son amitié avec Kazuko ; sa formation passe par le travail concret plutôt que la seule puissance. [A la recherche du Miwaku](#rp-2066)
 
@@ -34,7 +34,7 @@ Isolé en montagne, Law construit un abri, affronte la faim et les animaux, se b
 
 De retour chez son maître absent, Law tente de remettre la maison en état. Nobuhisa lui offre un interlocuteur et une aide matérielle ; la perte du logement rend manifeste la fragilité de cette seconde chance. [Retour à la maison](#rp-2278)
 
-En attendant Kazuko et Kohana, Law est abordé par Hattori Kazuki. Cette brève rencontre rattache son quotidien adolescent aux contacts avec le clan dominant sans établir une alliance durable. [Bien avant cet incident...](#rp-3013)
+Au printemps, Law attend Kazuko et Kohana. Hattori Kazuki l'aborde ; Law répond à son prénom sans donner son nom clanique et l'invite à discuter. Cette courte rencontre montre son goût de la provocation et sa prudence dans les contacts avec les Hattori. [Bien avant cet incident...](#rp-3013)
 
 ### Le refuge et les premières responsabilités
 
@@ -44,11 +44,11 @@ Nobuhisa accompagne Law chercher la verrerie du bar. La rencontre avec les artis
 
 Une course liée à son travail tourne à la poursuite et à la capture par des bandits. Ligoté, blessé et humilié, Law doit mobiliser ses bandelettes ; la volonté de prouver sa valeur le confronte aux conséquences de son imprudence. [L'intrépide stupidité de la jeunesse...](#rp-2622)
 
-Law reprend la piste de la marchandise et de ses agresseurs, malgré ses blessures. Le Raiton et le ninjato attestés accompagnent une contre-attaque où la réparation de l'échec et le désir de revanche se confondent. [Je vais me les faire... je le jure !](#rp-2705)
+Law s'évade, traque ses agresseurs et récupère la marchandise. Il utilise notamment Raisaku et un ninjato. Sa vengeance va jusqu'à souhaiter une mort douloureuse à son adversaire ; il regagne ensuite le bar. Le texte ne permet pas de généraliser cette violence à l'ensemble des ennemis qu'il rencontrera. [Je vais me les faire... je le jure !](#rp-2705)
 
 ### Lewis et la protection du clan
 
-Face à Kaiya, Law se montre provocateur et difficile à convaincre. Ses bandelettes lui servent dans l'échange ; la défiance envers les identités revendiquées ne s'efface pas devant une rencontre qui pourrait pourtant devenir utile. [Une Hattori ? Mais bien sûr !](#rp-2801)
+Law propose à Kaiya de l'aider et de rapporter ses affaires dans le quartier Kaguya, malgré son hostilité initiale. Il refuse une dette en retour et dit considérer les Kirijins de Kumo comme ses confrères, sans distinction de clan. Cette déclaration marque une évolution majeure par rapport à son rejet des prisonniers dans le RP 1981. Il lui conseille de rester en sécurité et envisage de lui rendre visite ; son humour n'annule pas sa sincérité. [Une Hattori ? Mais bien sûr !](#rp-2801)
 
 Le bar accueille Fusamune. Law maîtrise davantage le service et la courtoisie, observe les réactions du Hattori et les tensions du quartier. Le lieu devient un espace de contact entre groupes sociaux plutôt qu'un simple refuge. [Bienvenu au O Bar'Hik ! [rp ouvert à tous]](#rp-2785)
 
@@ -64,7 +64,7 @@ Soshi rencontre Lewis dans le bar. L'échange laisse Law perplexe et réservé, 
 
 Law retrouve Kazuko et évoque leurs années d'entraînement et Kohana. La nostalgie se heurte aux nouvelles inquiétantes et à l'interruption de leur intimité par Tomi-san : le clan et la protection des proches prennent le pas sur l'insouciance. [Une terrible nouvelle](#rp-3006)
 
-Soshi sollicite une aide dans un contexte où Ashura intervient également. Law paraît froid mais lui remet discrètement des indications pour joindre l'Okasan. Il sépare l'apparence publique de l'assistance effective. [Trouver des alliés…](#rp-3037)
+Soshi sollicite une aide dans un contexte où Ashura intervient. Law prend la commande, déclare les Cartes informatives et paraît froid, mais glisse discrètement dans la bretelle de Soshi un billet : bâtiment Kage, Okasan, deux jours, soleil haut. Il sépare l'apparence publique de l'assistance effective. [Trouver des alliés…](#rp-3037)
 
 Suivi dans les ruelles, Law conduit Hiroo au bar en dissimulant sa méfiance derrière la politesse. Willston et lui évoquent la décadence du quartier, les Miwaku et la domination Hattori. Le contact avec le Limier prépare une relation de mentorat encore conflictuelle. [Je ne m'y attendais pas...](#rp-2972)
 
@@ -72,13 +72,13 @@ Law tente d'intercepter Hiroo dans les bâtiments industriels au moyen de câble
 
 Après la capture, les négociations et les explications réorientent le conflit vers une opération de sauvetage. Law met ses contacts, sa connaissance de Kumo et son apparence de jeune prisonnier au service du plan. Hiroo devient un partenaire indispensable plutôt qu'un simple adversaire. [La suite de l'opération...](#rp-3120)
 
-Willston, joué dans les messages attribués au compte Law, reçoit Hiroo et facilite le contact avec l'Okasan autour des captifs. La scène distingue le réseau du bar et les décisions du mentor des actes personnels de Law. [Prise de contact](#rp-3167)
+Willston, incarné dans les cinq interventions attribuées au compte Law, reçoit Hiroo, facilite le contact avec l'Okasan autour des captifs et attend le messager. Aïko participe également à l'échange. Law est absent : cette scène documente son réseau, non une action personnelle de sa part. [Prise de contact](#rp-3167)
 
 Law se défait de ses liens malgré les brûlures dues au métal, utilise son Kinton et participe à l'évacuation. Il prend en charge une enfant et reconnaît devant Kazuko ne pas savoir sauver un camarade ; la protection réelle exige des choix et des limites. [Un sauvetage périlleux](#rp-3216)
 
 ### Le retour au service impérial
 
-Trois ans après avoir déjoué les desseins d'Ashura avec les Miwaku, Law assiste à la scène de l'Impératrice et du détenu. Son attention envers Shizuka annonce un rapport au pouvoir distinct de sa haine de Hidemi. [Rédemption ou damnation ?](#rp-3296)
+À dix-huit ans, Law observe la scène de l'Impératrice et du détenu. Il ignore la raison de cette libération, craint les conséquences pour son clan et envisage de transmettre ses inquiétudes aux Miwaku. Il associe alors encore la présence de Shizuka à un danger possible ; son admiration ultérieure n'est pas à projeter rétrospectivement sur cette scène. [Rédemption ou damnation ?](#rp-3296)
 
 ### La guerre et la loyauté mise à l'épreuve
 
@@ -88,11 +88,11 @@ Engagé auprès de l'Impératrice, Law veut démontrer sa maturité à Hidemi sa
 
 Avec Hiroo, il rencontre Kaguya Shin. Il reconnaît dans ce garçon une image de sa propre jeunesse, tente de modérer la confrontation et l'aide discrètement tout en participant à sa conduite vers la zone industrielle. [L'enfant voleur !](#rp-3328)
 
-La liste de Kaguya à rassembler ravive son impuissance. Law masque ses émotions, envisage que les prisonniers soient des otages et redoute une mission sacrificielle. Son désaccord avec la hiérarchie converge avec celui d'Hiroo. [Mission Impériale](#rp-3334)
+Law accompagne Hiroo et Shin dans le rassemblement des Kaguya. Il dissimule l'impuissance éprouvée devant les captifs derrière un visage impassible et moqueur. Il préfère explicitement Shizuka à Masashi, la jugeant plus stratégique et conciliante. Il propose d'escorter les captifs, mais Nokutisu l'interrompt et refuse toute discussion. L'échange oppose fidélité au pays, protection des prisonniers et obéissance au chef de mission. [Mission Impériale](#rp-3334)
 
 Law et Hiroo contestent la conduite de Nokutisu et tombent dans un affrontement avec ses subalternes. Séparé de son mentor, Law déploie son Kinton mais subit de graves blessures. Hiroo le retrouve à la limite de ses forces ; l'audace a cette fois un coût presque fatal. [Allons, menons nos hommes aux bataillons !](#rp-3361)
 
-Après dix jours d'inconscience, Law retrouve Hiroo et refuse de le laisser assumer seul les conséquences de la désertion. Il affirme rester fidèle à son pays tout en voulant libérer les Kaguya. Shina, Atsuro, Hidemi et Kioko entrent dans la situation ; son ancienne humiliation resurgit. Les derniers messages des partenaires ne démontrent pas une issue définitive pour Law. [Sauvé ?](#rp-3391)
+Après dix jours d'inconscience, Law retrouve Hiroo et sourit en constatant son attachement. Le mentor lui annonce leur désertion et lui propose de se mettre seul à l'abri. Law refuse et veut réparer ses erreurs, sauver Hiroo et libérer les prisonniers Kaguya sans renier Kumo. Il dit accorder à Hiroo la plus grande considération après l'Okasan. L'arrivée de Shina, sœur de Nokutisu, puis de Hidemi et Kioko réactive sa peur et sa colère : il se rappelle que Kioko lui a volé son premier baiser et son don sous le regard de Masashi. Hiroo le protège de l'attaque ; Law, toujours gravement blessé, l'avertit de se méfier de Kioko. Son sort ultérieur reste inconnu. [Sauvé ?](#rp-3391)
 
 ## Personnalité
 
@@ -122,7 +122,7 @@ L'entraînement de survie, la poursuite des bandits et la confrontation militair
 
 La liberté est centrale dès le rêve des oiseaux. L'ordre est d'abord vécu comme contrainte, puis comme discipline utile chez ses mentors. La loyauté se déplace des figures proches vers une articulation plus complexe entre clan, patrie et autorité choisie. Son collectivisme est surtout ancré dans les Miwaku et les personnes dont il souhaite éviter la captivité.
 
-L'humanisme progresse lorsque l'expérience de l'humiliation devient un motif de protection d'autrui, notamment lors du sauvetage et de la rencontre avec Shin. Le pragmatisme apparaît dans l'usage des contacts du bar et les messages discrets ; il reste limité par le désir de revanche et les décisions dangereuses. Le radicalisme culmine dans le projet de vengeance et réapparaît face à Nokutisu, sans se confondre avec une volonté constante de destruction. La transcendance n'est pas suffisamment documentée pour être notée. Les valeurs sont interprétatives ; deux phases de l'an -5 ne constituent pas deux années différentes.
+L'humanisme progresse lorsque l'expérience de l'humiliation devient un motif de protection d'autrui. À 14 ans, Law exclut encore Hattori et prisonniers du cercle des siens (1981). À 15 ans, il explique à Kaiya que les Kirijins de Kumo sont ses confrères (2801). Cette extension concrète du cercle de solidarité prépare le sauvetage puis la protection de Shin. Le pragmatisme apparaît dans l'usage des contacts du bar et les messages discrets ; il reste limité par le désir de revanche et les décisions dangereuses. Le radicalisme culmine dans le projet de vengeance et réapparaît face à Nokutisu, sans se confondre avec une volonté constante de destruction. La transcendance n'est pas suffisamment documentée pour être notée. Les valeurs sont interprétatives ; deux phases de l'an -5 ne constituent pas deux années différentes.
 
 [[viz:contradictions]]
 
@@ -208,13 +208,33 @@ Arrive chez le médecin avec Atsuro ; sa parenté avec l'adversaire inquiète La
 
 Présence associée à l'épisode de dépossession dans les souvenirs de Law.
 
+### Hattori Kazuki
+
+Aborde Law au printemps ; celui-ci lui donne son prénom en omettant son clan (3013).
+
+### Hattori Fusamune
+
+Client du bar ; leur échange illustre le professionnalisme acquis par Lewis (2785).
+
+### Hattori Urushi
+
+Law la rassure et lui présente le bar (2834).
+
+### Hattori Rima
+
+Personne à retrouver lors du sauvetage, dont Law reconnaît ne pouvoir assurer seul la protection (3216).
+
+### Hattori Kuraso
+
+Willston est son suppléant selon le souvenir de Law ; Kuraso est associé au sauvetage de Kazuko et Kohana (3391).
+
 La réciprocité doit être distinguée de l'importance subjective : Hiroo manifeste son attachement par le secours et la protection, tandis que la confiance envers Shizuka est surtout exprimée par Law. La proximité avec Kazuko ne démontre pas à elle seule une relation amoureuse. Willston est un personnage de la narration portée par le compte Law : les actions du barman ne sont pas automatiquement celles du jeune ninja.
 
 ## Capacités et compétences
 
 Le Kinton est explicitement déclaré dans les scènes de capture, d'évasion et de combat. Sa maîtrise est compatible avec une allergie au contact du métal : produire ou déplacer du métal par chakra ne prouve pas une disparition de cette allergie. Le Raiton apparaît dès la convocation et lors de la revanche contre les bandits. Les bandelettes Miwaku, armes et shuriken complètent une pratique qui privilégie mobilité et contrôle de l'adversaire.
 
-Les déclarations recensées incluent Sakyoukai no Jutsu (B), Sumitomo no Jutsu, Satetsu no Suna, Dangan no Jutsu, Raisaku no Jutsu, Sutorippu janpu no Jutsu, Rianahoippu no Jutsu, ninjato, maîtrise du shuriken, shuriken camouflé et Méditation salvatrice. Les effets effectivement réalisés doivent être distingués des intentions annoncées dans les messages HRP. Les poisons d'Hiroo, les blessures de survie et la fatigue grave montrent les limites de ses moyens.
+Les déclarations recensées incluent Sakyoukai no Jutsu (B), Sumitomo no Jutsu, Satetsu no Suna, Dangan no Jutsu, Raisaku no Jutsu, Sutorippu janpu no Jutsu, Rianahoippu no Jutsu, ninjato, maîtrise du shuriken, shuriken camouflé, Cartes informatives et Méditation salvatrice. Les effets effectivement réalisés doivent être distingués des intentions annoncées dans les messages HRP. Les poisons d'Hiroo, les blessures de survie et la fatigue grave montrent les limites de ses moyens.
 
 ## Appartenances et fonctions
 
@@ -232,7 +252,7 @@ Law fournit un point de vue interne sur les rapports entre Miwaku et Hattori, le
 
 ## Intrigues en cours
 
-La vengeance contre Hidemi demeure ouverte. Le devenir de Law et Hiroo après leur désertion déclarée, les conséquences de la mission de Nokutisu, la place de Shizuka dans les événements et les relations avec le clan restent à déterminer. Le dernier état personnel atteste des blessures importantes et une volonté de poursuivre ; ni guérison complète ni décès ultérieur ne sont établis.
+La vengeance contre Hidemi et Kioko demeure ouverte. L'évolution de son Kinton, progressivement retrouvé selon son souvenir du RP 3391, ne démontre pas une restitution volontaire de Kioko. Le devenir de Law et Hiroo après leur désertion déclarée, les conséquences de la mission de Nokutisu, la place de Shizuka dans les événements et les relations avec le clan restent à déterminer. Le dernier état personnel atteste des blessures importantes et une volonté de poursuivre ; ni guérison complète ni décès ultérieur ne sont établis.
 
 ## Conclusion
 
