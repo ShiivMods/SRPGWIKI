@@ -1112,12 +1112,19 @@
   ],
   "techniques": {
     "ownDeclarations": 38,
-    "distinctTechniques": 13
+    "distinctTechniques": 13,
+    "addedObservations": 32,
+    "alreadyPresentObservations": 6,
+    "correctedExisting": 6,
+    "newTechniques": 3,
+    "duplicates": 0,
+    "unresolvedTechniqueIds": 0
   },
   "reviewStatus": {
     "status": "Intégration initiale sur dev, à relire",
     "profile": "Âge 39 ans, 173 cm, 59 kg tirés du profil embarqué ; avatars et Nindō à fournir.",
     "editorial": "Dépouillement ciblé des 21 sujets, avec lecture approfondie des scènes structurantes ; lecture analytique continue des 355 messages non certifiée.",
-    "tests": "Build et tests npm non exécutés ; contrôles structurels à compléter."
+    "tests": "Contrôles structurels réussis : 12 sections, 21 contributions, 189 liens RP, 355 identifiants de messages distincts, 165 repères recensés ; validateur de données du Wiki et rendu isolé des trois schémas et des ères réussis. Build global et tests npm non exécutés ; pas de validation globale.",
+    "relationships": "26 relations, 16 liens structurants dans le réseau ; les personnages sans fiche restent textuels. Contrôle structurel des cibles et groupes effectué, existence de toutes les fiches liées non vérifiée indépendamment."
   }
 }
