@@ -1,0 +1,432 @@
+{
+  "links": [
+    {
+      "target": "miwaku-kagero",
+      "name": "Miwaku Kagero",
+      "importance": 10,
+      "description": "Mère biologique, reconnaît Kaya après sa disparition. Le lien se reconstruit malgré l'amnésie, les conflits et le départ de Soshi du foyer. La recherche de Kagero motive les derniers RPs."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 9.9,
+      "description": "Le Cafard, maître violent puis figure affective majeure ; révèle l'incohérence de ses souvenirs, reconnaît ses progrès et exprime son attachement. Sa mort est mentionnée dans Le poids des années."
+    },
+    {
+      "target": "hattori-usagi",
+      "name": "Hattori Usagi",
+      "importance": 9.9,
+      "description": "Papa Lapin, médecin qui la conditionne dans les tunnels et marque son dos. Soshi découvre que son récit d'enfance est faux ; sa mort et le mystère des sceaux restent structurants."
+    },
+    {
+      "target": "red-monkey",
+      "name": "Red Monkey",
+      "importance": 9.8,
+      "description": "Saru, premier compagnon et intérêt amoureux ; elle distingue Saru de Red, souffre de son absence et de son départ. Aucun retour auprès d'elle n'est attesté."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9.7,
+      "description": "Okasan, donne une finalité clanique à son action et la reconnaît comme personne. Les scènes tardives révèlent un trouble affectif chez Soshi et une grande proximité ; aucun couple confirmé."
+    },
+    {
+      "target": "shinayaka-maeda",
+      "name": "Shinayaka Maeda",
+      "importance": 9.4,
+      "description": "Cible de renseignement puis ami et relation ambiguë, marquée par le dévoilement de la couverture, les soupçons et les soins après l'arène. Soshi évoque sa perte ultérieure."
+    },
+    {
+      "target": "hattori-reika",
+      "name": "Hattori Reika",
+      "importance": 9.2,
+      "description": "Hattori blessée que Soshi aide sans paiement ; tendresse et attirance, refuge après la maison close et aide matérielle. L'arc ne confirme pas une union durable."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 9.2,
+      "description": "Autorité opérationnelle, supervise le service après Kazuna, les évaluations et les missions. Soshi redoute son jugement et combat à ses côtés."
+    },
+    {
+      "target": "miwaku-kyoko",
+      "name": "Miwaku Kyoko",
+      "importance": 9.1,
+      "description": "Cadette de Soshi, appelée Kyoko dans les dialogues de Kagero ; cherche à vérifier l'identité de son aînée et porte le traumatisme de sa disparition. Distincte de Kitto Kyoko."
+    },
+    {
+      "target": "miwaku-azamuku",
+      "name": "Miwaku Azamuku",
+      "importance": 8.8,
+      "description": "Agent évalué puis allié contre les projets de Raiko et la menace Kenketsu. Son départ réactive la peur de l'abandon."
+    },
+    {
+      "target": "hattori-kazuna",
+      "name": "Hattori Kazuna",
+      "importance": 8.6,
+      "description": "Cible de l'infiltration au sein de sa maison close ; son pouvoir sur les femmes et Maeda impose à Soshi un rôle qu'elle ne choisit pas."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 8.5,
+      "description": "Commanditaire de la couverture chez Kazuna ; représente le pouvoir de Kumo auquel Soshi a longtemps prêté une loyauté forte."
+    },
+    {
+      "target": "miwaku-kaede",
+      "name": "Miwaku Kaede",
+      "importance": 8.1,
+      "description": "Grand-mère de Soshi, présente dans le foyer retrouvé et dans la reconstruction familiale."
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 8.5,
+      "description": "Adversaire politique et moral ; son projet de prise de contrôle de la pègre conduit Soshi à refuser l'opération, puis à participer à son élimination."
+    },
+    {
+      "target": "hattori-yomei",
+      "name": "Hattori Yomei",
+      "importance": 8.1,
+      "description": "Responsable lié à l'équipe de la Nouvelle Lune et aux tests de recrutement ; interlocuteur politique envisagé contre la pègre."
+    },
+    {
+      "target": "hattori-takai",
+      "name": "Hattori Takai",
+      "importance": 8,
+      "description": "Coéquipier dans la mission de l'auberge ; couverture de couple préparée lors du recrutement. Pas de romance établie."
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa",
+      "importance": 8,
+      "description": "Allié de circonstance contre Raiko, dont les liens avec Yūhei et la loyauté suscitent ensuite des doutes."
+    },
+    {
+      "target": "miwaku-law",
+      "name": "Miwaku Law",
+      "importance": 7.8,
+      "description": "Recruté pour le rassemblement des Miwaku ; apporte des informations et participe à la mission de sauvetage."
+    },
+    {
+      "target": "miwaku-iwata",
+      "name": "Miwaku Iwata",
+      "importance": 7.5,
+      "description": "Interlocutrice des réunions contre Raiko puis première personne recrutée pour Kazuko ; échange de compétences envisagé."
+    },
+    {
+      "target": "gaikotsu-kioko",
+      "name": "Gaikotsu Kioko",
+      "importance": 7.8,
+      "description": "Homologue élémentaire lors du duel organisé par Hidemi ; rivalité sportive et possibilité d'amitié."
+    },
+    {
+      "target": "hattori-fusamune",
+      "name": "Hattori Fusamune",
+      "importance": 7.7,
+      "description": "Utilisateur du son, partenaire d'entraînement et d'échange de savoirs."
+    },
+    {
+      "target": "hattori-hosoroshi",
+      "name": "Hattori Hosoroshi",
+      "importance": 7,
+      "description": "Propose une affaire familiale ; Soshi négocie une entraide dans son enquête sur les Kenketsu."
+    },
+    {
+      "target": "shinayaka-junichi",
+      "name": "Shinayaka Junichi",
+      "importance": 6.9,
+      "description": "Candidat évalué par Soshi sur ordre de Yomei ; rappelle à Soshi Maeda."
+    },
+    {
+      "target": "hattori-ashura",
+      "name": "Hattori Ashura",
+      "importance": 7,
+      "description": "Confrontation au quartier des plaisirs ; ses agissements nourrissent le renseignement fourni à Kazuko."
+    },
+    {
+      "target": "hattori-yuhei",
+      "name": "Hattori Yūhei",
+      "importance": 7.3,
+      "description": "Intervient dans la mission Raiko, le tue et emporte Nobuhisa, contrari­ant le projet d'autonomie clanique."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille",
+      "targets": [
+        "miwaku-kagero",
+        "miwaku-kyoko",
+        "miwaku-kaede"
+      ]
+    },
+    {
+      "label": "Mentorat / famille choisie",
+      "targets": [
+        "miwaku-genichi"
+      ]
+    },
+    {
+      "label": "Mentorat / traumatisme",
+      "targets": [
+        "hattori-usagi"
+      ]
+    },
+    {
+      "label": "Amour / perte",
+      "targets": [
+        "red-monkey"
+      ]
+    },
+    {
+      "label": "Loyauté / attirance",
+      "targets": [
+        "miwaku-kazuko"
+      ]
+    },
+    {
+      "label": "Amitié / attirance",
+      "targets": [
+        "shinayaka-maeda"
+      ]
+    },
+    {
+      "label": "Amitié / intimité",
+      "targets": [
+        "hattori-reika"
+      ]
+    },
+    {
+      "label": "Hiérarchie / loyauté",
+      "targets": [
+        "hattori-hidemi"
+      ]
+    },
+    {
+      "label": "Équipe / politique",
+      "targets": [
+        "miwaku-azamuku"
+      ]
+    },
+    {
+      "label": "Conflit / couverture",
+      "targets": [
+        "hattori-kazuna"
+      ]
+    },
+    {
+      "label": "Hiérarchie",
+      "targets": [
+        "hattori-masashi"
+      ]
+    },
+    {
+      "label": "Conflit",
+      "targets": [
+        "miwaku-raiko",
+        "hattori-ashura"
+      ]
+    },
+    {
+      "label": "Hiérarchie / alliance",
+      "targets": [
+        "hattori-yomei"
+      ]
+    },
+    {
+      "label": "Équipe",
+      "targets": [
+        "hattori-takai"
+      ]
+    },
+    {
+      "label": "Alliance / méfiance",
+      "targets": [
+        "miwaku-nobuhisa"
+      ]
+    },
+    {
+      "label": "Clan / équipe",
+      "targets": [
+        "miwaku-law"
+      ]
+    },
+    {
+      "label": "Clan / alliance",
+      "targets": [
+        "miwaku-iwata"
+      ]
+    },
+    {
+      "label": "Rivalité / amitié",
+      "targets": [
+        "gaikotsu-kioko"
+      ]
+    },
+    {
+      "label": "Apprentissage",
+      "targets": [
+        "hattori-fusamune"
+      ]
+    },
+    {
+      "label": "Alliance conditionnelle",
+      "targets": [
+        "hattori-hosoroshi"
+      ]
+    },
+    {
+      "label": "Évaluation",
+      "targets": [
+        "shinayaka-junichi"
+      ]
+    },
+    {
+      "label": "Conflit politique",
+      "targets": [
+        "hattori-yuhei"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "year": -8,
+      "values": {
+        "Hattori Usagi": 10,
+        "Miwaku Genichi": 9.5,
+        "Red Monkey": 9.5
+      }
+    },
+    {
+      "era": "II",
+      "year": -7,
+      "values": {
+        "Hattori Usagi": 9,
+        "Miwaku Genichi": 9.5,
+        "Red Monkey": 10
+      }
+    },
+    {
+      "era": "III",
+      "year": -6,
+      "values": {
+        "Shinayaka Maeda": 9,
+        "Hattori Reika": 9.2,
+        "Hattori Kazuna": 8.6,
+        "Hattori Hidemi": 9
+      }
+    },
+    {
+      "era": "V",
+      "year": -5,
+      "values": {
+        "Miwaku Kagero": 10,
+        "Miwaku Kyoko": 9.1,
+        "Miwaku Genichi": 9.9,
+        "Miwaku Azamuku": 8.8,
+        "Hattori Hidemi": 9.2,
+        "Miwaku Raiko": 8.5
+      }
+    },
+    {
+      "era": "VI",
+      "year": -4,
+      "values": {
+        "Miwaku Kazuko": 9.2,
+        "Miwaku Genichi": 10,
+        "Miwaku Kagero": 9.5,
+        "Miwaku Law": 7.8
+      }
+    },
+    {
+      "era": "VII",
+      "year": 0,
+      "values": {
+        "Hattori Hidemi": 9.2
+      }
+    },
+    {
+      "era": "VIII",
+      "year": 8,
+      "values": {
+        "Miwaku Kagero": 10,
+        "Miwaku Kazuko": 9.7,
+        "Miwaku Genichi": 9.5,
+        "Red Monkey": 9
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "miwaku-kagero",
+      "label": "Kagero",
+      "category": "Famille",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Mentorat / famille choisie",
+      "x": 442,
+      "y": 118
+    },
+    {
+      "target": "hattori-usagi",
+      "label": "Usagi",
+      "category": "Mentorat / traumatisme",
+      "x": 524,
+      "y": 230
+    },
+    {
+      "target": "red-monkey",
+      "label": "Monkey",
+      "category": "Amour / perte",
+      "x": 524,
+      "y": 370
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Loyauté / attirance",
+      "x": 442,
+      "y": 482
+    },
+    {
+      "target": "shinayaka-maeda",
+      "label": "Maeda",
+      "category": "Amitié / attirance",
+      "x": 310,
+      "y": 525
+    },
+    {
+      "target": "hattori-reika",
+      "label": "Reika",
+      "category": "Amitié / intimité",
+      "x": 178,
+      "y": 482
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Hiérarchie / loyauté",
+      "x": 96,
+      "y": 370
+    },
+    {
+      "target": "miwaku-kyoko",
+      "label": "Kyoko",
+      "category": "Famille",
+      "x": 96,
+      "y": 230
+    },
+    {
+      "target": "miwaku-azamuku",
+      "label": "Azamuku",
+      "category": "Équipe / politique",
+      "x": 178,
+      "y": 118
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "scores": {
+    "Construction du personnage": 9.6,
+    "Cohérence psychologique": 9.5,
+    "Évolution idéologique": 9.3,
+    "Profondeur psychologique": 9.6,
+    "Qualité des relations": 9.6,
+    "Complexité morale": 9.6,
+    "Originalité": 9.3,
+    "Symbolisme": 9.5,
+    "Qualité d’écriture": 8.7,
+    "Intégration au lore": 9.5,
+    "Impact narratif": 9,
+    "Construction de l’arc narratif à ce jour": 9.5
+  },
+  "scoreProvenance": "Évaluation interprétative du corpus disponible selon les douze critères communs, sans bonus lié au nombre de RPs ni pénalité pour une intrigue non conclue.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "Le Caméléon des souterrains",
+      "period": "An -8 (FB, 24 ans)",
+      "description": "Conditionnement d'Usagi, découverte de Saru et formation auprès de Genichi.",
+      "rps": 5
+    },
+    {
+      "id": "II",
+      "label": "L'attente et la perte",
+      "period": "An -7 (FB, 25 ans)",
+      "description": "Projet intime interrompu par la disparition de Saru et la mort du Lapin.",
+      "rps": 1
+    },
+    {
+      "id": "III",
+      "label": "Le masque de Kazuna",
+      "period": "An -6 (FB, 26 ans)",
+      "description": "Infiltration, rencontres de Maeda et Reika, abandon de la couverture.",
+      "rps": 7
+    },
+    {
+      "id": "IV",
+      "label": "Retrouver Kaya",
+      "period": "An -5 (FB, 27 ans)",
+      "description": "Retour au service, doute sur l'enfance, famille retrouvée.",
+      "rps": 5
+    },
+    {
+      "id": "V",
+      "label": "Une arme qui choisit ses cibles",
+      "period": "An -5 (FB, 27 ans)",
+      "description": "Équipe clandestine, auberge, conflit avec Raiko et protection des siens.",
+      "rps": 11
+    },
+    {
+      "id": "VI",
+      "label": "La cause des Miwaku",
+      "period": "An -4 (FB, 28 ans)",
+      "description": "Kazuko, recrutement, Genichi, son et sauvetage d'enfants.",
+      "rps": 8
+    },
+    {
+      "id": "VII",
+      "label": "Le Kakusei",
+      "period": "Vers l'an 0 (FB, 32 ans)",
+      "description": "Combats aux côtés de Hidemi face aux Kenketsu.",
+      "rps": 1
+    },
+    {
+      "id": "VIII",
+      "label": "Le droit de vivre",
+      "period": "Vers l'an 8 (40 ans)",
+      "description": "Autonomie à Kumo, visions, recherche de Kagero et maladie.",
+      "rps": 3
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -8,
+      "dateStatus": "probable",
+      "values": {
+        "Dépendance au maître": 10,
+        "Autonomie": 2,
+        "Peur de l'abandon": 7,
+        "Confiance affective": 4,
+        "Détachement moral": 7,
+        "Besoin d'appartenance": 9
+      }
+    },
+    {
+      "era": "II",
+      "year": -7,
+      "dateStatus": "probable",
+      "values": {
+        "Dépendance au maître": 8,
+        "Autonomie": 3,
+        "Peur de l'abandon": 10,
+        "Confiance affective": 3,
+        "Détachement moral": 7,
+        "Besoin d'appartenance": 10
+      }
+    },
+    {
+      "era": "III",
+      "year": -6,
+      "dateStatus": "probable",
+      "values": {
+        "Dépendance au maître": 8,
+        "Autonomie": 5,
+        "Peur de l'abandon": 9,
+        "Confiance affective": 5,
+        "Détachement moral": 8,
+        "Besoin d'appartenance": 9
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Dépendance au maître": 6,
+        "Autonomie": 7,
+        "Peur de l'abandon": 8,
+        "Confiance affective": 7,
+        "Détachement moral": 7,
+        "Besoin d'appartenance": 9
+      }
+    },
+    {
+      "era": "V",
+      "year": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Dépendance au maître": 6,
+        "Autonomie": 8,
+        "Peur de l'abandon": 9,
+        "Confiance affective": 6,
+        "Détachement moral": 9,
+        "Besoin d'appartenance": 9
+      }
+    },
+    {
+      "era": "VI",
+      "year": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Dépendance au maître": 4,
+        "Autonomie": 8,
+        "Peur de l'abandon": 8,
+        "Confiance affective": 8,
+        "Détachement moral": 6,
+        "Besoin d'appartenance": 9
+      }
+    },
+    {
+      "era": "VII",
+      "year": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Dépendance au maître": 4,
+        "Autonomie": 8,
+        "Peur de l'abandon": 7,
+        "Confiance affective": 7,
+        "Détachement moral": 6,
+        "Besoin d'appartenance": 8
+      }
+    },
+    {
+      "era": "VIII",
+      "year": 8,
+      "dateStatus": "probable",
+      "values": {
+        "Dépendance au maître": 2,
+        "Autonomie": 9,
+        "Peur de l'abandon": 6,
+        "Confiance affective": 8,
+        "Détachement moral": 5,
+        "Besoin d'appartenance": 8
+      }
+    }
+  ],
+  "diagrams": {
+    "identite": {
+      "type": "flow",
+      "items": [
+        [
+          "Kaya",
+          "Identité familiale dont les souvenirs lui sont retirés"
+        ],
+        [
+          "Caméléon",
+          "Identité fonctionnelle imposée par Usagi et Kumo"
+        ],
+        [
+          "Soshi",
+          "Prénom et relations derrière les couvertures"
+        ],
+        [
+          "Famille retrouvée",
+          "Reconnaissance sans restitution complète de l'enfance"
+        ],
+        [
+          "Vie choisie",
+          "Accepter la mémoire incomplète et reprendre une quête par choix"
+        ]
+      ]
+    },
+    "contradictions": {
+      "type": "compare",
+      "items": [
+        [
+          "Auberge",
+          "Exécute une mission contre des personnes désignées comme traîtres, sans remords déclarés"
+        ],
+        [
+          "Sauvetage",
+          "Protège les enfants enlevés, auxquels elle s'identifie"
+        ],
+        [
+          "Kumo",
+          "Défend son village malgré les sévices subis"
+        ],
+        [
+          "Empire",
+          "Refuse que le pouvoir impérial détruise son clan ou menace le royaume"
+        ],
+        [
+          "Masque",
+          "Compétence de survie et d'infiltration"
+        ],
+        [
+          "Intimité",
+          "Recherche une reconnaissance qui ne dépend plus de son rôle"
+        ]
+      ]
+    }
+  }
+}

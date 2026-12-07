@@ -1,0 +1,57 @@
+{
+  "id": "miwaku-soshi",
+  "name": "Miwaku Soshi",
+  "aliases": [
+    "Kaya",
+    "Le caméléon de Kumo",
+    "Caméléon"
+  ],
+  "sex": "Féminin",
+  "age": "40 ans",
+  "height": "160 cm",
+  "weight": "48 kg",
+  "clan": "Miwaku",
+  "affiliation": "Kumo · Équipe clandestine · Clan Miwaku · Royaume de Kumo",
+  "affiliationNote": "Empire Hattori pré-Kakusei ; royaume de Kumo sous Shizue après le Kakusei, distinct de Teikoku. Soshi veut empêcher l'Empire de s'emparer d'une capacité menaçant le royaume.",
+  "postKakuseiCamp": "Indépendants",
+  "role": "Ninja intermédiaire, ancienne agente clandestine et Caméléon de Kumo",
+  "lifeStatus": "Vivante, malade dans les derniers RPs de l'export",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 41,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/833/Miwaku_Soshi",
+  "capabilities": [
+    [
+      "Onkyoton",
+      "Kuchi no Jutsu et Shikujiru no Jutsu (C) ; spécialisation Contrôle du son (A). Ouïe développée et effacement des bruits de déplacement attestés."
+    ],
+    [
+      "Doton",
+      "Yurayura no Jutsu et Daunishi no Jutsu (C)."
+    ],
+    [
+      "Suiton",
+      "Kamikari, Teppoudama, KizameTama, Mizuruki et Houmatsu Rappa (C)."
+    ],
+    [
+      "Futon",
+      "Kuuyu, Fushuriken, Fûton Juuki et Shinkûjin (C)."
+    ],
+    [
+      "Kenjutsu",
+      "Ninjato, maîtrise du shuriken, fil ninja et kunai (C), shuriken camouflé (B)."
+    ],
+    [
+      "Talent",
+      "Chakra Enpitsu no Jutsu, déclaré dans plusieurs RPs."
+    ],
+    [
+      "Hérédité et visions",
+      "Vision de Kenketsu, puis réminiscence distinguée d'une vraie vision par le maître du jeu. Elle affirme ne pas maîtriser la métamorphose Miwaku dans Sans racines ; les marques Uzumaki restent inexpliquées."
+    ],
+    [
+      "Renseignement",
+      "Infiltration, couverture, observation et recrutement. Les expériences et la formation d'Usagi ne permettent pas d'attribuer automatiquement d'autres affinités ou pouvoirs."
+    ]
+  ]
+}
