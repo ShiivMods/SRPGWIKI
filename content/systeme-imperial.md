@@ -1,157 +1,91 @@
-L'Empire de Teikoku, établi par Hidetakadan Borodari après le Kakusei, repose sur un pouvoir central impérial et une vaste administration civile. Cette page décrit le système connu à l'an 8, distinct de l'ancien Empire Hattori de Kumo.
+> Au lendemain du Kakusei, un nouvel ordre s'élève dans le Yuukan. Les anciennes puissances shinobis ne sont plus seules à décider du destin des peuples : depuis Kinchū, l'Empire de Teikoku entend placer la société civile au cœur du monde nouveau.
 
-## Organisation du pouvoir
+## La naissance d'un nouvel ordre
+
+Bien avant le Kakusei, Hidetakadan Borodari, alors gouverneur de Tsuyo, cherchait à affranchir les populations civiles de leur dépendance envers les villages militaires. Les guerres entre shinobis avaient longtemps fait des villes et de leurs habitants les victimes de conflits auxquels ils ne prenaient pas part.
+
+Devenu Empereur de Teikoku après la catastrophe, Borodari poursuit cet idéal à travers un État centralisé, doté de ses propres armées et d'une administration civile. La paix, l'unité et le progrès occupent une place essentielle dans le discours impérial. Leur préservation justifie toutefois une surveillance étroite de ceux qui disposent encore du chakra.
+
+## L'Empereur et ses institutions
 
 [[viz:imperial-hierarchy]]
 
-| Institution | Composition connue | Rôle |
-| --- | --- | --- |
-| Pouvoir impérial | Hidetakadan Borodari | Décision suprême et choix des ministres. |
-| Ministères | 5 ministres, aux sphères distinctes | Application de la politique impériale, administration et droit de veto. |
-| Magistrature | Environ 20 magistrats par ministre | Délibération, propositions et votes. |
-| Assemblée Impériale | Plus de 100 personnes | Discussion des lois proposées à l'Empereur. |
-| Forces impériales | Commandement de Kitto Kyoko | Commandement des armées, distinct de la fonction ministérielle. |
+Au sommet de Teikoku règne Borodari. Il conserve le dernier mot sur les décisions de l'Empire et choisit personnellement les cinq ministres auxquels il confie son administration. Chacun dispose d'une certaine liberté dans l'exercice de ses fonctions, tant qu'il demeure au service de la politique impériale.
 
-Les ministres disposent d'une marge de manœuvre dans leurs départements, mais restent chargés d'appliquer les décisions du souverain. L'Assemblée délibère et propose ; elle ne se substitue pas à l'Empereur. Le nombre de magistrats étant approximatif, il ne permet pas de fixer un effectif exact de l'Assemblée.
+L'Assemblée Impériale constitue le lieu de rencontre entre ces ministres et les représentants de la noblesse. Elle permet de débattre des orientations du pays sans retirer au souverain son autorité. Borodari peut également agir de sa propre initiative, sans attendre ses délibérations.
 
-Sources : [L'Assemblée en Crise, composition](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39357) · [En quête d'un Kitto, administration](https://shinobi-rpg.ovh/3666/p1/en-quete-d-un-kitto.html#msg39537).
-
-## L'Empereur
-
-Hidetakadan Borodari, ancien gouverneur de Tsuyo, est le souverain de Teikoku. Il choisit personnellement les ministres et conserve le pouvoir de décision. D'après Tan, il peut agir de sa propre initiative sans attendre les délibérations de l'Assemblée.
-
-La nomination ministérielle repose sur la confiance du pouvoir suprême. Le récit présente la capacité de Borodari à s'entourer de personnes compétentes et fidèles comme l'une de ses grandes qualités. La marge de manœuvre de ces personnes explique l'existence d'alliances et de rivalités au sein du gouvernement.
-
-Tan considère que les fondations de l'Empire pourraient lui permettre de survivre à Borodari, éventuellement sous l'un de ses héritiers. Il s'agit de sa conviction : aucune règle de succession précise n'est établie dans ces scènes.
-
-Sources : [L'Assemblée en Crise](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39367) · [En quête d'un Kitto](https://shinobi-rpg.ovh/3666/p1/en-quete-d-un-kitto.html#msg39537) · [Le luxe du choix](https://shinobi-rpg.ovh/3640/p1/le-luxe-du-choix.html#msg39234).
+À côté du pouvoir civil, les armées impériales placées sous le commandement de Kitto Kyoko assurent la défense du nouvel ordre.
 
 ## Les cinq ministères
 
-### Composition connue en l'an 8
-
-| Sphère | Titulaire connu | Responsabilités attestées |
-| --- | --- | --- |
-| Sciences | Mikito Tan | Recherche scientifique sur le chakra, notamment ; expertise dans les affaires relevant de son département. |
-| États-Civils | Akiba Kaïdo | Reconstruction, gestion et sécurité des villages impériaux ; liaison avec les vassaux. |
-| Ministère non identifié | Non renseigné | Sphère inconnue. |
-| Ministère non identifié | Non renseigné | Sphère inconnue. |
-| Ministère non identifié | Non renseigné | Sphère inconnue. |
-
-Deux des cinq ministères sont identifiés dans les sources exploitées. Les intitulés, titulaires et compétences des trois autres ne sont pas établis. Leur absence de ce tableau ne signifie pas que leurs fonctions sont vacantes.
+Les ministres se partagent les grandes sphères de l'administration. Choisis pour leur compétence et la confiance que leur accorde l'Empereur, ils disposent chacun d'une vingtaine de magistrats. Leur influence s'étend au-delà de leur propre département : réunis en Assemblée, ils peuvent peser sur les grandes décisions politiques de Teikoku.
 
 ### Le département des Sciences
 
-Mikito Tan occupe cette fonction depuis deux ans au moment des RPs de l'an 8, soit une prise de fonction vers l'an 6. Elle était déjà magistrate six ans avant la crise actuelle (vers l'an 2). Une prédécesseuse, non nommée dans ces scènes, avait alors formellement identifié un cadavre présenté comme celui d'Uzumaki Kimino.
+**Ministre : Mikito Tan.**
 
-Le département possède des compétences relatives au chakra. Tan mène des recherches sur ses propriétés et la possibilité d'inhiber les pouvoirs claniques, notamment à partir du métal des mines des Kitto. Ses expériences n'ont fourni que des résultats temporaires assortis d'effets secondaires. La suppression définitive des dons claniques demeure un projet de recherche, non une technologie opérationnelle établie. La narration précise que les avancées impériales sur le chakra ne sont pas entièrement connues du public.
+Ancienne magistrate, Tan accède au ministère des Sciences vers l'an 6. Son ascension est singulière dans une société où la noblesse occupe une place importante dans les affaires publiques.
 
-Le département possède son propre emblème, utilisé comme sceau dans la correspondance. Tan reçoit Chikara Saori au Daireikan, où elle s'entretient aussi avec Kaïdo. Le rôle exact de ce bâtiment dans l'administration reste à préciser.
+La science impériale s'intéresse notamment à l'énergie spirituelle et aux moyens d'en maîtriser les effets. Tan poursuit des recherches sur le métal des anciennes mines Kitto, dont les propriétés permettent d'inhiber temporairement certains pouvoirs. Derrière ces travaux se dessine une ambition plus vaste : rendre possible un monde où les dons claniques ne détermineraient plus la puissance des individus.
 
-Sources : [L'Assemblée en Crise, responsabilité du département](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39368) · [En quête d'un Kitto, sceau et réunion](https://shinobi-rpg.ovh/3666/p1/en-quete-d-un-kitto.html#msg39537) · [projet scientifique](https://shinobi-rpg.ovh/3666/p1/en-quete-d-un-kitto.html#msg39539) · [limites des expériences](https://shinobi-rpg.ovh/3666/p1/en-quete-d-un-kitto.html#msg39541).
+Les recherches restent en cours. Les progrès réalisés ne sont pas tous portés à la connaissance de la population, et les effets secondaires des procédés d'inhibition constituent encore un obstacle.
 
 ### Le département des États-Civils
 
-Akiba Kaïdo, âgé d'une cinquantaine d'années, compte parmi les premiers ministres nommés par Borodari. Le récit le présente comme loyal et réputé incorruptible. Il privilégie la diplomatie à la violence, tout en soutenant une politique ferme envers les anciens shinobis qui n'ont pas prêté allégeance.
+**Ministre : Akiba Kaïdo.**
 
-Ses responsabilités comprennent la reconstruction, l'administration et la sécurité des villages du territoire impérial. Il assure aussi le lien entre le cœur de l'Empire et ses vassaux. Le gouverneur impérial établi à Shinkiri-Jima est un exemple explicitement cité.
+Parmi les premiers ministres choisis par Borodari, Kaïdo veille à la reconstruction, à l'administration et à la sécurité des villages impériaux. Il assure également la liaison entre le pouvoir central et ses vassaux, à l'image du gouverneur de Shinkiri-Jima.
 
-Kaïdo participe aux délibérations générales de l'Assemblée au-delà de son seul portefeuille. Son soutien à Tan lors de la crise de Kinchū illustre le rôle des alliances entre ministres.
-
-Sources : [L'Assemblée en Crise, intervention de Kaïdo](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39368) · [En quête d'un Kitto](https://shinobi-rpg.ovh/3666/p1/en-quete-d-un-kitto.html#msg39537).
+Réputé incorruptible et davantage porté vers la diplomatie que vers la violence, il demeure un défenseur de l'ordre impérial. Sa modération n'exclut pas une politique ferme envers les anciens shinobis qui refusent de se soumettre.
 
 ## Les magistrats
 
-Les magistrats sont généralement élus par les familles nobles de la capitale et d'autres régions. Une vingtaine accompagne chaque ministre. Ils débattent des projets de lois, défendent leurs positions, participent aux votes et peuvent tenter de faire adopter des mesures en l'absence de leur ministre.
+Les familles nobles de Kinchū et des autres régions participent aux affaires de l'Empire à travers l'élection des magistrats. Ces derniers discutent les projets de lois et défendent leurs positions au sein de l'Assemblée.
 
-Le système permet aux familles nobles de prendre part à la vie politique. La narration présente néanmoins cette influence comme encadrée : les rivalités de richesse et de prestige entre familles occupent leurs ambitions sans leur transférer le pouvoir suprême. Les magistrats n'ont pas la même autorité que les ministres, plus directement liés aux orientations de l'Empereur.
+Leur influence s'accompagne de rivalités : prestige, richesse et proximité avec le pouvoir alimentent la compétition entre les familles. L'architecture du système permet ainsi à la noblesse de prendre part à la vie politique, tout en maintenant la primauté de l'Empereur et de ses ministres.
 
-L'élection n'est pas une condition absolue : Mikito Tan, présentée comme issue d'une famille sans sang noble, a accédé à la magistrature sans élection. Ce parcours exceptionnel suscite des contestations de légitimité. Aucun mécanisme général de nomination alternative, aucune durée de mandat et aucun mode précis de scrutin ne sont décrits.
-
-Sources : [L'Assemblée en Crise, élections](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39357) · [contestation de Tan](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39360) · [Marche Mortuaire](https://shinobi-rpg.ovh/3627/p1/marche-mortuaire.html#msg39104).
+L'ascension de Mikito Tan, devenue magistrate sans passer par l'élection, montre que les voies d'accès au pouvoir ne se limitent pas à la naissance. Son parcours demeure néanmoins un sujet de contestation pour certains membres de l'Assemblée.
 
 ## L'Assemblée Impériale
 
-L'Assemblée réunit les cinq ministres et leurs magistrats, soit plus de cent membres. Elle se rassemble plusieurs fois par semaine. Les débats servent notamment à élaborer de nouvelles lois à soumettre à Borodari ; les divergences et les rivalités ralentissent parfois la prise de décision.
-
-La session de crise de l'an 8 montre qu'elle peut siéger en l'absence de plusieurs ministres : seuls Tan et Kaïdo sont présents. Les magistrats cherchent alors à prendre les devants. Cet exemple ne permet pas de déduire une règle générale de quorum.
+Plus de cent personnes composent l'Assemblée, qui se réunit plusieurs fois par semaine. Les propositions de lois y sont débattues, amendées ou soumises au vote. C'est aussi un espace où s'affrontent les intérêts des départements, les ambitions de la noblesse et les différentes conceptions de l'avenir impérial.
 
 ### Le vote et le droit de veto
 
 [[viz:imperial-legislation]]
 
-Un magistrat peut proposer une mesure et solliciter le vote de l'Assemblée. Même lorsqu'une majorité écrasante se prononce en sa faveur, la décision ne devient pas automatiquement une loi.
+L'autorité des ministres constitue un contrepoids aux magistrats. Même soutenue par une majorité écrasante, une proposition peut être bloquée par le veto d'un seul ministre. Elle ne parvient alors pas à l'Empereur.
 
-Le veto d'un seul ministre suffit à empêcher la transmission d'un édit à l'Empereur. En l'absence d'opposition ministérielle, une proposition adoptée peut être portée à la connaissance de Borodari, qui conserve le pouvoir décisionnaire. Ce droit ne doit pas être confondu avec un pouvoir d'annuler un ordre direct de l'Empereur.
+Lorsqu'une proposition adoptée ne rencontre aucune opposition ministérielle, elle peut être soumise à Borodari. Le vote de l'Assemblée ne suffit donc pas à faire naître une loi : la décision finale appartient au souverain.
 
-### Contestation et destitution
+## La puissance impériale
 
-Un magistrat peut demander un vote de destitution, comme le montre la tentative dirigée contre Tan. Kaïdo s'y oppose en apposant son veto. Les accusations de corruption et de diffamation sont présentées comme graves dans la scène.
+Kitto Kyoko commande les armées de Teikoku. Son influence auprès de Borodari s'exerce notamment sur le terrain, où elle incarne la force du nouvel ordre, tandis que les ministres administrent ses institutions civiles.
 
-Le RP n'établit ni les conditions complètes d'une révocation, ni l'autorité compétente pour décider d'une sanction, ni la procédure à suivre en cas de destitution effective.
+La puissance impériale repose, selon Tan, sur trois piliers : le nombre, la technologie et les anciens shinobis ralliés. L'Empire s'appuie ainsi sur les compétences de certains utilisateurs du chakra tout en cherchant à réduire la place de cette énergie dans la société.
 
-Sources : [L'Assemblée en Crise, proposition initiale](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39357) · [veto de Tan et règle légale](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39360) · [veto de Kaïdo et vote du compromis](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39368).
+Depuis Kinchū, les infrastructures relient progressivement les territoires impériaux. Le chemin de fer, qui permet notamment de rejoindre les plaines de Hana, illustre le rôle croissant de la technologie dans un monde autrefois dominé par les capacités shinobis.
 
-## Commandement militaire et administration territoriale
+## La place des anciens shinobis
 
-### Les forces impériales
+Le Kakusei a profondément transformé le regard porté sur les ninjas. Dans le récit public de l'Empire, ils occupent une place centrale parmi les responsables de la catastrophe. La mémoire des guerres et la peur du chakra contribuent à légitimer le pouvoir de Borodari.
 
-Kitto Kyoko commande les armées impériales. Cette fonction doit être distinguée de celle des cinq ministres. Lors de la crise, un magistrat affirme qu'elle n'a aucun droit d'influencer l'Assemblée et qu'elle n'est pas officiellement le bras droit de Borodari. La narration de Tan précise qu'elle remplit partiellement ce rôle dans les faits, notamment sur le terrain.
+Les anciens shinobis ne connaissent cependant pas tous le même sort. Certains servent les armées impériales ; d'autres refusent de prêter allégeance, vivent à l'écart ou rejoignent la rébellion. Leur présence continue d'opposer les défenseurs d'une coexistence sous contrôle aux partisans d'une répression plus radicale.
 
-Son influence personnelle et son autorité militaire ne constituent pas une preuve qu'elle possède un siège ministériel ou un droit de veto. La chaîne de commandement complète et les rapports formels entre l'armée et les départements restent inconnus.
+Tan reconnaît elle-même le poids de la propagande impériale et condamne les représailles contre les civils qui abritent des ninjas. Ces divergences révèlent les tensions qui traversent l'Empire : comment protéger la société civile sans reproduire les violences auxquelles le nouvel ordre prétend mettre fin ?
 
-Les forces impériales comprennent des soldats et des anciens shinobis ralliés. Des senseurs participent à la surveillance de la capitale. Le nombre, la technologie et les shinobis constituent, selon Tan, trois piliers de la dissuasion face à Kumo.
+## La crise de Kinchū
 
-Sources : [L'Assemblée en Crise, commandement et dissuasion](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39362) · [rapports attendus](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39367) · [Le luxe du choix, surveillance](https://shinobi-rpg.ovh/3640/p1/le-luxe-du-choix.html#msg39234).
+En l'an 8, l'attaque du train et l'infiltration de la capitale ébranlent les institutions. Alors que seuls deux des cinq ministres siègent à l'Assemblée, une majorité de magistrats réclame l'exécution des anciens shinobis, y compris ceux qui servent l'Empire.
 
-### Territoires et infrastructures
-
-Kinchū est la capitale où se trouve le centre du pouvoir. Le département des États-Civils assure la liaison avec les vassaux, dont le gouverneur de Shinkiri-Jima. Le chemin de fer réduit fortement les temps de déplacement, facilitant les opérations et les voyages impériaux : Tan et Saori rejoignent ainsi les plaines de Hana depuis la capitale dans la même journée.
-
-La liste complète des provinces, des gouverneurs et des statuts territoriaux n'est pas encore établie.
-
-Sources : [L'Assemblée en Crise](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39368) · [Kako ga Egaku Mirai](https://shinobi-rpg.ovh/3667/p1/kako-ga-egaku-mirai.html#msg39545).
-
-## Politique envers les shinobis
-
-L'ordre post-Kakusei impose des restrictions aux utilisateurs du chakra. Il distingue dans les faits les anciens ninjas ralliés à l'Empire et ceux qui refusent de s'y soumettre. Le régime emploie lui-même des shinobis, notamment pour leur expertise et la dissuasion militaire.
-
-La crise de Kinchū fait apparaître des divergences entre les partisans de l'extermination, ceux d'une traque renforcée des renégats et les responsables qui cherchent à préserver les anciens shinobis pacifiques. Ces positions ne sont pas des partis officiellement constitués : elles sont observables à travers les débats et les actes.
-
-La propagande impériale entretient la responsabilité des shinobis dans le Kakusei. La narration interne de Tan reconnaît que cette représentation est plus accusatrice que ce qu'elle considère comme la vérité, mais qu'elle est politiquement utile pour maintenir l'image de Borodari. Il faut distinguer cette perception interne du récit complet des causes du Kakusei.
-
-Les représailles contre les civils qui abritent d'anciens ninjas sont évoquées par Tan, qui les condamne mais estime ne pas disposer de l'influence nécessaire pour les faire cesser. Le détail des sanctions et des textes qui les autorisent reste inconnu.
-
-Sources : [L'Assemblée en Crise, propagande et politique](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39367) · [Le luxe du choix](https://shinobi-rpg.ovh/3640/p1/le-luxe-du-choix.html#msg39234) · [Kako ga Egaku Mirai](https://shinobi-rpg.ovh/3667/p1/kako-ga-egaku-mirai.html#msg39545).
-
-## Étude de cas : la crise de Kinchū
+Mikito Tan oppose son veto. Accusée de défendre les intérêts de Kyoko et menacée de destitution, elle trouve un allié en Akiba Kaïdo. Celui-ci bloque à son tour la proposition dirigée contre elle, avant de défendre un compromis : officialiser et durcir la traque des renégats, rebelles ou non.
 
 [[viz:imperial-crisis]]
 
-À l'an 8, après l'attaque du train et l'infiltration de la capitale, trois propositions sont débattues. La première demande l'exécution de tous les anciens shinobis, y compris les impériaux. Tan bloque la proposition grâce à son veto. Un magistrat demande alors sa destitution, bloquée à son tour par Kaïdo. Enfin, Kaïdo propose d'officialiser et de durcir la traque des renégats, rebelles ou non, pour permettre aux mercenaires de rejoindre les forces armées. Tan n'approuve pas la proposition, mais ne s'y oppose pas. Une majorité écrasante vote en sa faveur.
+La proposition de Kaïdo obtient une majorité écrasante. Tan choisit de ne pas s'y opposer, et le texte doit être présenté à l'Empereur. La crise illustre toute la fragilité de l'équilibre impérial : la volonté de la noblesse, les convictions des ministres et la souveraineté de Borodari ne se confondent pas.
 
-Le résultat final connu est un vote de l'Assemblée devant être communiqué à Borodari. Le RP ne montre pas sa ratification par l'Empereur. Ce cas illustre la différence entre la majorité des magistrats, l'autorité des ministres et la décision souveraine.
+## Récits associés
 
-Source : [L'Assemblée en Crise, RP complet](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html).
+[L'Assemblée en Crise](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html#msg39357) · [Le luxe du choix](https://shinobi-rpg.ovh/3640/p1/le-luxe-du-choix.html) · [En quête d'un Kitto](https://shinobi-rpg.ovh/3666/p1/en-quete-d-un-kitto.html) · [Marche Mortuaire](https://shinobi-rpg.ovh/3627/p1/marche-mortuaire.html) · [Kako ga Egaku Mirai](https://shinobi-rpg.ovh/3667/p1/kako-ga-egaku-mirai.html)
 
-## Institutions et informations à compléter
-
-Cette page est évolutive. Les sources actuelles permettent d'établir la structure générale de l'administration et le fonctionnement du veto, mais pas de reconstituer une constitution impériale complète.
-
-- Identité et compétences des trois ministères restants.
-- Organisation interne des ministères et des magistratures ; règles électorales et mandats.
-- Organisation de la justice, de la police, du renseignement et de la chaîne militaire.
-- Statuts des territoires, gouverneurs, vassaux et régime fiscal.
-- Textes régissant le chakra, les allégeances et les sanctions ; règles de succession.
-
-## Références principales
-
-| RP | Apport institutionnel |
-| --- | --- |
-| [L'Assemblée en Crise](https://shinobi-rpg.ovh/3650/p1/l-assemblee-en-crise.html) | Composition de l'Assemblée, élections, veto, ministres, dissuasion et débat législatif. |
-| [En quête d'un Kitto](https://shinobi-rpg.ovh/3666/p1/en-quete-d-un-kitto.html) | Administration, marge des ministres, États-Civils et Sciences. |
-| [Le luxe du choix](https://shinobi-rpg.ovh/3640/p1/le-luxe-du-choix.html) | Ordre civil, surveillance et politique envers les shinobis. |
-| [Marche Mortuaire](https://shinobi-rpg.ovh/3627/p1/marche-mortuaire.html) | Ascension administrative de Tan et quartier administratif. |
-| [Kako ga Egaku Mirai](https://shinobi-rpg.ovh/3667/p1/kako-ga-egaku-mirai.html) | Transport ferroviaire et traitement des civils. |
-
-Personnages associés : Hidetakadan Borodari, Mikito Tan, Akiba Kaïdo, Kitto Kyoko, Chikara Saori, Uzumaki Kimino et Uzumaki Miyuka.
+Personnages : Hidetakadan Borodari, Mikito Tan, Akiba Kaïdo, Kitto Kyoko.
