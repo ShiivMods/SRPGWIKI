@@ -4,7 +4,7 @@
   "topicsWithPages": 83,
   "distinctMessages": 1477,
   "indexCountsMatch": true,
-  "reviewScope": "Contrôle indépendant du corpus original (7 pages d'index, 83 sujets, 1477 messages distincts) et approfondissement éditorial ciblé. Lecture analytique intégrale de tous les messages non certifiée.",
+  "reviewScope": "Contrôle indépendant du corpus original (7 pages d'index, 83 sujets, 1477 messages distincts), suivi d'une passe analytique documentée RP par RP sur les 83 sujets. La lecture intégrale individuelle de chaque message et les tests de build ne sont pas certifiés.",
   "publicArticle": "Première rédaction encyclopédique à vérifier et approfondir",
   "topics": [
     {
@@ -12,839 +12,1612 @@
       "year": -16,
       "title": "Passer le flambeau.",
       "reference": "https://shinobi-rpg.ovh/2442/p1/passer-le-flambeau.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 1,
       "extractedMessageCount": 1,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2442,
+        "messages": [
+          26099
+        ],
+        "findings": "Serment de Shizure : devoir clanique, contrainte de filiation et transmission du sabre."
+      }
     },
     {
       "id": "2455",
       "year": -16,
       "title": "La perte d'un père.",
       "reference": "https://shinobi-rpg.ovh/2455/p1/la-perte-d-un-pere.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 16,
       "extractedMessageCount": 16,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2455,
+        "messages": [
+          26232,
+          26247,
+          26384,
+          26445,
+          26498
+        ],
+        "findings": "Deuil sans corps, sabre rejeté, recherche de vérité avec Wattan et secret de Hegi."
+      }
     },
     {
       "id": "2758",
       "year": -12,
       "title": "Naissance d'une rivalité.",
       "reference": "https://shinobi-rpg.ovh/2758/p1/naissance-d-une-rivalite.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 9,
       "extractedMessageCount": 9,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2758,
+        "messages": [
+          29318,
+          29331
+        ],
+        "findings": "Défaite à l'académie, refus du verdict, discipline et naissance du lien avec Hikaru."
+      }
     },
     {
       "id": "2452",
       "year": -10,
       "title": "Encore une de moins.",
       "reference": "https://shinobi-rpg.ovh/2452/p1/encore-une-de-moins.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 10,
       "extractedMessageCount": 10,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2452,
+        "messages": [
+          26223,
+          26242,
+          26264,
+          26305
+        ],
+        "findings": "Génocide, doute identitaire, Uzume et échange de souvenirs ; absence de promesse de retour."
+      }
     },
     {
       "id": "2439",
       "year": -7,
       "title": "Le temps est au changement.",
       "reference": "https://shinobi-rpg.ovh/2439/p1/le-temps-est-au-changement.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 17,
       "extractedMessageCount": 17,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2439,
+        "messages": [
+          26121,
+          26183
+        ],
+        "findings": "Amitié de Mamoru, solidarité envers le clan et projet de rénovation."
+      }
     },
     {
       "id": "2458",
       "year": -7,
       "title": "Rencontre de l'Automne",
       "reference": "https://shinobi-rpg.ovh/2458/p1/rencontre-de-l-automne.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 15,
       "extractedMessageCount": 15,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2458,
+        "messages": [
+          26471,
+          26528,
+          26620
+        ],
+        "findings": "Droit de tuer délégué aux dirigeants, dualité affective et obligation de filiation."
+      }
     },
     {
       "id": "2532",
       "year": -7,
       "title": "Bienvenue ! Vous pouvez m'aider ?",
       "reference": "https://shinobi-rpg.ovh/2532/p1/bienvenue-vous-pouvez-m-aider.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 38,
       "extractedMessageCount": 38,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2532,
+        "messages": [
+          27612,
+          27633,
+          28298,
+          28544
+        ],
+        "findings": "Accueil des Kirishitan, échange de services et question environnementale."
+      }
     },
     {
       "id": "2478",
       "year": -5,
       "title": "Une rencontre inattendue.",
       "reference": "https://shinobi-rpg.ovh/2478/p1/une-rencontre-inattendue.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 12,
       "extractedMessageCount": 12,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2478,
+        "messages": [
+          26807,
+          26826
+        ],
+        "findings": "Crainte du cycle de la haine ; utilité paradoxale de la guerrière en temps de paix."
+      }
     },
     {
       "id": "2440",
       "year": -5,
       "title": "Souris et tais-toi...",
       "reference": "https://shinobi-rpg.ovh/2440/p1/souris-et-tais-toi.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 16,
       "extractedMessageCount": 16,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2440,
+        "messages": [
+          26067,
+          26085,
+          26116,
+          26184
+        ],
+        "findings": "Protection de Kaito, accueil des réfugiés et caractère parfois envahissant de Kyoko."
+      }
     },
     {
       "id": "2441",
       "year": -5,
       "title": "Un nouveau départ.",
       "reference": "https://shinobi-rpg.ovh/2441/p1/un-nouveau-depart.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 9,
       "extractedMessageCount": 9,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2441,
+        "messages": [
+          26370,
+          26444,
+          26584
+        ],
+        "findings": "Hiruzen, interruption de sa formation, apprentissage de la mise à mort et devoir de sacrifice."
+      }
     },
     {
       "id": "2451",
       "year": -5,
       "title": "Blanc comme neige",
       "reference": "https://shinobi-rpg.ovh/2451/p1/blanc-comme-neige.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 25,
       "extractedMessageCount": 25,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2451,
+        "messages": [
+          26213,
+          26331,
+          27389
+        ],
+        "findings": "Yuki, cousine de Kaito ; intégration des Gaikotsu et identification à l'enfant."
+      }
     },
     {
       "id": "2454",
       "year": -5,
       "title": "Vision particulière",
       "reference": "https://shinobi-rpg.ovh/2454/p1/vision-particuliere.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 16,
       "extractedMessageCount": 16,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2454,
+        "messages": [
+          26235,
+          26334,
+          26412
+        ],
+        "findings": "Aide à Mirai ; curiosité sensorielle et priorité donnée au devoir sur les loisirs."
+      }
     },
     {
       "id": "2460",
       "year": -5,
       "title": "Cinq ans plus tard...",
       "reference": "https://shinobi-rpg.ovh/2460/p1/cinq-ans-plus-tard.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 46,
       "extractedMessageCount": 46,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2460,
+        "messages": [
+          26713,
+          27111,
+          27471
+        ],
+        "findings": "Retrouvailles avec Wattan, malaise social, duel et complicité après l'hôpital."
+      }
     },
     {
       "id": "2464",
       "year": -5,
       "title": "Croiser les lames",
       "reference": "https://shinobi-rpg.ovh/2464/p1/croiser-les-lames.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 14,
       "extractedMessageCount": 14,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2464,
+        "messages": [
+          26414,
+          26862,
+          27325,
+          27827
+        ],
+        "findings": "Admiration de Heiwa, peur du jugement, mise à l'épreuve et nouvelle perspective."
+      }
     },
     {
       "id": "2480",
       "year": -5,
       "title": "Rivalitée entraînante",
       "reference": "https://shinobi-rpg.ovh/2480/p1/rivalitee-entrainante.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 22,
       "extractedMessageCount": 22,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2480,
+        "messages": [
+          26651,
+          26809,
+          26825,
+          27001
+        ],
+        "findings": "Ambition de grade, rivalité et souci de la carrière de Hikaru."
+      }
     },
     {
       "id": "2531",
       "year": -5,
       "title": "Un joli cadeau.",
       "reference": "https://shinobi-rpg.ovh/2531/p1/un-joli-cadeau.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 7,
       "extractedMessageCount": 7,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2531,
+        "messages": [
+          27065,
+          27092,
+          27122
+        ],
+        "findings": "Orientation médicale d'Eiko, interrogation sur le dôjutsu et gratitude envers Takumi."
+      }
     },
     {
       "id": "2538",
       "year": -5,
       "title": "Rendez-vous à 14h.",
       "reference": "https://shinobi-rpg.ovh/2538/p1/rendez-vous-a-14h.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 31,
       "extractedMessageCount": 31,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2538,
+        "messages": [
+          27217,
+          27249,
+          27489
+        ],
+        "findings": "Blessures de Mamoru, culpabilité, découverte de Tetsuko et responsabilité assumée."
+      }
     },
     {
       "id": "2562",
       "year": -5,
       "title": "Un esprit sur le fil",
       "reference": "https://shinobi-rpg.ovh/2562/p1/un-esprit-sur-le-fil.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 25,
       "extractedMessageCount": 25,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2562,
+        "messages": [
+          27384,
+          27798,
+          28134
+        ],
+        "findings": "Échec de la leçon de Kazumori ; critique de la formation militaire et accueil de Kanashisa."
+      }
     },
     {
       "id": "2563",
       "year": -5,
       "title": "L'Artiste et la Guerrière",
       "reference": "https://shinobi-rpg.ovh/2563/p1/l-artiste-et-la-guerriere.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 21,
       "extractedMessageCount": 21,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2563,
+        "messages": [
+          27518,
+          28751,
+          30129,
+          30239,
+          30302
+        ],
+        "findings": "Intimité amicale avec Kazuki, confiance et offre d'hébergement."
+      }
     },
     {
       "id": "2569",
       "year": -5,
       "title": "Une nouvelle première fois",
       "reference": "https://shinobi-rpg.ovh/2569/p1/une-nouvelle-premiere-fois.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 62,
       "extractedMessageCount": 62,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2569,
+        "messages": [
+          28164,
+          28636,
+          28899
+        ],
+        "findings": "Mission punitive transformée en expérience extérieure ; confrontation aux Rihatsu et coopération."
+      }
     },
     {
       "id": "2582",
       "year": -5,
       "title": "[ Nous te souhaitons un joyeux anniversaire ]",
       "reference": "https://shinobi-rpg.ovh/2582/p1/nous-te-souhaitons-un-joyeux-anniversaire.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 8,
       "extractedMessageCount": 8,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2582,
+        "messages": [
+          27625
+        ],
+        "findings": "Chevalière pour Heiwa ; admiration personnelle distincte de celle de Hegi."
+      }
     },
     {
       "id": "2583",
       "year": -5,
       "title": "Entraînement à 3",
       "reference": "https://shinobi-rpg.ovh/2583/p1/entrainement-a-3.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 35,
       "extractedMessageCount": 35,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2583,
+        "messages": [
+          27669,
+          27830,
+          27844,
+          28582,
+          28667
+        ],
+        "findings": "Initiative pédagogique, techniques de neutralisation, premiers secours et conflit avec Seiji."
+      }
     },
     {
       "id": "2669",
       "year": -5,
       "title": "Demander pardon.",
       "reference": "https://shinobi-rpg.ovh/2669/p1/demander-pardon.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 9,
       "extractedMessageCount": 9,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2669,
+        "messages": [
+          28512,
+          28532,
+          28543,
+          28577
+        ],
+        "findings": "Excuses à Mamoru ; reconnaissance des qualités non martiales et reproches maternels."
+      }
     },
     {
       "id": "2676",
       "year": -5,
       "title": "Entraînement étincelant",
       "reference": "https://shinobi-rpg.ovh/2676/p1/entrainement-etincelant.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 23,
       "extractedMessageCount": 23,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2676,
+        "messages": [
+          28576,
+          28665,
+          28748,
+          28781,
+          28792
+        ],
+        "findings": "Demande d'aide à Hikaru pour le chakra ; reconnaissance et limites de sa sociabilité."
+      }
     },
     {
       "id": "2702",
       "year": -5,
       "title": "Retour à l'envoyeur",
       "reference": "https://shinobi-rpg.ovh/2702/p1/retour-a-l-envoyeur.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 21,
       "extractedMessageCount": 21,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2702,
+        "messages": [
+          28832,
+          29025,
+          29090
+        ],
+        "findings": "Accueil familial de Kaito et interrogation sur le sentiment d'appartenance des réfugiés."
+      }
     },
     {
       "id": "2719",
       "year": -5,
       "title": "Maîtrise d'un don",
       "reference": "https://shinobi-rpg.ovh/2719/p1/maitrise-d-un-don.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 7,
       "extractedMessageCount": 7,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2719,
+        "messages": [
+          28965,
+          28993,
+          29015
+        ],
+        "findings": "Dôjutsu insuffisant, renoncement à la promotion immédiate et perfectionnement."
+      }
     },
     {
       "id": "2722",
       "year": -5,
       "title": "Au rapport !",
       "reference": "https://shinobi-rpg.ovh/2722/p1/au-rapport.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 3,
       "extractedMessageCount": 3,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2722,
+        "messages": [
+          28957,
+          28966,
+          33845
+        ],
+        "findings": "Rapport partagé avec Tetsuko ; Heiwa écoute et congédie les genin sans réponse immédiate."
+      }
     },
     {
       "id": "2723",
       "year": -5,
       "title": "Vieux pas copains d'académie",
       "reference": "https://shinobi-rpg.ovh/2723/p1/vieux-pas-copains-d-academie.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 24,
       "extractedMessageCount": 24,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2723,
+        "messages": [
+          29166,
+          29247,
+          29337,
+          29369
+        ],
+        "findings": "Valeur des actes plutôt que du grade ; arrêt des duels et reconnaissance d'autres compétences."
+      }
     },
     {
       "id": "2730",
       "year": -5,
       "title": "Maitrise d'un don [Partie 2]",
       "reference": "https://shinobi-rpg.ovh/2730/p1/maitrise-d-un-don-partie-2.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 15,
       "extractedMessageCount": 15,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2730,
+        "messages": [
+          29112,
+          29164,
+          29178,
+          29201
+        ],
+        "findings": "Cicatrice, remise en question de l'expansion de Konoha et dilemmes politiques."
+      }
     },
     {
       "id": "2760",
       "year": -5,
       "title": "A un cheveu près...",
       "reference": "https://shinobi-rpg.ovh/2760/p1/a-un-cheveu-pres.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 3,
       "extractedMessageCount": 3,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2760,
+        "messages": [
+          29349,
+          29358
+        ],
+        "findings": "Soins après la mission ; soutien de Tetsuko malgré sa blessure."
+      }
     },
     {
       "id": "2812",
       "year": -5,
       "title": "J'aurais préférée rester dormir...",
       "reference": "https://shinobi-rpg.ovh/2812/p1/j-aurais-preferee-rester-dormir.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 3,
       "extractedMessageCount": 3,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2812,
+        "messages": [
+          30168
+        ],
+        "findings": "Entraînement imposé à Eiko ; contradiction avec la reconnaissance de sa vocation médicale."
+      }
     },
     {
       "id": "2741",
       "year": -4,
       "title": "Un an de plus.",
       "reference": "https://shinobi-rpg.ovh/2741/p1/un-an-de-plus.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 27,
       "extractedMessageCount": 27,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2741,
+        "messages": [
+          29093,
+          29344,
+          29675
+        ],
+        "findings": "Dîner d'anniversaire de Hikaru ; gêne sociale, amitié et interrogation politique."
+      }
     },
     {
       "id": "2755",
       "year": -4,
       "title": "Un nouveau jour de printemps.",
       "reference": "https://shinobi-rpg.ovh/2755/p1/un-nouveau-jour-de-printemps.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 30,
       "extractedMessageCount": 30,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2755,
+        "messages": [
+          29202,
+          29266,
+          29381
+        ],
+        "findings": "Recherche d'Abura Yuko, culpabilité envers Tetsuko et refus d'un échange inhumain."
+      }
     },
     {
       "id": "2787",
       "year": -4,
       "title": "Maladresse, quand tu nous tiens",
       "reference": "https://shinobi-rpg.ovh/2787/p1/maladresse-quand-tu-nous-tiens.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 8,
       "extractedMessageCount": 8,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2787,
+        "messages": [
+          29602,
+          29646,
+          29741
+        ],
+        "findings": "Maladresse ordinaire et réputation acquise auprès des anciens camarades."
+      }
     },
     {
       "id": "2788",
       "year": -4,
       "title": "Après 6 ans",
       "reference": "https://shinobi-rpg.ovh/2788/p1/apres-6-ans.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 23,
       "extractedMessageCount": 23,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2788,
+        "messages": [
+          29616,
+          29849,
+          30075
+        ],
+        "findings": "Retrouvailles avec Ishizu et Sora ; reconnaissance de l'intégration des Gaikotsu."
+      }
     },
     {
       "id": "2798",
       "year": -4,
       "title": "Faiblesse",
       "reference": "https://shinobi-rpg.ovh/2798/p1/faiblesse.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 22,
       "extractedMessageCount": 22,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2798,
+        "messages": [
+          29677,
+          29882,
+          29988,
+          30076
+        ],
+        "findings": "Combat avec Kimino ; adrénaline, blessure et limites physiques."
+      }
     },
     {
       "id": "2830",
       "year": -4,
       "title": "Un passage à débloquer",
       "reference": "https://shinobi-rpg.ovh/2830/p1/un-passage-a-debloquer.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 15,
       "extractedMessageCount": 15,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2830,
+        "messages": [
+          30000,
+          30060,
+          30079
+        ],
+        "findings": "Participation à la mission, recherche de compromis et volonté de revanche."
+      }
     },
     {
       "id": "2837",
       "year": -4,
       "title": "Comme un sentiment de revanche...",
       "reference": "https://shinobi-rpg.ovh/2837/p1/comme-un-sentiment-de-revanche.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 15,
       "extractedMessageCount": 15,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2837,
+        "messages": [
+          30099,
+          30159,
+          30236,
+          30279
+        ],
+        "findings": "Épreuve du second combat ; défense encore partielle de Konoha et défaite."
+      }
     },
     {
       "id": "2879",
       "year": -4,
       "title": "Professeur d'un jour",
       "reference": "https://shinobi-rpg.ovh/2879/p1/professeur-d-un-jour.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 20,
       "extractedMessageCount": 20,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2879,
+        "messages": [
+          30795,
+          30825
+        ],
+        "findings": "Conséquences corporelles des combats ; confusion entre Tsubomi et Heiwa."
+      }
     },
     {
       "id": "2890",
       "year": -4,
       "title": "Retour à la réalité",
       "reference": "https://shinobi-rpg.ovh/2890/p1/retour-a-la-realite.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 15,
       "extractedMessageCount": 15,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2890,
+        "messages": [
+          30917,
+          30993,
+          31021,
+          31127
+        ],
+        "findings": "Convalescence, coopération et interrogation explicite sur le serment ; perte du sabre."
+      }
     },
     {
       "id": "2946",
       "year": -4,
       "title": "Une vision différente",
       "reference": "https://shinobi-rpg.ovh/2946/p1/une-vision-differente.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 9,
       "extractedMessageCount": 9,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2946,
+        "messages": [
+          31629,
+          31636,
+          31735
+        ],
+        "findings": "Question à Kimino sur la valeur d'une vie de shinobi ; doutes partiellement apaisés."
+      }
     },
     {
       "id": "2913",
       "year": -4,
       "title": "Le choix d'une vie.",
       "reference": "https://shinobi-rpg.ovh/2913/p1/le-choix-d-une-vie.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 39,
       "extractedMessageCount": 39,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2913,
+        "messages": [
+          31147,
+          31224,
+          31451,
+          31495,
+          31532
+        ],
+        "findings": "Fuite, demande de confiance, soutien de Wattan et instrumentalisation de Mamoru."
+      }
     },
     {
       "id": "2926",
       "year": -4,
       "title": "L'Art de l'épéiste",
       "reference": "https://shinobi-rpg.ovh/2926/p1/l-art-de-l-epeiste.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 18,
       "extractedMessageCount": 18,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2926,
+        "messages": [
+          31263,
+          31592,
+          31685,
+          31814
+        ],
+        "findings": "Transmission à Tetsuko ; mudras à une main, chakra adverse et mention de Kazuki."
+      }
     },
     {
       "id": "2951",
       "year": -4,
       "title": "« Contournes l'ogre ! »",
       "reference": "https://shinobi-rpg.ovh/2951/p1/contournes-l-ogre.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 2,
       "extractedMessageCount": 2,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2951,
+        "messages": [
+          31547,
+          31550
+        ],
+        "findings": "Désobéissance de Moji, qui refuse de tuer une enfant ; dette et culpabilité de Kyoko."
+      }
     },
     {
       "id": "2960",
       "year": -4,
       "title": "Au fil des nuits...",
       "reference": "https://shinobi-rpg.ovh/2960/p1/au-fil-des-nuits.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 1,
       "extractedMessageCount": 1,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2960,
+        "messages": [
+          31601
+        ],
+        "findings": "Hésitation à se rendre, sacrifice de Wattan et inquiétude envers Hegi et Eiko."
+      }
     },
     {
       "id": "2984",
       "year": -4,
       "title": "Un territoire inconnu",
       "reference": "https://shinobi-rpg.ovh/2984/p1/un-territoire-inconnu.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 23,
       "extractedMessageCount": 23,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2984,
+        "messages": [
+          31927,
+          32068,
+          32117,
+          32180
+        ],
+        "findings": "Sauvetage par Sayuri ; refus d'être instrumentalisée et demande de vérité à Tsuyoshi."
+      }
     },
     {
       "id": "2993",
       "year": -4,
       "title": "Se connaître soi-même",
       "reference": "https://shinobi-rpg.ovh/2993/p1/se-connaitre-soi-meme.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 19,
       "extractedMessageCount": 19,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 2993,
+        "messages": [
+          32115,
+          32270,
+          32434,
+          32492
+        ],
+        "findings": "Nami ; vocation médicale, dôjutsu, déterminisme et refus du grade."
+      }
     },
     {
       "id": "3030",
       "year": -4,
       "title": "La médecin aux cheveux roses.",
       "reference": "https://shinobi-rpg.ovh/3030/p1/la-medecin-aux-cheveux-roses.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 11,
       "extractedMessageCount": 11,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3030,
+        "messages": [
+          32493,
+          32557,
+          33003
+        ],
+        "findings": "Mise en relation de Nami et Tsubomi ; transmission hors du domaine martial."
+      }
     },
     {
       "id": "3062",
       "year": -4,
       "title": "Désert déprimant",
       "reference": "https://shinobi-rpg.ovh/3062/p1/desert-deprimant.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 20,
       "extractedMessageCount": 20,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3062,
+        "messages": [
+          32951,
+          33133,
+          33148
+        ],
+        "findings": "Captivité à Koya, aide ambivalente de Sayuri et valeur persistante du sabre."
+      }
     },
     {
       "id": "3083",
       "year": -4,
       "title": "Un vieil héritage",
       "reference": "https://shinobi-rpg.ovh/3083/p1/un-vieil-heritage.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 2,
       "extractedMessageCount": 2,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3083,
+        "messages": [
+          33238,
+          33660
+        ],
+        "findings": "Récupération du sabre brisé ; liberté, criminalité et aide coercitive du gardien."
+      }
     },
     {
       "id": "3112",
       "year": -4,
       "title": "Professeur remplaçant",
       "reference": "https://shinobi-rpg.ovh/3112/p1/professeur-remplacant.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 13,
       "extractedMessageCount": 13,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3112,
+        "messages": [
+          33769,
+          33986,
+          34800
+        ],
+        "findings": "Sannae, limites de l'entraînement, refus des responsabilités prématurées."
+      }
     },
     {
       "id": "3128",
       "year": -4,
       "title": "Destins croisés",
       "reference": "https://shinobi-rpg.ovh/3128/p1/destins-croises.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 20,
       "extractedMessageCount": 20,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3128,
+        "messages": [
+          34029,
+          34242,
+          34331
+        ],
+        "findings": "Owari et les Kenketsu ; jugement individuel, rejet du nom Kitto et curiosité."
+      }
     },
     {
       "id": "3559",
       "year": -4,
       "title": "Des Rihatsu pas comme les autres",
       "reference": "https://shinobi-rpg.ovh/3559/p1/des-rihatsu-pas-comme-les-autres.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 12,
       "extractedMessageCount": 12,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3559,
+        "messages": [
+          38515,
+          38521,
+          38543,
+          38560
+        ],
+        "findings": "Compagnons Rihatsu ; interdépendance, passé douloureux et appartenance choisie."
+      }
     },
     {
       "id": "3567",
       "year": -4,
       "title": "Là, où tout a commencé",
       "reference": "https://shinobi-rpg.ovh/3567/p1/la-ou-tout-a-commence.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 5,
       "extractedMessageCount": 5,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3567,
+        "messages": [
+          38689,
+          38799,
+          38818
+        ],
+        "findings": "Exploration avec Minori, stèle, libération d'énergie et perte de connaissance."
+      }
     },
     {
       "id": "3217",
       "year": -3,
       "title": "On a vite soif ici dis-donc",
       "reference": "https://shinobi-rpg.ovh/3217/p1/on-a-vite-soif-ici-dis-donc.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 39,
       "extractedMessageCount": 39,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3217,
+        "messages": [
+          35636,
+          35883,
+          36309
+        ],
+        "findings": "Mort attestée de Sayuri ; parallèle avec Wattan, protestation et capture."
+      }
     },
     {
       "id": "3412",
       "year": -3,
       "title": "La philosophie d'un village",
       "reference": "https://shinobi-rpg.ovh/3412/p1/la-philosophie-d-un-village.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 18,
       "extractedMessageCount": 18,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3412,
+        "messages": [
+          36974,
+          36988,
+          37178
+        ],
+        "findings": "Confrontation morale avec Kotaro et fuite malgré les blessures."
+      }
     },
     {
       "id": "3458",
       "year": -3,
       "title": "Une rencontre automnale",
       "reference": "https://shinobi-rpg.ovh/3458/p1/une-rencontre-automnale.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 27,
       "extractedMessageCount": 27,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3458,
+        "messages": [
+          38270,
+          38810
+        ],
+        "findings": "Paradis, livre de jeunesse, énergie étrangère, durée de vie et apprentissage auprès de Masashi."
+      }
     },
     {
       "id": "3586",
       "year": -3,
       "title": "Sous l'arbre au sang",
       "reference": "https://shinobi-rpg.ovh/3586/p1/sous-l-arbre-au-sang.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 2,
       "extractedMessageCount": 2,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3586,
+        "messages": [
+          38841
+        ],
+        "findings": "Arbre au sang ; coopération avec Masashi explicitement décrite comme intérêt mutuel."
+      }
     },
     {
       "id": "3439",
       "year": -1,
       "title": "Question d'avenir",
       "reference": "https://shinobi-rpg.ovh/3439/p1/question-d-avenir.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 9,
       "extractedMessageCount": 9,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3439,
+        "messages": [
+          37270,
+          37307,
+          37308,
+          37315
+        ],
+        "findings": "Deuil de Minori, sentiments réciproques, culpabilité et possibilité refusée d'une vie ordinaire."
+      }
     },
     {
       "id": "3442",
       "year": -1,
       "title": "Vivre ou laisser mourir.",
       "reference": "https://shinobi-rpg.ovh/3442/p1/vivre-ou-laisser-mourir.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 13,
       "extractedMessageCount": 13,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3442,
+        "messages": [
+          37320,
+          37322,
+          37324,
+          37531
+        ],
+        "findings": "Embuscade de Mariko, morts qui hantent Kyoko et rejet du déterminisme devant Hegi."
+      }
     },
     {
       "id": "3482",
       "year": 0,
       "title": "Deux marchands à Tsuyo",
       "reference": "https://shinobi-rpg.ovh/3482/p1/deux-marchands-a-tsuyo.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 59,
       "extractedMessageCount": 59,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3482,
+        "messages": [
+          37827,
+          37910,
+          37920
+        ],
+        "findings": "Infiltration de Tsuyo, identité de Kotaro et Kenshin et contrainte diplomatique."
+      }
     },
     {
       "id": "3527",
       "year": 0,
       "title": "Vérité subjective",
       "reference": "https://shinobi-rpg.ovh/3527/p1/verite-subjective.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 19,
       "extractedMessageCount": 19,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3527,
+        "messages": [
+          38060,
+          38118,
+          38222,
+          38257
+        ],
+        "findings": "Hazeka, échange d'informations, critique du système et projet d'unification humaine."
+      }
     },
     {
       "id": "3426",
       "year": 0,
       "title": "Énigmes du Désert",
       "reference": "https://shinobi-rpg.ovh/3426/p1/enigmes-du-desert.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 58,
       "extractedMessageCount": 58,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3426,
+        "messages": [
+          38113
+        ],
+        "findings": "Mission de récupération du corps de Miwaku ; refus d'affronter Hikaru et Tetsuko ; Kohana déjà connue."
+      }
     },
     {
       "id": "3464",
       "year": 0,
       "title": "Mission rang B : A la recherche de la cohorte",
       "reference": "https://shinobi-rpg.ovh/3464/p1/mission-rang-b-a-la-recherche-de-la-cohorte.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 21,
       "extractedMessageCount": 21,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3464,
+        "messages": [
+          37455,
+          37501,
+          37549
+        ],
+        "findings": "Pillage du métal clanique ; mort du survivant aux mains de Kohana et liberté proposée."
+      }
     },
     {
       "id": "3478",
       "year": 0,
       "title": "Psychopathe, hédoniste et meurtrière",
       "reference": "https://shinobi-rpg.ovh/3478/p1/psychopathe-hedoniste-et-meurtriere.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 24,
       "extractedMessageCount": 24,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3478,
+        "messages": [
+          37610,
+          37912,
+          37973
+        ],
+        "findings": "Alliance à trois et déclaration explicite d'éradication du chakra."
+      }
     },
     {
       "id": "3548",
       "year": 0,
       "title": "Un banal échange...",
       "reference": "https://shinobi-rpg.ovh/3548/p1/un-banal-echange.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 15,
       "extractedMessageCount": 15,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3548,
+        "messages": [
+          38363,
+          38428,
+          38450,
+          38482
+        ],
+        "findings": "Contrat initial avec Kohana, ambition anti-chakra et dette envers Miyuka."
+      }
     },
     {
       "id": "3551",
       "year": 0,
       "title": "Le destin des uns...",
       "reference": "https://shinobi-rpg.ovh/3551/p1/le-destin-des-uns.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 15,
       "extractedMessageCount": 15,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3551,
+        "messages": [
+          38394,
+          38403,
+          38427,
+          38440
+        ],
+        "findings": "Refugiés, traque par les Rihatsu et choix laissé à Saori."
+      }
     },
     {
       "id": "3556",
       "year": 0,
       "title": "... La Lutte des autres",
       "reference": "https://shinobi-rpg.ovh/3556/p1/la-lutte-des-autres.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 28,
       "extractedMessageCount": 28,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3556,
+        "messages": [
+          38545,
+          38558,
+          38572,
+          38575
+        ],
+        "findings": "Mort de l'enfant Minashigo, désaccord moral et responsabilité collective revendiquée."
+      }
     },
     {
       "id": "3564",
       "year": 0,
       "title": "Dans la gueule du loup",
       "reference": "https://shinobi-rpg.ovh/3564/p1/dans-la-gueule-du-loup.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 27,
       "extractedMessageCount": 27,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3564,
+        "messages": [
+          38624,
+          38630,
+          38632,
+          38648,
+          38668,
+          38674
+        ],
+        "findings": "Ultimatum à Howari, critique d'Itsuki, redistribution des ressources et délégation à Saori."
+      }
     },
     {
       "id": "3570",
       "year": 0,
       "title": "Vestige d'un monde",
       "reference": "https://shinobi-rpg.ovh/3570/p1/vestige-d-un-monde.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 12,
       "extractedMessageCount": 12,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3570,
+        "messages": [
+          38602,
+          38669,
+          38792,
+          38803
+        ],
+        "findings": "Awa Heiwa, hospitalité, remise des armes et recherche du lac."
+      }
     },
     {
       "id": "3642",
       "year": 0,
       "title": "Le Lac des Prières",
       "reference": "https://shinobi-rpg.ovh/3642/p1/le-lac-des-prieres.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 34,
       "extractedMessageCount": 34,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3642,
+        "messages": [
+          39303,
+          39399,
+          39409,
+          39442,
+          39447,
+          39496
+        ],
+        "findings": "Héritage martial, puits et temples de chakra, exploration avec Liya et arrivée de Heiwa."
+      }
     },
     {
       "id": "3596",
       "year": 6,
       "title": "Les dures Lois de l'Empire",
       "reference": "https://shinobi-rpg.ovh/3596/p1/les-dures-lois-de-l-empire.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 21,
       "extractedMessageCount": 21,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3596,
+        "messages": [
+          38918,
+          38948,
+          39036,
+          39242,
+          39305
+        ],
+        "findings": "Contrainte des villageois, reddition, accord avec l'Empereur et fonction d'exécutrice."
+      }
     },
     {
       "id": "3638",
       "year": 6,
       "title": "Héritage familial",
       "reference": "https://shinobi-rpg.ovh/3638/p1/heritage-familial.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 18,
       "extractedMessageCount": 18,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3638,
+        "messages": [
+          39185,
+          39218,
+          39299,
+          39339,
+          39501
+        ],
+        "findings": "Perturbation méditative, Furaingusōdo, famille choisie et pari du duel."
+      }
     },
     {
       "id": "3665",
       "year": 6,
       "title": "Les Disciples d'une Kitto",
       "reference": "https://shinobi-rpg.ovh/3665/p1/les-disciples-d-une-kitto.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 2,
       "extractedMessageCount": 2,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3665,
+        "messages": [
+          39536,
+          39550
+        ],
+        "findings": "Synthèse de sa formation martiale ; Kohana vient réclamer le duel non encore résolu."
+      }
     },
     {
       "id": "3593",
       "year": 7,
       "title": "L'Ombre du renouveau",
       "reference": "https://shinobi-rpg.ovh/3593/p1/l-ombre-du-renouveau.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 15,
       "extractedMessageCount": 15,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3593,
+        "messages": [
+          38913,
+          39038,
+          39046,
+          39061
+        ],
+        "findings": "Shimazu, protection de Kohana et opération clandestine confiée à Saori."
+      }
     },
     {
       "id": "3594",
       "year": 8,
       "title": "Retrouvailles",
       "reference": "https://shinobi-rpg.ovh/3594/p1/retrouvailles.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 13,
       "extractedMessageCount": 13,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3594,
+        "messages": [
+          38905,
+          38909,
+          38911,
+          39002,
+          39004
+        ],
+        "findings": "Rupture avec Miyuka, alliance de circonstance, résidence surveillée et clémence conditionnelle."
+      }
     },
     {
       "id": "3599",
       "year": 8,
       "title": "Quand l’échiquier se referme",
       "reference": "https://shinobi-rpg.ovh/3599/p1/quand-l-echiquier-se-referme.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 13,
       "extractedMessageCount": 13,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3599,
+        "messages": [
+          38934,
+          38943,
+          38951,
+          38972
+        ],
+        "findings": "Bouteille offerte comme choix, divergence avec Masashi, second Kakusei et catalyseurs."
+      }
     },
     {
       "id": "3611",
       "year": 8,
       "title": "Artisans du monde",
       "reference": "https://shinobi-rpg.ovh/3611/p1/artisans-du-monde.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 12,
       "extractedMessageCount": 12,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3611,
+        "messages": [
+          38991,
+          39000,
+          39013,
+          39053
+        ],
+        "findings": "Kazuko, origine du rituel selon Kyoko, recherche de la Prêtresse et protection de Kohana."
+      }
     },
     {
       "id": "3615",
       "year": 8,
       "title": "Sous la plume de Chikara Hikaru",
       "reference": "https://shinobi-rpg.ovh/3615/p1/sous-la-plume-de-chikara-hikaru.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 4,
       "extractedMessageCount": 4,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3615,
+        "messages": [
+          39011
+        ],
+        "findings": "Hikaru écrivain, refus de troubler son existence et souci des anciens camarades."
+      }
     },
     {
       "id": "3622",
       "year": 8,
       "title": "Sur les rails",
       "reference": "https://shinobi-rpg.ovh/3622/p1/sur-les-rails.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 11,
       "extractedMessageCount": 11,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3622,
+        "messages": [
+          39074,
+          39077,
+          39079,
+          39087
+        ],
+        "findings": "Dette envers Masashi, innovation sans chakra, complémentarité de Borodari et refus de gouverner."
+      }
     },
     {
       "id": "3631",
       "year": 8,
       "title": "La femme au grand coeur",
       "reference": "https://shinobi-rpg.ovh/3631/p1/la-femme-au-grand-coeur.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 5,
       "extractedMessageCount": 5,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3631,
+        "messages": [
+          39138,
+          39150,
+          39152,
+          39157
+        ],
+        "findings": "Aïma, pertes du Kakusei, culpabilité et fierté exprimée par l'ancienne voisine."
+      }
     },
     {
       "id": "3643",
       "year": 8,
       "title": "La fin du périple",
       "reference": "https://shinobi-rpg.ovh/3643/p1/la-fin-du-periple.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 10,
       "extractedMessageCount": 10,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3643,
+        "messages": [
+          39321,
+          39365,
+          39432,
+          39443,
+          39482
+        ],
+        "findings": "Wattan, repos, visions de Konohanasakuya et refus des chemins imposés."
+      }
     },
     {
       "id": "3664",
       "year": 8,
       "title": "La réponse de l'Empire",
       "reference": "https://shinobi-rpg.ovh/3664/p1/la-reponse-de-l-empire.html",
-      "coverage": "indexé et référencé ; lecture intégrale à confirmer",
+      "coverage": "indexé, référencé et contrôlé par passages sources ; lecture intégrale non certifiée",
       "indexMessageCount": 1,
       "extractedMessageCount": 1,
-      "sourceInventoryVerified": true
+      "sourceInventoryVerified": true,
+      "analyticalCheck": {
+        "id": 3664,
+        "messages": [
+          39534
+        ],
+        "findings": "Retour à Tsuyo avec l'épée de Wattan, convoi de Mai et question sans réponse."
+      }
     }
   ],
   "editorialAudit": {
     "date": "2026-12-07",
     "branch": "dev",
-    "status": "corpus contrôlé intégralement par comptage et identifiants ; analyse narrative approfondie ciblée",
+    "status": "passe analytique RP par RP terminée ; certification intégrale et tests encore ouverts",
     "distinctReferenceIds": 83,
     "distinctBiographyIds": 83,
-    "anchorOccurrences": 325,
+    "anchorOccurrences": 333,
     "eraCounts": [
       {
         "id": "I",
@@ -954,20 +1727,20 @@
       "notes": "Valeurs historiques restaurées, sans renotation."
     },
     "limitations": [
-      "Les 1477 messages ont été extraits et inventoriés ; toutes leurs interprétations narratives n'ont pas fait l'objet d'une relecture individuelle exhaustive.",
-      "Build et rendu navigateur non vérifiés."
+      "La passe analytique RP par RP est terminée ; la relecture exhaustive de chaque intervention complète n'est pas certifiée.",
+      "Build, tests et rendu navigateur non vérifiés."
     ],
     "chronologicalPass": {
       "date": "2026-12-07",
-      "method": "Reprise des messages originaux ciblés, dans l'ordre des années de l'index. Les extraits sont comparés aux paragraphes biographiques et analytiques ; le corpus extrait n'est pas assimilé à un corpus intégralement relu.",
-      "status": "en cours",
+      "status": "83 sujets contrôlés sur passages sources",
+      "method": "Comparaison des extraits de messages originaux, y compris les interventions des partenaires pertinentes, à la biographie et aux analyses ; aucune assimilation du contrôle par passages à une lecture intégrale.",
       "topicsReviewedThisPass": [
         {
           "id": 2442,
           "messages": [
             26099
           ],
-          "findings": "Code familial : interdiction de blesser Chikara/Uzumaki, filiation imposée, destruction du sabre sans héritier."
+          "findings": "Serment de Shizure : devoir clanique, contrainte de filiation et transmission du sabre."
         },
         {
           "id": 2455,
@@ -975,13 +1748,10 @@
             26232,
             26247,
             26384,
-            26417,
             26445,
-            26479,
-            26498,
-            26535
+            26498
           ],
-          "findings": "Sabre jeté, morgue, divergence Hegi/Wattan sur vérité et protection."
+          "findings": "Deuil sans corps, sabre rejeté, recherche de vérité avec Wattan et secret de Hegi."
         },
         {
           "id": 2758,
@@ -989,20 +1759,17 @@
             29318,
             29331
           ],
-          "findings": "Refus de la défaite, intervention de l'enseignant et reconnaissance du mérite de Hikaru."
+          "findings": "Défaite à l'académie, refus du verdict, discipline et naissance du lien avec Hikaru."
         },
         {
           "id": 2452,
           "messages": [
             26223,
             26242,
-            26252,
             26264,
-            26282,
-            26305,
-            26307
+            26305
           ],
-          "findings": "Doute identitaire, Uzume, refus explicite de promettre le retour, échange papillon/plumes."
+          "findings": "Génocide, doute identitaire, Uzume et échange de souvenirs ; absence de promesse de retour."
         },
         {
           "id": 2439,
@@ -1010,7 +1777,7 @@
             26121,
             26183
           ],
-          "findings": "Solidarité clanique, rénovation, absence d'attirance pour Mamoru et les hommes."
+          "findings": "Amitié de Mamoru, solidarité envers le clan et projet de rénovation."
         },
         {
           "id": 2458,
@@ -1019,7 +1786,7 @@
             26528,
             26620
           ],
-          "findings": "Délégation du jugement moral, devoir de tuer sur ordre, rapport à la filiation, dualité de comportement."
+          "findings": "Droit de tuer délégué aux dirigeants, dualité affective et obligation de filiation."
         },
         {
           "id": 2532,
@@ -1029,11 +1796,722 @@
             28298,
             28544
           ],
-          "findings": "Religion de la Mère, question environnementale, perte des proches, rénovation du quartier Kitto."
+          "findings": "Accueil des Kirishitan, échange de services et question environnementale."
+        },
+        {
+          "id": 2440,
+          "messages": [
+            26067,
+            26085,
+            26116,
+            26184
+          ],
+          "findings": "Protection de Kaito, accueil des réfugiés et caractère parfois envahissant de Kyoko."
+        },
+        {
+          "id": 2441,
+          "messages": [
+            26370,
+            26444,
+            26584
+          ],
+          "findings": "Hiruzen, interruption de sa formation, apprentissage de la mise à mort et devoir de sacrifice."
+        },
+        {
+          "id": 2451,
+          "messages": [
+            26213,
+            26331,
+            27389
+          ],
+          "findings": "Yuki, cousine de Kaito ; intégration des Gaikotsu et identification à l'enfant."
+        },
+        {
+          "id": 2454,
+          "messages": [
+            26235,
+            26334,
+            26412
+          ],
+          "findings": "Aide à Mirai ; curiosité sensorielle et priorité donnée au devoir sur les loisirs."
+        },
+        {
+          "id": 2460,
+          "messages": [
+            26713,
+            27111,
+            27471
+          ],
+          "findings": "Retrouvailles avec Wattan, malaise social, duel et complicité après l'hôpital."
+        },
+        {
+          "id": 2464,
+          "messages": [
+            26414,
+            26862,
+            27325,
+            27827
+          ],
+          "findings": "Admiration de Heiwa, peur du jugement, mise à l'épreuve et nouvelle perspective."
+        },
+        {
+          "id": 2478,
+          "messages": [
+            26807,
+            26826
+          ],
+          "findings": "Crainte du cycle de la haine ; utilité paradoxale de la guerrière en temps de paix."
+        },
+        {
+          "id": 2480,
+          "messages": [
+            26651,
+            26809,
+            26825,
+            27001
+          ],
+          "findings": "Ambition de grade, rivalité et souci de la carrière de Hikaru."
+        },
+        {
+          "id": 2531,
+          "messages": [
+            27065,
+            27092,
+            27122
+          ],
+          "findings": "Orientation médicale d'Eiko, interrogation sur le dôjutsu et gratitude envers Takumi."
+        },
+        {
+          "id": 2538,
+          "messages": [
+            27217,
+            27249,
+            27489
+          ],
+          "findings": "Blessures de Mamoru, culpabilité, découverte de Tetsuko et responsabilité assumée."
+        },
+        {
+          "id": 2562,
+          "messages": [
+            27384,
+            27798,
+            28134
+          ],
+          "findings": "Échec de la leçon de Kazumori ; critique de la formation militaire et accueil de Kanashisa."
+        },
+        {
+          "id": 2563,
+          "messages": [
+            27518,
+            28751,
+            30129,
+            30239,
+            30302
+          ],
+          "findings": "Intimité amicale avec Kazuki, confiance et offre d'hébergement."
+        },
+        {
+          "id": 2569,
+          "messages": [
+            28164,
+            28636,
+            28899
+          ],
+          "findings": "Mission punitive transformée en expérience extérieure ; confrontation aux Rihatsu et coopération."
+        },
+        {
+          "id": 2582,
+          "messages": [
+            27625
+          ],
+          "findings": "Chevalière pour Heiwa ; admiration personnelle distincte de celle de Hegi."
+        },
+        {
+          "id": 2583,
+          "messages": [
+            27669,
+            27830,
+            27844,
+            28582,
+            28667
+          ],
+          "findings": "Initiative pédagogique, techniques de neutralisation, premiers secours et conflit avec Seiji."
+        },
+        {
+          "id": 2669,
+          "messages": [
+            28512,
+            28532,
+            28543,
+            28577
+          ],
+          "findings": "Excuses à Mamoru ; reconnaissance des qualités non martiales et reproches maternels."
+        },
+        {
+          "id": 2676,
+          "messages": [
+            28576,
+            28665,
+            28748,
+            28781,
+            28792
+          ],
+          "findings": "Demande d'aide à Hikaru pour le chakra ; reconnaissance et limites de sa sociabilité."
+        },
+        {
+          "id": 2702,
+          "messages": [
+            28832,
+            29025,
+            29090
+          ],
+          "findings": "Accueil familial de Kaito et interrogation sur le sentiment d'appartenance des réfugiés."
+        },
+        {
+          "id": 2719,
+          "messages": [
+            28965,
+            28993,
+            29015
+          ],
+          "findings": "Dôjutsu insuffisant, renoncement à la promotion immédiate et perfectionnement."
+        },
+        {
+          "id": 2722,
+          "messages": [
+            28957,
+            28966,
+            33845
+          ],
+          "findings": "Rapport partagé avec Tetsuko ; Heiwa écoute et congédie les genin sans réponse immédiate."
+        },
+        {
+          "id": 2723,
+          "messages": [
+            29166,
+            29247,
+            29337,
+            29369
+          ],
+          "findings": "Valeur des actes plutôt que du grade ; arrêt des duels et reconnaissance d'autres compétences."
+        },
+        {
+          "id": 2730,
+          "messages": [
+            29112,
+            29164,
+            29178,
+            29201
+          ],
+          "findings": "Cicatrice, remise en question de l'expansion de Konoha et dilemmes politiques."
+        },
+        {
+          "id": 2760,
+          "messages": [
+            29349,
+            29358
+          ],
+          "findings": "Soins après la mission ; soutien de Tetsuko malgré sa blessure."
+        },
+        {
+          "id": 2812,
+          "messages": [
+            30168
+          ],
+          "findings": "Entraînement imposé à Eiko ; contradiction avec la reconnaissance de sa vocation médicale."
+        },
+        {
+          "id": 2741,
+          "messages": [
+            29093,
+            29344,
+            29675
+          ],
+          "findings": "Dîner d'anniversaire de Hikaru ; gêne sociale, amitié et interrogation politique."
+        },
+        {
+          "id": 2755,
+          "messages": [
+            29202,
+            29266,
+            29381
+          ],
+          "findings": "Recherche d'Abura Yuko, culpabilité envers Tetsuko et refus d'un échange inhumain."
+        },
+        {
+          "id": 2787,
+          "messages": [
+            29602,
+            29646,
+            29741
+          ],
+          "findings": "Maladresse ordinaire et réputation acquise auprès des anciens camarades."
+        },
+        {
+          "id": 2788,
+          "messages": [
+            29616,
+            29849,
+            30075
+          ],
+          "findings": "Retrouvailles avec Ishizu et Sora ; reconnaissance de l'intégration des Gaikotsu."
+        },
+        {
+          "id": 2798,
+          "messages": [
+            29677,
+            29882,
+            29988,
+            30076
+          ],
+          "findings": "Combat avec Kimino ; adrénaline, blessure et limites physiques."
+        },
+        {
+          "id": 2830,
+          "messages": [
+            30000,
+            30060,
+            30079
+          ],
+          "findings": "Participation à la mission, recherche de compromis et volonté de revanche."
+        },
+        {
+          "id": 2837,
+          "messages": [
+            30099,
+            30159,
+            30236,
+            30279
+          ],
+          "findings": "Épreuve du second combat ; défense encore partielle de Konoha et défaite."
+        },
+        {
+          "id": 2879,
+          "messages": [
+            30795,
+            30825
+          ],
+          "findings": "Conséquences corporelles des combats ; confusion entre Tsubomi et Heiwa."
+        },
+        {
+          "id": 2890,
+          "messages": [
+            30917,
+            30993,
+            31021,
+            31127
+          ],
+          "findings": "Convalescence, coopération et interrogation explicite sur le serment ; perte du sabre."
+        },
+        {
+          "id": 2913,
+          "messages": [
+            31147,
+            31224,
+            31451,
+            31495,
+            31532
+          ],
+          "findings": "Fuite, demande de confiance, soutien de Wattan et instrumentalisation de Mamoru."
+        },
+        {
+          "id": 2926,
+          "messages": [
+            31263,
+            31592,
+            31685,
+            31814
+          ],
+          "findings": "Transmission à Tetsuko ; mudras à une main, chakra adverse et mention de Kazuki."
+        },
+        {
+          "id": 2946,
+          "messages": [
+            31629,
+            31636,
+            31735
+          ],
+          "findings": "Question à Kimino sur la valeur d'une vie de shinobi ; doutes partiellement apaisés."
+        },
+        {
+          "id": 2951,
+          "messages": [
+            31547,
+            31550
+          ],
+          "findings": "Désobéissance de Moji, qui refuse de tuer une enfant ; dette et culpabilité de Kyoko."
+        },
+        {
+          "id": 2960,
+          "messages": [
+            31601
+          ],
+          "findings": "Hésitation à se rendre, sacrifice de Wattan et inquiétude envers Hegi et Eiko."
+        },
+        {
+          "id": 2984,
+          "messages": [
+            31927,
+            32068,
+            32117,
+            32180
+          ],
+          "findings": "Sauvetage par Sayuri ; refus d'être instrumentalisée et demande de vérité à Tsuyoshi."
+        },
+        {
+          "id": 2993,
+          "messages": [
+            32115,
+            32270,
+            32434,
+            32492
+          ],
+          "findings": "Nami ; vocation médicale, dôjutsu, déterminisme et refus du grade."
+        },
+        {
+          "id": 3030,
+          "messages": [
+            32493,
+            32557,
+            33003
+          ],
+          "findings": "Mise en relation de Nami et Tsubomi ; transmission hors du domaine martial."
+        },
+        {
+          "id": 3062,
+          "messages": [
+            32951,
+            33133,
+            33148
+          ],
+          "findings": "Captivité à Koya, aide ambivalente de Sayuri et valeur persistante du sabre."
+        },
+        {
+          "id": 3083,
+          "messages": [
+            33238,
+            33660
+          ],
+          "findings": "Récupération du sabre brisé ; liberté, criminalité et aide coercitive du gardien."
+        },
+        {
+          "id": 3112,
+          "messages": [
+            33769,
+            33986,
+            34800
+          ],
+          "findings": "Sannae, limites de l'entraînement, refus des responsabilités prématurées."
+        },
+        {
+          "id": 3128,
+          "messages": [
+            34029,
+            34242,
+            34331
+          ],
+          "findings": "Owari et les Kenketsu ; jugement individuel, rejet du nom Kitto et curiosité."
+        },
+        {
+          "id": 3559,
+          "messages": [
+            38515,
+            38521,
+            38543,
+            38560
+          ],
+          "findings": "Compagnons Rihatsu ; interdépendance, passé douloureux et appartenance choisie."
+        },
+        {
+          "id": 3567,
+          "messages": [
+            38689,
+            38799,
+            38818
+          ],
+          "findings": "Exploration avec Minori, stèle, libération d'énergie et perte de connaissance."
+        },
+        {
+          "id": 3217,
+          "messages": [
+            35636,
+            35883,
+            36309
+          ],
+          "findings": "Mort attestée de Sayuri ; parallèle avec Wattan, protestation et capture."
+        },
+        {
+          "id": 3412,
+          "messages": [
+            36974,
+            36988,
+            37178
+          ],
+          "findings": "Confrontation morale avec Kotaro et fuite malgré les blessures."
+        },
+        {
+          "id": 3458,
+          "messages": [
+            38270,
+            38810
+          ],
+          "findings": "Paradis, livre de jeunesse, énergie étrangère, durée de vie et apprentissage auprès de Masashi."
+        },
+        {
+          "id": 3586,
+          "messages": [
+            38841
+          ],
+          "findings": "Arbre au sang ; coopération avec Masashi explicitement décrite comme intérêt mutuel."
+        },
+        {
+          "id": 3439,
+          "messages": [
+            37270,
+            37307,
+            37308,
+            37315
+          ],
+          "findings": "Deuil de Minori, sentiments réciproques, culpabilité et possibilité refusée d'une vie ordinaire."
+        },
+        {
+          "id": 3442,
+          "messages": [
+            37320,
+            37322,
+            37324,
+            37531
+          ],
+          "findings": "Embuscade de Mariko, morts qui hantent Kyoko et rejet du déterminisme devant Hegi."
+        },
+        {
+          "id": 3426,
+          "messages": [
+            38113
+          ],
+          "findings": "Mission de récupération du corps de Miwaku ; refus d'affronter Hikaru et Tetsuko ; Kohana déjà connue."
+        },
+        {
+          "id": 3464,
+          "messages": [
+            37455,
+            37501,
+            37549
+          ],
+          "findings": "Pillage du métal clanique ; mort du survivant aux mains de Kohana et liberté proposée."
+        },
+        {
+          "id": 3478,
+          "messages": [
+            37610,
+            37912,
+            37973
+          ],
+          "findings": "Alliance à trois et déclaration explicite d'éradication du chakra."
+        },
+        {
+          "id": 3482,
+          "messages": [
+            37827,
+            37910,
+            37920
+          ],
+          "findings": "Infiltration de Tsuyo, identité de Kotaro et Kenshin et contrainte diplomatique."
+        },
+        {
+          "id": 3527,
+          "messages": [
+            38060,
+            38118,
+            38222,
+            38257
+          ],
+          "findings": "Hazeka, échange d'informations, critique du système et projet d'unification humaine."
+        },
+        {
+          "id": 3548,
+          "messages": [
+            38363,
+            38428,
+            38450,
+            38482
+          ],
+          "findings": "Contrat initial avec Kohana, ambition anti-chakra et dette envers Miyuka."
+        },
+        {
+          "id": 3551,
+          "messages": [
+            38394,
+            38403,
+            38427,
+            38440
+          ],
+          "findings": "Refugiés, traque par les Rihatsu et choix laissé à Saori."
+        },
+        {
+          "id": 3556,
+          "messages": [
+            38545,
+            38558,
+            38572,
+            38575
+          ],
+          "findings": "Mort de l'enfant Minashigo, désaccord moral et responsabilité collective revendiquée."
+        },
+        {
+          "id": 3564,
+          "messages": [
+            38624,
+            38630,
+            38632,
+            38648,
+            38668,
+            38674
+          ],
+          "findings": "Ultimatum à Howari, critique d'Itsuki, redistribution des ressources et délégation à Saori."
+        },
+        {
+          "id": 3570,
+          "messages": [
+            38602,
+            38669,
+            38792,
+            38803
+          ],
+          "findings": "Awa Heiwa, hospitalité, remise des armes et recherche du lac."
+        },
+        {
+          "id": 3642,
+          "messages": [
+            39303,
+            39399,
+            39409,
+            39442,
+            39447,
+            39496
+          ],
+          "findings": "Héritage martial, puits et temples de chakra, exploration avec Liya et arrivée de Heiwa."
+        },
+        {
+          "id": 3596,
+          "messages": [
+            38918,
+            38948,
+            39036,
+            39242,
+            39305
+          ],
+          "findings": "Contrainte des villageois, reddition, accord avec l'Empereur et fonction d'exécutrice."
+        },
+        {
+          "id": 3638,
+          "messages": [
+            39185,
+            39218,
+            39299,
+            39339,
+            39501
+          ],
+          "findings": "Perturbation méditative, Furaingusōdo, famille choisie et pari du duel."
+        },
+        {
+          "id": 3665,
+          "messages": [
+            39536,
+            39550
+          ],
+          "findings": "Synthèse de sa formation martiale ; Kohana vient réclamer le duel non encore résolu."
+        },
+        {
+          "id": 3593,
+          "messages": [
+            38913,
+            39038,
+            39046,
+            39061
+          ],
+          "findings": "Shimazu, protection de Kohana et opération clandestine confiée à Saori."
+        },
+        {
+          "id": 3594,
+          "messages": [
+            38905,
+            38909,
+            38911,
+            39002,
+            39004
+          ],
+          "findings": "Rupture avec Miyuka, alliance de circonstance, résidence surveillée et clémence conditionnelle."
+        },
+        {
+          "id": 3599,
+          "messages": [
+            38934,
+            38943,
+            38951,
+            38972
+          ],
+          "findings": "Bouteille offerte comme choix, divergence avec Masashi, second Kakusei et catalyseurs."
+        },
+        {
+          "id": 3611,
+          "messages": [
+            38991,
+            39000,
+            39013,
+            39053
+          ],
+          "findings": "Kazuko, origine du rituel selon Kyoko, recherche de la Prêtresse et protection de Kohana."
+        },
+        {
+          "id": 3615,
+          "messages": [
+            39011
+          ],
+          "findings": "Hikaru écrivain, refus de troubler son existence et souci des anciens camarades."
+        },
+        {
+          "id": 3622,
+          "messages": [
+            39074,
+            39077,
+            39079,
+            39087
+          ],
+          "findings": "Dette envers Masashi, innovation sans chakra, complémentarité de Borodari et refus de gouverner."
+        },
+        {
+          "id": 3631,
+          "messages": [
+            39138,
+            39150,
+            39152,
+            39157
+          ],
+          "findings": "Aïma, pertes du Kakusei, culpabilité et fierté exprimée par l'ancienne voisine."
+        },
+        {
+          "id": 3643,
+          "messages": [
+            39321,
+            39365,
+            39432,
+            39443,
+            39482
+          ],
+          "findings": "Wattan, repos, visions de Konohanasakuya et refus des chemins imposés."
+        },
+        {
+          "id": 3664,
+          "messages": [
+            39534
+          ],
+          "findings": "Retour à Tsuyo avec l'épée de Wattan, convoi de Mai et question sans réponse."
         }
       ],
-      "nextYear": -5,
-      "limitations": "Sept sujets examinés pour leurs scènes déterminantes, sans certification de lecture intégrale de chaque message. Ne pas additionner ce total aux contrôles ciblés précédents sans dédoublonnage."
+      "topicsReviewed": 83,
+      "remainingTopicsForPass": 0,
+      "limitations": "1477 messages disponibles et comptés, mais la lecture continue de chacun des 1477 textes complets n'a pas été certifiée. Les messages listés sont des repères de preuve, pas un nombre de messages intégralement lus."
     }
   },
   "sourceVerification": {
