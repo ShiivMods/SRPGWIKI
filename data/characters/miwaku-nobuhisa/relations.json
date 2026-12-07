@@ -201,7 +201,7 @@
       ]
     },
     {
-      "label": "Empire et missions",
+      "label": "Empire Hattori et missions (pré-Kakusei)",
       "targets": [
         "hattori-shizuka",
         "hattori-masashi",
@@ -261,14 +261,14 @@
     {
       "target": "hattori-masashi",
       "label": "Masashi",
-      "category": "Empire et missions",
+      "category": "Empire Hattori et missions (pré-Kakusei)",
       "x": 494,
       "y": 163
     },
     {
       "target": "hattori-shizuka",
       "label": "Shizuka",
-      "category": "Empire et missions",
+      "category": "Empire Hattori et missions (pré-Kakusei)",
       "x": 522,
       "y": 208
     },
@@ -296,7 +296,7 @@
     {
       "target": "hattori-hidemi",
       "label": "Hidemi",
-      "category": "Empire et missions",
+      "category": "Empire Hattori et missions (pré-Kakusei)",
       "x": 522,
       "y": 412
     },
@@ -352,7 +352,7 @@
     {
       "target": "hattori-riku",
       "label": "Riku",
-      "category": "Empire et missions",
+      "category": "Empire Hattori et missions (pré-Kakusei)",
       "x": 163,
       "y": 494
     },

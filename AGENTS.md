@@ -38,7 +38,7 @@ La note moyenne reste visible en haut de la fiche, l'évaluation détaillée en 
 - Les ères sont des phases narratives, non des années obligatoirement distinctes. Conserver plusieurs ères d'une même année sans dupliquer les points annuels ; respecter le schéma year/historicalYear existant.
 - Vérifier que la somme des RP par ère correspond au corpus étudié et que chaque RP est affecté une fois.
 - Maintenir les courbes psychologiques, schémas, répartition des RP et graphiques idéologiques. Huit axes sur 10 : humanisme, liberté, ordre, loyauté, pragmatisme, radicalisme, transcendance, collectivisme. Les scores sont des interprétations argumentées, pas des faits objectifs.
-- Séparer Kumo et Empire post-Kakusei ; aucune affiliation post-Kakusei déduite automatiquement d'une affiliation passée.
+- Distinguer strictement l'Empire Hattori (ou Empire Kumojin), puissance shinobi pré-Kakusei, et l'Empire de Teikoku fondé par Borodari après le Kakusei à partir de la population civile. Après le Kakusei, Kumo est un royaume, pas un empire. Une relation diplomatique, une dépendance ou une coopération ne constitue pas un ralliement à Teikoku. Aucune affiliation post-Kakusei ne doit être déduite automatiquement d'une affiliation passée ; préciser l'entité et la période dans les groupes relationnels, les profils et les récits.
 
 ## 5. Évaluation narrative
 Utiliser exactement les douze clés de narrative.json :

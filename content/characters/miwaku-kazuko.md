@@ -78,7 +78,7 @@ Le trajet lui offre l'occasion de parler à Hidemi de sa condition de danseuse, 
 
 #### La crise diplomatique et la succession
 
-À la citadelle de Tsuyo, Hidemi demande à Kazuko d'accompagner Asae auprès de Borodari. La jeune femme découvre les divergences entre les intérêts du Gouverneur et ceux de l'Empire, ainsi que les enjeux d'un traité dont la remise en question pourrait avoir des conséquences graves pour son peuple. Ses visions lui font craindre pour Hidemi ; elle tente de prévenir un danger qu'elle comprend encore mal. Lorsque l'entretien bascule dans la confrontation, elle cherche à éviter que les actes d'Asae ne provoquent une réaction de l'Impératrice contre tous les Miwaku.
+À la citadelle de Tsuyo, Hidemi demande à Kazuko d'accompagner Asae auprès de Borodari. La jeune femme découvre les divergences entre les intérêts du gouverneur de Tsuyo et ceux de l'Empire Hattori, ainsi que les enjeux d'un traité dont la remise en question pourrait avoir des conséquences graves pour son peuple. Ses visions lui font craindre pour Hidemi ; elle tente de prévenir un danger qu'elle comprend encore mal. Lorsque l'entretien bascule dans la confrontation, elle cherche à éviter que les actes d'Asae ne provoquent une réaction de l'Impératrice contre tous les Miwaku.
 
 Après une nuit d'insomnie et de méditation, elle retrouve Borodari pour discuter des accusations et des compromis possibles. Elle demande que certains projets attendent la présence d'Hidemi et insiste sur la nécessité de préserver les innocents. La différence de statut entre eux demeure manifeste, mais Kazuko se trouve désormais en mesure de présenter des arguments plutôt que de simplement recevoir des ordres. [Situation tendue à la citadelle](#rp-1997) [Accusations et compromis](#rp-2099)
 
@@ -196,7 +196,7 @@ L'ancien empereur lui remet un parchemin qu'elle reçoit comme un dernier appel 
 
 Soshi retrouve Kazuko alors que celle-ci médite dans ses appartements. La disparition de Kagero, les interrogations autour d'une pupille et les souvenirs manquants amènent les deux femmes à envisager un nouveau départ. Kazuko décrit ce qu'elle a perçu comme une résonance dans le temps plutôt que comme une simple image. Elle prépare des protections et avertit Soshi que l'expérience pourrait la transformer. Avant de partir, elle lui demande si son cœur est prêt.
 
-Au cours de leur voyage, Soshi est prise d'une fièvre inquiétante. Kazuko craint que l'Empire cherche à s'approprier une capacité liée à Kagero et veut atteindre rapidement Hirui-Shima, tout en redoutant l'aggravation de l'état de sa compagne. L'ancienne volonté de protéger les autres doit de nouveau composer avec l'urgence d'une recherche dont elle ne maîtrise pas toutes les implications. [Le poids des années](#rp-3632) [Arrivée dans la brume](#rp-3658)
+Au cours de leur voyage, Soshi est prise d'une fièvre inquiétante. Kazuko craint que Teikoku cherche à s'approprier une capacité liée à Kagero et veut atteindre rapidement Hirui-Shima, tout en redoutant l'aggravation de l'état de sa compagne. L'ancienne volonté de protéger les autres doit de nouveau composer avec l'urgence d'une recherche dont elle ne maîtrise pas toutes les implications. [Le poids des années](#rp-3632) [Arrivée dans la brume](#rp-3658)
 
 L'épuisement de Soshi oblige finalement Kazuko à la porter. Elle poursuit le déplacement malgré sa propre fatigue et aperçoit une apparition qu'elle craint de perdre de vue. Kagero, Daiki et Hinae interviennent également dans cette quête, dont chacun possède une perception différente. Le dernier appel de Kazuko reste sans résolution dans cette scène. La recherche demeure ouverte, de même que les interrogations sur la nature de l'apparition et les capacités que les deux femmes souhaitent comprendre. [Clarté dérobée](#rp-3646)
 
@@ -293,15 +293,15 @@ Après le Kakusei, elle ne cherche pas simplement à reprendre sa fonction : ell
 
 **Miwaku Kaori.** Rencontre à Konoha lors des visions.
 
-### Empire
+### Empire Hattori et royaume de Kumo
 
-**Hattori Masashi.** Empereur puis ancien empereur, il représente une reconnaissance institutionnelle distincte de celle d'Hidemi. Dans Le dernier fardeau, il confronte Kazuko à sa passivité. Elle reçoit son héritage tout en revendiquant le droit d'agir en son propre nom, et lui prépare un saké selon la tradition de son clan. La scène associe transmission, fidélité et autonomie plutôt qu'une simple obéissance.
+Les relations de cette section prennent racine dans l'ancien Empire Hattori, puissance shinobi d'avant le Kakusei. Après la catastrophe, Kumo subsiste en tant que royaume, distinct de Teikoku.
+
+**Hattori Masashi.** Empereur de Kumo avant le Kakusei, puis ancien empereur, il représente une reconnaissance institutionnelle distincte de celle d'Hidemi. Dans Le dernier fardeau, il confronte Kazuko à sa passivité. Elle reçoit son héritage tout en revendiquant le droit d'agir en son propre nom, et lui prépare un saké selon la tradition de son clan. La scène associe transmission, fidélité et autonomie plutôt qu'une simple obéissance.
 
 **Hattori Kuraso.** Protecteur des deux sœurs et maître du O Bar’hik. Il leur offre des conditions de vie différentes, mais l'arrangement suppose encore des rôles et des identités qu'elles doivent respecter. Le lien illustre une amélioration réelle de leur situation sans disparition immédiate de leur dépendance.
 
-**Hidetakadan Borodari.** Gouverneur, compromis, diplomatie et danger perçu.
-
-**Hattori Shizuka.** Impératrice, interlocutrice sur les visions et autorité à ménager.
+**Hattori Shizuka.** Impératrice de l'ancien Empire Hattori, interlocutrice sur les visions et autorité à ménager.
 
 **Hattori Ashura.** Antagoniste, persécution des Miwaku et arrestation.
 
@@ -311,7 +311,7 @@ Après le Kakusei, elle ne cherche pas simplement à reprendre sa fonction : ell
 
 **Hattori Hiroo.** Coordination du sauvetage.
 
-**Hattori Chizue.** Enfant accompagnée et figure impériale tardive.
+**Hattori Chizue.** Enfant accompagnée avant le Kakusei, puis reine du royaume de Kumo.
 
 **Hattori Riku.** Rencontre domestique chez Hidemi.
 
@@ -325,13 +325,18 @@ Après le Kakusei, elle ne cherche pas simplement à reprendre sa fonction : ell
 
 **Miwaku Kagero.** Disparition et quête tardive concernant la pupille.
 
+### Tsuyo et Teikoku
+
+**Hidetakadan Borodari.** Interlocuteur en tant que gouverneur de Tsuyo lors des négociations pré-Kakusei ; il fonde ensuite l'Empire de Teikoku sur la population civile. Il ne relève pas de la hiérarchie Hattori rencontrée par Kazuko.
+
+
+**Kitto Kyoko.** Commandante des forces de Teikoku et interlocutrice de l'an 8 au sujet du Kakusei, de la Prêtresse, de Masashi et de Kohana. Kazuko découvre auprès d'elle une situation nouvelle pour sa sœur ; l'échange met en évidence la possibilité d'accepter un soutien que Kazuko n'a pas elle-même organisé.
+
 ### Diplomatie
 
 **Uzumaki Kimino.** Interlocuteur diplomatique à Tsuyo et Konoha.
 
 **Kitto Nami.** Accueil à Konoha, hôpital et transmission d’un avertissement.
-
-**Kitto Kyoko.** Interlocutrice de l'an 8 au sujet du Kakusei, de la Prêtresse, de Masashi et de Kohana. Kazuko découvre auprès d'elle une situation nouvelle pour sa sœur ; l'échange met en évidence la possibilité d'accepter un soutien que Kazuko n'a pas elle-même organisé.
 
 **Chikara Seishiro.** Intermédiaire lors des retrouvailles avec Kohana.
 
