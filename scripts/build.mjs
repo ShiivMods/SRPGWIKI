@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {mean,annual,validateData,isScore} from './model.mjs';
+import {mean,scoreTotal,annual,validateData,isScore} from './model.mjs';
 import {markdown,esc} from './markdown.mjs';
 import {editorialSource,renderEditorial,relationsHeader} from './editorial.mjs';
 import {loadSecondary,renderSecondary} from './secondary.mjs';
@@ -33,7 +33,7 @@ for(const entry of await fs.readdir(dir,{withFileTypes:true})){
  const content=path.join(root,'content','characters',p.id+'.md'), hasContent=await exists(content);
  if(p.status==='validated'&&(!hasContent||mean(n.scores,method.criteria)===null||p.rpsStudied===null))throw new Error(p.name+': validation incomplète');
  let avatar=null;for(const ext of ['webp','png','jpg','jpeg'])if(await exists(path.join(root,'assets','avatars',p.id+'.'+ext))){avatar='/assets/avatars/'+p.id+'.'+ext;break;}
- characters.push({...p,n,i,r,refs,avatar,miniAvatar:miniAvatars.get(p.id)??null,hasContent,content,score:mean(n.scores,method.criteria)});
+ characters.push({...p,n,i,r,refs,avatar,miniAvatar:miniAvatars.get(p.id)??null,hasContent,content,score:mean(n.scores,method.criteria),scoreTotal:scoreTotal(n.scores,method.criteria)});
 }
 harmonizeReferences(characters);
 characters.sort((a,b)=>a.name.localeCompare(b.name,'fr'));
@@ -49,7 +49,7 @@ const score=p=>p.score===null?'Non renseignée':p.score.toLocaleString('fr-FR',{
 const ageValue=p=>typeof p.age==='string'&&/^\s*\d+\s*ans\b/i.test(p.age)?parseInt(p.age,10):null;
 const technicalLink=p=>LOCAL&&!p.secondary?'<p><a class="action" href="/personnages/'+p.id+'/techniques/">Fiche technique individuelle</a></p>':'';
 const capabilities=p=>'<section id="capacites-connues"><h2>Capacités connues</h2>'+(p.capabilities?.length?'<dl class="capabilities">'+p.capabilities.map(([category,detail])=>'<dt>'+esc(category)+'</dt><dd>'+esc(detail)+'</dd>').join('')+'</dl><p class="capability-note">Inventaire non exhaustif établi à partir des RPs et de la biographie. Les capacités non documentées ne sont pas présumées absentes.</p>':'<p class="capability-note">Capacités non renseignées à ce jour.</p>')+'</section>';
-const index=characters.map(p=>'<li class="index-entry" data-name="'+esc([p.name,...p.aliases].join(' ').toLowerCase())+'" data-sort-name="'+esc(p.name)+'" data-age="'+(ageValue(p)??'')+'" data-score="'+(p.score??'')+'"'+(p.status==='pending'?'':' data-reading-entry="'+esc(p.id)+'"')+'><div class="index-name"><a href="/personnages/'+p.id+'/">'+esc(p.name)+'</a><span class="read-indicator" hidden></span></div><span>'+esc(p.status==='pending'?'À venir':[p.hasContent?(p.affiliation||''):'À découvrir',p.age||'Âge inconnu',p.score===null?'Note non renseignée':score(p)].filter(Boolean).join(' · '))+'</span></li>').join('');
+const index=characters.map(p=>'<li class="index-entry" data-name="'+esc([p.name,...p.aliases].join(' ').toLowerCase())+'" data-sort-name="'+esc(p.name)+'" data-age="'+(ageValue(p)??'')+'" data-score="'+(p.scoreTotal??'')+'"'+(p.status==='pending'?'':' data-reading-entry="'+esc(p.id)+'"')+'><div class="index-name"><a href="/personnages/'+p.id+'/">'+esc(p.name)+'</a><span class="read-indicator" hidden></span></div><span>'+esc(p.status==='pending'?'À venir':[p.hasContent?(p.affiliation||''):'À découvrir',p.age||'Âge inconnu',p.score===null?'Note non renseignée':score(p)].filter(Boolean).join(' · '))+'</span></li>').join('');
 const pages=new Map();
 if(LOCAL)techniquePages(techniqueEvidence,allCharacters,layout,pages);
 const calendar=await fs.readFile(path.join(root,'content','calendrier.md'),'utf8');

@@ -10,7 +10,8 @@ if(search){
    if(key==='name')return sign*byName(a,b);
    const av=a.dataset[key],bv=b.dataset[key],am=av===''||av===undefined,bm=bv===''||bv===undefined;
    if(am||bm)return am===bm?byName(a,b):am?1:-1;
-   return sign*(Number(av)-Number(bv))||byName(a,b);
+   // Reverse exact-score ties too, while keeping missing values last in both directions.
+   return sign*(Number(av)-Number(bv))||(key==='score'?sign:1)*byName(a,b);
   });
   for(const row of entries)list.append(row);
  }

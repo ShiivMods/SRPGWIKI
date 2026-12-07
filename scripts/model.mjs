@@ -2,6 +2,11 @@ export function slug(s) {
   return s.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 }
 export const isScore = v => typeof v === 'number' && Number.isFinite(v) && v >= 0 && v <= 10;
+// Unrounded narrative total; remove only floating-point addition noise.
+export function scoreTotal(values, criteria) {
+  const scores = criteria.map(k=>values?.[k]);
+  return scores.every(isScore) && scores.length ? Number(scores.reduce((a,b)=>a+b,0).toFixed(10)) : null;
+}
 export function mean(values, criteria) {
   const scores = criteria.map(k=>values?.[k]);
   return scores.every(isScore) && scores.length ? Math.round((scores.reduce((a,b)=>a+b,0)/scores.length + Number.EPSILON)*10)/10 : null;

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {mean,annual,slug} from './model.mjs';
+import {mean,scoreTotal,annual,slug} from './model.mjs';
 import {markdown} from './markdown.mjs';
 test('moyenne non pondérée et absence de note partielle',()=>{const keys=Array.from({length:12},(_,i)=>'c'+i),scores=Object.fromEntries(keys.map((k,i)=>[k,i===0?9:10]));assert.equal(mean(scores,keys),9.9);delete scores.c0;assert.equal(mean(scores,keys),null);});
 test('report annuel, aucune date inventée pour les ères, aucune valeur avant observation',()=>{const rows=annual([{year:-2,values:{A:4}},{era:'Exil',values:{B:9}},{year:0,values:{A:8,B:3}}],['A','B']);assert.deepEqual(rows,[{year:-2,values:{A:4},carried:[]},{year:-1,values:{A:4},carried:['A']},{year:0,values:{A:8,B:3},carried:[]}]);});
@@ -10,6 +10,7 @@ test('années dupliquées rejetées',()=>assert.throws(()=>annual([{year:0,value
 import {execFileSync} from 'node:child_process';
 import {readFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
+import {runInNewContext} from 'node:vm';
 import {editorialSource,renderEditorial,relationsHeader} from './editorial.mjs';
 test('le contenu éditorial est indépendant du personnage et du système',()=>{
  const source='## Résumé\n\nTexte de test.\n\n## Biographie\n\n[[viz:eras]]\n';
@@ -190,4 +191,43 @@ test('Kenshin conserve ses phases intra-annuelles sans doubler les points des gr
    assert.deepEqual(annual(rows,Object.keys(later[0].values)).find(p=>p.year===year).values,later[0].values);
   }
  }
+});
+
+test('le total narratif exact départage les moyennes arrondies et ne produit pas de note partielle',()=>{
+ const keys=Array.from({length:12},(_,i)=>'c'+i);
+ const a=Object.fromEntries(keys.map(k=>[k,9.5])),b={...a,c0:9.6};
+ assert.equal(mean(a,keys),mean(b,keys));
+ assert.equal(scoreTotal(a,keys),114);
+ assert.equal(scoreTotal(b,keys),114.1);
+ assert.equal(scoreTotal({...a,c0:null},keys),null);
+ assert.equal(scoreTotal(Object.fromEntries(keys.map(k=>[k,10])),keys),120);
+ assert.equal(scoreTotal(Object.fromEntries(keys.map(k=>[k,0])),keys),0);
+});
+test('le catalogue stocke le total sur 120 sans modifier la note affichée',()=>{
+ const html=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');
+ const row=html.match(/<li class="index-entry"[^>]*data-sort-name="Kitto Kyoko"[^>]*>[\s\S]*?<\/li>/)?.[0];
+ assert.ok(row);
+ assert.match(row,/data-score="114\.9"/);
+ assert.match(row,/9,6 \/ 10/);
+ assert.doesNotMatch(row,/114[,.]9\s*\/\s*120/);
+});
+test('tri des notes : ordre inverse exact des personnages notés, non notés toujours en bas',()=>{
+ const index=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');
+ const entries=[...index.matchAll(/data-sort-name="([^"]*)" data-age="([^"]*)" data-score="([^"]*)"/g)].map(([,sortName,age,score])=>({dataset:{sortName,name:sortName,age,score}}));
+ assert.ok(entries.length>20);
+ const visible=[],callbacks={};
+ const search={value:'',addEventListener(){}},sort={value:'score-asc',addEventListener(event,fn){callbacks[event]=fn;}};
+ const list={append(row){const pos=visible.indexOf(row);if(pos!==-1)visible.splice(pos,1);visible.push(row);}};
+ const selectors={'#search':search,'#search-count':{},'#character-sort':sort,'.index-list':list};
+ const document={querySelector:s=>selectors[s]??null,querySelectorAll:s=>s==='.index-entry'?entries:[],documentElement:{style:{setProperty(){}}}};
+ const window={addEventListener(){}};
+ runInNewContext(readFileSync(new URL('../assets/site.js',import.meta.url),'utf8'),{document,window});
+ const rated=()=>visible.filter(r=>r.dataset.score!=='');
+ const checkMissing=()=>assert.ok(visible.slice(rated().length).every(r=>r.dataset.score===''));
+ const asc=rated().slice();checkMissing();
+ assert.ok(asc.every((r,i)=>!i||Number(asc[i-1].dataset.score)<=Number(r.dataset.score)));
+ sort.value='score-desc';callbacks.change();checkMissing();
+ assert.deepEqual(rated().map(r=>r.dataset.sortName),asc.slice().reverse().map(r=>r.dataset.sortName));
+ sort.value='score-asc';callbacks.change();
+ assert.deepEqual(rated().map(r=>r.dataset.sortName),asc.map(r=>r.dataset.sortName));
 });
