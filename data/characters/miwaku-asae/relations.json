@@ -1,0 +1,337 @@
+{
+  "links": [
+    {
+      "target": "miwaku-chihiro",
+      "name": "Miwaku Chihiro",
+      "importance": 10,
+      "description": "Matriarche et enseignante, compte Miwaku Okasan. Asae lui voue un amour explicite, aspire à lui succéder et à honorer son souvenir ; sa disparition et le deuil interrompu alimentent sa vengeance."
+    },
+    {
+      "target": "hattori-kazuna",
+      "name": "Hattori Kazuna",
+      "importance": 10,
+      "description": "Responsable des sévices selon Asae et ravisseur incarné dans Asae ?. Objet central de sa haine ; sa mort prive Asae de la vengeance personnelle attendue."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9.8,
+      "description": "Cadette, amie d'enfance selon Kazuko, miroir de sa jeunesse, puis héritière de la perle. Asae lui confie ses fautes et sa vision du rôle d'Okasan ; Kazuko négocie sa survie."
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 9.5,
+      "description": "Fils de Chihiro. L'inquiète puis devient le guide de son ambition, malgré l'avertissement de sa maîtresse. Elle conseille plus tard à Kazuko de l'éviter. Le baiser ne prouve pas une relation amoureuse réciproque."
+    },
+    {
+      "target": "hattori-misao",
+      "name": "Hattori Misao",
+      "importance": 9.4,
+      "description": "Escorte et amie protectrice, la rassure au retour de Konoha. Asae lui confie ensuite l'arme pour agir contre Kazuna, puis estime avoir été manipulée. Le reproche est son point de vue."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 9.2,
+      "description": "Épouse et sœur du Raikage, offre une broche et une formation. Devient une cible politique et personnelle après la mort de Kazuna. Asae reconnaît avoir visé la mauvaise personne tout en avertissant Kazuko de sa dérive."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 9.1,
+      "description": "Intendante, cherche à récupérer l'arme de Kumo. La mission commerciale débouche sur une attaque contre elle et l'arrestation d'Asae. Asae redoute ensuite son ressentiment."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 8.8,
+      "description": "Raikage admiré durant sa jeunesse. Elle lui offre des hoppang. Les Masques rouges rejettent son idéalisme ; Asae espère encore exploiter sa confiance pour réformer l'Empire."
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Hidetakadan Borodari",
+      "importance": 8.7,
+      "description": "Gouverneur de Tsuyo, interlocuteur de la mission commerciale puis responsable de sa détention. Promet à Kazuko des soins et sa survie après la transmission."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 8.4,
+      "description": "Asae lui attribue sa libération des Masques rouges dans Une fin précipitée. Le sauvetage n'est pas directement joué dans l'export."
+    },
+    {
+      "target": "minashigo-gareki",
+      "name": "Minashigo Gareki",
+      "importance": 7.5,
+      "description": "Ninja rencontré lors de l'achat des ingrédients pour le Raikage ; l'aide et la raccompagne. Asae se souvient de leur rencontre avec plaisir."
+    },
+    {
+      "target": "hattori-usagi",
+      "name": "Hattori Usagi",
+      "importance": 6.5,
+      "description": "Homme au masque de lapin rencontré auprès de Masashi ; sa conduite inattendue perturbe les codes appris par Asae."
+    },
+    {
+      "target": "miwaku-haiko",
+      "name": "Miwaku Haïko",
+      "importance": 6.5,
+      "description": "Geisha dont elle suit les cours sur l'apparence, la ruse et la fourberie, mentionnés dans La réalité du genre humain."
+    },
+    {
+      "target": "yin",
+      "name": "Yin",
+      "importance": 7.1,
+      "description": "Provoque la sidération d'Asae au retour de Konoha. La peur éprouvée prépare la fragilité révélée par sa captivité, sans établir une responsabilité dans l'enlèvement."
+    },
+    {
+      "target": "uzumaki-gekido",
+      "name": "Uzumaki Gekido",
+      "importance": 5.5,
+      "description": "Hokage et interlocuteur de Chihiro pendant la mission. Asae demeure principalement observatrice."
+    },
+    {
+      "target": "uzumaki-kazami",
+      "name": "Uzumaki Kazami",
+      "importance": 5.8,
+      "description": "Interlocutrice de la délégation de Kumo. Sa chevelure et ses réactions intriguent Asae lors de son arrivée."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Mentorat / affection",
+      "targets": [
+        "miwaku-chihiro"
+      ]
+    },
+    {
+      "label": "Ennemis / traumatisme",
+      "targets": [
+        "hattori-kazuna"
+      ]
+    },
+    {
+      "label": "Mentorat / succession",
+      "targets": [
+        "miwaku-kazuko"
+      ]
+    },
+    {
+      "label": "Influence / méfiance",
+      "targets": [
+        "miwaku-raiko"
+      ]
+    },
+    {
+      "label": "Amitié / rupture",
+      "targets": [
+        "hattori-misao"
+      ]
+    },
+    {
+      "label": "Alliance / conflit",
+      "targets": [
+        "hattori-shizuka"
+      ]
+    },
+    {
+      "label": "Hiérarchie / conflit",
+      "targets": [
+        "hattori-hidemi"
+      ]
+    },
+    {
+      "label": "Loyauté politique",
+      "targets": [
+        "hattori-masashi"
+      ]
+    },
+    {
+      "label": "Diplomatie / détention",
+      "targets": [
+        "hidetakadan-borodari"
+      ]
+    },
+    {
+      "label": "Sauvetage",
+      "targets": [
+        "miwaku-genichi"
+      ]
+    },
+    {
+      "label": "Rencontre / confiance",
+      "targets": [
+        "minashigo-gareki"
+      ]
+    },
+    {
+      "label": "Rencontre",
+      "targets": [
+        "hattori-usagi"
+      ]
+    },
+    {
+      "label": "Apprentissage",
+      "targets": [
+        "miwaku-haiko"
+      ]
+    },
+    {
+      "label": "Menace",
+      "targets": [
+        "yin"
+      ]
+    },
+    {
+      "label": "Diplomatie",
+      "targets": [
+        "uzumaki-gekido",
+        "uzumaki-kazami"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "values": {
+        "Miwaku Chihiro": 10,
+        "Hattori Masashi": 8.7,
+        "Minashigo Gareki": 7.5
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -14,
+      "values": {
+        "Miwaku Chihiro": 10,
+        "Miwaku Raiko": 9.5,
+        "Hattori Shizuka": 8.5,
+        "Hattori Misao": 8
+      }
+    },
+    {
+      "era": "III",
+      "year": -14,
+      "values": {
+        "Miwaku Chihiro": 10,
+        "Hattori Misao": 9.4,
+        "Hattori Masashi": 8.8
+      }
+    },
+    {
+      "era": "IV",
+      "year": -12,
+      "values": {
+        "Hattori Kazuna": 10,
+        "Miwaku Chihiro": 10,
+        "Hattori Masashi": 7.5
+      }
+    },
+    {
+      "era": "V",
+      "year": -7,
+      "values": {
+        "Hattori Kazuna": 10,
+        "Miwaku Chihiro": 10,
+        "Hattori Misao": 9.4,
+        "Hattori Hidemi": 8
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": -5,
+      "values": {
+        "Hattori Kazuna": 10,
+        "Hattori Shizuka": 9.2,
+        "Hattori Hidemi": 9.1,
+        "Miwaku Kazuko": 8.5,
+        "Hidetakadan Borodari": 8.7
+      }
+    },
+    {
+      "era": "VII",
+      "year": -5,
+      "values": {
+        "Miwaku Chihiro": 10,
+        "Miwaku Kazuko": 9.8,
+        "Hattori Kazuna": 9.5,
+        "Hattori Hidemi": 9.1,
+        "Hidetakadan Borodari": 8.7,
+        "Miwaku Genichi": 8.4
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "miwaku-chihiro",
+      "label": "Chihiro",
+      "category": "Mentorat / affection",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "hattori-kazuna",
+      "label": "Kazuna",
+      "category": "Ennemis / traumatisme",
+      "x": 442,
+      "y": 118
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Mentorat / succession",
+      "x": 524,
+      "y": 230
+    },
+    {
+      "target": "miwaku-raiko",
+      "label": "Raiko",
+      "category": "Influence / méfiance",
+      "x": 524,
+      "y": 370
+    },
+    {
+      "target": "hattori-misao",
+      "label": "Misao",
+      "category": "Amitié / rupture",
+      "x": 442,
+      "y": 482
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Alliance / conflit",
+      "x": 310,
+      "y": 525
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Hiérarchie / conflit",
+      "x": 178,
+      "y": 482
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Loyauté politique",
+      "x": 96,
+      "y": 370
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "label": "Borodari",
+      "category": "Diplomatie / détention",
+      "x": 96,
+      "y": 230
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Sauvetage",
+      "x": 178,
+      "y": 118
+    }
+  ]
+}

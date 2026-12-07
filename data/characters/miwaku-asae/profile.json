@@ -1,0 +1,48 @@
+{
+  "id": "miwaku-asae",
+  "name": "Miwaku Asae",
+  "aliases": [
+    "Ancienne Okasan",
+    "Okasan"
+  ],
+  "sex": "Féminin",
+  "age": "39 ans",
+  "height": "164 cm",
+  "weight": "47 kg",
+  "clan": "Miwaku",
+  "affiliation": "Kumo · Empire Hattori (pré-Kakusei) · détenue à Tsuyo",
+  "affiliationNote": "Ancienne Okasan, dernier RP à 26 ans avant le Kakusei. Borodari promet de la maintenir en vie ; aucun camp ni état ultérieur attesté. 39 ans est l'âge affiché sur le profil fourni.",
+  "postKakuseiCamp": "Inconnu",
+  "role": "Geisha, ancienne Okasan du clan Miwaku, diplomate",
+  "lifeStatus": "Vivante mais gravement blessée à la fin de l'export ; sort post-Kakusei inconnu",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 21,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/163/Miwaku_Asae",
+  "capabilities": [
+    [
+      "Arts de la geisha",
+      "Koto, shamisen, hospitalité, cuisine et maîtrise des apparences. Apprentissage de la ruse auprès de Haïko."
+    ],
+    [
+      "Irou jutsu",
+      "Préfère les soins aux rudiments du corps-à-corps et aux techniques élémentaires, selon son propre témoignage. Aucun nom de technique déclarée dans le corpus."
+    ],
+    [
+      "Diplomatie",
+      "Préparation d'une délégation, observation, négociation et connaissance des rapports entre clans ; puis recours à un réseau clandestin."
+    ],
+    [
+      "Hérédité Miwaku",
+      "Visions racontées de la cité d'or, de sa propre mort et de la femme associée à une clé dorée. La portée et l'interprétation de ces visions demeurent incertaines."
+    ],
+    [
+      "Arme Hattori",
+      "Possession et remise à Misao d'une arme décrite comme capable d'imposer un ordre par contact ; pas d'activation attribuable à Asae."
+    ],
+    [
+      "État physique",
+      "Perte d'un œil et d'une main pendant sa captivité, œil de verre et prothèse à 26 ans, puis cécité complète lors de sa détention. Aucun rétablissement attesté."
+    ]
+  ]
+}

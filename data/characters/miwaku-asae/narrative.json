@@ -1,0 +1,213 @@
+{
+  "scores": {
+    "Construction du personnage": 9.5,
+    "Cohérence psychologique": 9.3,
+    "Évolution idéologique": 9.5,
+    "Profondeur psychologique": 9.3,
+    "Qualité des relations": 9.5,
+    "Complexité morale": 9.5,
+    "Originalité": 9.1,
+    "Symbolisme": 9.6,
+    "Qualité d’écriture": 9.1,
+    "Intégration au lore": 9.5,
+    "Impact narratif": 9.2,
+    "Construction de l’arc narratif à ce jour": 9.5
+  },
+  "scoreProvenance": "Évaluation interprétative selon les douze critères communs, sans bonus pour la quantité de RPs ni pénalité pour une intrigue non conclue.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'apprentie geisha",
+      "period": "17 ans · vers l'an -14",
+      "description": "Apprentissage de Chihiro, idéal de service, premiers liens et rencontre avec Masashi.",
+      "rps": 3
+    },
+    {
+      "id": "II",
+      "label": "L'ambition derrière le maquillage",
+      "period": "17 ans (FB) · vers l'an -14",
+      "description": "Formation diplomatique, influence de Raiko, rencontre de Shizuka et Misao.",
+      "rps": 5
+    },
+    {
+      "id": "III",
+      "label": "Le monde au-delà de Kumo",
+      "period": "17 ans · vers l'an -14",
+      "description": "Mission à Konoha et découverte de la violence hors des codes du clan.",
+      "rps": 6
+    },
+    {
+      "id": "IV",
+      "label": "La captivité",
+      "period": "19 ans · vers l'an -12",
+      "description": "Enlèvement par les Masques rouges, torture et rupture avec son idéal.",
+      "rps": 1
+    },
+    {
+      "id": "V",
+      "label": "La vengeance de l'Okasan",
+      "period": "24 à 26 ans · vers les ans -7 à -5",
+      "description": "Arme dérobée, mort de Kazuna et déplacement de la haine.",
+      "rps": 2
+    },
+    {
+      "id": "VI",
+      "label": "La rupture de Tsuyo",
+      "period": "26 ans · vers l'an -5",
+      "description": "Mission commerciale, confrontation politique, complot et emprisonnement.",
+      "rps": 3
+    },
+    {
+      "id": "VII",
+      "label": "La perle et la transmission",
+      "period": "26 ans · vers l'an -5",
+      "description": "Regrets, avertissement sur les visions et succession de Kazuko.",
+      "rps": 1
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise des apparences": 8,
+        "Confiance envers les Hattori": 7,
+        "Ambition": 7,
+        "Peur et vulnérabilité": 8,
+        "Ressentiment": 2,
+        "Capacité à demander de l'aide": 5
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise des apparences": 8,
+        "Confiance envers les Hattori": 6,
+        "Ambition": 9,
+        "Peur et vulnérabilité": 8,
+        "Ressentiment": 3,
+        "Capacité à demander de l'aide": 4
+      }
+    },
+    {
+      "era": "III",
+      "year": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise des apparences": 7,
+        "Confiance envers les Hattori": 7,
+        "Ambition": 7,
+        "Peur et vulnérabilité": 10,
+        "Ressentiment": 2,
+        "Capacité à demander de l'aide": 5
+      }
+    },
+    {
+      "era": "IV",
+      "year": -12,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise des apparences": 3,
+        "Confiance envers les Hattori": 2,
+        "Ambition": 4,
+        "Peur et vulnérabilité": 10,
+        "Ressentiment": 8,
+        "Capacité à demander de l'aide": 2
+      }
+    },
+    {
+      "era": "V",
+      "year": -7,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise des apparences": 8,
+        "Confiance envers les Hattori": 2,
+        "Ambition": 10,
+        "Peur et vulnérabilité": 7,
+        "Ressentiment": 10,
+        "Capacité à demander de l'aide": 1
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise des apparences": 6,
+        "Confiance envers les Hattori": 2,
+        "Ambition": 9,
+        "Peur et vulnérabilité": 7,
+        "Ressentiment": 10,
+        "Capacité à demander de l'aide": 1
+      }
+    },
+    {
+      "era": "VII",
+      "year": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise des apparences": 7,
+        "Confiance envers les Hattori": 3,
+        "Ambition": 4,
+        "Peur et vulnérabilité": 7,
+        "Ressentiment": 5,
+        "Capacité à demander de l'aide": 8
+      }
+    }
+  ],
+  "diagrams": {
+    "transmission": {
+      "type": "flow",
+      "items": [
+        [
+          "Chihiro",
+          "Former une geisha et transmettre la responsabilité du clan"
+        ],
+        [
+          "Asae",
+          "Ambition de transformer Kumo, puis isolement et vengeance"
+        ],
+        [
+          "La perle",
+          "Renoncement à la fonction et reconnaissance des erreurs"
+        ],
+        [
+          "Kazuko",
+          "Gouverner avec les siens plutôt qu'agir seule"
+        ]
+      ]
+    },
+    "miroirs": {
+      "type": "compare",
+      "items": [
+        [
+          "Lumière",
+          "Raiko marche dans le soleil ; Asae veut rayonner"
+        ],
+        [
+          "Chute",
+          "Dans la geôle, Asae dit avoir voulu toucher le soleil et s'être brûlé les ailes"
+        ],
+        [
+          "Maquillage",
+          "La beauté protège les apparences et masque la peur"
+        ],
+        [
+          "Voile noir",
+          "L'aveuglement physique accompagne la reconnaissance de ses erreurs"
+        ],
+        [
+          "Solitude",
+          "À Kazuko : apprendre à abandonner ses semblables"
+        ],
+        [
+          "Transmission",
+          "À Kazuko : partager son malheur et construire avec son entourage"
+        ]
+      ]
+    }
+  }
+}
