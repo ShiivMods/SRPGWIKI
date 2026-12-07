@@ -2,23 +2,23 @@
 
 Miwaku Nobuhisa, surnommé l'Ombre Blanche, est un espion de Kumo. Né dans les quartiers pauvres et rejeté par l'épouse de son père, il est recueilli à cinq ans par Hattori Yūhei et sa gouvernante Hanabi. Cette protection lui offre une formation et une existence privilégiée au sein d'un système qui continue de traiter de nombreux Miwaku comme des êtres inférieurs. Son attachement à Yūhei devient la principale constante de son existence.
 
-Devenu adulte, il exploite les illusions, la transformation et la sensorialité pour défendre l'Empire Hattori, surveiller ses réseaux clandestins et combattre les ambitions de Miwaku Raiko. Il souhaite rendre une dignité à son clan, mais sa conception de l'émancipation demeure contradictoire : il accepte la hiérarchie Hattori et envisage parfois une liberté seulement apparente. Son humour, son apparence soignée et sa sociabilité sont à la fois des traits authentiques et des outils de renseignement. Son dernier arc le conduit à quitter Kumo sous une fausse bannière puis à infiltrer l'armée de Kaguya Emi. Son devenir après le Kakusei n'est pas établi par les scènes disponibles. [Un vent de désir](#rp-1666) · [Mère de sureté](#rp-2519) · [Convocation inquiétante](#rp-2817) · [L'Extinction et la renaissance](#rp-3578)
+Devenu adulte, il exploite les illusions, la transformation et la sensorialité pour défendre l'Empire Hattori, surveiller ses réseaux clandestins et combattre les ambitions de Miwaku Raiko. Il souhaite rendre une dignité à son clan, mais sa conception de l'émancipation demeure contradictoire : il accepte la hiérarchie Hattori et envisage parfois une liberté seulement apparente. Son humour, son apparence soignée et sa sociabilité sont à la fois des traits authentiques et des outils de renseignement. Son dernier arc le conduit à quitter Kumo sous une fausse bannière, à subir une arrestation imprévue, puis à infiltrer l'armée de Kaguya Emi. Le lien précis entre cette arrestation et l'infiltration de l'an 0 n'est pas raconté dans les scènes disponibles. Son devenir après le Kakusei n'est pas établi par les scènes disponibles. [Un vent de désir](#rp-1666) · [Mère de sureté](#rp-2519) · [Convocation inquiétante](#rp-2817) · [L'Extinction et la renaissance](#rp-3578)
 
 ## Biographie
 
 [[viz:eras]]
 
-Les années précédant le Kakusei sont estimées à partir des âges flashback, avec un ancrage de 26 ans à l'an 0 et des recoupements avec les fiches partenaires. L'ordre des scènes d'une même année est thématique lorsque leur succession exacte n'est pas attestée.
+Les années précédant le Kakusei sont estimées à partir des âges flashback : 26 ans dans les scènes de guerre de l'an 0, ce qui concorde avec l'âge de 34 ans communiqué pour l'an 8. L'âge de cinq ans lors de son départ du foyer situe ainsi la scène vers l'an -21. Les années antérieures restent des estimations, recoupées autant que possible avec les fiches partenaires. L'ordre des scènes d'une même année est thématique lorsque leur succession exacte n'est pas attestée.
 
 ### Une enfance entre deux familles
 
 #### Un vent de désir
 
-À cinq ans, Nobuhisa grandit dans la pauvreté et subit le rejet de l'épouse de son père. Il protège son demi-frère Hidemitsu d'un vase jeté contre lui. Yūhei et Hanabi interviennent ; le père accepte le relogement et confie son fils au jeune Hattori. Nobuhisa accepte la séparation à condition que ses proches aillent bien, reçoit une cordelette du jouet de son frère et appelle Yūhei son grand frère. La protection est réelle mais prend initialement la forme d'une appropriation : Yūhei exige de rester sa priorité. Le sort de la belle-mère est suggéré par la dernière intervention de Yūhei, non décrit directement. [Un vent de désir](#rp-1666)
+À cinq ans, Nobuhisa grandit dans la pauvreté et subit le rejet de l'épouse de son père. Il protège son demi-frère Hidemitsu en lui faisant écran lorsque la femme lance un vase dans leur direction. Yūhei et Hanabi interviennent ; le père accepte le relogement et confie son fils au jeune Hattori. Nobuhisa accepte la séparation à condition que ses proches aillent bien, reçoit une cordelette du jouet de son frère et appelle Yūhei son grand frère. La protection est réelle mais prend initialement la forme d'une appropriation : Yūhei exige de rester sa priorité, mais lui indique qu'il pourra revoir ses proches après sa formation. Le dernier message de Yūhei décrit Nobuhisa comme une compagnie destinée à combler sa solitude et suggère que Hanabi a fait disparaître la belle-mère à sa demande. Son sort n'est toutefois pas montré directement. [Un vent de désir](#rp-1666)
 
 #### Souvenirs d'adaptation
 
-Après près de cinq ans au manoir, l'enfant a appris que sa place dépend de sa conduite. Buichi le corrige et déprécie Yūhei ; Nobuhisa s'identifie à son frère de cœur et à Hanabi, dont il estime l'affection supérieure au seul lien de sang. Il veut mériter et conserver sa place plutôt que retrouver son ancien foyer. [Souvenirs d'adaptation](#rp-2075)
+Après près de cinq ans au manoir, l'enfant a appris que sa place dépend de sa conduite. Buichi le corrige et déprécie Yūhei ; Nobuhisa s'identifie à son frère de cœur et à Hanabi, dont il estime l'affection supérieure au seul lien de sang. Il veut mériter et conserver sa place, tout en restant triste de ne pouvoir revoir sa famille. Ses privilèges (une chambre à lui et la liberté de circuler dans le manoir) suscitent la jalousie des autres domestiques Miwaku, qui le maltraitent. La malnutrition a fragilisé son corps ; ne pouvant compter sur une force physique comparable à celle de Yūhei, il étudie le genjutsu avec acharnement et finit par bénéficier des conseils de Hanabi. Cette scène établit une origine concrète à sa spécialisation spirituelle. [Souvenirs d'adaptation](#rp-2075)
 
 #### Apprentissage en cours
 
@@ -28,13 +28,13 @@ Hanabi entraîne les deux garçons. Nobuhisa, provoqué sur son statut, perd son
 
 #### Gotta charm them all!
 
-À quinze ans selon le profil FB, sa première mission avec Yūhei lui cause une forte anxiété. Il infiltre un établissement exploitant des jeunes et découvre la marchandisation des personnes dans un milieu qui rappelle ses origines. Il utilise sa couverture pour permettre l'intervention policière ; après les arrestations, il prend sa revanche sur un agresseur. La réussite n'efface pas l'humiliation ni sa satisfaction devant la punition. [Gotta charm them all!](#rp-2146)
+À quinze ans selon le profil FB, sa première mission avec Yūhei lui cause une forte anxiété. Il infiltre un établissement exploitant des jeunes et découvre la marchandisation des personnes dans un milieu qui rappelle ses origines. Il utilise sa couverture pour permettre l'intervention policière ; après les arrestations, il prend sa revanche sur un agresseur. La réussite n'efface pas l'humiliation ni sa satisfaction devant la punition. Lors des arrestations, sa narration décrit l'éveil progressif de son sadisme ; il éprouve également de la satisfaction en voyant Yūhei punir le responsable de l'établissement. Sa cruauté n'apparaît donc pas pour la première fois lors de l'affaire Hosoroshi. [Gotta charm them all!](#rp-2146)
 
 ### Premiers contacts et alternatives au quartier des plaisirs
 
 #### Et c'est la chute !
 
-Il rencontre Kazuko, dissimule son apparence et met à l'épreuve ses capacités. La rencontre révèle le potentiel de la jeune Miwaku, dont une vision le laisse inquiet ; il la soutient lorsqu'elle s'affaiblit et l'encourage à rentrer plutôt qu'à poursuivre l'effort. Il ne réduit pas cette héritière à sa seule utilité sensorielle, même si sa capacité l'intéresse. [Et c'est la chute !](#rp-2248)
+Il rencontre Kazuko, dissimule son apparence et met à l'épreuve ses capacités. La rencontre révèle le potentiel de la jeune Miwaku, dont une vision le laisse inquiet ; il la soutient lorsqu'elle s'affaiblit et l'encourage à rentrer plutôt qu'à poursuivre l'effort. Il ne réduit pas cette héritière à sa seule utilité sensorielle, même si sa capacité l'intéresse. Sa narration oppose les visions douloureuses du passé qu'il connaît à celles de Kazuko, potentiellement liées à l'avenir. Il s'interroge sur le poids de ce don et lui prête sa veste. Il reconnaît aussi sa difficulté à contredire les femmes, ce qui nuance l'assurance qu'il affiche dans ses rapports sociaux. [Et c'est la chute !](#rp-2248)
 
 #### La chaudasse et le Beau gosse
 
@@ -92,7 +92,7 @@ Après une démonstration de violence d'Azamuku, il interroge Hattori Hosoroshi 
 
 #### 911! What's your emergency?
 
-Blessé pendant une enquête sur un trafic de drogue, il est recueilli et soigné par Miwaku Kagero. Il accepte son projet d'hôpital mais se sent vexé lorsqu'elle suppose qu'il ne travaille pas assez : jouer l'idiot constitue une couverture, non une absence d'efforts. La conversation mêle négociation, plaisanteries, gêne et reconnaissance envers sa bienfaitrice. [911! What's your emergency?](#rp-2133)
+Blessé pendant une enquête sur un trafic de drogue, il est recueilli et soigné par Miwaku Kagero. Il accepte son projet d'hôpital mais se sent vexé lorsqu'elle suppose qu'il ne travaille pas assez : jouer l'idiot constitue une couverture, non une absence d'efforts. Kagero lui confie un tantō qui revêt une importance familiale. Nobuhisa s'engage à le lui restituer lorsque le clan aura retrouvé une condition plus digne, sans prétendre en comprendre toutes les implications. Il reconnaît devoir un service à sa bienfaitrice. Cette dette rend d'autant plus significative son éviction ultérieure du projet contre Raiko. La conversation mêle négociation, plaisanteries, gêne et reconnaissance. [911! What's your emergency?](#rp-2133)
 
 #### Fête de L'Empire
 
@@ -108,7 +108,7 @@ Il poursuit l'enquête chez Hattori Hotaru, frère de Hosoroshi, observe les ten
 
 #### Retour à la maison
 
-Il recherche Azamuku et trouve son ancien apprenti Law. Il éprouve le jeune homme et lui dissimule une partie de ses activités. La destruction de la maison prive Law de son logement ; Nobuhisa envisage de l'aider mais redoute d'exposer encore son identité et d'introduire une nouvelle personne dans le manoir. Sa générosité rencontre les limites de sa sécurité. [Retour à la maison](#rp-2278)
+Il se rend chez Azamuku dans le but réel de rencontrer Law, son apprenti. Il lui déconseille de croire que toute main tendue constitue une bonne opportunité, rapprochant ce choix de sa propre enfance. Tous deux entreprennent de redécorer la maison d'Azamuku pour se venger de lui ; Nobuhisa finance les achats et prend l'initiative de faire allumer une lampe défectueuse. L'incendie qui en résulte est accidentel, mais leur plaisanterie prive Law de son logement. Nobuhisa éprouve de la peine, envisage de l'héberger puis y renonce pour préserver son identité et éviter les reproches de Hanabi. Sa générosité rencontre les limites de sa sécurité. [Retour à la maison](#rp-2278)
 
 #### Nouvelle perception
 
@@ -146,7 +146,7 @@ Il emprunte l'apparence de Yūhei et rencontre Shizuka au palais. Sous cette fau
 
 #### Juste une mise au point..
 
-Il avoue avoir engagé Yūhei à son insu auprès de Shizuka. Il présente la menace de Raiko et la nécessité d'une action interne aux Miwaku. Son frère accepte de l'accompagner dans cette entreprise ; Nobuhisa reconnaît la gravité d'avoir utilisé sa parole et reprend son rôle d'espion. La confiance fraternelle est ici à la fois un frein moral et une ressource politique. [Juste une mise au point...](#rp-2234)
+Il avoue avoir engagé Yūhei à son insu auprès de Shizuka. Il présente les deux missions de Shizuka : reprendre les cartels et rétablir l'équilibre entre Miwaku et Hattori sous la bannière impériale. Il évoque la possibilité d'un soutien de trois Shinayaka et le sort réservé aux opposants. Nobuhisa reconnaît la gravité d'avoir utilisé la parole de Yūhei et lui présente ses excuses. La réponse de Yūhei atteste sa confiance : il lui a toujours laissé carte blanche et voit en lui un partisan de Masashi. Il accepte de l'aider, bien que cette affaire le contraigne à entrer dans une sphère politique qu'il évitait. La confiance fraternelle est ici à la fois un frein moral et une ressource politique. [Juste une mise au point...](#rp-2234)
 
 #### Une petite conversation
 
@@ -154,11 +154,11 @@ Avec l'aval de Yūhei, il réunit Soshi, Iwata et Kagero pour détrôner Raiko. 
 
 #### L'oiseau fait son nid
 
-Il prépare l'action contre Raiko, attend que Soshi informe Yomei et répartit les rôles. Il souhaite laisser à ses alliés le prestige d'avoir sauvé le clan, mais admet être entré dans cette affaire par impulsion. Son ambition est une liberté encadrée, destinée à réduire la révolte et stabiliser Kumo. [...L'oiseau fait son nid](#rp-2503)
+Il prépare l'action contre Raiko, attend que Soshi informe Yomei et répartit les rôles. Il souhaite laisser à ses alliés le prestige d'avoir sauvé le clan et réserver à son frère l'organisation des secours. Il identifie Nori comme un élément dont il ignore encore la position. Il décrit explicitement son projet comme une partie d'échecs humains et admet être entré dans cette affaire par impulsion. Son ambition est une liberté encadrée, destinée à réduire la révolte et stabiliser Kumo. [...L'oiseau fait son nid](#rp-2503)
 
 #### Mère de sureté
 
-Il effectue un repérage déguisé autour du Palais des plaisirs et anticipe les pertes matérielles. Sa narration explicite sa contradiction : rendre aux Miwaku un statut humain tout en leur laissant une liberté potentiellement factice, sans égalité avec les Hattori. Il ne veut pas non plus laisser à Raiko le monopole de l'information et des cartels. [...Mère de sureté](#rp-2519)
+Il effectue un repérage déguisé autour du Palais des plaisirs et anticipe les pertes matérielles. Sa narration explicite sa contradiction : rendre aux Miwaku un statut humain tout en leur laissant une liberté potentiellement factice, sans égalité avec les Hattori. Il ne veut pas non plus laisser à Raiko le monopole de l'information et des cartels : il énumère la prostitution, le jeu et l'alcool déjà dominés par le Honni, puis la drogue et les armes que celui-ci chercherait à obtenir. Sa narration souligne une motivation personnelle, la concurrence entre espions, et relativise les pertes que l'opération pourrait entraîner. À ses yeux, son statut d'esclave de la Main lui permet précisément de passer inaperçu. [...Mère de sureté](#rp-2519)
 
 #### Une mission pour des harpies
 
@@ -196,7 +196,7 @@ L'opération contre Raiko réunit Nobuhisa, Soshi, Hidemi et Yūhei. Le plan ren
 
 #### Enfin à la maison..
 
-Après environ une semaine de convalescence, il retrouve Kazuko, devenue Okasan. Elle ne s'attarde pas avec lui ; Hanabi intercepte ensuite un projectile. Il constate le ralentissement des trafics et souffre de ne plus disposer de ses renseignements habituels. La succession de l'Okasan et les effets de son action sont perceptibles, mais le succès d'une réforme complète ne l'est pas. [Enfin à la maison...](#rp-2789)
+Après environ une semaine de convalescence, il retrouve Kazuko, devenue Okasan. Elle ne s'attarde pas avec lui ; Hanabi intercepte ensuite un projectile qui s'avère être un message. Nobuhisa se satisfait de cette nouvelle information, tout en reconnaissant que la présence de l'Okasan annonce probablement d'autres difficultés. Il constate le ralentissement des trafics et souffre de ne plus disposer de ses renseignements habituels. La succession de l'Okasan et les effets de son action sont perceptibles, mais le succès d'une réforme complète ne l'est pas. [Enfin à la maison...](#rp-2789)
 
 #### Convocation inquiétante
 
@@ -208,7 +208,7 @@ Il sollicite Kaiya et envisage Hayate pour son équipe. Il n'a pas de récompens
 
 #### Qu'il parle maintenant, ou se taise à jamais
 
-Il intercepte Law, qui l'a suivi, et exige des explications en lui imposant une prise et une décharge de raiton. Après l'échange, il le laisse repartir, sans renoncer à surveiller sa curiosité. Le jeune homme qu'il avait autrefois envisagé d'aider devient ici un risque pour sa couverture. [Qu'il parle maintenant, ou se taise à jamais](#rp-2920)
+Il intercepte Law, qui l'a suivi, et exige des explications en lui imposant une prise et une décharge de raiton. Après l'échange, il le laisse repartir, sans renoncer à surveiller sa curiosité. Le jeune homme qu'il avait autrefois envisagé d'aider devient ici un risque pour sa couverture. Law exprime explicitement son dégoût à l'égard de ses méthodes et le compare défavorablement à Azamuku. Nobuhisa, de son côté, pense encore que rester auprès de son patron serait plus sûr pour lui. Ce désaccord interdit de présenter leur relation comme une amitié réciproque. [Qu'il parle maintenant, ou se taise à jamais](#rp-2920)
 
 #### Visage pas si familier
 
@@ -220,7 +220,7 @@ Il retrouve Satoko et participe à la mise en ridicule d'un homme qui l'a import
 
 #### Shin Akai Kamen
 
-Avec Kaiya et des Kaguya, il organise la libération de Gin afin de rendre crédible la résurgence des Masques rouges. Il demande d'éviter les morts, privilégie les illusions et laisse aux combattants le premier rôle. Il affiche un symbole modifié sur les portes, quitte Kumo et se présente à Gin sans donner son clan. Le discours sur la destruction de Kumo appartient à sa couverture, pas à une conversion attestée. [Shin Akai Kamen](#rp-2957)
+Avec Kaiya et des Kaguya, il organise la libération de Gin afin de rendre crédible la résurgence des Masques rouges. Il demande d'éviter les morts, privilégie les illusions et laisse aux combattants le premier rôle. Il affiche un symbole modifié sur les portes, quitte Kumo et se présente à Gin sans donner son clan. Le discours sur la destruction de Kumo appartient à sa couverture, pas à une conversion attestée. Dans la grotte, Kaiya craint que les Kaguya servent de boucs émissaires et demande des explications. Après l'arrivée d'un inconnu leur remettant une carte, Gin refuse de poursuivre la fuite ; Kaiya et Hayate choisissent de rester avec lui. La cavalerie de Hattori Fumi les arrête. Nobuhisa, qui s'est séparé du groupe, est également intercepté et se présente comme une victime entraînée de force dans l'affaire. Cette dernière scène est narrée par le maître du jeu (33575), et non par le compte de Nobuhisa. Elle fait apparaître son mépris des Kaguya et son irritation de ne pas avoir pu les utiliser comme prévu. [Shin Akai Kamen](#rp-2957)
 
 ### Au cœur de la guerre et du Kakusei
 
@@ -230,7 +230,7 @@ Avec Kaiya et des Kaguya, il organise la libération de Gin afin de rendre créd
 
 #### L'Extinction et la renaissance
 
-Toujours sous couverture au front, il attend de pouvoir transmettre les informations nécessaires au plan de Shizuka. Il reconnaît la supériorité martiale d'Emi et refuse un duel suicidaire. L'énergie inhabituelle lui donne l'impression d'un surcroît de puissance ; il se prépare à alerter les senseurs. Ses dernières interventions ne fixent ni le résultat de cette action ni sa survie au Kakusei. [L'Extinction et la renaissance](#rp-3578)
+Toujours sous couverture au front, il attend de pouvoir transmettre les informations nécessaires au plan de Shizuka. Il reconnaît la supériorité martiale d'Emi et refuse un duel suicidaire. L'énergie inhabituelle lui donne l'impression d'un surcroît de puissance ; il se prépare à alerter les senseurs. Il évoque également les pertes des Kaguya de Kumo lors de l'affaire de l'île de Nowaki, à laquelle il précise ne pas avoir participé. Il souhaite à la fois préparer une technique importante et avertir les senseurs. Ses dernières interventions ne fixent ni le résultat de cette action ni sa survie au Kakusei. [L'Extinction et la renaissance](#rp-3578)
 
 ## Personnalité
 
@@ -239,6 +239,8 @@ Toujours sous couverture au front, il attend de pouvoir transmettre les informat
 ### L'attachement comme fondement de l'identité
 
 L'enfance oppose la honte de sa naissance à la reconnaissance offerte par Yūhei. Il protège Hidemitsu et accepte de partir sans garantie de revoir les siens : son consentement n'est pas indifférence, mais la recherche d'une sécurité pour eux. Au manoir, il intériorise l'obligation de mériter sa place. Yūhei et Hanabi deviennent une famille choisie, tandis que Buichi rappelle les limites de cette protection. La cordelette reçue de son père est un signe concret de continuité avec sa première famille. [Un vent de désir](#rp-1666) · [Souvenirs d'adaptation](#rp-2075)
+
+La protection de Hanabi a également une dimension maternelle dans Souvenirs d'adaptation : il la juge capable d'être une mère aimante, même s'il la nomme comme une sœur. La jalousie des autres domestiques et son ancienne malnutrition renforcent son désir de prouver qu'il mérite ses privilèges. [Souvenirs d'adaptation](#rp-2075)
 
 Cette gratitude devient aussi un rapport de dépendance. Lors des absences de Yūhei, il cherche une présence de substitution dans les bars, les promenades et les spectacles ; il apprécie notamment Shindō parce que celui-ci ne paraît pas intéressé par sa richesse. Lorsqu'il reçoit l'ordre de partir sans avertir son frère, il mesure pour la première fois le risque d'une mission extérieure prolongée sans cette sécurité affective. [Découvertes de boissons magiques](#rp-1958) · [Fête de L'Empire](#rp-2157) · [Convocation inquiétante](#rp-2817)
 
@@ -250,7 +252,7 @@ L'entraînement de jeunesse montre un enfant vulnérable à la comparaison, qui 
 
 ### La sollicitude et la cruauté
 
-La protection de Hidemitsu, l'aide apportée à Sensyu, Shindō et Iwata ou son intérêt pour la reconstruction de Law ne sont pas incompatibles avec une violence volontaire. Il reconnaît que la vie de ses cibles a peu de valeur pour lui ; il efface les souvenirs d'Iwata après l'avoir raccompagnée et cherche à faire souffrir Hosoroshi lorsqu'il menace Riku et Yūhei. Sa narration dans Prisoner souligne le plaisir qu'il prend à cette domination. Le qualifier seulement de justicier méconnaîtrait donc une partie essentielle du personnage. [Une journée ensoleillée](#rp-1838) · [Les chats et la souris](#rp-2115) · [Une seconde renaissance](#rp-2432) · [Prisoner](#rp-2389)
+La protection de Hidemitsu, l'aide apportée à Sensyu, Shindō et Iwata ou son intérêt pour la reconstruction de Law ne sont pas incompatibles avec une violence volontaire. Il reconnaît que la vie de ses cibles a peu de valeur pour lui ; il efface les souvenirs d'Iwata après l'avoir raccompagnée et cherche à faire souffrir Hosoroshi lorsqu'il menace Riku et Yūhei. Sa narration dans Prisoner souligne le plaisir qu'il prend à cette domination. Dans Retour à la maison, il reconnaît déjà que ses missions lui ont fait perdre de l'empathie, qu'il éprouve un plaisir malsain lorsqu'il provoque une mort et que Yūhei lui a signalé ce problème. Ce passage établit une conscience de sa propre cruauté, sans démontrer pour autant qu'il cherche à y renoncer durablement. Sa première mission à quinze ans est la première scène où la narration désigne explicitement l'éveil de son sadisme. [Retour à la maison](#rp-2278) · [Gotta charm them all!](#rp-2146) Le qualifier seulement de justicier méconnaîtrait donc une partie essentielle du personnage. [Une journée ensoleillée](#rp-1838) · [Les chats et la souris](#rp-2115) · [Une seconde renaissance](#rp-2432) · [Prisoner](#rp-2389)
 
 [[viz:attachment]]
 
@@ -279,7 +281,7 @@ La protection de Hidemitsu, l'aide apportée à Sensyu, Shindō et Iwata ou son 
 
 [[viz:network]]
 
-**Hattori Yūhei.** Maître initial, frère de cœur et principal repère affectif. Leur relation naît d'une appropriation inégalitaire mais évolue vers une confiance et une protection réciproques. Nobuhisa cherche sa reconnaissance, le protège face à Azamuku, utilise parfois son statut et s'inquiète de devoir le quitter sans lui parler. Yūhei n'est pas une simple autorité extérieure : ses valeurs structurent la vision de Kumo de Nobuhisa. [Un vent de désir](#rp-1666) · [Apprentissage en cours](#rp-1768) · [La cours des comptes](#rp-2151) · [Juste une mise au point](#rp-2234) · [Convocation inquiétante](#rp-2817)
+**Hattori Yūhei.** Maître initial, frère de cœur et principal repère affectif. Leur relation naît d'une appropriation inégalitaire mais évolue vers une confiance et une protection réciproques. Nobuhisa cherche sa reconnaissance, le protège face à Azamuku, utilise parfois son statut et s'inquiète de devoir le quitter sans lui parler. Yūhei n'est pas une simple autorité extérieure : ses valeurs structurent la vision de Kumo de Nobuhisa. Son propre récit confirme qu'il tient à la confiance de son frère et lui laisse une autonomie opérationnelle. Il achève Raiko par vengeance lorsque Nobuhisa est grièvement blessé et protège son frère lors de la confrontation avec Hosoroshi ; le lien fraternel est donc attesté dans les deux sens. [Pour qui sonne le glas](#rp-2594) · [Prisoner](#rp-2389) [Un vent de désir](#rp-1666) · [Apprentissage en cours](#rp-1768) · [La cours des comptes](#rp-2151) · [Juste une mise au point](#rp-2234) · [Convocation inquiétante](#rp-2817)
 
 **Hanabi.** Gouvernante, instructrice et grande sœur de cœur. Elle intervient dans son extraction du foyer familial, le forme et lui impose des limites. Il lui attribue une place affective supérieure à celle de nombreux parents de sang. [Un vent de désir](#rp-1666) · [Souvenirs d'adaptation](#rp-2075) · [Apprentissage en cours](#rp-1768)
 
@@ -293,7 +295,7 @@ La protection de Hidemitsu, l'aide apportée à Sensyu, Shindō et Iwata ou son 
 
 **Miwaku Kazuko.** Il rencontre la future Okasan, l'observe dans un contexte d'entraînement et lui témoigne de l'inquiétude. Lorsqu'elle a pris son titre, il ne recherche pas une démonstration de familiarité publique. [Et c'est la chute](#rp-2248) · [Enfin à la maison](#rp-2789)
 
-**Miwaku Kagero.** Médecin et interlocutrice politique. Elle le soigne et défend un projet d'hôpital ; sa méfiance envers la réforme des cartels révèle une opposition d'approche. Nobuhisa l'écarte de l'action contre Raiko mais compte sur elle lorsque des soins deviennent nécessaires. [911! What's your emergency?](#rp-2133) · [Une petite conversation](#rp-2256) · [Un petit coup de main](#rp-2584) · [Pour qui sonne le glas](#rp-2594)
+**Miwaku Kagero.** Médecin et interlocutrice politique. Elle le soigne et défend un projet d'hôpital ; sa méfiance envers la réforme des cartels révèle une opposition d'approche. Nobuhisa l'écarte de l'action contre Raiko mais compte sur elle lorsque des soins deviennent nécessaires. La promesse de rendre son tantō familial après le relèvement du clan donne au lien une dimension symbolique supplémentaire ; elle n'établit pas une relation amoureuse. [911! What's your emergency?](#rp-2133) · [Une petite conversation](#rp-2256) · [Un petit coup de main](#rp-2584) · [Pour qui sonne le glas](#rp-2594)
 
 **Miwaku Soshi et Miwaku Iwata.** Alliées potentielles dans le rassemblement anti-Raiko. Soshi participe effectivement à l'opération finale. Iwata a auparavant bénéficié de son aide lors d'une promenade, mais aussi subi son effacement de mémoire ; sa présence au rassemblement ne suffit pas à lui attribuer une participation au dernier combat. [Les chats et la souris](#rp-2115) · [Une petite conversation](#rp-2256) · [Pour qui sonne le glas](#rp-2594)
 
@@ -303,11 +305,11 @@ La protection de Hidemitsu, l'aide apportée à Sensyu, Shindō et Iwata ou son 
 
 **Hattori Hidemi.** Intendante et alliée opérationnelle contre Raiko. Sa violence et son efficacité impressionnent Nobuhisa ; leur coopération demeure centrée sur des intérêts communs. [Une mission pour des harpies](#rp-2577) · [Pour qui sonne le glas](#rp-2594)
 
-**Kaguya Hayate, Kaiya et Gin.** Hayate contribue à sa formation et devient un candidat à l'équipe d'infiltration. Kaiya est une interlocutrice sur les castes puis une collaboratrice au départ de Kumo. Gin est libéré pour crédibiliser la couverture, sans accès immédiat à la véritable identité clanique ou aux motifs de Nobuhisa. [Eyes of the tiger](#rp-2019) · [Premiers pas](#rp-2521) · [Mais qui voilà](#rp-2588) · [L'heure de la promenade](#rp-2893) · [Visage pas si familier](#rp-2947) · [Shin Akai Kamen](#rp-2957)
+**Kaguya Hayate, Kaiya et Gin.** Hayate contribue à sa formation et devient un candidat à l'équipe d'infiltration. Kaiya est une interlocutrice sur les castes puis une collaboratrice au départ de Kumo. Gin est libéré pour crédibiliser la couverture, sans accès immédiat à la véritable identité clanique ou aux motifs de Nobuhisa. Le refus de Gin d'abandonner les siens, le choix de Kaiya de se rendre avec lui et son jugement sur la fuite de Nobuhisa mettent en évidence l'écart entre leur solidarité et son approche instrumentale. [Shin Akai Kamen](#rp-2957) [Eyes of the tiger](#rp-2019) · [Premiers pas](#rp-2521) · [Mais qui voilà](#rp-2588) · [L'heure de la promenade](#rp-2893) · [Visage pas si familier](#rp-2947) · [Shin Akai Kamen](#rp-2957)
 
 **Kaguya Kyōta.** Guide et interlocuteur devenu contact médical et professionnel. Nobuhisa joue sur sa reconnaissance pour organiser un arrangement qui lui sert aussi dans l'affaire Raiko. [Guide touristique](#rp-2005) · [Drôle de docteur](#rp-2306) · [Recherches & Ressources](#rp-2560)
 
-**Miwaku Law.** Il rencontre l'apprenti d'Azamuku, observe sa reconstruction auprès de Willston et l'intimide lorsqu'il suit ses déplacements. Le lien oscille entre intérêt, protection limitée et secret professionnel. [Retour à la maison](#rp-2278) · [Une seconde renaissance](#rp-2432) · [Qu'il parle maintenant](#rp-2920)
+**Miwaku Law.** Il rencontre l'apprenti d'Azamuku, observe sa reconstruction auprès de Willston et l'intimide lorsqu'il suit ses déplacements. Le lien oscille entre intérêt, moquerie, protection limitée et secret professionnel. Law est également un miroir de sa propre trajectoire : tous deux ont accepté une main tendue pour sortir de la misère, mais Nobuhisa doute qu'Azamuku puisse offrir à son apprenti l'équivalent de la protection de Yūhei. Law exprime ensuite clairement sa défiance dans Qu'il parle maintenant. [Retour à la maison](#rp-2278) · [Qu'il parle maintenant](#rp-2920) [Retour à la maison](#rp-2278) · [Une seconde renaissance](#rp-2432) · [Qu'il parle maintenant](#rp-2920)
 
 **Hattori Riku et Hosoroshi.** La première est une idole qu'il apprécie avant de rechercher sa trace ; le second devient la cible de son enquête puis de sa violence lorsqu'il menace Riku et Yūhei. La relation avec Riku est attestée comme intérêt et protection, pas comme romance. [Fête de L'Empire](#rp-2157) · [Filature](#rp-2523) · [Prisoner](#rp-2389)
 
@@ -335,6 +337,10 @@ Les Masques rouges de sa dernière mission sont une identité de couverture auto
 
 ## Symbolisme et construction narrative
 
+### Le Nindō : briller pour disparaître
+
+« Je brillerai plus que le soleil pour que les gens cessent de me regarder. » Le Nindō communiqué par l'auteur condense une contradiction du personnage : être immédiatement visible par son apparence et son comportement, tout en restant opaque dans ses motivations. Dans Rapport Impérial, il peut même abandonner cette identité apparente au profit de celle de son maître ; dans Mère de sureté, son statut social lui permet au contraire de se fondre dans le décor. Il est donc possible de lire son exubérance comme une manière de contrôler le regard d'autrui, sans réduire chaque plaisanterie à une manipulation préméditée. [Entrée en scène](#rp-1636) · [Rapport Impérial](#rp-2226) · [Mère de sureté](#rp-2519) · [Sang d'aube et cendres du crépuscule](#rp-3561)
+
 ### La cordelette, le vêtement et le masque
 
 La cordelette de Hidemitsu matérialise un héritage intime, tandis que les vêtements coûteux matérialisent la distance acquise avec la misère. Nobuhisa refuse d'être traité en larbin et défend ses vêtements jusque dans les altercations ; son apparence lui permet aussi de se rendre remarquable sans révéler son identité professionnelle. À l'inverse, l'emprunt du visage d'autrui, du masque rouge puis de l'identité d'Inoiya permet d'agir en renonçant à cette apparence soigneusement construite. [Un vent de désir](#rp-1666) · [Découvertes de boissons magiques](#rp-1958) · [Un nouveau client](#rp-2490) · [Shin Akai Kamen](#rp-2957) · [Sang d'aube et cendres du crépuscule](#rp-3561)
@@ -359,7 +365,7 @@ La fausse résurgence des Masques rouges et l'infiltration de l'armée Kaguya il
 
 Le devenir de Nobuhisa après la bataille reste inconnu. Sa dernière prise de parole le montre toujours en position d'espion, percevant une énergie inhabituelle et préparant une alerte, sans résolution individuelle. La suite de sa relation avec Yūhei et la situation de sa famille d'origine après la catastrophe ne sont pas établies par cette archive. Les récits d'autres personnages peuvent documenter leur propre destin sans prouver celui de Nobuhisa. [L'Extinction et la renaissance](#rp-3578)
 
-L'issue de la mission de traque du Kemuri et le détail du passage de la couverture des Masques rouges à l'identité d'Inoiya ne sont pas entièrement documentés dans les sujets disponibles. La réorganisation du quartier des plaisirs constitue également un projet dont les effets de long terme ne sont pas démontrés. [Convocation inquiétante](#rp-2817) · [Shin Akai Kamen](#rp-2957) · [Sang d'aube et cendres du crépuscule](#rp-3561) · [Enfin à la maison](#rp-2789)
+L'issue de la mission de traque du Kemuri et le détail du passage de l'arrestation des nouveaux Masques rouges à l'identité d'Inoiya ne sont pas entièrement documentés dans les sujets disponibles. La restitution du tantō familial de Kagero n'est pas davantage attestée. [911! What's your emergency?](#rp-2133) La réorganisation du quartier des plaisirs constitue également un projet dont les effets de long terme ne sont pas démontrés. [Convocation inquiétante](#rp-2817) · [Shin Akai Kamen](#rp-2957) · [Sang d'aube et cendres du crépuscule](#rp-3561) · [Enfin à la maison](#rp-2789)
 
 ## Conclusion
 
