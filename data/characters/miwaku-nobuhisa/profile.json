@@ -1,0 +1,48 @@
+{
+  "id": "miwaku-nobuhisa",
+  "name": "Miwaku Nobuhisa",
+  "aliases": [
+    "Ombre Blanche",
+    "Nobu"
+  ],
+  "sex": "Masculin",
+  "age": "34 ans (an 8)",
+  "height": "175 cm",
+  "weight": "55 kg",
+  "clan": "Miwaku",
+  "affiliation": "Kumo · Empire Hattori",
+  "postKakuseiCamp": "Inconnu",
+  "role": "Espion",
+  "lifeStatus": "Sort après le Kakusei non établi",
+  "nindo": "Je brillerai plus que le soleil pour que les gens cessent de me regarder.",
+  "status": "review",
+  "rpsStudied": 52,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/961/Miwaku_Nobuhisa",
+  "capabilities": [
+    [
+      "Genjutsu",
+      "Illusions de sommeil, de perturbation et de transformation ; Ai no Genjutsu et Tsukuyomi déclarés."
+    ],
+    [
+      "Miwaku",
+      "Miwaku Henge no Jutsu et OoMiwaku Henge no Jutsu (S), bandelettes Miwaku."
+    ],
+    [
+      "Sensorialité",
+      "Niveaux I, II, III et expertise en traque."
+    ],
+    [
+      "Raiton",
+      "Rainazuma et Shimobukure no Jutsu (C)."
+    ],
+    [
+      "Kenjutsu",
+      "Aiguilles, crachat d'aiguille, kunai, Okaneton et Poison Hattori déclarés."
+    ],
+    [
+      "Limites",
+      "Endurance et corps à corps ; coût des transformations prolongées."
+    ]
+  ],
+  "affiliationNote": "Les nouveaux Masques rouges sont une couverture de mission impériale, non une désertion attestée. Âge, taille, poids et Nindō confirmés par l'auteur ; 26 ans en l'an 0 selon les RP de guerre. Aucun camp post-Kakusei établi."
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mikito-tan",
+  "name": "Mikito Tan",
+  "aliases": [
+    "Teikoku Daijin"
+  ],
+  "sex": "Féminin",
+  "age": "28 ans (an 8)",
+  "height": "171 cm",
+  "weight": "65 kg",
+  "clan": "Non renseigné sous cette identité",
+  "affiliation": "Empire",
+  "postKakuseiCamp": "Empire",
+  "role": "Ancienne magistrate, ministre des Sciences",
+  "status": "review",
+  "rpsStudied": 5,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1794/Mikito_Tan",
+  "nindo": "Non renseigné",
+  "affiliationNote": "Ralliement peu avant le Kakusei. Magistrate en l'an 2, ministre des Sciences vers l'an 6. Âge, taille et poids confirmés lors de la relecture.",
+  "capabilities": [
+    [
+      "Sciences",
+      "Recherche sur le chakra, les propriétés inhibitrices du métal des Kitto et les effets secondaires d'une inhibition temporaire."
+    ],
+    [
+      "Kenjutsu",
+      "Maîtrise évoquée par la narration de Marche Mortuaire ; port de sabres, aucun jutsu déclaré dans ce corpus."
+    ],
+    [
+      "Administration",
+      "Droit de veto, conduite de négociations, organisation de missions et arbitrage politique."
+    ],
+    [
+      "Matériel",
+      "Aiguilles fournies par Kyoko (supervision de l'emploi), lance-fusée impérial. Aucun pouvoir de fabrication ou de sensorialité déduit."
+    ]
+  ]
+}

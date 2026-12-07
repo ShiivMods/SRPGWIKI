@@ -1,0 +1,122 @@
+{
+  "scores": {
+    "Construction du personnage": 9.2,
+    "Cohérence psychologique": 9.3,
+    "Évolution idéologique": 8.8,
+    "Profondeur psychologique": 9.3,
+    "Qualité des relations": 9.1,
+    "Complexité morale": 9.6,
+    "Originalité": 9.2,
+    "Symbolisme": 9.2,
+    "Qualité d’écriture": 8.8,
+    "Intégration au lore": 9.5,
+    "Impact narratif": 9,
+    "Construction de l’arc narratif à ce jour": 9.1
+  },
+  "scoreProvenance": "Évaluation conservée après relecture des 31 interventions ; spécifique à la période de Mikito Tan. Trois phases de l'an 8 ; seul le dernier point est retenu pour la série annuelle.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "La protection du secret",
+      "period": "An 8",
+      "description": "Exfiltration d'un corps et effacement de mémoire ; le miroir ouvre une réflexion sur la loyauté et la décision irréparable.",
+      "rps": 1
+    },
+    {
+      "id": "II",
+      "label": "La crise de Kinchū : choisir et arbitrer",
+      "period": "An 8",
+      "description": "Libération volontaire de Miyuka, défense des impériaux shinobis et compromis à l'Assemblée.",
+      "rps": 2
+    },
+    {
+      "id": "III",
+      "label": "Science, héritage et recherche des Kitto",
+      "period": "An 8",
+      "description": "Enquête scientifique et diplomatique sur la suppression des pouvoirs claniques ; recherche de Kotaro avec Saori.",
+      "rps": 2
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": 8,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Sens du devoir": 9,
+        "Doute intérieur": 8,
+        "Autonomie de décision": 6,
+        "Préoccupation morale": 8
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": 8,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Sens du devoir": 9,
+        "Doute intérieur": 8,
+        "Autonomie de décision": 9,
+        "Préoccupation morale": 9
+      }
+    },
+    {
+      "era": "III",
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Sens du devoir": 9,
+        "Doute intérieur": 8,
+        "Autonomie de décision": 8,
+        "Préoccupation morale": 8
+      },
+      "year": 8
+    }
+  ],
+  "diagrams": {
+    "choice": {
+      "type": "flow",
+      "items": [
+        [
+          "Découverte du danger du chakra",
+          "Motivation revendiquée, détails partiellement tus"
+        ],
+        [
+          "Engagement impérial",
+          "Science, unité, ordre et fidélité"
+        ],
+        [
+          "Confrontation au réel",
+          "Veto, choix de Miyuka, compromis"
+        ],
+        [
+          "Recherche d'une alternative",
+          "Inhibition scientifique ou savoir Kitto, coût humain encore incertain"
+        ]
+      ]
+    },
+    "contradictions": {
+      "type": "compare",
+      "items": [
+        [
+          "Préserver les personnes",
+          "Veto contre les exécutions, libération volontaire de Miyuka"
+        ],
+        [
+          "Restreindre le danger",
+          "Inhibition des dons claniques, traque acceptée sous conditions"
+        ],
+        [
+          "Respecter le choix",
+          "Droit de Miyuka à refuser le ralliement"
+        ],
+        [
+          "Protéger le projet",
+          "Mémoire de Saori effacée, pression sur Kotaro envisagée"
+        ]
+      ]
+    }
+  }
+}

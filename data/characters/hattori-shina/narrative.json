@@ -1,0 +1,231 @@
+{
+  "scores": {
+    "Construction du personnage": 9.3,
+    "Cohérence psychologique": 9.4,
+    "Évolution idéologique": 9.1,
+    "Profondeur psychologique": 9.4,
+    "Qualité des relations": 9.5,
+    "Complexité morale": 9.6,
+    "Originalité": 9.1,
+    "Symbolisme": 9.3,
+    "Qualité d’écriture": 8.7,
+    "Intégration au lore": 9.2,
+    "Impact narratif": 9,
+    "Construction de l’arc narratif à ce jour": 9.3
+  },
+  "scoreProvenance": "Évaluation initiale provisoire ; courbes interprétatives fondées sur les phases et les âges FB, et non mesures objectives.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "La fille exemplaire et la liberté découverte",
+      "rps": 3,
+      "period": "Vers l'an -14",
+      "description": "Éducation noble, exil du frère, amitié d'Aïko et rencontre de Toggy."
+    },
+    {
+      "id": "II",
+      "label": "La diplomate apprend la violence",
+      "rps": 4,
+      "period": "Vers les ans -11 à -9",
+      "description": "Mission avec Reika, apprentissage du Shiden auprès du vieux Hattori avec Nori."
+    },
+    {
+      "id": "III",
+      "label": "La loyauté sous condition",
+      "rps": 4,
+      "period": "Vers les ans -5 et -4",
+      "description": "Gin épargné, retour de Nokutisu, manipulation et massacre de la patrouille."
+    },
+    {
+      "id": "IV",
+      "label": "Le devoir, la faute et l'Empire divisé",
+      "rps": 5,
+      "period": "Vers les ans -1 et 0",
+      "description": "Escorte de Kazuko, vengeance contre Atsuro, tensions avec Hidemi et Hiroo."
+    },
+    {
+      "id": "V",
+      "label": "La rupture avec Nokutisu",
+      "rps": 2,
+      "period": "An 0",
+      "description": "Rapport mensonger, duel et mort de Nokutisu."
+    },
+    {
+      "id": "VI",
+      "label": "La mère et la protectrice du Royaume",
+      "rps": 3,
+      "period": "An 8",
+      "description": "Maternité, protection de Chizue, souveraineté de Kumo et alliance tactique."
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 5,
+        "Autonomie de jugement": 4,
+        "Dépendance affective": 10,
+        "Sens du devoir": 8,
+        "Vindicte": 2
+      }
+    },
+    {
+      "era": "II",
+      "year": -11,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Autonomie de jugement": 6,
+        "Dépendance affective": 8,
+        "Sens du devoir": 9,
+        "Vindicte": 3
+      }
+    },
+    {
+      "era": "II",
+      "year": -10,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Autonomie de jugement": 7,
+        "Dépendance affective": 8,
+        "Sens du devoir": 8,
+        "Vindicte": 3
+      }
+    },
+    {
+      "era": "II",
+      "year": -9,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Autonomie de jugement": 8,
+        "Dépendance affective": 8,
+        "Sens du devoir": 8,
+        "Vindicte": 3
+      }
+    },
+    {
+      "era": "III",
+      "year": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Autonomie de jugement": 9,
+        "Dépendance affective": 8,
+        "Sens du devoir": 9,
+        "Vindicte": 3
+      }
+    },
+    {
+      "era": "III",
+      "year": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 6,
+        "Autonomie de jugement": 6,
+        "Dépendance affective": 10,
+        "Sens du devoir": 9,
+        "Vindicte": 5
+      }
+    },
+    {
+      "era": "IV",
+      "year": -1,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Autonomie de jugement": 8,
+        "Dépendance affective": 9,
+        "Sens du devoir": 10,
+        "Vindicte": 5
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 7,
+        "Autonomie de jugement": 9,
+        "Dépendance affective": 9,
+        "Sens du devoir": 9,
+        "Vindicte": 9
+      }
+    },
+    {
+      "era": "V",
+      "year": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 4,
+        "Autonomie de jugement": 10,
+        "Dépendance affective": 5,
+        "Sens du devoir": 4,
+        "Vindicte": 10
+      }
+    },
+    {
+      "era": "VI",
+      "year": 8,
+      "dateStatus": "recoupee",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Autonomie de jugement": 9,
+        "Dépendance affective": 3,
+        "Sens du devoir": 9,
+        "Vindicte": 5
+      }
+    }
+  ],
+  "diagrams": {
+    "identity": {
+      "type": "flow",
+      "items": [
+        [
+          "La bonne fille",
+          "Éducation, règles, absence du frère"
+        ],
+        [
+          "La diplomate",
+          "Compétence, discernement et devoir"
+        ],
+        [
+          "Le pion",
+          "Peur de la hiérarchie, manipulation"
+        ],
+        [
+          "La femme qui choisit",
+          "Vengeance et rupture avec Nokutisu"
+        ],
+        [
+          "La mère",
+          "Liberté de Haru et protection de la Reine"
+        ]
+      ]
+    },
+    "contradictions": {
+      "type": "compare",
+      "items": [
+        [
+          "Discernement",
+          "Gin épargné, refus du génocide"
+        ],
+        [
+          "Vengeance",
+          "Patrouille, châtiment d'Atsuro et duel"
+        ],
+        [
+          "Loyauté",
+          "Préserver Kumo et Chizue"
+        ],
+        [
+          "Autonomie",
+          "Désobéissance et alliances secrètes"
+        ]
+      ]
+    }
+  }
+}

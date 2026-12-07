@@ -1,0 +1,61 @@
+{
+  "current": {
+    "Humanisme": 7,
+    "Liberté": 5,
+    "Ordre": 9,
+    "Loyauté": 9,
+    "Pragmatisme": 9,
+    "Radicalisme": 7,
+    "Transcendance": 2,
+    "Collectivisme": 9
+  },
+  "currentYear": 8,
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": 8,
+      "dateStatus": "probable",
+      "values": {
+        "Humanisme": 7,
+        "Liberté": 5,
+        "Ordre": 8,
+        "Loyauté": 9,
+        "Pragmatisme": 9,
+        "Radicalisme": 6,
+        "Transcendance": 2,
+        "Collectivisme": 8
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": 8,
+      "dateStatus": "probable",
+      "values": {
+        "Humanisme": 8,
+        "Liberté": 6,
+        "Ordre": 9,
+        "Loyauté": 9,
+        "Pragmatisme": 9,
+        "Radicalisme": 6,
+        "Transcendance": 2,
+        "Collectivisme": 9
+      }
+    },
+    {
+      "era": "III",
+      "dateStatus": "probable",
+      "values": {
+        "Humanisme": 7,
+        "Liberté": 5,
+        "Ordre": 9,
+        "Loyauté": 9,
+        "Pragmatisme": 9,
+        "Radicalisme": 7,
+        "Transcendance": 2,
+        "Collectivisme": 9
+      },
+      "year": 8
+    }
+  ],
+  "interpretation": "Trois phases de l'an 8 ; notes argumentées dans la fiche, pas de série annuelle antérieure."
+}

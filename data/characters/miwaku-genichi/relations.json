@@ -1,0 +1,510 @@
+{
+  "links": [
+    {
+      "target": "sekken-nasana",
+      "name": "Sekken Nasana",
+      "importance": 10,
+      "description": "Fille adoptive ; apprentissage, critique de son projet de paix, confrontation et destruction des deux corps. Genichi reconnaît avoir trouvé en elle ce qui lui manquait."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 9.9,
+      "description": "Amie d'enfance, impératrice ; protection politique et ultime fidélité"
+    },
+    {
+      "target": "red-monkey",
+      "name": "Red Monkey",
+      "importance": 9.8,
+      "description": "Saru ; rival et ami, tentative de transformation vampirique (morsure attestée, résultat incertain), rupture puis confiance retrouvée."
+    },
+    {
+      "target": "hattori-usagi",
+      "name": "Hattori Usagi",
+      "importance": 9.6,
+      "description": "Lapin, responsable de l'équipe secrète ; expériences, fūinjutsu qui ralentit le Chakrasme et amitié reconnue dans le désert."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 9.7,
+      "description": "Sensei, reconnaissance, aide après Yuna et dette affective"
+    },
+    {
+      "target": "miwaku-okasan",
+      "name": "Miwaku Okasan",
+      "importance": 9.6,
+      "description": "Chihiro, mère spirituelle ; savoir, autonomie et question du vide"
+    },
+    {
+      "target": "miwaku-soshi",
+      "name": "Miwaku Soshi",
+      "importance": 9.4,
+      "description": "Caméléon ; élève soumise à une pédagogie brutale, puis amie et proximité retrouvée"
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 9.4,
+      "description": "Raikage, maître et dette liée au pardon ; menace lors du retour"
+    },
+    {
+      "target": "hattori-reiko",
+      "name": "Hattori Reiko",
+      "importance": 8.9,
+      "description": "Ami, rival d'entraînement et confident de sa maladie"
+    },
+    {
+      "target": "chikara-nagisa",
+      "name": "Chikara Nagisa",
+      "importance": 9,
+      "description": "Religieuse et partenaire de quête ; désaccord moral, Genichi la tue"
+    },
+    {
+      "target": "hattori-kuraso",
+      "name": "Hattori Kuraso",
+      "importance": 9.1,
+      "description": "Partenaire, désaccord sur la paix et abandon dans les marécages"
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 8.8,
+      "description": "Commanditaire de Yuna ; influence rejetée après la confession"
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 8.1,
+      "description": "Conseils martiaux, espoir de réunification du clan, escorte de l'Okasan"
+    },
+    {
+      "target": "hattori-kokujo",
+      "name": "Hattori Kokujo",
+      "importance": 8.3,
+      "description": "Partenaire de renseignement ; oppose une alternative au massacre des civils"
+    },
+    {
+      "target": "hattori-hiroo",
+      "name": "Hattori Hiroo",
+      "importance": 7.8,
+      "description": "Intermédiaire du retour à Kumo et dépositaire éventuel du rapport"
+    },
+    {
+      "target": "hattori-chizue",
+      "name": "Hattori Chizue",
+      "importance": 7.3,
+      "description": "Princesse protégée et ramenée à Masashi"
+    },
+    {
+      "target": "hattori-kazuna",
+      "name": "Hattori Kazuna",
+      "importance": 7.1,
+      "description": "Proposition d'éternité sous masque rouge puis surveillance"
+    },
+    {
+      "target": "hattori-nori",
+      "name": "Hattori Nori",
+      "importance": 6.4,
+      "description": "Compatriote ivre confronté à sa conduite"
+    },
+    {
+      "target": "kirishitan-risako",
+      "name": "Kirishitan Risako",
+      "importance": 7.4,
+      "description": "Cible de l'infiltration Noriko, neutralisée mais épargnée"
+    },
+    {
+      "target": "kenketsu-akaname",
+      "name": "Kenketsu Akaname",
+      "importance": 7.8,
+      "description": "Collaboration envisagée puis confrontation fatale"
+    },
+    {
+      "target": "kenketsu-chiemi",
+      "name": "Kenketsu Chiemi",
+      "importance": 7.2,
+      "description": "Informatrice sur la légion Kenketsu"
+    },
+    {
+      "target": "prince-kenketsu",
+      "name": "Prince Kenketsu",
+      "importance": 8.8,
+      "description": "Adversaire majeur ; sa survie possible motive le retour"
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Hidetakadan Borodari",
+      "importance": 8.3,
+      "description": "D'abord perçu comme un rival des villages militaires ; alliance tactique autour du réseau antique et du projet secret, trahison envisagée au profit de Shizuka."
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "importance": 9.1,
+      "description": "Cible de l'assassinat manqué, adversaire du désert"
+    },
+    {
+      "target": "miwaku-kaori",
+      "name": "Miwaku Kaori",
+      "importance": 7.9,
+      "description": "Intermédiaire ambiguë lors de l'infiltration du Hokage"
+    },
+    {
+      "target": "hattori-shina",
+      "name": "Hattori Shina",
+      "importance": 7.5,
+      "description": "Partenaire d'escorte, témoin de l'initiative contre le Hokage"
+    },
+    {
+      "target": "hattori-aiko",
+      "name": "Hattori Aïko",
+      "importance": 7.4,
+      "description": "Partenaire d'escorte opposée à son initiative"
+    },
+    {
+      "target": "kirishitan-fumika",
+      "name": "Kirishitan Fumika",
+      "importance": 7.1,
+      "description": "Interlocutrice durant la recherche de Nasana"
+    },
+    {
+      "target": "chikara-reona",
+      "name": "Chikara Reona",
+      "importance": 7.1,
+      "description": "Interlocutrice lors du contrôle aux abords de Konoha"
+    },
+    {
+      "target": "chikara-tensai",
+      "name": "Chikara Tensaï",
+      "importance": 7.5,
+      "description": "Interroge son identité empruntée"
+    },
+    {
+      "target": "uzumaki-eikichi",
+      "name": "Uzumaki Eikichi",
+      "importance": 7.2,
+      "description": "Immobilise les intervenants lors de l'attaque du Hokage"
+    },
+    {
+      "target": "uzumaki-kenshin",
+      "name": "Uzumaki Kenshin",
+      "importance": 7.1,
+      "description": "Intervient avec les gardes lors de l'infiltration"
+    },
+    {
+      "target": "uzumaki-jin",
+      "name": "Uzumaki Jin",
+      "importance": 7.6,
+      "description": "L'emporte par téléportation après la tentative d'assassinat"
+    },
+    {
+      "target": "kirishitan-moji",
+      "name": "Kirishitan Moji",
+      "importance": 7.3,
+      "description": "Adversaire et investigateur du réseau antique"
+    },
+    {
+      "target": "uzumaki-tetsuko",
+      "name": "Uzumaki Tetsuko",
+      "importance": 7,
+      "description": "Adversaire du désert, offensive explosive"
+    },
+    {
+      "target": "kirishitan-seth",
+      "name": "Kirishitan Seth",
+      "importance": 7,
+      "description": "Intervenant de la confrontation du désert"
+    },
+    {
+      "target": "chikara-hikaru",
+      "name": "Chikara Hikaru",
+      "importance": 7,
+      "description": "Adversaire du désert, confronté aux bandelettes"
+    },
+    {
+      "target": "chikara-oni",
+      "name": "Chikara Oni",
+      "importance": 7,
+      "description": "Adversaire de circonstance au désert"
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille choisie",
+      "targets": [
+        "sekken-nasana",
+        "hattori-shizuka",
+        "hattori-reiko"
+      ]
+    },
+    {
+      "label": "Équipe secrète",
+      "targets": [
+        "red-monkey",
+        "hattori-usagi",
+        "miwaku-soshi"
+      ]
+    },
+    {
+      "label": "Transmission et autorité",
+      "targets": [
+        "hattori-hidemi",
+        "miwaku-okasan",
+        "hattori-masashi"
+      ]
+    },
+    {
+      "label": "Ruptures et adversaires",
+      "targets": [
+        "chikara-nagisa",
+        "hattori-kuraso",
+        "miwaku-raiko",
+        "kirishitan-risako",
+        "kenketsu-akaname",
+        "kenketsu-chiemi",
+        "prince-kenketsu",
+        "hidetakadan-borodari",
+        "uzumaki-kimino",
+        "chikara-tensai",
+        "uzumaki-eikichi",
+        "uzumaki-kenshin",
+        "uzumaki-jin",
+        "kirishitan-moji",
+        "uzumaki-tetsuko",
+        "kirishitan-seth",
+        "chikara-hikaru",
+        "chikara-oni"
+      ]
+    },
+    {
+      "label": "Empire et missions",
+      "targets": [
+        "miwaku-kazuko",
+        "hattori-kokujo",
+        "hattori-hiroo",
+        "hattori-chizue",
+        "hattori-kazuna",
+        "hattori-nori",
+        "miwaku-kaori",
+        "hattori-shina",
+        "hattori-aiko",
+        "kirishitan-fumika",
+        "chikara-reona"
+      ]
+    }
+  ],
+  "network": [
+    {
+      "target": "sekken-nasana",
+      "label": "Nasana",
+      "category": "Affectif",
+      "x": 80,
+      "y": 45
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Affectif",
+      "x": 235,
+      "y": 45
+    },
+    {
+      "target": "red-monkey",
+      "label": "Saru",
+      "category": "Compagnonnage",
+      "x": 385,
+      "y": 45
+    },
+    {
+      "target": "hattori-usagi",
+      "label": "Usagi",
+      "category": "Fondateur",
+      "x": 540,
+      "y": 45
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Fondateur",
+      "x": 80,
+      "y": 150
+    },
+    {
+      "target": "miwaku-okasan",
+      "label": "Okasan",
+      "category": "Fondateur",
+      "x": 540,
+      "y": 150
+    },
+    {
+      "target": "miwaku-soshi",
+      "label": "Soshi",
+      "category": "Compagnonnage",
+      "x": 80,
+      "y": 250
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Fondateur",
+      "x": 540,
+      "y": 250
+    },
+    {
+      "target": "hattori-reiko",
+      "label": "Reiko",
+      "category": "Affectif",
+      "x": 80,
+      "y": 375
+    },
+    {
+      "target": "chikara-nagisa",
+      "label": "Nagisa",
+      "category": "Antagonisme",
+      "x": 540,
+      "y": 375
+    },
+    {
+      "target": "hattori-kuraso",
+      "label": "Kuraso",
+      "category": "Idéologique",
+      "x": 80,
+      "y": 470
+    },
+    {
+      "target": "miwaku-raiko",
+      "label": "Raiko",
+      "category": "Antagonisme",
+      "x": 540,
+      "y": 470
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Compagnonnage",
+      "x": 80,
+      "y": 565
+    },
+    {
+      "target": "hattori-kokujo",
+      "label": "Kokujo",
+      "category": "Compagnonnage",
+      "x": 235,
+      "y": 565
+    },
+    {
+      "target": "hattori-hiroo",
+      "label": "Hiroo",
+      "category": "Compagnonnage",
+      "x": 385,
+      "y": 565
+    },
+    {
+      "target": "hattori-chizue",
+      "label": "Chizue",
+      "category": "Compagnonnage",
+      "x": 540,
+      "y": 565
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "year": -13,
+      "values": {
+        "Hattori Hidemi": 9.5,
+        "Miwaku Okasan": 9.6,
+        "Hattori Masashi": 9.8,
+        "Hattori Shizuka": 8
+      },
+      "dateStatus": "probable"
+    },
+    {
+      "era": "II",
+      "year": -12,
+      "values": {
+        "Hattori Hidemi": 9.8,
+        "Miwaku Okasan": 9.5,
+        "Hattori Masashi": 10,
+        "Miwaku Raiko": 8,
+        "Hattori Usagi": 8.5,
+        "Red Monkey": 8.8,
+        "Hattori Reiko": 8.9
+      },
+      "dateStatus": "probable"
+    },
+    {
+      "era": "III",
+      "year": -8,
+      "values": {
+        "Hattori Hidemi": 9.8,
+        "Hattori Masashi": 10,
+        "Red Monkey": 9.3,
+        "Hattori Usagi": 9,
+        "Miwaku Soshi": 8.5,
+        "Hattori Kokujo": 8.3
+      },
+      "dateStatus": "probable"
+    },
+    {
+      "era": "IV",
+      "year": -6,
+      "values": {
+        "Hattori Shizuka": 9.8,
+        "Hattori Masashi": 9.3,
+        "Red Monkey": 9.3,
+        "Miwaku Kazuko": 7.8
+      },
+      "dateStatus": "probable"
+    },
+    {
+      "era": "V",
+      "year": -5,
+      "values": {
+        "Hattori Shizuka": 9.8,
+        "Red Monkey": 9.5,
+        "Hattori Kuraso": 9.1,
+        "Miwaku Soshi": 9
+      },
+      "dateStatus": "probable"
+    },
+    {
+      "era": "VI",
+      "historicalYear": -5,
+      "values": {
+        "Sekken Nasana": 10,
+        "Chikara Nagisa": 7.5,
+        "Hattori Kuraso": 8.6
+      },
+      "dateStatus": "probable"
+    },
+    {
+      "era": "VII",
+      "year": -4,
+      "values": {
+        "Sekken Nasana": 10,
+        "Chikara Nagisa": 9,
+        "Red Monkey": 9.8,
+        "Hattori Shizuka": 9.9,
+        "Hattori Hiroo": 7.8,
+        "Miwaku Soshi": 9.4
+      },
+      "dateStatus": "probable"
+    },
+    {
+      "era": "VIII",
+      "year": 0,
+      "values": {
+        "Sekken Nasana": 10,
+        "Hattori Shizuka": 9.9,
+        "Red Monkey": 9.8,
+        "Hattori Usagi": 9.6,
+        "Uzumaki Kimino": 9.1,
+        "Miwaku Kazuko": 8.1
+      },
+      "dateStatus": "recoupee"
+    }
+  ],
+  "networkNote": "Réseau des 16 liens les plus structurants ; les autres liens sont recensés dans les groupes. Les personnages sans fiche restent des relations textuelles."
+}

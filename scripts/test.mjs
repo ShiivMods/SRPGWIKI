@@ -278,7 +278,9 @@ test('navigation par époque : filtres, recherche et tri narratif conservé',()=
  filters[0].click();assert.ok(entries.filter(x=>!x.hidden).every(x=>x.dataset.origin==='Uzumaki'));assert.ok(entries.some(x=>x.dataset.sortName==='Hattori Usagi'&&!x.hidden));
  modes[1].click();filters[1].click();assert.ok(entries.filter(x=>!x.hidden).every(x=>x.dataset.camp==='Empire'));
  search.value='zzz-absent';search.input();assert.equal(empty.hidden,false);
- search.value='';search.input();filters[2].click();assert.equal(entries.filter(x=>!x.hidden).length,5);assert.ok(entries.filter(x=>!x.hidden).every(x=>x.dataset.camp==='Kumo'));
+ search.value='';search.input();filters[2].click();const kumoExpected=entries.filter(x=>x.dataset.camp==='Kumo').map(x=>x.dataset.sortName).sort();
+ assert.deepEqual(entries.filter(x=>!x.hidden).map(x=>x.dataset.sortName).sort(),kumoExpected);
+ for(const name of ['Hattori Chizue','Hattori Hidemi','Hattori Masashi','Miwaku Kazuko','Miwaku Soshi','Hattori Shina'])assert.ok(kumoExpected.includes(name),name+' : camp Kumo');
  sort.value='score-desc';sort.change();
  const rated=visible.filter(x=>x.dataset.score!=='');assert.ok(rated.every((x,i)=>!i||Number(rated[i-1].dataset.score)>=Number(x.dataset.score)));assert.ok(visible.slice(rated.length).every(x=>x.dataset.score===''));
  modes[0].click();assert.equal(sort.value,'score-desc');assert.ok(entries.every(x=>!x.hidden));
@@ -366,4 +368,22 @@ test('Saru, invocation de Kenshin, ne renvoie pas à Red Monkey',()=>{
  const local=markdown(text,[red,k],k.id).html;
  assert.match(local,/<p>Saru et <a href="\/personnages\/red-monkey\/">Red Monkey<\/a><\/p>/);
  assert.match(markdown('Saru',[red,k],'miwaku-soshi').html,/<a href="\/personnages\/red-monkey\/">Saru<\/a>/);
+});
+
+test('le Système Impérial est accessible et ses schémas sont rendus',()=>{
+ const html=readFileSync(new URL('../dist/systeme-imperial/index.html',import.meta.url),'utf8');
+ const home=readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');
+ assert.match(home,/href="\/systeme-imperial\//);
+ assert.match(html,/href="\/systeme-imperial\/" aria-current="page"/);
+ assert.match(html,/<h1>Système Impérial<\/h1>/);
+ assert.match(html,/id="les-cinq-ministeres"/);
+ assert.match(html,/id="le-vote-et-le-droit-de-veto"/);
+ assert.match(html,/href="#les-magistrats"/);
+ assert.match(html,/href="\/personnages\/mikito-tan\//);
+ assert.match(html,/href="\/personnages\/hidetakadan-borodari\//);
+ assert.match(html,/href="https:\/\/shinobi-rpg\.ovh\/3650\/p1\/l-assemblee-en-crise\.html#msg39357"/);
+ assert.equal((html.match(/<figure class="editorial-diagram">/g)||[]).length,3);
+ assert.doesNotMatch(html,/data-viz="imperial-/);
+ assert.match(html,/Proposition à soumettre à l&#39;Empereur/);
+ assert.doesNotMatch(html,/Institutions et informations à compléter|Ministère non identifié|Étude de cas/);
 });

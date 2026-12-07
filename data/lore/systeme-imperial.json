@@ -1,0 +1,82 @@
+{
+  "diagrams": {
+    "imperial-hierarchy": {
+      "type": "branch",
+      "center": "Empereur · Hidetakadan Borodari",
+      "items": [
+        [
+          "Assemblée Impériale",
+          "Plus de 100 personnes",
+          [
+            "5 ministres choisis par l'Empereur",
+            "Environ 20 magistrats par ministre, généralement élus par les familles nobles",
+            "Délibère et soumet des propositions au souverain"
+          ]
+        ],
+        [
+          "Forces impériales",
+          "Commandement de Kitto Kyoko",
+          [
+            "Commandement militaire",
+            "Soldats et anciens shinobis ralliés",
+            "Défense du territoire impérial"
+          ]
+        ]
+      ]
+    },
+    "imperial-legislation": {
+      "type": "branch",
+      "center": "Proposition → délibération → vote favorable",
+      "items": [
+        [
+          "Veto d'au moins un ministre",
+          "Transmission bloquée",
+          [
+            "Même si les magistrats sont majoritairement favorables",
+            "Le veto porte sur l'édit proposé"
+          ]
+        ],
+        [
+          "Aucun veto ministériel",
+          "Proposition transmise",
+          [
+            "Borodari conserve la décision finale",
+            "Le vote seul ne suffit pas à établir une loi"
+          ]
+        ]
+      ]
+    },
+    "imperial-crisis": {
+      "type": "compare",
+      "items": [
+        [
+          "1. Exécution de tous les anciens shinobis",
+          "Majorité favorable",
+          [
+            "Veto de Tan",
+            "Kaïdo s'oppose aussi à l'exécution des impériaux",
+            "Proposition bloquée"
+          ]
+        ],
+        [
+          "2. Destitution de Tan",
+          "Demandée par un magistrat",
+          [
+            "Accusations de corruption",
+            "Veto de Kaïdo",
+            "Destitution non prononcée"
+          ]
+        ],
+        [
+          "3. Traque renforcée des renégats",
+          "Proposition de Kaïdo",
+          [
+            "Neutralité de Tan",
+            "Majorité écrasante favorable",
+            "Proposition à soumettre à l'Empereur"
+          ]
+        ]
+      ]
+    }
+  }
+}

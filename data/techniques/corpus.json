@@ -370,6 +370,78 @@
       "addedOwn": 20,
       "newTechniques": 5,
       "parseErrors": []
+    },
+    {
+      "name": "Miwaku Nobuhisa",
+      "mode": "Archives RP JSON fournies - déclarations du compte Nobuhisa uniquement",
+      "exportedAt": "2026-12-07T10:38:51.207Z",
+      "topics": 52,
+      "pages": 90,
+      "messages": 768,
+      "ownMessages": 327,
+      "indexAnchorsMissing": [],
+      "exportErrors": 21,
+      "exportComplete": false,
+      "ownDeclarations": 130,
+      "distinctTechniques": 32,
+      "addedOwn": 94,
+      "newTechniques": 3,
+      "parseErrors": []
+    },
+    {
+      "name": "Mikito Tan",
+      "mode": "Archive RP JSON fournie - déclarations du compte 1794 uniquement",
+      "exportedAt": "2026-12-07T15:43:52.974Z",
+      "topics": 5,
+      "pages": 5,
+      "messages": 31,
+      "ownMessages": 18,
+      "indexAnchorsMissing": [],
+      "exportErrors": 0,
+      "exportComplete": true,
+      "ownDeclarations": 0,
+      "distinctTechniques": 0,
+      "addedOwn": 0,
+      "newTechniques": 0,
+      "parseErrors": []
+    },
+    {
+      "name": "Miwaku Genichi",
+      "mode": "Archive RP JSON fournie - déclarations du compte 305 uniquement",
+      "exportedAt": "2026-12-07T10:44:01.069Z",
+      "topics": 99,
+      "pages": 177,
+      "messages": 1542,
+      "ownMessages": 568,
+      "indexAnchorsMissing": [],
+      "exportErrors": 41,
+      "exportComplete": false,
+      "ownDeclarations": 142,
+      "distinctTechniques": 34,
+      "addedOwn": 58,
+      "newTechniques": 2,
+      "correctedExisting": 62,
+      "previousOutsideExport": 0,
+      "parseErrors": []
+    },
+    {
+      "name": "Hattori Shina",
+      "mode": "Archive RP JSON fournie - déclarations du compte 1522 uniquement",
+      "exportedAt": "2026-12-07T16:26:55.759Z",
+      "topics": 21,
+      "pages": 39,
+      "messages": 355,
+      "ownMessages": 141,
+      "indexAnchorsMissing": [],
+      "exportErrors": 10,
+      "exportComplete": false,
+      "ownDeclarations": 38,
+      "distinctTechniques": 13,
+      "addedOwn": 32,
+      "newTechniques": 3,
+      "correctedExisting": 6,
+      "previousOutsideExport": 0,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4586,6 +4658,62 @@
       "name": "Sutorippu janpu no Jutsu",
       "rank": "Rang C",
       "description": "L’utilisateur se sert d’une bandelette tirée entre deux points comme tremplin pour se propulser en avant ou vers le haut."
+    },
+    {
+      "id": "991",
+      "category": "Genjutsu",
+      "name": "Sexy jutsu",
+      "rank": "Rang C",
+      "description": "Variante de la Technique de Métamorphose, le Sexy-Méta transforme l'utilisateur en femme dévêtue habituellement entourée de fumée aux endroits intimes, ou en bikini, typiquement avec une posture sensuelle. Le ninja utilise cette technique pour distraire ou convaincre des hommes avec du sex-appeal, chaque tentative réussie causant un saignement de nez disproportionné de la victime. Typiquement, plus la victime à de côtés pervers, plus la réaction est efficace. Si le ninja possède le Henge (Genjutsu), l'utilisateur peut alors ressembler à un individu existant (version dénudée). Sans cela, il est condamné à effectuer des Sexy Jutsu de lui-même..."
+    },
+    {
+      "id": "403",
+      "category": "Raiton",
+      "name": "Rainazuma no Jutsu",
+      "rank": "Rang C",
+      "description": "De petits éclairs sortent des doigts de l'utilisateur. Cette technique est peu puissante."
+    },
+    {
+      "id": "1229",
+      "category": "Bandelettes Miwaku",
+      "name": "Mayu no Jutsu",
+      "rank": "Rang B",
+      "description": "Après plusieurs mudras, les bandelettes entourent l'utilisateur entièrement pour former un cocon quasi-indestructible face aux attaques physiques, mais très sensibles aux techniques ninja."
+    },
+    {
+      "id": "467",
+      "category": "Hikariton",
+      "name": "Hiseishei no Jutsu",
+      "rank": "Rang C",
+      "description": "Suite à des mudras, l'utilisateur peut poser une marque sur son adversaire. Il imprègne sa chaire d'une lumière puissante."
+    },
+    {
+      "id": "464",
+      "category": "Hikariton",
+      "name": "Meshii no Jutsu",
+      "rank": "Rang C",
+      "description": "Suite à quelques mudras, l'utilise pose sa main sur la figure de son adversaire. Il peut ainsi le rendre aveugle. Ce jutsu exige que votre opposant soit en impossibilité de bouger ou bien en accord."
+    },
+    {
+      "id": "472",
+      "category": "Hattori",
+      "name": "Dokujigoku no Jutsu",
+      "rank": "Rang B",
+      "description": "L’utilisateur crache une énorme quantité de poison sous forme gazeuse. Au sein de cet enfer, des cloques semblent envahir le corps des victimes. Ils se mettent aussi à suer et des maux de crâne importants vont les distraire. Le gaz prenant une large zone, le poison est peu concentré, les effets se présentent ainsi petit à petit…"
+    },
+    {
+      "id": "738",
+      "category": "Raiton",
+      "name": "Raiton Shiden",
+      "rank": "Rang A",
+      "description": "Le Raiton Shiden (ou Raiton Purple) est une couleur de Chakra Raiton relativement rare qui s'obtient après de pénibles entraînement sur des monts lors des orages. Ainsi, l'utilisateur devient capable d'user de la foudre afin d'économiser son propre Chakra et d'augmenter la puissance de ses techniques. Pour autant, les orages ne sont pas constants et le Raiton Shiden permet justement de générer un orage au fil de son utilisation du Raiton. Lorsqu'un ninja use du « Raiton Purple », il fabrique lentement un puissant orage. Pour mieux l'expliquer, on estime qu'il faut marquer 10 points pour créer un orage. Un jutsu de rang C rapportant 1 pt, un rang B 2 pts et un rang A 3 pts. Chaque jutsu Raiton utilisé après l'activation du Raiton Shiden est d'une couleur violette (impossible d'user d'un Raiton noir, jaune ou vert)."
+    },
+    {
+      "id": "1207",
+      "category": "Raiton",
+      "name": "Jōka furasshu no Jutsu",
+      "rank": "Rang A",
+      "description": "Après de nombreux mudras, le Shinobi pose sa main droite sur le sol, il y injecte son énergie spirituelle afin d'attirer des éclairs. Il peut ensuite faire tomber de violents éclairs en tentant de cibler son adversaire.\nLe Shinobi doit garder sa main au sol pour injecter du Chakra et ainsi marquer la position de l'adversaire. Ce jutsu peut ne pas avoir de fin, ceci dépendra du Chakra restant."
     }
   ],
   "observations": [
@@ -15707,7 +15835,7 @@
       },
       "message": "36355",
       "url": "https://shinobi-rpg.ovh/3341/p1/la-rencontre-tant-attendue.html#Msg36355",
-      "year": null,
+      "year": 0,
       "techniqueId": "465"
     },
     {
@@ -15729,7 +15857,7 @@
       },
       "message": "36407",
       "url": "https://shinobi-rpg.ovh/3341/p1/la-rencontre-tant-attendue.html#Msg36407",
-      "year": null,
+      "year": 0,
       "techniqueId": "263"
     },
     {
@@ -16070,7 +16198,7 @@
       },
       "message": "10816",
       "url": "https://shinobi-rpg.ovh/855/p1/une-visite-intempestive.html#Msg10816",
-      "year": null,
+      "year": -8,
       "techniqueId": "580"
     },
     {
@@ -16774,7 +16902,7 @@
       },
       "message": "31370",
       "url": "https://shinobi-rpg.ovh/2925/p1/nasana-es-tu-a-konoha.html#Msg31370",
-      "year": null,
+      "year": -4,
       "techniqueId": "577"
     },
     {
@@ -16807,7 +16935,7 @@
       },
       "message": "31904",
       "url": "https://shinobi-rpg.ovh/2925/p3/nasana-es-tu-a-konoha.html#Msg31904",
-      "year": null,
+      "year": -4,
       "techniqueId": "262"
     },
     {
@@ -21042,7 +21170,7 @@
       },
       "message": "33327",
       "url": "https://shinobi-rpg.ovh/3018/p2/nos-chemins-se-croisent-de-nouveau.html#Msg33327",
-      "year": null,
+      "year": -4,
       "techniqueId": "459"
     },
     {
@@ -21339,7 +21467,7 @@
       },
       "message": "19707",
       "url": "https://shinobi-rpg.ovh/1790/p2/de-la-boue-des-armes-et-du-sang.html#Msg19707",
-      "year": null,
+      "year": -5,
       "techniqueId": "590"
     },
     {
@@ -21394,7 +21522,7 @@
       },
       "message": "19748",
       "url": "https://shinobi-rpg.ovh/1790/p2/de-la-boue-des-armes-et-du-sang.html#Msg19748",
-      "year": null,
+      "year": -5,
       "techniqueId": "106"
     },
     {
@@ -21405,7 +21533,7 @@
       },
       "message": "19748",
       "url": "https://shinobi-rpg.ovh/1790/p2/de-la-boue-des-armes-et-du-sang.html#Msg19748",
-      "year": null,
+      "year": -5,
       "techniqueId": "262"
     },
     {
@@ -21416,7 +21544,7 @@
       },
       "message": "19748",
       "url": "https://shinobi-rpg.ovh/1790/p2/de-la-boue-des-armes-et-du-sang.html#Msg19748",
-      "year": null,
+      "year": -5,
       "techniqueId": "578"
     },
     {
@@ -22274,7 +22402,7 @@
       },
       "message": "15654",
       "url": "https://shinobi-rpg.ovh/1382/p2/une-bataille-en-approche.html#Msg15654",
-      "year": null,
+      "year": -7,
       "techniqueId": "263"
     },
     {
@@ -22285,7 +22413,7 @@
       },
       "message": "15654",
       "url": "https://shinobi-rpg.ovh/1382/p2/une-bataille-en-approche.html#Msg15654",
-      "year": null,
+      "year": -7,
       "techniqueId": "459"
     },
     {
@@ -22296,7 +22424,7 @@
       },
       "message": "15654",
       "url": "https://shinobi-rpg.ovh/1382/p2/une-bataille-en-approche.html#Msg15654",
-      "year": null,
+      "year": -7,
       "techniqueId": "578"
     },
     {
@@ -22362,7 +22490,7 @@
       },
       "message": "15795",
       "url": "https://shinobi-rpg.ovh/1382/p3/une-bataille-en-approche.html#Msg15795",
-      "year": null,
+      "year": -7,
       "techniqueId": "258"
     },
     {
@@ -22373,7 +22501,7 @@
       },
       "message": "15795",
       "url": "https://shinobi-rpg.ovh/1382/p3/une-bataille-en-approche.html#Msg15795",
-      "year": null,
+      "year": -7,
       "techniqueId": "264"
     },
     {
@@ -22384,7 +22512,7 @@
       },
       "message": "15795",
       "url": "https://shinobi-rpg.ovh/1382/p3/une-bataille-en-approche.html#Msg15795",
-      "year": null,
+      "year": -7,
       "techniqueId": "578"
     },
     {
@@ -22428,7 +22556,7 @@
       },
       "message": "15879",
       "url": "https://shinobi-rpg.ovh/1382/p3/une-bataille-en-approche.html#Msg15879",
-      "year": null,
+      "year": -7,
       "techniqueId": "578"
     },
     {
@@ -22439,7 +22567,7 @@
       },
       "message": "15879",
       "url": "https://shinobi-rpg.ovh/1382/p3/une-bataille-en-approche.html#Msg15879",
-      "year": null,
+      "year": -7,
       "techniqueId": "656"
     },
     {
@@ -22560,7 +22688,7 @@
       },
       "message": "15937",
       "url": "https://shinobi-rpg.ovh/1382/p3/une-bataille-en-approche.html#Msg15937",
-      "year": null,
+      "year": -7,
       "techniqueId": "265"
     },
     {
@@ -22582,7 +22710,7 @@
       },
       "message": "15950",
       "url": "https://shinobi-rpg.ovh/1382/p3/une-bataille-en-approche.html#Msg15950",
-      "year": null,
+      "year": -7,
       "techniqueId": "263"
     },
     {
@@ -22703,7 +22831,7 @@
       },
       "message": "16077",
       "url": "https://shinobi-rpg.ovh/1382/p4/une-bataille-en-approche.html#Msg16077",
-      "year": null,
+      "year": -7,
       "techniqueId": "263"
     },
     {
@@ -23396,7 +23524,7 @@
       },
       "message": "14365",
       "url": "https://shinobi-rpg.ovh/1250/p1/nouveau-depart.html#Msg14365",
-      "year": null,
+      "year": -7,
       "techniqueId": "258"
     },
     {
@@ -23407,7 +23535,7 @@
       },
       "message": "14365",
       "url": "https://shinobi-rpg.ovh/1250/p1/nouveau-depart.html#Msg14365",
-      "year": null,
+      "year": -7,
       "techniqueId": "590"
     },
     {
@@ -23869,7 +23997,7 @@
       },
       "message": "11693",
       "url": "https://shinobi-rpg.ovh/959/p1/un-singe-et-un-cafard.html#Msg11693",
-      "year": null,
+      "year": -9,
       "techniqueId": "578"
     },
     {
@@ -23880,7 +24008,7 @@
       },
       "message": "11693",
       "url": "https://shinobi-rpg.ovh/959/p1/un-singe-et-un-cafard.html#Msg11693",
-      "year": null,
+      "year": -9,
       "techniqueId": "590"
     },
     {
@@ -23902,7 +24030,7 @@
       },
       "message": "11706",
       "url": "https://shinobi-rpg.ovh/959/p1/un-singe-et-un-cafard.html#Msg11706",
-      "year": null,
+      "year": -9,
       "techniqueId": "103"
     },
     {
@@ -23913,7 +24041,7 @@
       },
       "message": "11706",
       "url": "https://shinobi-rpg.ovh/959/p1/un-singe-et-un-cafard.html#Msg11706",
-      "year": null,
+      "year": -9,
       "techniqueId": "578"
     },
     {
@@ -23935,7 +24063,7 @@
       },
       "message": "11717",
       "url": "https://shinobi-rpg.ovh/959/p1/un-singe-et-un-cafard.html#Msg11717",
-      "year": null,
+      "year": -9,
       "techniqueId": "578"
     },
     {
@@ -23946,7 +24074,7 @@
       },
       "message": "11717",
       "url": "https://shinobi-rpg.ovh/959/p1/un-singe-et-un-cafard.html#Msg11717",
-      "year": null,
+      "year": -9,
       "techniqueId": "590"
     },
     {
@@ -23990,7 +24118,7 @@
       },
       "message": "11735",
       "url": "https://shinobi-rpg.ovh/959/p1/un-singe-et-un-cafard.html#Msg11735",
-      "year": null,
+      "year": -9,
       "techniqueId": "89"
     },
     {
@@ -24001,7 +24129,7 @@
       },
       "message": "11735",
       "url": "https://shinobi-rpg.ovh/959/p1/un-singe-et-un-cafard.html#Msg11735",
-      "year": null,
+      "year": -9,
       "techniqueId": "91"
     },
     {
@@ -24012,7 +24140,7 @@
       },
       "message": "11735",
       "url": "https://shinobi-rpg.ovh/959/p1/un-singe-et-un-cafard.html#Msg11735",
-      "year": null,
+      "year": -9,
       "techniqueId": "578"
     },
     {
@@ -24023,7 +24151,7 @@
       },
       "message": "11735",
       "url": "https://shinobi-rpg.ovh/959/p1/un-singe-et-un-cafard.html#Msg11735",
-      "year": null,
+      "year": -9,
       "techniqueId": "590"
     },
     {
@@ -24507,7 +24635,7 @@
       },
       "message": "8332",
       "url": "https://shinobi-rpg.ovh/672/p2/equipe-speciale-en-action.html#Msg8332",
-      "year": null,
+      "year": -12,
       "techniqueId": "263"
     },
     {
@@ -24551,7 +24679,7 @@
       },
       "message": "8338",
       "url": "https://shinobi-rpg.ovh/672/p2/equipe-speciale-en-action.html#Msg8338",
-      "year": null,
+      "year": -12,
       "techniqueId": "89"
     },
     {
@@ -24562,7 +24690,7 @@
       },
       "message": "8338",
       "url": "https://shinobi-rpg.ovh/672/p2/equipe-speciale-en-action.html#Msg8338",
-      "year": null,
+      "year": -12,
       "techniqueId": "264"
     },
     {
@@ -24650,7 +24778,7 @@
       },
       "message": "8547",
       "url": "https://shinobi-rpg.ovh/672/p2/equipe-speciale-en-action.html#Msg8547",
-      "year": null,
+      "year": -12,
       "techniqueId": "399"
     },
     {
@@ -24749,7 +24877,7 @@
       },
       "message": "7909",
       "url": "https://shinobi-rpg.ovh/652/p1/sous-sol-lugubre.html#Msg7909",
-      "year": null,
+      "year": -12,
       "techniqueId": "258"
     },
     {
@@ -24760,7 +24888,7 @@
       },
       "message": "7999",
       "url": "https://shinobi-rpg.ovh/652/p2/sous-sol-lugubre.html#Msg7999",
-      "year": null,
+      "year": -12,
       "techniqueId": "264"
     },
     {
@@ -24793,7 +24921,7 @@
       },
       "message": "8029",
       "url": "https://shinobi-rpg.ovh/652/p3/sous-sol-lugubre.html#Msg8029",
-      "year": null,
+      "year": -12,
       "techniqueId": "89"
     },
     {
@@ -24804,7 +24932,7 @@
       },
       "message": "8029",
       "url": "https://shinobi-rpg.ovh/652/p3/sous-sol-lugubre.html#Msg8029",
-      "year": null,
+      "year": -12,
       "techniqueId": "258"
     },
     {
@@ -24837,7 +24965,7 @@
       },
       "message": "8051",
       "url": "https://shinobi-rpg.ovh/652/p3/sous-sol-lugubre.html#Msg8051",
-      "year": null,
+      "year": -12,
       "techniqueId": "103"
     },
     {
@@ -24848,7 +24976,7 @@
       },
       "message": "8051",
       "url": "https://shinobi-rpg.ovh/652/p3/sous-sol-lugubre.html#Msg8051",
-      "year": null,
+      "year": -12,
       "techniqueId": "258"
     },
     {
@@ -24870,7 +24998,7 @@
       },
       "message": "8110",
       "url": "https://shinobi-rpg.ovh/652/p3/sous-sol-lugubre.html#Msg8110",
-      "year": null,
+      "year": -12,
       "techniqueId": "89"
     },
     {
@@ -24881,7 +25009,7 @@
       },
       "message": "8254",
       "url": "https://shinobi-rpg.ovh/652/p5/sous-sol-lugubre.html#Msg8254",
-      "year": null,
+      "year": -12,
       "techniqueId": "265"
     },
     {
@@ -26828,7 +26956,7 @@
       },
       "message": "24012",
       "url": "https://shinobi-rpg.ovh/2248/p1/et-c-est-la-chute.html#Msg24012",
-      "year": null,
+      "year": -6,
       "techniqueId": "231"
     },
     {
@@ -26839,7 +26967,7 @@
       },
       "message": "24202",
       "url": "https://shinobi-rpg.ovh/2248/p2/et-c-est-la-chute.html#Msg24202",
-      "year": null,
+      "year": -6,
       "techniqueId": "218"
     },
     {
@@ -26883,7 +27011,7 @@
       },
       "message": "26258",
       "url": "https://shinobi-rpg.ovh/2449/p1/entre-miwaku.html#Msg26258",
-      "year": null,
+      "year": -7,
       "techniqueId": "262"
     },
     {
@@ -30381,7 +30509,7 @@
       },
       "message": "37082",
       "url": "https://shinobi-rpg.ovh/3391/p1/sauve.html#Msg37082",
-      "year": null,
+      "year": 0,
       "techniqueId": "1393"
     },
     {
@@ -30579,7 +30707,7 @@
       },
       "message": "37417",
       "url": "https://shinobi-rpg.ovh/3391/p3/sauve.html#Msg37417",
-      "year": null,
+      "year": 0,
       "techniqueId": "114"
     },
     {
@@ -30700,7 +30828,7 @@
       },
       "message": "37589",
       "url": "https://shinobi-rpg.ovh/3391/p3/sauve.html#Msg37589",
-      "year": null,
+      "year": 0,
       "techniqueId": "107"
     },
     {
@@ -30711,7 +30839,7 @@
       },
       "message": "37589",
       "url": "https://shinobi-rpg.ovh/3391/p3/sauve.html#Msg37589",
-      "year": null,
+      "year": 0,
       "techniqueId": "112"
     },
     {
@@ -30898,7 +31026,7 @@
       },
       "message": "37667",
       "url": "https://shinobi-rpg.ovh/3391/p3/sauve.html#Msg37667",
-      "year": null,
+      "year": 0,
       "techniqueId": "112"
     },
     {
@@ -30909,7 +31037,7 @@
       },
       "message": "37667",
       "url": "https://shinobi-rpg.ovh/3391/p3/sauve.html#Msg37667",
-      "year": null,
+      "year": 0,
       "techniqueId": "371"
     },
     {
@@ -31151,7 +31279,7 @@
       },
       "message": "27739",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg27739",
-      "year": null,
+      "year": -5,
       "techniqueId": "231"
     },
     {
@@ -31162,7 +31290,7 @@
       },
       "message": "27739",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg27739",
-      "year": null,
+      "year": -5,
       "techniqueId": "582"
     },
     {
@@ -31173,7 +31301,7 @@
       },
       "message": "27739",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg27739",
-      "year": null,
+      "year": -5,
       "techniqueId": "1393"
     },
     {
@@ -31195,7 +31323,7 @@
       },
       "message": "27787",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg27787",
-      "year": null,
+      "year": -5,
       "techniqueId": "231"
     },
     {
@@ -31206,7 +31334,7 @@
       },
       "message": "27787",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg27787",
-      "year": null,
+      "year": -5,
       "techniqueId": "581"
     },
     {
@@ -31217,7 +31345,7 @@
       },
       "message": "27787",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg27787",
-      "year": null,
+      "year": -5,
       "techniqueId": "1014"
     },
     {
@@ -31228,7 +31356,7 @@
       },
       "message": "28416",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg28416",
-      "year": null,
+      "year": -5,
       "techniqueId": "819"
     },
     {
@@ -31239,7 +31367,7 @@
       },
       "message": "28416",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg28416",
-      "year": null,
+      "year": -5,
       "techniqueId": "1224"
     },
     {
@@ -31294,7 +31422,7 @@
       },
       "message": "28485",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg28485",
-      "year": null,
+      "year": -5,
       "techniqueId": "218"
     },
     {
@@ -31305,7 +31433,7 @@
       },
       "message": "28485",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg28485",
-      "year": null,
+      "year": -5,
       "techniqueId": "543"
     },
     {
@@ -31316,7 +31444,7 @@
       },
       "message": "28485",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg28485",
-      "year": null,
+      "year": -5,
       "techniqueId": "581"
     },
     {
@@ -31327,7 +31455,7 @@
       },
       "message": "28485",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg28485",
-      "year": null,
+      "year": -5,
       "techniqueId": "1224"
     },
     {
@@ -31338,7 +31466,7 @@
       },
       "message": "28485",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg28485",
-      "year": null,
+      "year": -5,
       "techniqueId": "1225"
     },
     {
@@ -31382,7 +31510,7 @@
       },
       "message": "28494",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg28494",
-      "year": null,
+      "year": -5,
       "techniqueId": "543"
     },
     {
@@ -31393,7 +31521,7 @@
       },
       "message": "28494",
       "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html#Msg28494",
-      "year": null,
+      "year": -5,
       "techniqueId": "821"
     },
     {
@@ -31415,7 +31543,7 @@
       },
       "message": "28506",
       "url": "https://shinobi-rpg.ovh/2594/p2/pour-qui-sonne-le-glas.html#Msg28506",
-      "year": null,
+      "year": -5,
       "techniqueId": "227"
     },
     {
@@ -31426,7 +31554,7 @@
       },
       "message": "28506",
       "url": "https://shinobi-rpg.ovh/2594/p2/pour-qui-sonne-le-glas.html#Msg28506",
-      "year": null,
+      "year": -5,
       "techniqueId": "819"
     },
     {
@@ -31437,7 +31565,7 @@
       },
       "message": "28506",
       "url": "https://shinobi-rpg.ovh/2594/p2/pour-qui-sonne-le-glas.html#Msg28506",
-      "year": null,
+      "year": -5,
       "techniqueId": "1014"
     },
     {
@@ -31481,7 +31609,7 @@
       },
       "message": "28779",
       "url": "https://shinobi-rpg.ovh/2594/p2/pour-qui-sonne-le-glas.html#Msg28779",
-      "year": null,
+      "year": -5,
       "techniqueId": "401"
     },
     {
@@ -31492,7 +31620,7 @@
       },
       "message": "28779",
       "url": "https://shinobi-rpg.ovh/2594/p2/pour-qui-sonne-le-glas.html#Msg28779",
-      "year": null,
+      "year": -5,
       "techniqueId": "819"
     },
     {
@@ -31503,7 +31631,7 @@
       },
       "message": "28779",
       "url": "https://shinobi-rpg.ovh/2594/p2/pour-qui-sonne-le-glas.html#Msg28779",
-      "year": null,
+      "year": -5,
       "techniqueId": "1224"
     },
     {
@@ -31514,7 +31642,7 @@
       },
       "message": "28779",
       "url": "https://shinobi-rpg.ovh/2594/p2/pour-qui-sonne-le-glas.html#Msg28779",
-      "year": null,
+      "year": -5,
       "techniqueId": "1226"
     },
     {
@@ -31613,7 +31741,7 @@
       },
       "message": "27600",
       "url": "https://shinobi-rpg.ovh/2577/p1/une-mission-pour-des-harpies.html#Msg27600",
-      "year": null,
+      "year": -5,
       "techniqueId": "581"
     },
     {
@@ -31624,7 +31752,7 @@
       },
       "message": "27600",
       "url": "https://shinobi-rpg.ovh/2577/p1/une-mission-pour-des-harpies.html#Msg27600",
-      "year": null,
+      "year": -5,
       "techniqueId": "819"
     },
     {
@@ -31635,7 +31763,7 @@
       },
       "message": "27600",
       "url": "https://shinobi-rpg.ovh/2577/p1/une-mission-pour-des-harpies.html#Msg27600",
-      "year": null,
+      "year": -5,
       "techniqueId": "1220"
     },
     {
@@ -31646,7 +31774,7 @@
       },
       "message": "27600",
       "url": "https://shinobi-rpg.ovh/2577/p1/une-mission-pour-des-harpies.html#Msg27600",
-      "year": null,
+      "year": -5,
       "techniqueId": "1241"
     },
     {
@@ -32350,7 +32478,7 @@
       },
       "message": "14832",
       "url": "https://shinobi-rpg.ovh/1289/p1/represaille.html#Msg14832",
-      "year": null,
+      "year": -7,
       "techniqueId": "462"
     },
     {
@@ -32361,7 +32489,7 @@
       },
       "message": "14832",
       "url": "https://shinobi-rpg.ovh/1289/p1/represaille.html#Msg14832",
-      "year": null,
+      "year": -7,
       "techniqueId": "550"
     },
     {
@@ -32372,7 +32500,7 @@
       },
       "message": "14832",
       "url": "https://shinobi-rpg.ovh/1289/p1/represaille.html#Msg14832",
-      "year": null,
+      "year": -7,
       "techniqueId": "578"
     },
     {
@@ -32383,7 +32511,7 @@
       },
       "message": "14832",
       "url": "https://shinobi-rpg.ovh/1289/p1/represaille.html#Msg14832",
-      "year": null,
+      "year": -7,
       "techniqueId": "590"
     },
     {
@@ -32394,7 +32522,7 @@
       },
       "message": "14832",
       "url": "https://shinobi-rpg.ovh/1289/p1/represaille.html#Msg14832",
-      "year": null,
+      "year": -7,
       "techniqueId": "656"
     },
     {
@@ -32460,7 +32588,7 @@
       },
       "message": "14854",
       "url": "https://shinobi-rpg.ovh/1289/p1/represaille.html#Msg14854",
-      "year": null,
+      "year": -7,
       "techniqueId": "258"
     },
     {
@@ -32471,7 +32599,7 @@
       },
       "message": "14854",
       "url": "https://shinobi-rpg.ovh/1289/p1/represaille.html#Msg14854",
-      "year": null,
+      "year": -7,
       "techniqueId": "264"
     },
     {
@@ -32482,7 +32610,7 @@
       },
       "message": "14854",
       "url": "https://shinobi-rpg.ovh/1289/p1/represaille.html#Msg14854",
-      "year": null,
+      "year": -7,
       "techniqueId": "578"
     },
     {
@@ -32493,7 +32621,7 @@
       },
       "message": "14854",
       "url": "https://shinobi-rpg.ovh/1289/p1/represaille.html#Msg14854",
-      "year": null,
+      "year": -7,
       "techniqueId": "590"
     },
     {
@@ -32526,7 +32654,7 @@
       },
       "message": "14860",
       "url": "https://shinobi-rpg.ovh/1289/p1/represaille.html#Msg14860",
-      "year": null,
+      "year": -7,
       "techniqueId": "258"
     },
     {
@@ -32537,7 +32665,7 @@
       },
       "message": "14860",
       "url": "https://shinobi-rpg.ovh/1289/p1/represaille.html#Msg14860",
-      "year": null,
+      "year": -7,
       "techniqueId": "590"
     },
     {
@@ -32592,7 +32720,7 @@
       },
       "message": "14880",
       "url": "https://shinobi-rpg.ovh/1289/p2/represaille.html#Msg14880",
-      "year": null,
+      "year": -7,
       "techniqueId": "265"
     },
     {
@@ -32614,7 +32742,7 @@
       },
       "message": "14892",
       "url": "https://shinobi-rpg.ovh/1289/p2/represaille.html#Msg14892",
-      "year": null,
+      "year": -7,
       "techniqueId": "263"
     },
     {
@@ -32933,7 +33061,7 @@
       },
       "message": "14410",
       "url": "https://shinobi-rpg.ovh/1257/p1/fin-de-l-invasion.html#Msg14410",
-      "year": null,
+      "year": -7,
       "techniqueId": "563"
     },
     {
@@ -32944,7 +33072,7 @@
       },
       "message": "14410",
       "url": "https://shinobi-rpg.ovh/1257/p1/fin-de-l-invasion.html#Msg14410",
-      "year": null,
+      "year": -7,
       "techniqueId": "577"
     },
     {
@@ -33340,7 +33468,7 @@
       },
       "message": "7848",
       "url": "https://shinobi-rpg.ovh/645/p1/jugement-pour-meurtre.html#Msg7848",
-      "year": null,
+      "year": -12,
       "techniqueId": "465"
     },
     {
@@ -37751,7 +37879,7 @@
       },
       "message": "23709",
       "url": "https://shinobi-rpg.ovh/2226/p1/rapport-imperial.html#Msg23709",
-      "year": null,
+      "year": -5,
       "techniqueId": "459"
     },
     {
@@ -37762,7 +37890,7 @@
       },
       "message": "23727",
       "url": "https://shinobi-rpg.ovh/2226/p1/rapport-imperial.html#Msg23727",
-      "year": null,
+      "year": -5,
       "techniqueId": "459"
     },
     {
@@ -37773,7 +37901,7 @@
       },
       "message": "23790",
       "url": "https://shinobi-rpg.ovh/2226/p1/rapport-imperial.html#Msg23790",
-      "year": null,
+      "year": -5,
       "techniqueId": "459"
     },
     {
@@ -37784,7 +37912,7 @@
       },
       "message": "23800",
       "url": "https://shinobi-rpg.ovh/2226/p1/rapport-imperial.html#Msg23800",
-      "year": null,
+      "year": -5,
       "techniqueId": "459"
     },
     {
@@ -37795,7 +37923,7 @@
       },
       "message": "23812",
       "url": "https://shinobi-rpg.ovh/2226/p1/rapport-imperial.html#Msg23812",
-      "year": null,
+      "year": -5,
       "techniqueId": "459"
     },
     {
@@ -40272,6 +40400,2030 @@
       "url": "https://shinobi-rpg.ovh/2622/p1/l-intrepide-stupidite-de-la-jeunesse.html#Msg28327",
       "year": -5,
       "techniqueId": "1225"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21458",
+      "url": "https://shinobi-rpg.ovh/2006/p1/tomber-le-masque.html#Msg21458",
+      "year": -5,
+      "techniqueId": "215"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21458",
+      "url": "https://shinobi-rpg.ovh/2006/p1/tomber-le-masque.html#Msg21458",
+      "year": -5,
+      "techniqueId": "580"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21458",
+      "url": "https://shinobi-rpg.ovh/2006/p1/tomber-le-masque.html#Msg21458",
+      "year": -5,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21483",
+      "url": "https://shinobi-rpg.ovh/2006/p1/tomber-le-masque.html#Msg21483",
+      "year": -5,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21483",
+      "url": "https://shinobi-rpg.ovh/2006/p1/tomber-le-masque.html#Msg21483",
+      "year": -5,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21505",
+      "url": "https://shinobi-rpg.ovh/2006/p2/tomber-le-masque.html#Msg21505",
+      "year": -5,
+      "techniqueId": "215"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21618",
+      "url": "https://shinobi-rpg.ovh/2019/p1/eyes-of-the-tiger.html#Msg21618",
+      "year": -5,
+      "techniqueId": "580"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21739",
+      "url": "https://shinobi-rpg.ovh/2019/p1/eyes-of-the-tiger.html#Msg21739",
+      "year": -5,
+      "techniqueId": "991"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21744",
+      "url": "https://shinobi-rpg.ovh/2019/p1/eyes-of-the-tiger.html#Msg21744",
+      "year": -5,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21744",
+      "url": "https://shinobi-rpg.ovh/2019/p1/eyes-of-the-tiger.html#Msg21744",
+      "year": -5,
+      "techniqueId": "543"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21744",
+      "url": "https://shinobi-rpg.ovh/2019/p1/eyes-of-the-tiger.html#Msg21744",
+      "year": -5,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21793",
+      "url": "https://shinobi-rpg.ovh/2019/p1/eyes-of-the-tiger.html#Msg21793",
+      "year": -5,
+      "techniqueId": "215"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21793",
+      "url": "https://shinobi-rpg.ovh/2019/p1/eyes-of-the-tiger.html#Msg21793",
+      "year": -5,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21793",
+      "url": "https://shinobi-rpg.ovh/2019/p1/eyes-of-the-tiger.html#Msg21793",
+      "year": -5,
+      "techniqueId": "543"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21793",
+      "url": "https://shinobi-rpg.ovh/2019/p1/eyes-of-the-tiger.html#Msg21793",
+      "year": -5,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22079",
+      "url": "https://shinobi-rpg.ovh/2019/p3/eyes-of-the-tiger.html#Msg22079",
+      "year": -5,
+      "techniqueId": "543"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22126",
+      "url": "https://shinobi-rpg.ovh/2057/p1/nettoyage-nocturne.html#Msg22126",
+      "year": -5,
+      "techniqueId": "864"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22161",
+      "url": "https://shinobi-rpg.ovh/2057/p1/nettoyage-nocturne.html#Msg22161",
+      "year": -5,
+      "techniqueId": "215"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22242",
+      "url": "https://shinobi-rpg.ovh/2057/p2/nettoyage-nocturne.html#Msg22242",
+      "year": -5,
+      "techniqueId": "580"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22248",
+      "url": "https://shinobi-rpg.ovh/2057/p2/nettoyage-nocturne.html#Msg22248",
+      "year": -5,
+      "techniqueId": "215"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22248",
+      "url": "https://shinobi-rpg.ovh/2057/p2/nettoyage-nocturne.html#Msg22248",
+      "year": -5,
+      "techniqueId": "226"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22273",
+      "url": "https://shinobi-rpg.ovh/2057/p2/nettoyage-nocturne.html#Msg22273",
+      "year": -5,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22590",
+      "url": "https://shinobi-rpg.ovh/2057/p3/nettoyage-nocturne.html#Msg22590",
+      "year": -5,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21985",
+      "url": "https://shinobi-rpg.ovh/1958/p2/decouvertes-de-boissons-magiques.html#Msg21985",
+      "year": -5,
+      "techniqueId": "215"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21985",
+      "url": "https://shinobi-rpg.ovh/1958/p2/decouvertes-de-boissons-magiques.html#Msg21985",
+      "year": -5,
+      "techniqueId": "543"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21985",
+      "url": "https://shinobi-rpg.ovh/1958/p2/decouvertes-de-boissons-magiques.html#Msg21985",
+      "year": -5,
+      "techniqueId": "991"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21985",
+      "url": "https://shinobi-rpg.ovh/1958/p2/decouvertes-de-boissons-magiques.html#Msg21985",
+      "year": -5,
+      "techniqueId": "1079"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "19530",
+      "url": "https://shinobi-rpg.ovh/1768/p1/apprentissage-en-cours.html#Msg19530",
+      "year": -16,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "19530",
+      "url": "https://shinobi-rpg.ovh/1768/p1/apprentissage-en-cours.html#Msg19530",
+      "year": -16,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "20256",
+      "url": "https://shinobi-rpg.ovh/1768/p1/apprentissage-en-cours.html#Msg20256",
+      "year": -16,
+      "techniqueId": "218"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21377",
+      "url": "https://shinobi-rpg.ovh/1768/p2/apprentissage-en-cours.html#Msg21377",
+      "year": -16,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "21377",
+      "url": "https://shinobi-rpg.ovh/1768/p2/apprentissage-en-cours.html#Msg21377",
+      "year": -16,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22586",
+      "url": "https://shinobi-rpg.ovh/1768/p2/apprentissage-en-cours.html#Msg22586",
+      "year": -16,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22929",
+      "url": "https://shinobi-rpg.ovh/2146/p1/gotta-charm-them-all.html#Msg22929",
+      "year": -11,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22984",
+      "url": "https://shinobi-rpg.ovh/2146/p1/gotta-charm-them-all.html#Msg22984",
+      "year": -11,
+      "techniqueId": "226"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22984",
+      "url": "https://shinobi-rpg.ovh/2146/p1/gotta-charm-them-all.html#Msg22984",
+      "year": -11,
+      "techniqueId": "543"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22984",
+      "url": "https://shinobi-rpg.ovh/2146/p1/gotta-charm-them-all.html#Msg22984",
+      "year": -11,
+      "techniqueId": "819"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23010",
+      "url": "https://shinobi-rpg.ovh/2151/p1/la-cours-des-comptes.html#Msg23010",
+      "year": -5,
+      "techniqueId": "608"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23037",
+      "url": "https://shinobi-rpg.ovh/2151/p1/la-cours-des-comptes.html#Msg23037",
+      "year": -5,
+      "techniqueId": "403"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22644",
+      "url": "https://shinobi-rpg.ovh/2115/p1/les-chats-et-la-souris.html#Msg22644",
+      "year": -5,
+      "techniqueId": "215"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22644",
+      "url": "https://shinobi-rpg.ovh/2115/p1/les-chats-et-la-souris.html#Msg22644",
+      "year": -5,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22688",
+      "url": "https://shinobi-rpg.ovh/2115/p1/les-chats-et-la-souris.html#Msg22688",
+      "year": -5,
+      "techniqueId": "226"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22688",
+      "url": "https://shinobi-rpg.ovh/2115/p1/les-chats-et-la-souris.html#Msg22688",
+      "year": -5,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22688",
+      "url": "https://shinobi-rpg.ovh/2115/p1/les-chats-et-la-souris.html#Msg22688",
+      "year": -5,
+      "techniqueId": "819"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23165",
+      "url": "https://shinobi-rpg.ovh/2115/p2/les-chats-et-la-souris.html#Msg23165",
+      "year": -5,
+      "techniqueId": "580"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23311",
+      "url": "https://shinobi-rpg.ovh/2115/p2/les-chats-et-la-souris.html#Msg23311",
+      "year": -5,
+      "techniqueId": "580"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23375",
+      "url": "https://shinobi-rpg.ovh/2115/p3/les-chats-et-la-souris.html#Msg23375",
+      "year": -5,
+      "techniqueId": "1079"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23534",
+      "url": "https://shinobi-rpg.ovh/2115/p3/les-chats-et-la-souris.html#Msg23534",
+      "year": -5,
+      "techniqueId": "223"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23534",
+      "url": "https://shinobi-rpg.ovh/2115/p3/les-chats-et-la-souris.html#Msg23534",
+      "year": -5,
+      "techniqueId": "580"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22785",
+      "url": "https://shinobi-rpg.ovh/2133/p1/911-what-s-your-emergency.html#Msg22785",
+      "year": -5,
+      "techniqueId": "226"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22785",
+      "url": "https://shinobi-rpg.ovh/2133/p1/911-what-s-your-emergency.html#Msg22785",
+      "year": -5,
+      "techniqueId": "403"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22785",
+      "url": "https://shinobi-rpg.ovh/2133/p1/911-what-s-your-emergency.html#Msg22785",
+      "year": -5,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "22785",
+      "url": "https://shinobi-rpg.ovh/2133/p1/911-what-s-your-emergency.html#Msg22785",
+      "year": -5,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23053",
+      "url": "https://shinobi-rpg.ovh/2133/p1/911-what-s-your-emergency.html#Msg23053",
+      "year": -5,
+      "techniqueId": "580"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "23834",
+      "url": "https://shinobi-rpg.ovh/2133/p3/911-what-s-your-emergency.html#Msg23834",
+      "year": -5,
+      "techniqueId": "580"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "24540",
+      "url": "https://shinobi-rpg.ovh/2241/p3/inspection-surprise.html#Msg24540",
+      "year": -5,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "24540",
+      "url": "https://shinobi-rpg.ovh/2241/p3/inspection-surprise.html#Msg24540",
+      "year": -5,
+      "techniqueId": "991"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "26010",
+      "url": "https://shinobi-rpg.ovh/2426/p1/nouvelle-perception.html#Msg26010",
+      "year": -5,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "26872",
+      "url": "https://shinobi-rpg.ovh/2519/p1/mere-de-surete.html#Msg26872",
+      "year": -5,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "26872",
+      "url": "https://shinobi-rpg.ovh/2519/p1/mere-de-surete.html#Msg26872",
+      "year": -5,
+      "techniqueId": "582"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "26891",
+      "url": "https://shinobi-rpg.ovh/2521/p1/premiers-pas.html#Msg26891",
+      "year": -5,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "26891",
+      "url": "https://shinobi-rpg.ovh/2521/p1/premiers-pas.html#Msg26891",
+      "year": -5,
+      "techniqueId": "1079"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "26666",
+      "url": "https://shinobi-rpg.ovh/2490/p1/un-nouveau-client.html#Msg26666",
+      "year": -5,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "26727",
+      "url": "https://shinobi-rpg.ovh/2490/p1/un-nouveau-client.html#Msg26727",
+      "year": -5,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "27088",
+      "url": "https://shinobi-rpg.ovh/2490/p1/un-nouveau-client.html#Msg27088",
+      "year": -5,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "27364",
+      "url": "https://shinobi-rpg.ovh/2490/p1/un-nouveau-client.html#Msg27364",
+      "year": -5,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "27377",
+      "url": "https://shinobi-rpg.ovh/2560/p1/recherches-ressources.html#Msg27377",
+      "year": -5,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "27411",
+      "url": "https://shinobi-rpg.ovh/2560/p1/recherches-ressources.html#Msg27411",
+      "year": -5,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "27609",
+      "url": "https://shinobi-rpg.ovh/2560/p1/recherches-ressources.html#Msg27609",
+      "year": -5,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "27679",
+      "url": "https://shinobi-rpg.ovh/2560/p1/recherches-ressources.html#Msg27679",
+      "year": -5,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "26908",
+      "url": "https://shinobi-rpg.ovh/2523/p1/filature.html#Msg26908",
+      "year": -5,
+      "techniqueId": "581"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "26953",
+      "url": "https://shinobi-rpg.ovh/2523/p1/filature.html#Msg26953",
+      "year": -5,
+      "techniqueId": "223"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "28228",
+      "url": "https://shinobi-rpg.ovh/2523/p1/filature.html#Msg28228",
+      "year": -5,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "28228",
+      "url": "https://shinobi-rpg.ovh/2523/p1/filature.html#Msg28228",
+      "year": -5,
+      "techniqueId": "1014"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "27658",
+      "url": "https://shinobi-rpg.ovh/2588/p1/mais-qui-voila.html#Msg27658",
+      "year": -5,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31213",
+      "url": "https://shinobi-rpg.ovh/2920/p1/qu-il-parle-maintenant-ou-se-taise-a-jamais.html#Msg31213",
+      "year": -4,
+      "techniqueId": "403"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31213",
+      "url": "https://shinobi-rpg.ovh/2920/p1/qu-il-parle-maintenant-ou-se-taise-a-jamais.html#Msg31213",
+      "year": -4,
+      "techniqueId": "582"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31213",
+      "url": "https://shinobi-rpg.ovh/2920/p1/qu-il-parle-maintenant-ou-se-taise-a-jamais.html#Msg31213",
+      "year": -4,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "28387",
+      "url": "https://shinobi-rpg.ovh/2389/p1/prisoner.html#Msg28387",
+      "year": -5,
+      "techniqueId": "1226"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "29043",
+      "url": "https://shinobi-rpg.ovh/2389/p1/prisoner.html#Msg29043",
+      "year": -5,
+      "techniqueId": "1229"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31609",
+      "url": "https://shinobi-rpg.ovh/2389/p2/prisoner.html#Msg31609",
+      "year": -5,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31609",
+      "url": "https://shinobi-rpg.ovh/2389/p2/prisoner.html#Msg31609",
+      "year": -5,
+      "techniqueId": "863"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31643",
+      "url": "https://shinobi-rpg.ovh/2957/p1/shin-akai-kamen.html#Msg31643",
+      "year": -4,
+      "techniqueId": "220"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31643",
+      "url": "https://shinobi-rpg.ovh/2957/p1/shin-akai-kamen.html#Msg31643",
+      "year": -4,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31736",
+      "url": "https://shinobi-rpg.ovh/2957/p1/shin-akai-kamen.html#Msg31736",
+      "year": -4,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31798",
+      "url": "https://shinobi-rpg.ovh/2957/p1/shin-akai-kamen.html#Msg31798",
+      "year": -4,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31798",
+      "url": "https://shinobi-rpg.ovh/2957/p1/shin-akai-kamen.html#Msg31798",
+      "year": -4,
+      "techniqueId": "1224"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31874",
+      "url": "https://shinobi-rpg.ovh/2957/p1/shin-akai-kamen.html#Msg31874",
+      "year": -4,
+      "techniqueId": "215"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31874",
+      "url": "https://shinobi-rpg.ovh/2957/p1/shin-akai-kamen.html#Msg31874",
+      "year": -4,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "31959",
+      "url": "https://shinobi-rpg.ovh/2957/p2/shin-akai-kamen.html#Msg31959",
+      "year": -4,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "32080",
+      "url": "https://shinobi-rpg.ovh/2957/p2/shin-akai-kamen.html#Msg32080",
+      "year": -4,
+      "techniqueId": "226"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "32080",
+      "url": "https://shinobi-rpg.ovh/2957/p2/shin-akai-kamen.html#Msg32080",
+      "year": -4,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "32512",
+      "url": "https://shinobi-rpg.ovh/2957/p2/shin-akai-kamen.html#Msg32512",
+      "year": -4,
+      "techniqueId": "220"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Nobuhisa",
+        "profileId": "961"
+      },
+      "message": "32512",
+      "url": "https://shinobi-rpg.ovh/2957/p2/shin-akai-kamen.html#Msg32512",
+      "year": -4,
+      "techniqueId": "231"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "36297",
+      "url": "https://shinobi-rpg.ovh/3337/p1/accomplissement-d-un-kumojin.html#Msg36297",
+      "year": 0,
+      "techniqueId": "465"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "30230",
+      "url": "https://shinobi-rpg.ovh/2847/p1/a-prendre-ou-a-laisser.html#Msg30230",
+      "year": -4,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "30292",
+      "url": "https://shinobi-rpg.ovh/2847/p1/a-prendre-ou-a-laisser.html#Msg30292",
+      "year": -4,
+      "techniqueId": "262"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "30292",
+      "url": "https://shinobi-rpg.ovh/2847/p1/a-prendre-ou-a-laisser.html#Msg30292",
+      "year": -4,
+      "techniqueId": "462"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "30736",
+      "url": "https://shinobi-rpg.ovh/2847/p3/a-prendre-ou-a-laisser.html#Msg30736",
+      "year": -4,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "30736",
+      "url": "https://shinobi-rpg.ovh/2847/p3/a-prendre-ou-a-laisser.html#Msg30736",
+      "year": -4,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "31077",
+      "url": "https://shinobi-rpg.ovh/2847/p4/a-prendre-ou-a-laisser.html#Msg31077",
+      "year": -4,
+      "techniqueId": "465"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "30594",
+      "url": "https://shinobi-rpg.ovh/2506/p1/les-preceptes-oh-et-puis-ta-mere.html#Msg30594",
+      "year": -7,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "28782",
+      "url": "https://shinobi-rpg.ovh/2561/p1/quand-la-guerre-frappe-a-ta-porte.html#Msg28782",
+      "year": -5,
+      "techniqueId": "656"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "28782",
+      "url": "https://shinobi-rpg.ovh/2561/p1/quand-la-guerre-frappe-a-ta-porte.html#Msg28782",
+      "year": -5,
+      "techniqueId": "1226"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "26600",
+      "url": "https://shinobi-rpg.ovh/2474/p1/legion-zerstorungswitterung.html#Msg26600",
+      "year": -5,
+      "techniqueId": "265"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "25463",
+      "url": "https://shinobi-rpg.ovh/2366/p1/des-rencontres-du-bout-du-monde.html#Msg25463",
+      "year": -5,
+      "techniqueId": "465"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "25472",
+      "url": "https://shinobi-rpg.ovh/2366/p1/des-rencontres-du-bout-du-monde.html#Msg25472",
+      "year": -5,
+      "techniqueId": "462"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "25520",
+      "url": "https://shinobi-rpg.ovh/2366/p1/des-rencontres-du-bout-du-monde.html#Msg25520",
+      "year": -5,
+      "techniqueId": "258"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "25520",
+      "url": "https://shinobi-rpg.ovh/2366/p1/des-rencontres-du-bout-du-monde.html#Msg25520",
+      "year": -5,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "26190",
+      "url": "https://shinobi-rpg.ovh/2445/p1/apprendre-a-recevoir-des-coups.html#Msg26190",
+      "year": -5,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "26190",
+      "url": "https://shinobi-rpg.ovh/2445/p1/apprendre-a-recevoir-des-coups.html#Msg26190",
+      "year": -5,
+      "techniqueId": "656"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "25998",
+      "url": "https://shinobi-rpg.ovh/2427/p1/le-premier-d-une-longue-serie.html#Msg25998",
+      "year": -5,
+      "techniqueId": "399"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "26015",
+      "url": "https://shinobi-rpg.ovh/2427/p1/le-premier-d-une-longue-serie.html#Msg26015",
+      "year": -5,
+      "techniqueId": "89"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "26015",
+      "url": "https://shinobi-rpg.ovh/2427/p1/le-premier-d-une-longue-serie.html#Msg26015",
+      "year": -5,
+      "techniqueId": "467"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "26015",
+      "url": "https://shinobi-rpg.ovh/2427/p1/le-premier-d-une-longue-serie.html#Msg26015",
+      "year": -5,
+      "techniqueId": "675"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "26020",
+      "url": "https://shinobi-rpg.ovh/2427/p1/le-premier-d-une-longue-serie.html#Msg26020",
+      "year": -5,
+      "techniqueId": "462"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "26098",
+      "url": "https://shinobi-rpg.ovh/2427/p2/le-premier-d-une-longue-serie.html#Msg26098",
+      "year": -5,
+      "techniqueId": "103"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "25611",
+      "url": "https://shinobi-rpg.ovh/2375/p1/rejoindre-le-nord.html#Msg25611",
+      "year": -5,
+      "techniqueId": "258"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "25611",
+      "url": "https://shinobi-rpg.ovh/2375/p1/rejoindre-le-nord.html#Msg25611",
+      "year": -5,
+      "techniqueId": "263"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "25688",
+      "url": "https://shinobi-rpg.ovh/2375/p3/rejoindre-le-nord.html#Msg25688",
+      "year": -5,
+      "techniqueId": "263"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "25735",
+      "url": "https://shinobi-rpg.ovh/2375/p3/rejoindre-le-nord.html#Msg25735",
+      "year": -5,
+      "techniqueId": "465"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "19322",
+      "url": "https://shinobi-rpg.ovh/1769/p1/en-route-pour-suna.html#Msg19322",
+      "year": -5,
+      "techniqueId": "262"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "19322",
+      "url": "https://shinobi-rpg.ovh/1769/p1/en-route-pour-suna.html#Msg19322",
+      "year": -5,
+      "techniqueId": "675"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "16338",
+      "url": "https://shinobi-rpg.ovh/1458/p1/apprentissage-et-cafard.html#Msg16338",
+      "year": -8,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "16517",
+      "url": "https://shinobi-rpg.ovh/1458/p1/apprentissage-et-cafard.html#Msg16517",
+      "year": -8,
+      "techniqueId": "399"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "16534",
+      "url": "https://shinobi-rpg.ovh/1458/p1/apprentissage-et-cafard.html#Msg16534",
+      "year": -8,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "16534",
+      "url": "https://shinobi-rpg.ovh/1458/p1/apprentissage-et-cafard.html#Msg16534",
+      "year": -8,
+      "techniqueId": "590"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "16560",
+      "url": "https://shinobi-rpg.ovh/1458/p1/apprentissage-et-cafard.html#Msg16560",
+      "year": -8,
+      "techniqueId": "462"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "16660",
+      "url": "https://shinobi-rpg.ovh/1458/p2/apprentissage-et-cafard.html#Msg16660",
+      "year": -8,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "17042",
+      "url": "https://shinobi-rpg.ovh/1458/p3/apprentissage-et-cafard.html#Msg17042",
+      "year": -8,
+      "techniqueId": "262"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "17129",
+      "url": "https://shinobi-rpg.ovh/1458/p3/apprentissage-et-cafard.html#Msg17129",
+      "year": -8,
+      "techniqueId": "262"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "17129",
+      "url": "https://shinobi-rpg.ovh/1458/p3/apprentissage-et-cafard.html#Msg17129",
+      "year": -8,
+      "techniqueId": "769"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "17200",
+      "url": "https://shinobi-rpg.ovh/1458/p3/apprentissage-et-cafard.html#Msg17200",
+      "year": -8,
+      "techniqueId": "262"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "17200",
+      "url": "https://shinobi-rpg.ovh/1458/p3/apprentissage-et-cafard.html#Msg17200",
+      "year": -8,
+      "techniqueId": "399"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "17200",
+      "url": "https://shinobi-rpg.ovh/1458/p3/apprentissage-et-cafard.html#Msg17200",
+      "year": -8,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "17200",
+      "url": "https://shinobi-rpg.ovh/1458/p3/apprentissage-et-cafard.html#Msg17200",
+      "year": -8,
+      "techniqueId": "769"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "13664",
+      "url": "https://shinobi-rpg.ovh/1165/p1/un-kumojin-sous-bonne-couverture.html#Msg13664",
+      "year": -8,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "13664",
+      "url": "https://shinobi-rpg.ovh/1165/p1/un-kumojin-sous-bonne-couverture.html#Msg13664",
+      "year": -8,
+      "techniqueId": "465"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "12058",
+      "url": "https://shinobi-rpg.ovh/984/p1/un-ennemi-sous-bonne-couverture.html#Msg12058",
+      "year": -8,
+      "techniqueId": "92"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "12058",
+      "url": "https://shinobi-rpg.ovh/984/p1/un-ennemi-sous-bonne-couverture.html#Msg12058",
+      "year": -8,
+      "techniqueId": "464"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "12058",
+      "url": "https://shinobi-rpg.ovh/984/p1/un-ennemi-sous-bonne-couverture.html#Msg12058",
+      "year": -8,
+      "techniqueId": "467"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "12058",
+      "url": "https://shinobi-rpg.ovh/984/p1/un-ennemi-sous-bonne-couverture.html#Msg12058",
+      "year": -8,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "11903",
+      "url": "https://shinobi-rpg.ovh/975/p1/des-kumojin-en-terre-inconnue.html#Msg11903",
+      "year": -8,
+      "techniqueId": "580"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "11931",
+      "url": "https://shinobi-rpg.ovh/975/p1/des-kumojin-en-terre-inconnue.html#Msg11931",
+      "year": -8,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "11985",
+      "url": "https://shinobi-rpg.ovh/975/p1/des-kumojin-en-terre-inconnue.html#Msg11985",
+      "year": -8,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "12003",
+      "url": "https://shinobi-rpg.ovh/975/p1/des-kumojin-en-terre-inconnue.html#Msg12003",
+      "year": -8,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "8496",
+      "url": "https://shinobi-rpg.ovh/675/p1/fb-apprenons-a-se-connaitre.html#Msg8496",
+      "year": -12,
+      "techniqueId": "264"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "9198",
+      "url": "https://shinobi-rpg.ovh/675/p1/fb-apprenons-a-se-connaitre.html#Msg9198",
+      "year": -12,
+      "techniqueId": "258"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "9270",
+      "url": "https://shinobi-rpg.ovh/675/p2/fb-apprenons-a-se-connaitre.html#Msg9270",
+      "year": -12,
+      "techniqueId": "89"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "9270",
+      "url": "https://shinobi-rpg.ovh/675/p2/fb-apprenons-a-se-connaitre.html#Msg9270",
+      "year": -12,
+      "techniqueId": "258"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "7242",
+      "url": "https://shinobi-rpg.ovh/597/p1/une-tache-a-accomplir.html#Msg7242",
+      "year": -12,
+      "techniqueId": "465"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Genichi",
+        "profileId": "305"
+      },
+      "message": "6971",
+      "url": "https://shinobi-rpg.ovh/573/p1/rencontre-de-deux-miwaku.html#Msg6971",
+      "year": -12,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38722",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38722",
+      "year": 0,
+      "techniqueId": "101"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38722",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38722",
+      "year": 0,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38722",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38722",
+      "year": 0,
+      "techniqueId": "472"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38722",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38722",
+      "year": 0,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38775",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38775",
+      "year": 0,
+      "techniqueId": "101"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38775",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38775",
+      "year": 0,
+      "techniqueId": "114"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38775",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38775",
+      "year": 0,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38780",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38780",
+      "year": 0,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38780",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38780",
+      "year": 0,
+      "techniqueId": "371"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38780",
+      "url": "https://shinobi-rpg.ovh/3574/p1/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38780",
+      "year": 0,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38865",
+      "url": "https://shinobi-rpg.ovh/3574/p2/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38865",
+      "year": 0,
+      "techniqueId": "114"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38865",
+      "url": "https://shinobi-rpg.ovh/3574/p2/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38865",
+      "year": 0,
+      "techniqueId": "470"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38865",
+      "url": "https://shinobi-rpg.ovh/3574/p2/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38865",
+      "year": 0,
+      "techniqueId": "738"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38865",
+      "url": "https://shinobi-rpg.ovh/3574/p2/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38865",
+      "year": 0,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "38865",
+      "url": "https://shinobi-rpg.ovh/3574/p2/l-amour-le-plus-grand-des-champs-de-bataille.html#Msg38865",
+      "year": 0,
+      "techniqueId": "1207"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "37031",
+      "url": "https://shinobi-rpg.ovh/3418/p1/cache-cache-avec-la-mort.html#Msg37031",
+      "year": 0,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "37036",
+      "url": "https://shinobi-rpg.ovh/3418/p1/cache-cache-avec-la-mort.html#Msg37036",
+      "year": 0,
+      "techniqueId": "112"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "37036",
+      "url": "https://shinobi-rpg.ovh/3418/p1/cache-cache-avec-la-mort.html#Msg37036",
+      "year": 0,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "37036",
+      "url": "https://shinobi-rpg.ovh/3418/p1/cache-cache-avec-la-mort.html#Msg37036",
+      "year": 0,
+      "techniqueId": "1207"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "37036",
+      "url": "https://shinobi-rpg.ovh/3418/p1/cache-cache-avec-la-mort.html#Msg37036",
+      "year": 0,
+      "techniqueId": "1393"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "35228",
+      "url": "https://shinobi-rpg.ovh/3254/p1/maitriser-l-orage.html#Msg35228",
+      "year": -9,
+      "techniqueId": "101"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "35228",
+      "url": "https://shinobi-rpg.ovh/3254/p1/maitriser-l-orage.html#Msg35228",
+      "year": -9,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "35228",
+      "url": "https://shinobi-rpg.ovh/3254/p1/maitriser-l-orage.html#Msg35228",
+      "year": -9,
+      "techniqueId": "1207"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "35439",
+      "url": "https://shinobi-rpg.ovh/3254/p1/maitriser-l-orage.html#Msg35439",
+      "year": -9,
+      "techniqueId": "108"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "35439",
+      "url": "https://shinobi-rpg.ovh/3254/p1/maitriser-l-orage.html#Msg35439",
+      "year": -9,
+      "techniqueId": "738"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34891",
+      "url": "https://shinobi-rpg.ovh/3163/p2/chasse-a-l-homme.html#Msg34891",
+      "year": -4,
+      "techniqueId": "107"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34891",
+      "url": "https://shinobi-rpg.ovh/3163/p2/chasse-a-l-homme.html#Msg34891",
+      "year": -4,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34891",
+      "url": "https://shinobi-rpg.ovh/3163/p2/chasse-a-l-homme.html#Msg34891",
+      "year": -4,
+      "techniqueId": "1207"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34791",
+      "url": "https://shinobi-rpg.ovh/3204/p1/ca-va-pas-etre-de-la-tarte.html#Msg34791",
+      "year": -10,
+      "techniqueId": "108"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34791",
+      "url": "https://shinobi-rpg.ovh/3204/p1/ca-va-pas-etre-de-la-tarte.html#Msg34791",
+      "year": -10,
+      "techniqueId": "1206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34333",
+      "url": "https://shinobi-rpg.ovh/3115/p2/un-soupcon-de-danger.html#Msg34333",
+      "year": -11,
+      "techniqueId": "108"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Shina",
+        "profileId": "1522"
+      },
+      "message": "34435",
+      "url": "https://shinobi-rpg.ovh/3115/p3/un-soupcon-de-danger.html#Msg34435",
+      "year": -11,
+      "techniqueId": "101"
     }
   ],
   "review": []

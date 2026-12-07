@@ -1,0 +1,2015 @@
+{
+  "source": "https://shinobi-rpg.ovh/topics/305",
+  "exportedAt": "2026-12-07T10:44:01.069Z",
+  "topics": 99,
+  "pages": 177,
+  "indexPages": 9,
+  "messages": 1542,
+  "ownMessages": 568,
+  "rawMessageBlocks": 1719,
+  "excludedPaginationBlocks": 177,
+  "exportComplete": false,
+  "exportErrors": 41,
+  "indexAnchorsMissing": [],
+  "sourceInventory": {
+    "indexTopics": 99,
+    "exportedTopics": 99,
+    "distinctMessageIds": 1542,
+    "allFinalIndexAnchorsPresent": true,
+    "liveIndexVerification": "Index individuel et topic 1337 inaccessibles via l'accès web ; comparaison avec l'index incorporé au JSON."
+  },
+  "retrievalErrors": [
+    {
+      "id": "3426",
+      "page": 6,
+      "url": "https://shinobi-rpg.ovh/3426/p6/enigmes-du-desert.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "3341",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/3341/p3/la-rencontre-tant-attendue.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "3281",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/3281/p4/nous-y-sommes-presque.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "3113",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/3113/p3/le-retour-du-nukenin-prodige.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "3093",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/3093/p3/un-ennemi-de-rang-s-sur-les-terres-kumojin.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "3018",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/3018/p4/nos-chemins-se-croisent-de-nouveau.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "2925",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/2925/p4/nasana-es-tu-a-konoha.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "2847",
+      "page": 5,
+      "url": "https://shinobi-rpg.ovh/2847/p5/a-prendre-ou-a-laisser.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "2474",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2474/p3/legion-zerstorungswitterung.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "2366",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2366/p3/des-rencontres-du-bout-du-monde.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "2456",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2456/p3/les-vampires-ces-sales-monstres.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "2445",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2445/p3/apprendre-a-recevoir-des-coups.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "2427",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2427/p3/le-premier-d-une-longue-serie.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "2407",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/2407/p4/l-errant-et-la-voleuse.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "2375",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/2375/p4/rejoindre-le-nord.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "1832",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/1832/p4/nous-devons-continuer.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "1790",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/1790/p4/de-la-boue-des-armes-et-du-sang.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "1752",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/1752/p3/plus-une-eleve.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "1769",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/1769/p3/en-route-pour-suna.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "1761",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/1761/p3/de-retour-sur-les-routes.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "1458",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/1458/p4/apprentissage-et-cafard.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "1382",
+      "page": 6,
+      "url": "https://shinobi-rpg.ovh/1382/p6/une-bataille-en-approche.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "749",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/749/p3/il-fait-chaud-copains-san.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "1339",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/1339/p3/la-guerre-est-fini.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "1250",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/1250/p3/nouveau-depart.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "975",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/975/p3/des-kumojin-en-terre-inconnue.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "961",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/961/p3/des-kumojin-a-suna.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "855",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/855/p3/une-visite-intempestive.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "675",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/675/p3/fb-apprenons-a-se-connaitre.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "671",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/671/p4/un-ami-fortune.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "700",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/700/p3/sejour-a-l-hopital.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "672",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/672/p4/equipe-speciale-en-action.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "656",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/656/p3/fb-bienvenue-dans-mon-empire.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "652",
+      "page": 6,
+      "url": "https://shinobi-rpg.ovh/652/p6/sous-sol-lugubre.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "639",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/639/p3/enquete.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "562",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/562/p3/ceremonie-d-adieu.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "517",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/517/p3/deux-partis-une-discussion.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "501",
+      "page": 5,
+      "url": "https://shinobi-rpg.ovh/501/p5/apprehension-d-une-affinite.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "495",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/495/p3/une-etrange-specialite.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "474",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/474/p3/fb-transmission-du-savoir.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    },
+    {
+      "id": "460",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/460/p3/dtc-entre-kumojins.html",
+      "error": "La page reçue ne correspond pas à la demande.",
+      "note": "Page suivant la dernière page obtenue ; ancre finale présente. Artefact de pagination probable, absence de posts supplémentaires non démontrée."
+    }
+  ],
+  "audit": [
+    {
+      "id": "648",
+      "title": "Rencontre entre petits bouts",
+      "year": null,
+      "flashbackAge": -7,
+      "messages": 8,
+      "ownMessages": 4,
+      "pages": 1,
+      "indexLastMessage": "msg7948",
+      "proof": [
+        "msg7822",
+        "msg7948"
+      ],
+      "contribution": "Enfant élevé à l'écart de ses semblables, Genichi rencontre Shizuka dans un parc lors d'une rare permission de sortir. Il lui confie son prénom mais refuse de retirer son masque, même pour la princesse : le secret relève d'un ordre qu'il ne conçoit pas pouvoir transgresser. Leur jeu et sa peur d'être grondé lorsqu'elle pleure révèlent un enfant derrière l'identité d'assassin. L'âge FB négatif affiché par le forum ne permet pas de dater précisément cette scène.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "472",
+      "title": "Mission périeuse",
+      "year": -13,
+      "flashbackAge": 10,
+      "messages": 4,
+      "ownMessages": 2,
+      "pages": 1,
+      "indexLastMessage": "msg5746",
+      "proof": [
+        "msg5741",
+        "msg5746"
+      ],
+      "contribution": "Masashi lui confie la surveillance discrète de l'équipe du tournoi, particulièrement de Gareki. Repris pour être parti sans en avoir reçu l'autorisation, Genichi renouvelle son serment d'obéissance. L'utilité pour le Raikage est déjà son principal critère de réussite.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "462",
+      "title": "TDC - Voyage jusqu'au tournoi",
+      "year": -13,
+      "flashbackAge": 10,
+      "messages": 9,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg5745",
+      "proof": [
+        "msg5745"
+      ],
+      "contribution": "Il suit le groupe à distance et s'impose un voyage solitaire, fait de privation de sommeil et de nourriture rudimentaire. Cet inconfort est présenté comme normal pour un enfant préparé à agir dans l'ombre, non comme une épreuve nouvelle.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "460",
+      "title": "DTC - Entre Kumojins...",
+      "year": -13,
+      "flashbackAge": 10,
+      "messages": 20,
+      "ownMessages": 2,
+      "pages": 2,
+      "indexLastMessage": "msg6005",
+      "proof": [
+        "msg5774",
+        "msg6005"
+      ],
+      "contribution": "Témoin caché de la confrontation entre Gareki, Hidemi et Buichi, il évalue leurs réactions sans intervenir précipitamment. Lorsque Gareki repart, il choisit de suivre Buichi et son compagnon vers le tournoi, estimant son compatriote capable de se défendre. Le renseignement prime sur l'affrontement.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "474",
+      "title": "[FB] Transmission du savoir",
+      "year": -13,
+      "flashbackAge": 10,
+      "messages": 24,
+      "ownMessages": 12,
+      "pages": 2,
+      "indexLastMessage": "msg6057",
+      "proof": [
+        "msg5766",
+        "msg6057",
+        "msg5852",
+        "msg5923",
+        "msg5928",
+        "msg5999"
+      ],
+      "contribution": "L'Okasan Chihiro, qu'il appelle Mère sans parenté biologique, lui transmet l'histoire des clans et la valeur du savoir. Elle l'invite à distinguer le jugement personnel de l'obéissance. Il souhaite pourtant devenir un assassin et une arme politique, craint de perdre ce statut s'il pense par lui-même et avoue ne se sentir vivant qu'en mission. Il aspire au caméléon capable de s'adapter à tout et reconnaît le vide de sa vie hors service. Cette discussion fonde une contradiction qui persiste jusqu'au désert : les relations qu'il écarte comme des fardeaux sont aussi celles qui peuvent lui donner une raison de vivre.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "495",
+      "title": "Une étrange spécialité...",
+      "year": -13,
+      "flashbackAge": 10,
+      "messages": 23,
+      "ownMessages": 11,
+      "pages": 2,
+      "indexLastMessage": "msg6230",
+      "proof": [
+        "msg6108",
+        "msg6227",
+        "msg6230"
+      ],
+      "contribution": "Hidemi et l'Okasan lui font découvrir les possibilités du polymorphisme Miwaku et du contrôle des bandelettes. Il comprend l'intérêt de l'imitation pour infiltrer l'ennemi, mais aussi la difficulté de reproduire une personne sans perdre son propre sens de l'identité. Ses premiers essais de manipulation des feuilles sont maladroits avant de gagner en finesse. Sa fierté clanique se construit autour de l'utilité militaire plutôt que du rang social.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "452",
+      "title": "TDC - Okami VS Qazea",
+      "year": -13,
+      "flashbackAge": 10,
+      "messages": 49,
+      "ownMessages": 4,
+      "pages": 5,
+      "indexLastMessage": "msg6335",
+      "proof": [
+        "msg6060",
+        "msg6335"
+      ],
+      "contribution": "Il rend compte à Hidemi de la présence de Buichi, de son compagnon et de vampires dans les gradins. Il observe le combat et mémorise les visages utiles à la mission. Sa méthode de conservation des souvenirs, des sculptures en terre gardées dans une pièce fermée, transforme le renseignement en archive personnelle.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "492",
+      "title": "Avant qu'il ne puisse...",
+      "year": -13,
+      "flashbackAge": 10,
+      "messages": 12,
+      "ownMessages": 6,
+      "pages": 1,
+      "indexLastMessage": "msg6337",
+      "proof": [
+        "msg6081",
+        "msg6337"
+      ],
+      "contribution": "Sur ordre de Hidemi, il s'introduit dans un établissement sous une apparence empruntée après avoir neutralisé un serveur. Il observe son sensei mener l'entretien, prêt à intervenir, puis récupère son équipement sans lui montrer son visage. Son initiative reste subordonnée à sa supérieure.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "504",
+      "title": "Retour du tournoi",
+      "year": -13,
+      "flashbackAge": 10,
+      "messages": 2,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg6345",
+      "proof": [
+        "msg6345"
+      ],
+      "contribution": "De retour à Kumo, il exprime sa fierté d'appartenir au village et affirme que l'enfant incapable qu'il était a disparu. Le retour condense son ambition de devenir digne des enseignements reçus.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "501",
+      "title": "Appréhension d'une affinité",
+      "year": -13,
+      "flashbackAge": 10,
+      "messages": 39,
+      "ownMessages": 18,
+      "pages": 4,
+      "indexLastMessage": "msg6525",
+      "proof": [
+        "msg6265",
+        "msg6525"
+      ],
+      "contribution": "Il demande à Hidemi comment développer plusieurs affinités, considérant leur variété comme essentielle à l'imitation et au combat. Il accepte l'exigence d'un apprentissage long, y compris auprès de Buichi, malgré les difficultés. Il termine en poursuivant seul son entraînement et remercie sa sensei pour le temps qu'elle lui consacre. Son ambition de dépasser les limites assignées aux Miwaku ne s'identifie pas encore à une contestation de Kumo.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "517",
+      "title": "Deux partis. Une discussion.",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 17,
+      "ownMessages": 6,
+      "pages": 2,
+      "indexLastMessage": "msg6623",
+      "proof": [
+        "msg6502",
+        "msg6622",
+        "msg6623"
+      ],
+      "contribution": "Lors de leur nouvelle entrevue, l'Okasan lui demande de mieux comprendre ses émotions et sa place. Il lui offre d'abréger ses souffrances, pensant agir avec compassion ; elle l'invite à distinguer ses propres sentiments de ceux d'autrui. Il quitte la discussion troublé, avec l'intention de poursuivre ses recherches. La scène n'établit pas qu'il tue l'Okasan.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "544",
+      "title": "Sélection Chuunin",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 6,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg6836",
+      "proof": [
+        "msg6836"
+      ],
+      "contribution": "Il assiste en retrait à l'évaluation de jeunes genins par Hidemi et se montre peu convaincu par la relève. L'observation du niveau des autres confirme sa tendance à juger chacun selon son aptitude à servir.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "555",
+      "title": "Le prisonnier et l'ombre.",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 3,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg6910",
+      "proof": [
+        "msg6910"
+      ],
+      "contribution": "Il accompagne Hidemi lors d'une entrevue avec Korishou, restant assez loin pour demeurer invisible et assez près pour intervenir. Il n'accorde aucune confiance automatique au prisonnier au motif qu'il est Miwaku.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "562",
+      "title": "Cérémonie d'adieu",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 14,
+      "ownMessages": 1,
+      "pages": 2,
+      "indexLastMessage": "msg7159",
+      "proof": [
+        "msg6969",
+        "msg7159"
+      ],
+      "contribution": "Aux funérailles de l'Okasan, il accomplit le devoir coutumier et s'éclipse sans faire de démonstration de deuil. Il repense pourtant à son offre de mettre fin à ses souffrances et à la larme qu'il avait vue. Le calme extérieur ne clôt pas ses interrogations.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "573",
+      "title": "Rencontre de deux Miwaku",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 11,
+      "ownMessages": 6,
+      "pages": 1,
+      "indexLastMessage": "msg7238",
+      "proof": [
+        "msg6971",
+        "msg7238"
+      ],
+      "contribution": "En quête de réponses après la mort de Chihiro, il rejoint Raiko. Il préfère devenir la pièce maîtresse d'un chef plutôt que défendre la position collective de son clan. Raiko lui propose une lecture de la peur et des ténèbres qui flatte cette disposition. Genichi accepte de lui rendre service : une fidélité parallèle, extérieure à sa hiérarchie, commence à se former.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "597",
+      "title": "Une tâche à accomplir",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 1,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg7242",
+      "proof": [
+        "msg7242"
+      ],
+      "contribution": "À la demande de Raiko, il assassine Miwaku Yuna, ancienne prostituée, lui transmet le message de son commanditaire et fait disparaître le corps par Shoumetsu. Il affirme n'éprouver ni tristesse ni peur, seulement une satisfaction liée à l'accomplissement de la tâche. Le changement de tenue et de masque accompagne cette renaissance qu'il attribue à la découverte de sa noirceur. Le meurtre est une décision effective, non une simple intention.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "639",
+      "title": "Enquête...",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 19,
+      "ownMessages": 9,
+      "pages": 2,
+      "indexLastMessage": "msg7788",
+      "proof": [
+        "msg7716",
+        "msg7786",
+        "msg7788",
+        "msg7722",
+        "msg7754",
+        "msg7761",
+        "msg7775",
+        "msg7780"
+      ],
+      "contribution": "Hidemi vient le confronter au sujet de Yuna. Genichi avoue le meurtre, le plaisir éprouvé et sa peur de ne plus se connaître ; il reconnaît l'influence néfaste de Raiko et réclame l'aide de sa sensei. Il envisage d'éliminer Raiko puis accepte de rendre compte à Masashi et d'assumer la sanction plutôt que déserter. Hidemi l'amène devant le Raikage.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "645",
+      "title": "Jugement pour meurtre!",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 12,
+      "ownMessages": 6,
+      "pages": 1,
+      "indexLastMessage": "msg7896",
+      "proof": [
+        "msg7789",
+        "msg7896",
+        "msg7836",
+        "msg7848",
+        "msg7853",
+        "msg7891"
+      ],
+      "contribution": "À genoux devant Masashi, il reconnaît sa faute et accepte d'avance la mort. Sur demande de Hidemi, il révèle le Shoumetsu et son affinité lumineuse, y compris une limite de la disparition du corps. Masashi lui épargne la vie, l'oblige à se racheter et l'intègre à une équipe secrète. Genichi comprend cette décision comme une dette dont il ne peut se libérer ; la faute se transforme en dépendance accrue à Kumo.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "649",
+      "title": "[FB] Une table ! Je veux une table !",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 12,
+      "ownMessages": 6,
+      "pages": 1,
+      "indexLastMessage": "msg7987",
+      "proof": [
+        "msg7861",
+        "msg7987"
+      ],
+      "contribution": "Au restaurant, il invite Hattori Reiko à partager sa table et dévoile son nom, mais pas ses fonctions. Leur discussion sur les Hattori, les combats et le respect mutuel ouvre une relation distincte de la hiérarchie. Ils conviennent de se revoir.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "652",
+      "title": "Sous-sol lugubre...",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 59,
+      "ownMessages": 26,
+      "pages": 5,
+      "indexLastMessage": "msg8272",
+      "proof": [
+        "msg7897",
+        "msg8271",
+        "msg8272",
+        "msg8222",
+        "msg8245",
+        "msg8254"
+      ],
+      "contribution": "Conduit à l'organisation souterraine, il rencontre Usagi et Red Monkey, surnommé Saru, dont la sensibilité à la lumière devient un enjeu d'expérimentation et d'entraînement. Le Cafard, Gokiburi, découvre aussi la nature de son mal : la purification excessive de son chakra détruit progressivement son organisme. Il cherche comment conserver la puissance sans mourir ; la transformation en vampire est envisagée comme hypothèse et non comme guérison acquise. Le groupe lui offre un espace où son étrangeté n'est plus solitaire.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "656",
+      "title": "[FB] Bienvenue dans mon empire...",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 14,
+      "ownMessages": 7,
+      "pages": 2,
+      "indexLastMessage": "msg8302",
+      "proof": [
+        "msg7995",
+        "msg8302"
+      ],
+      "contribution": "Reiko lui montre son organisation de combats et ils discutent du consentement des combattants, de la puissance et des conflits entre villages. Genichi distingue théorie et pratique, mais défend la possibilité d'une domination qui éviterait de nouvelles guerres. Cette amitié lui permet de débattre d'idées plutôt que simplement recevoir des ordres.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "672",
+      "title": "Equipe spéciale en action",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 34,
+      "ownMessages": 8,
+      "pages": 3,
+      "indexLastMessage": "msg8754",
+      "proof": [
+        "msg8299",
+        "msg8738",
+        "msg8754"
+      ],
+      "contribution": "Avec Usagi et Saru, il participe à la mission contre Shinayaka Choichiro. Il coordonne ses attaques avec le vampire, au prix de blessures et d'une aggravation de ses taches. La mise à mort du vieil homme trouble Saru ; Genichi, lui, la justifie d'abord par l'ordre reçu. Le succès opérationnel ne signifie donc pas que tous partagent la même conception du devoir.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "700",
+      "title": "Séjour à l'hôpital",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 16,
+      "ownMessages": 8,
+      "pages": 2,
+      "indexLastMessage": "msg9008",
+      "proof": [
+        "msg8761",
+        "msg8984",
+        "msg9008"
+      ],
+      "contribution": "Hidemi apprend l'état de sa maladie : plus son chakra devient pur et plus son organisme souffre, notamment lorsqu'il l'utilise. Genichi s'interroge sur ce qu'il transmettrait s'il mourait et demande s'il n'est qu'un pion même à ses yeux. Il réaffirme néanmoins son souhait d'être utile à Kumo jusqu'au bout. Cette conversation révèle simultanément sa peur de disparaître et son besoin d'une fonction.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "699",
+      "title": "Dans la pénombre..",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 13,
+      "ownMessages": 4,
+      "pages": 2,
+      "indexLastMessage": "msg9195",
+      "proof": [
+        "msg8757",
+        "msg9195"
+      ],
+      "contribution": "Il tire les leçons du combat précédent et propose à Saru d'apprendre à agir en symbiose. Il accepte l'entraînement prévu par Usagi et l'idée de tenter ultérieurement une transformation vampirique, malgré l'incertitude. Il veut enseigner au Singe sans gaspiller le chakra dont dépend sa durée de vie.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "728",
+      "title": "Personne n'est à l'abri.",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 13,
+      "ownMessages": 6,
+      "pages": 2,
+      "indexLastMessage": "msg9282",
+      "proof": [
+        "msg9202",
+        "msg9281",
+        "msg9282"
+      ],
+      "contribution": "Hattori Kazuna, sous son masque rouge, le sollicite alors qu'il est hospitalisé. La promesse d'éternité l'intéresse mais il demande une garantie préalable de survie et refuse d'ouvrir la boîte déposée devant lui. Sa curiosité ne se transforme pas ici en allégeance aux Masques rouges.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "671",
+      "title": "Un ami fortuné",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 26,
+      "ownMessages": 13,
+      "pages": 3,
+      "indexLastMessage": "msg9552",
+      "proof": [
+        "msg8275",
+        "msg9536",
+        "msg9552"
+      ],
+      "contribution": "Il confie sa maladie à Reiko et envisage les ressources que sa fortune pourrait mobiliser. Il révèle son visage à cet ami et lui parle de la mort ainsi que des sculptures qu'il conserve. Son souhait qu'une personne connaisse son visage après sa disparition montre une aspiration à être reconnu comme individu, au-delà de son rôle secret.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "675",
+      "title": "[FB] Apprenons à se connaitre",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 18,
+      "ownMessages": 9,
+      "pages": 2,
+      "indexLastMessage": "msg9701",
+      "proof": [
+        "msg8397",
+        "msg9624",
+        "msg9701"
+      ],
+      "contribution": "Il affronte Reiko lors d'un entraînement convenu sans retenue. La lumière et le Doton lui permettent de remporter le duel, mais tous deux se blessent, Genichi subissant notamment le poison et une plaie à l'épaule. Il libère son adversaire et propose de continuer à s'entraîner avec lui : la victoire consolide leur relation plutôt qu'une domination durable.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "749",
+      "title": "Il fait chaud, copains-san !",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 17,
+      "ownMessages": 6,
+      "pages": 2,
+      "indexLastMessage": "msg15357",
+      "proof": [
+        "msg9615",
+        "msg15357"
+      ],
+      "contribution": "Lors d'une mission dans le désert avec Usagi et Saru, il transporte son camarade sensible à la lumière et partage son eau tout en le provoquant. Il use de son imitation pour entrer dans un établissement et découvre un problème de clé et de mot de passe. Le sujet s'arrête pendant la récupération recherchée, sans permettre de lui attribuer seul une réussite finale.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "776",
+      "title": "A l'abri des regards",
+      "year": -12,
+      "flashbackAge": 11,
+      "messages": 12,
+      "ownMessages": 5,
+      "pages": 1,
+      "indexLastMessage": "msg9922",
+      "proof": [
+        "msg9899",
+        "msg9919",
+        "msg9922",
+        "msg9901",
+        "msg9903",
+        "msg9913",
+        "msg9920"
+      ],
+      "contribution": "Il sollicite Saru pour essayer de survivre à la maladie, qui couvre déjà une grande partie de son corps. Il décide d'épuiser son chakra par l'Hikariton afin de mettre à l'épreuve leur hypothèse, malgré les dangers ; Saru accepte à contrecœur : il juge le vampirisme pire que la mort et doute de pouvoir aider son compagnon. Il mord effectivement Genichi (msg9920), avant qu'Usagi n'observe la scène. Le dernier message laisse la survie et le résultat de la transformation en suspens. Des RPs ultérieurs établissent que le processus est finalement contenu, sans faire de la transformation vampirique une certitude.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "861",
+      "title": "Erreur de diagnostic. [FB]",
+      "year": -9,
+      "flashbackAge": 14,
+      "messages": 8,
+      "ownMessages": 4,
+      "pages": 1,
+      "indexLastMessage": "msg11155",
+      "proof": [
+        "msg10652",
+        "msg11155"
+      ],
+      "contribution": "Genichi retrouve Reiko et constate que les taches ne progressent plus, même lorsqu'il pousse son chakra très loin. Il en conclut à tort qu'il n'a jamais été atteint de la maladie du chakra ; dans le désert il reconnaîtra qu'Usagi avait seulement ralenti sa progression, tandis que ses organes étaient atteints et que l'usage du ninjutsu lui causait une douleur extrême. Reiko l'encourage à vivre en dehors des missions. Il reconnaît la pauvreté de sa vie sociale et sa dette envers ceux qui lui ont épargné la mort, tout en réaffirmant son désir de servir.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "959",
+      "title": "Un singe et un Cafard",
+      "year": -9,
+      "flashbackAge": 14,
+      "messages": 25,
+      "ownMessages": 12,
+      "pages": 3,
+      "indexLastMessage": "msg12480",
+      "proof": [
+        "msg11677",
+        "msg12476",
+        "msg12480"
+      ],
+      "contribution": "Le duel d'entraînement avec Saru met en évidence leurs progrès respectifs et les dangers de la lumière. Genichi arrête avant de mettre son ami en danger, le félicite et lui parle de leur éducation différente. Le dialogue de Red fait aussi intervenir Kitaï : cette voix ne doit pas être confondue avec les paroles consciemment assumées par Genichi.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1339",
+      "title": "La guerre est fini",
+      "year": -9,
+      "flashbackAge": 14,
+      "messages": 14,
+      "ownMessages": 7,
+      "pages": 2,
+      "indexLastMessage": "msg15274",
+      "proof": [
+        "msg15137",
+        "msg15273",
+        "msg15274"
+      ],
+      "contribution": "Il revient couvert de sang et raconte à Saru le massacre des Kirijins, y compris de très jeunes combattants. Le plaisir du combat cohabite avec une réflexion sur la différence entre les victimes et Gochiro, cible de la haine de Red. Il ne présente pas alors la mort de ces enfants comme un motif de rupture avec Kumo.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "832",
+      "title": "Départ en mission",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 5,
+      "ownMessages": 2,
+      "pages": 1,
+      "indexLastMessage": "msg10394",
+      "proof": [
+        "msg10337",
+        "msg10370",
+        "msg10394"
+      ],
+      "contribution": "Il retrouve Hidemi pour une nouvelle mission et attribue son ascension à la décision d'une Hattori de former un Miwaku. Leur familiarité contraste avec le respect formel qu'il conserve envers ses ordres.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "844",
+      "title": "Interrogation surprise autour d'un feu",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 4,
+      "ownMessages": 2,
+      "pages": 1,
+      "indexLastMessage": "msg10558",
+      "proof": [
+        "msg10442",
+        "msg10558"
+      ],
+      "contribution": "Hidemi évoque la situation politique et les faiblesses du village. Genichi dit préférer l'exécution à la réflexion politique, décrivant leur duo comme un cerveau et des bras. Il accepte la mission et prend le premier tour de garde.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "855",
+      "title": "Une visite intempestive",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 19,
+      "ownMessages": 7,
+      "pages": 2,
+      "indexLastMessage": "msg11323",
+      "proof": [
+        "msg10570",
+        "msg11320",
+        "msg11323"
+      ],
+      "contribution": "En allant récupérer Chizue avec Hidemi, il découvre la protection de la cité par des civils et s'étonne qu'elle puisse remplacer les ninjas. Face à Borodari, il reste attentif à toute menace et se propose de couvrir la fuite en attirant le danger sur lui. Hidemi privilégie finalement un départ sans affrontement, avec l'enfant.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "925",
+      "title": "Retour de la princesse",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 2,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg11354",
+      "proof": [
+        "msg11332",
+        "msg11354"
+      ],
+      "contribution": "Il revient à Kumo avec Chizue, puis suit les indications d'Hidemi pour la conduire à son père. Le transport de la princesse manifeste un service de protection, distinct des missions d'assassinat.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "930",
+      "title": "Le retour d'une fille",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 8,
+      "ownMessages": 4,
+      "pages": 1,
+      "indexLastMessage": "msg11506",
+      "proof": [
+        "msg11379",
+        "msg11504",
+        "msg11506"
+      ],
+      "contribution": "Il remet Chizue à Masashi et rapporte la rencontre avec Borodari. Le Raikage lui confie ensuite l'enquête sur les hommes à la peau sombre signalés près de Suna et lui demande de constituer un duo discret. Genichi accepte les restrictions de contact et de combat.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "943",
+      "title": "Prépares toi... Nous partons !",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 7,
+      "ownMessages": 4,
+      "pages": 1,
+      "indexLastMessage": "msg11585",
+      "proof": [
+        "msg11505",
+        "msg11585"
+      ],
+      "contribution": "Il choisit Hattori Kokujo pour l'enquête et lui explique les rumeurs concordant avec une ancienne vision Miwaku. Il impose la discrétion, la collecte d'informations et l'interdiction d'affrontement sauf nécessité extrême.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "952",
+      "title": "Le départ",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 8,
+      "ownMessages": 4,
+      "pages": 1,
+      "indexLastMessage": "msg11664",
+      "proof": [
+        "msg11607",
+        "msg11664"
+      ],
+      "contribution": "Sur la route, il expose son expérience de l'extérieur, interroge Kokujo sur ses compétences et choisit un itinéraire exigeant mais adapté à la mission. Il prend le rôle de chef et de formateur de terrain.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "958",
+      "title": "Suite du voyage",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 9,
+      "ownMessages": 4,
+      "pages": 1,
+      "indexLastMessage": "msg11696",
+      "proof": [
+        "msg11668",
+        "msg11695",
+        "msg11696"
+      ],
+      "contribution": "Le duo établit un campement, chasse et répartit les tâches. Genichi insiste sur la nécessité de ne pas prélever plus que nécessaire dans la nature. Cette discipline de survie contraste avec le caractère destructeur de certaines missions.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "961",
+      "title": "Des Kumojin à Suna",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 14,
+      "ownMessages": 7,
+      "pages": 2,
+      "indexLastMessage": "msg11901",
+      "proof": [
+        "msg11700",
+        "msg11893",
+        "msg11901"
+      ],
+      "contribution": "Il interroge des commerçants sur les justiciers qui s'attaquent aux bandits et constate que des civils peuvent se passer des villages militaires. Il y voit un danger pour la place sociale de Kumo et discute avec Kokujo des divisions claniques.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "975",
+      "title": "Des Kumojin en terre inconnue !",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 14,
+      "ownMessages": 5,
+      "pages": 2,
+      "indexLastMessage": "msg12067",
+      "proof": [
+        "msg11903",
+        "msg12003",
+        "msg12067"
+      ],
+      "contribution": "La présence de Kirishitan Risako et l'imprudence de son partenaire l'amènent à improviser. Il endosse le rôle de Noriko, une enfant égarée, afin d'entrer dans le lieu recherché pendant que Kokujo reste caché.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "984",
+      "title": "Un ennemi sous bonne couverture",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 6,
+      "ownMessages": 3,
+      "pages": 1,
+      "indexLastMessage": "msg12069",
+      "proof": [
+        "msg12011",
+        "msg12058",
+        "msg12069"
+      ],
+      "contribution": "Sous les traits de Noriko, il obtient des informations de Risako en exploitant sa bienveillance. Il la neutralise, la rend aveugle et la marque avant de partir, sans la tuer. Sa couverture démontre la puissance du polymorphisme et la violence à laquelle il consent pour préserver le renseignement.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "991",
+      "title": "La fuite de l'ennemi",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 1,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg12071",
+      "proof": [
+        "msg12071"
+      ],
+      "contribution": "Il quitte la demeure en utilisant la confusion provoquée par l'apparence empruntée et rejoint la zone où attend Kokujo. L'urgence est de préserver l'anonymat de Kumo.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "992",
+      "title": "Deux Kumojin en fuite",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 3,
+      "ownMessages": 2,
+      "pages": 1,
+      "indexLastMessage": "msg12101",
+      "proof": [
+        "msg12072",
+        "msg12101"
+      ],
+      "contribution": "Il retrouve son partenaire, lui annonce les informations obtenues et quitte avec lui la forêt. Il transforme la faute initiale de Kokujo en leçon de discrétion, plutôt qu'en motif immédiat de sanction.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "995",
+      "title": "La fuite continue .",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 12,
+      "ownMessages": 6,
+      "pages": 1,
+      "indexLastMessage": "msg12190",
+      "proof": [
+        "msg12106",
+        "msg12190"
+      ],
+      "contribution": "Craignant que les habitants d'un hameau puissent les identifier, il envisage leur élimination. Kokujo s'y oppose ; Genichi accepte une ruse qui permet de laisser vivre les habitants et de détourner les soupçons. Il éprouve une fierté inhabituelle à avoir évité ce massacre. La scène démontre qu'une contradiction argumentée peut encore modifier ses décisions.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "997",
+      "title": "Une rentrée tant attendue .",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 2,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg12195",
+      "proof": [
+        "msg12195"
+      ],
+      "contribution": "Ils rentrent épuisés après environ deux semaines de mission. Genichi rappelle à Kokujo les leçons du voyage et le secret absolu de leur opération.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1000",
+      "title": "Rapport d'une mission top-secrète",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 11,
+      "ownMessages": 6,
+      "pages": 1,
+      "indexLastMessage": "msg12514",
+      "proof": [
+        "msg12196",
+        "msg12514"
+      ],
+      "contribution": "Il confirme à Masashi l'existence du peuple aperçu près du désert et les informations recueillies sur ses activités. Il refuse la gloire et demande seulement à continuer de servir. Le Raikage lui offre une autre mission à proximité de Konoha, qu'il accueille avec enthousiasme.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1045",
+      "title": "Prêt pour la grande aventure !",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 7,
+      "ownMessages": 4,
+      "pages": 1,
+      "indexLastMessage": "msg12764",
+      "proof": [
+        "msg12618",
+        "msg12764"
+      ],
+      "contribution": "Il se présente au Raikage avant son départ et découvre que Masashi compte agir comme son ombre. Il estime ne pas mériter une telle protection, mais se soumet à la décision et part en mission.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1062",
+      "title": "En route pour un nouveau visage",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 1,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg12765",
+      "proof": [
+        "msg12765"
+      ],
+      "contribution": "Il quitte Kumo officiellement pour la mission approuvée par Masashi et envisage le risque de ne jamais revenir. La contemplation du soleil et de la lune donne une dimension introspective à ce départ.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1066",
+      "title": "Konoha... Je me rapproche !",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 1,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg12793",
+      "proof": [
+        "msg12793"
+      ],
+      "contribution": "Il traverse les zones rocheuses en s'orientant grâce aux étoiles, puis se repose à l'abri. Le sujet documente son autonomie en milieu hostile et la continuité de la mission.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1071",
+      "title": "En quête d'un nouveau visage.",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 1,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg12849",
+      "proof": [
+        "msg12849"
+      ],
+      "contribution": "Il traverse les plaines de Kusa en chassant et en évitant les regards. La transition du roc vers la verdure marque son rapprochement de Konoha et la préparation de son infiltration.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1165",
+      "title": "Un Kumojin sous bonne couverture",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 1,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg13664",
+      "proof": [
+        "msg13664"
+      ],
+      "contribution": "Il se présente sous les traits de Kaguya Isao, prétendu survivant de la guerre de Kiri, à la recherche d'un refuge. Il use de son don Miwaku pour faire de l'identité de l'ennemi un instrument d'infiltration. Le sujet n'établit pas à lui seul l'acceptation définitive de sa couverture.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1458",
+      "title": "Apprentissage et cafard",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 36,
+      "ownMessages": 18,
+      "pages": 3,
+      "indexLastMessage": "msg17469",
+      "proof": [
+        "msg16326",
+        "msg17469"
+      ],
+      "contribution": "Chargé par Usagi de former la Caméléon, Soshi, il lui impose une pédagogie brutale faite de corrections physiques, d'humiliation et d'exercices destinés à lui apprendre à résister. Il lui retire le droit de décider des conditions de son entraînement et prétend détruire pour reconstruire. Ses explications sur les erreurs de défense sont réelles, mais ne justifient pas la violence infligée. Il reproduit la logique de fabrication des armes qui a marqué sa propre enfance.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1745",
+      "title": "Aujourd'hui, ca sera plus doux",
+      "year": -8,
+      "flashbackAge": 15,
+      "messages": 8,
+      "ownMessages": 4,
+      "pages": 1,
+      "indexLastMessage": "msg19094",
+      "proof": [
+        "msg19018",
+        "msg19075",
+        "msg19094"
+      ],
+      "contribution": "Il prépare un repas pour Soshi et lui offre une journée hors entraînement. Il distingue le Cafard de Genichi, cite l'enseignement de l'Okasan et invite son élève à ne pas se perdre dans ses masques, tout en la menaçant si elle sombre dans la folie. En découvrant son visage, il est troublé et quitte précipitamment le repas. Le sujet ultérieur Plus une élève relie ce départ à ses interrogations sur ses origines.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1250",
+      "title": "Nouveau départ",
+      "year": -7,
+      "flashbackAge": 16,
+      "messages": 21,
+      "ownMessages": 4,
+      "pages": 2,
+      "indexLastMessage": "msg14419",
+      "proof": [
+        "msg14365",
+        "msg14406",
+        "msg14419"
+      ],
+      "contribution": "Il croise Saru accompagné de Kaguya Inoiya, découvre les changements de son ancien partenaire et s'étonne qu'il sorte sans masque. Il se montre hostile envers la Renarde, mais laisse les deux poursuivre leur route et retourne vers Kumo, qui pourrait avoir besoin de lui.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1257",
+      "title": "Fin de l'invasion",
+      "year": -7,
+      "flashbackAge": 16,
+      "messages": 12,
+      "ownMessages": 6,
+      "pages": 1,
+      "indexLastMessage": "msg14567",
+      "proof": [
+        "msg14410",
+        "msg14567"
+      ],
+      "contribution": "Il participe aux suites de la fuite des Kaguya et reçoit de Hidemi l'ordre de surveiller Kazuna. Il distingue le plaisir de donner la mort de la torture, puis escorte la Hattori jusqu'à sa demeure. Sa discipline n'efface pas sa fascination pour l'efficacité meurtrière.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1285",
+      "title": "Retour de mission",
+      "year": -7,
+      "flashbackAge": 16,
+      "messages": 3,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg14665",
+      "proof": [
+        "msg14662",
+        "msg14665"
+      ],
+      "contribution": "Il rend compte de son échec à retrouver Gareki et Rin, malgré des traces de leurs campements. Il estime leurs chances de survie élevées et propose de reprendre la recherche si Masashi le souhaite. Cette estimation n'est pas une confirmation de leur sort.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1289",
+      "title": "Représaille",
+      "year": -7,
+      "flashbackAge": 16,
+      "messages": 37,
+      "ownMessages": 7,
+      "pages": 4,
+      "indexLastMessage": "msg15001",
+      "proof": [
+        "msg14815",
+        "msg14904",
+        "msg15001"
+      ],
+      "contribution": "Sur ordre de Hidemi, il affronte les Kenketsu, notamment Hatsuharu, et utilise l'Hikariton et ses armes. L'épuisement et ses blessures le font perdre connaissance après avoir reconnu Shizuka, qu'il croyait absente ou morte. Il ignore à cet instant si sa mission est accomplie. Hidemi constate l'échec de l'opération et la perte d'une arme importante.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1324",
+      "title": "Entrevue particulière",
+      "year": -7,
+      "flashbackAge": 16,
+      "messages": 10,
+      "ownMessages": 5,
+      "pages": 1,
+      "indexLastMessage": "msg15441",
+      "proof": [
+        "msg15042",
+        "msg15441"
+      ],
+      "contribution": "Il reprend conscience auprès de Shizuka après le combat, retenu et affaibli. Elle expose la situation qui l'empêche de rentrer sans danger et ses ambitions de conquête. Genichi hésite à agir contre la volonté de Masashi, à qui il doit la vie, tout en refusant d'abandonner la princesse seule. Il reste profondément attaché à Kumo, mais commence à devoir choisir entre deux incarnations de son autorité.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1426",
+      "title": "[FB] La vie secrète d'un cafard",
+      "year": -7,
+      "flashbackAge": 16,
+      "messages": 9,
+      "ownMessages": 4,
+      "pages": 1,
+      "indexLastMessage": "msg16539",
+      "proof": [
+        "msg15998",
+        "msg16531",
+        "msg16539"
+      ],
+      "contribution": "Saru le surprend dans sa demeure ; Genichi interprète d'abord cette surveillance comme une menace. L'incident se transforme en échange moqueur entre anciens partenaires, qui retrouvent leur rivalité sportive et prévoient un autre duel. L'espace privé reste rare et défendu.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1382",
+      "title": "Une bataille en approche",
+      "year": -7,
+      "flashbackAge": 16,
+      "messages": 57,
+      "ownMessages": 8,
+      "pages": 5,
+      "indexLastMessage": "msg16652",
+      "proof": [
+        "msg15654",
+        "msg16320",
+        "msg16652"
+      ],
+      "contribution": "Il affronte le Prince Kenketsu lors d'une bataille collective, exalté par le contraste entre ses ténèbres et la lumière. Il se dépense jusqu'à l'épuisement, se croit mort sous les débris et reprend conscience après l'intervention de Shizuka, qui lui demande de survivre en utilisant Uzume. Il se juge vaincu, tandis que la Prêtresse annonce ensuite la fin du Kenketsu. L'issue collective ne doit pas être attribuée exclusivement à Genichi ; sa survie est en revanche attestée.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2449",
+      "title": "Entre Miwaku",
+      "year": -7,
+      "flashbackAge": 16,
+      "messages": 12,
+      "ownMessages": 6,
+      "pages": 1,
+      "indexLastMessage": "msg26425",
+      "proof": [
+        "msg26196",
+        "msg26421",
+        "msg26425"
+      ],
+      "contribution": "Il rencontre Kazuko, critique ses appuis et sa défense et l'encourage à ne s'engager pour Kumo que si elle en partage réellement la cause. Il rappelle sa propre promesse à l'Okasan, déplore la division des Miwaku et lui montre ses capacités. Il envisage qu'elle puisse ressouder le clan, malgré son pessimisme initial.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2506",
+      "title": "Les préceptes... oh et puis ta mère !",
+      "year": -7,
+      "flashbackAge": 16,
+      "messages": 13,
+      "ownMessages": 6,
+      "pages": 2,
+      "indexLastMessage": "msg30604",
+      "proof": [
+        "msg27284",
+        "msg30594",
+        "msg30604"
+      ],
+      "contribution": "Il croise Nori ivre, l'exhorte à cesser de déshonorer l'Empire et lui dit que lui seul peut donner un autre sens à sa vie. Il le neutralise finalement et le ramène vers la sécurité. La correction est à la fois autoritaire et animée par une volonté de remettre un compatriote sur pied.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1494",
+      "title": "L'auberge des vérités",
+      "year": -6,
+      "flashbackAge": 17,
+      "messages": 4,
+      "ownMessages": 2,
+      "pages": 1,
+      "indexLastMessage": "msg16852",
+      "proof": [
+        "msg16727",
+        "msg16852"
+      ],
+      "contribution": "Shizuka lui annonce son ambition de régner sur Kumo. Genichi choisit de soutenir celle qu'il désigne comme sa seule amie d'enfance, promet de se tenir à ses côtés lors du retour et d'exécuter ses ordres. La fidélité personnelle devient explicitement déterminante sans que son idéal impérial disparaisse.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1681",
+      "title": "Un Empire à conquérir",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 13,
+      "ownMessages": 2,
+      "pages": 2,
+      "indexLastMessage": "msg19355",
+      "proof": [
+        "msg18215",
+        "msg19004",
+        "msg19355"
+      ],
+      "contribution": "Il revient avec Shizuka dans les rapports de force de Kumo et transmet ses demandes à Hidemi et Raiko. Sa présence relie le projet de l'Impératrice à l'ancienne équipe et à la noblesse locale, sans lui conférer la maîtrise des décisions du conseil.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1752",
+      "title": "Plus une élève",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 16,
+      "ownMessages": 8,
+      "pages": 2,
+      "indexLastMessage": "msg19575",
+      "proof": [
+        "msg19096",
+        "msg19575",
+        "msg19309"
+      ],
+      "contribution": "Il retrouve Soshi désormais hors des tunnels et la félicite pour ses progrès. Il condamne la désertion de Saru, puis lui confie avoir reconnu quelque chose de familier dans son visage et soupçonner l'intervention d'Usagi dans les sceaux qui la concernent. Il n'a pas trouvé de preuve concluante et lui demande de ne pas se laisser ronger par cette hypothèse. La relation devient plus horizontale.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1751",
+      "title": "L'impératrice nous convoque",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 9,
+      "ownMessages": 4,
+      "pages": 1,
+      "indexLastMessage": "msg19142",
+      "proof": [
+        "msg19078",
+        "msg19136",
+        "msg19142"
+      ],
+      "contribution": "Shizuka lui confie une mission avec Hattori Kuraso. Genichi jauge les capacités du Hattori et élabore avec lui un itinéraire vers Suna. Leur relation commence dans une hiérarchie de mission plutôt que dans une confiance déjà acquise.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1761",
+      "title": "De retour sur les routes",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 16,
+      "ownMessages": 8,
+      "pages": 2,
+      "indexLastMessage": "msg19257",
+      "proof": [
+        "msg19165",
+        "msg19247",
+        "msg19257"
+      ],
+      "contribution": "Il conseille à Kuraso de se détacher des affaires douteuses de la pègre afin de soutenir le nouveau règne. Il lui laisse préparer une partie du plan et reconnaît ses propres difficultés relationnelles. L'échange montre sa confiance initiale dans la capacité de Shizuka à réformer Kumo.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1769",
+      "title": "En route pour Suna",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 22,
+      "ownMessages": 8,
+      "pages": 2,
+      "indexLastMessage": "msg19373",
+      "proof": [
+        "msg19274",
+        "msg19372",
+        "msg19373"
+      ],
+      "contribution": "Il exige de Kuraso qu'il distingue vie personnelle et mission. Lors de leur rencontre avec Sekken Ran, l'impulsivité de son partenaire les oblige à prendre en charge la jeune femme. Genichi critique les effets de ces violences sur la réputation de Kumo et insiste sur la nécessité de calculer leurs actes.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1786",
+      "title": "En route pour Suna",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 5,
+      "ownMessages": 3,
+      "pages": 1,
+      "indexLastMessage": "msg19503",
+      "proof": [
+        "msg19472",
+        "msg19503"
+      ],
+      "contribution": "Ils reprennent leur périple vers Kusa et Taki, organisent les tours de garde et profitent de la rivière pour récupérer. Le trajet met en évidence l'expérience de Genichi et la relation de commandement qu'il conserve.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1790",
+      "title": "De la boue, des armes et du sang...",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 28,
+      "ownMessages": 8,
+      "pages": 3,
+      "indexLastMessage": "msg19829",
+      "proof": [
+        "msg19573",
+        "msg19784",
+        "msg19829"
+      ],
+      "contribution": "Dans les marécages, ils rencontrent Gaikotsu Rei, Saru et Minashigo Hakai. Genichi confronte son ancien ami à sa désertion et se trouve pris dans un affrontement provoqué par la méfiance mutuelle. Il renonce à achever Saru et choisit de poursuivre avec Kuraso. Red considère que sa liberté lui a coûté un ami. Ce choix déclenche une crise morale plus profonde que la simple réussite militaire.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "1832",
+      "title": "Nous devons continuer",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 31,
+      "ownMessages": 5,
+      "pages": 3,
+      "indexLastMessage": "msg24330",
+      "proof": [
+        "msg19898",
+        "msg20732",
+        "msg24330",
+        "msg19908",
+        "msg19965",
+        "msg20142",
+        "msg20206",
+        "msg20241",
+        "msg20248",
+        "msg21349",
+        "msg21779",
+        "msg23729"
+      ],
+      "contribution": "Genichi reproche à Kuraso son attaque et défend la valeur des années de service de Saru, malgré sa désertion. Après réflexion il expose un plan : ramener la violence à un niveau acceptable en unifiant le Yuukan sous un Empire unique, idéalement Kumo. Kuraso oppose l'impossibilité d'abolir la violence et insiste sur la mission reçue. Genichi envisage également une stratégie de légitimation : faire de Kumo une puissance perçue comme salvatrice, dont les autres pays solliciteraient la protection face à des ennemis communs. Il croit Shizuka éternelle et voit dans cette longévité une réponse aux problèmes de succession ; cette croyance n'est pas une garantie de stabilité. La paix qu'il propose est donc aussi une politique d'hégémonie et de mise en scène du bien. Leur désaccord conduit à l'abandon de Kuraso blessé dans les marécages ; ses propres messages décrivent sa survie, alors que Genichi le croit condamné et porte ensuite la culpabilité de l'avoir laissé pour mort. C'est l'échec de sa conception du devoir, non un rejet immédiat de Kumo, qui ouvre son errance.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2375",
+      "title": "Rejoindre le nord !",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 27,
+      "ownMessages": 14,
+      "pages": 3,
+      "indexLastMessage": "msg25735",
+      "proof": [
+        "msg25412",
+        "msg25735"
+      ],
+      "contribution": "Il rencontre Akaname, un vampire lui proposant une collaboration contre les siens. Il lui expose son projet et teste la confiance possible, mais la rencontre finit par un combat : Genichi tue Akaname après avoir estimé qu'il ne pouvait le laisser conserver une trace de lui. Il conclut qu'il devra désormais dissimuler ses plans plutôt que les exposer directement.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2407",
+      "title": "L'errant et la voleuse",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 32,
+      "ownMessages": 16,
+      "pages": 3,
+      "indexLastMessage": "msg26070",
+      "proof": [
+        "msg25796",
+        "msg26070"
+      ],
+      "contribution": "Sous le nom de Yaru à Aisu, il recueille Nasana après l'avoir surprise en train de voler de la nourriture. Il lui offre à manger et un toit en échange d'un apprentissage exigeant. Il lui explique le chakra, les villages et les affinités, découvre son potentiel et décide de la former. Nasana lui demande de ne pas mourir inutilement ; l'enfant qu'il croit pouvoir utiliser devient une présence auprès de laquelle il s'engage.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2419",
+      "title": "Se découvrir soi-même.",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 2,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg25914",
+      "proof": [
+        "msg25914"
+      ],
+      "contribution": "Il lui impose une épreuve de survie dans un environnement hostile et envisage de revenir si elle ne rentre pas. Sa pédagogie exigeante conserve l'empreinte de sa formation, mais inclut une surveillance et une volonté de préserver ses chances de survivre.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2427",
+      "title": "Le premier d'une longue série...",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 18,
+      "ownMessages": 9,
+      "pages": 2,
+      "indexLastMessage": "msg26159",
+      "proof": [
+        "msg25972",
+        "msg26159"
+      ],
+      "contribution": "Il enseigne la malaxation du chakra et le contrôle de son flux à Nasana, puis l'aide à se concentrer au moyen de son propre chakra. Lorsque l'élève s'évanouit d'épuisement, il la ramène à l'auberge. Il identifie également ses dispositions sensorielles et comprend l'avantage qu'elles représentent pour leur survie.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2445",
+      "title": "Apprendre à recevoir des coups.",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 15,
+      "ownMessages": 7,
+      "pages": 2,
+      "indexLastMessage": "msg26322",
+      "proof": [
+        "msg26158",
+        "msg26313",
+        "msg26322"
+      ],
+      "contribution": "Il lui enseigne la garde, les appuis et la relation entre musculature, chakra et puissance. Lorsqu'il découvre un homme qui frappe sa fille, il le confronte avec violence et transforme la scène en leçon pour Nasana. Sa condamnation de la maltraitance contraste avec la brutalité qu'il a exercée sur Soshi et qu'il continue de considérer comme formatrice.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2456",
+      "title": "Les vampires, ces sales monstres.",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 22,
+      "ownMessages": 8,
+      "pages": 2,
+      "indexLastMessage": "msg26517",
+      "proof": [
+        "msg26256",
+        "msg26517"
+      ],
+      "contribution": "Kenketsu Chiemi lui parle d'une légion de vampires. Genichi refuse de la suivre aveuglément mais considère l'information assez sérieuse pour l'étudier. Il décrit Nasana comme sa famille de substitution et reconnaît que l'attachement contredit sa théorie selon laquelle chacun devrait être sacrifiable. Il garde pour lui l'idée que sa propre mort serait nécessaire à l'aboutissement du projet.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2479",
+      "title": "À la recherche d'une légion",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 3,
+      "ownMessages": 2,
+      "pages": 1,
+      "indexLastMessage": "msg26573",
+      "proof": [
+        "msg26559",
+        "msg26573"
+      ],
+      "contribution": "Il mobilise les capacités sensorielles de Nasana pour repérer les groupes recherchés. Il prend au sérieux la possibilité que les vampires disposent eux aussi de senseurs et modifie son approche en conséquence.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2366",
+      "title": "Des rencontres du bout du monde",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 22,
+      "ownMessages": 8,
+      "pages": 2,
+      "indexLastMessage": "msg26816",
+      "proof": [
+        "msg25297",
+        "msg26014",
+        "msg26816"
+      ],
+      "contribution": "À Aisu, il rencontre Kaguya Shogo et la religieuse Chikara Nagisa. Il refuse de reconnaître immédiatement une origine divine à son Hikariton, qu'il présente comme le résultat d'un entraînement. Il s'intéresse cependant aux implications du récit de Nagisa sur le salut et la paix. Il demande que la lumière ne soit pas exposée publiquement, pour préserver leur sécurité.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2474",
+      "title": "Legion Zerstörungswitterung",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 22,
+      "ownMessages": 6,
+      "pages": 2,
+      "indexLastMessage": "msg27026",
+      "proof": [
+        "msg26600",
+        "msg27026",
+        "msg26642",
+        "msg26661",
+        "msg26955"
+      ],
+      "contribution": "Il détruit une légion de Kenketsu et justifie cette violence par la protection des villages menacés. Nasana, qui avait auparavant souhaité leur mort, lui oppose l'horreur de la destruction de masse et l'interroge sur la cohérence de son projet. Il reconnaît le coût de son enfance sans liberté et s'interroge sur la formation qu'il imposerait à sa fille dans Kumo. Il admet finalement que les villages militaires ont un intérêt économique à la guerre, une remise en question profonde de son projet d'unification militaire.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2534",
+      "title": "La fin d'un Hiver",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 10,
+      "ownMessages": 5,
+      "pages": 1,
+      "indexLastMessage": "msg27372",
+      "proof": [
+        "msg27066",
+        "msg27372"
+      ],
+      "contribution": "Après ces événements, il réfléchit avec Nasana à la possibilité d'entraîner les puissances sur une fausse piste et à l'absence de place des villages militaires dans une paix durable. Il accepte d'envisager la recherche de personnes de son passé et de modifier son apparence trop agressive. L'influence de sa fille dépasse désormais l'apprentissage martial.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2561",
+      "title": "Quand la guerre frappe à ta porte",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 9,
+      "ownMessages": 4,
+      "pages": 1,
+      "indexLastMessage": "msg28782",
+      "proof": [
+        "msg27430",
+        "msg28782"
+      ],
+      "contribution": "À Aisu, Kitto Mira l'aborde en exploitant des renseignements sur sa présence. Lorsqu'elle révèle lui avoir menti et l'avoir retrouvé malgré son isolement, il la neutralise et fuit pour récupérer Nasana. La menace extérieure précipite le départ prévu au printemps.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2662",
+      "title": "La fin d'un doute.",
+      "year": -5,
+      "flashbackAge": 18,
+      "messages": 8,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg28983",
+      "proof": [
+        "msg28983"
+      ],
+      "contribution": "Il rejoint l'auberge en urgence et demande à Nasana de préparer leurs affaires. Il accepte que Nagisa les accompagne à condition qu'elle parte immédiatement. Le groupe quitte Aisu sans pouvoir attendre, sous la pression des risques de traque.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2856",
+      "title": "Un sentiment de trahison ?",
+      "year": -4,
+      "flashbackAge": 19,
+      "messages": 6,
+      "ownMessages": 3,
+      "pages": 1,
+      "indexLastMessage": "msg30624",
+      "proof": [
+        "msg30392",
+        "msg30593",
+        "msg30624"
+      ],
+      "contribution": "Il interroge Nasana sur la manière dont Nagisa a appris son véritable nom. Il accepte l'explication de sa fille, affirme sa confiance envers elle, mais maintient sa méfiance envers la religieuse et la menace de mort s'il estime leur sécurité compromise. Nasana reste attachée à Nagisa, ce qui annonce un conflit entre ses deux figures protectrices.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2831",
+      "title": "Nasana où es tu ?",
+      "year": -4,
+      "flashbackAge": 19,
+      "messages": 10,
+      "ownMessages": 5,
+      "pages": 1,
+      "indexLastMessage": "msg30224",
+      "proof": [
+        "msg30011",
+        "msg30224"
+      ],
+      "contribution": "La disparition de Nasana le plonge dans une colère dirigée contre le monde entier. Nagisa cherche à l'empêcher de céder au désespoir et à la violence ; il lui interdit de considérer l'enfant comme perdue. Sa raison de poursuivre s'est déplacée du projet abstrait de paix vers une personne singulière.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2847",
+      "title": "À prendre ou à laisser.",
+      "year": -4,
+      "flashbackAge": 19,
+      "messages": 45,
+      "ownMessages": 12,
+      "pages": 4,
+      "indexLastMessage": "msg31132",
+      "proof": [
+        "msg30230",
+        "msg31077",
+        "msg31132",
+        "msg30419",
+        "msg30653",
+        "msg30735",
+        "msg30736",
+        "msg30740",
+        "msg30799"
+      ],
+      "contribution": "En cherchant Nasana avec Nagisa, il rencontre Hideaki, Kalia et Rakun au milieu d'une scène de violence. Le récit de la légende de Kuraso lui fait craindre que sa désertion soit révélée et que sa fille soit menacée. Il veut faire taire les témoins ; Nagisa refuse de l'aider à tuer des innocents. Il la tue, alors même qu'elle aimait Nasana, puis souhaite cacher ce meurtre à sa fille. Le dernier message de Nagisa confirme sa mort et son désenchantement religieux. L'amour paternel ne protège donc pas autrui contre la violence de Genichi : il peut même devenir sa justification.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "2925",
+      "title": "Nasana, es-tu à Konoha ?",
+      "year": -4,
+      "flashbackAge": 19,
+      "messages": 32,
+      "ownMessages": 13,
+      "pages": 3,
+      "indexLastMessage": "msg32202",
+      "proof": [
+        "msg31247",
+        "msg32202"
+      ],
+      "contribution": "Après des mois de recherche, il se présente aux abords de Konoha sous son nom d'errance. Chikara Reona et Kirishitan Fumika l'amènent à reconnaître son identité. Il leur explique avoir adopté Nasana, dont les parents sont morts, et négocie une vérification des registres, acceptant d'attendre sous surveillance. Le départ sans avoir retrouvé sa fille l'amène à verser une larme. Il présente des informations sur Nagisa sans révéler son propre rôle dans sa mort.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "3018",
+      "title": "Nos chemins se croisent de nouveau...",
+      "year": -4,
+      "flashbackAge": 19,
+      "messages": 27,
+      "ownMessages": 13,
+      "pages": 3,
+      "indexLastMessage": "msg33362",
+      "proof": [
+        "msg32390",
+        "msg33359",
+        "msg33362",
+        "msg32445",
+        "msg32536",
+        "msg32759",
+        "msg32877",
+        "msg33223",
+        "msg33288",
+        "msg33304",
+        "msg33327"
+      ],
+      "contribution": "Il retrouve Red et lui reproche ses mensonges, la désertion et le coût de leur précédente rencontre. Red lui apprend l'existence d'un remède au vampirisme et la possible survie du Prince sous forme de chakra noir ; Genichi y voit une raison de retourner vers Kumo, malgré la peur de son exécution. Il confie à son ami la recherche et la protection de Nasana et lui demande de lui transmettre son regret et son retour à sa nation. Leur réconciliation n'efface pas leurs désaccords sur Kumo, mais rend de nouveau possible une confiance personnelle.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "3093",
+      "title": "Un ennemi de rang S sur les terres Kumojin",
+      "year": -4,
+      "flashbackAge": 19,
+      "messages": 16,
+      "ownMessages": 8,
+      "pages": 2,
+      "indexLastMessage": "msg33559",
+      "proof": [
+        "msg33370",
+        "msg33536",
+        "msg33559"
+      ],
+      "contribution": "Sur les terres de Kumo, il rencontre Hattori Hiroo et négocie d'être conduit jusqu'à Shizuka. Il accepte les chaînes à l'arrivée, refuse de tuer un compatriote et prépare un bref rapport écrit pour le cas où il serait exécuté avant de parler. La possibilité de mourir de la main de son ancienne autorité lui paraît acceptable.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "3113",
+      "title": "Le retour du Nukenin prodige",
+      "year": -4,
+      "flashbackAge": 19,
+      "messages": 20,
+      "ownMessages": 6,
+      "pages": 2,
+      "indexLastMessage": "msg33848",
+      "proof": [
+        "msg33591",
+        "msg33757",
+        "msg33848",
+        "msg33626",
+        "msg33654",
+        "msg33685",
+        "msg33733",
+        "msg33748",
+        "msg33624",
+        "msg33630",
+        "msg33664"
+      ],
+      "contribution": "Il revient volontairement aux portes de Kumo, où Masashi le menace. Shizuka couvre son retour en présentant sa désertion comme une mission et assume la responsabilité de sa protection politique, sans pouvoir lui garantir la sécurité face à Masashi. Genichi reconnaît avoir fui par honte plutôt que par reniement de l'Empire et expose les informations de Red. Genichi dit avoir vu de ses yeux un homme redevenir humain grâce à un sceau créé par Usagi, tandis que la survie du Prince sous forme de chakra noir lui est rapportée. Il promet de reprendre la Marche sans discuter les ordres. Shizuka veut reprendre la Marche ; selon la Prêtresse, son chakra rare pourrait accélérer ses projets. Elle lui confie une demeure et prévoit de réunir le conseil. Genichi remercie l'Impératrice de lui offrir une nouvelle chance. Le retour constitue un choix assumé mais réactive son ancienne condition d'arme.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "3123",
+      "title": "Abandonné",
+      "year": -4,
+      "flashbackAge": 19,
+      "messages": 11,
+      "ownMessages": 5,
+      "pages": 1,
+      "indexLastMessage": "msg34413",
+      "proof": [
+        "msg33813",
+        "msg34355",
+        "msg34413"
+      ],
+      "contribution": "Il retrouve Soshi et s'excuse de son absence, qu'il reconnaît comme sa propre faute. Il parle de son errance et accepte sa proposition de partager un lieu de vie, même si sa prochaine mission reste incertaine. Soshi éprouve un soulagement réel en entendant ses excuses. Le Cafard autrefois formateur brutal devient ici un ami capable de reconnaître le mal causé.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "3299",
+      "title": "Le plan de l'ombre",
+      "year": -1,
+      "flashbackAge": 22,
+      "messages": 2,
+      "ownMessages": 1,
+      "pages": 1,
+      "indexLastMessage": "msg35893",
+      "proof": [
+        "msg35893"
+      ],
+      "contribution": "Avant l'escorte vers Konoha, Shizuka lui confie une mission secrète sans en informer entièrement l'Okasan. Il doit renouer un lien de la Prêtresse avec les Kitto par l'intermédiaire d'un objet, un mouchoir rouge, remis à un membre susceptible de douter de Konoha. Il affirme que son corps appartient à l'Empire. La mission et ses moyens sont établis ; le fonctionnement du lien reste attribué à Shizuka.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "3213",
+      "title": "Il est temps de partir",
+      "year": -1,
+      "flashbackAge": 22,
+      "messages": 13,
+      "ownMessages": 3,
+      "pages": 2,
+      "indexLastMessage": "msg35094",
+      "proof": [
+        "msg34777",
+        "msg35017",
+        "msg35094"
+      ],
+      "contribution": "Il rejoint Kazuko, Shina et Aïko pour escorter l'Okasan vers Konoha afin qu'elle puisse retrouver sa sœur. Il prévient que son visage et sa réputation sont connus des Konohajins et s'engage à protéger sa supérieure. L'escorte officielle masque la mission parallèle confiée par Shizuka.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "3281",
+      "title": "Nous y sommes presque !",
+      "year": 0,
+      "flashbackAge": 23,
+      "messages": 34,
+      "ownMessages": 6,
+      "pages": 3,
+      "indexLastMessage": "msg35797",
+      "proof": [
+        "msg35506",
+        "msg35797"
+      ],
+      "contribution": "Le groupe rencontre des Konohajins, dont Nami, Jiken, Tensaï, Manjiro et Yushiro. Genichi observe les réactions, s'impatiente devant les discours et dissimule le véritable but de son voyage. Il pense à Nasana et à une force qui l'empêche de se laisser mourir. Le contrôle exercé sur lui l'empêche de remettre l'objet de la Prêtresse ; il songe alors à s'affranchir de son escorte.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "3337",
+      "title": "Accomplissement d'un Kumojin",
+      "year": 0,
+      "flashbackAge": 23,
+      "messages": 3,
+      "ownMessages": 2,
+      "pages": 1,
+      "indexLastMessage": "msg36301",
+      "proof": [
+        "msg36297",
+        "msg36301",
+        "msg36298"
+      ],
+      "contribution": "Désapprouvant la stratégie prévue, il choisit d'assassiner directement le Hokage. Il tue un Konohajin, fait disparaître le corps et prend son apparence, avec Shina et Aïko présentes ; le récit leur attribue des réactions différentes. Tensaï l'interroge sans le démasquer ouvertement et lui demande de prévenir le Hokage. Genichi se méfie mais poursuit son plan. Cette initiative ne doit pas être confondue avec l'ordre initial de Shizuka.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "3341",
+      "title": "La rencontre tant attendue",
+      "year": 0,
+      "flashbackAge": 23,
+      "messages": 23,
+      "ownMessages": 5,
+      "pages": 2,
+      "indexLastMessage": "msg36521",
+      "proof": [
+        "msg36349",
+        "msg36407",
+        "msg36521",
+        "msg36355",
+        "msg36370",
+        "msg36384"
+      ],
+      "contribution": "Sous son identité empruntée, il cherche l'accès au Hokage avec l'aide de Miwaku Kaori, dont il exige des garanties. Il attaque Kimino, qui est prêt à le recevoir et n'est que blessé. Borodari apparaît, Eikichi immobilise les personnes présentes et Jin se téléporte avec Genichi avant que celui-ci puisse réagir. L'assassinat échoue. Le départ de Kimino avec Borodari et les révélations autour de Kaori dépassent ce que Genichi contrôle.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    },
+    {
+      "id": "3426",
+      "title": "Énigmes du Désert",
+      "year": 0,
+      "flashbackAge": 23,
+      "messages": 58,
+      "ownMessages": 8,
+      "pages": 5,
+      "indexLastMessage": "msg38873",
+      "proof": [
+        "msg37147",
+        "msg37658",
+        "msg38873",
+        "msg37272",
+        "msg37576",
+        "msg37577",
+        "msg37588",
+        "msg37201",
+        "msg37243"
+      ],
+      "contribution": "Dans le désert, auprès d'un réseau antique alimenté par l'Hikariton, il affronte les équipes de Konoha et retrouve Nasana. Il participe au projet secret du gouverneur Borodari, dont il partage les objectifs au point de vouloir supprimer l'énergie spirituelle hors de Kumo ; il envisage néanmoins de trahir Borodari et Kimino. Son adhésion est donc tactique et sélective : seul le règne de Shizuka lui paraît légitime. Il provoque Nasana en évoquant sa nouvelle famille, tout en reconnaissant intérieurement qu'il l'aime et que leurs chemins ne sont plus compatibles. Il revendique avoir dépensé une quantité immense de chakra pour le mécanisme et cherche moins à exécuter un ordre qu'à éprouver les progrès de sa fille. Sa narration admet que son propre idéal ne lui suffit plus : il veut sauver Shizuka et reconnaît aimer Nasana. Il demande à celle-ci de le faire disparaître, puis poursuit le combat contre Kimino et les autres. La narration précise que le Chakrasme n'a jamais disparu : les marques extérieures se sont stabilisées, mais la maladie atteint désormais ses organes et l'usage du ninjutsu lui coûte une douleur extrême. L'épuisement l'emporte ; il remercie intérieurement Usagi pour le fūinjutsu qui lui a offert quelques années de vie normale et regrette son amitié avec le Lapin et le Singe. Kimino reconnaît sa supériorité au combat tout en dénonçant son absence de raison de vivre. Nasana l'immobilise par ses papiers et déclenche une série d'explosions, au prix de sa propre intégrité. Dans sa dernière intervention, Genichi comprend qu'elle est prête à s'effacer avec lui. La narration le présente comme un gardien de l'énergie, et non un simple manipulateur, et affirme que le monde serait voué à la destruction sans lui. Cette révélation narrative ouvre une question cosmologique ; elle ne suffit pas à préciser les conséquences exactes de sa disparition. La dernière scène ne tranche pas clairement la question de son consentement initial au geste de Nasana. Il comprend néanmoins ce que sa présence signifie pour lui : « Je comprends. J'ai finalement tout. » Leur interaction aboutit à une sphère de lumière où il anéantit leurs corps, puis à la disparition de leurs cadavres. Cette destruction corporelle est racontée explicitement ; le devenir spirituel et le sens de sa dernière phrase restent ouverts.",
+      "coverage": "Contribution analysée à partir des passages ciblés de Genichi et, pour les scènes structurantes, des réponses des partenaires. Lecture continue de tous les messages non certifiée."
+    }
+  ],
+  "techniques": {
+    "ownDeclarations": 142,
+    "distinctTechniques": 34,
+    "sourcePostsWithDeclarations": 82,
+    "addedObservations": 58,
+    "alreadyPresentObservations": 84,
+    "correctedExisting": 62,
+    "newTechniques": 2,
+    "duplicates": 0,
+    "unresolvedTechniqueIds": 0
+  },
+  "reviewStatus": {
+    "status": "Relecture ciblée et profil confirmé sur dev ; contrôle intégral des messages et build global non certifiés",
+    "sourceCoverage": "Contrôle indépendant depuis l'archive : 99 sujets indexés et exportés, 1542 messages distincts, 568 interventions propres, aucune ancre finale manquante, aucune duplication interne, concordance de l'empreinte d'inventaire par sujet. Les 41 erreurs concernent la page suivant immédiatement la dernière récupérée ; index live non vérifié.",
+    "editorial": "Relecture approfondie des scènes 474, 652, 776, 861, 1832, 2847, 3113 et 3426 ; compléments sur l'hégémonie impériale, le répit du Chakrasme, l'alliance tactique avec Borodari et la dimension cosmologique. Les 99 contributions sont présentes ; la lecture continue des 1542 messages n'est pas certifiée.",
+    "profile": "Portrait 150 × 350 et mini-avatar 100 × 100 fournis lors de la relecture, WebP optimisés, empreintes vérifiées. 74 kg, 186 cm, décès à 31 ans confirmés par la capture. Nindō non renseigné. Âges FB historiques distincts de l'âge au décès.",
+    "tests": "Structure : 12 sections, 99 contributions, 446 occurrences ; aucun RP orphelin. Portraits vérifiés par empreinte. Build global et tests npm non exécutés (DNS GitHub indisponible).",
+    "proofVerification": {
+      "checked": 292,
+      "missing": 0,
+      "note": "Repères antérieurs vérifiés ; nouveaux repères relus dans l'archive."
+    },
+    "relationships": "38 relations, réseau limité à 16 liens structurants pour la lisibilité ; personnages sans fiche conservés en texte.",
+    "chronology": "An 0 conservé par recoupement des RPs communs ; 31 ans au décès selon fiche officielle, 23 ans FB dans 3426. Ne pas déduire une autre date de décès ou un âge de naissance précis de cette différence."
+  }
+}
