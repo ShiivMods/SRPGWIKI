@@ -12,7 +12,7 @@ Les années reposent sur les âges FB et les recoupements des RPs communs, notam
 
 ### I. Apprendre à devenir une ombre
 
-Enfance et formation, an -13 pour les scènes à 10 ans.
+Enfance et formation, vers l'an -13.
 
 Enfant élevé à l'écart de ses semblables, Genichi rencontre Shizuka dans un parc lors d'une rare permission de sortir. Il lui confie son prénom mais refuse de retirer son masque, même pour la princesse : le secret relève d'un ordre qu'il ne conçoit pas pouvoir transgresser. Leur jeu et sa peur d'être grondé lorsqu'elle pleure révèlent un enfant derrière l'identité d'assassin. L'âge FB négatif affiché par le forum ne permet pas de dater précisément cette scène. [Rencontre entre petits bouts](#rp-648)
 
@@ -36,7 +36,7 @@ Il demande à Hidemi comment développer plusieurs affinités, considérant leur
 
 ### II. Le meurtre de Yuna et la naissance du Cafard
 
-An -12, à 11 ans selon les âges FB.
+Vers l'an -12.
 
 Lors de leur nouvelle entrevue, l'Okasan lui demande de mieux comprendre ses émotions et sa place. Il lui offre d'abréger ses souffrances, pensant agir avec compassion ; elle l'invite à distinguer ses propres sentiments de ceux d'autrui. Il quitte la discussion troublé, avec l'intention de poursuivre ses recherches. La scène n'établit pas qu'il tue l'Okasan. [Deux partis. Une discussion](#rp-517)
 
@@ -78,9 +78,9 @@ Il sollicite Saru pour essayer de survivre à la maladie, qui couvre déjà une 
 
 ### III. L'arme accomplie et la transmission du masque
 
-Ans -9 à -8, scènes à 14 et 15 ans.
+Vers les ans -9 à -8.
 
-Genichi retrouve Reiko et constate que la maladie ne progresse plus comme auparavant, même lorsqu'il pousse son chakra très loin. Reiko l'encourage à vivre en dehors des missions. Il reconnaît la pauvreté de sa vie sociale et sa dette envers ceux qui lui ont épargné la mort, tout en réaffirmant son désir de servir. [Erreur de diagnostic](#rp-861)
+Genichi retrouve Reiko et constate que les taches ne progressent plus, même lorsqu'il pousse son chakra très loin. Il en conclut à tort qu'il n'a jamais été atteint de la maladie du chakra ; dans le désert il reconnaîtra qu'Usagi avait seulement ralenti sa progression, tandis que ses organes étaient atteints et que l'usage du ninjutsu lui causait une douleur extrême. Reiko l'encourage à vivre en dehors des missions. Il reconnaît la pauvreté de sa vie sociale et sa dette envers ceux qui lui ont épargné la mort, tout en réaffirmant son désir de servir. [Erreur de diagnostic](#rp-861)
 
 Le duel d'entraînement avec Saru met en évidence leurs progrès respectifs et les dangers de la lumière. Genichi arrête avant de mettre son ami en danger, le félicite et lui parle de leur éducation différente. Le dialogue de Red fait aussi intervenir Kitaï : cette voix ne doit pas être confondue avec les paroles consciemment assumées par Genichi. [Un singe et un Cafard](#rp-959)
 
@@ -134,7 +134,7 @@ Il prépare un repas pour Soshi et lui offre une journée hors entraînement. Il
 
 ### IV. Les guerres de Kumo et le choix de Shizuka
 
-Ans -7 à -6, scènes à 16 et 17 ans.
+Vers les ans -7 à -6.
 
 Il croise Saru accompagné de Kaguya Inoiya, découvre les changements de son ancien partenaire et s'étonne qu'il sorte sans masque. Il se montre hostile envers la Renarde, mais laisse les deux poursuivre leur route et retourne vers Kumo, qui pourrait avoir besoin de lui. [Nouveau départ](#rp-1250)
 
@@ -158,7 +158,7 @@ Shizuka lui annonce son ambition de régner sur Kumo. Genichi choisit de souteni
 
 ### V. La Marche de l'Empire et la rupture
 
-An -5, premières scènes à 18 ans.
+Vers l'an -5, avant l'errance.
 
 Il revient avec Shizuka dans les rapports de force de Kumo et transmet ses demandes à Hidemi et Raiko. Sa présence relie le projet de l'Impératrice à l'ancienne équipe et à la noblesse locale, sans lui conférer la maîtrise des décisions du conseil. [Un Empire à conquérir](#rp-1681)
 
@@ -178,7 +178,7 @@ Genichi reproche à Kuraso son attaque et défend la valeur des années de servi
 
 ### VI. Yaru, Nasana et le prix de la paix
 
-An -5, seconde partie des scènes à 18 ans.
+Vers l'an -5, pendant l'errance.
 
 Il rencontre Akaname, un vampire lui proposant une collaboration contre les siens. Il lui expose son projet et teste la confiance possible, mais la rencontre finit par un combat : Genichi tue Akaname après avoir estimé qu'il ne pouvait le laisser conserver une trace de lui. Il conclut qu'il devra désormais dissimuler ses plans plutôt que les exposer directement. [Rejoindre le nord](#rp-2375)
 
@@ -206,7 +206,7 @@ Il rejoint l'auberge en urgence et demande à Nasana de préparer leurs affaires
 
 ### VII. Le père en quête et le retour du déserteur
 
-An -4, à 19 ans.
+Vers l'an -4.
 
 Il interroge Nasana sur la manière dont Nagisa a appris son véritable nom. Il accepte l'explication de sa fille, affirme sa confiance envers elle, mais maintient sa méfiance envers la religieuse et la menace de mort s'il estime leur sécurité compromise. Nasana reste attachée à Nagisa, ce qui annonce un conflit entre ses deux figures protectrices. [Un sentiment de trahison](#rp-2856)
 
@@ -226,7 +226,7 @@ Il retrouve Soshi et s'excuse de son absence, qu'il reconnaît comme sa propre f
 
 ### VIII. Le dernier service et le désert
 
-Ans -1 et 0, à 22 et 23 ans.
+Vers l'an -1 et l'an 0.
 
 Avant l'escorte vers Konoha, Shizuka lui confie une mission secrète sans en informer entièrement l'Okasan. Il doit renouer un lien de la Prêtresse avec les Kitto par l'intermédiaire d'un objet, un mouchoir rouge, remis à un membre susceptible de douter de Konoha. Il affirme que son corps appartient à l'Empire. La mission et ses moyens sont établis ; le fonctionnement du lien reste attribué à Shizuka. [Le plan de l'ombre](#rp-3299)
 
@@ -238,7 +238,7 @@ Désapprouvant la stratégie prévue, il choisit d'assassiner directement le Hok
 
 Sous son identité empruntée, il cherche l'accès au Hokage avec l'aide de Miwaku Kaori, dont il exige des garanties. Il attaque Kimino, qui est prêt à le recevoir et n'est que blessé. Borodari apparaît, Eikichi immobilise les personnes présentes et Jin se téléporte avec Genichi avant que celui-ci puisse réagir. L'assassinat échoue. Le départ de Kimino avec Borodari et les révélations autour de Kaori dépassent ce que Genichi contrôle. [La rencontre tant attendue](#rp-3341)
 
-Dans le désert, auprès d'un réseau antique alimenté par l'Hikariton, il affronte les équipes de Konoha et retrouve Nasana. Il participe au projet secret du gouverneur Borodari, dont il partage les objectifs au point de vouloir supprimer l'énergie spirituelle hors de Kumo ; il envisage néanmoins de trahir Borodari et Kimino. Son adhésion est donc tactique et sélective : seul le règne de Shizuka lui paraît légitime. Il provoque Nasana en évoquant sa nouvelle famille, tout en reconnaissant intérieurement qu'il l'aime et que leurs chemins ne sont plus compatibles. Il revendique avoir dépensé une quantité immense de chakra pour le mécanisme et cherche moins à exécuter un ordre qu'à éprouver les progrès de sa fille. Sa narration admet que son propre idéal ne lui suffit plus : il veut sauver Shizuka et reconnaît aimer Nasana. Il demande à celle-ci de le faire disparaître, puis poursuit le combat contre Kimino et les autres. L'épuisement et sa maladie réapparaissent ; il remercie intérieurement Usagi pour le fūinjutsu qui lui a offert quelques années de vie normale et regrette son amitié avec le Lapin et le Singe. Kimino reconnaît sa supériorité au combat tout en dénonçant son absence de raison de vivre. Nasana l'immobilise par ses papiers et déclenche une série d'explosions, au prix de sa propre intégrité. Dans sa dernière intervention, Genichi comprend qu'elle est prête à s'effacer avec lui. La narration le présente comme un gardien de l'énergie, et non un simple manipulateur, et affirme que le monde serait voué à la destruction sans lui. Cette révélation narrative ouvre une question cosmologique ; elle ne suffit pas à préciser les conséquences exactes de sa disparition. La dernière scène ne tranche pas clairement la question de son consentement initial au geste de Nasana. Il comprend néanmoins ce que sa présence signifie pour lui : « Je comprends. J'ai finalement tout. » Leur interaction aboutit à une sphère de lumière où il anéantit leurs corps, puis à la disparition de leurs cadavres. Cette destruction corporelle est racontée explicitement ; le devenir spirituel et le sens de sa dernière phrase restent ouverts. [Énigmes du Désert](#rp-3426)
+Dans le désert, auprès d'un réseau antique alimenté par l'Hikariton, il affronte les équipes de Konoha et retrouve Nasana. Il participe au projet secret du gouverneur Borodari, dont il partage les objectifs au point de vouloir supprimer l'énergie spirituelle hors de Kumo ; il envisage néanmoins de trahir Borodari et Kimino. Son adhésion est donc tactique et sélective : seul le règne de Shizuka lui paraît légitime. Il provoque Nasana en évoquant sa nouvelle famille, tout en reconnaissant intérieurement qu'il l'aime et que leurs chemins ne sont plus compatibles. Il revendique avoir dépensé une quantité immense de chakra pour le mécanisme et cherche moins à exécuter un ordre qu'à éprouver les progrès de sa fille. Sa narration admet que son propre idéal ne lui suffit plus : il veut sauver Shizuka et reconnaît aimer Nasana. Il demande à celle-ci de le faire disparaître, puis poursuit le combat contre Kimino et les autres. La narration précise que le Chakrasme n'a jamais disparu : les marques extérieures se sont stabilisées, mais la maladie atteint désormais ses organes et l'usage du ninjutsu lui coûte une douleur extrême. L'épuisement l'emporte ; il remercie intérieurement Usagi pour le fūinjutsu qui lui a offert quelques années de vie normale et regrette son amitié avec le Lapin et le Singe. Kimino reconnaît sa supériorité au combat tout en dénonçant son absence de raison de vivre. Nasana l'immobilise par ses papiers et déclenche une série d'explosions, au prix de sa propre intégrité. Dans sa dernière intervention, Genichi comprend qu'elle est prête à s'effacer avec lui. La narration le présente comme un gardien de l'énergie, et non un simple manipulateur, et affirme que le monde serait voué à la destruction sans lui. Cette révélation narrative ouvre une question cosmologique ; elle ne suffit pas à préciser les conséquences exactes de sa disparition. La dernière scène ne tranche pas clairement la question de son consentement initial au geste de Nasana. Il comprend néanmoins ce que sa présence signifie pour lui : « Je comprends. J'ai finalement tout. » Leur interaction aboutit à une sphère de lumière où il anéantit leurs corps, puis à la disparition de leurs cadavres. Cette destruction corporelle est racontée explicitement ; le devenir spirituel et le sens de sa dernière phrase restent ouverts. [Énigmes du Désert](#rp-3426)
 
 ## Personnalité
 
