@@ -173,3 +173,16 @@ Soma n'est pas simplement un esclave qui devient libre. Son arc montre la diffé
 [[viz:scores]]
 
 La cohérence psychologique, les relations et la complexité morale constituent ses qualités les plus fortes. Le motif du service traverse les scènes domestiques, militaires et affectives, et les rapproche sans réduire le personnage à son statut. La progression vers l'autonomie est convaincante précisément parce qu'elle demeure imparfaite. La répétition de certaines hésitations, les ellipses et les variations d'écriture limitent ponctuellement la force du récit. Son impact sur le lore est significatif surtout à l'échelle de Kumo et du Terrier ; il ne bénéficie d'aucun bonus ou malus lié à la quantité de RPs ou à l'absence de fin.
+
+- **Construction du personnage (9,2/10).** le motif de l'utilité relie la cuisine, la servitude et l'identité de Nezumi.
+- **Cohérence psychologique (9,3/10).** l'affranchissement juridique ne fait pas disparaître les réflexes de dépendance.
+- **Évolution idéologique (8,8/10).** le choix du service progresse, mais l'adhésion à Kumo et la logique instrumentale persistent.
+- **Profondeur psychologique (9,3/10).** estime personnelle, gratitude et besoin de reconnaissance sont différenciés.
+- **Qualité des relations (9,4/10).** Kazuna, Masashi, Usagi, Kazuko et Kioko mettent à l'épreuve des formes différentes de dépendance.
+- **Complexité morale (9,3/10).** reconnaître la dignité de Kazuko tout en contrôlant Kioko expose une contradiction centrale.
+- **Originalité (8,8/10).** la cuisine et le passage au renseignement singularisent un arc d'émancipation.
+- **Symbolisme (9,2/10).** le service et le masque du Rat matérialisent les tensions de l'identité.
+- **Qualité d’écriture (8,6/10).** les hésitations répétées et les ellipses réduisent parfois la force des transitions.
+- **Intégration au lore (8,8/10).** l'esclavage, les Hattori et le Terrier donnent une assise institutionnelle au parcours.
+- **Impact narratif (8,3/10).** les effets attestés concernent principalement son entourage et Kumo.
+- **Construction de l’arc narratif à ce jour (8,9/10).** les étapes de l'affranchissement et de Nezumi se répondent, même si la transmission demeure incertaine.
