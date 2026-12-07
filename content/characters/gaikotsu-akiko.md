@@ -104,7 +104,7 @@ La rencontre avec Maïko, une Minashigo redoutable, fait disparaître la distanc
 
 La confrontation dépasse ses capacités habituelles. Elle est blessée, son Bokken se brise et Daiki demeure en danger. Akiko se remémore la demande de sa mère de cacher son pouvoir et choisit néanmoins d'invoquer des squelettes pour intervenir. Elle présente intérieurement ses excuses à Hinae. L'interdit familial entre ici en conflit direct avec sa volonté de sauver un proche.
 
-Elle finit par dégainer sa véritable lame, un Ninjato qu'elle évite habituellement d'utiliser, et décapite Maïko. Le RP suivant de Daiki et la réaction d'Akiko confirment la mort, au-delà de la formulation conditionnelle HRP de l'offensive. La victoire ne lui apporte aucun soulagement durable. Elle se demande de quel droit elle a décidé de la mort de l'autre et se reproche son incapacité à sauver son adversaire. Daiki la soigne et le retour au village se fait dans un registre amer.
+Elle finit par dégainer sa véritable lame, un Ninjato qu'elle évite habituellement d'utiliser, et décapite Maïko. La réaction ultérieure d'Akiko et celle de Daiki confirment la mort de Maïko. La victoire ne lui apporte aucun soulagement durable. Elle se demande de quel droit elle a décidé de la mort de l'autre et se reproche son incapacité à sauver son adversaire. Daiki la soigne et le retour au village se fait dans un registre amer.
 
 Ce combat marque une fracture : la jeune fille qui désirait protéger les innocents doit admettre que le métier qu'elle a choisi peut l'amener à prendre une vie. La violence de son aura inquiète également Daiki. Le récit ne permet pas de décider que tous ses gestes ont été imposés par Masaru ; précisément, c'est cette incertitude qui va la travailler. [Du sang ou un sort !](#rp-3197)
 
@@ -162,7 +162,7 @@ Le refuge auprès d'Hinae et les liens affectifs qu'Akiko construit lui offrent 
 
 #### Une autre idée de la force
 
-À vingt-quatre ans, Akiko vit sur une petite île où Hinae a trouvé refuge après la chute de Konoha. Les circonstances précises de leur départ et des années intermédiaires ne sont pas racontées dans cet export. Les rêves de devenir Hokage ou cheffe Gaikotsu ont disparu avec le village. Akiko sort la nuit, repère systématiquement des échappatoires et évite d'attirer l'attention. Le monde n'est plus l'espace familier qu'elle pouvait parcourir sous son masque de justicière.
+À vingt-quatre ans, Akiko vit sur une petite île où Hinae a trouvé refuge après la chute de Konoha. Les circonstances précises de leur départ et des années intermédiaires ne sont pas racontées dans les événements connus. Les rêves de devenir Hokage ou cheffe Gaikotsu ont disparu avec le village. Akiko sort la nuit, repère systématiquement des échappatoires et évite d'attirer l'attention. Le monde n'est plus l'espace familier qu'elle pouvait parcourir sous son masque de justicière.
 
 Elle contemple pourtant un modèle qui subsiste : Hinae continue d'accueillir les personnes vulnérables et de leur offrir un abri. Akiko comprend progressivement que la force peut consister à se sacrifier pour les plus faibles. L'idée de devenir une héroïne se transforme en responsabilité réelle, sans public ni récompense.
 
@@ -316,7 +316,7 @@ Akiko observe les phénomènes lumineux associés à Natsumi, mais le don de per
 
 Akiko appartient au clan Gaikotsu. Originaire de Kiri, elle grandit à Konoha auprès d'Hinae. Elle revendique enfant la direction du clan sans obtenir de nomination attestée. Elle devient Genin en observation, participe aux secours et apparaît comme élève d'Eikichi. Les restrictions temporaires liées à sa situation ne constituent pas une preuve d'exclusion définitive de Konoha.
 
-La dernière période se situe après la chute du village. Akiko vit de manière clandestine puis prend la fuite avec Natsumi. L'appartenance Kiri - Konoha - Indépendant est conservée conformément à la fiche fournie. Le surnom Shi no ōjo apparaît dans les interventions et dans les données de profil intégrées aux messages. Aucun nindô officiel n'est inventé.
+La dernière période se situe après la chute du village. Akiko vit de manière clandestine puis prend la fuite avec Natsumi. Son parcours la conduit de Kiri à Konoha, puis à l'indépendance. Elle est aussi connue sous le nom de Shi no ōjo.
 
 ## Symbolisme et construction narrative
 

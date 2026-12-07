@@ -4,7 +4,7 @@ Miwaku Okasan, de son véritable prénom Chihiro, est la matriarche du clan Miwa
 
 Sa maladie donne une urgence à chaque scène. Chihiro doit préparer Asae, apprendre à reconnaître son propre fils Raiko, accomplir une dernière mission auprès des Uzumaki de Konoha, puis transmettre aux jeunes Miwaku les moyens de survivre à l'ordre politique auquel elle-même a contribué. Sa sagesse n'est ni une bonté sans limites ni une omniscience. Elle défend le système hiérarchique de Kumo, participe à une négociation concernant un échange d'êtres humains et accepte parfois la violence au nom du village. Pourtant, elle refuse de réduire les individus à de simples outils et tente de ramener ses protégés à leurs sentiments. Son rapport au pouvoir est ainsi beaucoup plus complexe qu'une simple opposition entre diplomate pacifique et souverains guerriers.
 
-Les archives documentent surtout la fin de sa vie. Elles permettent de reconstruire les grands moments de son parcours et ses souvenirs, mais pas de détailler toutes les décennies antérieures. Le décès à 62 ans est fourni par la fiche du personnage ; les métadonnées des flashbacks indiquent paradoxalement 40 à 42 ans. Les années du récit sont donc recoupées à partir des autres personnages, sans inventer une année de naissance ou corriger arbitrairement l'âge du décès.
+Chihiro meurt à 62 ans. Les décennies qui précèdent ses dernières missions restent en grande partie inconnues.
 
 ## Biographie
 
@@ -234,13 +234,13 @@ Chihiro se décrit comme une mauvaise combattante et affirme lors de la visite d
 
 Elle connaît la métamorphose Miwaku et transmet les enjeux psychologiques de l'infiltration à Genichi. Elle précise qu'elle ne maîtrise pas le jutsu ; Hidemi assure l'instruction technique. Les visions des femmes Miwaku sont évoquées comme héritage collectif, lié dans son discours à la protection des êtres aimés. Chihiro affirme ne plus voir l'avenir avant le dernier voyage. Le présage adressé à Konoha ne suffit donc pas à établir un usage surnaturel effectif.
 
-Son expertise attestée relève de la diplomatie, de la lecture des comportements, de l'organisation d'escortes, de la formation, de la collecte d'informations et des arts de la geisha. Elle préfère la flûte à la harpe et transmet des savoirs culinaires et protocolaires. Les 18 déclarations de techniques recensées dans le JSON appartiennent à Raiko, Sayan, Gekido et Kazami ; elles ne peuvent en aucun cas lui être attribuées.
+Son expertise attestée relève de la diplomatie, de la lecture des comportements, de l'organisation d'escortes, de la formation, de la collecte d'informations et des arts de la geisha. Elle préfère la flûte à la harpe et transmet des savoirs culinaires et protocolaires.
 
 ## Appartenances et fonctions
 
 Miwaku Okasan est le nom de profil ; Chihiro est son véritable prénom, attesté dans sa narration. Le terme Okasan désigne sa fonction de mère du clan et non une identité commune aux différentes matriarches. Elle dirige la maison mère, représente le clan auprès des Hattori et mène des missions diplomatiques pour Kumo. Asae est sa successeure désignée ; Kazuko est une enfant qu'elle rencontre et recommande, et non sa remplaçante immédiate. Elle meurt avant de pouvoir contrôler le devenir de cette succession.
 
-Son nindô n'est pas donné sous la forme d'une citation officielle dans la fiche fournie. Sa philosophie de l'équilibre et de la transmission est documentée, mais ne doit pas être transformée en devise inventée. L'âge de 62 ans au décès, la taille et le poids proviennent des informations communiquées par le joueur.
+Sa philosophie repose sur l'équilibre et la transmission.
 
 ## Symbolisme et construction narrative
 

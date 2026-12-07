@@ -6,7 +6,7 @@ Son éducation est ensuite confiée à Minashigo Gareki, qui lui enseigne la sur
 
 Son amitié avec Tanuki Tiny joue un rôle majeur. Rencontrée alors qu'il vit éloigné de sa famille, elle lui offre un attachement qui ne résulte ni d'une obligation dynastique ni d'un ordre militaire. Elle devient sa compagne de voyage et de combat, et il la décrit finalement comme sa part d'humanité. La relation qu'il noue avec elle n'efface cependant pas l'éducation impériale : Rin peut aimer un Tanuki et considérer simultanément que le peuple Tanuki doit obéir à Kumo.
 
-À la fin de la période documentée, l'héritier est confronté aux infections liées aux Kuromoku, à une guerre contre les Kenketsu et au retour de Masashi après une longue absence. Il est capable de remettre en question certaines décisions de son père tout en continuant à considérer l'héritage impérial comme un honneur. Il doit apprendre que la force nécessaire à la protection ne se mesure pas uniquement à sa capacité de vaincre. L'affiliation actuelle fournie est « Kumo - Inconnu », son âge actuel 24 ans ; le dernier RP de cet export le présente à 16 ans. L'intervalle n'est pas reconstruit.
+À la fin de la période documentée, l'héritier est confronté aux infections liées aux Kuromoku, à une guerre contre les Kenketsu et au retour de Masashi après une longue absence. Il est capable de remettre en question certaines décisions de son père tout en continuant à considérer l'héritage impérial comme un honneur. Il doit apprendre que la force nécessaire à la protection ne se mesure pas uniquement à sa capacité de vaincre. Âgé de 24 ans, Rin demeure lié à son passé kumojin, mais son allégeance actuelle reste inconnue. Il apparaît pour la dernière fois à 16 ans. L'intervalle n'est pas reconstruit.
 
 ## Biographie
 
@@ -208,7 +208,7 @@ Après la débâcle près du fort Aifu, le groupe cherche un lieu de repos. Rin 
 
 Il reproche à son père d'aller aussi loin pour avoir raison. Miwaku Kagero lui demande alors de ne plus laisser leur conflit familial compromettre le groupe. Elle souligne qu'il peut compter sur la présence de son père, contrairement aux autres membres de l'escouade. Elle reconnaît son potentiel, mais lui rappelle qu'ils comptent sur lui. Rin accepte finalement de se reposer et admet que la suite du voyage ne pourra plus se faire sans crainte.
 
-Cette scène réintroduit directement la responsabilité envers ceux qui ne partagent pas son statut. Le fils du Raikage dispose d'une protection que les autres n'ont pas ; sa recherche de reconnaissance et ses reproches à son père peuvent donc exposer ses compagnons à un coût qu'il ne supporte pas seul. Le dernier RP de l'export ne raconte pas la suite de la guerre ni ce que devient Rin après celle-ci. [Les secrets de Ta](#rp-3585)
+Cette scène réintroduit directement la responsabilité envers ceux qui ne partagent pas son statut. Le fils du Raikage dispose d'une protection que les autres n'ont pas ; sa recherche de reconnaissance et ses reproches à son père peuvent donc exposer ses compagnons à un coût qu'il ne supporte pas seul. Le sort de Rin après la guerre demeure inconnu. [Les secrets de Ta](#rp-3585)
 
 ## Personnalité
 
@@ -310,7 +310,7 @@ Rin possède une poche de poison atrophiée. La discussion avec Chizue et l'aveu
 
 La chaleur inhabituelle de son corps apparaît au cours de son apprentissage. Il fait fondre la neige, observe que la graine donnée par Kalia s'est desséchée et décrit ses difficultés à comprendre sa température corporelle. Masashi envisage initialement plusieurs affinités. Les déclarations de De la théorie à la pratique établissent le Shakuton : Shatama no Jutsu et Netsu no Jutsu, stade I, tous deux de rang C. Le premier produit des boules de chaleur qui absorbent de l'eau au contact ; le second enveloppe le corps d'une aura rouge et facilite l'exécution des techniques de cette affinité.
 
-Dans Les murmures de l'ombre protectrice, Masashi décrit deux Kenketsu réduits en cendres au toucher de Rin. Aucun nom de technique personnelle n'est associé à ce passage dans l'export. Le phénomène est donc décrit sans l'assimiler à un jutsu précis ou inventer un stade supérieur.
+Dans Les murmures de l'ombre protectrice, Masashi décrit deux Kenketsu réduits en cendres au toucher de Rin. La nature exacte de cette capacité reste inconnue.
 
 ### Combat, soins et limites
 

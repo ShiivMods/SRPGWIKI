@@ -362,7 +362,7 @@ Ce choix n'est pas une disparition de la loyauté familiale ; il en constitue un
 
 L'inventaire automatisé des déclarations personnelles relève quatre techniques distinctes, pour six occurrences. Dokukumo no Jutsu, technique Hattori de rang C, est déclarée lors de l'entraînement avec Misao et lors du piège de Kazuna. Elle produit un poison gazeux dont l'effet engourdit progressivement le corps. Dans le premier contexte, Shizuka en limite volontairement la portée pour ne pas nuire durablement à son amie.
 
-Rainu no Jutsu (rang B) est déclaré pendant Une nuit de nouvelle lune : elle forme un chien de foudre et tente de se défendre contre Hatsuharu. RaiHamon no Jutsu (rang A) apparaît dans Représaille, lorsqu'elle crée deux masses de Raiton avant son départ avec Genichi. Le corpus ne donne pas une liste exhaustive de toutes les techniques apprises au cours de sa vie ; il atteste les usages déclarés dans les sujets exportés.
+Rainu no Jutsu (rang B) est déclaré pendant Une nuit de nouvelle lune : elle forme un chien de foudre et tente de se défendre contre Hatsuharu. RaiHamon no Jutsu (rang A) apparaît dans Représaille, lorsqu'elle crée deux masses de Raiton avant son départ avec Genichi. 
 
 ### Uzume
 
@@ -370,7 +370,7 @@ Le sabre ancestral Hattori est déclaré dans Une bataille en approche et Un Emp
 
 ### Condition Kenketsu et limites d'attribution
 
-Shizuka parle elle-même de sa nouvelle condition et de la brûlure due au soleil lors d'Entrevue particulière. Le retour de Genichi confirme que le peuple n'est pas au courant de son état réel et que la Prêtresse contrôle la possibilité de le percevoir. Dans Dépit et abdication, les cendres et le dialogue avec la Prêtresse indiquent que la mort du Prince met un terme à son immortalité. Il ne faut pas en déduire une mort instantanée, ni attribuer à Shizuka toutes les techniques du clan Kenketsu : aucune déclaration personnelle de ce type n'apparaît dans l'export.
+Shizuka parle elle-même de sa nouvelle condition et de la brûlure due au soleil lors d'Entrevue particulière. Le retour de Genichi confirme que le peuple n'est pas au courant de son état réel et que la Prêtresse contrôle la possibilité de le percevoir. Dans Dépit et abdication, les cendres et le dialogue avec la Prêtresse indiquent que la mort du Prince met un terme à son immortalité. La perte de son immortalité ne signifie pas qu'elle meurt immédiatement ; l'étendue de ses capacités Kenketsu demeure inconnue.
 
 La modification des valeurs d'un homme dans Une audience en urgence est réalisée par la Prêtresse. Les visions de Kazuko, les pouvoirs lumineux de Genichi et les capacités militaires de Masashi, Reika ou Yūhei sont également distincts de ceux de Shizuka. Sa puissance politique repose largement sur sa capacité à mobiliser des compétences qu'elle ne possède pas personnellement.
 

@@ -350,7 +350,7 @@ Sa compétence la plus constante demeure l'exploitation des informations. Elle i
 
 Hidemi appartient à Kumo et porte le nom Hattori. Elle est présentée comme Chuunin dans le flashback ancien, dont la date demeure incohérente. Elle exerce ensuite pendant de nombreuses années la fonction d'intendante du Raikage. Ses responsabilités documentées couvrent le renseignement, l'attribution des missions, la formation, la surveillance des prisonniers, la diplomatie et des opérations militaires. Elle rend compte à Masashi puis à Shizuka selon les situations.
 
-Dans la dernière scène, elle est appelée ancienne intendante et traqueuse. Elle dispose d'hommes sur un navire et coopère avec l'Empire sous conditions. L'appartenance Kumo est conservée conformément à sa fiche fournie ; aucun changement administratif non documenté n'est ajouté. Son nindô n'est pas renseigné.
+Dans la dernière scène, elle est appelée ancienne intendante et traqueuse. Elle dispose d'hommes sur un navire et coopère avec l'Empire sous conditions. Elle demeure liée à Kumo, sans que cette coopération ponctuelle avec Teikoku constitue un changement d'allégeance.
 
 ## Symbolisme et construction narrative
 
