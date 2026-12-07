@@ -10,7 +10,6 @@ test('années dupliquées rejetées',()=>assert.throws(()=>annual([{year:0,value
 import {execFileSync} from 'node:child_process';
 import {readFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
-import {runInNewContext} from 'node:vm';
 import {editorialSource,renderEditorial,relationsHeader} from './editorial.mjs';
 test('le contenu éditorial est indépendant du personnage et du système',()=>{
  const source='## Résumé\n\nTexte de test.\n\n## Biographie\n\n[[viz:eras]]\n';
