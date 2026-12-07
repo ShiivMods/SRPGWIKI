@@ -354,6 +354,22 @@
       "addedOwn": 0,
       "newTechniques": 2,
       "parseErrors": []
+    },
+    {
+      "name": "Miwaku Law",
+      "mode": "Archives RP JSON fournies — déclarations du compte Law uniquement",
+      "exportedAt": "2026-12-07T10:32:30.124Z",
+      "topics": 36,
+      "pages": 62,
+      "messages": 575,
+      "ownMessages": 208,
+      "indexAnchorsMissing": [],
+      "exportErrors": 16,
+      "exportComplete": false,
+      "ownDeclarations": 28,
+      "addedOwn": 20,
+      "newTechniques": 5,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4535,6 +4551,41 @@
       "name": "Gizoukaisou no Jutsu",
       "rank": "Rang B",
       "description": "Sur une personne consentante ou étant incapable d'exprimer (en combat) son refus, le Uzumaki est capable de créer et d'insérer des souvenirs à l'opposant."
+    },
+    {
+      "id": "332",
+      "category": "Kinton",
+      "name": "Sakyoukai no Jutsu",
+      "rank": "Rang B",
+      "description": "L'utilisateur est capable de générer des lances de métal de taille important (entre 2m et 3m). Elles sortent violemment du sol."
+    },
+    {
+      "id": "338",
+      "category": "Kinton",
+      "name": "Sumitomo no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur est capable de créer un câblage métallique très résistant (in-coupable). \nCette technique nécessite l'activation du Satetsu no Suna."
+    },
+    {
+      "id": "341",
+      "category": "Kinton",
+      "name": "Dangan no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur transforme le sable métallique en petites balles, elles sont de suite envoyées en direction de l'adversaire."
+    },
+    {
+      "id": "1232",
+      "category": "Kenjutsu",
+      "name": "Bandelettes de combat",
+      "rank": "Art ancestral",
+      "description": "Les bandelettes de combat sont fabriquées à partir d'un tissu unique et fabriqué par le clan Miwaku. Celui-ci est particulièrement sensible au Chakra et peut s'allonger ou rétrécir. Ce tissu unique est très apprécié par les combattants du clan. Ce style de combat est transmissible à un non-Miwaku, mais celui-ci exige un apprentissage long. Cette arme débloque de nombreuses techniques en lien."
+    },
+    {
+      "id": "1221",
+      "category": "Bandelettes Miwaku",
+      "name": "Sutorippu janpu no Jutsu",
+      "rank": "Rang C",
+      "description": "L’utilisateur se sert d’une bandelette tirée entre deux points comme tremplin pour se propulser en avant ou vers le haut."
     }
   ],
   "observations": [
@@ -27173,7 +27224,7 @@
       },
       "message": "35221",
       "url": "https://shinobi-rpg.ovh/3216/p2/un-sauvetage-perilleux.html#Msg35221",
-      "year": null,
+      "year": -4,
       "techniqueId": "339"
     },
     {
@@ -27184,7 +27235,7 @@
       },
       "message": "35221",
       "url": "https://shinobi-rpg.ovh/3216/p2/un-sauvetage-perilleux.html#Msg35221",
-      "year": null,
+      "year": -4,
       "techniqueId": "550"
     },
     {
@@ -27195,7 +27246,7 @@
       },
       "message": "35221",
       "url": "https://shinobi-rpg.ovh/3216/p2/un-sauvetage-perilleux.html#Msg35221",
-      "year": null,
+      "year": -4,
       "techniqueId": "565"
     },
     {
@@ -30275,7 +30326,7 @@
       },
       "message": "37023",
       "url": "https://shinobi-rpg.ovh/3391/p1/sauve.html#Msg37023",
-      "year": null,
+      "year": 0,
       "techniqueId": "1401"
     },
     {
@@ -31617,7 +31668,7 @@
       },
       "message": "19296",
       "url": "https://shinobi-rpg.ovh/1457/p1/garderie-ou-convocation.html#Msg19296",
-      "year": null,
+      "year": -5,
       "techniqueId": "109"
     },
     {
@@ -31628,7 +31679,7 @@
       },
       "message": "19442",
       "url": "https://shinobi-rpg.ovh/1457/p1/garderie-ou-convocation.html#Msg19442",
-      "year": null,
+      "year": -5,
       "techniqueId": "565"
     },
     {
@@ -31650,7 +31701,7 @@
       },
       "message": "20207",
       "url": "https://shinobi-rpg.ovh/1457/p1/garderie-ou-convocation.html#Msg20207",
-      "year": null,
+      "year": -5,
       "techniqueId": "565"
     },
     {
@@ -31661,7 +31712,7 @@
       },
       "message": "20207",
       "url": "https://shinobi-rpg.ovh/1457/p1/garderie-ou-convocation.html#Msg20207",
-      "year": null,
+      "year": -5,
       "techniqueId": "566"
     },
     {
@@ -40001,6 +40052,226 @@
       "url": "https://shinobi-rpg.ovh/3152/p2/controleurs-du-son.html#Msg34501",
       "year": -4,
       "techniqueId": "26"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "36675",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36675",
+      "year": 0,
+      "techniqueId": "332"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "36675",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36675",
+      "year": 0,
+      "techniqueId": "338"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "36675",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36675",
+      "year": 0,
+      "techniqueId": "339"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "36712",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36712",
+      "year": 0,
+      "techniqueId": "332"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "36258",
+      "url": "https://shinobi-rpg.ovh/3328/p2/l-enfant-voleur.html#Msg36258",
+      "year": 0,
+      "techniqueId": "338"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "36258",
+      "url": "https://shinobi-rpg.ovh/3328/p2/l-enfant-voleur.html#Msg36258",
+      "year": 0,
+      "techniqueId": "339"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "33387",
+      "url": "https://shinobi-rpg.ovh/3067/p1/nouvelle-acquisition.html#Msg33387",
+      "year": -4,
+      "techniqueId": "338"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "33387",
+      "url": "https://shinobi-rpg.ovh/3067/p1/nouvelle-acquisition.html#Msg33387",
+      "year": -4,
+      "techniqueId": "339"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "33387",
+      "url": "https://shinobi-rpg.ovh/3067/p1/nouvelle-acquisition.html#Msg33387",
+      "year": -4,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "33448",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33448",
+      "year": -4,
+      "techniqueId": "341"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "33448",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33448",
+      "year": -4,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "33479",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33479",
+      "year": -4,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "33479",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33479",
+      "year": -4,
+      "techniqueId": "566"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "33549",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33549",
+      "year": -4,
+      "techniqueId": "1232"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "32656",
+      "url": "https://shinobi-rpg.ovh/3037/p1/trouver-des-allies.html#Msg32656",
+      "year": -4,
+      "techniqueId": "1540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "29712",
+      "url": "https://shinobi-rpg.ovh/2801/p1/une-hattori-mais-bien-sur.html#Msg29712",
+      "year": -4,
+      "techniqueId": "1221"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "29712",
+      "url": "https://shinobi-rpg.ovh/2801/p1/une-hattori-mais-bien-sur.html#Msg29712",
+      "year": -4,
+      "techniqueId": "1232"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "28849",
+      "url": "https://shinobi-rpg.ovh/2705/p1/je-vais-me-les-faire-je-le-jure.html#Msg28849",
+      "year": -5,
+      "techniqueId": "109"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "29060",
+      "url": "https://shinobi-rpg.ovh/2705/p1/je-vais-me-les-faire-je-le-jure.html#Msg29060",
+      "year": -5,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Law",
+        "profileId": "852"
+      },
+      "message": "28327",
+      "url": "https://shinobi-rpg.ovh/2622/p1/l-intrepide-stupidite-de-la-jeunesse.html#Msg28327",
+      "year": -5,
+      "techniqueId": "1225"
     }
   ],
   "review": []

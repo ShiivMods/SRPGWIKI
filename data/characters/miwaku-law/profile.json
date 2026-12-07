@@ -1,0 +1,48 @@
+{
+  "id": "miwaku-law",
+  "name": "Miwaku Law",
+  "aliases": [
+    "L'araignée",
+    "Lewis"
+  ],
+  "sex": "Masculin",
+  "age": "27 ans",
+  "height": "178 cm",
+  "weight": "57 kg",
+  "clan": "Miwaku",
+  "affiliation": "Kumo · Empire Hattori · Désertion déclarée par Hiroo",
+  "postKakuseiCamp": "Inconnu",
+  "role": "Ninja en perfectionnement, employé du O Bar'Hik, agent impérial",
+  "lifeStatus": "Vivant au dernier message personnel ; sort ultérieur non établi",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 36,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/852/Miwaku_Law",
+  "capabilities": [
+    [
+      "Kinton",
+      "Sakyoukai no Jutsu (B), Sumitomo no Jutsu, Satetsu no Suna et Dangan no Jutsu (C), déclarés en RP."
+    ],
+    [
+      "Raiton",
+      "Raisaku no Jutsu (C)."
+    ],
+    [
+      "Miwaku et armes",
+      "Sutorippu janpu no Jutsu et Rianahoippu no Jutsu (C) ; bandelettes de combat, ninjato, maîtrise du shuriken et shuriken camouflé. Bandelettes de combat : art ancestral ; shuriken camouflé : rang B."
+    ],
+    [
+      "Talent",
+      "Méditation salvatrice, déclarée au RP 3391."
+    ],
+    [
+      "Limites",
+      "Allergie au métal attestée dès 1447, vulnérabilité aux poisons et au surmenage."
+    ],
+    [
+      "Évènement",
+      "Cartes informatives (D), déclarées dans le RP 3037, message 32656."
+    ]
+  ],
+  "affiliationNote": "Désertion déclarée par Hiroo vers l'an 0 ; Law affirme rester fidèle à Kumo. Aucun camp post-Kakusei établi."
+}

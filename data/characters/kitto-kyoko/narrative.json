@@ -13,55 +13,172 @@
     "Impact narratif": 9.8,
     "Construction de l’arc narratif à ce jour": 9.6
   },
-  "psychology": [],
+  "psychology": [
+    {
+      "year": -16,
+      "values": {
+        "Culpabilité": 2,
+        "Ouverture affective": 9,
+        "Obsession du devoir": 5,
+        "Espoir personnel": 9
+      }
+    },
+    {
+      "year": -12,
+      "values": {
+        "Culpabilité": 3,
+        "Ouverture affective": 6,
+        "Obsession du devoir": 7,
+        "Espoir personnel": 8
+      }
+    },
+    {
+      "year": -10,
+      "values": {
+        "Culpabilité": 7,
+        "Ouverture affective": 7,
+        "Obsession du devoir": 8,
+        "Espoir personnel": 6
+      }
+    },
+    {
+      "year": -7,
+      "values": {
+        "Culpabilité": 4,
+        "Ouverture affective": 9,
+        "Obsession du devoir": 8,
+        "Espoir personnel": 9
+      }
+    },
+    {
+      "year": -5,
+      "values": {
+        "Culpabilité": 6,
+        "Ouverture affective": 9,
+        "Obsession du devoir": 9,
+        "Espoir personnel": 8
+      }
+    },
+    {
+      "year": -4,
+      "values": {
+        "Culpabilité": 8,
+        "Ouverture affective": 7,
+        "Obsession du devoir": 8,
+        "Espoir personnel": 7
+      }
+    },
+    {
+      "year": -3,
+      "values": {
+        "Culpabilité": 10,
+        "Ouverture affective": 4,
+        "Obsession du devoir": 9,
+        "Espoir personnel": 4
+      }
+    },
+    {
+      "year": -1,
+      "values": {
+        "Culpabilité": 10,
+        "Ouverture affective": 3,
+        "Obsession du devoir": 10,
+        "Espoir personnel": 2
+      }
+    },
+    {
+      "year": 0,
+      "values": {
+        "Culpabilité": 9,
+        "Ouverture affective": 3,
+        "Obsession du devoir": 10,
+        "Espoir personnel": 3
+      }
+    },
+    {
+      "year": 6,
+      "values": {
+        "Culpabilité": 8,
+        "Ouverture affective": 4,
+        "Obsession du devoir": 9,
+        "Espoir personnel": 3
+      }
+    },
+    {
+      "year": 7,
+      "values": {
+        "Culpabilité": 8,
+        "Ouverture affective": 4,
+        "Obsession du devoir": 9,
+        "Espoir personnel": 3
+      }
+    },
+    {
+      "year": 8,
+      "values": {
+        "Culpabilité": 10,
+        "Ouverture affective": 5,
+        "Obsession du devoir": 10,
+        "Espoir personnel": 2
+      }
+    }
+  ],
   "eras": [
     {
       "id": "I",
       "label": "Enfance et héritage familial",
       "period": "Ans -16 à -10",
-      "description": "Transmission du sabre, disparition de Shizure, rencontre de Wattan et premières tensions à Konoha."
+      "description": "Transmission du sabre, disparition de Shizure, rencontre de Wattan et premières tensions à Konoha.",
+      "rps": 4
     },
     {
       "id": "II",
       "label": "Vie à Konoha et formation",
       "period": "Ans -7 à -5",
-      "description": "Formation de genin, rivalités, famille, missions et premières interrogations sur le village."
+      "description": "Formation de genin, rivalités, famille, missions et premières interrogations sur le village.",
+      "rps": 27
     },
     {
       "id": "III",
       "label": "Les derniers mois à Konoha",
       "period": "An -4",
-      "description": "Confrontations avec les Rihatsu, doutes, transmission des savoirs et désertion."
+      "description": "Confrontations avec les Rihatsu, doutes, transmission des savoirs et désertion.",
+      "rps": 17
     },
     {
       "id": "IV",
       "label": "Le désert et Koya",
       "period": "Ans -4 à -3",
-      "description": "Séjour parmi les Rihatsu, rencontre de Minori, exploration des ruines et poursuite par Konoha."
+      "description": "Séjour parmi les Rihatsu, rencontre de Minori, exploration des ruines et poursuite par Konoha.",
+      "rps": 8
     },
     {
       "id": "V",
       "label": "La recherche du sens du chakra",
       "period": "Ans -3 à -1",
-      "description": "Rencontres avec Masashi, deuils et radicalisation de son projet."
+      "description": "Rencontres avec Masashi, deuils et radicalisation de son projet.",
+      "rps": 4
     },
     {
       "id": "VI",
       "label": "Les opérations de Tsuyo",
       "period": "An 0",
-      "description": "Alliance avec Miyuka et Kohana, investigations sur les Minashigo et le chakra."
+      "description": "Alliance avec Miyuka et Kohana, investigations sur les Minashigo et le chakra.",
+      "rps": 11
     },
     {
       "id": "VII",
       "label": "Le service de l’Empire",
       "period": "Ans 6 à 7",
-      "description": "Fonction d’exécutrice, héritage transmis à Kohana et missions personnelles."
+      "description": "Fonction d’exécutrice, héritage transmis à Kohana et missions personnelles.",
+      "rps": 4
     },
     {
       "id": "VIII",
       "label": "Les investigations de l’an 8",
       "period": "An 8",
-      "description": "Recherches sur le Kakusei, retrouvailles, confrontation avec Wattan et découverte de Konohanasakuya."
+      "description": "Recherches sur le Kakusei, retrouvailles, confrontation avec Wattan et découverte de Konohanasakuya.",
+      "rps": 8
     }
   ],
   "diagrams": {
@@ -113,5 +230,56 @@
       ]
     }
   },
-  "scoreProvenance": "Évaluation harmonisée fournie par l’utilisateur, réintégrée à sa demande. Pas une nouvelle notation exhaustive."
+  "scoreProvenance": "Évaluation harmonisée fournie par l’utilisateur, réintégrée à sa demande. Pas une nouvelle notation exhaustive.",
+  "early": [
+    {
+      "year": -16,
+      "values": {
+        "Loyauté envers Konoha": 10,
+        "Recherche de puissance": 5,
+        "Remise en question du système": 0
+      }
+    },
+    {
+      "year": -12,
+      "values": {
+        "Loyauté envers Konoha": 9,
+        "Recherche de puissance": 8,
+        "Remise en question du système": 0
+      }
+    },
+    {
+      "year": -10,
+      "values": {
+        "Loyauté envers Konoha": 8,
+        "Recherche de puissance": 8,
+        "Remise en question du système": 3
+      }
+    },
+    {
+      "year": -7,
+      "values": {
+        "Loyauté envers Konoha": 9,
+        "Recherche de puissance": 8,
+        "Remise en question du système": 3
+      }
+    },
+    {
+      "year": -5,
+      "values": {
+        "Loyauté envers Konoha": 9,
+        "Recherche de puissance": 10,
+        "Remise en question du système": 5
+      }
+    },
+    {
+      "year": -4,
+      "values": {
+        "Loyauté envers Konoha": 2,
+        "Recherche de puissance": 9,
+        "Remise en question du système": 9
+      }
+    }
+  ],
+  "chartSource": "Valeurs entières retranscrites visuellement depuis les captures originales fournies ; les séries superposées sont lues en tenant compte des points visibles."
 }
