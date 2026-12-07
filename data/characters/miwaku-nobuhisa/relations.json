@@ -1,0 +1,550 @@
+{
+  "links": [
+    {
+      "target": "hattori-yuhei",
+      "name": "Hattori Yūhei",
+      "importance": 10,
+      "description": "Frère de cœur, maître initial et fidélité première"
+    },
+    {
+      "target": "hanabi",
+      "name": "Hanabi",
+      "importance": 9.3,
+      "description": "Gouvernante, instructrice et sœur de cœur"
+    },
+    {
+      "target": "miwaku-hidemitsu",
+      "name": "Miwaku Hidemitsu",
+      "importance": 8,
+      "description": "Demi-frère protégé durant l'enfance"
+    },
+    {
+      "target": "hattori-buichi",
+      "name": "Hattori Buichi",
+      "importance": 8,
+      "description": "Père de Yūhei, autorité du manoir et correction"
+    },
+    {
+      "target": "miwaku-azamuku",
+      "name": "Miwaku Azamuku",
+      "importance": 9.4,
+      "description": "Partenaire de renseignement puis rival hostile"
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 9.5,
+      "description": "Rival politique et cible de l'opération contre les cartels"
+    },
+    {
+      "target": "hattori-hosoroshi",
+      "name": "Hattori Hosoroshi",
+      "importance": 8.7,
+      "description": "Enquête puis adversaire lors du sauvetage de Riku"
+    },
+    {
+      "target": "hattori-hotaru",
+      "name": "Hattori Hotaru",
+      "importance": 6.9,
+      "description": "Interlocuteur d'une enquête familiale"
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 7.8,
+      "description": "Future Okasan, rencontre et sollicitude"
+    },
+    {
+      "target": "miwaku-kagero",
+      "name": "Miwaku Kagero",
+      "importance": 8.8,
+      "description": "Médecin et alliée politique contestataire"
+    },
+    {
+      "target": "miwaku-soshi",
+      "name": "Miwaku Soshi",
+      "importance": 8.5,
+      "description": "Alliée opérationnelle contre Raiko"
+    },
+    {
+      "target": "miwaku-iwata",
+      "name": "Miwaku Iwata",
+      "importance": 7.6,
+      "description": "Contact, assistance et projet de réforme"
+    },
+    {
+      "target": "miwaku-law",
+      "name": "Miwaku Law",
+      "importance": 8.3,
+      "description": "Ancien apprenti d'Azamuku, intérêt et intimidation"
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "importance": 6.7,
+      "description": "Rencontre ludique durant une visite familiale"
+    },
+    {
+      "target": "miwaku-shindo",
+      "name": "Miwaku Shindō",
+      "importance": 6.8,
+      "description": "Compagnon de soirée encouragé à s'émanciper"
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 9.1,
+      "description": "Impératrice, commanditaire du projet de guerre"
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 9.3,
+      "description": "Empereur et commanditaire de l'infiltration"
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 8.6,
+      "description": "Alliée temporaire contre Raiko"
+    },
+    {
+      "target": "hattori-riku",
+      "name": "Hattori Riku",
+      "importance": 8,
+      "description": "Idole appréciée, personne recherchée et protégée"
+    },
+    {
+      "target": "kaguya-hayate",
+      "name": "Kaguya Hayate",
+      "importance": 8.3,
+      "description": "Entraîneur puis recruté pour la mission"
+    },
+    {
+      "target": "kaguya-kaiya",
+      "name": "Kaguya Kaiya",
+      "importance": 8.5,
+      "description": "Interlocutrice et collaboratrice sous couverture"
+    },
+    {
+      "target": "kaguya-gin",
+      "name": "Kaguya Gin",
+      "importance": 7.5,
+      "description": "Libéré pour la couverture des Masques rouges"
+    },
+    {
+      "target": "kaguya-kyota",
+      "name": "Kaguya Kyōta",
+      "importance": 7.8,
+      "description": "Contact médical et professionnel"
+    },
+    {
+      "target": "kaguya-inoiya",
+      "name": "Kaguya Inoiya",
+      "importance": 8.1,
+      "description": "Identité incarnée lors de l'infiltration"
+    },
+    {
+      "target": "kaguya-emi",
+      "name": "Kaguya Emi",
+      "importance": 8.7,
+      "description": "Cible surveillée durant la guerre"
+    },
+    {
+      "target": "hattori-ecchi",
+      "name": "Hattori Ecchi",
+      "importance": 7,
+      "description": "Alternative économique à Raiko"
+    },
+    {
+      "target": "hattori-satoko",
+      "name": "Hattori Satoko",
+      "importance": 7.1,
+      "description": "Musicienne et interlocutrice sur Ahen"
+    },
+    {
+      "target": "shinayaka-sensyu",
+      "name": "Shinayaka Sensyu",
+      "importance": 6.2,
+      "description": "Assistance dans une altercation"
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille et transmission",
+      "targets": [
+        "hattori-yuhei",
+        "hanabi",
+        "miwaku-hidemitsu",
+        "hattori-buichi"
+      ]
+    },
+    {
+      "label": "Rivalités et menaces",
+      "targets": [
+        "miwaku-azamuku",
+        "miwaku-raiko",
+        "hattori-hosoroshi",
+        "hattori-hotaru"
+      ]
+    },
+    {
+      "label": "Clan Miwaku",
+      "targets": [
+        "miwaku-kazuko",
+        "miwaku-kagero",
+        "miwaku-soshi",
+        "miwaku-iwata",
+        "miwaku-law",
+        "miwaku-kohana",
+        "miwaku-shindo"
+      ]
+    },
+    {
+      "label": "Empire et missions",
+      "targets": [
+        "hattori-shizuka",
+        "hattori-masashi",
+        "hattori-hidemi",
+        "hattori-riku"
+      ]
+    },
+    {
+      "label": "Kaguya et infiltration",
+      "targets": [
+        "kaguya-hayate",
+        "kaguya-kaiya",
+        "kaguya-gin",
+        "kaguya-kyota",
+        "kaguya-inoiya",
+        "kaguya-emi"
+      ]
+    },
+    {
+      "label": "Contacts et sociabilité",
+      "targets": [
+        "hattori-ecchi",
+        "hattori-satoko",
+        "shinayaka-sensyu"
+      ]
+    }
+  ],
+  "network": {
+    "center": {
+      "id": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa"
+    },
+    "nodes": [
+      {
+        "id": "hattori-yuhei",
+        "label": "Hattori Yūhei",
+        "group": "Famille et transmission",
+        "importance": 10
+      },
+      {
+        "id": "hanabi",
+        "label": "Hanabi",
+        "group": "Famille et transmission",
+        "importance": 9.3
+      },
+      {
+        "id": "miwaku-hidemitsu",
+        "label": "Miwaku Hidemitsu",
+        "group": "Famille et transmission",
+        "importance": 8
+      },
+      {
+        "id": "hattori-buichi",
+        "label": "Hattori Buichi",
+        "group": "Famille et transmission",
+        "importance": 8
+      },
+      {
+        "id": "miwaku-azamuku",
+        "label": "Miwaku Azamuku",
+        "group": "Rivalités et menaces",
+        "importance": 9.4
+      },
+      {
+        "id": "miwaku-raiko",
+        "label": "Miwaku Raiko",
+        "group": "Rivalités et menaces",
+        "importance": 9.5
+      },
+      {
+        "id": "hattori-hosoroshi",
+        "label": "Hattori Hosoroshi",
+        "group": "Rivalités et menaces",
+        "importance": 8.7
+      },
+      {
+        "id": "hattori-hotaru",
+        "label": "Hattori Hotaru",
+        "group": "Rivalités et menaces",
+        "importance": 6.9
+      },
+      {
+        "id": "miwaku-kazuko",
+        "label": "Miwaku Kazuko",
+        "group": "Clan Miwaku",
+        "importance": 7.8
+      },
+      {
+        "id": "miwaku-kagero",
+        "label": "Miwaku Kagero",
+        "group": "Clan Miwaku",
+        "importance": 8.8
+      },
+      {
+        "id": "miwaku-soshi",
+        "label": "Miwaku Soshi",
+        "group": "Clan Miwaku",
+        "importance": 8.5
+      },
+      {
+        "id": "miwaku-iwata",
+        "label": "Miwaku Iwata",
+        "group": "Clan Miwaku",
+        "importance": 7.6
+      },
+      {
+        "id": "miwaku-law",
+        "label": "Miwaku Law",
+        "group": "Clan Miwaku",
+        "importance": 8.3
+      },
+      {
+        "id": "miwaku-kohana",
+        "label": "Miwaku Kohana",
+        "group": "Clan Miwaku",
+        "importance": 6.7
+      },
+      {
+        "id": "miwaku-shindo",
+        "label": "Miwaku Shindō",
+        "group": "Clan Miwaku",
+        "importance": 6.8
+      },
+      {
+        "id": "hattori-shizuka",
+        "label": "Hattori Shizuka",
+        "group": "Empire et missions",
+        "importance": 9.1
+      },
+      {
+        "id": "hattori-masashi",
+        "label": "Hattori Masashi",
+        "group": "Empire et missions",
+        "importance": 9.3
+      },
+      {
+        "id": "hattori-hidemi",
+        "label": "Hattori Hidemi",
+        "group": "Empire et missions",
+        "importance": 8.6
+      },
+      {
+        "id": "hattori-riku",
+        "label": "Hattori Riku",
+        "group": "Empire et missions",
+        "importance": 8
+      },
+      {
+        "id": "kaguya-hayate",
+        "label": "Kaguya Hayate",
+        "group": "Kaguya et infiltration",
+        "importance": 8.3
+      },
+      {
+        "id": "kaguya-kaiya",
+        "label": "Kaguya Kaiya",
+        "group": "Kaguya et infiltration",
+        "importance": 8.5
+      },
+      {
+        "id": "kaguya-gin",
+        "label": "Kaguya Gin",
+        "group": "Kaguya et infiltration",
+        "importance": 7.5
+      },
+      {
+        "id": "kaguya-kyota",
+        "label": "Kaguya Kyōta",
+        "group": "Kaguya et infiltration",
+        "importance": 7.8
+      },
+      {
+        "id": "kaguya-inoiya",
+        "label": "Kaguya Inoiya",
+        "group": "Kaguya et infiltration",
+        "importance": 8.1
+      },
+      {
+        "id": "kaguya-emi",
+        "label": "Kaguya Emi",
+        "group": "Kaguya et infiltration",
+        "importance": 8.7
+      },
+      {
+        "id": "hattori-ecchi",
+        "label": "Hattori Ecchi",
+        "group": "Contacts et sociabilité",
+        "importance": 7
+      },
+      {
+        "id": "hattori-satoko",
+        "label": "Hattori Satoko",
+        "group": "Contacts et sociabilité",
+        "importance": 7.1
+      },
+      {
+        "id": "shinayaka-sensyu",
+        "label": "Shinayaka Sensyu",
+        "group": "Contacts et sociabilité",
+        "importance": 6.2
+      }
+    ],
+    "edges": [
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "hattori-yuhei",
+        "weight": 10
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "hanabi",
+        "weight": 9.3
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "miwaku-hidemitsu",
+        "weight": 8
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "hattori-buichi",
+        "weight": 8
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "miwaku-azamuku",
+        "weight": 9.4
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "miwaku-raiko",
+        "weight": 9.5
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "hattori-hosoroshi",
+        "weight": 8.7
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "hattori-hotaru",
+        "weight": 6.9
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "miwaku-kazuko",
+        "weight": 7.8
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "miwaku-kagero",
+        "weight": 8.8
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "miwaku-soshi",
+        "weight": 8.5
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "miwaku-iwata",
+        "weight": 7.6
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "miwaku-law",
+        "weight": 8.3
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "miwaku-kohana",
+        "weight": 6.7
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "miwaku-shindo",
+        "weight": 6.8
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "hattori-shizuka",
+        "weight": 9.1
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "hattori-masashi",
+        "weight": 9.3
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "hattori-hidemi",
+        "weight": 8.6
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "hattori-riku",
+        "weight": 8
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "kaguya-hayate",
+        "weight": 8.3
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "kaguya-kaiya",
+        "weight": 8.5
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "kaguya-gin",
+        "weight": 7.5
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "kaguya-kyota",
+        "weight": 7.8
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "kaguya-inoiya",
+        "weight": 8.1
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "kaguya-emi",
+        "weight": 8.7
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "hattori-ecchi",
+        "weight": 7
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "hattori-satoko",
+        "weight": 7.1
+      },
+      {
+        "source": "miwaku-nobuhisa",
+        "target": "shinayaka-sensyu",
+        "weight": 6.2
+      }
+    ]
+  }
+}
