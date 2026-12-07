@@ -1,0 +1,81 @@
+{
+  "topics": 6,
+  "pages": 6,
+  "messages": 47,
+  "authoredMessages": 41,
+  "ownMessages": 17,
+  "ownNarrativeMessages": 17,
+  "exportComplete": true,
+  "exportErrors": 0,
+  "indexAnchorsMissing": [],
+  "exportedAt": "2026-12-07T05:42:07.736Z",
+  "scope": "Six sujets et six ancrages retrouvés sur une page d'index ; six champs de prévisualisation vides exclus des messages narratifs. Aucun sujet manquant dans l'index capturé.",
+  "audit": [
+    {
+      "id": "1583",
+      "title": "L'entrainement Unificateur",
+      "year": -6,
+      "era": "I",
+      "pages": 1,
+      "messages": 6,
+      "ownMessages": 1,
+      "exportErrors": 0,
+      "contribution": "Sur la route de Kumo, Ayaki annonce avoir terminé son pèlerinage et son apprentissage. Il voyage avec la lettre de son maître, dit avoir renoncé au superflu et se définit comme une arme du Raikage. Il rejoint Hattori Nadir après le départ de Miwaku Kame, s'incline et demande à être conduit au poste d'identification. Le récit présente son arrivée comme celle d'un novice ; le RP suivant révèle qu'il jouait un rôle. Le contraste entre la méditation de Nadir et celle d'Ayaki oppose un entraînement individuel à une discipline vouée à la servitude. Kame n'échange pas directement avec Ayaki."
+    },
+    {
+      "id": "1585",
+      "title": "La grandeur de l’Empire",
+      "year": -6,
+      "era": "I",
+      "pages": 1,
+      "messages": 6,
+      "ownMessages": 2,
+      "exportErrors": 0,
+      "contribution": "Ayaki met en doute la prudence de Nadir, qui l'a escorté jusqu'aux portes. Nadir invoque la surveillance des senseurs ; Ayaki estime que dépendre d'autrui constitue une faiblesse. Hidemi révèle que le moine revient en réalité d'une mission liée à Kazuna et à son organisation, désormais sous contrôle. Ayaki s'excuse d'avoir bluffé Nadir et minimise son mérite. Il prévoit un rapport confidentiel sur les risques liés à Suna, sans révéler son contenu devant le jeune Hattori. Hidemi approuve sa réponse et son professionnalisme. Il décline le confort offert et demande une simple paillasse. La scène établit une capacité d'initiative et de dissimulation qui nuance l'image d'un soldat uniquement passif ; la nature exacte de ses opérations reste inconnue."
+    },
+    {
+      "id": "1618",
+      "title": "Inspection de la perversion",
+      "year": -6,
+      "era": "II",
+      "pages": 1,
+      "messages": 8,
+      "ownMessages": 4,
+      "exportErrors": 0,
+      "contribution": "Sans mandat, Ayaki visite le Palais des Vices, où un Hattori a péri. Le nouveau propriétaire Miwaku Raiko veut transformer l'établissement en palace de luxe. Ayaki considère ces plaisirs comme une menace pour la discipline militaire et réclame la fermeture puis la destruction du lieu. Raiko conteste son autorité, défend son droit de propriété et l'utilité économique et informationnelle de ses activités. Les deux hommes se méprisent : Ayaki dévalorise les Miwaku et leur mode de vie ; Raiko voit les Shinayaka comme des armes privées de réflexion. Ayaki reconnaît agir de son propre chef, envisage d'obtenir l'accord des Hattori, puis cède à la colère et ouvre un trou dans le bâtiment avec GomuMawasaru no Jutsu. Raiko esquive le poing, ne subit pas de blessure attestée et annonce qu'il facturera les dégâts. La contradiction entre la pureté revendiquée, l'obéissance et la violence personnelle devient concrète."
+    },
+    {
+      "id": "1621",
+      "title": "Entrainement banal",
+      "year": -6,
+      "era": "II",
+      "pages": 1,
+      "messages": 10,
+      "ownMessages": 5,
+      "exportErrors": 0,
+      "contribution": "Ayaki observe Miwaku Kazuko s'exercer au shuriken. Malgré son mépris de son clan, il reconnaît sa persévérance et lui conseille une tenue adaptée, davantage de concentration et des exercices réguliers. Il allonge son bras pour récupérer les projectiles. Face aux obstacles imposés aux femmes Miwaku, il rappelle que la guerre ne distingue ni sexe ni âge et propose à Kazuko de dissimuler son identité féminine pour prouver ses aptitudes. Il juge son Genjutsu utile en soutien. Il la déconcentre volontairement pour simuler les perturbations du combat. Lorsque Kazuko mentionne Hidemi, il renonce à poursuivre la formation sans son autorisation. Après l'effondrement de la jeune femme, il vérifie qu'elle est vivante et la transporte vers son quartier pour qu'elle soit soignée. Cette aide ne supprime pas ses préjugés, mais montre qu'il peut reconnaître une personne à travers ses efforts et ses capacités. Le placement précis par rapport à la confrontation avec Raiko est probable, les allusions à un autre Miwaku ignominieux favorisant cet ordre sans le rendre certain."
+    },
+    {
+      "id": "1829",
+      "title": "Préoccupation",
+      "year": -5,
+      "era": "III",
+      "pages": 1,
+      "messages": 4,
+      "ownMessages": 2,
+      "exportErrors": 0,
+      "contribution": "Ayaki médite depuis plusieurs semaines pour expier son accès de colère au Palais des Vices. Il dit s'être imposé des sévices et des privations et reconnaît qu'un protecteur de Kumo ne doit pas devenir son destructeur. Il accueille Shinayaka Teppei, arrivé depuis moins d'une heure, lui montre son logement austère et explique la mission du clan : défendre Kumo et prioritairement les Hattori. Il conseille d'éviter le quartier des plaisirs et les autres quartiers claniques sans convocation. Il évoque le sacrifice comme moyen de laver une faute grave, sans attester qu'un tel sacrifice ait réellement eu lieu récemment. Sa solidarité avec Teppei, qu'il appelle frère au sens clanique, contraste avec son hostilité aux étrangers. Il transmet à la génération entrante la doctrine même qui nourrit sa culpabilité."
+    },
+    {
+      "id": "1989",
+      "title": "Les guerriers de Kumo.",
+      "year": -5,
+      "era": "III",
+      "pages": 1,
+      "messages": 7,
+      "ownMessages": 3,
+      "exportErrors": 0,
+      "contribution": "Ayaki se remémore la parabole des oiseaux blancs et noirs : les mauvaises pensées reviennent à leur auteur et les bénédictions doivent concerner même les ennemis. Après des jours de méditation, il aborde poliment Miwaku Azamuku dans le quartier Shinayaka. L'espion cherche en secret à recueillir de quoi reproduire les comportements de ce clan. Ayaki se présente, affirme la suffisance de leur mode de vie puis s'agace des questions et de l'identité Miwaku de son interlocuteur. Il refuse de divulguer des informations, renvoie Azamuku vers les archives et exige son départ. Azamuku s'en va et estime que l'instabilité du clan justifie sa surveillance ; cette conclusion relève de son point de vue et non d'une rébellion confirmée. Ayaki ne frappe personne cette fois : la colère persiste, mais il quitte l'échange plutôt que de réitérer les dégâts commis chez Raiko."
+    }
+  ]
+}

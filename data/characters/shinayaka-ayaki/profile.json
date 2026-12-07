@@ -1,0 +1,32 @@
+{
+  "id": "shinayaka-ayaki",
+  "name": "Shinayaka Ayaki",
+  "aliases": [],
+  "sex": "Masculin",
+  "age": "33 ans",
+  "height": "189 cm",
+  "weight": "80 kg",
+  "clan": "Shinayaka",
+  "affiliation": "Kumo · Au service des Hattori (pré-Kakusei)",
+  "postKakuseiCamp": "Inconnu",
+  "role": "Moine guerrier, ninja en perfectionnement",
+  "lifeStatus": "Sort après le Kakusei non établi",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 6,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/937/Shinayaka_Ayaki",
+  "capabilities": [
+    [
+      "Hérédité Shinayaka",
+      "GomuMawasaru no Jutsu (B), explicitement déclaré dans le RP 1618, message 18151. Allongement du bras également décrit au RP 1621 sans technique nommée ; ne pas lui attribuer un jutsu précis sur cette seule base."
+    ],
+    [
+      "Discipline et entraînement",
+      "Méditation, endurance, entraînement physique, observation des exercices de Kazuko. Aucune autre technique nommée ni affinité élémentaire confirmée."
+    ],
+    [
+      "Renseignement",
+      "Retour d'une mission liée à Kazuna et à son organisation, identité de couverture crédible auprès de Nadir, rapport confidentiel envisagé sur Suna. Le détail de la mission n'est pas raconté."
+    ]
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "scores": {
+    "Construction du personnage": 8.8,
+    "Cohérence psychologique": 9,
+    "Évolution idéologique": 8.2,
+    "Profondeur psychologique": 8.8,
+    "Qualité des relations": 8.5,
+    "Complexité morale": 9.1,
+    "Originalité": 8.7,
+    "Symbolisme": 9.1,
+    "Qualité d’écriture": 8.1,
+    "Intégration au lore": 8.8,
+    "Impact narratif": 8.1,
+    "Construction de l’arc narratif à ce jour": 8.6
+  },
+  "scoreProvenance": "Évaluation interprétative des douze critères communs, indépendante du nombre de RPs ou d'une conclusion définitive.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'arme de l'Empire",
+      "period": "Vers l'an -6",
+      "description": "Retour sous couverture, reconnaissance par Hidemi et mise en place de la discipline de service.",
+      "rps": 2
+    },
+    {
+      "id": "II",
+      "label": "La pureté mise à l'épreuve",
+      "period": "Vers l'an -6",
+      "description": "Confrontation avec Raiko, transgression de l'autorité, aide à Kazuko et limites de ses préjugés.",
+      "rps": 2
+    },
+    {
+      "id": "III",
+      "label": "L'expiation et la transmission",
+      "period": "Vers l'an -5",
+      "description": "Pénitence, accueil de Teppei et mise à l'épreuve de la parabole face à Azamuku.",
+      "rps": 2
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -6,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise revendiquée": 9,
+        "Colère manifeste": 3,
+        "Dévotion aux Hattori": 10,
+        "Culpabilité": 2,
+        "Méfiance hors du clan": 7,
+        "Solidarité clanique": 9
+      }
+    },
+    {
+      "era": "II",
+      "year": -6,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise revendiquée": 9,
+        "Colère manifeste": 9,
+        "Dévotion aux Hattori": 10,
+        "Culpabilité": 4,
+        "Méfiance hors du clan": 9,
+        "Solidarité clanique": 9
+      }
+    },
+    {
+      "era": "III",
+      "year": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise revendiquée": 10,
+        "Colère manifeste": 6,
+        "Dévotion aux Hattori": 10,
+        "Culpabilité": 9,
+        "Méfiance hors du clan": 9,
+        "Solidarité clanique": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "cycle": {
+      "type": "flow",
+      "items": [
+        [
+          "Doctrine",
+          "Renoncer au confort et aux émotions pour protéger Kumo"
+        ],
+        [
+          "Confrontation",
+          "Les plaisirs et la provocation de Raiko heurtent sa conception de la pureté"
+        ],
+        [
+          "Transgression",
+          "Il endommage un bien sans ordre"
+        ],
+        [
+          "Expiation",
+          "Il reconnaît la faute et se replie dans la méditation"
+        ],
+        [
+          "Nouvelle confrontation",
+          "Azamuku réveille son irritation ; cette fois Ayaki se retire"
+        ]
+      ]
+    },
+    "contradictions": {
+      "type": "compare",
+      "items": [
+        [
+          "Bienveillance universelle",
+          "La parabole invite à bénir même les ennemis"
+        ],
+        [
+          "Mépris clanique",
+          "Ayaki dévalorise les Miwaku et refuse leurs questions"
+        ],
+        [
+          "Obéissance",
+          "Le service des Hattori doit primer sur son jugement"
+        ],
+        [
+          "Initiative",
+          "Il inspecte et endommage un bâtiment de sa propre volonté"
+        ],
+        [
+          "Ascèse",
+          "La maîtrise de soi est une condition de sa mission"
+        ],
+        [
+          "Colère",
+          "La volonté de purifier peut faire de lui un destructeur"
+        ]
+      ]
+    }
+  }
+}

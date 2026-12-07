@@ -1,0 +1,170 @@
+{
+  "links": [
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 9.4,
+      "description": "Autorité opérationnelle qui connaît sa mission sous couverture et valorise son professionnalisme. Son autorité suffit à interrompre la formation de Kazuko."
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 9.2,
+      "description": "Adversaire idéologique : le luxe, l'économie et la finesse verbale s'opposent à l'ascèse guerrière. Leur confrontation déclenche la perte de contrôle puis la pénitence d'Ayaki."
+    },
+    {
+      "target": "shinayaka-teppei",
+      "name": "Shinayaka Teppei",
+      "importance": 8.6,
+      "description": "Frère de clan, accueilli et guidé à son arrivée ; Ayaki lui transmet les obligations et les interdits du clan. Aucune parenté biologique attestée."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 8.3,
+      "description": "Apprentie ponctuelle dont il reconnaît la persévérance et le potentiel de soutien malgré les préjugés envers son clan ; il la secourt après son malaise."
+    },
+    {
+      "target": "hattori-nadir",
+      "name": "Hattori Nadir",
+      "importance": 7.7,
+      "description": "Escorte lors du retour sous couverture ; débat sur la prudence, les senseurs et la dépendance envers autrui, suivi d'excuses et d'un respect réciproque."
+    },
+    {
+      "target": "miwaku-azamuku",
+      "name": "Miwaku Azamuku",
+      "importance": 7.8,
+      "description": "Espion venu observer son clan ; Ayaki refuse les questions et s'agace. Azamuku interprète cette réaction comme une raison de surveiller les Shinayaka."
+    },
+    {
+      "target": "hattori-kazuna",
+      "name": "Hattori Kazuna",
+      "importance": 7.1,
+      "description": "Objet indirect de la mission mentionnée par Hidemi ; aucun échange direct avec Ayaki n'est présent dans cet export."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Hiérarchie / loyauté",
+      "targets": [
+        "hattori-hidemi"
+      ]
+    },
+    {
+      "label": "Conflit idéologique",
+      "targets": [
+        "miwaku-raiko"
+      ]
+    },
+    {
+      "label": "Fraternité / transmission",
+      "targets": [
+        "shinayaka-teppei"
+      ]
+    },
+    {
+      "label": "Mentorat / protection",
+      "targets": [
+        "miwaku-kazuko"
+      ]
+    },
+    {
+      "label": "Loyauté / rencontre",
+      "targets": [
+        "hattori-nadir"
+      ]
+    },
+    {
+      "label": "Méfiance",
+      "targets": [
+        "miwaku-azamuku"
+      ]
+    },
+    {
+      "label": "Mission indirecte",
+      "targets": [
+        "hattori-kazuna"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -6,
+      "values": {
+        "Hattori Hidemi": 9.4,
+        "Hattori Nadir": 7.7,
+        "Hattori Kazuna": 7.1
+      }
+    },
+    {
+      "era": "II",
+      "year": -6,
+      "values": {
+        "Hattori Hidemi": 9.4,
+        "Miwaku Raiko": 9.2,
+        "Miwaku Kazuko": 8.3
+      }
+    },
+    {
+      "era": "III",
+      "year": -5,
+      "values": {
+        "Shinayaka Teppei": 8.6,
+        "Miwaku Azamuku": 7.8,
+        "Miwaku Raiko": 9.2
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Hiérarchie / loyauté",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "miwaku-raiko",
+      "label": "Raiko",
+      "category": "Conflit idéologique",
+      "x": 486,
+      "y": 160
+    },
+    {
+      "target": "shinayaka-teppei",
+      "label": "Teppei",
+      "category": "Fraternité / transmission",
+      "x": 529,
+      "y": 350
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Mentorat / protection",
+      "x": 408,
+      "y": 503
+    },
+    {
+      "target": "hattori-nadir",
+      "label": "Nadir",
+      "category": "Loyauté / rencontre",
+      "x": 212,
+      "y": 503
+    },
+    {
+      "target": "miwaku-azamuku",
+      "label": "Azamuku",
+      "category": "Méfiance",
+      "x": 91,
+      "y": 350
+    },
+    {
+      "target": "hattori-kazuna",
+      "label": "Kazuna",
+      "category": "Mission indirecte",
+      "x": 134,
+      "y": 160
+    }
+  ]
+}
