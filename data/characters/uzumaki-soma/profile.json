@@ -1,0 +1,44 @@
+{
+  "id": "uzumaki-soma",
+  "name": "Uzumaki Soma",
+  "aliases": [
+    "Nezumi",
+    "Hattori Nezumi",
+    "Le Rat"
+  ],
+  "sex": "Masculin",
+  "age": "35 ans",
+  "height": "171 cm",
+  "weight": "57 kg",
+  "clan": "Uzumaki",
+  "affiliation": "Kumo · Équipe clandestine d'Usagi · Inconnu après le Kakusei",
+  "postKakuseiCamp": "Inconnu",
+  "role": "Ancien esclave et cuisinier, affranchi, apprenti shinobi et successeur pressenti d'Usagi",
+  "lifeStatus": "Sort après le Kakusei non établi par le corpus",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 16,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/298/Uzumaki_Soma",
+  "capabilities": [
+    [
+      "Fuinjutsu",
+      "Kanji no Jutsu (C), Fuuchichiku no Jutsu (C), Kan'shouchi no Jutsu (C), Gizoukaisou no Jutsu (B). Le premier scelle temporairement les sentiments ; les deux suivants servent à la protection et à l'immobilisation ; le dernier agit sur les souvenirs. La transmission du sceau recherché par Usagi n'est pas attestée."
+    ],
+    [
+      "Kenjutsu",
+      "Maîtrise basique du Kunai, manipulation perfectionnée, lancer et kunai camouflé (C) ; crachat d'aiguille (C), poison Hattori (B). Apprentissage du sabre avec Fumi, sans maîtrise avancée démontrée."
+    ],
+    [
+      "Katon",
+      "Affinité révélée par le papier de chakra dans le RP 630 ; les essais échouent. Ne pas confondre affinité et maîtrise."
+    ],
+    [
+      "Médecine et poison",
+      "Prépare ou emploie du poison et dispose d'un antidote pour Saru. La note HRP du RP 1634 exclut la maîtrise confirmée de l'extraction de poison."
+    ],
+    [
+      "Cuisine et renseignement",
+      "Cuisinier expérimenté ; aptitude à observer, poser des questions et travailler sous identité de couverture. Les scènes avec Kioko illustrent une pratique encore expérimentale de l'interrogatoire."
+    ]
+  ]
+}

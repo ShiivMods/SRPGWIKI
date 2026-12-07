@@ -1,0 +1,165 @@
+{
+  "scores": {
+    "Construction du personnage": 9.2,
+    "Cohérence psychologique": 9.3,
+    "Évolution idéologique": 8.8,
+    "Profondeur psychologique": 9.3,
+    "Qualité des relations": 9.4,
+    "Complexité morale": 9.3,
+    "Originalité": 8.8,
+    "Symbolisme": 9.2,
+    "Qualité d’écriture": 8.6,
+    "Intégration au lore": 8.8,
+    "Impact narratif": 8.3,
+    "Construction de l’arc narratif à ce jour": 8.9
+  },
+  "scoreProvenance": "Évaluation interprétative selon les douze critères communs ; aucune pénalisation pour absence de conclusion ou nombre de RPs.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "Une place dans les cuisines",
+      "period": "Vers l'an -13",
+      "description": "Condition domestique, désir de reconnaissance par la cuisine.",
+      "rps": 1
+    },
+    {
+      "id": "II",
+      "label": "La servitude et la liberté promise",
+      "period": "Vers l'an -12",
+      "description": "Kazuna, formation difficile, fuite et abandon.",
+      "rps": 4
+    },
+    {
+      "id": "III",
+      "label": "L'affranchissement sous Masashi",
+      "period": "Vers l'an -8",
+      "description": "Retour à l'esclavage, protection de Kumo, rupture avec Kazuna, liberté juridique et ambition shinobi.",
+      "rps": 5
+    },
+    {
+      "id": "IV",
+      "label": "Devenir Nezumi",
+      "period": "Vers l'an -8 (après l'affranchissement)",
+      "description": "Usagi, Saru, identité du rat et quête d'utilité.",
+      "rps": 2
+    },
+    {
+      "id": "V",
+      "label": "Entre l'homme et le masque",
+      "period": "Vers l'an -7",
+      "description": "Kioko, Kazuko, apprentissage et confrontation à la dignité d'autrui.",
+      "rps": 4
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -13,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Dépendance au maître": 10,
+        "Estime personnelle": 3,
+        "Autonomie revendiquée": 2,
+        "Dissimulation": 2,
+        "Empathie": 6
+      }
+    },
+    {
+      "era": "II",
+      "year": -12,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 10,
+        "Dépendance au maître": 10,
+        "Estime personnelle": 2,
+        "Autonomie revendiquée": 3,
+        "Dissimulation": 3,
+        "Empathie": 6
+      }
+    },
+    {
+      "era": "III",
+      "year": -8,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 10,
+        "Dépendance au maître": 8,
+        "Estime personnelle": 4,
+        "Autonomie revendiquée": 6,
+        "Dissimulation": 6,
+        "Empathie": 6
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -8,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 10,
+        "Dépendance au maître": 8,
+        "Estime personnelle": 3,
+        "Autonomie revendiquée": 6,
+        "Dissimulation": 9,
+        "Empathie": 6
+      }
+    },
+    {
+      "era": "V",
+      "year": -7,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Dépendance au maître": 7,
+        "Estime personnelle": 5,
+        "Autonomie revendiquée": 7,
+        "Dissimulation": 9,
+        "Empathie": 7
+      }
+    }
+  ],
+  "diagrams": {
+    "identite": {
+      "type": "flow",
+      "items": [
+        [
+          "Esclave",
+          "Reconnaissance conditionnée par le service"
+        ],
+        [
+          "Affranchi",
+          "Droit de choisir, sans disparition des réflexes acquis"
+        ],
+        [
+          "Nezumi",
+          "Se rendre utile et invisible"
+        ],
+        [
+          "Kazuko / Kioko",
+          "Être reconnu comme une personne ou réduire autrui à son utilité"
+        ]
+      ]
+    },
+    "contradictions": {
+      "type": "compare",
+      "items": [
+        [
+          "Liberté",
+          "Refuser l'autorité de Kazuna et choisir ses obligations"
+        ],
+        [
+          "Loyauté",
+          "Rester fidèle à la société qui l'a asservi"
+        ],
+        [
+          "Dignité",
+          "Reconnaître les aspirations de Kazuko"
+        ],
+        [
+          "Instrumentalisation",
+          "Garder Kioko captive et modifier ses souvenirs"
+        ]
+      ]
+    }
+  }
+}

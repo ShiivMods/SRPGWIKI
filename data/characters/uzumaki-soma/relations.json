@@ -1,0 +1,251 @@
+{
+  "links": [
+    {
+      "target": "hattori-kazuna",
+      "name": "Hattori Kazuna",
+      "importance": 9.6,
+      "description": "Ancienne maîtresse, formatrice et figure d'attachement. Sa promesse d'affranchissement, son abandon et sa trahison de Reiko changent l'affection en peur puis en haine."
+    },
+    {
+      "target": "hattori-usagi",
+      "name": "Hattori Usagi",
+      "importance": 9.5,
+      "description": "Senseï Uzumaki, lui offre une place et un héritage potentiel ; Soma accepte la dépendance au nom de l'utilité."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9.3,
+      "description": "Amitié et attirance réciproque suggérée ; elle reconnaît son humanité avant ses origines et accepte son aide. Aucun couple confirmé."
+    },
+    {
+      "target": "hattori-reiko",
+      "name": "Hattori Reiko",
+      "importance": 9,
+      "description": "Maître après son retour ; Soma lui demeure attaché même après l'affranchissement, continue à le nourrir et lui attribue une bienveillance particulière."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 9,
+      "description": "L'affranchit et lui donne une perspective politique et militaire. Soma adhère à l'idéal de paix impériale."
+    },
+    {
+      "target": "gaikotsu-kioko",
+      "name": "Gaikotsu Kioko",
+      "importance": 8.8,
+      "description": "Prisonnière qu'il instrumentalise, puis partenaire d'entraînement sous contrainte ; compassion, contrôle et dissimulation coexistent."
+    },
+    {
+      "target": "red-monkey",
+      "name": "Red Monkey",
+      "importance": 8.7,
+      "description": "Saru, adversaire du marché puis équipier. Son duel et ses questions révèlent le doute sur la succession d'Usagi."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 8,
+      "description": "Interroge et éprouve Soma, le conduit vers Masashi et devient une interlocutrice envisagée pour ses sceaux."
+    },
+    {
+      "target": "hattori-fumi",
+      "name": "Hattori Fumi",
+      "importance": 7.7,
+      "description": "Formatrice au Kenjutsu, lui enseigne la distance, le rythme et les difficultés du combat."
+    },
+    {
+      "target": "hattori-agon",
+      "name": "Hattori Agon",
+      "importance": 7.3,
+      "description": "Premier maître nommé dans les RPs ; la cuisine et la déférence structurent leur relation."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 6.9,
+      "description": "Le Cafard, membre du Terrier connu de Soma ; appartenance commune aux parias sans relation aussi développée que Saru."
+    },
+    {
+      "target": "hattori-aragami",
+      "name": "Hattori Aragami",
+      "importance": 6.3,
+      "description": "Entraîneur recommandé par Masashi et recherché par Soma ; aucun entraînement achevé n'est établi."
+    },
+    {
+      "target": "hattori-misao",
+      "name": "Hattori Misao",
+      "importance": 5.5,
+      "description": "Rencontre dans le premier sujet en présence d'Agon."
+    },
+    {
+      "target": "hattori-kokujo",
+      "name": "Hattori Kokujo",
+      "importance": 5.5,
+      "description": "Présent dans le sujet d'entraînement ouvert après l'affranchissement ; lien encore peu documenté."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Amour / conflit",
+      "targets": [
+        "hattori-kazuna"
+      ]
+    },
+    {
+      "label": "Mentorat",
+      "targets": [
+        "hattori-usagi",
+        "hattori-fumi",
+        "hattori-aragami"
+      ]
+    },
+    {
+      "label": "Attirance / amitié",
+      "targets": [
+        "miwaku-kazuko"
+      ]
+    },
+    {
+      "label": "Loyauté",
+      "targets": [
+        "hattori-reiko",
+        "hattori-agon"
+      ]
+    },
+    {
+      "label": "Politique / loyauté",
+      "targets": [
+        "hattori-masashi"
+      ]
+    },
+    {
+      "label": "Ambivalence",
+      "targets": [
+        "gaikotsu-kioko"
+      ]
+    },
+    {
+      "label": "Équipe / rivalité",
+      "targets": [
+        "red-monkey"
+      ]
+    },
+    {
+      "label": "Politique / mentorat",
+      "targets": [
+        "hattori-hidemi"
+      ]
+    },
+    {
+      "label": "Équipe",
+      "targets": [
+        "miwaku-genichi"
+      ]
+    },
+    {
+      "label": "Entourage",
+      "targets": [
+        "hattori-misao",
+        "hattori-kokujo"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "year": -13,
+      "values": {
+        "Hattori Agon": 8
+      }
+    },
+    {
+      "era": "II",
+      "year": -12,
+      "values": {
+        "Hattori Kazuna": 10,
+        "Hattori Fumi": 8
+      }
+    },
+    {
+      "era": "III",
+      "year": -8,
+      "values": {
+        "Hattori Kazuna": 9,
+        "Hattori Reiko": 9,
+        "Hattori Masashi": 9,
+        "Hattori Hidemi": 8,
+        "Hattori Usagi": 9,
+        "Red Monkey": 8
+      }
+    },
+    {
+      "era": "V",
+      "year": -7,
+      "values": {
+        "Hattori Usagi": 9.5,
+        "Red Monkey": 8.7,
+        "Miwaku Kazuko": 9.3,
+        "Gaikotsu Kioko": 8.8
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "hattori-kazuna",
+      "label": "Kazuna",
+      "category": "Amour / conflit",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "hattori-usagi",
+      "label": "Usagi",
+      "category": "Mentorat",
+      "x": 469,
+      "y": 141
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Attirance / amitié",
+      "x": 535,
+      "y": 300
+    },
+    {
+      "target": "hattori-reiko",
+      "label": "Reiko",
+      "category": "Loyauté",
+      "x": 469,
+      "y": 459
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Politique / loyauté",
+      "x": 310,
+      "y": 525
+    },
+    {
+      "target": "gaikotsu-kioko",
+      "label": "Kioko",
+      "category": "Ambivalence",
+      "x": 151,
+      "y": 459
+    },
+    {
+      "target": "red-monkey",
+      "label": "Monkey",
+      "category": "Équipe / rivalité",
+      "x": 85,
+      "y": 300
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Politique / mentorat",
+      "x": 151,
+      "y": 141
+    }
+  ]
+}
