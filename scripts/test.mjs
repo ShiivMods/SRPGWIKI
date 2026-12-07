@@ -382,5 +382,6 @@ test('le Système Impérial est accessible et ses schémas sont rendus',()=>{
  assert.match(html,/href="https:\/\/shinobi-rpg\.ovh\/3650\/p1\/l-assemblee-en-crise\.html#msg39357"/);
  assert.equal((html.match(/<figure class="editorial-diagram">/g)||[]).length,3);
  assert.doesNotMatch(html,/data-viz="imperial-/);
- assert.match(html,/ratification non montrée/);
+ assert.match(html,/Proposition à soumettre à l&#39;Empereur/);
+ assert.doesNotMatch(html,/Institutions et informations à compléter|Ministère non identifié|Étude de cas/);
 });
