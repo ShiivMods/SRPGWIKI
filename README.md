@@ -9,7 +9,7 @@ npm test
 npm run dev
 ```
 
-Ouvrir http://localhost:3000. Le serveur régénère les pages à la prochaine requête lorsque les sources changent. Redémarrer après une modification du serveur. `npm run build` génère `dist/`, seul dossier à héberger.
+Ouvrir http://localhost:3000. Le serveur conserve une empreinte locale dans dist/.dev-cache.json : un redémarrage sans modification réutilise les pages générées. Les requêtes partagent une vérification des sources au maximum une fois par seconde, et une seule génération peut être en cours. Les modifications déclenchent une régénération à la prochaine requête après ce délai. Supprimer dist/ force une reconstruction. Redémarrer après une modification du serveur. `npm run build` génère `dist/`, seul dossier à héberger.
 
 ## Rédiger une fiche
 

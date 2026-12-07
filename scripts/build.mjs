@@ -96,4 +96,4 @@ await fs.cp(path.join(root,'assets'),path.join(dist,'assets'),{recursive:true,fi
 for(const [file,html] of pages){const dest=path.join(dist,file);await fs.mkdir(path.dirname(dest),{recursive:true});await fs.writeFile(dest,html);}
 await fs.writeFile(path.join(dist,'404.html'),layout('Page introuvable','<h1>Page introuvable</h1><p><a href="/">Revenir à l’accueil</a></p>'));
 console.log('Wiki généré : '+pages.size+' pages, '+characters.length+' fiches principales, '+secondary.length+' fiches secondaires, '+characters.filter(p=>p.hasContent).length+' analyses intégrées.');
-for(const p of characters.filter(p=>p.hasContent))console.log('  '+p.name+' : '+(p.rpsStudied??'ND')+' RPs, '+score(p));
+if(!process.argv.includes('--summary'))for(const p of characters.filter(p=>p.hasContent))console.log('  '+p.name+' : '+(p.rpsStudied??'ND')+' RPs, '+score(p));
