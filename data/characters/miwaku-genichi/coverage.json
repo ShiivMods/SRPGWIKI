@@ -1984,13 +1984,24 @@
   "techniques": {
     "ownDeclarations": 142,
     "distinctTechniques": 34,
-    "sourcePostsWithDeclarations": 82
+    "sourcePostsWithDeclarations": 82,
+    "addedObservations": 58,
+    "alreadyPresentObservations": 84,
+    "correctedExisting": 62,
+    "newTechniques": 2,
+    "duplicates": 0,
+    "unresolvedTechniqueIds": 0
   },
   "reviewStatus": {
     "status": "Intégration initiale sur dev, à relire",
     "sourceCoverage": "Inventaire complet des 99 sujets de l'index embarqué, 1542 messages distincts, 568 du compte 305. 41 erreurs terminales à confirmer.",
     "editorial": "Dépouillement ciblé des 99 sujets et lecture approfondie des scènes structurantes ; lecture analytique continue des 1542 messages non certifiée.",
     "profile": "Avatars et Nindō à fournir ; taille, poids et âge FB issus du profil embarqué. Pas d'âge post-Kakusei déduit.",
-    "tests": "Build et tests npm non exécutés ; validation structurelle prévue."
+    "tests": "Contrôle structurel réussi : 12 sections, 99 contributions et références distinctes, 443 occurrences de liens RP ; rendu isolé de 4 figures et des ères vérifié avec le moteur du Wiki. Première erreur de rendu due au contexte de test incomplet (nom du personnage), corrigée dans le test. Build npm global non exécuté : résolution DNS GitHub impossible dans le conteneur.",
+    "proofVerification": {
+      "checked": 286,
+      "missing": 0
+    },
+    "relationships": "38 relations, réseau limité à 16 liens structurants pour la lisibilité ; personnages sans fiche conservés en texte."
   }
 }
