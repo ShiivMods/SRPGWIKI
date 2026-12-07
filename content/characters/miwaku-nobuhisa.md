@@ -162,7 +162,7 @@ Il effectue un repérage déguisé autour du Palais des plaisirs et anticipe les
 
 #### Une mission pour des harpies
 
-Alors qu'il surveille deux fidèles de Raiko, Hidemi intervient et tue l'un d'eux. Nobuhisa la suit dans l'action, neutralise l'autre et utilise ses outils sensoriels et ses bandelettes. Il voit en l'intendante une alliée temporaire de poids ; il ne faut pas confondre cette convergence avec une affection personnelle. [Une mission pour des harpies](#rp-2577)
+Alors qu'il surveille deux fidèles de Raiko, Hidemi intervient et tue l'un d'eux. Nobuhisa la suit dans l'action, retrouve le second homme grâce à sa sensorialité et le tue avec du poison, utilisant également ses bandelettes. La scène atteste sa disposition à tuer de manière délibérée pendant une opération de renseignement. Il voit en l'intendante une alliée temporaire de poids ; il ne faut pas confondre cette convergence avec une affection personnelle. [Une mission pour des harpies](#rp-2577)
 
 #### Un petit coup de main ?
 
@@ -178,7 +178,7 @@ Riku a disparu. Avec Yūhei, il mobilise ses informateurs et sa sensorialité du
 
 #### Prisoner
 
-Nobuhisa intervient pour sauver Riku. Lorsque Hosoroshi menace également Yūhei, sa colère prend le dessus : il cherche d'abord à immobiliser son adversaire, puis lui impose un Tsukuyomi de torture et revendique sa satisfaction devant sa souffrance. Le dernier message personnel montre une cruauté volontaire et non un simple geste défensif. Le sort définitif de l'adversaire ne doit pas être déduit de cette seule intervention. [Prisoner](#rp-2389)
+Nobuhisa intervient pour sauver Riku. Lorsque Hosoroshi menace également Yūhei, sa colère prend le dessus : il cherche d'abord à immobiliser son adversaire, puis lui impose un Tsukuyomi de torture et revendique sa satisfaction devant sa souffrance. Le dernier message personnel montre une cruauté volontaire et non un simple geste défensif. Le dénouement est attesté par les deux partenaires : Yūhei porte le coup de grâce (message 31682) et Hosoroshi confirme sa mort dans son dernier message, 31819. Ce n'est donc pas Nobuhisa seul qui tue Hosoroshi. Leur vengeance commune fait passer la protection des proches avant un jugement par les institutions de Kumo. [Prisoner](#rp-2389)
 
 #### Aller Retour à la fourrière ?
 
@@ -190,7 +190,7 @@ Après avoir provoqué des trafiquants, il retrouve Kaiya et Hayate dans les qua
 
 #### Pour qui sonne le glas..
 
-L'opération contre Raiko réunit Nobuhisa, Soshi, Hidemi et Yūhei. Le plan rencontre une résistance et un adversaire invisible ; blessé au dos et à l'abdomen, Nobuhisa s'obstine à atteindre Raiko. Il l'entraîne dans une chute et lui injecte du poison, puis perd ses forces et demande que Kagero soit trouvée chez les Kaguya. L'équipe met fin à la confrontation ; la récupération ultérieure atteste la survie de Nobuhisa. Sa propre narration attribue une issue mortelle au poison ou à la chute de Raiko, sans que cela autorise à inventer d'autres circonstances. [Pour qui sonne le glas...](#rp-2594)
+L'opération contre Raiko réunit Nobuhisa, Soshi, Hidemi et Yūhei. Le plan rencontre une résistance et un adversaire invisible ; blessé au dos et à l'abdomen, Nobuhisa s'obstine à atteindre Raiko. Il l'entraîne dans une chute et lui injecte du poison, puis perd ses forces et demande que Kagero soit trouvée chez les Kaguya. La suite précise le partage des actes : Soshi achève l'adversaire invisible, Yūhei constate que Raiko vit encore et lui porte les coups mortels avant d'emporter son frère. Soshi confirme sa mort dans le message 28915 ; le message 28806 de Yūhei explique sa vengeance devant les blessures de Nobuhisa. La récupération ultérieure atteste la survie de Nobuhisa. L'intervention du maître Hattori dans l'achèvement de Raiko nuance la volonté initiale de régler le problème à l'intérieur du clan Miwaku. [Pour qui sonne le glas...](#rp-2594)
 
 ### Du pouvoir intérieur à l'infiltration extérieure
 
@@ -212,7 +212,7 @@ Il intercepte Law, qui l'a suivi, et exige des explications en lui imposant une 
 
 #### Visage pas si familier
 
-Il retrouve Hayate au gymnase et lui expose une proposition dont les termes restent partiellement dissimulés. Le Kaguya consent à participer ; Nobuhisa, inhabituellement pressé, doit faire primer sa mission sur son goût pour le jeu social. [Visage pas si familier](#rp-2947)
+Il retrouve Hayate au gymnase et lui expose une proposition dont les termes restent partiellement dissimulés. Hayate demande des précisions ; Nobuhisa interprète cette question comme un assentiment, sans que le Kaguya formule un accord explicite dans ce passage. Nobuhisa, inhabituellement pressé, doit faire primer sa mission sur son goût pour le jeu social. [Visage pas si familier](#rp-2947)
 
 #### Une sortie en ville
 
@@ -357,7 +357,7 @@ La fausse résurgence des Masques rouges et l'infiltration de l'armée Kaguya il
 
 ## Intrigues en cours
 
-Le devenir de Nobuhisa après la bataille reste inconnu. Sa dernière prise de parole le montre toujours en position d'espion, percevant une énergie inhabituelle et préparant une alerte, sans résolution individuelle. Le sort de Yūhei, le devenir de leur relation et la situation de sa famille d'origine après la catastrophe ne sont pas établis par cette archive. [L'Extinction et la renaissance](#rp-3578)
+Le devenir de Nobuhisa après la bataille reste inconnu. Sa dernière prise de parole le montre toujours en position d'espion, percevant une énergie inhabituelle et préparant une alerte, sans résolution individuelle. La suite de sa relation avec Yūhei et la situation de sa famille d'origine après la catastrophe ne sont pas établies par cette archive. Les récits d'autres personnages peuvent documenter leur propre destin sans prouver celui de Nobuhisa. [L'Extinction et la renaissance](#rp-3578)
 
 L'issue de la mission de traque du Kemuri et le détail du passage de la couverture des Masques rouges à l'identité d'Inoiya ne sont pas entièrement documentés dans les sujets disponibles. La réorganisation du quartier des plaisirs constitue également un projet dont les effets de long terme ne sont pas démontrés. [Convocation inquiétante](#rp-2817) · [Shin Akai Kamen](#rp-2957) · [Sang d'aube et cendres du crépuscule](#rp-3561) · [Enfin à la maison](#rp-2789)
 
