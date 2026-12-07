@@ -1,0 +1,403 @@
+{
+  "topics": 36,
+  "pages": 62,
+  "messages": 575,
+  "ownMessages": 208,
+  "exportComplete": false,
+  "exportErrors": 16,
+  "indexAnchorsMissing": [],
+  "exportedAt": "2026-12-07T10:32:30.124Z",
+  "scope": "36 sujets recensés dans trois pages d'index ; 16 tentatives de pagination rejetées. Contributions établies à partir des passages inspectés, lecture intégrale des interventions non certifiée.",
+  "retrievalErrors": [
+    {
+      "url": "/3391/p5/sauve.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3361/p3/allons-menons-nos-hommes-aux-bataillons.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3334/p3/mission-imperiale.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3328/p3/l-enfant-voleur.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3323/p3/une-guerre-a-venir.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3216/p3/un-sauvetage-perilleux.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3167/p3/prise-de-contact.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3120/p3/la-suite-de-l-operation.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2972/p4/je-ne-m-y-attendais-pas.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/3037/p3/trouver-des-allies.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2843/p3/nouveau-dessein.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2303/p3/un-moment-en-famille.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2278/p3/retour-a-la-maison.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2147/p3/entrainement-d-elite.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/2066/p3/a-la-recherche-du-miwaku.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "url": "/1623/p3/un-drole-de-petit-garcon.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    }
+  ],
+  "audit": [
+    {
+      "id": "1447",
+      "title": "T'es qui toi ? Une vieille femme ?",
+      "year": -6,
+      "era": "I",
+      "ownMessages": 7,
+      "exportErrors": 0,
+      "contribution": "Law sculpte des kunai en bois pour contourner son allergie aux métaux. Reika éprouve brutalement leur solidité, puis l'invite à manger. Le garçon répond aux provocations par l'humour et tient à sa dignité plutôt qu'à la valeur marchande de ses créations."
+    },
+    {
+      "id": "1623",
+      "title": "Un drôle de petit garçon",
+      "year": -6,
+      "era": "I",
+      "ownMessages": 6,
+      "exportErrors": 1,
+      "contribution": "Rêvant de la liberté des oiseaux, Law rencontre Kazuko, accepte son invitation au restaurant et lui parle de la sculpture. Sa gourmandise, sa méfiance joueuse et la possibilité d'un lien non hiérarchique contrastent avec son isolement."
+    },
+    {
+      "id": "2070",
+      "title": "Un petit ange",
+      "year": -6,
+      "era": "I",
+      "ownMessages": 4,
+      "exportErrors": 0,
+      "contribution": "Dans la zone industrielle, il rêve d'insuffler du chakra au bois. Kazuko lui oppose une technique de combat supérieure à sa force brute et convient de poursuivre l'entraînement. Leur rapprochement repose sur une reconnaissance mutuelle."
+    },
+    {
+      "id": "2303",
+      "title": "Un moment en \"famille\"",
+      "year": -6,
+      "era": "I",
+      "ownMessages": 5,
+      "exportErrors": 1,
+      "contribution": "Les repas et entraînements avec Kazuko et Kohana dessinent un foyer affectif. Law raille la précipitation de Kohana, mais perçoit aussi son malaise et l'impossibilité de comprendre entièrement ce qui la tourmente."
+    },
+    {
+      "id": "1457",
+      "title": "Garderie ou convocation ?",
+      "year": -5,
+      "era": "II",
+      "ownMessages": 4,
+      "exportErrors": 0,
+      "contribution": "Convoqué par Hidemi, il est soumis à une épreuve sous menace de mort et confronté à Kioko. Son Raiton et ses armes ne suffisent pas à préserver son intégrité ; le récit ultérieur rattache à cette scène la perte de son pouvoir et son ressentiment."
+    },
+    {
+      "id": "1981",
+      "title": "L'éveil de l'enfant",
+      "year": -5,
+      "era": "II",
+      "ownMessages": 5,
+      "exportErrors": 0,
+      "contribution": "Law raconte l'humiliation à Azamuku, nomme Hidemi et formule son désir de vengeance. Le mentor potentiel interroge la responsabilité impériale et le conduit à envisager une formation plutôt qu'une riposte immédiate."
+    },
+    {
+      "id": "2066",
+      "title": "A la recherche du Miwaku",
+      "year": -5,
+      "era": "II",
+      "ownMessages": 8,
+      "exportErrors": 1,
+      "contribution": "Azamuku éprouve sa ponctualité, son observation, son endurance et son aptitude à obéir. Law révèle ses compétences de lancer, le sabre paternel et son amitié avec Kazuko ; sa formation passe par le travail concret plutôt que la seule puissance."
+    },
+    {
+      "id": "2097",
+      "title": "L'écho de la mort",
+      "year": -5,
+      "era": "II",
+      "ownMessages": 6,
+      "exportErrors": 0,
+      "contribution": "Après les travaux de la maison, Azamuku revient sur la vengeance et confronte Law à la survie hors de Kumo. Les visions de ses parents et de la mort réactivent la vulnérabilité du garçon derrière ses ambitions."
+    },
+    {
+      "id": "2147",
+      "title": "Entrainement d'élite",
+      "year": -5,
+      "era": "II",
+      "ownMessages": 10,
+      "exportErrors": 1,
+      "contribution": "Isolé en montagne, Law construit un abri, affronte la faim et les animaux, se blesse et s'endurcit. Kagero intervient pour extraire un poison qu'il n'avait pas identifié. Il protège le secret de sa formation et invoque son serment de défendre les Miwaku."
+    },
+    {
+      "id": "2278",
+      "title": "Retour à la maison",
+      "year": -5,
+      "era": "II",
+      "ownMessages": 11,
+      "exportErrors": 1,
+      "contribution": "De retour chez son maître absent, Law tente de remettre la maison en état. Nobuhisa lui offre un interlocuteur et une aide matérielle ; la perte du logement rend manifeste la fragilité de cette seconde chance."
+    },
+    {
+      "id": "3013",
+      "title": "Bien avant cet incident...",
+      "year": -5,
+      "era": "II",
+      "ownMessages": 2,
+      "exportErrors": 0,
+      "contribution": "En attendant Kazuko et Kohana, Law est abordé par Hattori Kazuki. Cette brève rencontre rattache son quotidien adolescent aux contacts avec le clan dominant sans établir une alliance durable."
+    },
+    {
+      "id": "2421",
+      "title": "Nouvelle maison",
+      "year": -5,
+      "era": "III",
+      "ownMessages": 5,
+      "exportErrors": 0,
+      "contribution": "Willston accueille Law au bar et lui impose une nouvelle discipline de conduite. Sous le nom Lewis, il apprend à recevoir Iwata, lui montrer le logement et proposer une aide sans imposer sa décision. L'hébergement réduit sa précarité mais crée de nouvelles obligations."
+    },
+    {
+      "id": "2432",
+      "title": "Une seconde renaissance",
+      "year": -5,
+      "era": "III",
+      "ownMessages": 13,
+      "exportErrors": 0,
+      "contribution": "Nobuhisa accompagne Law chercher la verrerie du bar. La rencontre avec les artisans et le retour au comptoir montrent l'acquisition de responsabilités ordinaires. Willston présente son éducation comme une seconde chance pour un adolescent auparavant affamé, mêlant protection, moquerie et corrections physiques."
+    },
+    {
+      "id": "2622",
+      "title": "L'intrépide stupidité de la jeunesse...",
+      "year": -5,
+      "era": "III",
+      "ownMessages": 8,
+      "exportErrors": 0,
+      "contribution": "Une course liée à son travail tourne à la poursuite et à la capture par des bandits. Ligoté, blessé et humilié, Law doit mobiliser ses bandelettes ; la volonté de prouver sa valeur le confronte aux conséquences de son imprudence."
+    },
+    {
+      "id": "2705",
+      "title": "Je vais me les faire... je le jure !",
+      "year": -5,
+      "era": "III",
+      "ownMessages": 5,
+      "exportErrors": 0,
+      "contribution": "Law reprend la piste de la marchandise et de ses agresseurs, malgré ses blessures. Le Raiton et le ninjato attestés accompagnent une contre-attaque où la réparation de l'échec et le désir de revanche se confondent."
+    },
+    {
+      "id": "2801",
+      "title": "Une Hattori ? Mais bien sûr !",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 6,
+      "exportErrors": 0,
+      "contribution": "Face à Kaiya, Law se montre provocateur et difficile à convaincre. Ses bandelettes lui servent dans l'échange ; la défiance envers les identités revendiquées ne s'efface pas devant une rencontre qui pourrait pourtant devenir utile."
+    },
+    {
+      "id": "2785",
+      "title": "Bienvenu au O Bar'Hik ! [rp ouvert à tous]",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 5,
+      "exportErrors": 0,
+      "contribution": "Le bar accueille Fusamune. Law maîtrise davantage le service et la courtoisie, observe les réactions du Hattori et les tensions du quartier. Le lieu devient un espace de contact entre groupes sociaux plutôt qu'un simple refuge."
+    },
+    {
+      "id": "2834",
+      "title": "Et vous êtes... ?",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 4,
+      "exportErrors": 0,
+      "contribution": "La rencontre avec Urushi met en valeur sa capacité à rassurer et à présenter le bar, ses sucreries et son histoire. Ce savoir-faire relationnel nuance le portrait du garçon exclusivement méfiant."
+    },
+    {
+      "id": "2843",
+      "title": "Nouveau dessein",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 7,
+      "exportErrors": 1,
+      "contribution": "Les échanges avec Iwata autour du bar éclairent la cohabitation, l'aide de Willston et les obligations du quotidien. Law reconnaît le caractère mystérieux mais serviable du patron ; la reconstruction passe aussi par la confiance graduelle."
+    },
+    {
+      "id": "2893",
+      "title": "L'heure de la promenade",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 1,
+      "exportErrors": 0,
+      "contribution": "Law se déplace discrètement dans la zone industrielle et retrouve un espace qu'il connaît intimement. Sa participation brève documente son accès aux dépendances Kaguya, sans lui attribuer les actes de Kaiya ou Nobuhisa."
+    },
+    {
+      "id": "2920",
+      "title": "Qu'il parle maintenant, ou se taise à jamais",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 3,
+      "exportErrors": 0,
+      "contribution": "Nobuhisa recourt à l'intimidation et à la proximité corporelle pour le faire parler. Law identifie cette méthode, manifeste son dégoût et défend ses limites : leur familiarité ne signifie pas une confiance inconditionnelle."
+    },
+    {
+      "id": "2930",
+      "title": "This is the law",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 4,
+      "exportErrors": 0,
+      "contribution": "Soshi rencontre Lewis dans le bar. L'échange laisse Law perplexe et réservé, tandis que Willston remarque son trouble. Il ne faut pas transformer cette première rencontre ambiguë en alliance déjà constituée."
+    },
+    {
+      "id": "3006",
+      "title": "Une terrible nouvelle",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 4,
+      "exportErrors": 0,
+      "contribution": "Law retrouve Kazuko et évoque leurs années d'entraînement et Kohana. La nostalgie se heurte aux nouvelles inquiétantes et à l'interruption de leur intimité par Tomi-san : le clan et la protection des proches prennent le pas sur l'insouciance."
+    },
+    {
+      "id": "3037",
+      "title": "Trouver des alliés…",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 5,
+      "exportErrors": 1,
+      "contribution": "Soshi sollicite une aide dans un contexte où Ashura intervient également. Law paraît froid mais lui remet discrètement des indications pour joindre l'Okasan. Il sépare l'apparence publique de l'assistance effective."
+    },
+    {
+      "id": "2972",
+      "title": "Je ne m'y attendais pas...",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 13,
+      "exportErrors": 1,
+      "contribution": "Suivi dans les ruelles, Law conduit Hiroo au bar en dissimulant sa méfiance derrière la politesse. Willston et lui évoquent la décadence du quartier, les Miwaku et la domination Hattori. Le contact avec le Limier prépare une relation de mentorat encore conflictuelle."
+    },
+    {
+      "id": "3067",
+      "title": "Nouvelle acquisition",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 7,
+      "exportErrors": 0,
+      "contribution": "Law tente d'intercepter Hiroo dans les bâtiments industriels au moyen de câbles, de Kinton et d'armes. Le poison et les morsures neutralisent sa résistance ; capturé devant Ashura, il demande qu'on épargne les autres. Son échec expose autant sa faiblesse physique que sa priorité morale."
+    },
+    {
+      "id": "3120",
+      "title": "La suite de l'opération...",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 9,
+      "exportErrors": 1,
+      "contribution": "Après la capture, les négociations et les explications réorientent le conflit vers une opération de sauvetage. Law met ses contacts, sa connaissance de Kumo et son apparence de jeune prisonnier au service du plan. Hiroo devient un partenaire indispensable plutôt qu'un simple adversaire."
+    },
+    {
+      "id": "3167",
+      "title": "Prise de contact",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 5,
+      "exportErrors": 1,
+      "contribution": "Willston, joué dans les messages attribués au compte Law, reçoit Hiroo et facilite le contact avec l'Okasan autour des captifs. La scène distingue le réseau du bar et les décisions du mentor des actes personnels de Law."
+    },
+    {
+      "id": "3216",
+      "title": "Un sauvetage périlleux",
+      "year": -4,
+      "era": "IV",
+      "ownMessages": 2,
+      "exportErrors": 1,
+      "contribution": "Law se défait de ses liens malgré les brûlures dues au métal, utilise son Kinton et participe à l'évacuation. Il prend en charge une enfant et reconnaît devant Kazuko ne pas savoir sauver un camarade ; la protection réelle exige des choix et des limites."
+    },
+    {
+      "id": "3296",
+      "title": "Rédemption ou damnation ?",
+      "year": -1,
+      "era": "V",
+      "ownMessages": 1,
+      "exportErrors": 0,
+      "contribution": "Trois ans après avoir déjoué les desseins d'Ashura avec les Miwaku, Law assiste à la scène de l'Impératrice et du détenu. Son attention envers Shizuka annonce un rapport au pouvoir distinct de sa haine de Hidemi."
+    },
+    {
+      "id": "3310",
+      "title": "Il est grand temps !",
+      "year": 0,
+      "era": "VI",
+      "ownMessages": 3,
+      "exportErrors": 0,
+      "contribution": "Le clan a remonté la pente après les cartels. Law veut quitter le refuge du bar, acquérir une expérience propre et obtenir un appui auprès de Shizuka. Il affirme son attachement au lieu tout en refusant d'y rester indéfiniment."
+    },
+    {
+      "id": "3323",
+      "title": "Une guerre à venir",
+      "year": 0,
+      "era": "VI",
+      "ownMessages": 4,
+      "exportErrors": 1,
+      "contribution": "Engagé auprès de l'Impératrice, Law veut démontrer sa maturité à Hidemi sans avoir renoncé à sa vengeance. Les ordres de Nokutisu concernant les Kaguya intégrés à Kumo réveillent ses inquiétudes : servir l'Empire ne signifie pas accepter tous ses moyens."
+    },
+    {
+      "id": "3328",
+      "title": "L'enfant voleur !",
+      "year": 0,
+      "era": "VI",
+      "ownMessages": 5,
+      "exportErrors": 1,
+      "contribution": "Avec Hiroo, il rencontre Kaguya Shin. Il reconnaît dans ce garçon une image de sa propre jeunesse, tente de modérer la confrontation et l'aide discrètement tout en participant à sa conduite vers la zone industrielle."
+    },
+    {
+      "id": "3334",
+      "title": "Mission Impériale",
+      "year": 0,
+      "era": "VI",
+      "ownMessages": 7,
+      "exportErrors": 1,
+      "contribution": "La liste de Kaguya à rassembler ravive son impuissance. Law masque ses émotions, envisage que les prisonniers soient des otages et redoute une mission sacrificielle. Son désaccord avec la hiérarchie converge avec celui d'Hiroo."
+    },
+    {
+      "id": "3361",
+      "title": "Allons, menons nos hommes aux bataillons !",
+      "year": 0,
+      "era": "VI",
+      "ownMessages": 7,
+      "exportErrors": 1,
+      "contribution": "Law et Hiroo contestent la conduite de Nokutisu et tombent dans un affrontement avec ses subalternes. Séparé de son mentor, Law déploie son Kinton mais subit de graves blessures. Hiroo le retrouve à la limite de ses forces ; l'audace a cette fois un coût presque fatal."
+    },
+    {
+      "id": "3391",
+      "title": "Sauvé ?",
+      "year": 0,
+      "era": "VI",
+      "ownMessages": 7,
+      "exportErrors": 1,
+      "contribution": "Après dix jours d'inconscience, Law retrouve Hiroo et refuse de le laisser assumer seul les conséquences de la désertion. Il affirme rester fidèle à son pays tout en voulant libérer les Kaguya. Shina, Atsuro, Hidemi et Kioko entrent dans la situation ; son ancienne humiliation resurgit. Les derniers messages des partenaires ne démontrent pas une issue définitive pour Law."
+    }
+  ]
+}
