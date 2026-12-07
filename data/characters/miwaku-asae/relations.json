@@ -1,10 +1,10 @@
 {
   "links": [
     {
-      "target": "miwaku-chihiro",
-      "name": "Miwaku Chihiro",
+      "target": "miwaku-okasan",
+      "name": "Miwaku Okasan",
       "importance": 10,
-      "description": "Matriarche et enseignante, compte Miwaku Okasan. Asae lui voue un amour explicite, aspire à lui succéder et à honorer son souvenir ; sa disparition et le deuil interrompu alimentent sa vengeance."
+      "description": "Chihiro : Matriarche et enseignante, compte Miwaku Okasan. Asae lui voue un amour explicite, aspire à lui succéder et à honorer son souvenir ; sa disparition et le deuil interrompu alimentent sa vengeance."
     },
     {
       "target": "hattori-kazuna",
@@ -101,7 +101,7 @@
     {
       "label": "Mentorat / affection",
       "targets": [
-        "miwaku-chihiro"
+        "miwaku-okasan"
       ]
     },
     {
@@ -264,7 +264,7 @@
   ],
   "network": [
     {
-      "target": "miwaku-chihiro",
+      "target": "miwaku-okasan",
       "label": "Chihiro",
       "category": "Mentorat / affection",
       "x": 310,

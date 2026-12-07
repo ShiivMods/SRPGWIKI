@@ -283,3 +283,19 @@ test('navigation par époque : filtres, recherche et tri narratif conservé',()=
  const rated=visible.filter(x=>x.dataset.score!=='');assert.ok(rated.every((x,i)=>!i||Number(rated[i-1].dataset.score)>=Number(x.dataset.score)));assert.ok(visible.slice(rated.length).every(x=>x.dataset.score===''));
  modes[0].click();assert.equal(sort.value,'score-desc');assert.ok(entries.every(x=>!x.hidden));
 });
+
+test('accueil : accès direct à l’encyclopédie',()=>{
+ const html=readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');
+ assert.match(html,/class="home-encyclopedia"[^]*?<a class="action" href="\/techniques\/">Consulter l’encyclopédie/);
+ assert.match(html,/href="\/personnages\/">Consulter les personnages/);
+ assert.ok(readFileSync(new URL('../dist/techniques/index.html',import.meta.url),'utf8').length>0);
+});
+test('Chihiro renvoie à la fiche canonique Miwaku Okasan',()=>{
+ for(const id of ['miwaku-kazuko','miwaku-asae']){
+  const data=JSON.parse(readFileSync(new URL('../data/characters/'+id+'/relations.json',import.meta.url),'utf8'));
+  assert.ok(data.links.some(x=>x.target==='miwaku-okasan'&&x.name==='Miwaku Okasan'));
+  assert.doesNotMatch(JSON.stringify(data),/"miwaku-chihiro"/);
+  const html=readFileSync(new URL('../dist/personnages/'+id+'/index.html',import.meta.url),'utf8');
+  assert.match(html,/href="\/personnages\/miwaku-okasan\/"[^]*?<span class="mini-name">Miwaku Okasan<\/span>/);
+ }
+});
