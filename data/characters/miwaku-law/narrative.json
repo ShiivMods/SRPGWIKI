@@ -1,0 +1,183 @@
+{
+  "scores": {
+    "Construction du personnage": 9,
+    "Cohérence psychologique": 9,
+    "Évolution idéologique": 9.2,
+    "Profondeur psychologique": 8.8,
+    "Qualité des relations": 9.1,
+    "Complexité morale": 9.1,
+    "Originalité": 8.6,
+    "Symbolisme": 8.8,
+    "Qualité d’écriture": 8.1,
+    "Intégration au lore": 9,
+    "Impact narratif": 8.4,
+    "Construction de l’arc narratif à ce jour": 8.9
+  },
+  "scoreProvenance": "Provisoire : appréciation des passages examinés, sans pénaliser l'absence de fin.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'enfance et la liberté rêvée",
+      "period": "Vers l'an -6 · 13 ans",
+      "description": "L'enfance et la liberté rêvée",
+      "rps": 4
+    },
+    {
+      "id": "II",
+      "label": "L'humiliation et l'apprentissage",
+      "period": "Vers l'an -5 · 14 ans",
+      "description": "L'humiliation et l'apprentissage",
+      "rps": 7
+    },
+    {
+      "id": "III",
+      "label": "Le refuge et les premières responsabilités",
+      "period": "Vers l'an -5 · 14 ans",
+      "description": "Le refuge et les premières responsabilités",
+      "rps": 4
+    },
+    {
+      "id": "IV",
+      "label": "Lewis et la protection du clan",
+      "period": "Vers l'an -4 · 15 ans",
+      "description": "Lewis et la protection du clan",
+      "rps": 14
+    },
+    {
+      "id": "V",
+      "label": "Le retour au service impérial",
+      "period": "Vers l'an -1 · 18 ans",
+      "description": "Le retour au service impérial",
+      "rps": 1
+    },
+    {
+      "id": "VI",
+      "label": "La guerre et la loyauté mise à l'épreuve",
+      "period": "Vers l'an 0 · 19 ans",
+      "description": "La guerre et la loyauté mise à l'épreuve",
+      "rps": 6
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": -6,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin d'autonomie": 7,
+        "Ressentiment": 4,
+        "Attachement aux proches": 8,
+        "Prise de risque": 2,
+        "Maîtrise sociale": 5
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin d'autonomie": 9,
+        "Ressentiment": 9,
+        "Attachement aux proches": 8,
+        "Prise de risque": 8,
+        "Maîtrise sociale": 4
+      }
+    },
+    {
+      "era": "III",
+      "year": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin d'autonomie": 7,
+        "Ressentiment": 7,
+        "Attachement aux proches": 8,
+        "Prise de risque": 5,
+        "Maîtrise sociale": 7
+      }
+    },
+    {
+      "era": "IV",
+      "year": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin d'autonomie": 8,
+        "Ressentiment": 7,
+        "Attachement aux proches": 9,
+        "Prise de risque": 6,
+        "Maîtrise sociale": 9
+      }
+    },
+    {
+      "era": "V",
+      "year": -1,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin d'autonomie": 7,
+        "Ressentiment": 6,
+        "Attachement aux proches": 9,
+        "Prise de risque": 7,
+        "Maîtrise sociale": 8
+      }
+    },
+    {
+      "era": "VI",
+      "year": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin d'autonomie": 9,
+        "Ressentiment": 7,
+        "Attachement aux proches": 10,
+        "Prise de risque": 9,
+        "Maîtrise sociale": 8
+      }
+    }
+  ],
+  "diagrams": {
+    "cycle": {
+      "type": "flow",
+      "items": [
+        [
+          "Humiliation",
+          "Perte de pouvoir et désir de revanche"
+        ],
+        [
+          "Apprentissage",
+          "Azamuku puis Willston"
+        ],
+        [
+          "Protection",
+          "Réseau Miwaku et sauvetage"
+        ],
+        [
+          "Service",
+          "Confiance envers Shizuka"
+        ],
+        [
+          "Rupture",
+          "Refus d'abandonner Hiroo et fidélité revendiquée à Kumo"
+        ]
+      ]
+    },
+    "contradictions": {
+      "type": "compare",
+      "items": [
+        [
+          "Kumo",
+          "Patrie qu'il affirme servir"
+        ],
+        [
+          "Empire",
+          "Institutions qu'il conteste lorsqu'elles mettent ses proches en danger"
+        ],
+        [
+          "Politesse",
+          "Maîtrise de l'apparence"
+        ],
+        [
+          "Colère",
+          "Vengeance persistante et décisions risquées"
+        ]
+      ]
+    }
+  }
+}
