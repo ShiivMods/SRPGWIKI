@@ -209,3 +209,16 @@ Usagi demeure un médecin violent, un expérimentateur et un serviteur fidèle d
 [[viz:scores]]
 
 La construction du personnage, la complexité morale, le symbolisme et les relations constituent ses points forts : le décalage entre le bouffon et le chercheur n'est jamais gratuit et ses liens avec Saru et Masashi éclairent l'ensemble de son parcours. La progression idéologique est particulièrement convaincante dans le passage de la fidélité subie à la recherche d'une liberté choisie. Les limites tiennent surtout aux répétitions, à l'irrégularité formelle de certains posts et aux ellipses entre les années. Le critère de construction de l'arc à ce jour récompense la convergence des motifs, pas le décès en lui-même.
+
+- **Construction du personnage (9,7/10).** le masque, le rejet et le besoin d'être indispensable structurent le personnage jusqu'à la réappropriation de son nom.
+- **Cohérence psychologique (9,5/10).** son désir de liberté demeure compatible avec sa fidélité à Masashi ; les ellipses limitent néanmoins l'observation de certaines transitions.
+- **Évolution idéologique (9,4/10).** le service imposé devient une revendication de choix, sans rupture complète avec Kumo.
+- **Profondeur psychologique (9,7/10).** le besoin d'affection, la honte des origines et la recherche d'utilité éclairent ses contradictions.
+- **Qualité des relations (9,8/10).** Saru, Masashi, Soma et Soshi révèlent des dimensions différentes de sa manière de transmettre ou de contrôler.
+- **Complexité morale (9,8/10).** il combat certaines exclusions tout en expérimentant sur des personnes vulnérables.
+- **Originalité (9,7/10).** le bouffon masqué et le médecin expérimentateur forment une combinaison singulière.
+- **Symbolisme (9,8/10).** le masque, le terrier et les chaînes relient identité, dépendance et émancipation.
+- **Qualité d’écriture (9,1/10).** les motifs et dialogues soutiennent l'arc, malgré des répétitions et des irrégularités formelles.
+- **Intégration au lore (9,6/10).** médecine, hérédités et organisation clandestine s'insèrent dans les institutions de Kumo.
+- **Impact narratif (9,6/10).** ses actes modifient les trajectoires des parias et laissent un héritage dont certaines conséquences restent inconnues.
+- **Construction de l’arc narratif à ce jour (9,7/10).** la révélation du nom et la transmission réunissent les fils de l'arc, indépendamment de sa disparition.
