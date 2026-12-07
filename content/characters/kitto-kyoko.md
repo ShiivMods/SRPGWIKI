@@ -334,51 +334,65 @@ En quittant les lieux, Kyoko revient à Tsuyo pour prendre le train vers Kinchū
 
 ## Personnalité
 
+[[viz:psychology]]
+
 ### Le tempérament et les valeurs de jeunesse
 
-Kyoko se montre d'abord enjouée, spontanée et particulièrement active. Les épisodes de sa jeunesse ne se limitent pas à la recherche de puissance : elle apprécie les attentions de sa mère, se préoccupe de l'avenir de sa sœur, protège des enfants maltraités et propose son aide aux nouveaux habitants. Son caractère compétitif peut néanmoins l'amener à traiter la plupart de ses activités comme des occasions de mesurer sa valeur.
+Kyoko se montre d'abord enjouée, spontanée et particulièrement active. Les épisodes de sa jeunesse ne se limitent pas à la recherche de puissance : elle apprécie les attentions de sa mère, se préoccupe de l'avenir de sa sœur, protège des enfants maltraités et propose son aide aux nouveaux habitants. Son caractère compétitif peut néanmoins l'amener à traiter la plupart de ses activités comme des occasions de mesurer sa valeur. [Passer le flambeau.](#rp-2442) · [Naissance d'une rivalité.](#rp-2758) · [Bienvenue ! Vous pouvez m'aider ?](#rp-2532) · [Souris et tais-toi...](#rp-2440) · [Blanc comme neige](#rp-2451)
 
-Son éducation fait de l'épée, de la loyauté et de la protection d'autrui des éléments étroitement liés. Elle cherche à honorer son père en devenant capable de remplir les responsabilités qu'il lui a transmises. La perte de Shizure rend la figure de Wattan d'autant plus importante dans son développement.
+Son éducation fait de l'épée, de la loyauté et de la protection d'autrui des éléments étroitement liés. Elle cherche à honorer son père en devenant capable de remplir les responsabilités qu'il lui a transmises. La perte de Shizure rend la figure de Wattan d'autant plus importante dans son développement. [Passer le flambeau.](#rp-2442) · [La perte d'un père.](#rp-2455) · [Encore une de moins.](#rp-2452)
 
 ### La culpabilité et la prise de risque
 
-Plusieurs événements distincts montrent un mécanisme récurrent : Kyoko s'attribue la responsabilité des conséquences d'une décision même lorsque d'autres personnes ou des circonstances extérieures y ont contribué. Les blessures de Mamoru, le sacrifice de Wattan et les décès de Sayuri et de Minori en constituent des exemples.
+Plusieurs événements distincts montrent un mécanisme récurrent : Kyoko s'attribue la responsabilité des conséquences d'une décision même lorsque d'autres personnes ou des circonstances extérieures y ont contribué. Les blessures de Mamoru, le sacrifice de Wattan et les décès de Sayuri et de Minori en constituent des exemples. [Rendez-vous à 14h.](#rp-2538) · [Demander pardon.](#rp-2669) · [« Contournes l'ogre ! »](#rp-2951) · [On a vite soif ici dis-donc](#rp-3217) · [Question d'avenir](#rp-3439)
 
-Ce sentiment ne conduit pas systématiquement à l'abandon de son objectif. Au contraire, elle considère souvent que continuer à agir est le seul moyen de donner un sens aux sacrifices passés. La volonté d'éviter de nouvelles pertes entre alors en tension avec sa disposition à s'exposer au danger et à impliquer des compagnons dans des opérations dont elle ne maîtrise pas toutes les conséquences.
+Ce sentiment ne conduit pas systématiquement à l'abandon de son objectif. Au contraire, elle considère souvent que continuer à agir est le seul moyen de donner un sens aux sacrifices passés. La volonté d'éviter de nouvelles pertes entre alors en tension avec sa disposition à s'exposer au danger et à impliquer des compagnons dans des opérations dont elle ne maîtrise pas toutes les conséquences. [Au fil des nuits...](#rp-2960) · [Question d'avenir](#rp-3439) · [La fin du périple](#rp-3643)
 
 [[viz:guilt-cycle]]
 
+L'entretien avec Itsuki précise le mécanisme de cette culpabilité : la possibilité d'une existence ordinaire lui est explicitement offerte, mais Kyoko attribue à ses propres actes la perte de Konoha et de Minori. Sa narration insiste sur le rôle de ses principes et sur la conviction croissante d'avoir raison. Le problème n'est donc pas seulement l'impossibilité extérieure de revenir à une vie paisible : elle ne s'autorise plus à choisir cette voie. Cette fermeture progressive est un indice de radicalisation, sans constituer un diagnostic psychologique. [Question d'avenir](#rp-3439)
+
 ### Une distance affective incomplète
 
-Kyoko adulte s'efforce de ne pas montrer ses sentiments. Elle distingue la confiance, la loyauté et l'utilité d'un allié, et peut envisager la trahison de quelqu'un sans remettre en question la totalité de son projet. Cette méfiance ne signifie pas l'absence d'attachements.
+Kyoko adulte s'efforce de ne pas montrer ses sentiments. Elle distingue la confiance, la loyauté et l'utilité d'un allié, et peut envisager la trahison de quelqu'un sans remettre en question la totalité de son projet. Cette méfiance ne signifie pas l'absence d'attachements. [Question d'avenir](#rp-3439) · [L'Ombre du renouveau](#rp-3593)
 
-La protection offerte à Miyuka après sa capture, la décision de ne pas dénoncer Aïma et la volonté d'éviter de perturber la nouvelle vie de Hikaru témoignent d'une attention qui persiste envers des personnes de son passé. Avec Kohana, elle assume même une relation familiale choisie. Ces comportements contrastent avec son image publique d'exécutrice, sans annuler les actes violents qu'elle accomplit au service de ses objectifs.
+La protection offerte à Miyuka après sa capture, la décision de ne pas dénoncer Aïma et la volonté d'éviter de perturber la nouvelle vie de Hikaru témoignent d'une attention qui persiste envers des personnes de son passé. Avec Kohana, elle assume même une relation familiale choisie. Ces comportements contrastent avec son image publique d'exécutrice, sans annuler les actes violents qu'elle accomplit au service de ses objectifs. [Retrouvailles](#rp-3594) · [La femme au grand coeur](#rp-3631) · [Sous la plume de Chikara Hikaru](#rp-3615) · [Héritage familial](#rp-3638)
 
 ## Idéologie et philosophie
 
+[[viz:ideology-values]]
+
+[[viz:ideology-methods]]
+
 ### Loyauté au village et responsabilité individuelle
 
-L'idéal initial de Kyoko repose sur le service de Konoha. Elle souhaite que la force des combattants Kitto contribue à la protection de la population et à la restauration de la place de son clan. Elle distingue déjà, au cours de sa jeunesse, la valeur des individus des préjugés qui visent certains groupes.
+[[viz:early]]
 
-Les accusations de Tsuyoshi et les conflits auxquels elle participe modifient son rapport à la loyauté. Elle en vient à considérer que l'obéissance à une autorité ne saurait dispenser un individu de juger les actes qui lui sont demandés. Le départ de Konoha représente une première tentative de faire prévaloir cette responsabilité personnelle sur les obligations auxquelles elle avait été soumise.
+L'idéal initial de Kyoko repose sur le service de Konoha. Elle souhaite que la force des combattants Kitto contribue à la protection de la population et à la restauration de la place de son clan. Elle distingue déjà, au cours de sa jeunesse, la valeur des individus des préjugés qui visent certains groupes. [Une rencontre inattendue.](#rp-2478) · [Un nouveau départ.](#rp-2441) · [Bienvenue ! Vous pouvez m'aider ?](#rp-2532) · [Souris et tais-toi...](#rp-2440)
+
+Les accusations de Tsuyoshi et les conflits auxquels elle participe modifient son rapport à la loyauté. Elle en vient à considérer que l'obéissance à une autorité ne saurait dispenser un individu de juger les actes qui lui sont demandés. Le départ de Konoha représente une première tentative de faire prévaloir cette responsabilité personnelle sur les obligations auxquelles elle avait été soumise. [Une nouvelle première fois](#rp-2569) · [Comme un sentiment de revanche...](#rp-2837) · [Une vision différente](#rp-2946) · [Le choix d'une vie.](#rp-2913)
 
 ### La critique du chakra
 
-La remise en question de Kyoko porte d'abord sur les pratiques d'un village, puis s'étend au système des clans et aux conséquences de l'usage du chakra. Ses recherches lui font considérer cette énergie non seulement comme un moyen de combat, mais comme un facteur de transformation de l'environnement et des rapports de domination.
+La remise en question de Kyoko porte d'abord sur les pratiques d'un village, puis s'étend au système des clans et aux conséquences de l'usage du chakra. Ses recherches lui font considérer cette énergie non seulement comme un moyen de combat, mais comme un facteur de transformation de l'environnement et des rapports de domination. [Là, où tout a commencé](#rp-3567) · [Une rencontre automnale](#rp-3458) · [Énigmes du Désert](#rp-3426)
 
-Ses observations des temples, de la libération d'énergie dans le désert et des Minashigo nourrissent son projet. Elle attribue aux générations passées une responsabilité dans l'existence des menaces qui pèsent sur les populations. Cette interprétation appartient à Kyoko : elle n'établit pas à elle seule une explication complète de l'origine de tous ces phénomènes.
+Ses observations des temples, de la libération d'énergie dans le désert et des Minashigo nourrissent son projet. Elle attribue aux générations passées une responsabilité dans l'existence des menaces qui pèsent sur les populations. Cette interprétation appartient à Kyoko : elle n'établit pas à elle seule une explication complète de l'origine de tous ces phénomènes. [Énigmes du Désert](#rp-3426) · [Le destin des uns...](#rp-3551) · [... La Lutte des autres](#rp-3556) · [Dans la gueule du loup](#rp-3564) · [Le Lac des Prières](#rp-3642)
 
 ### L'ordre impérial et la liberté
 
-Kyoko adhère à l'Empire parce qu'elle estime possible d'y construire un monde moins dépendant du chakra. Elle accepte cependant un ordre qui restreint les anciens ninjas et exige d'eux une fidélité imposée. L'offre faite à Shirona et Sora reproduit ainsi, sous une autre autorité, le dilemme auquel Kyoko avait elle-même été confrontée : accepter les conditions du pouvoir ou risquer de perdre sa liberté et sa vie.
+Kyoko adhère à l'Empire parce qu'elle estime possible d'y construire un monde moins dépendant du chakra. Elle accepte cependant un ordre qui restreint les anciens ninjas et exige d'eux une fidélité imposée. L'offre faite à Shirona et Sora reproduit ainsi, sous une autre autorité, le dilemme auquel Kyoko avait elle-même été confrontée : accepter les conditions du pouvoir ou risquer de perdre sa liberté et sa vie. [Les dures Lois de l'Empire](#rp-3596) · [Le choix d'une vie.](#rp-2913)
 
-L'exécutrice continue de défendre des intérêts personnels à côté de ses fonctions impériales. Elle ne souhaite pas devenir dirigeante et ne considère pas l'Empire comme l'aboutissement définitif de son projet. Ses conversations avec Masashi et Kazuko illustrent l'écart entre les intérêts de l'institution et sa recherche d'une solution durable au problème du chakra.
+L'exécutrice continue de défendre des intérêts personnels à côté de ses fonctions impériales. Elle ne souhaite pas devenir dirigeante et ne considère pas l'Empire comme l'aboutissement définitif de son projet. Ses conversations avec Masashi et Kazuko illustrent l'écart entre les intérêts de l'institution et sa recherche d'une solution durable au problème du chakra. [L'Ombre du renouveau](#rp-3593) · [Quand l’échiquier se referme](#rp-3599) · [Artisans du monde](#rp-3611) · [Sur les rails](#rp-3622)
+
+La divergence avec Masashi apparaît nettement dans leur entretien de l'an 8. Le Hattori ne partage pas sa volonté de modifier le destin des vivants ; il lui laisse pourtant la responsabilité de ses choix et lui remet la bague. Il ne faut donc pas interpréter la transmission de cet objet comme un aval donné à son projet. Cette distinction permet de comprendre comment Kyoko peut s'approprier les connaissances d'un maître tout en contestant sa philosophie. [Quand l'échiquier se referme](#rp-3599)
 
 ### La remise en question du destin
 
-Le dernier périple connu donne une dimension métaphysique à cette réflexion. Kyoko est amenée à considérer que les structures du monde ont elles-mêmes été déterminées par les choix d'êtres antérieurs. Elle retrouve à cette échelle la question qui accompagnait déjà son enfance : un individu doit-il accepter l'avenir voulu par ceux qui l'ont précédé ?
+Le dernier périple connu donne une dimension métaphysique à cette réflexion. Kyoko est amenée à considérer que les structures du monde ont elles-mêmes été déterminées par les choix d'êtres antérieurs. Elle retrouve à cette échelle la question qui accompagnait déjà son enfance : un individu doit-il accepter l'avenir voulu par ceux qui l'ont précédé ? [Passer le flambeau.](#rp-2442) · [La fin du périple](#rp-3643)
 
-Sa réflexion finale s'oriente vers la possibilité de créer une autre voie. L'interrogation reste ouverte : le récit n'établit pas qu'elle ait réussi à agir sur le cycle ni qu'elle ait arrêté une solution définitive.
+Sa réflexion finale s'oriente vers la possibilité de créer une autre voie. L'interrogation reste ouverte : le récit n'établit pas qu'elle ait réussi à agir sur le cycle ni qu'elle ait arrêté une solution définitive. [La fin du périple](#rp-3643)
+
+La vision de Konohanasakuya apporte un contre-exemple à l'idée que la suppression d'une source de puissance résoudrait mécaniquement la violence : une énergie offerte par compassion a été appropriée par des groupes rivaux, et le sacrifice de sa créatrice n'a pas garanti une paix durable. Le récit présente le cube comme un moyen de remodeler les flux, tandis que la bague est un témoin lié au sceau, non une arme. Kyoko voit alors une possibilité nouvelle, mais ses propres souvenirs lui rappellent aussi qu'elle rêvait d'une vie de voyages, très éloignée du rôle qu'elle occupe désormais. Le passage articule ainsi liberté personnelle, ambition métaphysique et danger d'imposer sa volonté à autrui. [La fin du périple](#rp-3643)
 
 ## Relations
 
@@ -386,71 +400,73 @@ Sa réflexion finale s'oriente vers la possibilité de créer une autre voie. L'
 
 ### Famille et proches de jeunesse
 
-**Kitto Shizure.** Père et premier maître de Kyoko, il lui transmet le sabre familial ainsi qu'une conception du devoir. Son absence demeure fondatrice. Si Kyoko le considère comme mort, les circonstances initiales de sa disparition ne permettent pas de confondre cette conviction avec la découverte de son corps.
+**Kitto Shizure.** Père et premier maître de Kyoko, il lui transmet le sabre familial ainsi qu'une conception du devoir. Son absence demeure fondatrice. Si Kyoko le considère comme mort, les circonstances initiales de sa disparition ne permettent pas de confondre cette conviction avec la découverte de son corps. [Passer le flambeau.](#rp-2442) · [La perte d'un père.](#rp-2455)
 
-**Kitto Hegi.** Mère de Kyoko, elle est attentive à l'éducation et à la sécurité de ses enfants, tout en imposant des limites à la conduite de sa fille. Le secret relatif à Shizure et la désertion mettent en évidence l'opposition entre la protection recherchée par Hegi et le besoin de vérité de Kyoko. Leur rencontre de l'an -1 se déroule dans un contexte de méfiance et de blessures.
+**Kitto Hegi.** Mère de Kyoko, elle est attentive à l'éducation et à la sécurité de ses enfants, tout en imposant des limites à la conduite de sa fille. Le secret relatif à Shizure et la désertion mettent en évidence l'opposition entre la protection recherchée par Hegi et le besoin de vérité de Kyoko. Leur rencontre de l'an -1 se déroule dans un contexte de méfiance et de blessures. [La perte d'un père.](#rp-2455) · [Rendez-vous à 14h.](#rp-2538) · [Vivre ou laisser mourir.](#rp-3442)
 
-**Kitto Eiko.** Petite sœur de Kyoko, elle privilégie le soin et n'éprouve pas la même fascination pour le combat. Kyoko cherche à faciliter sa formation et s'inquiète des conséquences de sa désertion sur leur relation. Le papillon qu'elle fait remettre à Eiko illustre sa volonté de préserver ce lien malgré leur séparation.
+**Kitto Eiko.** Petite sœur de Kyoko, elle privilégie le soin et n'éprouve pas la même fascination pour le combat. Kyoko cherche à faciliter sa formation et s'inquiète des conséquences de sa désertion sur leur relation. Le papillon qu'elle fait remettre à Eiko illustre sa volonté de préserver ce lien malgré leur séparation. [Un joli cadeau.](#rp-2531) · [J'aurais préférée rester dormir...](#rp-2812) · [Se connaître soi-même](#rp-2993) · [« Contournes l'ogre ! »](#rp-2951)
 
-**Kitto Wattan.** Grande sœur de cœur et repère affectif. Sa rencontre avec Kyoko intervient après la disparition de Shizure, puis leur relation s'approfondit jusqu'à son intervention lors de la désertion. Le sacrifice que Kyoko lui attribue devient un motif de poursuite de ses recherches. La confrontation de l'an 8 réunit cette mémoire, son rejet des Minashigo et sa volonté de rendre le repos à Wattan.
+**Kitto Wattan.** Grande sœur de cœur et repère affectif. Sa rencontre avec Kyoko intervient après la disparition de Shizure, puis leur relation s'approfondit jusqu'à son intervention lors de la désertion. Le sacrifice que Kyoko lui attribue devient un motif de poursuite de ses recherches. La confrontation de l'an 8 réunit cette mémoire, son rejet des Minashigo et sa volonté de rendre le repos à Wattan. [La perte d'un père.](#rp-2455) · [Encore une de moins.](#rp-2452) · [Cinq ans plus tard...](#rp-2460) · [« Contournes l'ogre ! »](#rp-2951) · [La fin du périple](#rp-3643)
 
 ### Amour, amitiés et compagnons
 
 **Rihatsu Minori.** Au sein du groupe d'Itsuki, elle accompagne Kyoko dans ses activités et l'exploration des ruines. Leurs sentiments sont réciproques : Kyoko le reconnaît explicitement devant Itsuki et sa narration les décrit comme plus que de simples amies. Elles avaient promis de partir explorer le monde ensemble. La mort de Minori contribue au refus de Kyoko d'afficher ses sentiments et à sa conviction d'être responsable de la disparition de ses proches. Le statut officiel de leur relation n'est pas précisé. [Question d'avenir](#rp-3439)
 
-**Rihatsu Itsuki.** Chef du groupe rencontré à Koya, il accueille Kyoko dans son entourage. Lors de leurs retrouvailles, il lui annonce le décès de Minori et tente de lui faire accepter que sa vie ne doit pas nécessairement être consacrée à réparer le monde. Il représente une alternative à la logique d'isolement et de sacrifice.
+**Rihatsu Itsuki.** Chef du groupe rencontré à Koya, il accueille Kyoko dans son entourage. Lors de leurs retrouvailles, il lui annonce le décès de Minori et tente de lui faire accepter que sa vie ne doit pas nécessairement être consacrée à réparer le monde. Il représente une alternative à la logique d'isolement et de sacrifice. [Des Rihatsu pas comme les autres](#rp-3559) · [Question d'avenir](#rp-3439)
 
-**Uzumaki Sayuri.** Kyoko rencontre Sayuri en arrivant dans le désert, puis s'appuie sur son aide durant sa vie à Koya. Elles se retrouvent confrontées aux forces de Konoha. Kyoko associe la mort de Sayuri à ses propres décisions, ce qui alimente son sentiment de responsabilité.
+**Uzumaki Sayuri.** Kyoko rencontre Sayuri en arrivant dans le désert, puis s'appuie sur son aide durant sa vie à Koya. Elles se retrouvent confrontées aux forces de Konoha. Kyoko associe la mort de Sayuri à ses propres décisions, ce qui alimente son sentiment de responsabilité. [Un territoire inconnu](#rp-2984) · [Désert déprimant](#rp-3062) · [On a vite soif ici dis-donc](#rp-3217)
 
-**Uzumaki Tetsuko.** Compagne d'entraînement, de mission et de convalescence, elle est présente lors des premières révélations de Tsuyoshi. Leurs discussions et leur coopération montrent une proximité qui n'est pas fondée uniquement sur la hiérarchie. En l'an 0, Kyoko ne souhaite toujours pas profiter d'une occasion de la combattre.
+**Uzumaki Tetsuko.** Compagne d'entraînement, de mission et de convalescence, elle est présente lors des premières révélations de Tsuyoshi. Leurs discussions et leur coopération montrent une proximité qui n'est pas fondée uniquement sur la hiérarchie. En l'an 0, Kyoko ne souhaite toujours pas profiter d'une occasion de la combattre. [Une nouvelle première fois](#rp-2569) · [Un nouveau jour de printemps.](#rp-2755) · [L'Art de l'épéiste](#rp-2926) · [Énigmes du Désert](#rp-3426)
 
-**Uzumaki Kazuki.** Amie de jeunesse de Kyoko, elle bénéficie de son soutien et réside un temps au domicile des Kitto. Leur relation illustre une dimension de sa vie antérieure distincte des missions et de la recherche de puissance.
+**Uzumaki Kazuki.** Amie de jeunesse de Kyoko, elle bénéficie de son soutien et réside un temps au domicile des Kitto. Leur relation illustre une dimension de sa vie antérieure distincte des missions et de la recherche de puissance. [L'Artiste et la Guerrière](#rp-2563) · [L'Art de l'épéiste](#rp-2926)
 
-**Uzumaki Miyuka.** Alliée durant la période de Tsuyo, elle contribue à la survie et aux activités de Kyoko. Leurs objectifs ne sont pas identiques ; Kyoko reconnaît néanmoins sa dette et l'importance de son aide. Leur relation prend une autre forme lorsque Kyoko doit traiter Miyuka comme prisonnière de l'Empire.
+**Uzumaki Miyuka.** Alliée durant la période de Tsuyo, elle contribue à la survie et aux activités de Kyoko. Leurs objectifs ne sont pas identiques ; Kyoko reconnaît néanmoins sa dette et l'importance de son aide. Leur relation prend une autre forme lorsque Kyoko doit traiter Miyuka comme prisonnière de l'Empire. [Psychopathe, hédoniste et meurtrière](#rp-3478) · [Un banal échange...](#rp-3548) · [Retrouvailles](#rp-3594)
 
-**Chikara Saori.** Compagne d'investigation à Kusa, puis collaboratrice dans les affaires liées aux Rihatsu et à l'Empire. Kyoko lui accorde suffisamment de confiance pour lui confier des opérations personnelles, tout en reconnaissant les risques qu'elle lui fait courir.
+**Chikara Saori.** Compagne d'investigation à Kusa, puis collaboratrice dans les affaires liées aux Rihatsu et à l'Empire. Kyoko lui accorde suffisamment de confiance pour lui confier des opérations personnelles, tout en reconnaissant les risques qu'elle lui fait courir. [Le destin des uns...](#rp-3551) · [... La Lutte des autres](#rp-3556) · [Dans la gueule du loup](#rp-3564) · [L'Ombre du renouveau](#rp-3593)
 
 ### Rivalités et enseignements
 
-**Chikara Hikaru.** Rival depuis l'académie, il accompagne le développement des compétences de Kyoko et devient un ami avec lequel elle partage aussi des moments sans rapport avec le combat. Elle conserve une forme de retenue envers lui après sa désertion et cherche à ne pas perturber sa nouvelle existence d'écrivain.
+**Chikara Hikaru.** Rival depuis l'académie, il accompagne le développement des compétences de Kyoko et devient un ami avec lequel elle partage aussi des moments sans rapport avec le combat. Elle conserve une forme de retenue envers lui après sa désertion et cherche à ne pas perturber sa nouvelle existence d'écrivain. [Naissance d'une rivalité.](#rp-2758) · [Rivalitée entraînante](#rp-2480) · [Un an de plus.](#rp-2741) · [Sous la plume de Chikara Hikaru](#rp-3615)
 
-**Chikara Heiwa.** Hokage et épéiste admirée de Kyoko, elle devient son enseignante. Elle incarne initialement la possibilité d'allier force martiale et responsabilité politique. La désertion puis leurs retrouvailles autour du Lac des Prières modifient leur rapport, sans effacer la place de Heiwa dans sa formation.
+**Chikara Heiwa.** Hokage et épéiste admirée de Kyoko, elle devient son enseignante. Elle incarne initialement la possibilité d'allier force martiale et responsabilité politique. La désertion puis leurs retrouvailles autour du Lac des Prières modifient leur rapport, sans effacer la place de Heiwa dans sa formation. [Croiser les lames](#rp-2464) · [ Nous te souhaitons un joyeux anniversaire ](#rp-2582) · [Le Lac des Prières](#rp-3642)
 
-**Kitto Mamoru.** Un des premiers amis de Kyoko à Konoha. Leur relation connaît une rupture lorsqu'un entraînement provoque son hospitalisation ; Kyoko lui présente ensuite ses excuses. Mamoru se trouve plus tard du côté des personnes qui tentent de l'empêcher de quitter le village.
+**Kitto Mamoru.** Un des premiers amis de Kyoko à Konoha. Leur relation connaît une rupture lorsqu'un entraînement provoque son hospitalisation ; Kyoko lui présente ensuite ses excuses. Mamoru se trouve plus tard du côté des personnes qui tentent de l'empêcher de quitter le village. [Le temps est au changement.](#rp-2439) · [Rendez-vous à 14h.](#rp-2538) · [Demander pardon.](#rp-2669) · [Le choix d'une vie.](#rp-2913)
 
-**Hattori Masashi.** Interlocuteur et guide dans la compréhension de l'énergie spirituelle. Il donne à Kyoko des moyens de dépasser les connaissances qui lui avaient été transmises à Konoha et lui fournit, en l'an 8, la bague qui la conduit vers son ultime découverte connue. Leur proximité repose notamment sur leurs échanges intellectuels, sans que leurs projets puissent être confondus.
+**Hattori Masashi.** Interlocuteur et guide dans la compréhension de l'énergie spirituelle. Il donne à Kyoko des moyens de dépasser les connaissances qui lui avaient été transmises à Konoha et lui fournit, en l'an 8, la bague qui la conduit vers son ultime découverte connue. Leur proximité repose notamment sur leurs échanges intellectuels, sans que leurs projets puissent être confondus. [Une rencontre automnale](#rp-3458) · [Sous l'arbre au sang](#rp-3586) · [Quand l’échiquier se referme](#rp-3599)
 
-**Miwaku Kohana.** Rencontrée lors d'une opération en l'an 0, Kohana devient sa disciple, puis sa famille choisie. Kyoko lui confie Furaingusōdo, lui transmet ses compétences et utilise son autorité pour tenter de lui éviter certains dangers. Elle demeure toutefois partagée entre le désir de la protéger, ses responsabilités impériales et les intérêts de ses propres recherches.
+**Miwaku Kohana.** Rencontrée lors d'une opération en l'an 0, Kohana devient sa disciple, puis sa famille choisie. Kyoko lui confie Furaingusōdo, lui transmet ses compétences et utilise son autorité pour tenter de lui éviter certains dangers. Elle demeure toutefois partagée entre le désir de la protéger, ses responsabilités impériales et les intérêts de ses propres recherches. [Mission rang B : A la recherche de la cohorte](#rp-3464) · [Psychopathe, hédoniste et meurtrière](#rp-3478) · [Héritage familial](#rp-3638) · [Les Disciples d'une Kitto](#rp-3665)
+
+Le don de Furaingusōdo est particulièrement explicite : dans sa narration, Kyoko place Kohana parmi les rares personnes ayant compté autant que Minori, Wattan et sa sœur. Elle lui laisse le droit de renommer l'arme et de la transmettre à son tour. Cette liberté accordée à l'héritière distingue ce geste de la transmission familiale initiale, assortie d'obligations. Le changement de filiation symbolique n'efface cependant pas l'asymétrie entre maîtresse et disciple. [Héritage familial](#rp-3638)
 
 [[viz:transmission]]
 
 ### Interlocuteurs politiques et adversaires
 
-**Rihatsu Tsuyoshi.** Ses accusations et les combats qu'il mène contre Kyoko jouent un rôle majeur dans la remise en question de la vision qu'elle possède de Konoha. Elle recherche ensuite sa présence dans le désert pour confronter les versions du monde qui lui ont été présentées.
+**Rihatsu Tsuyoshi.** Ses accusations et les combats qu'il mène contre Kyoko jouent un rôle majeur dans la remise en question de la vision qu'elle possède de Konoha. Elle recherche ensuite sa présence dans le désert pour confronter les versions du monde qui lui ont été présentées. [Une nouvelle première fois](#rp-2569) · [Comme un sentiment de revanche...](#rp-2837) · [Énigmes du Désert](#rp-3426)
 
-**Kitto Kotaro.** Adversaire lors de la poursuite de Kyoko, puis interlocuteur à Tsuyo. Leurs rencontres mettent en évidence des conceptions différentes de la fidélité à Konoha, de la paix et des responsabilités d'un shinobi.
+**Kitto Kotaro.** Adversaire lors de la poursuite de Kyoko, puis interlocuteur à Tsuyo. Leurs rencontres mettent en évidence des conceptions différentes de la fidélité à Konoha, de la paix et des responsabilités d'un shinobi. [On a vite soif ici dis-donc](#rp-3217) · [La philosophie d'un village](#rp-3412) · [Vérité subjective](#rp-3527)
 
-**Uzumaki Kimino.** Ancien Hokage et partenaire d'entraînement, il est aussi l'une des personnes auxquelles Kyoko adresse ses premières interrogations sur le village. Leur divergence s'accentue à mesure que sa critique du système ninja se radicalise.
+**Uzumaki Kimino.** Ancien Hokage et partenaire d'entraînement, il est aussi l'une des personnes auxquelles Kyoko adresse ses premières interrogations sur le village. Leur divergence s'accentue à mesure que sa critique du système ninja se radicalise. [Faiblesse](#rp-2798) · [Une vision différente](#rp-2946)
 
-**Miwaku Kazuko.** L'Okasan est une interlocutrice recherchée par Kyoko pour ses connaissances et sa proximité avec les événements du Kakusei. Leurs intérêts peuvent converger malgré la rivalité entre Kazuko et Kohana.
+**Miwaku Kazuko.** L'Okasan est une interlocutrice recherchée par Kyoko pour ses connaissances et sa proximité avec les événements du Kakusei. Leurs intérêts peuvent converger malgré la rivalité entre Kazuko et Kohana. [Artisans du monde](#rp-3611) · [Quand l’échiquier se referme](#rp-3599)
 
-**Gaikotsu Mai.** Collègue impériale chargée de prendre le commandement de l'armée en l'absence de Kyoko. Leur rencontre à Tsuyo montre que les responsabilités militaires de l'exécutrice impliquent également la coordination d'autres figures de l'Empire.
+**Gaikotsu Mai.** Collègue impériale chargée de prendre le commandement de l'armée en l'absence de Kyoko. Leur rencontre à Tsuyo montre que les responsabilités militaires de l'exécutrice impliquent également la coordination d'autres figures de l'Empire. [La réponse de l'Empire](#rp-3664)
 
 ## Capacités et compétences
 
 ### L'art du sabre
 
-Shizure initie Kyoko au kenjutsu dès l'enfance. Elle continue à développer sa maîtrise à l'académie, puis auprès de Heiwa et de ses autres partenaires d'entraînement. Ses voyages lui apportent des expériences différentes de celles des terrains de Konoha. Plus tard, le récit attribue également une part de son accomplissement martial à sa fréquentation des samouraïs.
+Shizure initie Kyoko au kenjutsu dès l'enfance. Elle continue à développer sa maîtrise à l'académie, puis auprès de Heiwa et de ses autres partenaires d'entraînement. Ses voyages lui apportent des expériences différentes de celles des terrains de Konoha. Plus tard, le récit attribue également une part de son accomplissement martial à sa fréquentation des samouraïs. [Passer le flambeau.](#rp-2442) · [Croiser les lames](#rp-2464) · [L'Art de l'épéiste](#rp-2926)
 
-À l'âge adulte, elle combat notamment à deux sabres et privilégie la précision, la rapidité et la coordination de ses mouvements. L'entraînement de Kohana en l'an 6 offre une démonstration de cette maîtrise. La confrontation avec le corps animé de Wattan montre toutefois que la connaissance d'une arme ou la qualité d'un épéiste ne garantissent pas une victoire sans difficulté.
+À l'âge adulte, elle combat notamment à deux sabres et privilégie la précision, la rapidité et la coordination de ses mouvements. L'entraînement de Kohana en l'an 6 offre une démonstration de cette maîtrise. La confrontation avec le corps animé de Wattan montre toutefois que la connaissance d'une arme ou la qualité d'un épéiste ne garantissent pas une victoire sans difficulté. [Les Disciples d'une Kitto](#rp-3665) · [La fin du périple](#rp-3643)
 
 ### Chakra et dôjutsu
 
-Kyoko indique à Nami que sa pupille héréditaire s'est manifestée pour la première fois vers l'âge de treize ans. Elle l'utilise notamment pour neutraliser une capacité héréditaire adverse par le regard. Durant sa jeunesse, sa principale difficulté est le coût énergétique de cette utilisation. Wattan l'aide à maintenir l'activation du dôjutsu et à mieux contrôler ses flux de chakra.
+Kyoko indique à Nami que sa pupille héréditaire s'est manifestée pour la première fois vers l'âge de treize ans. Elle l'utilise notamment pour neutraliser une capacité héréditaire adverse par le regard. Durant sa jeunesse, sa principale difficulté est le coût énergétique de cette utilisation. Wattan l'aide à maintenir l'activation du dôjutsu et à mieux contrôler ses flux de chakra. [Se connaître soi-même](#rp-2993) · [Maîtrise d'un don](#rp-2719) · [Maitrise d'un don Partie 2](#rp-2730)
 
-Elle apprend le ninjutsu et travaille plusieurs affinités. Les récits montrent notamment l'usage du raiton pour accompagner ses mouvements et ses armes, ainsi que l'utilisation du katon, dont des flammes blanches lors de certaines confrontations. Les enseignements reçus de Heiwa concernent également l'exécution de techniques d'une seule main et l'exploitation du chakra adverse.
+Elle apprend le ninjutsu et travaille plusieurs affinités. Les récits montrent notamment l'usage du raiton pour accompagner ses mouvements et ses armes, ainsi que l'utilisation du katon, dont des flammes blanches lors de certaines confrontations. Les enseignements reçus de Heiwa concernent également l'exécution de techniques d'une seule main et l'exploitation du chakra adverse. [Rivalitée entraînante](#rp-2480) · [Professeur remplaçant](#rp-3112) · [L'Art de l'épéiste](#rp-2926)
 
-Ses échanges avec Masashi lui permettent d'aborder la résonance et des propriétés plus vastes de l'énergie spirituelle. Ces connaissances ne doivent pas être confondues avec une maîtrise totale de tous les phénomènes qu'elle étudie.
+Ses échanges avec Masashi lui permettent d'aborder la résonance et des propriétés plus vastes de l'énergie spirituelle. Ces connaissances ne doivent pas être confondues avec une maîtrise totale de tous les phénomènes qu'elle étudie. [Une rencontre automnale](#rp-3458) · [Sous l'arbre au sang](#rp-3586) · [Quand l’échiquier se referme](#rp-3599)
 
 ### Armes et objets
 
@@ -478,33 +494,33 @@ L'identité exacte des armes ne doit pas être déduite d'une simple ressemblanc
 
 ### La transmission
 
-Le parcours de Kyoko comporte plusieurs formes de transmission : le devoir familial confié par Shizure, l'attachement construit avec Wattan, l'apprentissage martial auprès de Heiwa, la recherche intellectuelle auprès de Masashi et l'héritage offert à Kohana. Les enseignements ne sont pas tous acceptés de la même façon : Kyoko remet en question certaines obligations tout en conservant et adaptant des savoirs qu'elle a reçus.
+Le parcours de Kyoko comporte plusieurs formes de transmission : le devoir familial confié par Shizure, l'attachement construit avec Wattan, l'apprentissage martial auprès de Heiwa, la recherche intellectuelle auprès de Masashi et l'héritage offert à Kohana. Les enseignements ne sont pas tous acceptés de la même façon : Kyoko remet en question certaines obligations tout en conservant et adaptant des savoirs qu'elle a reçus. [Passer le flambeau.](#rp-2442) · [La perte d'un père.](#rp-2455) · [Croiser les lames](#rp-2464) · [Une rencontre automnale](#rp-3458) · [Héritage familial](#rp-3638)
 
-La comparaison entre le serment imposé à l'enfant et le don volontaire de Furaingusōdo à Kohana révèle un déplacement du lien entre famille et héritage. Il s'agit d'une lecture symbolique des deux scènes, et non de la preuve que toute forme de déterminisme a disparu de la relation avec sa disciple.
+La comparaison entre le serment imposé à l'enfant et le don volontaire de Furaingusōdo à Kohana révèle un déplacement du lien entre famille et héritage. Il s'agit d'une lecture symbolique des deux scènes, et non de la preuve que toute forme de déterminisme a disparu de la relation avec sa disciple. [Passer le flambeau.](#rp-2442) · [Héritage familial](#rp-3638)
 
 ### La contradiction entre liberté et contrainte
 
-Le départ de Konoha est motivé en partie par le refus d'une existence déterminée par les choix des autres. Kyoko accepte pourtant par la suite des contraintes politiques au nom d'une transformation plus vaste du monde. Sa fonction impériale et la latitude qu'elle accorde à ses proches rendent cette contradiction particulièrement visible.
+Le départ de Konoha est motivé en partie par le refus d'une existence déterminée par les choix des autres. Kyoko accepte pourtant par la suite des contraintes politiques au nom d'une transformation plus vaste du monde. Sa fonction impériale et la latitude qu'elle accorde à ses proches rendent cette contradiction particulièrement visible. [Le choix d'une vie.](#rp-2913) · [Les dures Lois de l'Empire](#rp-3596) · [Retrouvailles](#rp-3594)
 
-L'arc de l'an 8 prolonge la question à l'échelle de l'organisation du monde lui-même. La possibilité d'en devenir l'artisane ne résout pas nécessairement le problème initial : imposer une nouvelle vision de l'avenir peut reproduire les mécanismes auxquels Kyoko s'est opposée.
+L'arc de l'an 8 prolonge la question à l'échelle de l'organisation du monde lui-même. La possibilité d'en devenir l'artisane ne résout pas nécessairement le problème initial : imposer une nouvelle vision de l'avenir peut reproduire les mécanismes auxquels Kyoko s'est opposée. [La fin du périple](#rp-3643)
 
 ### Du quotidien à la métaphysique
 
-Les scènes de jeunesse montrent une vie familiale, des amitiés, des tâches ordinaires et des difficultés liées à la formation de genin. Les scènes plus tardives privilégient les missions, les désaccords politiques et les recherches métaphysiques. La relation de Kyoko au foyer reste toutefois perceptible dans des épisodes tels que sa rencontre avec Aïma, sa protection de Kohana et le souvenir d'Eiko.
+Les scènes de jeunesse montrent une vie familiale, des amitiés, des tâches ordinaires et des difficultés liées à la formation de genin. Les scènes plus tardives privilégient les missions, les désaccords politiques et les recherches métaphysiques. La relation de Kyoko au foyer reste toutefois perceptible dans des épisodes tels que sa rencontre avec Aïma, sa protection de Kohana et le souvenir d'Eiko. [Le temps est au changement.](#rp-2439) · [L'Artiste et la Guerrière](#rp-2563) · [Un an de plus.](#rp-2741) · [La femme au grand coeur](#rp-3631) · [Héritage familial](#rp-3638)
 
-Son évolution est donc également celle des situations dans lesquelles le récit la place : les conflits d'échelle collective n'effacent pas entièrement les préoccupations personnelles, mais modifient la place qu'elles occupent dans ses décisions.
+Son évolution est donc également celle des situations dans lesquelles le récit la place : les conflits d'échelle collective n'effacent pas entièrement les préoccupations personnelles, mais modifient la place qu'elles occupent dans ses décisions. [Question d'avenir](#rp-3439) · [Sous la plume de Chikara Hikaru](#rp-3615) · [La fin du périple](#rp-3643)
 
 ## Place dans le lore
 
-Kyoko participe à plusieurs ensembles d'événements qui dépassent sa propre histoire : les relations entre les clans de Konoha, les rapports entre le village et les Rihatsu, les anomalies environnementales du désert, les découvertes de Masashi, l'apparition ou la multiplication des Minashigo, le passage à l'ordre impérial et les investigations relatives au Kakusei.
+Kyoko participe à plusieurs ensembles d'événements qui dépassent sa propre histoire : les relations entre les clans de Konoha, les rapports entre le village et les Rihatsu, les anomalies environnementales du désert, les découvertes de Masashi, l'apparition ou la multiplication des Minashigo, le passage à l'ordre impérial et les investigations relatives au Kakusei. [Une nouvelle première fois](#rp-2569) · [Énigmes du Désert](#rp-3426) · [Une rencontre automnale](#rp-3458) · [Le destin des uns...](#rp-3551) · [Les dures Lois de l'Empire](#rp-3596) · [La fin du périple](#rp-3643)
 
-Elle relie ces domaines par son itinéraire, sans en être l'unique protagoniste. Les témoignages de Tsuyoshi, les recherches de Masashi, les décisions de l'Empire et les connaissances de Kazuko possèdent des origines et des finalités qui leur sont propres. La compréhension du monde par Kyoko ne constitue pas une description omnisciente de celui-ci.
+Elle relie ces domaines par son itinéraire, sans en être l'unique protagoniste. Les témoignages de Tsuyoshi, les recherches de Masashi, les décisions de l'Empire et les connaissances de Kazuko possèdent des origines et des finalités qui leur sont propres. La compréhension du monde par Kyoko ne constitue pas une description omnisciente de celui-ci. [Comme un sentiment de revanche...](#rp-2837) · [Quand l’échiquier se referme](#rp-3599) · [Artisans du monde](#rp-3611)
 
 ## Intrigues en cours
 
-À la dernière étape connue de son parcours, Kyoko revient vers Kinchū avec l'épée de Wattan. Elle n'a pas encore révélé comment elle compte exploiter les découvertes de son périple. Son interrogation sur le cube d'or et sur la création d'une voie propre demeure ouverte.
+À la dernière étape connue de son parcours, Kyoko revient vers Kinchū avec l'épée de Wattan. Elle n'a pas encore révélé comment elle compte exploiter les découvertes de son périple. Son interrogation sur le cube d'or et sur la création d'une voie propre demeure ouverte. [La fin du périple](#rp-3643) · [La réponse de l'Empire](#rp-3664)
 
-Les recherches relatives à la Prêtresse, aux conséquences du Kakusei et au rôle des pierres d'énergie ne sont pas closes. Les relations de Kyoko avec Kazuko et Kohana continuent de soulever la question de leurs objectifs respectifs. Le déplacement de Mai vers le sud introduit une nouvelle interrogation concernant l'action de l'Empire.
+Les recherches relatives à la Prêtresse, aux conséquences du Kakusei et au rôle des pierres d'énergie ne sont pas closes. Les relations de Kyoko avec Kazuko et Kohana continuent de soulever la question de leurs objectifs respectifs. Le déplacement de Mai vers le sud introduit une nouvelle interrogation concernant l'action de l'Empire. [Artisans du monde](#rp-3611) · [Quand l’échiquier se referme](#rp-3599) · [La fin du périple](#rp-3643) · [La réponse de l'Empire](#rp-3664)
 
 ## Conclusion
 
