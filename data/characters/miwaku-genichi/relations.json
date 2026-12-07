@@ -298,114 +298,114 @@
     {
       "target": "sekken-nasana",
       "label": "Nasana",
-      "category": "Famille choisie",
-      "x": 310,
-      "y": 155
+      "category": "Affectif",
+      "x": 80,
+      "y": 45
     },
     {
       "target": "hattori-shizuka",
       "label": "Shizuka",
-      "category": "Famille choisie",
-      "x": 420,
-      "y": 200
+      "category": "Affectif",
+      "x": 235,
+      "y": 45
     },
     {
       "target": "red-monkey",
       "label": "Saru",
-      "category": "Équipe secrète",
-      "x": 465,
-      "y": 310
+      "category": "Compagnonnage",
+      "x": 385,
+      "y": 45
     },
     {
       "target": "hattori-usagi",
       "label": "Usagi",
-      "category": "Équipe secrète",
-      "x": 420,
-      "y": 420
+      "category": "Fondateur",
+      "x": 540,
+      "y": 45
     },
     {
       "target": "hattori-hidemi",
       "label": "Hidemi",
-      "category": "Transmission et autorité",
-      "x": 310,
-      "y": 465
+      "category": "Fondateur",
+      "x": 80,
+      "y": 150
     },
     {
       "target": "miwaku-okasan",
       "label": "Okasan",
-      "category": "Transmission et autorité",
-      "x": 200,
-      "y": 420
+      "category": "Fondateur",
+      "x": 540,
+      "y": 150
     },
     {
       "target": "miwaku-soshi",
       "label": "Soshi",
-      "category": "Équipe secrète",
-      "x": 155,
-      "y": 310
+      "category": "Compagnonnage",
+      "x": 80,
+      "y": 250
     },
     {
       "target": "hattori-masashi",
       "label": "Masashi",
-      "category": "Transmission et autorité",
-      "x": 200,
-      "y": 200
+      "category": "Fondateur",
+      "x": 540,
+      "y": 250
     },
     {
       "target": "hattori-reiko",
       "label": "Reiko",
-      "category": "Famille choisie",
-      "x": 396,
-      "y": 75
+      "category": "Affectif",
+      "x": 80,
+      "y": 375
     },
     {
       "target": "chikara-nagisa",
       "label": "Nagisa",
-      "category": "Ruptures et adversaires",
-      "x": 537,
-      "y": 205
+      "category": "Antagonisme",
+      "x": 540,
+      "y": 375
     },
     {
       "target": "hattori-kuraso",
       "label": "Kuraso",
-      "category": "Ruptures et adversaires",
-      "x": 545,
-      "y": 396
+      "category": "Idéologique",
+      "x": 80,
+      "y": 470
     },
     {
       "target": "miwaku-raiko",
       "label": "Raiko",
-      "category": "Ruptures et adversaires",
-      "x": 415,
-      "y": 537
+      "category": "Antagonisme",
+      "x": 540,
+      "y": 470
     },
     {
       "target": "miwaku-kazuko",
       "label": "Kazuko",
-      "category": "Empire et missions",
-      "x": 224,
-      "y": 545
+      "category": "Compagnonnage",
+      "x": 80,
+      "y": 565
     },
     {
       "target": "hattori-kokujo",
       "label": "Kokujo",
-      "category": "Empire et missions",
-      "x": 83,
-      "y": 415
+      "category": "Compagnonnage",
+      "x": 235,
+      "y": 565
     },
     {
       "target": "hattori-hiroo",
       "label": "Hiroo",
-      "category": "Empire et missions",
-      "x": 75,
-      "y": 224
+      "category": "Compagnonnage",
+      "x": 385,
+      "y": 565
     },
     {
       "target": "hattori-chizue",
       "label": "Chizue",
-      "category": "Empire et missions",
-      "x": 205,
-      "y": 83
+      "category": "Compagnonnage",
+      "x": 540,
+      "y": 565
     }
   ],
   "timeline": [
