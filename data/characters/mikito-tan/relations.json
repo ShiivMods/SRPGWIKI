@@ -1,0 +1,239 @@
+{
+  "links": [
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "importance": 10,
+      "description": "Guide, partenaire scientifique, loyauté critique et inquiétude pour sa santé"
+    },
+    {
+      "target": "chikara-saori",
+      "name": "Chikara Saori",
+      "importance": 9.4,
+      "description": "Partenaire de mission ; sacrifice de mémoire et confiance progressivement reconnue"
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "name": "Uzumaki Miyuka",
+      "importance": 9.5,
+      "description": "Ancienne connaissance, protégée puis libérée ; opposition sur le prix de la paix"
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Hidetakadan Borodari",
+      "importance": 9,
+      "description": "Souverain et fondement de l'autorité ministérielle ; loyauté politique"
+    },
+    {
+      "target": "akiba-kaido",
+      "name": "Akiba Kaïdo",
+      "importance": 9.1,
+      "description": "Ministre des États-Civils, double veto et compromis politique"
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "importance": 8.5,
+      "description": "Chef rebelle présumé ; sa survie fragilise le département des Sciences"
+    },
+    {
+      "target": "kitto-kotaro",
+      "name": "Kitto Kotaro",
+      "importance": 8.8,
+      "description": "Ancien dôno recherché pour ses connaissances et ses contacts ; rencontre non attestée"
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "importance": 7.5,
+      "description": "Autre fidèle de Kyoko ; mission de recherche de Shimazu et inquiétudes sur le secret"
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "importance": 6.5,
+      "description": "Piste de recherche indirecte, aucune rencontre dans le corpus"
+    },
+    {
+      "target": "chikara-shirona",
+      "name": "Chikara Shirona",
+      "importance": 6.5,
+      "description": "Genjutsu perçu comme risque pour la protection des secrets"
+    },
+    {
+      "target": "chikara-kuro",
+      "name": "Chikara Kuro",
+      "importance": 6.5,
+      "description": "Agent impérial envoyé contre les intrus, lien professionnel indirect"
+    },
+    {
+      "target": "gaikotsu-mai",
+      "name": "Gaikotsu Mai",
+      "importance": 6.5,
+      "description": "Renfort et rapport attendu après l'attaque du train"
+    },
+    {
+      "target": "byakuren-renzo",
+      "name": "Byakuren Renzō",
+      "importance": 6,
+      "description": "Rapport attendu, relation indirecte"
+    }
+  ],
+  "groups": [
+    {
+      "label": "Fidélités et confiance",
+      "targets": [
+        "kitto-kyoko",
+        "chikara-saori",
+        "uzumaki-miyuka",
+        "miwaku-kohana"
+      ]
+    },
+    {
+      "label": "Empire et arbitrage",
+      "targets": [
+        "hidetakadan-borodari",
+        "akiba-kaido",
+        "chikara-shirona",
+        "chikara-kuro",
+        "gaikotsu-mai",
+        "byakuren-renzo"
+      ]
+    },
+    {
+      "label": "Opposition et recherche",
+      "targets": [
+        "uzumaki-kimino",
+        "kitto-kotaro",
+        "uzumaki-shimazu"
+      ]
+    }
+  ],
+  "network": [
+    {
+      "target": "kitto-kyoko",
+      "label": "Kyoko",
+      "category": "Fidélités et confiance",
+      "x": 310,
+      "y": 80
+    },
+    {
+      "target": "chikara-saori",
+      "label": "Saori",
+      "category": "Fidélités et confiance",
+      "x": 415,
+      "y": 106
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "label": "Miyuka",
+      "category": "Fidélités et confiance",
+      "x": 495,
+      "y": 177
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "label": "Borodari",
+      "category": "Empire et arbitrage",
+      "x": 533,
+      "y": 278
+    },
+    {
+      "target": "akiba-kaido",
+      "label": "Kaïdo",
+      "category": "Empire et arbitrage",
+      "x": 520,
+      "y": 385
+    },
+    {
+      "target": "uzumaki-kimino",
+      "label": "Kimino",
+      "category": "Opposition et recherche",
+      "x": 459,
+      "y": 473
+    },
+    {
+      "target": "kitto-kotaro",
+      "label": "Kotaro",
+      "category": "Opposition et recherche",
+      "x": 364,
+      "y": 523
+    },
+    {
+      "target": "miwaku-kohana",
+      "label": "Kohana",
+      "category": "Fidélités et confiance",
+      "x": 256,
+      "y": 523
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "label": "Shimazu",
+      "category": "Opposition et recherche",
+      "x": 161,
+      "y": 473
+    },
+    {
+      "target": "chikara-shirona",
+      "label": "Shirona",
+      "category": "Empire et arbitrage",
+      "x": 100,
+      "y": 385
+    },
+    {
+      "target": "chikara-kuro",
+      "label": "Kuro",
+      "category": "Empire et arbitrage",
+      "x": 87,
+      "y": 278
+    },
+    {
+      "target": "gaikotsu-mai",
+      "label": "Mai",
+      "category": "Empire et arbitrage",
+      "x": 125,
+      "y": 177
+    },
+    {
+      "target": "byakuren-renzo",
+      "label": "Renzō",
+      "category": "Empire et arbitrage",
+      "x": 205,
+      "y": 106
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": 8,
+      "values": {
+        "Kitto Kyoko": 10,
+        "Chikara Saori": 8.5,
+        "Chikara Shirona": 6.5
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": 8,
+      "values": {
+        "Kitto Kyoko": 10,
+        "Uzumaki Miyuka": 9.5,
+        "Hidetakadan Borodari": 9,
+        "Akiba Kaïdo": 9,
+        "Uzumaki Kimino": 8.5
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": 8,
+      "values": {
+        "Kitto Kyoko": 10,
+        "Chikara Saori": 9.4,
+        "Akiba Kaïdo": 9.1,
+        "Kitto Kotaro": 8.8,
+        "Miwaku Kohana": 7.5,
+        "Uzumaki Shimazu": 6.5
+      }
+    }
+  ]
+}
