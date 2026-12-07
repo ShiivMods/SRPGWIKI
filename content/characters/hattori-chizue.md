@@ -12,19 +12,15 @@ Les six sujets disponibles montrent trois états successifs du personnage, non u
 
 ### L'enfant derrière les portes du palais
 
-#### Petite visite : une liberté à hauteur d'enfant
-
 Chizue apprend que son grand frère est rentré et réclame le droit de le voir. La gouvernante Miwaku, chargée de son éducation, refuse de la laisser quitter ses livres. La princesse retient ses larmes pour éviter de fournir un motif supplémentaire à son interdiction. Elle négocie une sortie au jardin, puis profite de l'ouverture de la porte pour s'enfuir. Sa connaissance des couloirs et des cachettes révèle que ces escapades ne sont pas exceptionnelles. Le palais est à la fois son terrain de jeu et le lieu de son confinement.
 
 Elle percute Tiny dans un couloir. L'animal s'excuse et la petite, surprise d'entendre un Tanuki parler, se montre immédiatement curieuse et bienveillante. La fuite devant la gouvernante devient leur première activité commune. Chizue entraîne Tiny vers les cuisines, où elles se cachent. Tiny intervient pour empêcher la domestique d'attraper la princesse ; lorsque les serviteurs veulent saisir l'animal, Chizue la récupère, souffle un nuage violacé et s'échappe avec un panier de biscuits. Elle partage son butin pour la remercier.
 
-Le passage est important car la capacité héréditaire y apparaît comme une ressource de liberté plutôt que comme un instrument de prestige. La scène décrit un nuage de poison, mais ne comporte pas de déclaration technique de Chizue ; elle ne doit pas créer une occurrence nommée dans l'encyclopédie. Tiny se transforme ensuite en petite fille et les deux jouent à chat dans le jardin, sans dépasser les rosiers qui délimitent l'espace autorisé.
+Le passage est important car la capacité héréditaire y apparaît comme une ressource de liberté plutôt que comme un instrument de prestige. Chizue recourt spontanément à son nuage de poison pour échapper à la surveillance, sans que la nature exacte du jutsu soit nommée. Tiny se transforme ensuite en petite fille et les deux jouent à chat dans le jardin, sans dépasser les rosiers qui délimitent l'espace autorisé.
 
 Sous un arbre, Chizue questionne sa complice sur ses origines et ses parents. Elle confie que les siens sont toujours au travail et qu'elle passe ses journées avec sa gouvernante. Apprenant que Tiny ne connaît guère ses origines, elle lui propose de rester pour jouer avec elle. Le cœur lumineux produit par Tiny la réconforte ; elle souhaite présenter son amie à Rin sans savoir que Tiny l'accompagne déjà.
 
 Quand la gouvernante revient escortée de deux gardes, Chizue s'interpose pour éviter qu'ils ne blessent le Tanuki. Elle accepte finalement de retourner avec la domestique, non parce qu'elle cesse de vouloir jouer, mais parce que sa fuite pourrait faire payer son comportement à Tiny. Cette première concession pour protéger un autre être ne doit pas être confondue avec une doctrine politique déjà constituée. Elle annonce néanmoins un motif durable : renoncer à quelque chose pour empêcher une perte. [Petite visite](#rp-2279)
-
-#### On ne choisit pas sa famille : la reconnaissance impossible
 
 De nouveau enfermée dans sa chambre, Chizue regrette le départ de Rin sans avertissement. Elle sait qu'il ne s'est pas absenté uniquement pour s'amuser, mais lui en veut de l'avoir laissée au palais. Les sucreries sont décrites comme son seul plaisir personnel ; les livres correspondent aux attentes de ses deux parents, non à son propre désir.
 
@@ -38,8 +34,6 @@ L'héritage biologique ne garantit donc pas la reconnaissance. Rin se croit dimi
 
 ### La revendication de l'héritage
 
-#### Un secret révélé ; Les dangers de l'Empire
-
 À douze ans, Chizue se trouve dans un sanctuaire dissimulé en montagne auprès de sa grand-mère Sakurako. La vieille femme remarque sa morosité et rapproche son inquiétude de celle de sa mère. Chizue pose une question sur les yeux jaunes des Hattori et les yeux parfois rouges de Shizuka, qu'elle associe aux légendes. Sakurako ne lui apporte pas de réponse explicite dans les messages disponibles. La question témoigne d'une observation attentive, mais elle ne prouve pas une connaissance complète de la condition de Shizuka.
 
 La jeune fille refuse de rentrer. Elle veut protéger sa mère, aider son frère et retrouver son père. Elle envie les enfants ordinaires, à l'écart des secrets familiaux. Pourtant, au lieu de demander uniquement le droit de vivre comme eux, elle affirme que l'Empire lui appartient. Elle dénonce sa faiblesse, l'intrusion des impuretés et la lâcheté de ceux qui prétendent la protéger. Elle reproche à Sakurako une attitude qu'elle juge égoïste et compare la vieille femme à Shizuka.
@@ -49,8 +43,6 @@ Les gardes de probité, soldats de sang pur voués à l'obéissance, réagissent
 La scène ne raconte pas une investiture. Elle établit toutefois une rupture nette avec l'enfant qui voulait essentiellement retrouver Rin et jouer. Chizue revendique désormais le pouvoir qui avait organisé son enfermement. Sa colère contre la protection imposée et son discours sur la pureté clanique ne s'opposent pas dans son esprit : elle croit reprendre le contrôle en assumant une autorité plus ferme que celle de ses protecteurs. Les étapes précises de sa formation politique et de son accession effective restent absentes. [Un secret révélé ; Les dangers de l'Empire](#rp-3579)
 
 ### La reine sous contrainte
-
-#### Le poids de l'encre : l'épreuve de fidélité
 
 À vingt ans, Chizue voyage vers Kinchū par le chemin de fer offert à la dernière ville occidentale des terres Hattori par Teikoku. Elle considère le contrat attendu comme un piège et se sait prise dans un rapport de force qu'elle ne maîtrise pas. Le Kakusei a notamment englouti une partie du territoire ; Kumo a survécu, mais ne dispose plus de sa puissance antérieure. La souveraine attribue cette survie à sa propre dureté et à des trahisons envers les siens. Les trahisons ne sont pas toutes détaillées, ce qui interdit de reconstituer arbitrairement leurs modalités.
 
@@ -68,8 +60,6 @@ Masashi juge sa fille forte et ambitieuse tout en lui prédisant l'isolement. Da
 
 Borodari annonce que Masashi doit être jugé pour une attaque commise afin de s'emparer d'une pierre d'énergie. Il attribue l'altération de son chakra au sacrifice réalisé pour sauver son fils. La reine estime peu probable qu'il survive au jugement, mais aucun décès n'est constaté. Après avoir quitté la pièce, elle répond aux excuses de l'Empereur qu'elle souhaite sceller le contrat et aller de l'avant. Or il reporte la signature au lendemain, imposant un banquet et une soirée de festivités. Sa maîtrise de l'emploi du temps, qu'elle revendiquait à son arrivée, demeure limitée par son interlocuteur. [Le poids de l’encre](#rp-3591)
 
-#### Repas empirique : le renseignement comme puissance
-
 Lors du repas avec Borodari, Chizue pense encore à son père. Elle le considère désormais inutile sur le plan spirituel et politique, mais ressent une douleur qu'elle espère ne plus connaître après sa fin. Le contraste entre ces deux pensées est central : l'utilité n'est pas un équivalent de l'affection.
 
 Elle refuse de se laisser enfermer dans les politesses de cour et révèle qu'elle connaît l'existence d'un ancien Kenketsu conservé par Borodari, renseignement obtenu grâce à Miwaku Kazuko. Elle lie cette information aux connaissances de l'Empereur sur le Kakusei et à la manipulation de la Prêtresse. Borodari envisage également un rapprochement entre leurs familles et leurs gouvernances ; rien ne confirme la réalisation d'une union.
@@ -81,8 +71,6 @@ Elle souligne que Borodari possède des connaissances anciennes tandis que Kumo 
 La discussion revient ensuite à la rébellion et aux violations des règles impériales. Chizue reconnaît les difficultés persistantes de Kumo. Elle punit ceux qui enfreignent les règles, mais la stabilité n'est pas acquise. Dans son dernier message, elle distingue explicitement son rapport à la famille de sa volonté de préserver le clan. Elle sait que l'obéissance aux lois de Teikoku l'attache progressivement à cet Empire et que cette situation ne saurait durer.
 
 Le dessert, une glace à la fraise et au chocolat, fait réapparaître un plaisir enfantin derrière la retenue politique. Borodari semble reconnaître cette faiblesse. Il demande ensuite un espion double pour surveiller le Sud ; Chizue critique Hattori Ryoku et reconnaît avoir amené un spécialiste du Taijutsu dont l'identité et la mission finale ne sont pas établies dans le sujet. Le repas s'achève sur une entente de circonstance, non sur la preuve d'une confiance réciproque. [Repas empirique](#rp-3601)
-
-#### Un parfum de cerise : les épaules du père
 
 Au cours des Matsuri, Chizue observe les feux d'artifice. Elle se remémore un moment d'enfance où son père l'avait soulevée sur ses épaules pour lui permettre de voir le spectacle. Elle lui avait dit qu'elle l'aimait et il lui avait répondu de même. Le souvenir transforme la fête en confrontation intime avec les choix de la journée. La jeune femme pense qu'autrefois, elle aurait pu solliciter la puissance de son père pour changer le monde. Aujourd'hui, elle ne dispose plus de cette protection et ne peut fuir ses responsabilités.
 

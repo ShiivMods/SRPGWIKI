@@ -2,7 +2,9 @@ import {slug} from './model.mjs';
 export const esc = x => String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function markdown(source,characters=[],self=''){
   const toc=[], ids=new Set();
-  const names=characters.filter(p=>p.id!==self).flatMap(p=>[p.name,...p.aliases].map(name=>({name,id:p.id}))).filter(x=>x.name).sort((a,b)=>b.name.length-a.name.length);
+  // A homonymous local character or invocation may make an otherwise valid alias ambiguous.
+  const blockedAliases=new Set((characters.find(p=>p.id===self)?.unlinkedAliases||[]).map(s=>s.toLocaleLowerCase('fr')));
+  const names=characters.filter(p=>p.id!==self).flatMap(p=>[p.name,...p.aliases.filter(a=>!blockedAliases.has(a.toLocaleLowerCase('fr')))].map(name=>({name,id:p.id}))).filter(x=>x.name).sort((a,b)=>b.name.length-a.name.length);
   const quote=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
   const pattern=names.length?new RegExp('(?<![\\p{L}\\p{N}])('+names.map(x=>quote(x.name)).join('|')+')(?![\\p{L}\\p{N}])','giu'):null;
   const text=(s,link=true)=>{if(!link||!pattern)return esc(s);let out='',at=0;for(const m of s.matchAll(pattern)){out+=esc(s.slice(at,m.index));const target=names.find(x=>x.name.toLowerCase()===m[0].toLowerCase());out+=target?'<a href="/personnages/'+target.id+'/">'+esc(m[0])+'</a>':esc(m[0]);at=m.index+m[0].length;}return out+esc(s.slice(at));};

@@ -107,6 +107,12 @@
       "name": "Miwaku Raiko",
       "importance": 7.3,
       "description": "Intervient dans les affaires du village ; Usagi dit qu'il lui interdisait de jouer avec Nowaki."
+    },
+    {
+      "target": "miwaku-soshi",
+      "name": "Miwaku Soshi",
+      "importance": 9.2,
+      "description": "Le Caméléon de Kumo, captive et élève d'Usagi. Les récits de Soshi attestent les injections, l'implantation de faux souvenirs et les sceaux inhibant les émotions. Elle le nomme papa Lapin avant de découvrir les mensonges qui l'ont séparée de sa famille. Relation documentée dans Caméléon et Singe et Sans racines, du point de vue de Soshi."
     }
   ],
   "groups": [
@@ -171,6 +177,12 @@
         "miwaku-okasan",
         "miwaku-asae",
         "gaikotsu-kioko"
+      ]
+    },
+    {
+      "label": "Conditionnement / expérimentation",
+      "targets": [
+        "miwaku-soshi"
       ]
     }
   ],
@@ -253,9 +265,9 @@
       "y": 525
     },
     {
-      "target": "shinayaka-choichiro",
-      "label": "Choichiro",
-      "category": "Conflit",
+      "target": "miwaku-soshi",
+      "label": "Soshi",
+      "category": "Conditionnement / expérimentation",
       "x": 151,
       "y": 459
     },
