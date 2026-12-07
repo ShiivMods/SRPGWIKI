@@ -19,3 +19,5 @@ Les huit axes idéologiques et les douze critères narratifs de methodology.json
 ## 5. Contrôle avant publication
 
 Vérifier l'index RP par RP, la couverture de la biographie, les sources et les liens, l'absence de confusion entre personnages ou années, les affirmations non sourcées, les graphiques et la lisibilité. Le statut review signifie fiche rédigée mais non validée ; validated est réservé à la validation humaine. Les informations techniques du corpus ne figurent pas dans le texte public.
+
+Chaque ère d'une nouvelle analyse doit posséder un paragraphe narratif propre avant les sous-chapitres. Une date isolée, un simple graphique ou une rubrique sans prose ne satisfait pas ce contrôle. Les informations de relecture, extraction, datation et validation restent dans les documents internes, jamais dans le texte, les encadrés de profil ou la frise du site.

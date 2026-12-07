@@ -18,49 +18,49 @@
     {
       "id": "I",
       "label": "Le Caméléon des souterrains",
-      "period": "An -8 (FB, 24 ans)",
+      "period": "An -8 (24 ans)",
       "description": "Conditionnement d'Usagi, découverte de Saru et formation auprès de Genichi.",
       "rps": 5
     },
     {
       "id": "II",
       "label": "L'attente et la perte",
-      "period": "An -7 (FB, 25 ans)",
+      "period": "An -7 (25 ans)",
       "description": "Projet intime interrompu par la disparition de Saru et la mort du Lapin.",
       "rps": 1
     },
     {
       "id": "III",
       "label": "Le masque de Kazuna",
-      "period": "An -6 (FB, 26 ans)",
+      "period": "An -6 (26 ans)",
       "description": "Infiltration, rencontres de Maeda et Reika, abandon de la couverture.",
       "rps": 7
     },
     {
       "id": "IV",
       "label": "Retrouver Kaya",
-      "period": "An -5 (FB, 27 ans)",
+      "period": "An -5 (27 ans)",
       "description": "Retour au service, doute sur l'enfance, famille retrouvée.",
       "rps": 5
     },
     {
       "id": "V",
       "label": "Une arme qui choisit ses cibles",
-      "period": "An -5 (FB, 27 ans)",
+      "period": "An -5 (27 ans)",
       "description": "Équipe clandestine, auberge, conflit avec Raiko et protection des siens.",
       "rps": 11
     },
     {
       "id": "VI",
       "label": "La cause des Miwaku",
-      "period": "An -4 (FB, 28 ans)",
+      "period": "An -4 (28 ans)",
       "description": "Kazuko, recrutement, Genichi, son et sauvetage d'enfants.",
       "rps": 8
     },
     {
       "id": "VII",
       "label": "Le Kakusei",
-      "period": "Vers l'an 0 (FB, 32 ans)",
+      "period": "Vers l'an 0 (32 ans)",
       "description": "Combats aux côtés de Hidemi face aux Kenketsu.",
       "rps": 1
     },

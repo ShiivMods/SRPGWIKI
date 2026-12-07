@@ -68,7 +68,8 @@ Notes sur 10, moyenne arithmétique non pondérée sur douze, arrondie au dixiè
 ## 7. Contrôles bloquants avant livraison
 - [ ] Corpus comparé à l'index ; limites et sources manquantes déclarées.
 - [ ] Tous les RP lus, chaque contribution intégrée et reliée à une référence valide ; couverture par ensemble d'identifiants, pas uniquement par comptage.
-- [ ] Douze sections non vides, pas de titres dupliqués ni de sous-sections artificielles.
+- [ ] Douze sections non vides, pas de titres dupliqués ni de sous-sections artificielles. Chaque ère récente ou nouvelle comporte sa propre introduction narrative avant ses sous-chapitres, avec les enjeux spécifiques de la période. Une date seule ne constitue jamais une introduction. Vérifier également les paragraphes affichés, pas uniquement la présence de descendants.
+- [ ] Aucune méthodologie, note de relecture, indication de JSON/export/HRP ou métadonnée technique dans les pages publiques, y compris les encadrés d'identité, les ères et leurs descriptions. Conserver les incertitudes diégétiques, capacités et références RP ; déplacer les notes de travail vers docs/.
 - [ ] Profil, références, coverage, narrative, ideology, relations et encyclopédie cohérents entre eux.
 - [ ] Ères, années, graphiques et scores contrôlés ; douze justifications individuelles.
 - [ ] Identités, liens, avatars, relations et camps vérifiés.
