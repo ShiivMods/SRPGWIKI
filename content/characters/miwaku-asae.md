@@ -14,99 +14,93 @@ Les repères chronologiques sont déduits des âges FB et des scènes communes �
 
 ### L'apprentie geisha
 
-#### Le souffle d'une nouvelle génération
+Son apprentissage révèle dès l'origine une tension entre l'obéissance attendue et l'ambition personnelle.
 
 À dix-sept ans, Asae se présente à Chihiro avec deux autres prétendantes. Elle envie secrètement la fonction d'Okasan, mais comprend que les Miwaku dépendent de la force des Hattori. Sa profession de gratitude n'est pas entièrement sincère : elle pense que l'alliance est le prix de leur faiblesse. Chihiro la choisit en premier pour son enseignement, lui parle de la mort et de la continuité du clan. Asae reconnaît préférer les soins au combat, révèle son habileté au shamisen et sa préférence pour le koto. Elle se réjouit d'être reconnue comme digne de devenir geisha, tout en exprimant son malaise face aux clients insistants. L'invitation à rencontrer le Raikage ouvre un apprentissage concret de la cour. Le contraste entre ambition, timidité et respect ritualisé constitue le socle de l'arc. [Le souffle d'une nouvelle génération](#rp-49)
 
-#### Une petite escapade (ouvert)
-
 En quittant son entretien avec Chihiro, Asae souhaite acheter de quoi préparer un présent pour Masashi. La nuit transforme une promenade heureuse en peur d'être suivie. Perdant ses repères dans les rues, elle dégaine sa dague face à un inconnu, Minashigo Gareki. Celui-ci lui obtient finalement les ingrédients nécessaires et la raccompagne. L'apprentie hésite à se présenter, s'émeut de sa rencontre et lui laisse son prénom. Elle découvre une bienveillance extérieure à la relation de service. Le RP s'achève sur son attachement à Kumo et sa résolution de protéger le village. Le caractère romanesque de la scène ne suffit pas à établir une relation amoureuse. [Une petite escapade (ouvert)](#rp-60)
-
-#### Une vie si courte
 
 Asae accompagne Chihiro auprès de Hattori Masashi. Elle a préparé des hoppang pour lui, et redoute que sa présentation ne soit maladroite. Hattori Usagi, l'homme au masque de lapin, perturbe les codes de la visite en réclamant le présent. Asae hausse spontanément le ton, puis s'excuse, surprise que cette transgression ne soit pas sanctionnée. Masashi accepte son cadeau ; elle offre ce qui reste à Usagi. La discussion des aînés autour de la santé, du temps et du Chakrasme l'intrigue, mais elle n'a pas encore les moyens de tout comprendre. L'entretien montre une admiration sincère pour le Raikage et une déférence apprise, avec déjà des écarts entre le protocole et le comportement spontané. [Une vie si courte](#rp-58)
 
 ### L'ambition derrière le maquillage
 
-#### La réalité du genre humain
+#### Le rôle diplomatique de la geisha
+
+La confiance de Chihiro élargit progressivement les responsabilités confiées à Asae.
 
 Après les cours de Haïko sur l'apparence et la ruse, Asae apprend de Chihiro la perspective d'une mission diplomatique à Konoha. Elle s'inquiète des routes, suggère une escorte et se demande si les Hokage ont été prévenus. Le nom de Gareki lui rappelle sa rencontre nocturne. Elle conseille de se méfier des Chikara sans les brusquer, et s'offre à organiser le déplacement. Son assentiment n'est pas seulement passif : la logistique et l'observation deviennent des moyens de se rendre utile. L'inquiétude concernant la disparition prochaine de Chihiro demeure sous-jacente. [La réalité du genre humain](#rp-90)
 
-#### Maison de débauche [fermé]
-
 Asae rend compte des préparatifs, puis accompagne Chihiro chez Miwaku Raiko. Le propriétaire de la maison de débauche mêle élégance, sous-entendus et questions politiques. Asae éprouve un malaise face à son regard et peine à décoder les échanges entre lui et la matriarche. Interrogée, elle affirme que les Hattori protègent les Miwaku et que son clan, trop faible seul, a besoin d'eux. Cette justification associe convictions apprises et souci de ne pas déplaire à Chihiro. Elle remarque une ressemblance entre les deux aînés sans encore connaître leur parenté. L'entretien introduit un concurrent à l'autorité de sa maîtresse et révèle son manque d'expérience des rapports de domination. [Maison de débauche [fermé]](#rp-120)
-
-#### L'importance de la croyance
 
 Chihiro révèle à Asae que Raiko est son fils et la met en garde contre ses ambitions et sa capacité à la dominer. Asae, qui a eu l'impression d'être un pion durant la visite, doute de pouvoir résister à cet homme. La confiance que Chihiro lui accorde la rassure. Elle répète finalement le principe inculqué aux petites Miwaku : se sacrifier pour le clan et pour Kumo. Elle y croit malgré la dureté du prix à payer. Ce RP formule explicitement la tension entre protection collective et soumission personnelle, et prépare la mise à l'épreuve du conseil de Chihiro. [L'importance de la croyance](#rp-145)
 
-#### Inspections et préparatifs (ouvert)
+#### L'ambition et les rapports de domination
+
+La mise en garde de Chihiro ne suffit pas à protéger Asae de l'influence de Raiko.
 
 Raiko suit Asae lors de l'inspection du chariot destiné à la mission. Sous une courtoisie insistante, il obtient des informations, la déstabilise et l'interroge sur sa vision de son établissement et du pouvoir. Lorsqu'il la traite de stupide, elle sort brutalement de sa réserve : elle exige le respect dû à la future Okasan et refuse d'être prise pour une poupée. Sa honte succède aussitôt à la colère. Raiko l'embrasse alors qu'elle se sent incapable de repousser son geste ; son trouble ne permet pas de déduire un consentement libre. Elle reçoit une arme et décide de suivre son enseignement malgré sa peur. L'image de Raiko marchant dans la lumière clôt la scène : son désir de rayonner devient une soif de pouvoir. Les métadonnées indiquent 17 ans, mais un passage parle de dix-neuf ans ; ce désaccord est conservé. [Inspections et préparatifs (ouvert)](#rp-134)
-
-#### A travers le maquillage
 
 Hattori Shizuka et Hattori Misao rendent visite à Asae, candidate pressentie à la succession de Chihiro. Elle reçoit une broche précieuse, sert le thé et tente de montrer sa maîtrise de l'hospitalité. Elle affirme vouloir maintenir la paix entre les deux clans, reconnaissant toutefois les rancœurs Miwaku. Shizuka propose de l'aider dans sa formation et l'interroge sur ses compétences et son éducation ; Asae évoque les bases transmises par sa mère, la cuisine et la musique. Elle joue devant les deux femmes, qui réagissent différemment, et Misao la rassure. L'entretien révèle sa difficulté à prendre la parole face à la famille impériale et son désir d'obtenir une reconnaissance autre que sa beauté. Le lien avec Misao devient personnel, tandis que Shizuka incarne une protection que la future Okasan espère conserver. [A travers le maquillage](#rp-123)
 
 ### Le monde au-delà de Kumo
 
-#### Départ pour Konoha: Mission diplomatique
+#### La route et l'expérience de la violence
+
+Le départ pour Konoha confronte l'apprentissage aux dangers du monde extérieur.
 
 Asae rejoint Chihiro pour le départ vers Konoha, après avoir participé aux préparatifs. Peu habituée à voyager, elle s'efforce de ne pas laisser paraître son anxiété et se rassure à l'idée que l'escorte a été choisie par le Raikage. L'arrivée de Misao, qu'elle connaît déjà, la soulage. Elle souhaite profiter du trajet pour tisser un premier véritable lien amical avec une Hattori. Le contraste entre la responsabilité diplomatique qui l'attend et son inexpérience reste manifeste. [Départ pour Konoha: Mission diplomatique](#rp-189)
 
-#### Les frontières: Mission diplomatique
-
 Un inconnu menace le convoi sous la pluie. Asae craint pour sa vie et pour la broche offerte par Shizuka ; Misao neutralise brutalement l'agresseur. La jeune geisha reste incapable de déterminer comment réagir et se tourne vers Chihiro. Elle tend finalement un tissu à Misao pour essuyer le sang sur son visage. Son geste est modeste mais significatif : au milieu de la violence, elle retrouve un rôle familier d'assistance. Le combat est celui de Misao, pas une victoire d'Asae. [Les frontières: Mission diplomatique](#rp-193)
-
-#### La forêt : Mission diplomatique
 
 Après une nuit à l'auberge, Asae découvre avec émerveillement la forêt du pays du Feu. Elle observe un environnement différent de Kumo et se réjouit de cette ouverture au monde. L'approche de Konoha réveille cependant la peur de ne pas être à la hauteur. Elle se rappelle devoir représenter dignement son clan et son village. Le RP, essentiellement contemplatif, oppose la liberté du regard à la discipline de la représentation diplomatique. [La forêt : Mission diplomatique](#rp-199)
 
-#### Arrivée: Mission diplomatique
+#### Observer une négociation entre puissances
+
+Les découvertes du voyage laissent place aux enjeux politiques de la délégation.
 
 Aux portes de Konoha, Asae observe les habitants et les représentants du village, notamment la chevelure rousse inhabituelle de Kazami. Elle suit Chihiro, se conforme au contrôle et reste en retrait pendant les échanges, cherchant à imiter les réactions de ses aînées. La fouille la gêne et elle aimerait découvrir davantage le village. Elle ne mène pas les négociations et ne prend pas part au combat. À la sortie, le conflit entre les autorités de Konoha et Chikara Sayan met en évidence des divisions que la délégation exploite pour repartir. Le dernier ancrage de l'index appartient à Kitto Ike : son récit du combat est un élément de contexte, et non une action d'Asae. [Arrivée: Mission diplomatique](#rp-202)
 
-#### Diplomatiquement votre..
-
 Asae n'intervient directement qu'une fois lors de la réunion avec Uzumaki Gekido et Uzumaki Kazami. Le camp lui semble plus accueillant que ses anticipations ; elle se présente presque inaudiblement puis observe la discussion. Chihiro négocie une reprise d'arrangements entre Kumo et Konoha, notamment autour des Uzumaki, et recueille des informations sur les rapports entre les clans. Les considérations sur le commerce d'individus, la guerre et la hiérarchie sont celles de la matriarche et de ses interlocuteurs. Il serait injustifié d'en faire des déclarations personnelles d'Asae. La scène met plutôt en évidence le fossé entre son idéal de paix et les intérêts stratégiques auxquels elle est initiée. [Diplomatiquement votre..](#rp-249)
 
-#### Retour de Konoha
+#### Le retour et le refuge affectif
+
+La fin de la mission fait ressortir les limites de la maîtrise de soi enseignée à la jeune geisha.
 
 Asae revient de Konoha fatiguée, s'interrogeant sur son utilité durant la mission et désirant retrouver ses instruments. Le convoi est ensuite confronté à Yin, dont le masque, les menaces et les explosions la plongent dans un état de sidération. Elle tremble et peine à répondre, alors que les autres membres poursuivent leurs échanges. Misao monte dans la calèche pour la prendre dans ses bras et la rassurer ; elle se dit presque maternellement responsable d'Asae. Ce geste confirme que leur relation dépasse l'escorte professionnelle, sans établir de romance. L'épisode révèle la fragilité que la formation à la maîtrise des apparences n'a pas supprimée. [Retour de Konoha](#rp-293)
 
 ### La captivité
 
-#### Asae ?
+Le contraste entre le Kumo qu'elle imagine et les violences qu'elle subit marque une rupture majeure.
 
 Asae ouvre le RP sur un rêve d'un Kumo lumineux et pacifié auprès de Chihiro, Masashi et Raiko, puis se réveille dans une captivité violente. Son ravisseur, incarné par le compte de Kazuna, la soumet à des interrogatoires, à des humiliations et à des sévices, dont la perte d'un œil est attestée. Elle affirme successivement sa confiance en Masashi, son aspiration à l'égalité entre clans et sa fidélité aux Hattori, tandis que le texte précise qu'elle cherche avant tout à survivre. Le ravisseur rejette ces réponses et exige l'obéissance aux Masques rouges, opposés à l'idéalisme de Masashi. Un genjutsu lui fait revivre la violence. Le sujet ne montre pas sa libération ; la durée de plusieurs mois, la perte d'une main et le sauvetage par Genichi sont rapportés rétrospectivement dans Une fin précipitée. Ce passage détruit la possibilité de rester la geisha qu'elle espérait devenir. [Asae ?](#rp-738)
 
 ### La vengeance de l'Okasan
 
-#### Sordide requête
+La volonté de rendre justice à Chihiro et de reprendre le contrôle de son histoire devient une quête de vengeance.
 
 Devenue Okasan et mutilée, Asae confie à Misao une arme unique appartenant au clan Hattori, qu'elle décrit comme capable d'imposer un ordre par contact. Elle veut que Kazuna souffre et envisage sa mort, en représailles des sévices et de la disparition de Chihiro. Elle demande à Misao de profiter d'une mission vers Kiri pour agir ; Hidemi arrive pour récupérer l'arme et rappelle que son désaccord avec Kazuna n'autorise pas tous les moyens. Asae fait sortir Misao et accueille l'intendante en feignant la normalité. Le renversement est net : celle qui refusait d'être manipulée envisage d'utiliser une arme de contrainte sur autrui. La possession et le transfert sont attestés, mais aucune activation par Asae n'est déclarée dans ce RP. [Sordide requête](#rp-1347)
-
-#### Le supplice
 
 Quelques heures après la mort de Kazuna, Asae se fait conduire auprès de son corps. Elle raille l'ancienne tortionnaire, lui reproche d'avoir anéanti son projet de rendre Kumo meilleur, de sortir les Miwaku de la pauvreté et d'honorer Chihiro. Elle maltraite le cadavre et affirme avoir été privée de la vengeance qu'elle estimait devoir accomplir elle-même. Elle en veut désormais à Shizuka, qu'elle considère responsable de lui avoir volé cette mort, et à Misao, dont elle estime avoir été le jouet. Le texte mentionne un réseau clandestin croissant. Le décès de Kazuna ne libère donc pas Asae : il déplace le ressentiment vers les autres figures Hattori et rend sa quête plus difficile à borner. [Le supplice](#rp-1750)
 
 ### La rupture de Tsuyo
 
-#### Voyager, mais avec confort !
+#### La diplomatie devenue intimidation
+
+La mission vers Tsuyo révèle à quel point cette quête a pris le pas sur l'idéal diplomatique de sa jeunesse.
 
 Asae voyage vers la citadelle avec Hidemi, Kazuko et l'escorte. Elle fait porter son palanquin, se fait servir un repas et sollicite la jeune Miwaku, notamment pour l'éloigner de l'intendante. Elle défend le luxe et l'usage des forces de ses hommes, puis affirme qu'une dame doit apprendre à abandonner ses semblables. Son œil de verre et sa prothèse de main sont décrits. Elle reconnaît son ancien caractère en Kazuko, s'excuse de certaines injustices subies par celle-ci et l'avertit de se méfier de Raiko. Son incapacité revendiquée à lutter sur tous les fronts révèle le conflit entre la protection du clan et sa vengeance personnelle. Le conseil de solitude sera explicitement renversé en prison. [Voyager, mais avec confort !](#rp-1785)
 
-#### Repas à l'auberge
-
 Asae constate le boycott commercial des villes civiles et la difficulté croissante des négociations. Enivrée et en colère selon le contexte, elle exige le respect des marchands, sort une lame et menace de les tuer s'ils ne changent pas de position. Ils refusent, et elle les laisse finalement repartir. Elle rabroue Hidemi et s'isole. Kazuko contribue à apaiser l'établissement par sa danse. L'inversion de la formation de Chihiro devient visible : la diplomatie qui cherchait autrefois à conserver l'équilibre se transforme en intimidation, tandis que sa future successeure utilise les arts du clan pour réparer le conflit. [Repas à l'auberge](#rp-1932)
 
-#### Situation tendue à la citadelle
+#### La rupture politique et l'échec du complot
+
+Le désaccord sur la conduite des négociations se prolonge dans une confrontation directe avec le pouvoir.
 
 À Tsuyo, Asae entre avec Kazuko et lui conseille de demeurer fidèle à ses principes sans courber l'échine. Face à Borodari, elle dénonce l'expansionnisme de Shizuka et la subordination des Miwaku ; dans un dialogue relayé par le gouverneur, elle évoque la connaissance de la localisation d'une fille de l'Empereur comme levier. Elle souhaite éliminer les Masques rouges et affirme que ses hommes ont probablement déjà tué Hidemi. Le complot échoue : Kazuko aide Hidemi à neutraliser l'assaillant et Borodari fait emprisonner Asae et ses complices. Le gouverneur présente l'opération comme dirigée également contre lui, avec un possible projet d'otage ; il s'agit de son interprétation, non d'une confession exhaustive. La diplomate devenue conspiratrice risque d'exposer tout son clan aux représailles impériales. [Situation tendue à la citadelle](#rp-1997)
 
 ### La perle et la transmission
 
-#### Une fin précipitée
+La détention prive Asae de ses moyens d'action, mais lui laisse la possibilité de reconsidérer la fonction qu'elle voulait incarner.
 
 Aveugle et gravement blessée en prison, Asae reconnaît avoir trahi la mémoire de Chihiro, frappé la mauvaise cible et mis son clan en péril. Elle raconte à Kazuko son enlèvement, les mutilations subies et le sauvetage par Genichi. Elle rattache son sentiment d'impuissance à des visions, dont une cité d'or et une femme vêtue de blanc associée à une clé dorée, qu'elle rapproche de l'entourage de Shizuka. Elle transmet la perle, symbole de légitimité auprès des trois anciennes du conseil, et demande à Kazuko de réformer la fonction d'Okasan. Elle renie la guerre comme solution et comprend qu'elle aurait dû partager son malheur au lieu d'agir seule. Kazuko refuse sa mort, négocie auprès de Borodari et obtient la possibilité de rester pour apprendre auprès d'elle ; le gouverneur promet des soins et sa survie, et Hidemi accepte le séjour sous conditions. Le RP s'achève sans montrer sa mort, sa guérison ni son retour à Kumo. La transmission constitue la dernière action directe d'Asae dans cet export. [Une fin précipitée](#rp-2193)
 

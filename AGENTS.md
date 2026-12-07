@@ -1,0 +1,82 @@
+# AGENTS.md — Règles impératives du Wiki SRPG
+
+## 1. Périmètre et branches
+- Travailler sur dev, sauf instruction explicite contraire. Ne fusionner main que sur demande, après contrôles de non-régression.
+- Lire ce fichier avant toute intégration, correction ou audit. Les décisions explicites ultérieures de l'auteur priment.
+- Prendre comme référence les analyses originales validées (notamment Kyoko, Emi, Eiko, Masashi), sans reproduire leurs éventuelles erreurs ni centrer les autres personnages sur Kyoko.
+- Ne jamais remplacer une analyse approfondie par un résumé générique. Ne pas supprimer du contenu pertinent pour uniformiser la longueur.
+
+## 2. Sources et canon
+- Inventorier le JSON transmis et le comparer à l'index officiel du personnage (topic 1337 et index individuel applicable). Dédupliquer par identifiant de sujet, distinguer sujets, posts et participations.
+- Lire chaque RP disponible intégralement, y compris les interventions des partenaires nécessaires à la compréhension. Ne pas inventer le contenu inaccessible.
+- Tenir un registre des RP manquants, bloqués ou incomplets et fournir le script de récupération adapté si nécessaire. Ne pas afficher les vérifications techniques de corpus dans la fiche publique.
+- Distinguer faits attestés, propos de personnages, hypothèses interprétatives et informations inconnues. Associer les événements importants à leurs références RP.
+- Ne jamais intégrer les épilogues imaginés ensemble au canon. Ne pas supposer de fin, décès, couple, filiation, diagnostic, titre ou pouvoir non attesté.
+- Respecter les identités, alias et titres. Chihiro = Miwaku Okasan ; Asae et Kazuko sont d'autres titulaires du titre Okasan. Utiliser les identifiants canoniques dans les relations.
+- Vérifier les informations de profil, avatars, Nindō, sexe, âge, poids, taille et affiliations. Ne rien compléter par invention.
+
+## 3. Structure éditoriale obligatoire
+Conserver les douze sections principales et les composants visuels du modèle existant, dans cet ordre :
+1. Résumé : synthèse autonome de l'identité, du parcours et de ses enjeux.
+2. Biographie : organisée en ères chronologiques, avec sous-sections thématiques lisibles et contribution de chaque RP, même mineur. Chaque RP doit être intégré au récit avec une référence valide ; ne pas créer un catalogue répétitif de titres.
+3. Personnalité : évolution psychologique, contradictions, comportements et motivations attestées.
+4. Idéologie et philosophie : huit axes communs, évolution par ère et justification des changements.
+5. Relations : nature, évolution, réciprocité et importance des liens ; ne pas gommer les sentiments attestés ni en inventer.
+6. Capacités et compétences : pouvoirs réellement attestés, limites, distinctions entre possession, maîtrise et usage.
+7. Appartenances et fonctions : chronologie des camps, fonctions, ruptures et statut connu.
+8. Symbolisme et construction narrative : motifs récurrents, style, procédés et fonction dans le récit.
+9. Place dans le lore : contribution réelle, sans inflation de l'importance.
+10. Intrigues en cours : arcs ouverts, éléments non résolus, sans spéculation présentée comme canon.
+11. Conclusion : analyse critique de l'arc observable, pas une fin inventée.
+12. Évaluation narrative : tableau complet et justification distincte de chacun des douze critères.
+
+La note moyenne reste visible en haut de la fiche, l'évaluation détaillée en bas. Ne pas réintroduire de rubrique publique « Vérification du corpus » ou « Technique » supprimée par l'auteur. La liste des personnages ne doit pas afficher la catégorie Notes narratives. Le tri doit exploiter le total exact sur 120, caché de la liste, avec ordre inverse cohérent.
+
+## 4. Chronologie et graphiques
+- Kakusei = an 0 ; dates antérieures négatives, dates postérieures positives. Ne pas confondre âge du profil, âge en flashback, date de publication et date diégétique.
+- Dater à partir des preuves et recoupements ; indiquer les estimations. Ne pas fabriquer une année précise pour remplir un graphique.
+- Les ères sont des phases narratives, non des années obligatoirement distinctes. Conserver plusieurs ères d'une même année sans dupliquer les points annuels ; respecter le schéma year/historicalYear existant.
+- Vérifier que la somme des RP par ère correspond au corpus étudié et que chaque RP est affecté une fois.
+- Maintenir les courbes psychologiques, schémas, répartition des RP et graphiques idéologiques. Huit axes sur 10 : humanisme, liberté, ordre, loyauté, pragmatisme, radicalisme, transcendance, collectivisme. Les scores sont des interprétations argumentées, pas des faits objectifs.
+- Séparer Kumo et Empire post-Kakusei ; aucune affiliation post-Kakusei déduite automatiquement d'une affiliation passée.
+
+## 5. Évaluation narrative
+Utiliser exactement les douze clés de narrative.json :
+- Construction du personnage
+- Cohérence psychologique
+- Évolution idéologique
+- Profondeur psychologique
+- Qualité des relations
+- Complexité morale
+- Originalité
+- Symbolisme
+- Qualité d’écriture
+- Intégration au lore
+- Impact narratif
+- Construction de l’arc narratif à ce jour
+
+Notes sur 10, moyenne arithmétique non pondérée sur douze, arrondie au dixième uniquement pour l'affichage. Justifier chaque note individuellement avec les forces et limites spécifiques au personnage. Ne pas récompenser le volume de RP, la mort ou le statut de personnage majeur ; ne pas pénaliser une intrigue ouverte. Le dernier critère évalue la progression et l'articulation des étapes à ce jour. Ne pas réévaluer arbitrairement une fiche validée pour des raisons de format.
+
+## 6. Relations et encyclopédie
+- Vérifier cible, nom, groupe, réseau et chronologie des liens ; éviter doublons d'alias. Les fiches secondaires ne deviennent pas des personnages principaux dans la recherche.
+- Conserver les mini-avatars et les catégories relationnelles cohérentes. Ne pas inventer de portrait.
+- Recenser uniquement les techniques utilisées de manière attestée, avec preuve RP/message, attribution exacte, rang et classification ; ne pas recopier une FT entière comme usages attestés. Distinguer armes nommées, techniques et effets non nommés.
+- Ordre D, C, B, A, S, Kinjutsu. Affinités de base : Doton, Futon, Katon, Raiton, Suiton. Mokuton reste une affinité héréditaire Kirishitan. Katon-Hito et Katon Shiro sont des variantes du Katon. Respecter les classifications héréditaires validées. Aucun emoji pour les icônes de techniques.
+- Ne pas réintroduire les utilisateurs/usages dans la vue globale si l'auteur les a retirés. Préserver les preuves internes nécessaires à la vérification.
+
+## 7. Contrôles bloquants avant livraison
+- [ ] Corpus comparé à l'index ; limites et sources manquantes déclarées.
+- [ ] Tous les RP lus, chaque contribution intégrée et reliée à une référence valide ; couverture par ensemble d'identifiants, pas uniquement par comptage.
+- [ ] Douze sections non vides, pas de titres dupliqués ni de sous-sections artificielles.
+- [ ] Profil, références, coverage, narrative, ideology, relations et encyclopédie cohérents entre eux.
+- [ ] Ères, années, graphiques et scores contrôlés ; douze justifications individuelles.
+- [ ] Identités, liens, avatars, relations et camps vérifiés.
+- [ ] Comparaison qualitative avec une fiche originale validée, pas seulement validation de schéma.
+- [ ] npm run build, npm test et npm run techniques:test exécutés ; contrôler les pages générées et les régressions visuelles sur les fonctionnalités touchées.
+- [ ] Diff relu : aucune suppression injustifiée, aucune modification hors périmètre, aucune donnée privée ou session d'authentification publiée.
+- [ ] Rapport final : branche, fichiers, commits, résultats réels des tests, anomalies restantes et limites. Ne jamais prétendre avoir exécuté un test ou lu un RP sans preuve.
+
+Si un contrôle ne peut être effectué, le marquer NON VÉRIFIÉ et ne pas annoncer un audit exhaustif ou une fiche validée. Un succès du build ne constitue pas une validation du canon.
+
+## 8. État de référence de l'audit du 7 décembre 2026
+Sur dev, avant ce fichier : trois commits d'avance sur main. Contrôle structurel de 16 fiches récentes (Sayuri, Kuro, Yuna, Hidemi, Kenshin, Akiko, Nowaki, Shizuka, Rin, Chizue, Okasan, Usagi, Soma, Ayaki, Soshi, Asae) : 446 références RP distinctes par fiche au total, nombres concordants avec les profils. Cela ne prouve pas l'exhaustivité par rapport aux sources originales ni la justesse des analyses. Les cinq dernières fiches ont les douze clés de notation correctes ; les justifications individuelles restent à étoffer notamment pour Usagi, Soshi, Soma et Ayaki. Le lien Kazuko vers Chihiro est corrigé vers miwaku-okasan. Le validateur éditorial existant contrôle sections vides et titres dupliqués, pas la qualité du texte. Exécution locale des tests non vérifiée lors de ce contrôle (clonage réseau indisponible). Ne pas considérer ces points comme une validation finale.

@@ -37,9 +37,9 @@
       "importance": 9.6
     },
     {
-      "target": "miwaku-chihiro",
-      "name": "Miwaku Chihiro",
-      "description": "Ancienne Okasan, référence de tradition et de réforme",
+      "target": "miwaku-okasan",
+      "name": "Miwaku Okasan",
+      "description": "Chihiro : Ancienne Okasan, référence de tradition et de réforme",
       "importance": 9
     },
     {
@@ -267,7 +267,7 @@
       "targets": [
         "miwaku-soshi",
         "miwaku-asae",
-        "miwaku-chihiro",
+        "miwaku-okasan",
         "miwaku-law",
         "miwaku-nobuhisa",
         "miwaku-genichi",

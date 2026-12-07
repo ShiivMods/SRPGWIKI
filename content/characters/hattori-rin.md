@@ -130,7 +130,7 @@ La difficulté du dialogue réside dans cette conception conditionnelle de la pa
 
 L'attachement à Tiny constitue ici une limite concrète à la violence. Il peut traiter les Tanuki comme un peuple politiquement subordonné, tout en refusant de transformer son désaccord avec l'un d'eux en guerre. [Tanuk ?!](#rp-3124)
 
-#### La traque de trop
+#### Une poursuite qui révèle les limites de la puissance
 
 Gareki rappelle à Rin que sa présence dans une mission dangereuse impose à d'autres soldats de risquer leur vie. Le jeune homme souhaite cesser d'être traité comme un enfant. Il demande à Tiny de faire elle aussi ses preuves. Pourtant, à l'intérieur d'une ville où les Kumojins poursuivent des fuyards, il découvre qu'il ne comprend pas entièrement le sens de leur mission.
 
@@ -188,7 +188,7 @@ Masashi commence à évoquer la lame qui l'a empêché de revenir au village, ma
 
 Hattori Saikopasu, désormais capable de contrôler des Kenketsu, menace ensuite le rassemblement. Masashi intervient contre lui ; deux des Kenketsu libérés de son contrôle sont réduits en cendres au toucher de Rin, selon la narration du père. Cette manifestation est attestée mais n'a pas de déclaration technique personnelle dans le sujet. Elle ne justifie pas l'invention d'un nom ou d'un niveau supérieur de Shakuton. [Les murmures de l’ombre protectrice](#rp-3573)
 
-#### Les secrets de Ta
+#### Ta et les limites de la confiance paternelle
 
 Après la débâcle près du fort Aifu, le groupe cherche un lieu de repos. Rin se montre pressé d'agir et son père lui laisse la charge d'affronter les géants Kenketsu tandis qu'il s'occupe ailleurs. Kagero et Junichi participent à l'opération. Le résultat montre l'ampleur de la menace : des adversaires sont morts, des soldats Hattori sont gravement blessés, et Rin reste médusé par la nature des créatures.
 

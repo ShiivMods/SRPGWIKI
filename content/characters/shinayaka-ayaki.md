@@ -14,31 +14,25 @@ Ayaki parle d'une formation et d'un pèlerinage au temple, loin de Kumo. Depuis 
 
 ### L'arme de l'Empire
 
-#### L'entrainement Unificateur
+Le retour à Kumo met immédiatement à l'épreuve le contraste entre l'obéissance revendiquée et la capacité d'initiative du moine.
 
 Sur la route de Kumo, Ayaki annonce avoir terminé son pèlerinage et son apprentissage. Il voyage avec la lettre de son maître, dit avoir renoncé au superflu et se définit comme une arme du Raikage. Il rejoint Hattori Nadir après le départ de Miwaku Kame, s'incline et demande à être conduit au poste d'identification. Le récit présente son arrivée comme celle d'un novice ; le RP suivant révèle qu'il jouait un rôle. Le contraste entre la méditation de Nadir et celle d'Ayaki oppose un entraînement individuel à une discipline vouée à la servitude. Kame n'échange pas directement avec Ayaki. [L'entrainement Unificateur](#rp-1583)
-
-#### La grandeur de l’Empire
 
 Ayaki met en doute la prudence de Nadir, qui l'a escorté jusqu'aux portes. Nadir invoque la surveillance des senseurs ; Ayaki estime que dépendre d'autrui constitue une faiblesse. Hidemi révèle que le moine revient en réalité d'une mission liée à Kazuna et à son organisation, désormais sous contrôle. Ayaki s'excuse d'avoir bluffé Nadir et minimise son mérite. Il prévoit un rapport confidentiel sur les risques liés à Suna, sans révéler son contenu devant le jeune Hattori. Hidemi approuve sa réponse et son professionnalisme. Il décline le confort offert et demande une simple paillasse. La scène établit une capacité d'initiative et de dissimulation qui nuance l'image d'un soldat uniquement passif ; la nature exacte de ses opérations reste inconnue. [La grandeur de l’Empire](#rp-1585)
 
 ### La pureté mise à l'épreuve
 
-#### Inspection de la perversion
+Deux rencontres avec des Miwaku révèlent des façons très différentes d'appliquer la doctrine de son clan.
 
 Sans mandat, Ayaki visite le Palais des Vices, où un Hattori a péri. Le nouveau propriétaire Miwaku Raiko veut transformer l'établissement en palace de luxe. Ayaki considère ces plaisirs comme une menace pour la discipline militaire et réclame la fermeture puis la destruction du lieu. Raiko conteste son autorité, défend son droit de propriété et l'utilité économique et informationnelle de ses activités. Les deux hommes se méprisent : Ayaki dévalorise les Miwaku et leur mode de vie ; Raiko voit les Shinayaka comme des armes privées de réflexion. Ayaki reconnaît agir de son propre chef, envisage d'obtenir l'accord des Hattori, puis cède à la colère et ouvre un trou dans le bâtiment avec GomuMawasaru no Jutsu. Raiko esquive le poing, ne subit pas de blessure attestée et annonce qu'il facturera les dégâts. La contradiction entre la pureté revendiquée, l'obéissance et la violence personnelle devient concrète. [Inspection de la perversion](#rp-1618)
-
-#### Entrainement banal
 
 Ayaki observe Miwaku Kazuko s'exercer au shuriken. Malgré son mépris de son clan, il reconnaît sa persévérance et lui conseille une tenue adaptée, davantage de concentration et des exercices réguliers. Il allonge son bras pour récupérer les projectiles. Face aux obstacles imposés aux femmes Miwaku, il rappelle que la guerre ne distingue ni sexe ni âge et propose à Kazuko de dissimuler son identité féminine pour prouver ses aptitudes. Il juge son Genjutsu utile en soutien. Il la déconcentre volontairement pour simuler les perturbations du combat. Lorsque Kazuko mentionne Hidemi, il renonce à poursuivre la formation sans son autorisation. Après l'effondrement de la jeune femme, il vérifie qu'elle est vivante et la transporte vers son quartier pour qu'elle soit soignée. Cette aide ne supprime pas ses préjugés, mais montre qu'il peut reconnaître une personne à travers ses efforts et ses capacités. Le placement précis par rapport à la confrontation avec Raiko est probable, les allusions à un autre Miwaku ignominieux favorisant cet ordre sans le rendre certain. [Entrainement banal](#rp-1621)
 
 ### L'expiation et la transmission
 
-#### Préoccupation
+La faute commise au Palais des Vices ouvre une période de méditation qui doit lui permettre de reprendre sa place parmi les protecteurs de Kumo.
 
 Ayaki médite depuis plusieurs semaines pour expier son accès de colère au Palais des Vices. Il dit s'être imposé des sévices et des privations et reconnaît qu'un protecteur de Kumo ne doit pas devenir son destructeur. Il accueille Shinayaka Teppei, arrivé depuis moins d'une heure, lui montre son logement austère et explique la mission du clan : défendre Kumo et prioritairement les Hattori. Il conseille d'éviter le quartier des plaisirs et les autres quartiers claniques sans convocation. Il évoque le sacrifice comme moyen de laver une faute grave, sans attester qu'un tel sacrifice ait réellement eu lieu récemment. Sa solidarité avec Teppei, qu'il appelle frère au sens clanique, contraste avec son hostilité aux étrangers. Il transmet à la génération entrante la doctrine même qui nourrit sa culpabilité. [Préoccupation](#rp-1829)
-
-#### Les guerriers de Kumo.
 
 Ayaki se remémore la parabole des oiseaux blancs et noirs : les mauvaises pensées reviennent à leur auteur et les bénédictions doivent concerner même les ennemis. Après des jours de méditation, il aborde poliment Miwaku Azamuku dans le quartier Shinayaka. L'espion cherche en secret à recueillir de quoi reproduire les comportements de ce clan. Ayaki se présente, affirme la suffisance de leur mode de vie puis s'agace des questions et de l'identité Miwaku de son interlocuteur. Il refuse de divulguer des informations, renvoie Azamuku vers les archives et exige son départ. Azamuku s'en va et estime que l'instabilité du clan justifie sa surveillance ; cette conclusion relève de son point de vue et non d'une rébellion confirmée. Ayaki ne frappe personne cette fois : la colère persiste, mais il quitte l'échange plutôt que de réitérer les dégâts commis chez Raiko. [Les guerriers de Kumo.](#rp-1989)
 
@@ -127,3 +121,16 @@ Ayaki veut être une arme sans volonté égoïste, mais possède une volonté mo
 [[viz:scores]]
 
 La complexité morale, le symbolisme et la cohérence psychologique sont les points les plus solides : l'idéal de pureté est mis à l'épreuve dans des situations concrètes, et l'épisode de pénitence répond aux actes antérieurs. La couverture réussie et la relation avec Kazuko nuancent une figure qui pourrait sembler monolithique. L'évolution idéologique reste limitée à une correction des moyens et du comportement, sans remise en cause durable de la hiérarchie. Certaines répétitions, les aspérités formelles et la portée encore locale des conséquences réduisent la force de quelques dimensions. L'évaluation porte sur l'arc observable, sans pénaliser la quantité de RPs ni l'absence de conclusion définitive.
+
+- **Construction du personnage (8,8/10).** l'idéal de pureté et le service militaire définissent un conflit intérieur identifiable.
+- **Cohérence psychologique (9,0/10).** colère, culpabilité et pénitence se répondent dans les situations observées.
+- **Évolution idéologique (8,2/10).** la correction des moyens reste plus marquée que la remise en question de la hiérarchie.
+- **Profondeur psychologique (8,8/10).** l'ascèse et les préjugés révèlent une tension entre discipline et jugement personnel.
+- **Qualité des relations (8,5/10).** Raiko, Kazuko, Teppei et Azamuku éprouvent différents aspects de sa doctrine.
+- **Complexité morale (9,1/10).** la protection revendiquée peut devenir une violence sans mandat.
+- **Originalité (8,7/10).** la figure du moine guerrier gagne sa singularité dans le rapport à la pureté impériale.
+- **Symbolisme (9,1/10).** la parabole, la pénitence et la pureté structurent les échos entre scènes.
+- **Qualité d’écriture (8,1/10).** répétitions et aspérités formelles limitent ponctuellement la précision du récit.
+- **Intégration au lore (8,8/10).** le temple et la fidélité aux Hattori inscrivent ses convictions dans Kumo.
+- **Impact narratif (8,1/10).** les conséquences attestées restent surtout locales et relationnelles.
+- **Construction de l’arc narratif à ce jour (8,6/10).** la transgression puis l'expiation dessinent une progression cohérente, sans nécessiter de fin définitive.

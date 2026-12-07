@@ -14,75 +14,71 @@ Soma raconte à Kazuko que sa mère a été enlevée par Kumo et qu'il serait n�
 
 ### Une place dans les cuisines
 
-#### Une rencontre douce et musclée !
+Avant de pouvoir choisir sa fonction, Soma cherche dans le travail domestique une reconnaissance que son origine lui refuse.
 
 Soma est encore un esclave domestique de Hattori Agon. Il quitte la maison pour acheter de quoi cuisiner en respectant les préférences de son maître, puis le retrouve en compagnie de Hattori Misao. Il se présente avec toute la politesse attendue de lui. Cette unique intervention ne montre pas de combat de sa part ; elle établit surtout sa condition sociale et la cuisine comme domaine d'excellence. [Une rencontre douce et musclée !](#rp-419)
 
 ### La servitude et la liberté promise
 
-#### Au service de sa dame
+#### La découverte des arts ninja
+
+Auprès de Kazuna, les compétences domestiques ne suffisent plus à satisfaire les exigences de sa maîtresse.
 
 Désormais au service de Kazuna, Soma se rappelle les encouragements maternels à ne pas se laisser déshumaniser. Il veut obtenir le respect par son talent culinaire et ajuste constamment son cérémonial à la volonté de sa maîtresse. Kazuna lui impose un premier duel : il utilise une barrière d'immobilisation puis une protection, mais manque d'expérience offensive. Elle l'empoisonne pendant l'entraînement. Il reconnaît qu'il est un soutien et non un combattant, puis s'effondre sous l'effet du poison. La scène confronte le savoir-faire acquis en cuisine à des exigences militaires qu'il n'a jamais apprises. [Au service de sa dame](#rp-608)
 
-#### Training (PV Soma)
+Après un cauchemar, Soma rejoint Kazuna pour apprendre les arts ninja. Le papier révèle une affinité Katon, mais il ignore jusqu'au principe des affinités et échoue à produire le feu malgré les essais. Il recourt spontanément à son Fuinjutsu de protection. Il demande ensuite à travailler le Kenjutsu, domaine qui prolonge sa familiarité avec les lames, et reçoit une arme. Hattori Fumi devient sa formatrice : elle lui impose des exercices au sabre, qu'il tente de mettre en pratique sans atteindre son niveau. La douleur et l'humiliation font partie de la leçon. Il poursuit malgré tout, animé à la fois par une préférence personnelle et par le désir de satisfaire Kazuna.  [Training (PV Soma)](#rp-630)
 
-Après un cauchemar, Soma rejoint Kazuna pour apprendre les arts ninja. Le papier révèle une affinité Katon, mais il ignore jusqu'au principe des affinités et échoue à produire le feu malgré les essais. Il recourt spontanément à son Fuinjutsu de protection. Il demande ensuite à travailler le Kenjutsu, domaine qui prolonge sa familiarité avec les lames, et reçoit une arme. Hattori Fumi devient sa formatrice : elle lui impose des exercices au sabre, qu'il tente de mettre en pratique sans atteindre son niveau. La douleur et l'humiliation font partie de la leçon. Il poursuit malgré tout, animé à la fois par une préférence personnelle et par le désir de satisfaire Kazuna. Un des vingt messages attribués à Soma est une demande HRP de suppression, et non une intervention narrative. [Training (PV Soma)](#rp-630)
+#### L'affranchissement promis et la rupture
 
-#### Une nuit de nouvelle lune.
+La désertion de Kazuna lui ouvre une possibilité de liberté dont il ne sait pas encore faire usage.
 
 À la demande de Kazuna, Soma quitte Kumo avec des provisions. Il la retrouve et apprend qu'elle souhaite abandonner le village. La décision le déstabilise : son éducation entière le destinait à servir, et la liberté qu'elle lui propose ne lui donne pas immédiatement un autre projet. Il choisit de la suivre et s'interroge sur les conséquences de sa disparition. Les autres personnages organisent la recherche de Kazuna ; Soma n'est pas à l'origine de la désertion. Sa loyauté envers une personne l'emporte ici sur son attachement au village. [Une nuit de nouvelle lune.](#rp-715)
 
-#### Début du voyage.
-
-Le voyage mène Kazuna et Soma à un oasis. Kazuna insiste sur son nouveau statut d'homme libre et de disciple plutôt que d'esclave ; Soma reste incapable de s'affranchir spontanément de ses habitudes de soumission et de sa crainte de la sanction. Leur rapprochement affectif, dans un rapport marqué par l'ancienne domination, ne débouche pas sur une relation durable : elle lui laisse une lettre d'adieu et disparaît. Il se retrouve seul et en larmes. Le RP marque la première rupture entre la liberté promise et la sécurité affective qu'il recherchait. La scène est explicitement reprise en flashback. [Début du voyage.](#rp-757)
+Le voyage mène Kazuna et Soma à un oasis. Kazuna insiste sur son nouveau statut d'homme libre et de disciple plutôt que d'esclave ; Soma reste incapable de s'affranchir spontanément de ses habitudes de soumission et de sa crainte de la sanction. Leur rapprochement affectif, dans un rapport marqué par l'ancienne domination, ne débouche pas sur une relation durable : elle lui laisse une lettre d'adieu et disparaît. Il se retrouve seul et en larmes. Le RP marque la première rupture entre la liberté promise et la sécurité affective qu'il recherchait.  [Début du voyage.](#rp-757)
 
 ### L'affranchissement sous Masashi
 
-#### De retour dans les terres de foudre
+#### Le retour à la servitude et la défense de Kumo
+
+La promesse d'affranchissement ne résiste pas aux institutions du village.
 
 De retour à Kumo, Soma explique que l'affranchissement accordé par Kazuna n'a pas été reconnu. Il est redevenu esclave, cette fois au service du Raikage intérimaire Hattori Reiko, et se réjouit paradoxalement de cuisiner pour lui. Reiko lui confie la récupération d'une prisonnière : Kazuna. Soma la ramène à la demeure familiale et refuse de se laisser menacer comme autrefois. Il utilise un sceau d'immobilisation qui atteint aussi Reiko à son arrivée ; il s'explique et le lève sur ordre. Il constate lui-même la limite de cette technique, incapable de distinguer les cibles présentes dans sa zone. Il retourne finalement aux fourneaux pour retrouver un environnement familier. [De retour dans les terres de foudre](#rp-823)
 
-#### L'enfer est de retour à Kumo.
-
 Lors d'une attaque contre Kumo, le marché devient le théâtre d'un massacre. Soma, venu chercher les ingrédients du repas, veut avertir son maître et rencontre un inconnu masqué, Saru. Il neutralise temporairement ses propres sentiments par le Kanji no Jutsu et soumet l'inconnu à des questions, exigeant des preuves de son appartenance aux forces de Kumo. Il tente de l'enfermer dans une barrière, mais le combat se termine par la fuite de Saru après une attaque Suiton. Soma reconnaît son erreur tactique et revient à son devoir de cuisinier. Le RP montre une initiative réelle, mais également un jugement altéré par les apparences et les mensonges ; il ignore encore la fonction clandestine du singe. [L'enfer est de retour à Kumo.](#rp-882)
-
-#### Un rouquin et un vêtement de seconde main...
 
 Hattori Hidemi vient interroger Soma au marché sur ses allégeances et sa relation à Kazuna. Il ne comprend d'abord pas pourquoi une ninja s'adresse à lui comme à un subordonné, puisqu'il se voit seulement comme l'esclave de Reiko. Elle le met à l'épreuve, le pousse à revoir son comportement envers le nouveau Raikage et lui révèle que Reiko est hospitalisé. Soma souhaite lui préparer des repas et attend les instructions. Dans sa narration, sa colère contre Kazuna, qu'il juge responsable du sort de Reiko, devient un souhait de mort. Le contraste entre déférence extérieure et haine intérieure révèle une évolution morale que la politesse seule dissimule. [Un rouquin et un vêtement de seconde main...](#rp-960)
 
-#### Entre un esclave et un Empereur...
+#### Une liberté reconnue par le souverain
+
+La protection de Reiko et les échanges avec Hidemi conduisent Soma jusqu'à Masashi.
 
 Présenté par Hidemi à Masashi, Soma expose ses capacités limitées, son usage du Fuinjutsu et son envie de servir. Masashi l'affranchit et lui propose de continuer à aider Reiko comme domestique plutôt que comme propriété. Soma adhère sincèrement au projet impérial du Raikage, convaincu qu'il peut garantir la paix malgré les hiérarchies de Kumo. Masashi lui annonce pourtant que le village ne l'acceptera pas aisément et l'encourage à progresser. Soma préfère travailler dans l'ombre, souhaite que ses sceaux deviennent un pont entre lui et Kumo et accepte de chercher Aragami ainsi que d'apprendre auprès de Hidemi. Son émancipation juridique ne se traduit donc pas par un rejet politique du système. [Entre un esclave et un Empereur...](#rp-1012)
 
-#### Entrainement d'un nouvel homme
-
-Deux jours après l'entretien avec Masashi, Soma se présente sur l'aire d'entraînement occidentale pour chercher Hattori Aragami. Il continue à envoyer des plats à Reiko, mais veut devenir un protecteur anonyme de Kumo à l'image du combattant masqué rencontré au marché. Il reconnaît ses lacunes en Taijutsu, Ninjutsu et dans les arts de combat. Hattori Kokujo figure également dans le sujet ; le corpus ne montre pas d'entraînement achevé. L'en-tête indique l'année 07 selon l'ancien calendrier, correspondant à l'an -8 sous la réforme. [Entrainement d'un nouvel homme](#rp-1073)
+Deux jours après l'entretien avec Masashi, Soma se présente sur l'aire d'entraînement occidentale pour chercher Hattori Aragami. Il continue à envoyer des plats à Reiko, mais veut devenir un protecteur anonyme de Kumo à l'image du combattant masqué rencontré au marché. Il reconnaît ses lacunes en Taijutsu, Ninjutsu et dans les arts de combat. Hattori Kokujo figure également dans le sujet ; le corpus ne montre pas d'entraînement achevé. Cet épisode se situe vraisemblablement vers l'an -8. [Entrainement d'un nouvel homme](#rp-1073)
 
 ### Devenir Nezumi
 
-#### Entre deux Uzumaki
+L'entrée dans les souterrains transforme cette ambition personnelle en un projet de transmission.
 
 Dans les prisons, Soma rencontre Hattori Usagi, qui dévoile son origine Uzumaki et lui offre de transmettre son savoir. Il se demande d'abord quel intérêt le médecin pourrait avoir à le former ; il refuse surtout que Kazuna dicte de nouveau sa vie. Usagi propose un cadre où servir Kumo ne signifie pas renoncer à ses objectifs personnels. Soma accepte, descend dans le Terrier et choisit l'identité de Nezumi, le rat, parmi les parias. Le médecin évoque un sceau à transmettre, puis lui présente la Macarena comme une plaisanterie pédagogique. Rien n'atteste encore qu'il maîtrise le véritable sceau recherché. [Entre deux Uzumaki](#rp-1534)
-
-#### Singe. Rat et Nid.
 
 Soma rencontre Saru dans le Terrier et retrouve l'adversaire qui lui avait échappé au marché. Le singe l'entraîne dans un duel pour tester son niveau. Soma oppose son Fuinjutsu et ses armes aux capacités de Saru, mais un coup le met hors de combat. Il lui remet un antidote au poison qu'il a utilisé, puis révèle le projet d'Usagi : devenir son successeur. Saru remet en question les intentions de leur maître et la capacité du nouveau venu à tenir ce rôle. Soma admet qu'il pourrait n'être qu'un jouet, pourvu qu'il soit utile. Cette confession montre que le statut de membre de l'équipe ne suffit pas à lui donner une estime indépendante. [Singe. Rat et Nid.](#rp-1651)
 
 ### Entre l'homme et le masque
 
-#### Le roux et la blonde
+#### La prisonnière et le pouvoir de disposer d'autrui
 
-Sous le nom de Hattori Nezumi, Soma fait sortir Gaikotsu Kioko, captive et combattante de l'arène, pour évaluer ses capacités et s'en servir comme partenaire d'entraînement. Il adopte la distance et la dureté attendues d'un agent de Kumo, utilise le poison Hattori et contrôle la situation par ses armes. Kioko tente de lui résister et manifeste son désespoir. Soma reconnaît finalement qu'il n'a pas su lui offrir le moindre espoir et qu'il l'a traitée avec trop peu d'humanité. Il cherche à retirer le poison, puis emploie Gizoukaisou no Jutsu pour modifier ses souvenirs. Une note HRP précise qu'il ne maîtrise pas encore la technique d'extraction : elle ne doit donc pas être ajoutée à ses compétences attestées. La scène confronte directement l'ancien esclave à sa propre capacité à instrumentaliser autrui. [Le roux et la blonde](#rp-1634)
+Sa nouvelle fonction lui permet d'exercer sur d'autres une autorité dont il a lui-même subi les conséquences.
 
-#### Entretiens avec une blonde
+Sous le nom de Hattori Nezumi, Soma fait sortir Gaikotsu Kioko, captive et combattante de l'arène, pour évaluer ses capacités et s'en servir comme partenaire d'entraînement. Il adopte la distance et la dureté attendues d'un agent de Kumo, utilise le poison Hattori et contrôle la situation par ses armes. Kioko tente de lui résister et manifeste son désespoir. Soma reconnaît finalement qu'il n'a pas su lui offrir le moindre espoir et qu'il l'a traitée avec trop peu d'humanité. Il cherche à retirer le poison, puis emploie Gizoukaisou no Jutsu pour modifier ses souvenirs. Sa maîtrise d'une technique d'extraction du poison n'est pas établie. La scène confronte directement l'ancien esclave à sa propre capacité à instrumentaliser autrui. [Le roux et la blonde](#rp-1634)
 
 Soma retrouve Kioko, cette fois masqué et les cheveux dissimulés. Il vérifie l'effet du sceau mémoriel, s'excuse et lui propose du thé et des biscuits. Il sollicite un apprentissage mutuel sans lui demander de devenir formellement sa maîtresse. Ils s'entraînent avec des armes et au corps à corps ; il tente de relancer sa motivation en offrant une lotion capillaire comme récompense. Il reconnaît les limites de ses propres capacités et dit avoir trop dépendu du poison. Malgré des moments sincères de compassion, il garde ses intentions et ses informations secrètes, et Kioko demeure prisonnière. L'entrevue s'achève sur une promesse implicite de se revoir plutôt que sur une libération. [Entretiens avec une blonde](#rp-1640)
 
-#### Retour au marché
+#### Une relation qui ne dépend pas du service
+
+À la différence de ses rapports avec Kioko, ses rencontres avec Kazuko se déroulent en dehors de tout ordre ou échange imposé.
 
 Soma quitte le Terrier pour acheter des aliments destinés à ses compagnons. Il rencontre Kazuko, poursuivie par des membres de son clan après avoir quitté sa leçon de danse, et l'aide à se cacher sous un étal. Ils font ensemble les achats ; il assume son goût pour la cuisine, apprécie ses conseils et encourage son ambition de devenir kunoïchi. Il ne lui impose pas de contrepartie à son aide. Une vision concernant sa sœur oblige Kazuko à partir précipitamment ; Soma reste marqué par son départ et par l'intérêt qu'il éprouve pour elle. La cuisine devient ici une activité qu'il choisit de partager, non un simple devoir d'esclave. [Retour au marché](#rp-1654)
-
-#### C'est la fête au village !
 
 Des mois après son entrée chez les parias, Soma se juge toujours incapable de progresser et se sent un poids pour l'équipe. Il retrouve Kazuko lors de l'Awa Odori et l'aide à échapper à ses poursuivants après son refus de la danse imposée. Il s'interroge sur son attirance et ses motivations, lui révèle son origine Uzumaki et parle de sa mère enlevée par Kumo. Kazuko lui répond qu'il est avant tout un être humain. Ils gagnent un terrain d'entraînement, où il lui apprend les bases du lancer de kunai et l'encourage. Kazuko le remercie et part pour s'assurer du bien-être de sa sœur. Leur attirance réciproque est suggérée par leurs narrations, mais aucune relation de couple n'est établie. Cette rencontre constitue une alternative à la logique de l'utilité qui gouverne ses rapports avec ses maîtres. [C'est la fête au village !](#rp-1724)
 
@@ -177,3 +173,16 @@ Soma n'est pas simplement un esclave qui devient libre. Son arc montre la diffé
 [[viz:scores]]
 
 La cohérence psychologique, les relations et la complexité morale constituent ses qualités les plus fortes. Le motif du service traverse les scènes domestiques, militaires et affectives, et les rapproche sans réduire le personnage à son statut. La progression vers l'autonomie est convaincante précisément parce qu'elle demeure imparfaite. La répétition de certaines hésitations, les ellipses et les variations d'écriture limitent ponctuellement la force du récit. Son impact sur le lore est significatif surtout à l'échelle de Kumo et du Terrier ; il ne bénéficie d'aucun bonus ou malus lié à la quantité de RPs ou à l'absence de fin.
+
+- **Construction du personnage (9,2/10).** le motif de l'utilité relie la cuisine, la servitude et l'identité de Nezumi.
+- **Cohérence psychologique (9,3/10).** l'affranchissement juridique ne fait pas disparaître les réflexes de dépendance.
+- **Évolution idéologique (8,8/10).** le choix du service progresse, mais l'adhésion à Kumo et la logique instrumentale persistent.
+- **Profondeur psychologique (9,3/10).** estime personnelle, gratitude et besoin de reconnaissance sont différenciés.
+- **Qualité des relations (9,4/10).** Kazuna, Masashi, Usagi, Kazuko et Kioko mettent à l'épreuve des formes différentes de dépendance.
+- **Complexité morale (9,3/10).** reconnaître la dignité de Kazuko tout en contrôlant Kioko expose une contradiction centrale.
+- **Originalité (8,8/10).** la cuisine et le passage au renseignement singularisent un arc d'émancipation.
+- **Symbolisme (9,2/10).** le service et le masque du Rat matérialisent les tensions de l'identité.
+- **Qualité d’écriture (8,6/10).** les hésitations répétées et les ellipses réduisent parfois la force des transitions.
+- **Intégration au lore (8,8/10).** l'esclavage, les Hattori et le Terrier donnent une assise institutionnelle au parcours.
+- **Impact narratif (8,3/10).** les effets attestés concernent principalement son entourage et Kumo.
+- **Construction de l’arc narratif à ce jour (8,9/10).** les étapes de l'affranchissement et de Nezumi se répondent, même si la transmission demeure incertaine.

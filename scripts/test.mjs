@@ -8,7 +8,7 @@ test('liens de personnages et échappement HTML',()=>{const p={id:'kitto-kyoko',
 test('années dupliquées rejetées',()=>assert.throws(()=>annual([{year:0,values:{A:1}},{year:0,values:{A:2}}],['A'])));
 
 import {execFileSync} from 'node:child_process';
-import {readFileSync} from 'node:fs';
+import {readFileSync,readdirSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {editorialSource,renderEditorial,relationsHeader} from './editorial.mjs';
 test('le contenu éditorial est indépendant du personnage et du système',()=>{
@@ -282,4 +282,88 @@ test('navigation par époque : filtres, recherche et tri narratif conservé',()=
  sort.value='score-desc';sort.change();
  const rated=visible.filter(x=>x.dataset.score!=='');assert.ok(rated.every((x,i)=>!i||Number(rated[i-1].dataset.score)>=Number(x.dataset.score)));assert.ok(visible.slice(rated.length).every(x=>x.dataset.score===''));
  modes[0].click();assert.equal(sort.value,'score-desc');assert.ok(entries.every(x=>!x.hidden));
+});
+
+test('accueil : accès direct à l’encyclopédie',()=>{
+ const html=readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');
+ assert.match(html,/class="home-encyclopedia"[^]*?<a class="action" href="\/techniques\/">Consulter l’encyclopédie/);
+ assert.match(html,/href="\/personnages\/">Consulter les personnages/);
+ assert.ok(readFileSync(new URL('../dist/techniques/index.html',import.meta.url),'utf8').length>0);
+});
+test('Chihiro renvoie à la fiche canonique Miwaku Okasan',()=>{
+ for(const id of ['miwaku-kazuko','miwaku-asae']){
+  const data=JSON.parse(readFileSync(new URL('../data/characters/'+id+'/relations.json',import.meta.url),'utf8'));
+  assert.ok(data.links.some(x=>x.target==='miwaku-okasan'&&x.name==='Miwaku Okasan'));
+  assert.doesNotMatch(JSON.stringify(data),/"miwaku-chihiro"/);
+  const html=readFileSync(new URL('../dist/personnages/'+id+'/index.html',import.meta.url),'utf8');
+  assert.match(html,/href="\/personnages\/miwaku-okasan\/"[^]*?<span class="mini-name">Miwaku Okasan<\/span>/);
+ }
+});
+
+import {validateEditorialStructure} from './editorial-validation.mjs';
+test('une analyse ne peut pas contenir de sections vides ou de titres frères dupliqués',()=>{
+ assert.throws(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\n### Ère II\n\nTexte.'),/section vide/);
+ assert.throws(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\nTexte.\n\n### Ère I\n\nAutre texte.'),/titre dupliqué/);
+ assert.throws(()=>validateEditorialStructure('## Biographie\n\n### Dernière période\n'),/section vide/);
+ assert.doesNotThrow(()=>validateEditorialStructure('## Biographie\n\n### Ère I\n\n#### Premier RP\n\nTexte.\n\n## Graphiques\n\n[[viz:eras]]'));
+});
+test('Usagi : cinq ères uniques, chacune contenant son analyse',()=>{
+ const source=readFileSync(new URL('../content/characters/hattori-usagi.md',import.meta.url),'utf8');
+ const narrative=JSON.parse(readFileSync(new URL('../data/characters/hattori-usagi/narrative.json',import.meta.url),'utf8'));
+ validateEditorialStructure(source,'Usagi');
+ const html=readFileSync(new URL('../dist/personnages/hattori-usagi/index.html',import.meta.url),'utf8');
+ for(const era of narrative.eras){
+  const id=slug(era.label);
+  assert.equal((html.match(new RegExp('<h3 id="'+id+'">','g'))||[]).length,1,era.label);
+  assert.doesNotMatch(html,new RegExp('<h3 id="'+id+'-[0-9]+">'));
+ }
+});
+
+test('audit des intégrations du 6 et 7 décembre : structure, références et biographie continue',()=>{
+ // Older manually integrated analyses retain their original approved formatting.
+ const legacy=new Set(["chikara-heiwa","chikara-manjiro","chikara-shirona","chikara-sora","gaikotsu-bakura","gaikotsu-mai","hattori-masashi","hidetakadan-borodari","kaguya-emi","kirishitan-fumika","kitto-eiko","kitto-jiken","kitto-kyoko","kitto-nami","miwaku-kazuko","miwaku-kohana","red-monkey","sekken-kano","uzumaki-miyuka"]);
+ const ids=readdirSync(new URL('../content/characters/',import.meta.url)).filter(name=>name.endsWith('.md')).map(name=>name.slice(0,-3)).filter(id=>!legacy.has(id));
+ const method=JSON.parse(readFileSync(new URL('../data/methodology.json',import.meta.url),'utf8'));
+ for(const id of ids){
+  const read=name=>JSON.parse(readFileSync(new URL('../data/characters/'+id+'/'+name+'.json',import.meta.url),'utf8'));
+  const p=read('profile'),n=read('narrative'),i=read('ideology'),r=read('relations'),refs=read('references');
+  const source=readFileSync(new URL('../content/characters/'+id+'.md',import.meta.url),'utf8');
+  const html=readFileSync(new URL('../dist/personnages/'+id+'/index.html',import.meta.url),'utf8');
+  validateEditorialStructure(source,id);
+  // Use explicit section boundaries, not a match ending at the first blank line.
+  const body=source.slice(source.indexOf('## Biographie\n'),source.indexOf('\n## Personnalité'));
+  assert.ok(body.startsWith('## Biographie')&&body.length>1000,id);
+  for(const name of method.sections.filter(x=>x!=='Références'))assert.ok(source.includes('## '+name+'\n'),id+' : '+name);
+  assert.equal(p.rpsStudied,refs.length,id);assert.equal(new Set(refs.map(x=>x.id)).size,refs.length,id);
+  assert.equal(n.eras.reduce((s,e)=>s+e.rps,0),refs.length,id);
+  for(const ref of refs){
+   assert.ok(body.includes('#rp-'+ref.id+')'),id+' : RP '+ref.id);
+   assert.ok(html.includes('id="rp-'+ref.id+'"'),id+' : ancre '+ref.id);
+  }
+  const rpHeadings=(body.match(/^#### .+$/gm)||[]).filter(h=>refs.some(ref=>h.slice(5)===ref.title));
+  // Occasional thematic titles may coincide with an RP; forbid a systematic RP-by-RP structure.
+  assert.ok(rpHeadings.length<3||rpHeadings.length<refs.length/2,id+' : biographie RP par RP');
+  assert.equal(Object.keys(n.scores).length,method.criteria.length,id);
+  assert.equal(Object.keys(i.current).length,method.axes.length,id);
+  assert.ok(r.groups.every(g=>g.targets.every(t=>r.links.some(l=>l.target===t))),id);
+  for(const marker of ['eras','psychology','radar','ideology-values','ideology-methods','network','relation-importance','scores'])assert.ok(source.includes('[[viz:'+marker+']]'),id+' : '+marker);
+ }
+});
+test('les témoignages de Soshi complètent la fiche d’Usagi sans ajouter de faux RP',()=>{
+ const r=JSON.parse(readFileSync(new URL('../data/characters/hattori-usagi/relations.json',import.meta.url),'utf8'));
+ assert.ok(r.links.some(x=>x.target==='miwaku-soshi'));
+ const usagi=readFileSync(new URL('../dist/personnages/hattori-usagi/index.html',import.meta.url),'utf8');
+ const soshi=readFileSync(new URL('../dist/personnages/miwaku-soshi/index.html',import.meta.url),'utf8');
+ assert.match(usagi,/href="\/personnages\/miwaku-soshi\//);
+ assert.match(soshi,/stérilisée de force/);
+ assert.match(soshi,/faux souvenirs/);
+});
+
+test('Saru, invocation de Kenshin, ne renvoie pas à Red Monkey',()=>{
+ const red={id:'red-monkey',name:'Red Monkey',aliases:['Saru','Le Singe']};
+ const k={id:'uzumaki-kenshin',name:'Uzumaki Kenshin',aliases:[],unlinkedAliases:['Saru']};
+ const text='Saru et Red Monkey';
+ const local=markdown(text,[red,k],k.id).html;
+ assert.match(local,/<p>Saru et <a href="\/personnages\/red-monkey\/">Red Monkey<\/a><\/p>/);
+ assert.match(markdown('Saru',[red,k],'miwaku-soshi').html,/<a href="\/personnages\/red-monkey\/">Saru<\/a>/);
 });

@@ -12,15 +12,15 @@ Les archives documentent surtout la fin de sa vie. Elles permettent de reconstru
 
 ### Avant la succession de Masashi
 
-#### FB : Notre destinée.. Notre rencontre
-
 Chihiro apparaît dans un souvenir de Masashi et Shizuka, au sein de la famille royale. Après la mort de Hirumi, elle avait craint de perdre le jeune Hattori qu'elle considérait déjà comme son fils. Elle avait observé son retrait, sa colère et la tristesse de son père. Lorsque Shizuka manifeste à nouveau son enthousiasme, Chihiro y voit un signe de retour à une vie familiale plus normale. Elle l'interroge avec bienveillance sur un éventuel prince et l'aide à choisir un kimono.
 
 Cette intervention unique éclaire la profondeur historique de son rapport aux Hattori. Elle n'est pas seulement une servante du souverain adulte : elle a connu sa dépendance, sa douleur et celle de sa famille. Sa perception de Masashi comme un enfant blessé explique une part de la liberté de parole dont elle dispose plus tard face au Raikage. Le flashback ne permet pas de dater cette scène précisément. [FB : Notre destinée.. Notre rencontre](#rp-110)
 
 ### L'héritage à préparer
 
-#### Le souffle d'une nouvelle génération
+#### Choisir une héritière et préparer la succession
+
+La maladie rend désormais urgente la continuité de la fonction d'Okasan.
 
 La mort d'Ito Miwaku et l'aggravation de la maladie de Chihiro la poussent à réunir trois apprenties susceptibles de devenir geishas. Elle juge sa génération trop âgée pour répondre aux exigences d'un nouveau souverain, tout en trouvant les jeunes femmes parfois indisciplinées. Le récit à la première personne révèle immédiatement l'écart entre le discours institutionnel et la pensée privée : la soumission aux Hattori est pour elle une condition de survie et l'alliance doit être maintenue, même si elle est en partie factice.
 
@@ -30,31 +30,25 @@ Chihiro choisit Asae, dont l'âge intermédiaire lui paraît offrir un compromis
 
 La formation porte autant sur les erreurs que sur les talents. La vieille femme raconte son échec à la harpe et sa réussite à la flûte, ainsi qu'une prestation mal adaptée à son public. Elle enseigne la séduction sans obligation de céder et insiste sur les secrets recueillis auprès des clients. Enfin, elle transmet à Asae la recette des Hoppang qu'elle préparait pour Masashi enfant, afin que la jeune femme puisse se présenter à lui dans un langage qu'il comprend. L'apprentissage associe ainsi l'intimité, le renseignement et la continuité institutionnelle. [Le souffle d'une nouvelle génération](#rp-49)
 
-#### Une vie si courte
-
 Chihiro emmène Asae au palais dans un pousse-pousse, moyen de transport qu'elle préfère pour sa simplicité. Elle attend un rapport médical et retrouve un souverain inquiet de son état. Face à Masashi, elle ne se contente pas des usages de cour : elle lui reproche ses manières et lui rappelle qu'il doit accepter la mort, tout en exprimant sa fierté pour son gouvernement. Elle présente Asae comme une geisha en formation de matriarche.
 
 L'interruption d'un homme portant un masque de lapin l'intrigue. Elle reconnaît les habitudes d'Usagi, ancien familier du palais, et s'interroge sur le changement de ses rapports avec le souverain. Elle ne prétend pas disposer d'un droit d'intervention dans toutes les affaires royales. Après l'entrevue, elle avertit Asae que Masashi la mettra à l'épreuve et lui confie une semaine de formation auprès de Haïko, spécialiste de la tromperie. La capacité à interpréter les silences et les comportements compte davantage qu'une démonstration artistique. [Une vie si courte](#rp-58)
-
-#### La réalité du genre humain
 
 Après la formation d'Asae, Chihiro aborde la cruauté du monde et la fonction politique des geishas. Elle explique qu'une femme capable d'annoncer la paix peut, selon les circonstances, devenir un instrument d'élimination d'un adversaire. Elle ne présente pas cette action comme une occupation ordinaire, mais comme une réponse possible à l'inégalité militaire. La logique qui permet de sauver des vies peut aussi justifier d'en sacrifier.
 
 Masashi exige le rétablissement du contact avec Konoha. Chihiro décrit un commerce ancien autour des Uzumaki, dont les Miwaku assuraient la médiation. Elle entend accompagner Asae lors de cette mission pourtant destinée à la jeune femme. Elle discute de l'escorte, de la réaction possible des Chikara, des haltes et du danger d'une invitation diplomatique. Elle reconnaît sa peur en privé, mais la dissimule pour ne pas inquiéter son entourage. Elle estime ne plus voir l'avenir et doit désormais composer avec les incertitudes sans compter sur ses visions. Le départ est motivé par la survie du village autant que par sa volonté de transmettre une dernière expérience. [La réalité du genre humain](#rp-90)
 
-#### Maison de débauche [fermé]
+#### La famille et les limites de l'alliance
+
+La formation d'Asae ne peut se limiter à la cour : elle doit aussi apprendre à reconnaître les ambitions concurrentes au sein de son propre clan.
 
 Chihiro rend visite à Raiko avec Asae dans le quartier des plaisirs. Elle condamne l'activité de son fils et rappelle que les geishas perdent leur prestige lorsqu'elles se livrent à la prostitution. Son regard sur lui est alors particulièrement dur : elle oppose l'enfant qui avait grandi auprès de Masashi et Shizuka à l'adulte manipulateur qu'elle ne reconnaît plus comme son fils. Elle présente Asae comme celle qui fera rayonner le clan et annonce brutalement sa propre mort prochaine.
 
 Leur discussion de l'équilibre révèle un conflit de valeurs. Chihiro voit d'abord Raiko comme le mal nécessaire à l'existence du bien. Pourtant, elle refuse l'idée de deux entités indépendantes et décrit l'équilibre comme un tout. Elle reconnaît que les deux servent Kumo et que son fils, bien qu'il ne possède pas le pouvoir héréditaire, a gagné son rang de Chuunin grâce à ses qualités. Elle perçoit son besoin de reconnaissance et admet intérieurement que sa propre éducation a privilégié la finalité au détriment des moyens. Avant de partir, elle l'invite à revenir à la maison mère. L'offre ne résout pas leurs désaccords, mais rouvre un espace de dialogue. [Maison de débauche [fermé]](#rp-120)
 
-#### L'importance de la croyance
-
 Sur le retour, Chihiro révèle à Asae que Raiko est son fils. Elle décrit sa volonté de soumettre les autres et son immaturité, tout en affirmant encore espérer un changement de comportement. Elle avertit sa successeure qu'elle sera testée et que les hommes ne doivent pas lui faire peur. La confiance qu'elle lui témoigne ne repose pas sur une obéissance aveugle.
 
 Chihiro affirme qu'Asae se trompera, souffrira et pourra même lui en vouloir. Le rôle d'une mère n'est pas de supprimer les échecs, mais de permettre à l'enfant de comprendre ce qu'ils lui apprennent. L'avenir ne peut être anticipé en intégralité. Elle lui demande donc de se faire confiance lorsqu'elle se trouvera devant des situations imprévues. Cet enseignement distingue sa conception de la transmission d'une simple conservation des traditions. [L'importance de la croyance](#rp-145)
-
-#### Telle mère, tel [...]
 
 Raiko retrouve sa mère et le dialogue change progressivement de nature. Chihiro explique son état, sa volonté de partir pour Konoha et les limites de ses médicaments. La crainte du fils pour sa santé et le rapprochement de leurs regards sur la politique conduisent la vieille femme à reconsidérer sa manière de l'avoir jugé. Elle reconnaît la valeur de son rôle dans l'ombre, son intelligence stratégique et la protection qu'il peut offrir.
 
@@ -64,25 +58,23 @@ Le dernier geste de tendresse, la main serrée, et la métaphore de l'arbre qui 
 
 ### Le dernier voyage
 
-#### Départ pour Konoha: Mission diplomatique
+#### Sur les routes du pays du Feu
+
+La négociation préparée avec Masashi constitue l'une des dernières grandes missions de Chihiro.
 
 Gareki, protecteur officiel de la matriarche, est indisponible. Hattori Misao prend sa place et rejoint Chihiro et Asae. La vieille femme ressent déjà les limites de son traitement ; elle se rassure toutefois en constatant la gentillesse et l'ouverture de l'escorte. Elle apprécie le sifflement de Misao et la musique durant le voyage. Le moment installe une relation qui dépassera le simple contrat de protection. [Départ pour Konoha: Mission diplomatique](#rp-189)
 
-#### Les frontières: Mission diplomatique
-
 Un bandit menace le conducteur alors que le convoi traverse la frontière sous la pluie. Chihiro tente de désamorcer la situation par la parole et annonce la destination. Misao intervient et neutralise la menace. La matriarche la remercie et reprend la route plutôt que de prolonger l'incident. Elle organise une halte dans une auberge protégée par des Kumojins et conseille à l'escorte de se reposer. La scène oppose sa dépendance physique à la force militaire de sa garde, sans faire d'elle une personne passive dans l'organisation. [Les frontières: Mission diplomatique](#rp-193)
-
-#### La forêt : Mission diplomatique
 
 Le convoi approche de Konoha. Chihiro connaît déjà cette forêt et relève la présence d'observateurs, ce qui la rassure paradoxalement : leur arrivée ne devrait pas surprendre les habitants. Elle compare la durée du trajet à celle de ses voyages antérieurs et demande de privilégier la courtoisie. Son expérience permet de transformer un contrôle potentiellement hostile en indice de sécurité. [La forêt : Mission diplomatique](#rp-199)
 
-#### Arrivée: Mission diplomatique
+#### Négocier avec un village divisé
+
+Les obstacles du voyage laissent place aux difficultés politiques de la délégation.
 
 À l'entrée de Konoha, Chihiro demande d'éviter une approche qui pourrait rendre la calèche suspecte et de préciser que le chef des Uzumaki attend la délégation. Elle se présente avec Asae et Misao, accepte la présence des armes et respecte les précautions du Hokage. Lorsqu'une fouille est demandée, elle invoque son incapacité à faire circuler correctement son chakra et accepte que Kazami la contrôle. Son refus de se laisser examiner par un homme témoigne d'une limite qu'elle pose malgré son besoin de négocier.
 
 Après l'entretien diplomatique, Chikara Sayan intervient et conteste la position de Gekido. Chihiro y voit une insulte et le signe des divisions internes du village. Elle rappelle le don de prémonition de sa famille et annonce que du sang pourrait couler à Konoha. Son discours doit être lu conjointement avec son incapacité antérieure à voir l'avenir : rien ne prouve ici une vision individuelle nouvelle. Elle décide de partir et prépare discrètement une arme de dernier recours. La situation dégénère ensuite en affrontement entre les autres protagonistes de Konoha ; les déclarations de techniques ne sont pas celles de la diplomate. Son départ se fait dans la douleur, avec le souci de ne pas exposer davantage ses accompagnatrices. [Arrivée: Mission diplomatique](#rp-202)
-
-#### Diplomatiquement votre..
 
 Chihiro négocie avec Uzumaki Gekido et Uzumaki Kazami au nom de Masashi. La demande concerne la venue d'un Uzumaki à Kumo, avec une contrepartie que les interlocuteurs peuvent proposer. Elle présente l'ancien commerce d'individus comme un arrangement plutôt que comme de l'esclavage, alors que la liberté effective de ces personnes n'est pas garantie par ses propos. Cette position appartient à la politique de Kumo, et constitue l'une des contradictions morales du personnage.
 
@@ -90,7 +82,9 @@ La diplomate refuse une alliance générale qui engagerait Kumo auprès des Chik
 
 L'entretien illustre la distinction entre la courtoisie et la confiance. Chihiro peut complimenter la vivacité d'esprit de Kazami tout en jugeant l'autre interlocuteur insuffisamment préparé. Elle s'indigne de la qualification de Kumo comme puissance sanglante, défend son récit historique et considère la guerre comme une source de richesse. L'analyse de la structure politique adverse nourrit ensuite son rapport à Masashi ; elle n'est pas une description impartiale de Konoha. [Diplomatiquement votre..](#rp-249)
 
-#### Retour de Konoha
+#### Le retour et le prix physique du service
+
+La mission se termine dans un contexte où la santé de Chihiro devient de plus en plus fragile.
 
 Sur le retour, Chihiro privilégie une auberge discrète et la sécurité au confort. La nuit, démaquillée, elle descend boire du saké afin d'atténuer sa douleur. Elle reconnaît alors que certaines violences historiques des Hattori, qu'elle avait autrefois réprouvées, lui semblent plus compréhensibles après avoir observé Konoha. Le contraste entre ses regrets et sa défense de l'ordre impérial rend perceptible sa radicalisation momentanée face au danger.
 
@@ -98,13 +92,13 @@ La conversation avec Misao quitte progressivement la politique. Elle évoque la 
 
 Le trajet, bien plus difficile que l'aller, dure huit jours. Yin intercepte ensuite le groupe et manifeste son opposition à une possible alliance avec Konoha et au régime de Masashi. Chihiro refuse de prolonger une confrontation qu'elle considère secondaire par rapport à son urgence médicale. Elle demande de continuer le voyage, tout en retenant les noms de Yin et Sayan comme dangers à rapporter. Elle finit par s'allonger dans la calèche, épuisée. Le recul de sa capacité à agir est un moteur narratif de la scène, non une disparition de son jugement. [Retour de Konoha](#rp-293)
 
-#### Retour du convoi diplomatique
-
 À Kumo, un dispositif médical attend le retour de la délégation. Chihiro est dans un état préoccupant et doit être transportée sur une civière. Misao et Masako sont envoyées faire leur rapport à Hidemi. L'intervention du compte Okasan est essentiellement narrative : elle documente les conséquences physiques du voyage et la mobilisation des autorités, plutôt qu'une action personnelle de Chihiro. [Retour du convoi diplomatique](#rp-348)
 
 ### Transmettre avant de disparaître
 
-#### Rapport à sa majesté
+#### Rendre compte et préparer Asae
+
+De retour au village, la matriarche cherche à prolonger son action au-delà de sa propre présence.
 
 De retour à Kumo, Chihiro convoque Masashi à son chevet. Elle estime Konoha beau et ses habitants agréables, mais décrit un système politique fragilisé. Elle relève l'absence du Hokage Chikara, la place de Kazami et les réactions hostiles. Elle rapporte la proposition d'échange de soldats et l'attaque de Yin. Sa prévision d'une conflagration découle ici de sa lecture politique et de son inquiétude, non d'une preuve de prophétie.
 
@@ -112,15 +106,15 @@ Son souhait est d'unir les nations avant que les divisions ne menacent Kumo. Ell
 
 Lorsque Masashi s'éloigne, elle revient sur la manière dont elle lui a imposé son jugement. Elle reconnaît qu'il doit agir selon ses expériences et l'appelle sa plus belle réussite. Elle se réjouit de le voir marié et protecteur de sa famille. L'ancienne éducatrice comprend que transmettre n'est pas diriger indéfiniment. Le texte du fils de cœur, marqué par la mort de sa mère, montre toutefois que la disparition de Chihiro menace de reproduire le traumatisme qu'elle s'efforce d'apaiser. [Rapport à sa majesté](#rp-353)
 
-#### Une promenade anodine
-
 Cette scène a été publiée plus tard, mais appartient à la période où Asae est encore successeure désignée et Chihiro malade. La vieille femme se promène avec ses suivantes lorsqu'elle voit deux Miwaku pourchasser une jeune fille. Elle leur ordonne de ne pas la toucher, propose à Kazuko de l'accompagner et explique à Asae qu'un chef de clan doit aider les enfants en difficulté.
 
 Kazuko lui offre son soutien physique et parle de sa formation de danseuse, de son apprentissage du shamisen et de sa désobéissance. L'Okasan constate que les enfants sont classés dès quatre ans et qu'ils sont donc trop jeunes pour déterminer leur véritable vocation. Elle lui conseille de sourire, de s'aimer et, si nécessaire, de se battre pour devenir celle qu'elle souhaite être. Elle s'autorise même à enfreindre les règles de présentation en souriant et en partageant les mochi préparés par Asae.
 
 Avant leur séparation, Chihiro invite Kazuko à s'entraîner discrètement à se défendre. Le Raikage soutient les Miwaku, mais sa volonté ne peut suffire à effacer les générations de servitude. Elle présente Kazuko à Asae comme une personne sur laquelle elle pourrait un jour s'appuyer. Ce n'est pas une désignation formelle comme future Okasan. Le récit indique qu'elle regrette d'avoir choisi sa remplaçante trop tard, laissant s'élargir un fossé entre les générations. La rencontre constitue donc un acte de réparation envers l'enfant qu'elle ne veut pas voir subir les mêmes erreurs que Raiko. [Une promenade anodine](#rp-1576)
 
-#### [FB] Transmission du savoir
+#### Transmettre une lecture du monde à Genichi
+
+La formation de la génération suivante ne concerne pas seulement sa future successeure.
 
 Avant le tournoi des nations, Chihiro reçoit Genichi et lui transmet sa lecture des clans. Elle évoque les Uzumaki exploités pour leurs propriétés liées au chakra, la puissance des Kaguya, la méfiance envers les Chikara, la prêtresse des Kitto et les Gaikotsu. Ses jugements combinent renseignements, souvenirs historiques, rumeurs et préjugés. Elle précise elle-même que ses connaissances sont limitées sur certaines familles. L'objectif est de former l'observateur à reconnaître les situations et à survivre sans imposer systématiquement sa force.
 
@@ -128,15 +122,15 @@ La seconde partie du dialogue est beaucoup plus intime. Genichi semble ne se con
 
 Elle ne cherche pas à faire de lui un ennemi de Kumo. Elle lui demande de compléter sa puissance par le savoir, d'exercer son contrôle et de conserver une solution de repli. Elle veut aussi qu'il puisse choisir entre plusieurs futurs. La maladie l'oblige à interrompre la leçon, mais sa volonté de lui léguer autre chose qu'une discipline militaire est désormais explicite. [Transmission du savoir](#rp-474)
 
-#### Une étrange spécialité...
-
 Genichi vient apprendre la métamorphose. Chihiro précise qu'elle ne maîtrise pas le jutsu lui-même, même si elle en connaît les enjeux. Elle distingue le simple changement d'apparence de l'incarnation complète d'une autre personne. L'espion doit comprendre les caractères, les habitudes et l'environnement de celui qu'il imite, sans perdre sa propre identité.
 
 La difficulté n'est pas seulement de tromper, mais de survivre psychologiquement à l'attachement envers des personnes que l'on peut être amené à trahir. Elle se rappelle un ami disparu. Elle explique aussi que l'utilité d'un acte dépend du regard porté sur lui : l'agent peut être utile à l'un et nuisible à l'autre. Hidemi se charge de l'aspect technique de la formation. La séparation entre savoir théorique et pratique personnelle est importante pour l'encyclopédie ; aucun jutsu de métamorphose ne doit être attribué à Chihiro. [Une étrange spécialité...](#rp-495)
 
 ### L'acceptation et les adieux
 
-#### Deux partis. Une discussion.
+#### Les divergences au sein du pouvoir
+
+La perspective de sa disparition donne une urgence nouvelle aux désaccords politiques de Chihiro.
 
 La santé de Chihiro s'est profondément dégradée. Elle rencontre Hidemi, dont elle craint les projets et l'influence sur Masashi, mais elle refuse de réduire leur entretien à une confrontation politique. Elle souhaite que Genichi puisse conserver une part humaine. Elle reproche à Hidemi de vivre uniquement pour construire son lendemain et l'invite à apprécier le présent, à ne pas traiter le bonheur comme une donnée calculable. Elle voit en sa rivale une personne blessée qui mérite également d'être heureuse.
 
@@ -146,13 +140,13 @@ Genichi revient ensuite. Elle souhaite le voir participer un jour au tournoi com
 
 Les derniers échanges montrent que son optimisme n'est pas naïf. Elle croit Genichi très profondément marqué par l'entraînement de Hidemi et s'inquiète du conflit entre obéissance et jugement. Elle accepte pourtant de lui dire adieu et de lui confier la protection du clan. Elle évoque indirectement une copie d'elle dont il dispose ; cette allusion n'autorise pas à déduire un retour à la vie. Asae demeure présente auprès de sa maîtresse. [Deux partis. Une discussion.](#rp-517)
 
-#### Mort de l'Okasan
+#### La disparition de la matriarche et son héritage
+
+Le déclin physique finit par interrompre son action personnelle ; la succession et le deuil deviennent alors l'affaire des survivants.
 
 Chihiro meurt après avoir longtemps résisté à la maladie. Son stylet et son encre tombent au sol ; le texte les identifie comme les objets de la transmission et du renouveau. Les préparatifs de succession commencent immédiatement. Asae est absente depuis deux jours, et des rumeurs la disent en mission pour l'ancienne matriarche. Le texte ne confirme pas cette explication.
 
 La maison mère s'interroge également sur la réaction de Masashi, dont la difficulté à accepter la mort est connue. La pluie accompagne les cris de l'entourage, tandis que le visage de Chihiro semble enfin se détendre. Elle s'en remet aux Shinigamis et espère trouver le repos. La mort constitue la fin de son action personnelle, mais pas celle de ses conséquences politiques et affectives. [Mort de l'Okasan](#rp-561)
-
-#### Cérémonie d'adieu
 
 Le compte de Chihiro ouvre la cérémonie en décrivant un funérarium intégralement mobilisé, un cercueil ouvert et une assistance composée de ninjas, de Miwaku et de notables. Les Hattori ont assumé une part majeure des coûts, selon Raiko. Les points Tenketsu du corps ne sont exceptionnellement pas lestés. Les marques de prestige et la diversité des invités témoignent de sa place institutionnelle.
 
