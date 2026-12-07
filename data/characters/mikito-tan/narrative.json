@@ -13,7 +13,7 @@
     "Impact narratif": 9,
     "Construction de l’arc narratif à ce jour": 9.1
   },
-  "scoreProvenance": "Évaluation initiale spécifique à la période de Mikito Tan et aux cinq RP de son compte ; ne remplace pas l'évaluation de Kitto Nami. Courbes interprétatives par phase, toutes en an 8.",
+  "scoreProvenance": "Évaluation conservée après relecture des 31 interventions ; spécifique à la période de Mikito Tan. Trois phases de l'an 8 ; seul le dernier point est retenu pour la série annuelle.",
   "eras": [
     {
       "id": "I",
@@ -64,7 +64,6 @@
     },
     {
       "era": "III",
-      "historicalYear": 8,
       "dateStatus": "probable",
       "values": {
         "Maîtrise de soi": 8,
@@ -72,7 +71,8 @@
         "Doute intérieur": 8,
         "Autonomie de décision": 8,
         "Préoccupation morale": 8
-      }
+      },
+      "year": 8
     }
   ],
   "diagrams": {
