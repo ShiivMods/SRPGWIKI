@@ -1,0 +1,44 @@
+{
+  "id": "hattori-shina",
+  "name": "Hattori Shina",
+  "aliases": [],
+  "sex": "Féminin",
+  "age": "39 ans (an 8)",
+  "height": "173 cm",
+  "weight": "59 kg",
+  "clan": "Hattori",
+  "affiliation": "Kumo · Royaume Hattori",
+  "postKakuseiCamp": "Kumo",
+  "role": "Diplomate, kunoïchi expérimentée, garde personnelle de la Reine",
+  "status": "review",
+  "rpsStudied": 21,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1522/Hattori_Shina",
+  "nindo": "Non renseigné",
+  "affiliationNote": "Empire Kumojin avant le Kakusei, Royaume Hattori ensuite. Alliance tactique avec Kyoko sans changement de camp. Données physiques du profil embarqué, à confirmer en relecture.",
+  "capabilities": [
+    [
+      "Raiton",
+      "Raikatsu, Raisei, Raikaita, Raiton Senbon, Raikiri, Rainu, Raiton no jutsu."
+    ],
+    [
+      "Katon Shiro",
+      "Flammes blanches, effets combinés du Katon et du Raiton ; Jōka furasshu."
+    ],
+    [
+      "Raiton Shiden",
+      "Acquis au cours de l'entraînement avec Nori ; foudre violette."
+    ],
+    [
+      "Hattori",
+      "Dokujigoku et Dokugizou ; distinction entre poison et feinte."
+    ],
+    [
+      "Talent",
+      "Élevage du Tokage : Toggy."
+    ],
+    [
+      "Diplomatie",
+      "Négociation, analyse des documents, codes Hattori, kirijin et Kemuri."
+    ]
+  ]
+}
