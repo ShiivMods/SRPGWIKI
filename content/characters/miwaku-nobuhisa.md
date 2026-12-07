@@ -176,6 +176,8 @@ La protection de Hidemitsu, l'aide apportée à Sensyu, Shindō et Iwata ou son 
 
 ## Idéologie et philosophie
 
+[[viz:radar]]
+
 [[viz:ideology-values]]
 [[viz:ideology-methods]]
 
@@ -198,6 +200,8 @@ La protection de Hidemitsu, l'aide apportée à Sensyu, Shindō et Iwata ou son 
 ## Relations
 
 [[viz:network]]
+
+[[viz:relation-importance]]
 
 **Hattori Yūhei.** Maître initial, frère de cœur et principal repère affectif. Leur relation naît d'une appropriation inégalitaire mais évolue vers une confiance et une protection réciproques. Nobuhisa cherche sa reconnaissance, le protège face à Azamuku, utilise parfois son statut et s'inquiète de devoir le quitter sans lui parler. Yūhei n'est pas une simple autorité extérieure : ses valeurs structurent la vision de Kumo de Nobuhisa. Son propre récit confirme qu'il tient à la confiance de son frère et lui laisse une autonomie opérationnelle. Il achève Raiko par vengeance lorsque Nobuhisa est grièvement blessé et protège son frère lors de la confrontation avec Hosoroshi ; le lien fraternel est donc attesté dans les deux sens. [Pour qui sonne le glas](#rp-2594) · [Prisoner](#rp-2389) [Un vent de désir](#rp-1666) · [Apprentissage en cours](#rp-1768) · [La cours des comptes](#rp-2151) · [Juste une mise au point](#rp-2234) · [Convocation inquiétante](#rp-2817)
 
