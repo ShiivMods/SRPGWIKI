@@ -144,7 +144,7 @@ Chizue ne veut pas seulement maintenir la dynastie. Elle souhaite consolider son
 
 **Tanuki Tiny.** L'amitié spontanée de l'enfance fournit un espace de liberté hors des rôles dynastiques. Chizue la protège et partage ses biscuits ; plus tard le poison utilisé pendant le jeu la blesse et provoque le conflit avec Rin. Le sarcasme tardif envers les Tanuki ne permet pas de déduire le sort de Tiny ni une haine personnelle définitivement établie.
 
-**Miwaku Kazuko.** Elle fournit des renseignements précis sur l'ancien Kenketsu associé à Borodari. Chizue se demande également comment Kazuko supporte la diplomatie de cour. La relation directe n'est pas mise en scène dans le corpus ; son importance repose sur cette fonction informationnelle et sur les mentions croisées.
+**Miwaku Kazuko.** Elle fournit des renseignements précis sur l'ancien Kenketsu associé à Borodari. Chizue se demande également comment Kazuko supporte la diplomatie de cour. La relation directe n'est pas directement connue ; son importance repose sur cette fonction informationnelle et sur les mentions croisées.
 
 **Hattori Ryoku et la gouvernante Miwaku.** Ryoku est mentionné comme acteur de la gestion du Sud dont Chizue critique le jugement ; il ne participe pas directement au repas. La gouvernante, non nommée, est un acteur récurrent de la vie au palais. Elle contraint la princesse, la protège et permet finalement à Tiny de rester indemne. Il serait imprudent de l'identifier à un autre personnage sans preuve.
 
@@ -156,7 +156,7 @@ Les déclarations techniques disponibles appartiennent exclusivement aux sujets 
 
 ## Appartenances et fonctions
 
-Membre du clan Hattori, Chizue est princesse durant l'enfance puis souveraine de Kumo en an 8. Les sources utilisent les termes Reine, Impératrice, Royaume Hattori, monarchie et République Hattori selon le contexte. La fiche conserve Kumo comme affiliation, sans inventer une classification administrative officielle ni assimiler automatiquement cette monarchie à Teikoku. L'ancien Empire Hattori et le nouvel Empire Teikoku constituent des entités politiques distinctes. Le rang C et le grade Mini Maîtresse Sérénissime figurent dans l'interface des derniers sujets ; ils ne mesurent pas son autorité souveraine. Son nindô n'est pas renseigné. Chichi est l'appellation affectueuse utilisée par Tiny.
+Membre du clan Hattori, Chizue est princesse durant l'enfance puis souveraine de Kumo en an 8. Les sources utilisent les termes Reine, Impératrice, Royaume Hattori, monarchie et République Hattori selon le contexte. L'ancien Empire Hattori et le nouvel Empire Teikoku constituent des entités politiques distinctes. Chichi est l'appellation affectueuse utilisée par Tiny.
 
 ## Symbolisme et construction narrative
 
@@ -197,7 +197,7 @@ Son opposition à Masashi est aussi une opposition de moyens. Elle pense l'ancie
 
 Le parallèle avec Rin éclaire le fonctionnement de la dynastie. Le frère redoutait de ne pas posséder la qualité biologique attendue ; la sœur redoutait de n'être appréciée que pour cette qualité. Le frère voulait assumer le fardeau de son père ; la sœur aurait voulu pouvoir choisir son propre rôle. Leur conflit d'enfance et la blessure ravivée à la prison donnent un sens particulier à la succession.
 
-Enfin, le dernier RP renverse la dureté du repas sans l'annuler. La reine qui accepte politiquement la perte de son père pleure l'homme qui lui permettait de voir le ciel. La décision de récupérer les droits de Kumo est formulée au moment même où la souveraine reconnaît le prix de son rôle. Elle ne trouve pas encore de réponse à la question de savoir si préserver l'héritage impose de renoncer à l'enfant qu'elle était. C'est l'intrigue centrale laissée ouverte par le corpus.
+Enfin, le dernier RP renverse la dureté du repas sans l'annuler. La reine qui accepte politiquement la perte de son père pleure l'homme qui lui permettait de voir le ciel. La décision de récupérer les droits de Kumo est formulée au moment même où la souveraine reconnaît le prix de son rôle. Elle ne trouve pas encore de réponse à la question de savoir si préserver l'héritage impose de renoncer à l'enfant qu'elle était. C'est l'intrigue centrale laissée ouverte par son parcours.
 
 ## Évaluation narrative
 

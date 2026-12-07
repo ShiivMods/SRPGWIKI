@@ -2,7 +2,7 @@
 
 Shinayaka Ayaki est un moine guerrier de Kumo, formé au temple de son clan à renoncer au confort, maîtriser ses émotions et servir les Hattori. Son identité repose sur une double exigence : devenir une arme efficace et conserver une pureté spirituelle qui doit empêcher cette arme de nuire à son propre camp. Son retour sous couverture après une mission liée à Kazuna montre qu'il sait agir avec discernement, malgré sa volonté de se présenter comme un simple exécutant.
 
-La rencontre avec Miwaku Raiko fait éclater cette cohérence apparente. Au nom de la pureté de Kumo, Ayaki menace puis détériore un établissement sans mandat. Il se reproche ensuite d'avoir confondu protection de l'Empire et satisfaction de sa colère. Son aide à Kazuko, sa fraternité avec Teppei et son hostilité envers Azamuku révèlent des limites différentes à son idéal de maîtrise. Le corpus ne démontre ni abandon de sa doctrine ni destin post-Kakusei.
+La rencontre avec Miwaku Raiko fait éclater cette cohérence apparente. Au nom de la pureté de Kumo, Ayaki menace puis détériore un établissement sans mandat. Il se reproche ensuite d'avoir confondu protection de l'Empire et satisfaction de sa colère. Son aide à Kazuko, sa fraternité avec Teppei et son hostilité envers Azamuku révèlent des limites différentes à son idéal de maîtrise. Son évolution ultérieure et son sort après le Kakusei demeurent inconnus.
 
 ## Biographie
 
@@ -110,7 +110,7 @@ Ayaki fournit un regard interne sur les Shinayaka au service de Kumo : formation
 
 ## Intrigues en cours
 
-La teneur précise du rapport sur Suna, les suites de la facture annoncée par Raiko, l'évolution de Kazuko auprès de Hidemi, la surveillance envisagée par Azamuku et le devenir de Teppei ne sont pas résolus par le corpus propre à Ayaki. Son âge de 33 ans provient du profil fourni ; les âges FB de 19 et 20 ans et les recoupements situent les RPs vers les ans -6 et -5. Aucune affiliation après le Kakusei n'est déduite de sa loyauté passée.
+La teneur précise du rapport sur Suna, les suites de la facture annoncée par Raiko, l'évolution de Kazuko auprès de Hidemi, la surveillance envisagée par Azamuku et le devenir de Teppei demeurent inconnus. Son affiliation après le Kakusei reste inconnue.
 
 ## Conclusion
 

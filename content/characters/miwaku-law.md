@@ -232,7 +232,7 @@ La réciprocité doit être distinguée de l'importance subjective : Hiroo manif
 
 Le Kinton est explicitement déclaré dans les scènes de capture, d'évasion et de combat. Sa maîtrise est compatible avec une allergie au contact du métal : produire ou déplacer du métal par chakra ne prouve pas une disparition de cette allergie. Le Raiton apparaît dès la convocation et lors de la revanche contre les bandits. Les bandelettes Miwaku, armes et shuriken complètent une pratique qui privilégie mobilité et contrôle de l'adversaire.
 
-Les déclarations recensées incluent Sakyoukai no Jutsu (B), Sumitomo no Jutsu, Satetsu no Suna, Dangan no Jutsu, Raisaku no Jutsu, Sutorippu janpu no Jutsu, Rianahoippu no Jutsu, ninjato, maîtrise du shuriken, shuriken camouflé, Cartes informatives et Méditation salvatrice. Les effets effectivement réalisés doivent être distingués des intentions annoncées dans les messages HRP. Les poisons d'Hiroo, les blessures de survie et la fatigue grave montrent les limites de ses moyens.
+Les déclarations recensées incluent Sakyoukai no Jutsu (B), Sumitomo no Jutsu, Satetsu no Suna, Dangan no Jutsu, Raisaku no Jutsu, Sutorippu janpu no Jutsu, Rianahoippu no Jutsu, ninjato, maîtrise du shuriken, shuriken camouflé, Cartes informatives et Méditation salvatrice. Certaines de ces techniques sont annoncées sans que leur réussite soit établie. Les poisons d'Hiroo, les blessures de survie et la fatigue grave montrent les limites de ses moyens.
 
 ## Appartenances et fonctions
 

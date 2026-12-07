@@ -174,7 +174,7 @@ Soshi accompagne Kazuko et les autres membres du groupe pour retrouver des enfan
 
 Les crises qui entourent le Kakusei replacent Soshi aux côtés de Hidemi.
 
-Autour du Kakusei, Soshi combat aux côtés de Hidemi et d'une partenaire Gaikotsu dans une confrontation avec des Kenketsu. Elle ne s'estime pas une combattante d'exception et cherche à ne pas ralentir l'intendante. Elle utilise le Doton contre les adversaires qui se multiplient. L'apparition de figures partageant une énergie identique inquiète Hidemi. Soshi participe à l'affrontement sans en être le moteur principal et le corpus ne permet pas de lui attribuer une victoire personnelle. L'épisode confirme sa présence lors des crises du monde ninja. [L'Instinct de l'ombre : L'Épreuve d'Hidemi](#rp-3577)
+Autour du Kakusei, Soshi combat aux côtés de Hidemi et d'une partenaire Gaikotsu dans une confrontation avec des Kenketsu. Elle ne s'estime pas une combattante d'exception et cherche à ne pas ralentir l'intendante. Elle utilise le Doton contre les adversaires qui se multiplient. L'apparition de figures partageant une énergie identique inquiète Hidemi. Soshi participe à l'affrontement sans en être le moteur principal et elle ne remporte pas de victoire personnelle attestée. L'épisode confirme sa présence lors des crises du monde ninja. [L'Instinct de l'ombre : L'Épreuve d'Hidemi](#rp-3577)
 
 ### Le droit de vivre
 
@@ -200,7 +200,7 @@ La révélation de Kaya n'annule pas Soshi. La mère se rappelle une enfant que 
 
 Le rendez-vous manqué avec Saru, les absences de Genichi, les tensions avec Maeda et les pertes évoquées à l'âge adulte alimentent une peur de rester seule. Soshi répond souvent en maîtrisant l'échange, en cachant son émotion ou en se montrant brusque. Dans Abandonné elle formule enfin ce reproche à Genichi. La reconnaissance qu'il lui offre touche une part d'elle que ni une mission réussie ni un rang ne pouvaient satisfaire. Le récit de Kazuko lui demandant de prendre soin d'elle joue un rôle comparable.
 
-Ses déclarations sur l'impossibilité de ressentir des sentiments forts ne doivent pas être prises comme une absence objective d'émotions. Le corpus contient au contraire de la jalousie, de la tendresse, de la colère, de l'attirance et de la peur. La difficulté ne relève cependant pas uniquement de leur identification ou de leur expression : dans Sans racines, le narrateur décrit le sceau qui interrompt les sentiments de Soshi lorsqu'elle étreint sa mère. Ce mécanisme fictif et les séquelles de son conditionnement doivent rester distingués, sans diagnostic clinique. Sa stérilisation forcée et la prostitution imposée s'inscrivent dans cette même privation du droit de disposer de son corps.
+Ses déclarations sur l'impossibilité de ressentir des sentiments forts ne doivent pas être prises comme une absence objective d'émotions. Son parcours témoigne au contraire de la jalousie, de la tendresse, de la colère, de l'attirance et de la peur. La difficulté ne relève cependant pas uniquement de leur identification ou de leur expression : dans Sans racines, le narrateur décrit le sceau qui interrompt les sentiments de Soshi lorsqu'elle étreint sa mère. Ce mécanisme fictif et les séquelles de son conditionnement doivent rester distingués, sans diagnostic clinique. Sa stérilisation forcée et la prostitution imposée s'inscrivent dans cette même privation du droit de disposer de son corps.
 
 ### La conquête d'une vie ordinaire
 
@@ -236,7 +236,7 @@ Usagi donne au Caméléon une fonction et une identité, mais ses expériences e
 
 ### Saru : le premier attachement et la promesse manquée
 
-Saru est le premier compagnon qui lui offre une présence proche de la sienne. Dans Sans racines, Soshi le désigne explicitement comme son premier amour et s'interroge sur la possibilité d'en éprouver un autre. L'apprentissage partagé, le contact et le souhait de se retrouver construisent son attirance. Elle distingue fortement Saru de Red, et la chasse met cette distinction à l'épreuve. Dans Avant l'escapade, elle attend en vain un rendez-vous préparé avec soin ; l'annonce de son départ et de la mort d'Usagi laisse une rupture sans explication directe. Elle revient encore sur cette disparition plusieurs années après. Ce lien a un poids durable sans que le corpus atteste un couple établi ou des retrouvailles postérieures.
+Saru est le premier compagnon qui lui offre une présence proche de la sienne. Dans Sans racines, Soshi le désigne explicitement comme son premier amour et s'interroge sur la possibilité d'en éprouver un autre. L'apprentissage partagé, le contact et le souhait de se retrouver construisent son attirance. Elle distingue fortement Saru de Red, et la chasse met cette distinction à l'épreuve. Dans Avant l'escapade, elle attend en vain un rendez-vous préparé avec soin ; l'annonce de son départ et de la mort d'Usagi laisse une rupture sans explication directe. Elle revient encore sur cette disparition plusieurs années après. Ce lien a un poids durable sans qu'un couple établi ou des retrouvailles postérieures soient confirmés.
 
 ### Maeda et Reika : l'affection derrière la couverture
 

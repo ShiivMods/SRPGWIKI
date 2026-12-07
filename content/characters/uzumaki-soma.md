@@ -58,7 +58,7 @@ La protection de Reiko et les échanges avec Hidemi conduisent Soma jusqu'à Mas
 
 Présenté par Hidemi à Masashi, Soma expose ses capacités limitées, son usage du Fuinjutsu et son envie de servir. Masashi l'affranchit et lui propose de continuer à aider Reiko comme domestique plutôt que comme propriété. Soma adhère sincèrement au projet impérial du Raikage, convaincu qu'il peut garantir la paix malgré les hiérarchies de Kumo. Masashi lui annonce pourtant que le village ne l'acceptera pas aisément et l'encourage à progresser. Soma préfère travailler dans l'ombre, souhaite que ses sceaux deviennent un pont entre lui et Kumo et accepte de chercher Aragami ainsi que d'apprendre auprès de Hidemi. Son émancipation juridique ne se traduit donc pas par un rejet politique du système. [Entre un esclave et un Empereur...](#rp-1012)
 
-Deux jours après l'entretien avec Masashi, Soma se présente sur l'aire d'entraînement occidentale pour chercher Hattori Aragami. Il continue à envoyer des plats à Reiko, mais veut devenir un protecteur anonyme de Kumo à l'image du combattant masqué rencontré au marché. Il reconnaît ses lacunes en Taijutsu, Ninjutsu et dans les arts de combat. Hattori Kokujo figure également dans le sujet ; le corpus ne montre pas d'entraînement achevé. Cet épisode se situe vraisemblablement vers l'an -8. [Entrainement d'un nouvel homme](#rp-1073)
+Deux jours après l'entretien avec Masashi, Soma se présente sur l'aire d'entraînement occidentale pour chercher Hattori Aragami. Il continue à envoyer des plats à Reiko, mais veut devenir un protecteur anonyme de Kumo à l'image du combattant masqué rencontré au marché. Il reconnaît ses lacunes en Taijutsu, Ninjutsu et dans les arts de combat. Hattori Kokujo figure également dans le sujet ; l'achèvement de cet entraînement reste inconnu. Cet épisode se situe vraisemblablement vers l'an -8. [Entrainement d'un nouvel homme](#rp-1073)
 
 ### Devenir Nezumi
 
@@ -118,7 +118,7 @@ La loyauté est son axe dominant. Il ne se contente pas d'obéir parce qu'il est
 
 La liberté évolue de la permission de suivre Kazuna à la possibilité de choisir une fonction clandestine. Elle ne devient pas pour autant un principe universel : dans ses entrevues avec Kioko, il continue à accepter la captivité et à employer le poison, la dissimulation et la manipulation mémorielle. L'ordre demeure une valeur centrale. Le pragmatisme augmente lorsqu'il apprend à exploiter son origine, le poison et le masque pour être utile à une institution qui le discrimine. Son radicalisme reste plus limité que celui de ses mentors : la haine envers Kazuna et l'acceptation de moyens coercitifs sont attestées, mais aucun programme personnel de domination n'apparaît.
 
-L'humanisme est inégal. Soma reconnaît le désir de Kazuko de choisir sa propre voie et comprend la souffrance de Kioko, sans leur accorder les mêmes libertés. Il ne développe pas de quête métaphysique affirmée ; la transcendance demeure faible. Son collectivisme est celui d'un homme qui veut appartenir à Kumo puis à une équipe particulière, et non un rejet de l'individu. Les scores représentent une interprétation du corpus. L'ère IV partage l'an -8 avec l'ère III : elle est conservée comme phase distincte, sans doubler une année sur les graphiques annuels.
+L'humanisme est inégal. Soma reconnaît le désir de Kazuko de choisir sa propre voie et comprend la souffrance de Kioko, sans leur accorder les mêmes libertés. Il ne développe pas de quête métaphysique affirmée ; la transcendance demeure faible. Son collectivisme est celui d'un homme qui veut appartenir à Kumo puis à une équipe particulière, et non un rejet de l'individu.
 
 [[viz:contradictions]]
 
@@ -138,7 +138,7 @@ Reiko incarne un maître que Soma estime bienveillant et auquel il continue de r
 
 ### Usagi et Saru : le Terrier
 
-Usagi comprend ce que signifie être Uzumaki à Kumo. Il propose à Soma une appartenance fondée sur le savoir et la clandestinité. Le médecin lui confie un rôle possible d'héritier, mais le corpus ne démontre ni l'achèvement de la formation ni l'acquisition du sceau ultime. Saru lui offre un test plus exigeant : la puissance du singe et son scepticisme confrontent Soma à l'écart entre le rôle annoncé et ses compétences réelles. Sa gratitude envers le Terrier s'accompagne d'une dépendance renouvelée. Il accepte même l'hypothèse d'être manipulé. Genichi est une autre figure de cette appartenance, moins développée dans le corpus propre à Soma.
+Usagi comprend ce que signifie être Uzumaki à Kumo. Il propose à Soma une appartenance fondée sur le savoir et la clandestinité. Le médecin lui confie un rôle possible d'héritier, mais ni l'achèvement de la formation ni l'acquisition du sceau ultime ne sont établis. Saru lui offre un test plus exigeant : la puissance du singe et son scepticisme confrontent Soma à l'écart entre le rôle annoncé et ses compétences réelles. Sa gratitude envers le Terrier s'accompagne d'une dépendance renouvelée. Il accepte même l'hypothèse d'être manipulé. Genichi est une autre figure de cette appartenance, moins développée dans le corpus propre à Soma.
 
 ### Kazuko : être une personne avant d'être un clan
 
@@ -154,7 +154,7 @@ Sa compétence la plus distinctive est le Fuinjutsu. Les sceaux de protection, d
 
 ## Appartenances et fonctions
 
-Uzumaki par origine, Kumojin par éducation et conviction, Soma sert Agon, Kazuna puis Reiko, avant l'affranchissement prononcé par Masashi et l'entrée dans l'équipe d'Usagi. Nezumi est une identité de couverture Hattori, non un changement de clan. L'Empire dont il parle est celui de Kumo avant le Kakusei. Le corpus ne permet pas de déduire une affiliation après le cataclysme ; il est donc classé Inconnu pour cette période.
+Uzumaki par origine, Kumojin par éducation et conviction, Soma sert Agon, Kazuna puis Reiko, avant l'affranchissement prononcé par Masashi et l'entrée dans l'équipe d'Usagi. Nezumi est une identité de couverture Hattori, non un changement de clan. L'Empire dont il parle est celui de Kumo avant le Kakusei. Son affiliation après le cataclysme reste inconnue pour cette période.
 
 ## Symbolisme et construction narrative
 
