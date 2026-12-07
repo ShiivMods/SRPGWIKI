@@ -4,7 +4,7 @@
       "target": "sekken-nasana",
       "name": "Sekken Nasana",
       "importance": 10,
-      "description": "Fille adoptive ; apprentissage, remise en cause des massacres et dernier choix commun"
+      "description": "Fille adoptive ; apprentissage, critique de son projet de paix, confrontation et destruction des deux corps. Genichi reconnaît avoir trouvé en elle ce qui lui manquait."
     },
     {
       "target": "hattori-shizuka",
@@ -16,13 +16,13 @@
       "target": "red-monkey",
       "name": "Red Monkey",
       "importance": 9.8,
-      "description": "Saru ; rival, ami, rupture après désertion puis confiance retrouvée"
+      "description": "Saru ; rival et ami, tentative de transformation vampirique (morsure attestée, résultat incertain), rupture puis confiance retrouvée."
     },
     {
       "target": "hattori-usagi",
       "name": "Hattori Usagi",
       "importance": 9.6,
-      "description": "Lapin, responsable de l'équipe secrète ; expériences, fūinjutsu et amitié reconnue"
+      "description": "Lapin, responsable de l'équipe secrète ; expériences, fūinjutsu qui ralentit le Chakrasme et amitié reconnue dans le désert."
     },
     {
       "target": "hattori-hidemi",
@@ -136,7 +136,7 @@
       "target": "hidetakadan-borodari",
       "name": "Hidetakadan Borodari",
       "importance": 8.3,
-      "description": "Concurrence du pouvoir civil, rencontre avec Kimino et Jin"
+      "description": "D'abord perçu comme un rival des villages militaires ; alliance tactique autour du réseau antique et du projet secret, trahison envisagée au profit de Shizuka."
     },
     {
       "target": "uzumaki-kimino",
