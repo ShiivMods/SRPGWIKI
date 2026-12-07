@@ -1,0 +1,856 @@
+{
+  "source": "https://shinobi-rpg.ovh/topics/961",
+  "topics": 52,
+  "pages": 90,
+  "messages": 768,
+  "ownMessages": 327,
+  "rawMessageBlocks": 858,
+  "excludedPaginationBlocks": 90,
+  "indexPages": 5,
+  "exportComplete": false,
+  "exportErrors": 21,
+  "indexAnchorsMissing": [],
+  "exportedAt": "2026-12-07T10:38:51.207Z",
+  "scope": "52 sujets concordants avec l'index inclus dans le JSON. 768 messages msgNNN distincts, 327 personnels. Les 90 blocs de pagination sont exclus. Relecture analytique par sujet et passages sélectionnés ; lecture intégrale de toutes les interventions non certifiée. Index en ligne non vérifié indépendamment.",
+  "retrievalErrors": [
+    {
+      "id": "3578",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2957",
+      "url": "https://shinobi-rpg.ovh/2957/p1/shin-akai-kamen.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2389",
+      "url": "https://shinobi-rpg.ovh/2389/p1/prisoner.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2594",
+      "url": "https://shinobi-rpg.ovh/2594/p1/pour-qui-sonne-le-glas.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2588",
+      "url": "https://shinobi-rpg.ovh/2588/p1/mais-qui-voila.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2256",
+      "url": "https://shinobi-rpg.ovh/2256/p1/une-petite-conversation.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2278",
+      "url": "https://shinobi-rpg.ovh/2278/p1/retour-a-la-maison.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2298",
+      "url": "https://shinobi-rpg.ovh/2298/p1/la-chaudasse-et-le-beau-gosse.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2241",
+      "url": "https://shinobi-rpg.ovh/2241/p1/inspection-surprise.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2005",
+      "url": "https://shinobi-rpg.ovh/2005/p1/guide-touristique.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2248",
+      "url": "https://shinobi-rpg.ovh/2248/p1/et-c-est-la-chute.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2178",
+      "url": "https://shinobi-rpg.ovh/2178/p1/acquisition-forcee.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2133",
+      "url": "https://shinobi-rpg.ovh/2133/p1/911-what-s-your-emergency.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2115",
+      "url": "https://shinobi-rpg.ovh/2115/p1/les-chats-et-la-souris.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2151",
+      "url": "https://shinobi-rpg.ovh/2151/p1/la-cours-des-comptes.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "1768",
+      "url": "https://shinobi-rpg.ovh/1768/p1/apprentissage-en-cours.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "1958",
+      "url": "https://shinobi-rpg.ovh/1958/p1/decouvertes-de-boissons-magiques.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2057",
+      "url": "https://shinobi-rpg.ovh/2057/p1/nettoyage-nocturne.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "2019",
+      "url": "https://shinobi-rpg.ovh/2019/p1/eyes-of-the-tiger.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "1905",
+      "url": "https://shinobi-rpg.ovh/1905/p1/en-quete-d-informateurs.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    },
+    {
+      "id": "1758",
+      "url": "https://shinobi-rpg.ovh/1758/p1/nouveau-copain.html",
+      "error": "La page reçue ne correspond pas à la demande ; dernière ancre de l'index présente, complétude indépendante non certifiée."
+    }
+  ],
+  "audit": [
+    {
+      "id": "1666",
+      "title": "Un vent de désir",
+      "year": -21,
+      "messages": 10,
+      "ownMessages": 5,
+      "proof": [
+        "msg18030",
+        "msg19046"
+      ],
+      "contribution": "À cinq ans, Nobuhisa grandit dans la pauvreté et subit le rejet de l'épouse de son père. Il protège son demi-frère Hidemitsu d'un vase jeté contre lui. Yūhei et Hanabi interviennent ; le père accepte le relogement et confie son fils au jeune Hattori. Nobuhisa accepte la séparation à condition que ses proches aillent bien, reçoit une cordelette du jouet de son frère et appelle Yūhei son grand frère. La protection est réelle mais prend initialement la forme d'une appropriation : Yūhei exige de rester sa priorité. Le sort de la belle-mère est suggéré par la dernière intervention de Yūhei, non décrit directement.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2075",
+      "title": "Souvenirs d'adaptation",
+      "year": -17,
+      "messages": 1,
+      "ownMessages": 1,
+      "proof": [
+        "msg22206"
+      ],
+      "contribution": "Après près de cinq ans au manoir, l'enfant a appris que sa place dépend de sa conduite. Buichi le corrige et déprécie Yūhei ; Nobuhisa s'identifie à son frère de cœur et à Hanabi, dont il estime l'affection supérieure au seul lien de sang. Il veut mériter et conserver sa place plutôt que retrouver son ancien foyer.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "1768",
+      "title": "Apprentissage en cours",
+      "year": -16,
+      "messages": 17,
+      "ownMessages": 9,
+      "proof": [
+        "msg19271",
+        "msg20256",
+        "msg21129",
+        "msg21377",
+        "msg23075"
+      ],
+      "contribution": "Hanabi entraîne les deux garçons. Nobuhisa, provoqué sur son statut, perd son calme et impose à Yūhei une illusion qui le bouleverse ; épuisé, il culpabilise en constatant les conséquences. Il apprend à appuyer les attaques de son frère à distance plutôt que rivaliser physiquement. La réussite commune et les encouragements de Hanabi restaurent sa confiance ; l'entraînement doit aussi prouver aux Hattori qu'il n'est pas inférieur par nature.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2146",
+      "title": "Gotta charm them all!",
+      "year": -11,
+      "messages": 12,
+      "ownMessages": 6,
+      "proof": [
+        "msg22916",
+        "msg22956",
+        "msg23180"
+      ],
+      "contribution": "À quinze ans selon le profil FB, sa première mission avec Yūhei lui cause une forte anxiété. Il infiltre un établissement exploitant des jeunes et découvre la marchandisation des personnes dans un milieu qui rappelle ses origines. Il utilise sa couverture pour permettre l'intervention policière ; après les arrestations, il prend sa revanche sur un agresseur. La réussite n'efface pas l'humiliation ni sa satisfaction devant la punition.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2248",
+      "title": "Et c'est la chute !",
+      "year": -6,
+      "messages": 27,
+      "ownMessages": 13,
+      "proof": [
+        "msg24006",
+        "msg24202",
+        "msg24320"
+      ],
+      "contribution": "Il rencontre Kazuko, dissimule son apparence et met à l'épreuve ses capacités. La rencontre révèle le potentiel de la jeune Miwaku, dont une vision le laisse inquiet ; il la soutient lorsqu'elle s'affaiblit et l'encourage à rentrer plutôt qu'à poursuivre l'effort. Il ne réduit pas cette héritière à sa seule utilité sensorielle, même si sa capacité l'intéresse.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2298",
+      "title": "La chaudasse et le Beau gosse.",
+      "year": -6,
+      "messages": 14,
+      "ownMessages": 7,
+      "proof": [
+        "msg24498",
+        "msg24948"
+      ],
+      "contribution": "Il fréquente l'établissement de Hattori Ecchi et constate une différence entre le travail volontaire qu'elle présente et les contraintes du quartier. Il envisage cette femme comme une possible alternative à Raiko pour reprendre le contrôle de la prostitution. Son approche vise une réorganisation économique sous contrôle plutôt qu'une disparition immédiate du commerce.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "1758",
+      "title": "Nouveau copain !",
+      "year": -5,
+      "messages": 15,
+      "ownMessages": 7,
+      "proof": [
+        "msg19160",
+        "msg19531"
+      ],
+      "contribution": "En visitant son père et Hidemitsu, il rencontre la jeune Kohana. La spontanéité de l'enfant et ses gestes inquiétants l'amusent autant qu'ils l'incitent à rester prudent. Il accepte son affection puis met fin à la promenade pour rentrer auprès de son maître. La scène montre sa capacité à conserver des liens ordinaires avec les Miwaku sans idéaliser leurs comportements.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "1838",
+      "title": "Une journée ensoleillée",
+      "year": -5,
+      "messages": 6,
+      "ownMessages": 2,
+      "proof": [
+        "msg19998",
+        "msg20231"
+      ],
+      "contribution": "Après deux ans d'absence de Yūhei, Nobuhisa est impatient de retrouver son frère. Ils interviennent auprès de Shinayaka Sensyu dans une altercation ; Nobuhisa mêle assistance physique, calembour et proposition de remplacer le gâteau abîmé. Son aide et son besoin d'attirer l'attention coexistent.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "1636",
+      "title": "Entrée en scène",
+      "year": -5,
+      "messages": 9,
+      "ownMessages": 5,
+      "proof": [
+        "msg17756",
+        "msg20432"
+      ],
+      "contribution": "Il rencontre Raiko dans le quartier des plaisirs. L'échange met en scène deux personnalités flamboyantes qui observent et testent leurs interlocuteurs. Nobuhisa soigne son apparence, présente une histoire partiellement vraie et omet son rôle réel. Derrière la sociabilité se dessine déjà une enquête sur le pouvoir du Honni.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "1905",
+      "title": "En quête d'informateurs.",
+      "year": -5,
+      "messages": 24,
+      "ownMessages": 12,
+      "proof": [
+        "msg20520",
+        "msg20549",
+        "msg20596",
+        "msg20616",
+        "msg20988",
+        "msg21040",
+        "msg21114"
+      ],
+      "contribution": "Il rencontre Azamuku et reconnaît chez lui un autre observateur du pouvoir. Ils évoquent la corruption, le contrôle du quartier des plaisirs, la possibilité d'une purge et l'usage des visions. Nobuhisa refuse de livrer des renseignements sensibles sur Yūhei ; il défend son maître contre l'idée que tout Hattori exploite nécessairement son serviteur. Il reconnaît son éducation biaisée et place la fidélité aux ordres de Yūhei avant ses ambitions personnelles.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2006",
+      "title": "Tomber le Masque",
+      "year": -5,
+      "messages": 37,
+      "ownMessages": 18,
+      "proof": [
+        "msg21419",
+        "msg21458",
+        "msg21483",
+        "msg21505",
+        "msg21987"
+      ],
+      "contribution": "Masashi le mandate pour une mission avec Azamuku. Ils enquêtent sur les Masques rouges et leurs résurgences, combinant illusions, détection et armes. Les tensions entre les deux espions n'empêchent pas leur rapport final : Nobuhisa avertit l'empereur du risque d'un nouveau souffle du mouvement et mentionne Gareki. C'est l'occasion de travailler hors de la protection immédiate de Yūhei.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2019",
+      "title": "Eyes of the tiger",
+      "year": -5,
+      "messages": 32,
+      "ownMessages": 16,
+      "proof": [
+        "msg21618",
+        "msg21739",
+        "msg21744",
+        "msg21793",
+        "msg22079"
+      ],
+      "contribution": "Conscient que les reproches d'Azamuku ne sont pas infondés, il sollicite Kaguya Hayate pour améliorer ses compétences. Il alterne provocations et application, travaille notamment le maniement des aiguilles, les illusions et l'évasion de liens. Hayate lui donne une appréciation franche de ses limites ; Nobuhisa accepte de progresser plutôt que prétendre exceller en combat direct.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "1721",
+      "title": "Ouverture O Bar'hik [ouvert à tous]",
+      "year": -5,
+      "messages": 10,
+      "ownMessages": 1,
+      "proof": [
+        "msg19526"
+      ],
+      "contribution": "Il rejoint Yūhei dans le nouveau bar de Kuraso et affiche ostensiblement sa proximité avec lui. La soirée, avec Nori et Kazuko, mêle privilèges, alcool et représentation sociale. L'espion se sert de son apparence familière pour évoluer dans un espace public sans révéler son travail.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2057",
+      "title": "Nettoyage nocturne.",
+      "year": -5,
+      "messages": 48,
+      "ownMessages": 24,
+      "proof": [
+        "msg22033",
+        "msg22126",
+        "msg22161",
+        "msg22248",
+        "msg22308",
+        "msg22590",
+        "msg22623",
+        "msg22689",
+        "msg22726"
+      ],
+      "contribution": "La mission commune avec Azamuku dans les bas-fonds met en évidence leur complémentarité et leur différence de méthodes. Nobuhisa privilégie l'approche humaine, Azamuku la peur et l'illusion. Les deux hommes connaissent la captivité et se disputent encore après leur sortie ; Nobuhisa s'agace d'être lui-même soumis à un genjutsu. Il tente néanmoins de lui enseigner les codes de présentation sociale et lui fournit des vêtements, sans accepter l'idée que les liens humains sont un pur handicap.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "1958",
+      "title": "Découvertes de boissons magiques",
+      "year": -5,
+      "messages": 17,
+      "ownMessages": 8,
+      "proof": [
+        "msg20869",
+        "msg20974",
+        "msg21497",
+        "msg21985",
+        "msg22167"
+      ],
+      "contribution": "Pour ses vingt et un ans, en l'absence de Yūhei, il cherche une compagnie qui apprécie sa présence plutôt que son argent. Il encourage Miwaku Shindō à choisir une voie différente de celle imposée par sa famille. Une altercation révèle ses talents et ses limites ; il veille ensuite sur son compagnon ivre. La liberté qu'il revendique ici est individuelle et concrète.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2151",
+      "title": "La cours des comptes",
+      "year": -5,
+      "messages": 15,
+      "ownMessages": 4,
+      "proof": [
+        "msg22995",
+        "msg23010",
+        "msg23037",
+        "msg23189"
+      ],
+      "contribution": "La rencontre entre Yūhei et Azamuku dégénère. Nobuhisa protège son frère d'une nouvelle illusion et réagit avec colère aux provocations de son ancien partenaire. Il tient des propos dépréciatifs envers les Miwaku et envisage de transmettre les preuves des manigances de l'espion. Yūhei préfère néanmoins préserver l'équilibre de Kumo plutôt que poursuivre l'affrontement.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2115",
+      "title": "Les chats et la souris",
+      "year": -5,
+      "messages": 27,
+      "ownMessages": 14,
+      "proof": [
+        "msg22644",
+        "msg22688",
+        "msg22882",
+        "msg23165",
+        "msg23311",
+        "msg23534"
+      ],
+      "contribution": "Il rencontre Iwata après une poursuite, discute de sa situation matérielle et reconnaît avoir presque oublié la valeur de l'argent grâce au confort de Yūhei. Il reconnaît ne pas être aussi sympathique dans son métier et accorder peu de valeur à la vie de ses cibles. Il raccompagne la jeune femme lorsqu'elle est ivre, puis efface ses souvenirs afin de ne pas laisser de témoin : assistance et contrôle se succèdent dans une même scène.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2205",
+      "title": "Questions et impulsions",
+      "year": -5,
+      "messages": 13,
+      "ownMessages": 7,
+      "proof": [
+        "msg23463",
+        "msg23488",
+        "msg23536"
+      ],
+      "contribution": "Après une démonstration de violence d'Azamuku, il interroge Hattori Hosoroshi sur sa famille et les dégâts subis. Il cherche à mesurer le danger, parle des limites de ses propres capacités et avertit son interlocuteur du risque politique de posséder des tracts hostiles. Il ne se contente pas des rapports officiels pour apprécier une menace interne.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2133",
+      "title": "911! What's your emergency?",
+      "year": -5,
+      "messages": 30,
+      "ownMessages": 15,
+      "proof": [
+        "msg22785",
+        "msg23053",
+        "msg23347",
+        "msg23834"
+      ],
+      "contribution": "Blessé pendant une enquête sur un trafic de drogue, il est recueilli et soigné par Miwaku Kagero. Il accepte son projet d'hôpital mais se sent vexé lorsqu'elle suppose qu'il ne travaille pas assez : jouer l'idiot constitue une couverture, non une absence d'efforts. La conversation mêle négociation, plaisanteries, gêne et reconnaissance envers sa bienfaitrice.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2157",
+      "title": "Fête de L'Empire",
+      "year": -5,
+      "messages": 10,
+      "ownMessages": 3,
+      "proof": [
+        "msg23043",
+        "msg23150",
+        "msg23410"
+      ],
+      "contribution": "Il attend avec enthousiasme le concert de Groove Heaven, agace les domestiques et bénéficie d'un accès au carré impérial. Il préfère rejoindre la foule et profiter du spectacle. Son intérêt pour Riku et sa volonté d'entraîner Yūhei dans l'après-concert donnent à cette relation future une origine distincte des enquêtes.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2178",
+      "title": "Acquisition forcée",
+      "year": -5,
+      "messages": 20,
+      "ownMessages": 2,
+      "proof": [
+        "msg23324",
+        "msg23598"
+      ],
+      "contribution": "Raiko convoque des Miwaku pour étendre son contrôle de la pègre. Nobuhisa assiste à la réunion, juge douteuse l'autorisation impériale revendiquée et constate le rejet de cette entreprise par plusieurs membres du clan. Il refuse de soutenir le projet : il considère Raiko comme un facteur d'asservissement et de déstabilisation, non comme un émancipateur.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2226",
+      "title": "Rapport Impérial",
+      "year": -5,
+      "messages": 10,
+      "ownMessages": 5,
+      "proof": [
+        "msg23709",
+        "msg23727",
+        "msg23790",
+        "msg23800",
+        "msg23812"
+      ],
+      "contribution": "Il emprunte l'apparence de Yūhei et rencontre Shizuka au palais. Sous cette fausse identité, il avertit l'impératrice des ambitions de Raiko et obtient des orientations sur la reprise des cartels et le rééquilibrage clanique. La Prêtresse l'interpelle à sa sortie, ce qui l'inquiète. Il cesse sa transformation avant épuisement et doit rendre compte de son initiative à son maître.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2234",
+      "title": "Juste une mise au point...",
+      "year": -5,
+      "messages": 6,
+      "ownMessages": 3,
+      "proof": [
+        "msg23822",
+        "msg23950",
+        "msg24016"
+      ],
+      "contribution": "Il avoue avoir engagé Yūhei à son insu auprès de Shizuka. Il présente la menace de Raiko et la nécessité d'une action interne aux Miwaku. Son frère accepte de l'accompagner dans cette entreprise ; Nobuhisa reconnaît la gravité d'avoir utilisé sa parole et reprend son rôle d'espion. La confiance fraternelle est ici à la fois un frein moral et une ressource politique.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2005",
+      "title": "Guide touristique",
+      "year": -5,
+      "messages": 14,
+      "ownMessages": 7,
+      "proof": [
+        "msg21417",
+        "msg24599"
+      ],
+      "contribution": "Il accompagne Kaguya Kyōta dans Kumo et lui présente la cité, ses usages et ses lieux de combat. Son franc-parler initial laisse place à une aide concrète. L'épisode révèle sa curiosité envers les anciens Kirijins et prépare une relation professionnelle qui ne dépend pas exclusivement de leur statut d'étrangers.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2241",
+      "title": "Inspection surprise",
+      "year": -5,
+      "messages": 31,
+      "ownMessages": 13,
+      "proof": [
+        "msg23894",
+        "msg24540",
+        "msg24792"
+      ],
+      "contribution": "Il poursuit l'enquête chez Hattori Hotaru, frère de Hosoroshi, observe les tensions familiales et teste leurs réactions. Il alterne personnages, humour et évaluation du danger. Il quitte la maison sans conclure à une menace impériale précise ; il distingue instabilité personnelle et preuve d'une conspiration.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2278",
+      "title": "Retour à la maison",
+      "year": -5,
+      "messages": 22,
+      "ownMessages": 11,
+      "proof": [
+        "msg25007",
+        "msg25518"
+      ],
+      "contribution": "Il recherche Azamuku et trouve son ancien apprenti Law. Il éprouve le jeune homme et lui dissimule une partie de ses activités. La destruction de la maison prive Law de son logement ; Nobuhisa envisage de l'aider mais redoute d'exposer encore son identité et d'introduire une nouvelle personne dans le manoir. Sa générosité rencontre les limites de sa sécurité.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2256",
+      "title": "Une petite conversation",
+      "year": -5,
+      "messages": 15,
+      "ownMessages": 5,
+      "proof": [
+        "msg24053",
+        "msg25758"
+      ],
+      "contribution": "Avec l'aval de Yūhei, il réunit Soshi, Iwata et Kagero pour détrôner Raiko. Il défend la régularisation des activités et un retour de dignité sous contrôle impérial. Kagero y voit une alliance ambiguë et conteste la méthode ; elle est écartée sur proposition de sa fille. Nobuhisa accepte plus volontiers les partenaires opérationnels que les contradicteurs.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2426",
+      "title": "Nouvelle perception",
+      "year": -5,
+      "messages": 2,
+      "ownMessages": 2,
+      "proof": [
+        "msg25931",
+        "msg26010"
+      ],
+      "contribution": "Il reprend ses exercices sensoriels avec l'aide d'Aoi, domestique du manoir. Soucieux de ne plus être pris au dépourvu, il cherche à améliorer sa perception du chakra. La déclaration technique atteste le niveau II dans ce RP ; l'entraînement seul ne justifie pas une maîtrise universelle.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2432",
+      "title": "Une seconde renaissance",
+      "year": -5,
+      "messages": 25,
+      "ownMessages": 12,
+      "proof": [
+        "msg26021",
+        "msg26371"
+      ],
+      "contribution": "Il retrouve Law dans le cadre de sa nouvelle vie au O Bar'Hik et observe sa relation avec Willston. Les taquineries du Miwaku restent déstabilisantes, mais il estime préférable que Law travaille honnêtement plutôt que suivre un mentor dangereux. Il reconnaît ainsi la valeur d'un refuge professionnel et d'une seconde chance, sans se poser en protecteur désintéressé.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2362",
+      "title": "Eteindre la folie",
+      "year": -5,
+      "messages": 4,
+      "ownMessages": 2,
+      "proof": [
+        "msg25272",
+        "msg26523"
+      ],
+      "contribution": "Après l'incendie touchant la famille de Hotaru, il sollicite Yūhei pour enquêter sur le survivant Hosoroshi. Il soupçonne un lien entre les tensions fraternelles et le drame, sans disposer encore de preuve définitive. Les renseignements le conduisent vers la leader de Groove Heaven : l'affaire familiale prend une dimension concrète de protection.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2306",
+      "title": "Drôle de docteur",
+      "year": -5,
+      "messages": 8,
+      "ownMessages": 2,
+      "proof": [
+        "msg26519",
+        "msg26715"
+      ],
+      "contribution": "Rentré d'une infiltration nocturne, fatigué et alcoolisé, il croise Kyōta venu soigner Yūhei. La présence de son frère explique selon lui le formalisme inhabituel du Kaguya. Il privilégie le repos avant de terminer son rapport : le quotidien des missions est aussi marqué par l'épuisement et les limites physiques.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2503",
+      "title": "...L'oiseau fait son nid",
+      "year": -5,
+      "messages": 1,
+      "ownMessages": 1,
+      "proof": [
+        "msg26768"
+      ],
+      "contribution": "Il prépare l'action contre Raiko, attend que Soshi informe Yomei et répartit les rôles. Il souhaite laisser à ses alliés le prestige d'avoir sauvé le clan, mais admet être entré dans cette affaire par impulsion. Son ambition est une liberté encadrée, destinée à réduire la révolte et stabiliser Kumo.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2519",
+      "title": "...Mère de sureté",
+      "year": -5,
+      "messages": 1,
+      "ownMessages": 1,
+      "proof": [
+        "msg26872"
+      ],
+      "contribution": "Il effectue un repérage déguisé autour du Palais des plaisirs et anticipe les pertes matérielles. Sa narration explicite sa contradiction : rendre aux Miwaku un statut humain tout en leur laissant une liberté potentiellement factice, sans égalité avec les Hattori. Il ne veut pas non plus laisser à Raiko le monopole de l'information et des cartels.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2521",
+      "title": "Premiers pas",
+      "year": -5,
+      "messages": 13,
+      "ownMessages": 6,
+      "proof": [
+        "msg26891",
+        "msg27039"
+      ],
+      "contribution": "Il rencontre Kaguya Kaiya et échange sur les castes, les hiérarchies et la survie à Kumo. Il dit que les castes ne devraient pas exister, tout en reconnaissant avoir intériorisé une mentalité Hattori. Il apprécie le talent reconnu indépendamment de la naissance, mais garde son interlocutrice sous observation.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2490",
+      "title": "Un nouveau client ?",
+      "year": -5,
+      "messages": 8,
+      "ownMessages": 4,
+      "proof": [
+        "msg26666",
+        "msg26727",
+        "msg27088",
+        "msg27364"
+      ],
+      "contribution": "Il infiltre un établissement en empruntant une identité et rencontre la musicienne Hattori Satoko. Il admire sa prestation, cherche à comprendre son activité et choisit le rôle de spectateur plutôt que de serviteur, refusant de se rabaisser après son enfance. L'art et le renseignement s'entremêlent sans être identiques.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2577",
+      "title": "Une mission pour des harpies",
+      "year": -5,
+      "messages": 6,
+      "ownMessages": 3,
+      "proof": [
+        "msg27571",
+        "msg27600"
+      ],
+      "contribution": "Alors qu'il surveille deux fidèles de Raiko, Hidemi intervient et tue l'un d'eux. Nobuhisa la suit dans l'action, neutralise l'autre et utilise ses outils sensoriels et ses bandelettes. Il voit en l'intendante une alliée temporaire de poids ; il ne faut pas confondre cette convergence avec une affection personnelle.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2584",
+      "title": "Un petit coup de main ?",
+      "year": -5,
+      "messages": 3,
+      "ownMessages": 2,
+      "proof": [
+        "msg27629",
+        "msg27635"
+      ],
+      "contribution": "Il demande à Kagero d'intervenir auprès des Kaguya, malgré son irritation d'avoir été écartée de la mission. Il profite de cette tâche médicale pour l'éloigner le jour de l'action contre Raiko. La coopération est utile, mais il dissimule volontairement une partie de ses raisons.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2560",
+      "title": "Recherches & Ressources",
+      "year": -5,
+      "messages": 9,
+      "ownMessages": 4,
+      "proof": [
+        "msg27377",
+        "msg27411",
+        "msg27609",
+        "msg27679"
+      ],
+      "contribution": "Il retrouve Kyōta alors qu'il surveille le commerce illégal et facilite l'accès à une aide médicale. Il présente l'arrangement comme un service rendu au Kaguya, alors que celui-ci lui permet aussi d'occuper Kagero ailleurs pendant son opération. La dette sociale est un instrument de contrôle.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2523",
+      "title": "Filature",
+      "year": -5,
+      "messages": 8,
+      "ownMessages": 5,
+      "proof": [
+        "msg26908",
+        "msg26953",
+        "msg28228"
+      ],
+      "contribution": "Riku a disparu. Avec Yūhei, il mobilise ses informateurs et sa sensorialité durant plusieurs jours, s'épuise et finit par retrouver Hosoroshi auprès de l'idole. La frustration et l'indignation préparent le passage de la traque au sauvetage dans Prisoner.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2389",
+      "title": "Prisoner",
+      "year": -5,
+      "messages": 16,
+      "ownMessages": 3,
+      "proof": [
+        "msg28387",
+        "msg29043",
+        "msg31609"
+      ],
+      "contribution": "Nobuhisa intervient pour sauver Riku. Lorsque Hosoroshi menace également Yūhei, sa colère prend le dessus : il cherche d'abord à immobiliser son adversaire, puis lui impose un Tsukuyomi de torture et revendique sa satisfaction devant sa souffrance. Le dernier message personnel montre une cruauté volontaire et non un simple geste défensif. Le sort définitif de l'adversaire ne doit pas être déduit de cette seule intervention.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2620",
+      "title": "Aller Retour à la fourrière ?",
+      "year": -5,
+      "messages": 12,
+      "ownMessages": 6,
+      "proof": [
+        "msg27979",
+        "msg28368"
+      ],
+      "contribution": "Arrêté après une altercation avec un officier, il provoque les gardes en attendant Yūhei. Le commissaire le connaît et son frère le fait sortir. Nobuhisa se sert du capital relationnel dont il bénéficie pour contourner les conséquences de ses actes, tout en revendiquant le caractère ludique de ses provocations.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2588",
+      "title": "Mais qui voilà ?",
+      "year": -5,
+      "messages": 34,
+      "ownMessages": 15,
+      "proof": [
+        "msg27658",
+        "msg28528"
+      ],
+      "contribution": "Après avoir provoqué des trafiquants, il retrouve Kaiya et Hayate dans les quartiers Kaguya. Il cultive le mystère autour de son maître et de son rang, se laisse critiquer pour sa condescendance et poursuit ses plaisanteries. Cet échange prépare le recrutement ultérieur sans établir encore une confiance inconditionnelle.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2594",
+      "title": "Pour qui sonne le glas...",
+      "year": -5,
+      "messages": 19,
+      "ownMessages": 7,
+      "proof": [
+        "msg27739",
+        "msg27787",
+        "msg28416",
+        "msg28485",
+        "msg28494",
+        "msg28506",
+        "msg28779"
+      ],
+      "contribution": "L'opération contre Raiko réunit Nobuhisa, Soshi, Hidemi et Yūhei. Le plan rencontre une résistance et un adversaire invisible ; blessé au dos et à l'abdomen, Nobuhisa s'obstine à atteindre Raiko. Il l'entraîne dans une chute et lui injecte du poison, puis perd ses forces et demande que Kagero soit trouvée chez les Kaguya. L'équipe met fin à la confrontation ; la récupération ultérieure atteste la survie de Nobuhisa. Sa propre narration attribue une issue mortelle au poison ou à la chute de Raiko, sans que cela autorise à inventer d'autres circonstances.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2789",
+      "title": "Enfin à la maison...",
+      "year": -4,
+      "messages": 4,
+      "ownMessages": 2,
+      "proof": [
+        "msg29701",
+        "msg29706"
+      ],
+      "contribution": "Après environ une semaine de convalescence, il retrouve Kazuko, devenue Okasan. Elle ne s'attarde pas avec lui ; Hanabi intercepte ensuite un projectile. Il constate le ralentissement des trafics et souffre de ne plus disposer de ses renseignements habituels. La succession de l'Okasan et les effets de son action sont perceptibles, mais le succès d'une réforme complète ne l'est pas.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2817",
+      "title": "Convocation inquiétante",
+      "year": -4,
+      "messages": 8,
+      "ownMessages": 4,
+      "proof": [
+        "msg29841",
+        "msg29877",
+        "msg29952",
+        "msg29967"
+      ],
+      "contribution": "Masashi lui confie une mission secrète de traque d'un Kemuri, avec des Kaguya et une résurgence mise en scène des Masques rouges. Nobuhisa apprend la mort d'Azamuku, demande à constituer l'équipe et à connaître la signature de chakra de la cible. Il accepte la mission malgré la perspective d'un départ sans retour, sans pouvoir prévenir Yūhei. Sa fierté se double d'une peur explicite de l'échec et de l'éloignement.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2893",
+      "title": "L'heure de la promenade",
+      "year": -4,
+      "messages": 8,
+      "ownMessages": 4,
+      "proof": [
+        "msg30871",
+        "msg31174"
+      ],
+      "contribution": "Il sollicite Kaiya et envisage Hayate pour son équipe. Il n'a pas de récompense à garantir et présente l'opération comme une occasion de sortir du quartier. Il remarque une filature et reste prudent. Les Kaguya doivent pouvoir servir l'Empire sans que le véritable objectif soit connu de tous.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2920",
+      "title": "Qu'il parle maintenant, ou se taise à jamais",
+      "year": -4,
+      "messages": 6,
+      "ownMessages": 3,
+      "proof": [
+        "msg31213",
+        "msg31254"
+      ],
+      "contribution": "Il intercepte Law, qui l'a suivi, et exige des explications en lui imposant une prise et une décharge de raiton. Après l'échange, il le laisse repartir, sans renoncer à surveiller sa curiosité. Le jeune homme qu'il avait autrefois envisagé d'aider devient ici un risque pour sa couverture.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2947",
+      "title": "Visage pas si familier",
+      "year": -4,
+      "messages": 1,
+      "ownMessages": 1,
+      "proof": [
+        "msg31512"
+      ],
+      "contribution": "Il retrouve Hayate au gymnase et lui expose une proposition dont les termes restent partiellement dissimulés. Le Kaguya consent à participer ; Nobuhisa, inhabituellement pressé, doit faire primer sa mission sur son goût pour le jeu social.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2871",
+      "title": "Une sortie en ville",
+      "year": -4,
+      "messages": 9,
+      "ownMessages": 4,
+      "proof": [
+        "msg30602",
+        "msg30694",
+        "msg31678",
+        "msg31788"
+      ],
+      "contribution": "Il retrouve Satoko et participe à la mise en ridicule d'un homme qui l'a importunée. Il constate sa maîtrise du son, s'intéresse à Ahen et discute de la décadence de certains Hattori. Il revendique être né dans un bordel du quartier des plaisirs, sans éprouver de honte à en parler dans cet échange.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "2957",
+      "title": "Shin Akai Kamen",
+      "year": -4,
+      "messages": 35,
+      "ownMessages": 8,
+      "proof": [
+        "msg31587",
+        "msg31643",
+        "msg31736",
+        "msg31798",
+        "msg31874",
+        "msg31959",
+        "msg32080",
+        "msg32512"
+      ],
+      "contribution": "Avec Kaiya et des Kaguya, il organise la libération de Gin afin de rendre crédible la résurgence des Masques rouges. Il demande d'éviter les morts, privilégie les illusions et laisse aux combattants le premier rôle. Il affiche un symbole modifié sur les portes, quitte Kumo et se présente à Gin sans donner son clan. Le discours sur la destruction de Kumo appartient à sa couverture, pas à une conversion attestée.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "3561",
+      "title": "Sang d'aube et cendres du crépuscule",
+      "year": 0,
+      "messages": 9,
+      "ownMessages": 1,
+      "proof": [
+        "msg38688"
+      ],
+      "contribution": "À l'approche de la bataille, Nobuhisa incarne Kaguya Inoiya grâce à une transformation avancée. Seule l'impératrice, selon sa narration, connaît sa présence. Il observe Emi, juge imprudent de l'attaquer et craint d'être transformé par les Kenketsu. Il doit reproduire les convictions d'une idéaliste qu'il méprise : l'infiltration implique ici la mise en scène d'une morale opposée à la sienne.",
+      "coverage": "contrôle par passages sources"
+    },
+    {
+      "id": "3578",
+      "title": "L'Extinction et la renaissance",
+      "year": 0,
+      "messages": 27,
+      "ownMessages": 2,
+      "proof": [
+        "msg38794",
+        "msg38805"
+      ],
+      "contribution": "Toujours sous couverture au front, il attend de pouvoir transmettre les informations nécessaires au plan de Shizuka. Il reconnaît la supériorité martiale d'Emi et refuse un duel suicidaire. L'énergie inhabituelle lui donne l'impression d'un surcroît de puissance ; il se prépare à alerter les senseurs. Ses dernières interventions ne fixent ni le résultat de cette action ni sa survie au Kakusei.",
+      "coverage": "contrôle par passages sources"
+    }
+  ]
+}
