@@ -844,7 +844,7 @@
     "status": "corpus contrôlé intégralement par comptage et identifiants ; analyse narrative approfondie ciblée",
     "distinctReferenceIds": 83,
     "distinctBiographyIds": 83,
-    "anchorOccurrences": 319,
+    "anchorOccurrences": 325,
     "eraCounts": [
       {
         "id": "I",
@@ -956,7 +956,85 @@
     "limitations": [
       "Les 1477 messages ont été extraits et inventoriés ; toutes leurs interprétations narratives n'ont pas fait l'objet d'une relecture individuelle exhaustive.",
       "Build et rendu navigateur non vérifiés."
-    ]
+    ],
+    "chronologicalPass": {
+      "date": "2026-12-07",
+      "method": "Reprise des messages originaux ciblés, dans l'ordre des années de l'index. Les extraits sont comparés aux paragraphes biographiques et analytiques ; le corpus extrait n'est pas assimilé à un corpus intégralement relu.",
+      "status": "en cours",
+      "topicsReviewedThisPass": [
+        {
+          "id": 2442,
+          "messages": [
+            26099
+          ],
+          "findings": "Code familial : interdiction de blesser Chikara/Uzumaki, filiation imposée, destruction du sabre sans héritier."
+        },
+        {
+          "id": 2455,
+          "messages": [
+            26232,
+            26247,
+            26384,
+            26417,
+            26445,
+            26479,
+            26498,
+            26535
+          ],
+          "findings": "Sabre jeté, morgue, divergence Hegi/Wattan sur vérité et protection."
+        },
+        {
+          "id": 2758,
+          "messages": [
+            29318,
+            29331
+          ],
+          "findings": "Refus de la défaite, intervention de l'enseignant et reconnaissance du mérite de Hikaru."
+        },
+        {
+          "id": 2452,
+          "messages": [
+            26223,
+            26242,
+            26252,
+            26264,
+            26282,
+            26305,
+            26307
+          ],
+          "findings": "Doute identitaire, Uzume, refus explicite de promettre le retour, échange papillon/plumes."
+        },
+        {
+          "id": 2439,
+          "messages": [
+            26121,
+            26183
+          ],
+          "findings": "Solidarité clanique, rénovation, absence d'attirance pour Mamoru et les hommes."
+        },
+        {
+          "id": 2458,
+          "messages": [
+            26471,
+            26528,
+            26620
+          ],
+          "findings": "Délégation du jugement moral, devoir de tuer sur ordre, rapport à la filiation, dualité de comportement."
+        },
+        {
+          "id": 2532,
+          "messages": [
+            27612,
+            27633,
+            28298,
+            28544
+          ],
+          "findings": "Religion de la Mère, question environnementale, perte des proches, rénovation du quartier Kitto."
+        }
+      ],
+      "nextYear": -5,
+      "limitations": "Sept sujets examinés pour leurs scènes déterminantes, sans certification de lecture intégrale de chaque message. Ne pas additionner ce total aux contrôles ciblés précédents sans dédoublonnage."
+    }
   },
   "sourceVerification": {
     "date": "2026-12-07",
