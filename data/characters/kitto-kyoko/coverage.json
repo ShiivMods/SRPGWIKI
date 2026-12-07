@@ -2511,7 +2511,34 @@
       ],
       "topicsReviewed": 83,
       "remainingTopicsForPass": 0,
-      "limitations": "1477 messages disponibles et comptés, mais la lecture continue de chacun des 1477 textes complets n'a pas été certifiée. Les messages listés sont des repères de preuve, pas un nombre de messages intégralement lus."
+      "limitations": "1477 messages disponibles et comptés, mais la lecture continue de chacun des 1477 textes complets n'a pas été certifiée. Les messages listés sont des repères de preuve, pas un nombre de messages intégralement lus.",
+      "proofVerification": {
+        "topicCount": 83,
+        "selectedMessageReferences": 275,
+        "missingMessageReferences": 0,
+        "method": "Comparaison des 275 repères de message aux identifiants extraits des fieldset.leMessage de chaque RP dans le JSON d'origine.",
+        "note": "Ce contrôle valide l'existence des repères dans leur RP respectif, pas l'intégralité de la lecture."
+      },
+      "chronologyNote": {
+        "topic": 3426,
+        "message": 38113,
+        "note": "La dernière intervention de Miyuka indique explicitement que les deux femmes vont rejoindre Kohana. La scène est donc conservée après leur rencontre, dans le même an 0, malgré l'ordre des identifiants de sujets."
+      }
+    },
+    "validation": {
+      "sections": 12,
+      "duplicateHeadings": 0,
+      "biographyDistinctReferences": 83,
+      "allReferencesPresent": true,
+      "referenceOccurrences": 333,
+      "eraCountSum": 83,
+      "relationTargets": 27,
+      "relationGroupMismatches": 0,
+      "relationDuplicates": 0,
+      "scoresPreserved": true,
+      "build": "NON VÉRIFIÉ : résolution DNS github.com impossible depuis le conteneur",
+      "tests": "NON VÉRIFIÉS : aucun run Actions push trouvé pour 28cbbf8d20fad6c7192d9939f226ddc989d59c10 ; aucune exécution locale",
+      "merge": "non effectué"
     }
   },
   "sourceVerification": {
