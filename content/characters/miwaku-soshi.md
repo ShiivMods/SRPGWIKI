@@ -275,3 +275,16 @@ L'arc de Soshi repose sur une réappropriation progressive de la personne derri�
 [[viz:scores]]
 
 La construction du personnage, la profondeur psychologique, les relations et la complexité morale sont particulièrement solides. L'arc lie les expériences du corps, la perte de mémoire, les choix politiques et l'intimité par des motifs qui reviennent sans se réduire à une unique explication. La violence de l'auberge et la protection des enfants constituent un contraste particulièrement significatif, à lire sans inventer de repentir. Les ruptures de relation et la lente reconstruction sont cohérentes. Le style comporte des irrégularités de formulation et certaines ellipses, tandis que l'impact de Soshi sur le lore est surtout celui d'une participante et d'une observatrice privilégiée. L'évaluation porte sur l'arc observable et ne récompense pas la quantité de RPs en elle-même.
+
+- **Construction du personnage (9,6/10).** la reconquête de son identité relie le conditionnement initial, les couvertures et la vie choisie.
+- **Cohérence psychologique (9,5/10).** les réactions à l'abandon et au contrôle restent cohérentes malgré les changements d'environnement.
+- **Évolution idéologique (9,3/10).** sa liberté devient plus importante, sans disparition immédiate de sa fidélité à Kumo ni de sa violence.
+- **Profondeur psychologique (9,6/10).** mémoire, émotions entravées et besoin d'appartenance forment des tensions distinctes.
+- **Qualité des relations (9,6/10).** Saru, Genichi, Usagi, sa famille et Kazuko éclairent des attachements non interchangeables.
+- **Complexité morale (9,6/10).** la violence de l'auberge contraste avec la protection des enfants, sans repentir inventé.
+- **Originalité (9,3/10).** l'identité de Caméléon articule infiltration, conditionnement et autonomie personnelle.
+- **Symbolisme (9,5/10).** couvertures, mémoire et marques corporelles rendent visible la question de la possession de soi.
+- **Qualité d’écriture (8,7/10).** certaines formulations et ellipses nuisent à la continuité malgré des scènes introspectives fortes.
+- **Intégration au lore (9,5/10).** son parcours éclaire les structures clandestines de Kumo et les enjeux des Miwaku.
+- **Impact narratif (9,0/10).** ses interventions ont des effets concrets, même lorsqu'elle n'est pas à l'origine des grandes crises.
+- **Construction de l’arc narratif à ce jour (9,5/10).** la progression vers une existence choisie relie les phases sans résoudre artificiellement la quête tardive.
