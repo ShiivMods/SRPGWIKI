@@ -1,0 +1,49 @@
+{
+  "id": "miwaku-genichi",
+  "name": "Miwaku Genichi",
+  "aliases": [
+    "Le Cafard",
+    "Gokiburi",
+    "Yaru"
+  ],
+  "sex": "Masculin",
+  "age": "23 ans (an 0)",
+  "height": "186 cm",
+  "weight": "74 kg",
+  "clan": "Miwaku",
+  "affiliation": "Kumo · Nukenin · Kumo (Empire Hattori)",
+  "postKakuseiCamp": "Inconnu",
+  "role": "Ninja de l'ombre, membre de l'équipe secrète, agent de Shizuka",
+  "lifeStatus": "Corps détruit dans Énigmes du Désert (an 0)",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 99,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/305/Miwaku_Genichi",
+  "affiliationNote": "Kumo, désertion après l'abandon de Kuraso, retour volontaire auprès de Shizuka. Ne pas confondre l'Empire Hattori et Teikoku post-Kakusei. Âge FB de 23 ans dans les derniers RP, taille et poids selon le profil embarqué ; avatars et Nindō en attente.",
+  "capabilities": [
+    [
+      "Hikariton",
+      "Shoumetsu, Youkou, Kousen, Idou, Hiken, Semai et autres usages attestés ; lumière, déplacement, offensive et disparition de matière."
+    ],
+    [
+      "Miwaku",
+      "Polymorphisme, imitation du chakra et bandelettes ; couvertures Noriko, Kaguya Isao, Yaru et Konohajin."
+    ],
+    [
+      "Doton et Raiton",
+      "Défense, déplacement, attaques et renforcement du corps ou des bandelettes."
+    ],
+    [
+      "Taijutsu et kenjutsu",
+      "Gouken, poids, doubles sabres, armes lumineuses et combat rapproché."
+    ],
+    [
+      "Renseignement",
+      "Infiltration, observation, sensorialité, adaptation, survie en milieu hostile."
+    ],
+    [
+      "Limites",
+      "Fanatisme : chakra excessivement pur détruisant progressivement son corps ; répit attribué au fūinjutsu d'Usagi, non guérison complète."
+    ]
+  ]
+}
