@@ -52,7 +52,7 @@ En l'an -5, Kyoko est genin. Au cours d'une conversation avec Uzumaki Hayate, el
 
 Elle reçoit une convocation et rencontre Kitto Hiruzen, chargé de sa formation. Sur le conseil de sa mère, elle lui offre une bouteille d'alcool. Elle lui présente son souhait de faire honneur au village et son admiration pour la Hokage. [Un nouveau départ](#rp-2441)
 
-Kyoko intervient également pour défendre un jeune Gaikotsu, Kaito, victime de violences de la part d'autres enfants. Elle s'intéresse à sa situation familiale et aux difficultés d'intégration de son clan. Elle rencontre ensuite sa sœur Yuki et constate que les deux enfants grandissent dans un environnement où leur appartenance clanique peut susciter de la méfiance. Sa position n'est pas fondée sur une hostilité envers les Gaikotsu : elle estime que ceux qui souhaitent vivre en paix doivent pouvoir trouver leur place dans le village. [Souris et tais-toi](#rp-2440), [Blanc comme neige](#rp-2451)
+Kyoko intervient également pour défendre un jeune Gaikotsu, Kaito, victime de violences de la part d'autres enfants. Elle s'intéresse à sa situation familiale et aux difficultés d'intégration de son clan. Elle rencontre ensuite sa cousine Yuki et constate que les deux enfants grandissent dans un environnement où leur appartenance clanique peut susciter de la méfiance. Sa position n'est pas fondée sur une hostilité envers les Gaikotsu : elle estime que ceux qui souhaitent vivre en paix doivent pouvoir trouver leur place dans le village. [Souris et tais-toi](#rp-2440), [Blanc comme neige](#rp-2451)
 
 Au détour d'une livraison de matériel, Kyoko vient aussi en aide à Chikara Mirai, une jeune fille aveugle qui cherche le bureau des missions. Elle la conduit vers sa destination, s'intéresse à sa perception du chakra et se réjouit de rencontrer une personne qui pourrait appartenir à la génération de sa petite sœur. [Vision particulière](#rp-2454)
 
@@ -68,7 +68,7 @@ Les entraînements avec Hikaru se poursuivent parallèlement. Sa maîtrise du ni
 
 La réussite de sa sœur Eiko compte particulièrement pour Kyoko. Elle rencontre Chikara Takumi à l'hôpital afin d'obtenir une possibilité de formation pour Eiko, intéressée par la médecine. Elle souhaite lui offrir des perspectives dont elle estime ne pas avoir bénéficié elle-même. Les deux sœurs ne possèdent toutefois pas le même tempérament : lorsqu'elle entraîne Eiko au dojo, Kyoko se montre exigeante et peu pédagogue, alors qu'Eiko privilégie d'autres formes d'utilité que le combat. [Un joli cadeau](#rp-2531), [J'aurais préférée rester dormir](#rp-2812)
 
-Uzumaki Kazuki occupe également une place dans son entourage. À l'anniversaire de leur rencontre, Kyoko apporte des cadeaux et passe du temps avec son amie. Elle se montre attentive à son état émotionnel et insiste pour la raccompagner chez elle. Kazuki réside ensuite chez les Kitto, comme le confirme une conversation ultérieure avec Tetsuko. [L'Artiste et la Guerrière](#rp-2563), [L'Art de l'épéiste](#rp-2926)
+Uzumaki Kazuki occupe également une place dans son entourage. À l'anniversaire de leur rencontre, Kyoko apporte des cadeaux et passe du temps avec son amie. Elle se montre attentive à son état émotionnel et insiste pour la raccompagner chez elle. Kazuki réside ensuite chez les Kitto, comme le confirme une conversation ultérieure avec Tetsuko. [L'Artiste et la Guerrière](#rp-2563) ; le séjour de Kazuki chez les Kitto est confirmé rétrospectivement dans [L'Art de l'épéiste](#rp-2926), en l'an -4.
 
 Les rapports de Kyoko avec Seiji demeurent au contraire difficiles. Lors d'un entraînement à trois avec Uzumaki Kazuto, son irritation envers le Chikara se manifeste par des provocations et une altercation qui se termine lorsqu'elle décide de quitter les lieux. [Entraînement à 3](#rp-2583)
 
@@ -232,6 +232,8 @@ Kyoko quitte Tsuyo pour examiner la situation des populations chassées de leurs
 
 Les deux femmes découvrent un village dévasté et rencontrent Kuromoku Tomohiko, un Kirishitan. Ils affrontent une créature dont la forme se révèle finalement être liée à un enfant. L'épisode soulève un désaccord sur la conduite à adopter : Kyoko souhaite éviter de tuer froidement un enfant, puis en vient à considérer le danger qu'il représente pour les habitants. Elle rattache la responsabilité de cette situation à l'usage que les générations de ninjas ont fait du chakra.
 
+Kyoko tue l'enfant, estimant qu'il ne peut plus être sauvé et qu'elle évite ainsi d'autres victimes. Tomohiko ne partage pas cette justification. Face à lui, elle reconnaît son épuisement moral et s'interroge sur le poids des personnes qu'elle a tuées ; elle ne prétend donc pas être indifférente à ses actes. Sa conviction sur la responsabilité collective des clans dans l'apparition des Minashigo reste son interprétation, non une certitude indépendante. [La Lutte des autres](#rp-3556)
+
 Ce conflit laisse Kyoko blessée et renforce sa conviction que les conséquences de la condition ninja dépassent les frontières des villages. Elle demande à Tomohiko d'aider les victimes et propose à Saori une nouvelle mission : se faire passer pour une chasseuse de primes et la livrer aux Rihatsu afin d'atteindre leurs dirigeants. [La Lutte des autres](#rp-3556)
 
 #### Le retour auprès des Rihatsu
@@ -272,7 +274,7 @@ Quelques semaines plus tard, Kyoko l'attend sur un terrain d'entraînement milit
 
 En l'an 7, Kyoko reçoit Kohana et Saori dans son bureau. Elle charge la première de rechercher Uzumaki Shimazu et lui donne un document lui permettant de bénéficier d'une protection administrative durant sa mission. Kyoko souhaite aussi l'éloigner de la capitale pendant la venue de Hattori Chizue et de son entourage, afin d'éviter une confrontation avec Miwaku Kazuko.
 
-Elle confie à Saori une tâche clandestine dont l'issue pourrait compromettre sa position si leur implication était découverte. Elle précise qu'elle ne pourrait pas la couvrir en cas d'arrestation. Les deux femmes disposent avec Kyoko de moyens de communiquer à l'écart de la surveillance impériale. Cet épisode établit l'existence de projets personnels parallèles aux fonctions officielles de l'exécutrice. [L'Ombre du renouveau](#rp-3593)
+Elle confie à Saori une tâche clandestine dont l'issue pourrait compromettre sa position si leur implication était découverte. Elle précise qu'elle ne pourrait pas la couvrir en cas d'arrestation. Les deux femmes disposent avec Kyoko de moyens de communiquer à l'écart de la surveillance impériale. Cet épisode établit l'existence de projets personnels parallèles aux fonctions officielles de l'exécutrice. Elle remet à Kohana un passe-droit portant son sceau et lui demande de revenir vivante ; dans sa narration, elle reconnaît que la recherche de Shimazu sert aussi de prétexte pour éloigner sa disciple de la capitale pendant la visite de la reine, et ainsi éviter un affrontement avec Kazuko. Elle charge Saori d'une opération clandestine impliquant un corps à récupérer. La protection de ses proches passe donc également par la dissimulation et l'instrumentalisation de leur liberté. [L'Ombre du renouveau](#rp-3593)
 
 ### Les investigations de l'an 8
 
@@ -280,7 +282,7 @@ Elle confie à Saori une tâche clandestine dont l'issue pourrait compromettre s
 
 Kyoko est avertie de la capture de Miyuka et se rend auprès d'elle. Leur ancienne proximité ne signifie plus qu'elles partagent les mêmes intérêts : le Kakusei a modifié leurs positions, et Miyuka se retrouve face à l'autorité dont Kyoko est devenue représentante.
 
-Kyoko n'exprime pas le souhait de la tuer. Elle envisage une vie civile sous condition de l'accord de l'Empereur, avec interdiction d'utiliser son chakra et restrictions de déplacement. Elle constate cependant que Miyuka doit elle-même décider du sort de cette possibilité. Avant de partir, elle la remercie d'avoir été présente lorsque plus personne ne l'était. [Retrouvailles](#rp-3594)
+Kyoko n'exprime pas le souhait de la tuer. Elle envisage une vie civile sous condition de l'accord de l'Empereur, avec interdiction d'utiliser son chakra et restrictions de déplacement. Elle constate cependant que Miyuka doit elle-même décider du sort de cette possibilité. Kyoko propose d'abord à Miyuka de regagner sa confiance en infiltrant les agitateurs, puis se heurte à son refus. Elle reconnaît ne pas avoir prévu les conséquences du Kakusei et dit s'interroger quotidiennement sur le prix de la paix impériale. La rupture la blesse : sa narration souligne la déception de voir une ancienne amie la considérer comme mauvaise. Elle maintient cependant son offre de survie sous conditions et la remercie d'avoir été présente lorsque plus personne ne l'était. [Retrouvailles](#rp-3594)
 
 #### La dernière rencontre attestée avec Masashi
 
@@ -308,7 +310,7 @@ Kyoko choisit de ne pas réintroduire son ancien camarade dans une existence qu'
 
 Kyoko embarque dans un train après avoir été libérée de ses obligations liées à la visite de la reine. Hattori Shina, présente durant le voyage retour de Hattori Chizue, engage une conversation avec elle. Kyoko lui demande notamment pourquoi elle a pris autrefois le risque de l'aider.
 
-Shina et Kyoko confrontent leurs conceptions du rôle d'un dirigeant et d'un guerrier. Kyoko rejette pour elle-même la perspective de gouverner et présente sa vocation comme celle d'une combattante qui agit afin de permettre aux autres de vivre. Elle refuse également que les rumeurs relatives à ses capacités lui confèrent une nature supérieure à celle des autres humains. [Sur les rails](#rp-3622)
+Shina et Kyoko confrontent leurs conceptions du rôle d'un dirigeant et d'un guerrier. Kyoko rejette pour elle-même la perspective de gouverner et présente sa vocation comme celle d'une combattante qui agit afin de permettre aux autres de vivre. Elle refuse également que les rumeurs relatives à ses capacités lui confèrent une nature supérieure à celle des autres humains. Leur contact antérieur remonte à la recherche d'un poison Hattori ; Kyoko considère leur plan comme complexe et son résultat incertain. Face à l'idée de succéder au pouvoir, elle oppose explicitement sa vocation guerrière à celle de Borodari, dont elle juge le rôle complémentaire du sien. Son refus de gouverner n'est pas simplement une stratégie politique : elle présente sa propre existence de combattante comme un destin qu'elle n'avait pas choisi. [Sur les rails](#rp-3622)
 
 #### Kitto Aïma et les bois de Suiren
 
@@ -354,7 +356,7 @@ L'entretien avec Itsuki précise le mécanisme de cette culpabilité : la possib
 
 ### Une distance affective incomplète
 
-Kyoko adulte s'efforce de ne pas montrer ses sentiments. Elle distingue la confiance, la loyauté et l'utilité d'un allié, et peut envisager la trahison de quelqu'un sans remettre en question la totalité de son projet. Cette méfiance ne signifie pas l'absence d'attachements. [Question d'avenir](#rp-3439) · [L'Ombre du renouveau](#rp-3593)
+Kyoko adulte s'efforce de ne pas montrer ses sentiments. Elle distingue la confiance, la loyauté et l'utilité d'un allié, et peut envisager la trahison de quelqu'un sans remettre en question la totalité de son projet. Cette méfiance ne signifie pas l'absence d'attachements. Lors des anomalies du désert, elle refuse de combattre Hikaru et Tetsuko, invoquant devant Miyuka la discrétion alors que sa narration révèle qu'elle n'est pas prête à les affronter. Elle les compte parmi les personnes dont elle veut améliorer l'avenir. [Énigmes du Désert](#rp-3426) [Question d'avenir](#rp-3439) · [L'Ombre du renouveau](#rp-3593)
 
 La protection offerte à Miyuka après sa capture, la décision de ne pas dénoncer Aïma et la volonté d'éviter de perturber la nouvelle vie de Hikaru témoignent d'une attention qui persiste envers des personnes de son passé. Avec Kohana, elle assume même une relation familiale choisie. Ces comportements contrastent avec son image publique d'exécutrice, sans annuler les actes violents qu'elle accomplit au service de ses objectifs. [Retrouvailles](#rp-3594) · [La femme au grand coeur](#rp-3631) · [Sous la plume de Chikara Hikaru](#rp-3615) · [Héritage familial](#rp-3638)
 
@@ -381,6 +383,8 @@ Ses observations des temples, de la libération d'énergie dans le désert et de
 ### L'ordre impérial et la liberté
 
 Kyoko adhère à l'Empire parce qu'elle estime possible d'y construire un monde moins dépendant du chakra. Elle accepte cependant un ordre qui restreint les anciens ninjas et exige d'eux une fidélité imposée. L'offre faite à Shirona et Sora reproduit ainsi, sous une autre autorité, le dilemme auquel Kyoko avait elle-même été confrontée : accepter les conditions du pouvoir ou risquer de perdre sa liberté et sa vie. [Les dures Lois de l'Empire](#rp-3596) · [Le choix d'une vie.](#rp-2913)
+
+Dès l'an 0, Kyoko distingue explicitement son projet d'une promesse de paix absolue : elle estime que les guerres continueront sans chakra, mais qu'elles seront moins destructrices et qu'un individu isolé aura moins de moyens de bouleverser le monde. Elle envisage une humanité réunie au-delà des clans, sous l'autorité d'une personne capable de rassembler. [Vérité subjective](#rp-3527)
 
 L'exécutrice continue de défendre des intérêts personnels à côté de ses fonctions impériales. Elle ne souhaite pas devenir dirigeante et ne considère pas l'Empire comme l'aboutissement définitif de son projet. Ses conversations avec Masashi et Kazuko illustrent l'écart entre les intérêts de l'institution et sa recherche d'une solution durable au problème du chakra. [L'Ombre du renouveau](#rp-3593) · [Quand l’échiquier se referme](#rp-3599) · [Artisans du monde](#rp-3611) · [Sur les rails](#rp-3622)
 
@@ -426,6 +430,12 @@ La vision de Konohanasakuya apporte un contre-exemple à l'idée que la suppress
 
 ### Rivalités et enseignements
 
+**Kitto Nami.** Hegi demande à Kyoko de l'aider à trouver sa voie pendant sa convalescence. Kyoko lui explique son dôjutsu, reconnaît les limites de ses propres compétences et l'oriente vers la médecine, en la présentant à Tsubomi. Nami comprend également son refus d'une promotion prématurée : Kyoko se sent reconnue dans un choix que d'autres avaient critiqué. Ce lien illustre une transmission qui ne se réduit pas à l'apprentissage martial. [Se connaître soi-même](#rp-2993), [La médecin aux cheveux roses](#rp-3030).
+
+**Chikara Takumi et Chikara Tsubomi.** Deux interlocuteurs médicaux associés à la formation d'Eiko et de Nami et aux convalescences de Kyoko. Takumi lui apporte notamment des éléments sur l'apparition du dôjutsu Kitto, tandis que Tsubomi intervient après ses blessures et accueille favorablement le projet de Nami. Kyoko reconnaît ainsi la valeur de compétences qui ne relèvent pas de son propre domaine. [Un joli cadeau](#rp-2531), [Professeur d'un jour](#rp-2879), [Retour à la réalité](#rp-2890), [La médecin aux cheveux roses](#rp-3030).
+
+**Kirishitan Moji.** Son intervention durant la fuite de Konoha est décisive : il transmet à Kyoko un objet lié à Wattan et lui permet de poursuivre sa route. Cette rencontre ne permet pas de déduire une alliance durable. [Le choix d'une vie](#rp-2913), [Contournes l'ogre](#rp-2951).
+
 **Chikara Hikaru.** Rival depuis l'académie, il accompagne le développement des compétences de Kyoko et devient un ami avec lequel elle partage aussi des moments sans rapport avec le combat. Elle conserve une forme de retenue envers lui après sa désertion et cherche à ne pas perturber sa nouvelle existence d'écrivain. [Naissance d'une rivalité.](#rp-2758) · [Rivalitée entraînante](#rp-2480) · [Un an de plus.](#rp-2741) · [Sous la plume de Chikara Hikaru](#rp-3615)
 
 **Chikara Heiwa.** Hokage et épéiste admirée de Kyoko, elle devient son enseignante. Elle incarne initialement la possibilité d'allier force martiale et responsabilité politique. La désertion puis leurs retrouvailles autour du Lac des Prières modifient leur rapport, sans effacer la place de Heiwa dans sa formation. [Croiser les lames](#rp-2464) · [ Nous te souhaitons un joyeux anniversaire ](#rp-2582) · [Le Lac des Prières](#rp-3642)
@@ -451,6 +461,16 @@ Le don de Furaingusōdo est particulièrement explicite : dans sa narration, Kyo
 **Miwaku Kazuko.** L'Okasan est une interlocutrice recherchée par Kyoko pour ses connaissances et sa proximité avec les événements du Kakusei. Leurs intérêts peuvent converger malgré la rivalité entre Kazuko et Kohana. [Artisans du monde](#rp-3611) · [Quand l’échiquier se referme](#rp-3599)
 
 **Gaikotsu Mai.** Collègue impériale chargée de prendre le commandement de l'armée en l'absence de Kyoko. Leur rencontre à Tsuyo montre que les responsabilités militaires de l'exécutrice impliquent également la coordination d'autres figures de l'Empire. [La réponse de l'Empire](#rp-3664)
+
+**Hidetakadan Borodari.** Souverain auquel Kyoko choisit de mettre sa force au service d'une transformation politique. Dès l'an 0, elle envisage de servir volontairement un dirigeant dont les objectifs concordent avec les siens, sans croire que la disparition du chakra abolira toutes les guerres. En l'an 8, elle présente Borodari comme une solution politique et oppose son aptitude à diriger à sa propre vocation de combattante. Cette complémentarité revendiquée ne signifie pas une adhésion inconditionnelle : ses initiatives clandestines montrent qu'elle conserve un projet personnel. [Vérité subjective](#rp-3527), [L'Ombre du renouveau](#rp-3593), [Sur les rails](#rp-3622).
+
+**Chikara Shirona et Chikara Sora.** Anciennes kunoïchi poursuivies par l'Empire. Kyoko leur propose la reddition et un serment à l'Empereur plutôt que leur exécution. Elle sait cependant que demander à Kohana de coopérer avec son ancienne tortionnaire a un coût affectif. La scène met en conflit sa conception de l'intérêt collectif, les liens privés et les droits des personnes poursuivies. [Les dures Lois de l'Empire](#rp-3596).
+
+**Uzumaki Kenshin.** Avec Kotaro, il tente une infiltration sous couverture de marchand à Tsuyo. Kyoko et Miyuka exploitent les incohérences de cette couverture ; les échanges qui suivent donnent à Kyoko l'occasion de préciser sa conception d'un ordre politique dépassant les clans. Il s'agit d'une confrontation liée à la mission, et non d'une amitié établie. [Deux marchands à Tsuyo](#rp-3482), [Vérité subjective](#rp-3527).
+
+**Sekken Kano et Chikara Liya.** À Awa Heiwa, Kyoko rencontre un milieu dont certains habitants partagent son aversion pour le chakra. Elle accepte de remettre ses armes à Kano et apprécie la tranquillité du village ; Liya devient ensuite sa guide vers le Lac des Prières. Leur coopération lui permet de transmettre à Liya une partie de ses découvertes, avant l'arrivée de Heiwa. [Vestige d'un monde](#rp-3570), [Le Lac des Prières](#rp-3642).
+
+**Hattori Shina.** Interlocutrice et collaboratrice ponctuelle, rencontrée initialement à propos d'un poison Hattori. Leur voyage en train met en évidence des conceptions opposées de la responsabilité du dirigeant et du guerrier. Kyoko refuse l'ambition de gouverner que Shina évoque. [Sur les rails](#rp-3622).
 
 ## Capacités et compétences
 
