@@ -1,0 +1,52 @@
+{
+  "id": "miwaku-raiko",
+  "name": "Miwaku Raiko",
+  "aliases": [
+    "Le Maître des Plaisirs",
+    "Maître des Plaisirs"
+  ],
+  "sex": "Masculin",
+  "age": "26 ans (dernier âge connu)",
+  "height": "180 cm",
+  "weight": "68 kg",
+  "clan": "Miwaku",
+  "affiliation": "Kumo · Empire Hattori (pré-Kakusei)",
+  "affiliationNote": "Fils de Chihiro, maître des établissements de plaisir et intermédiaire économique de la couronne. Sa disparition volontaire ne constitue pas un décès réel.",
+  "postKakuseiCamp": "Inconnu",
+  "role": "Maître des Plaisirs, marchand, membre des cartels de Kumo, diplomate",
+  "lifeStatus": "En vie lors de sa dernière audience ; sort ultérieur inconnu",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 35,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/199/Miwaku_Raiko",
+  "capabilities": [
+    [
+      "Diplomatie et renseignement",
+      "Observation, persuasion, négociation et rôle d'intermédiaire auprès de la couronne."
+    ],
+    [
+      "Commerce et arts",
+      "Gestion d'établissements, recrutement, mécénat artistique, maîtrise du protocole et de la représentation."
+    ],
+    [
+      "Futon",
+      "Koubou no Jutsu, rang C : repousse un assaillant aux funérailles de Chihiro."
+    ],
+    [
+      "Hérédité Miwaku",
+      "Miwaku Henge no Jutsu, rang S : démonstration face aux Masques rouges. Ne possède pas le don de vision des femmes Miwaku."
+    ],
+    [
+      "Kenjutsu",
+      "Tessen, rang B : éventail armé, notamment lors de sa confrontation avec Nori."
+    ],
+    [
+      "Déguisement",
+      "Art de la transformation et de l'interprétation d'identités ; mission vers Konoha et retrait sous de nouvelles identités."
+    ],
+    [
+      "Limites",
+      "Se présente comme non-guerrier ; manque d'expérience du combat organisé et de la survie."
+    ]
+  ]
+}
