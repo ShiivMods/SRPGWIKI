@@ -1,0 +1,37 @@
+{
+  "id": "miwaku-eiji",
+  "name": "Miwaku Eiji",
+  "aliases": [],
+  "sex": "Masculin",
+  "age": "25 ans (durant la guerre)",
+  "height": "175 cm",
+  "weight": "75 kg",
+  "clan": "Miwaku",
+  "affiliation": "Kumo · Empire Hattori (pré-Kakusei)",
+  "postKakuseiCamp": "Inconnu",
+  "affiliationNote": "Médecin du clan Miwaku à Kumo ; appartenance après le Kakusei inconnue.",
+  "role": "Médecin sans grade, chercheur",
+  "lifeStatus": "En vie lors de sa dernière apparition ; sort ultérieur inconnu",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 2,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1720/Miwaku_Eiji",
+  "capabilities": [
+    [
+      "Irou Jutsu",
+      "Oishasan no Jutsu, KuchikuDoku no Jutsu et Maîtrise du Irou Jutsu, tous de rang C."
+    ],
+    [
+      "Médecine",
+      "Examen clinique, diagnostic au chakra, soins, suivi des blessés et traitements symptomatiques."
+    ],
+    [
+      "Recherche",
+      "Étude anatomique et enquête sur une infection fongique ; remède définitif non établi."
+    ],
+    [
+      "Limites",
+      "Aucun usage offensif ni don héréditaire particulier établi."
+    ]
+  ]
+}

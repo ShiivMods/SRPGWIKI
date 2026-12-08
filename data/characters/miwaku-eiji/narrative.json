@@ -1,0 +1,77 @@
+{
+  "scores": {
+    "Construction du personnage": 8,
+    "Cohérence psychologique": 8.4,
+    "Évolution idéologique": 7.2,
+    "Profondeur psychologique": 7.8,
+    "Qualité des relations": 7.7,
+    "Complexité morale": 8.6,
+    "Originalité": 8.3,
+    "Symbolisme": 7.3,
+    "Qualité d’écriture": 7.8,
+    "Intégration au lore": 8.2,
+    "Impact narratif": 7.5,
+    "Construction de l’arc narratif à ce jour": 8.1
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Le médecin du clan en temps de guerre",
+      "period": "Autour de l'an 0",
+      "description": "Enquête médicale sur une infection grave, soin de Law et consultation de Kazuko sur le devenir des malades.",
+      "rps": 2
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "year": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Curiosité scientifique": 9,
+        "Maîtrise des apparences": 8,
+        "Application médicale": 9,
+        "Prudence": 8,
+        "Ambition scientifique": 8,
+        "Empathie": 6
+      }
+    }
+  ],
+  "diagrams": {
+    "dilemme": {
+      "type": "branch",
+      "center": "Le dilemme de Kazuko",
+      "items": [
+        [
+          "Renoncer à l'expédition",
+          "Éviter de nouvelles expositions, sans solution connue pour les malades."
+        ],
+        [
+          "Autoriser une recherche",
+          "Espoir de remède, risques humains et dépendance aux autorités Hattori."
+        ],
+        [
+          "Question militaire",
+          "Une hypothèse d'Eiji que Kazuko accueille avec inquiétude."
+        ]
+      ]
+    },
+    "masque": {
+      "type": "compare",
+      "items": [
+        [
+          "Le médecin",
+          "Soigne, rassure et tient ses dossiers."
+        ],
+        [
+          "Le chercheur",
+          "Observe, enquête et cherche à comprendre."
+        ],
+        [
+          "Le Miwaku",
+          "Obtient la confiance et négocie avec les autorités."
+        ]
+      ]
+    }
+  }
+}

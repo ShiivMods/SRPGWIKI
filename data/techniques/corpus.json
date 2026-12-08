@@ -4714,6 +4714,13 @@
       "name": "Jōka furasshu no Jutsu",
       "rank": "Rang A",
       "description": "Après de nombreux mudras, le Shinobi pose sa main droite sur le sol, il y injecte son énergie spirituelle afin d'attirer des éclairs. Il peut ensuite faire tomber de violents éclairs en tentant de cibler son adversaire.\nLe Shinobi doit garder sa main au sol pour injecter du Chakra et ainsi marquer la position de l'adversaire. Ce jutsu peut ne pas avoir de fin, ceci dépendra du Chakra restant."
+    },
+    {
+      "id": "409",
+      "category": "Irou Jutsu",
+      "name": "KuchikuDoku no Jutsu",
+      "rank": "Rang C",
+      "description": "Suite à des signes incantatoires et une canalisation de 45 secondes, le médecin est capable de déterminer si son patient est victime d'un empoisonnement."
     }
   ],
   "observations": [
@@ -42446,6 +42453,39 @@
       "url": "https://shinobi-rpg.ovh/1708/p1/une-touche-de-douceur.html#Msg20368",
       "year": -5,
       "techniqueId": "586"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Eiji",
+        "profileId": "1720"
+      },
+      "message": "37625",
+      "url": "https://shinobi-rpg.ovh/3484/p1/de-l-art-de-la-medecine-libre.html#Msg37625",
+      "year": 0,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Eiji",
+        "profileId": "1720"
+      },
+      "message": "37625",
+      "url": "https://shinobi-rpg.ovh/3484/p1/de-l-art-de-la-medecine-libre.html#Msg37625",
+      "year": 0,
+      "techniqueId": "409"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Eiji",
+        "profileId": "1720"
+      },
+      "message": "37625",
+      "url": "https://shinobi-rpg.ovh/3484/p1/de-l-art-de-la-medecine-libre.html#Msg37625",
+      "year": 0,
+      "techniqueId": "609"
     }
   ],
   "review": []

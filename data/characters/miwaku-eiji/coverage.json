@@ -1,0 +1,36 @@
+{
+  "topics": 2,
+  "pages": 2,
+  "messages": 12,
+  "authoredMessages": 10,
+  "ownMessages": 6,
+  "exportComplete": true,
+  "exportErrors": 0,
+  "indexAnchorsMissing": [],
+  "exportedAt": "2026-12-08T19:26:57.243Z",
+  "scope": "Les deux identifiants de sujets de l'index individuel /topics/1720 présent dans le fichier correspondent exactement aux deux sujets exportés. Lecture intégrale des dix interventions, dont six d'Eiji ; deux entrées vides de prévisualisation exclues. Aucune erreur signalée. Index live et topic 1337 non vérifiés indépendamment. Datation autour de l'an 0 recoupée avec la référence 3522 de Kazuko et la période de guerre de Law ; 3484 précède logiquement l'entretien, sans date absolue explicite. Âge de 25 ans en flashback, taille et poids tirés des profils intégrés aux messages. Nindō, âge actuel et statut ultérieur inconnus. Trois techniques déclarées dans msg37625.",
+  "audit": [
+    {
+      "id": "3484",
+      "title": "De l’art de la médecine [Libre]",
+      "year": 0,
+      "era": "I",
+      "pages": 1,
+      "messages": 4,
+      "ownMessages": 3,
+      "exportErrors": 0,
+      "contribution": "Cabinet de guerre, ambition médicale, examen de malades et trois techniques déclarées. Confidences sur les tunnels et Yu, promesse de secret puis intention d'informer un Hattori, traitement symptomatique. Aucune expédition ni guérison attestée."
+    },
+    {
+      "id": "3522",
+      "title": "Médecine et allergie",
+      "year": 0,
+      "era": "I",
+      "pages": 1,
+      "messages": 8,
+      "ownMessages": 3,
+      "exportErrors": 0,
+      "contribution": "Kazuko consulte Eiji au sujet de Law, amené par le Limier. Eiji a stabilisé son état et révèle l'infection au chef de clan en privé. Kazuko le valorise et l'invite au conseil. Dilemme sanitaire et hypothèse militaire ; décision reportée."
+    }
+  ]
+}
