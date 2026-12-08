@@ -3,18 +3,21 @@
   "name": "Miwaku Raiko",
   "aliases": [
     "Le Maître des Plaisirs",
-    "Maître des Plaisirs"
+    "Le Bellâtre",
+    "Le Paon bleu",
+    "Le Roi Geisha",
+    "Le Prince des Prostitués et de l'Opium"
   ],
   "sex": "Masculin",
-  "age": "26 ans (dernier âge connu)",
+  "age": "39 ans (au décès)",
   "height": "180 cm",
   "weight": "68 kg",
   "clan": "Miwaku",
   "affiliation": "Kumo · Empire Hattori (pré-Kakusei)",
-  "affiliationNote": "Fils de Chihiro, maître des établissements de plaisir et intermédiaire économique de la couronne. Sa disparition volontaire ne constitue pas un décès réel.",
+  "affiliationNote": "Fils de Chihiro, maître des établissements de plaisir et intermédiaire économique de la couronne. Le décès à 39 ans est distinct de sa disparition volontaire à 23 ans.",
   "postKakuseiCamp": "Inconnu",
   "role": "Maître des Plaisirs, marchand, membre des cartels de Kumo, diplomate",
-  "lifeStatus": "En vie lors de sa dernière audience ; sort ultérieur inconnu",
+  "lifeStatus": "Décédé à 39 ans ; circonstances inconnues",
   "nindo": "Non renseigné",
   "status": "review",
   "rpsStudied": 35,
@@ -34,7 +37,7 @@
     ],
     [
       "Hérédité Miwaku",
-      "Miwaku Henge no Jutsu, rang S : démonstration face aux Masques rouges. Ne possède pas le don de vision des femmes Miwaku."
+      "Miwaku Henge no Jutsu, rang S : démonstration face aux Masques rouges. Il affirme ne pas posséder le don de vision des femmes Miwaku."
     ],
     [
       "Kenjutsu",

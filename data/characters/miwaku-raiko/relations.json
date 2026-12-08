@@ -183,8 +183,8 @@
     {
       "target": "hattori-baoru",
       "name": "Hattori Baoru",
-      "importance": 5.8,
-      "description": "Réagit à la mise en scène de la mort de Raiko, sans que la réaction établisse sa connaissance du stratagème."
+      "importance": 8.1,
+      "description": "Ami de longue date et fournisseur exclusif d'opium de sa première maison ; manifeste un chagrin sincère devant le faux décès. Sa connaissance du stratagème et leurs rapports ultérieurs demeurent inconnus."
     }
   ],
   "groups": [
@@ -255,7 +255,8 @@
       "label": "Affaires",
       "targets": [
         "hattori-kuraso",
-        "hattori-reika"
+        "hattori-reika",
+        "hattori-baoru"
       ]
     },
     {
@@ -291,12 +292,6 @@
       "targets": [
         "kitto-shinji",
         "uzumaki-kazami"
-      ]
-    },
-    {
-      "label": "Rencontre",
-      "targets": [
-        "hattori-baoru"
       ]
     }
   ],
@@ -346,7 +341,8 @@
         "Hattori Kokujo": 7.7,
         "Hattori Reiko": 7.4,
         "Hattori Nori": 9.4,
-        "Miwaku Okasan": 9.8
+        "Miwaku Okasan": 9.8,
+        "Hattori Baoru": 8.1
       }
     },
     {

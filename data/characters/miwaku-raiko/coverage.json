@@ -8,7 +8,7 @@
   "exportErrors": 11,
   "indexAnchorsMissing": [],
   "exportedAt": "2026-12-07T18:20:58.317Z",
-  "scope": "35 identifiants distincts comparés aux trois pages de l'index individuel incluses ; les 35 ancrages d'index sont présents. Onze tentatives p3 rejetées ; impossible de confirmer l'existence de ces pages ou l'exhaustivité absolue. Lecture ciblée des passages et interventions pertinentes de chaque sujet disponible ; pas de certification d'une lecture intégrale des 120 696 mots. Les dates approximatives s'appuient sur les sujets partagés avec Chihiro, Asae, Genichi, Nowaki, Shizuka, Nobuhisa et Soshi. Les 17/19/23/25/26 ans des interventions correspondent approximativement aux ans -14/-12/-8/-6/-5 ; une mention de 27 ans dans La transformation [1/4] est contradictoire. La transformation [4/4] ne figure pas dans l'index fourni, son existence n'est pas établie. Âge canonique et Nindō à confirmer. Trois déclarations techniques propres à Raiko (messages 6984, 7920 et 20368).",
+  "scope": "35 identifiants distincts comparés aux trois pages de l'index individuel incluses ; les 35 ancrages d'index sont présents. Onze tentatives p3 rejetées ; impossible de confirmer l'existence de ces pages ou l'exhaustivité absolue. Lecture ciblée des passages et interventions pertinentes de chaque sujet disponible ; pas de certification d'une lecture intégrale des 120 696 mots. Les dates approximatives s'appuient sur les sujets partagés avec Chihiro, Asae, Genichi, Nowaki, Shizuka, Nobuhisa et Soshi. Les 17/19/23/25/26 ans des interventions correspondent approximativement aux ans -14/-12/-8/-6/-5 ; une mention de 27 ans dans La transformation [1/4] est contradictoire. La transformation [4/4] ne figure pas dans l'index fourni, son existence n'est pas établie. Décès à 39 ans, taille 180 cm et poids 68 kg confirmés par la fiche transmise le 8 décembre. Dernière apparition à 26 ans, circonstances et année exacte du décès inconnues. Nindō non renseigné. Contrôle structurel des 35 sujets, des 395 entrées, des 146 messages de Raiko et des 3 déclarations techniques ; relecture ciblée complémentaire des scènes litigieuses, sans prétendre à une lecture intégrale des 120 696 mots. Trois déclarations techniques propres à Raiko (messages 6984, 7920 et 20368).",
   "audit": [
     {
       "id": "120",
@@ -74,7 +74,7 @@
       "messages": 6,
       "ownMessages": 1,
       "exportErrors": 0,
-      "contribution": "Masashi confie à Raiko une mission officieuse distincte de l'escorte diplomatique de Chihiro et Asae. Asae seule ignore sa présence. Raiko accepte, observe le Raikage avec admiration mêlée d'ironie et avertit Misao que l'échec serait un affront."
+      "contribution": "Masashi confie à Raiko une mission de reconnaissance officieuse : arriver en avance, identifier les menaces, se dissimuler sous une couverture. Misao connaît son rôle mais doit ignorer son identité sur place. L'accueil froid de Raiko réveille chez elle un préjugé envers les Miwaku, qu'elle s'efforce aussitôt de rejeter."
     },
     {
       "id": "182",
@@ -228,7 +228,7 @@
       "messages": 4,
       "ownMessages": 2,
       "exportErrors": 0,
-      "contribution": "Le récit de la mort de Raiko et la réaction de Baoru sont renversés par la révélation : il a empoisonné un sosie et continue de percevoir ses revenus par des associés. Il change d'identité durant son retrait pour échapper à Nori et aux intrigues de Kumo."
+      "contribution": "Le récit de la mort de Raiko et la réaction de Baoru sont renversés par la révélation : il a empoisonné un sosie et continue de percevoir ses revenus par des associés. Il change d'identité durant son retrait pour échapper à Nori et aux intrigues de Kumo. Baoru, ami de longue date et fournisseur exclusif d'opium de la maison, manifeste sa peine. Ce faux décès à 23 ans ne correspond pas au décès canonique à 39 ans."
     },
     {
       "id": "1622",
@@ -393,7 +393,7 @@
       "messages": 10,
       "ownMessages": 3,
       "exportErrors": 0,
-      "contribution": "Raiko obtient audience par relations et largesses, demande à Nori de le suivre en cas de fuite et expose à Shizuka sa conception de l'équilibre social. Il réclame un appui officiel et offre sa loyauté intéressée. Shizuka refuse de garantir sa protection ; la Prêtresse s'en prend à l'esprit de Nori et subordonne une entente à la reprise du contrôle du clan. Le sort des deux amants demeure inconnu après cette scène."
+      "contribution": "Raiko obtient audience par relations et largesses, demande à Nori de le suivre en cas de fuite et expose à Shizuka sa conception de l'équilibre social. Il réclame un appui officiel et offre sa loyauté intéressée. Shizuka refuse de garantir sa protection ; la Prêtresse s'en prend à l'esprit de Nori et subordonne une entente à la reprise du contrôle du clan. Le devenir de leur relation demeure inconnu. Raiko meurt à 39 ans, sans que cette scène à 26 ans établisse les circonstances de son décès."
     }
   ]
 }
