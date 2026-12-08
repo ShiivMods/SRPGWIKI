@@ -186,7 +186,7 @@ La relation avec Nori donne accès à une autre dimension de Raiko. Il supporte 
 
 L'insomnie après l'incendie, le découragement avoué à Kokujo et la fatigue émotionnelle visible dans ses échanges avec Nori montrent enfin que la maîtrise des apparences ne le protège pas de toutes les conséquences de ses actes. Il ne faut pas réduire cette vulnérabilité à une absence de sincérité, ni faire de sa souffrance une justification de la violence qu'il inflige aux autres.
 
-[[viz:masques]]
+
 
 ## Idéologie et philosophie
 
@@ -244,7 +244,7 @@ Kazuko lui offre un miroir différent : elle reconnaît son exclusion, mais n'ac
 
 **Hattori Masashi.** Raiko l'admire depuis l'enfance, accepte sa mission vers Konoha et souhaite être reconnu pour ses compétences. Masashi lui accorde une utilité économique et diplomatique sans lui reconnaître la légitimité de remplacer l'Okasan. Raiko lui reproche de ne pas comprendre les inégalités que Chihiro lui avait expliquées ; Masashi considère qu'il recherche surtout le pouvoir. [Mission : Escorte à Konoha](#rp-176) · [Cérémonie d'adieu](#rp-562) · [Le Lys des Ombres](#rp-1677)
 
-**Hattori Shizuka.** Compagne d'enfance liée à Chihiro, elle refuse son projet concernant Rin, puis devient une interlocutrice impériale décisive. Raiko s'inquiète de sa politique de purification et espère néanmoins obtenir sa protection. Shizuka estime que ses activités contribuent aux souffrances des Miwaku et n'accepte pas son raisonnement économique comme un motif suffisant pour le défendre. [Gens de la Haute](#rp-159) · [Après l'effort, le Réconfort.](#rp-646) · [Un Empire à conquérir](#rp-1681) · [Une audience en urgence](#rp-2270)
+**Hattori Shizuka.** Connue de Raiko depuis l'enfance et liée à Chihiro, elle refuse son projet concernant Rin, puis devient une interlocutrice impériale décisive. Raiko s'inquiète de sa politique de purification et espère néanmoins obtenir sa protection. Shizuka estime que ses activités contribuent aux souffrances des Miwaku et n'accepte pas son raisonnement économique comme un motif suffisant pour le défendre. [Gens de la Haute](#rp-159) · [Après l'effort, le Réconfort.](#rp-646) · [Un Empire à conquérir](#rp-1681) · [Une audience en urgence](#rp-2270)
 
 **Hattori Hidemi.** L'intendante lui propose un entretien après les funérailles, mais récuse son projet d'autonomie interne du clan et critique sa manière de négocier. Sa connaissance des aptitudes Miwaku et son autorité sur Genichi en font une interlocutrice que Raiko ne peut traiter comme une simple cliente. [Cérémonie d'adieu](#rp-562) · [Un manque d'hasard](#rp-582)
 
@@ -275,7 +275,7 @@ Kazuko lui offre un miroir différent : elle reconnaît son exclusion, mais n'ac
 **Hattori Ryu.** Il demeure à l'assemblée après le départ des opposants, questionne la viabilité du projet et offre un moyen de protection à Raiko. Nori s'oppose à certaines de ses initiatives ; leur collaboration reste naissante, et non une alliance durablement établie. [Entrée en scène](#rp-1636) · [Intégration volontaire.](#rp-1891) · [Acquisition forcée](#rp-2178)
 
 [[viz:relation-importance]]
-[[viz:relation-timeline]]
+[[viz:relations]]
 
 ## Capacités et compétences
 
