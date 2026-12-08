@@ -1,0 +1,372 @@
+{
+  "links": [
+    {
+      "target": "miwaku-kagero",
+      "name": "Miwaku Kagero",
+      "importance": 9.6,
+      "description": "Intimité réciproque attestée, née d'une méfiance politique et d'une confiance croissante. Elle oppose à ses purges la reconstruction du clan, lui confie les écrits de Shun et le pousse à reconsidérer les vies qu'il prétend négliger. Il lui confie ses crimes, sollicite son aide pour Law et souhaite revenir auprès d'elle. Aucun avenir commun n'est attesté."
+    },
+    {
+      "target": "uzumaki-akuma",
+      "name": "Uzumaki Akuma",
+      "importance": 9.5,
+      "description": "Guide puis sauveur, créancier d'une dette de vie et partenaire recherché pour sa puissance. Il devient son meurtrier lorsque l'alliance échoue à Matsumoto. Azamuku ne partage jamais pleinement son idéal."
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa",
+      "importance": 9.1,
+      "description": "Complice des purges, interlocuteur idéologique et partenaire d'un échange de compétences. Nobuhisa l'aide à se sociabiliser ; l'humiliation de Yūhei et le danger créé dans leur demeure brisent cette confiance."
+    },
+    {
+      "target": "miwaku-law",
+      "name": "Miwaku Law",
+      "importance": 8.8,
+      "description": "Élève de quatorze ans dont il reconnaît la détermination. Il veut l'affranchir de sa vengeance, mais soumet sa survie à des épreuves extrêmes, puis demande à Kagero de veiller sur lui."
+    },
+    {
+      "target": "miwaku-soshi",
+      "name": "Miwaku Soshi",
+      "importance": 8.6,
+      "description": "Alliée des opérations et de la réforme de Kumo ; confiance mutuelle qui se construit au combat et au contact de Yomei. Elle promet de poursuivre leur travail et souhaite le revoir à son retour."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 8.5,
+      "description": "Empereur auquel le sujet 4 voue initialement son existence. Il dispose auprès de lui d'une liberté inhabituelle et lui rend compte des menaces internes. Son abandon de Kumo rompt finalement cet engagement."
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 8,
+      "description": "Cible de l'infiltration des cartels, à la fois organisateur admiré et incarnation de la marchandisation des Miwaku. Le désaccord devient public lors de la réunion de concentration de la pègre."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 7.9,
+      "description": "Impératrice et cheffe des armées qui reconnaît ses services puis lui confie la mission extérieure. Il refuse son offre d'accompagnement ; il révèle ensuite son mandat à Miyamoto."
+    },
+    {
+      "target": "hattori-takai",
+      "name": "Hattori Takai",
+      "importance": 7.8,
+      "description": "Jeune Hattori qu'il recrute pour sa réflexion, sa discrétion et son mérite plutôt que sa naissance. La confiance se construit lors de deux conversations et se concrétise dans l'unité de Yomei."
+    },
+    {
+      "target": "kenketsu-miyamoto",
+      "name": "Kenketsu Miyamoto",
+      "importance": 7.7,
+      "description": "Général Kenketsu qui le défait malgré son pouvoir destructeur ; son hostilité à Kumo est aggravée par les aveux d'Azamuku."
+    },
+    {
+      "target": "hattori-yuhei",
+      "name": "Hattori Yūhei",
+      "importance": 7.6,
+      "description": "Maître et frère adoptif de Nobuhisa. Azamuku provoque et humilie l'homme qu'il juge insuffisamment préparé, au prix d'une rupture avec son partenaire."
+    },
+    {
+      "target": "hattori-yomei",
+      "name": "Hattori Yomei",
+      "importance": 7.4,
+      "description": "Interlocuteur du renseignement et responsable de l'unité de la nouvelle lune. Il lui demande de sélectionner des recrues, puis dirige leur infiltration."
+    },
+    {
+      "target": "hattori-hotaru",
+      "name": "Hattori Hotaru",
+      "importance": 7.3,
+      "description": "Fugueur qu'il ramène de force, mais dont il conteste les mauvais traitements familiaux. Leurs discussions sur le son et la liberté dépassent ensuite le mandat initial."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 6.9,
+      "description": "Il enquête sur son départ avec Kuraso, accepte ses explications et ne l'oblige pas à rentrer. Elle est aussi l'amie dont il exige le nom à Law."
+    },
+    {
+      "target": "miwaku-shindo",
+      "name": "Miwaku Shindō",
+      "importance": 6.7,
+      "description": "Jeune utilisateur du son recruté pour ses capacités d'observation ; il accepte la perspective d'un apprentissage."
+    },
+    {
+      "target": "kaguya-hayate",
+      "name": "Kaguya Hayate",
+      "importance": 6.7,
+      "description": "Garde du corps recruté après une confrontation où sa force physique lui vaut le respect de l'espion."
+    },
+    {
+      "target": "sekken-ran",
+      "name": "Sekken Ran",
+      "importance": 6.6,
+      "description": "Troisième expérience d'Akuma, interlocutrice de Valek sur la liberté et le conditionnement ; elle participe à son isolement dans le laboratoire."
+    },
+    {
+      "target": "kaguya-kyota",
+      "name": "Kaguya Kyōta",
+      "importance": 6.1,
+      "description": "Délégué des Kaguya dont il écoute les doléances et les avertissements. Leurs visions de la force s'opposent."
+    },
+    {
+      "target": "gaikotsu-kioko",
+      "name": "Gaikotsu Kioko",
+      "importance": 6,
+      "description": "Prisonnière interrogée sur les violences subies par Law, dont les réponses évasives ne satisfont pas Azamuku."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 6,
+      "description": "Intendante dont il veut éclaircir la responsabilité dans le sort de Law. Il propose même de le libérer de sa vengeance en la supprimant ; rien n'atteste l'exécution de ce projet."
+    },
+    {
+      "target": "shinayaka-ayaki",
+      "name": "Shinayaka Ayaki",
+      "importance": 5.2,
+      "description": "Échange tendu sur le quartier Shinayaka et les habitudes de son clan."
+    },
+    {
+      "target": "miwaku-iwata",
+      "name": "Miwaku Iwata",
+      "importance": 5.3,
+      "description": "Elle participe à la protection des civils lors de l'intervention contre Hotaru ; ils se retrouvent lors de la réunion de Raiko."
+    },
+    {
+      "target": "hattori-kuraso",
+      "name": "Hattori Kuraso",
+      "importance": 5,
+      "description": "Son intervention auprès de Kazuko et sa sœur déclenche une enquête ; Azamuku ne dispose pas initialement de toutes ses motivations."
+    },
+    {
+      "target": "hattori-saikopasu",
+      "name": "Hattori Saikopasu",
+      "importance": 4.8,
+      "description": "Spécialiste médical qu'il souhaite faire collaborer avec Kagero."
+    },
+    {
+      "target": "kenketsu-sekushi",
+      "name": "Kenketsu Sekushi",
+      "importance": 4.1,
+      "description": "Intervient auprès de Miyamoto après le sauvetage d'Azamuku par Akuma ; aucun échange personnel durable n'est attesté."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Clan et attaches choisies",
+      "targets": [
+        "miwaku-kagero",
+        "miwaku-nobuhisa",
+        "miwaku-law",
+        "miwaku-soshi",
+        "miwaku-raiko",
+        "miwaku-kazuko",
+        "miwaku-shindo",
+        "miwaku-iwata"
+      ]
+    },
+    {
+      "label": "Ancien Empire Hattori",
+      "targets": [
+        "hattori-masashi",
+        "hattori-shizuka",
+        "hattori-takai",
+        "hattori-yuhei",
+        "hattori-yomei",
+        "hattori-hotaru",
+        "hattori-hidemi",
+        "hattori-kuraso",
+        "hattori-saikopasu"
+      ]
+    },
+    {
+      "label": "Autres clans",
+      "targets": [
+        "kaguya-hayate",
+        "kaguya-kyota",
+        "gaikotsu-kioko",
+        "shinayaka-ayaki"
+      ]
+    },
+    {
+      "label": "Mission extérieure et rupture",
+      "targets": [
+        "uzumaki-akuma",
+        "kenketsu-miyamoto",
+        "sekken-ran",
+        "kenketsu-sekushi"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -5,
+      "values": {
+        "Miwaku Kagero": 9.6,
+        "Hattori Masashi": 8.5,
+        "Miwaku Raiko": 8,
+        "Miwaku Kazuko": 6.9,
+        "Hattori Kuraso": 5
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -5,
+      "values": {
+        "Miwaku Nobuhisa": 9.1,
+        "Miwaku Soshi": 8.6,
+        "Hattori Masashi": 8.5,
+        "Hattori Takai": 7.8,
+        "Hattori Yūhei": 7.6,
+        "Hattori Yomei": 7.4,
+        "Miwaku Shindō": 6.7,
+        "Kaguya Kyōta": 6.1,
+        "Gaikotsu Kioko": 6,
+        "Hattori Hidemi": 6,
+        "Shinayaka Ayaki": 5.2
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "values": {
+        "Miwaku Kagero": 9.6,
+        "Miwaku Nobuhisa": 9.1,
+        "Miwaku Law": 8.8,
+        "Miwaku Soshi": 8.6,
+        "Hattori Masashi": 8.5,
+        "Hattori Takai": 7.8,
+        "Hattori Yomei": 7.4,
+        "Miwaku Kazuko": 6.9,
+        "Kaguya Hayate": 6.7,
+        "Kaguya Kyōta": 6.1,
+        "Gaikotsu Kioko": 6,
+        "Hattori Hidemi": 6,
+        "Hattori Saikopasu": 4.8
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -5,
+      "values": {
+        "Miwaku Kagero": 9.6,
+        "Miwaku Nobuhisa": 9.1,
+        "Miwaku Law": 8.8,
+        "Hattori Masashi": 8.5,
+        "Miwaku Raiko": 8,
+        "Hattori Yūhei": 7.6,
+        "Hattori Hotaru": 7.3,
+        "Gaikotsu Kioko": 6,
+        "Hattori Hidemi": 6,
+        "Miwaku Iwata": 5.3
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": -5,
+      "values": {
+        "Uzumaki Akuma": 9.5,
+        "Miwaku Soshi": 8.6,
+        "Miwaku Raiko": 8,
+        "Hattori Shizuka": 7.9,
+        "Kenketsu Miyamoto": 7.7,
+        "Kenketsu Sekushi": 4.1
+      }
+    },
+    {
+      "era": "VI",
+      "values": {
+        "Uzumaki Akuma": 9.5,
+        "Hattori Masashi": 8.5,
+        "Sekken Ran": 6.6
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "miwaku-kagero",
+      "label": "Kagero",
+      "category": "Amour",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "uzumaki-akuma",
+      "label": "Akuma",
+      "category": "Antagonisme",
+      "x": 427.5,
+      "y": 105.1442841485013
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "label": "Nobuhisa",
+      "category": "Compagnonnage",
+      "x": 513.5159698893431,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "miwaku-law",
+      "label": "Law",
+      "category": "Mentorat",
+      "x": 545,
+      "y": 300
+    },
+    {
+      "target": "miwaku-soshi",
+      "label": "Soshi",
+      "category": "Compagnonnage",
+      "x": 513.5159698893431,
+      "y": 412.49999999999994
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Hiérarchie",
+      "x": 427.5,
+      "y": 494.8557158514987
+    },
+    {
+      "target": "miwaku-raiko",
+      "label": "Raiko",
+      "category": "Rivalité",
+      "x": 310.00000000000006,
+      "y": 525
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Hiérarchie",
+      "x": 192.50000000000006,
+      "y": 494.85571585149876
+    },
+    {
+      "target": "hattori-takai",
+      "label": "Takai",
+      "category": "Compagnonnage",
+      "x": 106.48403011065699,
+      "y": 412.5000000000001
+    },
+    {
+      "target": "kenketsu-miyamoto",
+      "label": "Miyamoto",
+      "category": "Antagonisme",
+      "x": 75,
+      "y": 300.00000000000006
+    },
+    {
+      "target": "hattori-yuhei",
+      "label": "Yūhei",
+      "category": "Rivalité",
+      "x": 106.48403011065693,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "hattori-yomei",
+      "label": "Yomei",
+      "category": "Hiérarchie",
+      "x": 192.4999999999999,
+      "y": 105.14428414850136
+    }
+  ]
+}
