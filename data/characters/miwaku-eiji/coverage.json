@@ -8,7 +8,7 @@
   "exportErrors": 0,
   "indexAnchorsMissing": [],
   "exportedAt": "2026-12-08T19:26:57.243Z",
-  "scope": "Les deux identifiants de sujets de l'index individuel /topics/1720 présent dans le fichier correspondent exactement aux deux sujets exportés. Lecture intégrale des dix interventions, dont six d'Eiji ; deux entrées vides de prévisualisation exclues. Aucune erreur signalée. Index live et topic 1337 non vérifiés indépendamment. Datation autour de l'an 0 recoupée avec la référence 3522 de Kazuko et la période de guerre de Law ; 3484 précède logiquement l'entretien, sans date absolue explicite. Âge de 25 ans en flashback, taille et poids tirés des profils intégrés aux messages. Nindō, âge actuel et statut ultérieur inconnus. Trois techniques déclarées dans msg37625.",
+  "scope": "Les deux identifiants de sujets de l'index individuel /topics/1720 présent dans le fichier correspondent exactement aux deux sujets exportés. Lecture intégrale des dix interventions, dont six d'Eiji ; deux entrées vides de prévisualisation exclues. Aucune erreur signalée. Index live et topic 1337 non vérifiés indépendamment. Datation autour de l'an 0 recoupée avec la référence 3522 de Kazuko et la période de guerre de Law ; 3484 précède logiquement l'entretien, sans date absolue explicite. Âge de 25 ans en flashback, taille et poids tirés des profils intégrés aux messages. Âge actuel de 33 ans, taille 175 cm et poids 75 kg confirmés par la capture de profil transmise le 8 décembre. L'écart de huit ans avec l'âge de 25 ans des deux scènes concorde avec l'an 0, sans fixer leur date exacte. Nindō et affiliation ultérieure inconnus. Nouvelle lecture intégrale des dix interventions lors de la relecture. Trois techniques déclarées dans msg37625.",
   "audit": [
     {
       "id": "3484",
@@ -30,7 +30,7 @@
       "messages": 8,
       "ownMessages": 3,
       "exportErrors": 0,
-      "contribution": "Kazuko consulte Eiji au sujet de Law, amené par le Limier. Eiji a stabilisé son état et révèle l'infection au chef de clan en privé. Kazuko le valorise et l'invite au conseil. Dilemme sanitaire et hypothèse militaire ; décision reportée."
+      "contribution": "Kazuko consulte Eiji au sujet de Law, amené par le Limier. Eiji a stabilisé son état et révèle l'infection au chef de clan en privé. Kazuko le valorise et l'invite au conseil. Dilemme sanitaire et hypothèse militaire ; décision reportée. Kazuko demande aussi des alertes sur les besoins et la fiabilité des membres, envisage un rapprochement avec ses visions, veut faire l'éloge d'Eiji devant le conseil et craint la destination d'une éventuelle arme."
     }
   ]
 }

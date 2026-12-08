@@ -4,7 +4,7 @@ Miwaku Eiji est un médecin de Kumo qui exerce dans sa propre demeure durant la 
 
 L'apparition d'une maladie fongique grave chez plusieurs membres du clan Miwaku le conduit à enquêter sur une sortie clandestine vers les sources de Yu. Il obtient les confidences des malades en invoquant leur appartenance commune et son rôle de médecin. La crainte des représailles Hattori transforme néanmoins cette enquête en problème politique.
 
-Lorsqu'il reçoit l'Okasan Miwaku Kazuko, venue s'inquiéter de Law, Eiji lui expose le dilemme posé par l'infection. Il doit concilier le secours des malades, la sécurité du clan et les contraintes de déplacement imposées par Kumo. Il envisage aussi une application militaire de ses recherches, révélant une conception ambivalente du savoir médical. Kazuko reconnaît ses compétences et l'invite au conseil du clan, sans trancher la question de l'expédition. Le devenir de cette recherche demeure inconnu.
+Lorsqu'il reçoit l'Okasan Miwaku Kazuko, venue s'inquiéter de Law, Eiji lui expose le dilemme posé par l'infection. Il doit concilier le secours des malades, la sécurité du clan et les contraintes de déplacement imposées par Kumo. Il envisage aussi une application militaire de ses recherches, révélant une conception ambivalente du savoir médical. Kazuko reconnaît ses compétences, l'invite au conseil du clan et lui demande de l'avertir des difficultés qu'il observe parmi les siens, sans trancher la question de l'expédition. Le devenir de cette recherche demeure inconnu.
 
 ## Biographie
 
@@ -16,25 +16,25 @@ Autour de l'an 0, alors que la guerre mobilise une partie des médecins de Kumo,
 
 #### Le mystère des sources de Yu
 
-L'absence de nombreux soignants partis au front alourdit le travail d'Eiji. Sa modeste demeure tient lieu de cabinet et reçoit aussi bien les blessures ordinaires que les infections. Reconnaissable à sa perruque argentée et à ses lunettes rondes, il étudie l'anatomie entre les consultations, avec l'ambition de faire de sa discipline un art.
+L'absence de nombreux soignants partis au front alourdit le travail d'Eiji. Les médecins les plus jeunes ou jugés insuffisamment expérimentés assurent l'essentiel des soins au village. Rien ne précise cependant pour quelle raison Eiji lui-même n'a pas été envoyé au front. Sa modeste demeure tient lieu de cabinet et reçoit aussi bien les blessures ordinaires que les infections. Reconnaissable à sa perruque argentée et à ses lunettes rondes, il étudie l'anatomie entre les consultations, avec l'ambition de faire de sa discipline un art.
 
 Plusieurs Miwaku alités présentent simultanément une toux grasse, de la fièvre, des saignements et des difficultés respiratoires. Eiji examine les patients grâce à son chakra, ne décèle ni fracture ni lésion et s'intéresse aux circonstances communes de leur maladie. Il demande quand ils ont obtenu leur dernière autorisation de quitter Kumo. Les malades hésitent : révéler leur déplacement interdit pourrait leur coûter la vie. Il leur promet de garder le secret et fait valoir leur intérêt à lui parler, en les rappelant au danger que représente leur silence.
 
 L'un des malades mentionne d'anciens tunnels, malgré l'opposition d'un autre. Eiji obtient finalement la mention des sources de Yu et d'une végétation inhabituelle. Il s'interroge sur les circonstances de l'exposition ; ses patients nient avoir consommé des champignons ou s'être baignés. L'origine exacte de l'infection reste incertaine, même si le médecin privilégie l'hypothèse fongique.
 
-Il recueille également le récit du chemin emprunté et exprime son intention de se rendre sur place. Sa narration révèle cependant qu'il songe à porter l'information à un Hattori compétent, alors même qu'il a promis aux patients de ne rien révéler. Il prescrit en attendant un traitement destiné à soulager leur toux, sans prétendre avoir découvert un remède définitif. L'intérêt pour le cas scientifique et le souhait de guérir coexistent déjà dans ses motivations. [De l’art de la médecine [Libre]](#rp-3484)
+Les sources de Yu étant éloignées de Kumo, Eiji est surpris par l'ampleur du déplacement. Il obtient des malades les indications sur leur chemin clandestin et envisage d'emprunter ce même passage pour rechercher l'origine du mal. Sa narration révèle cependant qu'il songe à porter l'information à un Hattori compétent, alors même qu'il a promis aux patients de ne rien révéler. Il prescrit en attendant un traitement destiné à soulager leur toux, sans prétendre avoir découvert un remède définitif. L'intérêt pour le cas scientifique et le souhait de guérir coexistent déjà dans ses motivations. [De l’art de la médecine](#rp-3484)
 
 #### De la consultation de Law au conseil du clan
 
 Kazuko se présente au cabinet afin de s'enquérir de Law. Eiji termine d'abord l'examen du patient dont il s'occupe, puis accueille l'Okasan. Il soupçonne intérieurement celle-ci de favoriser Law, alors que d'autres Miwaku ont également besoin d'elle. Sa réaction ne suffit pas à démontrer un favoritisme réel : Kazuko remarque bientôt l'ensemble des malades et s'inquiète de leur situation.
 
-Le médecin rapporte que Law a été amené dans un état critique par Hattori Hiroo, dit le Limier, lui-même blessé. Ce dernier l'a sommé de travailler sans poser de questions. Les dossiers d'Eiji font état de contusions, de plaies ouvertes et d'une réserve de chakra très affaiblie. Il estime que des soins antérieurs ont probablement contribué à la survie de Law. Eiji s'est appliqué à le soigner, également encouragé par les menaces du Limier. Il annonce à Kazuko que ses jours ne sont plus en danger, tout en recommandant le repos. Elle décide de ne pas troubler sa convalescence.
+Le médecin rapporte que Law a été amené dans un état critique par Hattori Hiroo, dit le Limier, lui-même blessé. Ce dernier l'a sommé de travailler sans poser de questions. Les dossiers d'Eiji font état de contusions, de plaies ouvertes et d'une réserve de chakra très affaiblie. Il estime que des soins antérieurs ont probablement contribué à la survie de Law. Eiji s'est appliqué à le soigner, également encouragé par les menaces du Limier. Il annonce à Kazuko que ses jours ne sont plus en danger, tout en recommandant le repos. Elle décide de ne pas troubler sa convalescence. L'état de Law, blessé avant même son arrivée sur le champ de bataille, renforce ses inquiétudes à la suite de ses échanges avec la Prêtresse et des avertissements d'Asae. La découverte des autres malades l'amène à demander à Eiji de lui signaler ses besoins et ses doutes sur la fiabilité des membres du clan.
 
 Interrogé sur les autres malades, Eiji conduit Kazuko dans une pièce séparée. Il lui apprend que plusieurs Miwaku ont succombé à une infection fongique contractée hors de Kumo et qu'il parvient tout juste à maintenir les survivants. Il présente sa position comme délicate, tout en sachant qu'il maîtrise la manière dont il expose le problème. Il lui faut une autorisation de sortie et une escorte pour poursuivre ses recherches, ce qui suppose d'en parler aux Hattori.
 
-Kazuko souhaite soumettre la décision au conseil du clan, plutôt que d'envoyer d'autres hommes au-devant du danger sans consultation. Eiji affecte la modestie d'un simple médecin ; elle lui répond que ses connaissances sont rares et précieuses, et qu'il a toute sa place à l'assemblée. Elle ne paraît pas percevoir la part calculée de sa modestie.
+Kazuko se demande si cette infection pourrait correspondre à l'un des maléfices entrevus dans ses visions. Cette interprétation lui appartient et ne constitue pas un diagnostic. Elle souhaite soumettre la décision au conseil du clan, plutôt que d'envoyer d'autres hommes au-devant du danger sans consultation. Elle se sent coupable de n'avoir pas agi plus tôt et compte mettre en valeur les compétences d'Eiji devant les autres membres, en présence de la Prêtresse. Eiji affecte la modestie d'un simple médecin ; elle lui répond que ses connaissances sont rares et précieuses, et qu'il a toute sa place à l'assemblée. Elle ne paraît pas percevoir la part calculée de sa modestie.
 
-Le médecin formule alors le dilemme : renoncer à retourner sur les lieux protégerait d'autres Miwaku du danger qu'il y associe, mais condamnerait, selon lui, ceux qui sont déjà atteints. Il envisage également de transformer cette découverte en arme dans le contexte de la guerre. Cette idée reste une hypothèse, non une réalisation. Kazuko, préoccupée par l'usage que de telles armes pourraient recevoir, ne l'approuve pas sur-le-champ. Elle reporte la décision au lendemain, à la maison de théâtre, et promet de tenir compte de sa demande. Eiji s'engage à présenter précisément les éléments dont il dispose. Leur entretien se termine avant qu'une solution ne soit arrêtée. [Médecine et allergie](#rp-3522)
+Le médecin formule alors le dilemme : renoncer à retourner sur les lieux protégerait d'autres Miwaku du danger qu'il y associe, mais condamnerait, selon lui, ceux qui sont déjà atteints. Il envisage également de transformer cette découverte en arme dans le contexte de la guerre. Cette idée reste une hypothèse, non une réalisation. Kazuko, préoccupée à la fois par les conflits internes qu'une décision précipitée pourrait susciter et par le risque que de telles armes tombent entre de mauvaises mains à Kumo, ne l'approuve pas sur-le-champ. Elle reporte la décision au lendemain, à la maison de théâtre, et promet de tenir compte de sa demande. Eiji s'engage à présenter précisément les éléments dont il dispose. Leur entretien se termine avant qu'une solution ne soit arrêtée. [Médecine et allergie](#rp-3522)
 
 ## Personnalité
 
@@ -104,7 +104,7 @@ Hiroo confie Law au médecin et lui impose de le remettre sur pied. Eiji décrit
 
 ### Les malades du clan
 
-Les patients anonymes se trouvent dans une situation de double vulnérabilité : leur santé se dégrade et leur sortie interdite les expose à des sanctions. Eiji obtient leur confiance grâce à son statut de médecin et à leur identité commune. Leur hésitation et leurs aveux permettent à la fois de faire progresser son enquête et de mettre à l'épreuve le secret qu'il leur promet. Leur guérison n'est pas établie. [De l’art de la médecine [Libre]](#rp-3484)
+Les patients anonymes se trouvent dans une situation de double vulnérabilité : leur santé se dégrade et leur sortie interdite les expose à des sanctions. Eiji obtient leur confiance grâce à son statut de médecin et à leur identité commune. Leur hésitation et leurs aveux permettent à la fois de faire progresser son enquête et de mettre à l'épreuve le secret qu'il leur promet. Leur guérison n'est pas établie. [De l’art de la médecine](#rp-3484)
 
 [[viz:relation-importance]]
 [[viz:relations]]
@@ -123,7 +123,7 @@ Ses traitements symptomatiques ne constituent pas une guérison de la maladie fo
 
 Miwaku Eiji appartient au clan Miwaku et exerce la médecine à Kumo, sous la domination de l'ancien Empire Hattori à l'approche du Kakusei. Il est sans grade shinobi connu et assure des soins au village tandis que la guerre mobilise les médecins du front. Il ne reçoit pas de titre politique : Kazuko l'invite à participer au conseil en raison de son expertise médicale.
 
-Il n'est pas établi qu'il ait quitté Kumo, rejoint une autre faction ou intégré le royaume après le Kakusei. Son statut ultérieur reste inconnu.
+Il n'est pas établi qu'il ait quitté Kumo, rejoint une autre faction ou intégré le royaume après le Kakusei. À l'an 8, il est âgé de 33 ans ; son lieu de vie, ses fonctions et son appartenance après le Kakusei restent inconnus.
 
 ## Symbolisme et construction narrative
 
@@ -149,7 +149,7 @@ Son importance tient au regard particulier qu'il apporte sur ces tensions. L'inf
 
 Le diagnostic définitif de l'infection, le devenir des malades et l'éventuelle expédition aux sources de Yu demeurent inconnus. Kazuko prévoit une réunion à la maison de théâtre pour examiner le dilemme et les demandes du médecin. L'accord de la cheffe, la participation effective d'Eiji à cette réunion et l'autorisation des Hattori ne sont pas établis par ses apparitions.
 
-La tension entre les confidences des malades et l'intention de consulter une autorité Hattori demeure entière. L'usage militaire envisagé n'a pas dépassé le stade d'une hypothèse. Aucun décès ou changement d'allégeance ultérieur d'Eiji n'est établi.
+La tension entre les confidences des malades et l'intention de consulter une autorité Hattori demeure entière. L'usage militaire envisagé n'a pas dépassé le stade d'une hypothèse. Eiji a 33 ans à l'an 8, mais les événements intervenus depuis ses consultations à 25 ans restent inconnus.
 
 ## Conclusion
 

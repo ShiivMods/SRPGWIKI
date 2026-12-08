@@ -4,7 +4,7 @@
       "target": "miwaku-kazuko",
       "name": "Miwaku Kazuko",
       "importance": 9,
-      "description": "Okasan qui reconnaît son expertise et l'invite au conseil. Il expose le dilemme médical, mais conserve un jugement privé sur elle et ne lui révèle pas toutes les confidences des patients."
+      "description": "Okasan qui reconnaît son expertise, l'invite au conseil et lui demande de l'avertir de ses besoins et de ses doutes sur les membres du clan. Elle souhaite valoriser son savoir ; Eiji garde ses réserves privées et ne lui révèle pas toutes les confidences des malades."
     },
     {
       "target": "miwaku-law",
@@ -28,7 +28,7 @@
       ]
     },
     {
-      "label": "Autorité Hattori",
+      "label": "Ancien Empire Hattori",
       "targets": [
         "hattori-hiroo"
       ]
