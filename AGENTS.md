@@ -96,3 +96,21 @@ Sur dev, avant ce fichier : trois commits d'avance sur main. Contrôle structure
 - Avant chaque merge vers main, proposer à l'auteur les annonces nouvelles ou modifiées, et obtenir sa validation explicite de la sélection et des formulations. Ne pas annoncer une fiche comme validée si elle ne l'est pas.
 - Alimenter manuellement `data/news.json` sur dev (date réelle de modification, titre, description courte et lien interne facultatif). Pour une même date, placer les plus récentes en premier. Le site affiche au maximum les cinq dernières entrées. Conserver les annonces précédentes tant qu'elles sont pertinentes ; aucune obligation d'en ajouter à chaque merge.
 - Les annonces préparées sur dev sont des propositions tant qu'elles n'ont pas été approuvées pour main.
+
+## 10. Registre des illustrations de personnages
+Les illustrations panoramiques (bannières) sont distinctes des avatars et mini-avatars. Avant de proposer une nouvelle illustration, consulter ce registre et vérifier les fichiers dans `assets/banners/`. Ne pas remplacer une illustration validée sans demande explicite de l'auteur.
+
+- Format de référence : panoramique 3:1, WebP de préférence, nommé selon l'identifiant canonique du personnage (`assets/banners/<slug>.webp`). Le générateur détecte automatiquement le fichier.
+- Mettre à jour ce registre à chaque nouvelle illustration validée. Distinguer une illustration validée en attente de dépôt d'un fichier effectivement présent dans le dépôt. La présence sur dev ne signifie pas que l'illustration est déjà en production.
+
+État constaté sur dev le 10 décembre 2026 : sept bannières présentes dans les assets.
+
+| Personnage | Fichier | État |
+| --- | --- | --- |
+| Gaikotsu Akiko | `gaikotsu-akiko.webp` | Présente sur dev |
+| Hattori Masashi | `hattori-masashi.webp` | Présente sur dev |
+| Kitto Kyoko | `kitto-kyoko.webp` | Présente sur dev |
+| Miwaku Kazuko | `miwaku-kazuko.webp` | Présente sur dev |
+| Miwaku Kohana | `miwaku-kohana.webp` | Présente sur dev |
+| Red Monkey | `red-monkey.webp` | Présente sur dev |
+| Uzumaki Miyuka | `uzumaki-miyuka.webp` | Présente sur dev |
