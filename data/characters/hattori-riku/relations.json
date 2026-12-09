@@ -1,0 +1,239 @@
+{
+  "links": [
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 10,
+      "description": "Grande sœur et modèle militaire initial. Son rejet nourrit la crise identitaire et la première chanson de Riku. La réussite permet un rapprochement et des gestes de soin, mais Hidemi exprime encore une certaine distance ; l'affection est inégalement formulée."
+    },
+    {
+      "target": "hattori-yuhei",
+      "name": "Hattori Yūhei",
+      "importance": 9.6,
+      "description": "Partenaire d'entraînement dans l'enfance, il lui explique que rendre heureux compte aussi. Plus tard, il assiste à la fête impériale comme garde et contribue à la sauver avec Nobuhisa. Le rapprochement entre les deux scènes donne une portée symbolique à son intervention, sans établir de relation amoureuse."
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa",
+      "importance": 9.1,
+      "description": "Admirateur enthousiaste et proche qui cherche Riku pendant sa disparition puis intervient aux côtés de Yūhei. Sa détermination dépasse une simple relation entre artiste et spectateur."
+    },
+    {
+      "target": "hattori-hosoroshi",
+      "name": "Hattori Hosoroshi",
+      "importance": 9.8,
+      "description": "Ravisseur qui vise son autonomie et sa réussite malgré l'absence de don héréditaire. Elle refuse de reconnaître l'identité qu'il tente de lui imposer. Il est tué par Yūhei au cours du secours."
+    },
+    {
+      "target": "mai-groove-heaven",
+      "name": "Mai (Groove Heaven)",
+      "importance": 8.8,
+      "description": "Danseuse Miwaku du groupe, partenaire de fête et complice artistique. Riku admire son talent et partage avec elle l'enthousiasme pour Sorana. Aucun lien établi avec Gaikotsu Mai, personnage distinct."
+    },
+    {
+      "target": "hitomi-groove-heaven",
+      "name": "Hitomi (Groove Heaven)",
+      "importance": 8.1,
+      "description": "Chanteuse du groupe, réservée et moins portée sur les fêtes ; sa voix avait profondément touché Riku. Elle désapprouve l'arrivée de Sorana. Les désaccords ne mettent pas fin à leur collaboration."
+    },
+    {
+      "target": "miwaku-sorana",
+      "name": "Miwaku Sorana",
+      "importance": 8.6,
+      "description": "Admiratrice et violoniste dont la voix retient l'attention de Riku. Elle rejoint Groove Heaven malgré les réserves d'Hitomi et fait ses débuts lors de la fête impériale. Son suivi insistant est relaté de son point de vue."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 8.4,
+      "description": "Élève d'Hidemi accueillie au foyer. Elles échangent leurs danses et Riku lui propose une place dans son équipe, qu'elle décline. Riku favorise un moment de convivialité entre Kazuko et Hidemi."
+    },
+    {
+      "target": "miwaku-kagero",
+      "name": "Miwaku Kagero",
+      "importance": 8.5,
+      "description": "Remplaçante de Mami, danseuse et mère de famille. Riku valorise son talent et l'encourage à participer à la fête impériale ; Kagero y trouve une inspiration pour ses propres projets culturels."
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 8.2,
+      "description": "Investisseur dont les scènes ont aidé le groupe à débuter. Ils échangent sur le développement artistique, les projets internationaux et le voguing. Raiko voit son succès comme un investissement lucratif ; Riku reconnaît sa contribution."
+    },
+    {
+      "target": "mami-groove-heaven",
+      "name": "Mami",
+      "importance": 6.4,
+      "description": "Danseuse blessée au genou, remplacée par Kagero. Riku envisage de la soutenir et de l'aider à trouver une autre activité artistique ; les démarches ultérieures ne sont pas montrées."
+    },
+    {
+      "target": "hattori-kuraso",
+      "name": "Hattori Kuraso",
+      "importance": 5.2,
+      "description": "Admirateur venu incognito pour une rencontre annulée de fait par l'agression de Riku. Il quitte la salle sans connaître ce qui lui est arrivé. Ils ne se rencontrent pas dans la scène."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille, proches et captivité",
+      "targets": [
+        "hattori-hidemi",
+        "hattori-yuhei",
+        "miwaku-nobuhisa",
+        "hattori-hosoroshi"
+      ]
+    },
+    {
+      "label": "Groove Heaven et collaborations",
+      "targets": [
+        "mai-groove-heaven",
+        "hitomi-groove-heaven",
+        "miwaku-sorana",
+        "miwaku-kazuko",
+        "miwaku-kagero",
+        "miwaku-raiko",
+        "mami-groove-heaven"
+      ]
+    },
+    {
+      "label": "Admirateurs",
+      "targets": [
+        "hattori-kuraso"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -25,
+      "values": {
+        "Hattori Hidemi": 10,
+        "Hattori Yūhei": 9.6
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -6,
+      "values": {
+        "Hattori Hidemi": 10,
+        "Mai (Groove Heaven)": 8.8,
+        "Hitomi (Groove Heaven)": 8.1,
+        "Miwaku Kazuko": 8.4,
+        "Miwaku Raiko": 8.2
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "values": {
+        "Hattori Hidemi": 10,
+        "Hattori Yūhei": 9.6,
+        "Miwaku Nobuhisa": 9.1,
+        "Mai (Groove Heaven)": 8.8,
+        "Hitomi (Groove Heaven)": 8.1,
+        "Miwaku Sorana": 8.6,
+        "Miwaku Kagero": 8.5,
+        "Miwaku Raiko": 8.2,
+        "Mami": 6.4
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -5,
+      "values": {
+        "Hattori Yūhei": 9.6,
+        "Miwaku Nobuhisa": 9.1,
+        "Hattori Hosoroshi": 9.8,
+        "Mai (Groove Heaven)": 8.8,
+        "Hitomi (Groove Heaven)": 8.1,
+        "Hattori Kuraso": 5.2
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Famille",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "hattori-yuhei",
+      "label": "Yūhei",
+      "category": "Amitié et secours",
+      "x": 427.5,
+      "y": 105.1442841485013
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "label": "Nobuhisa",
+      "category": "Amitié et secours",
+      "x": 513.5159698893431,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "hattori-hosoroshi",
+      "label": "Hosoroshi",
+      "category": "Antagonisme",
+      "x": 545,
+      "y": 300
+    },
+    {
+      "target": "mai-groove-heaven",
+      "label": "Mai",
+      "category": "Collaboration",
+      "x": 513.5159698893431,
+      "y": 412.49999999999994
+    },
+    {
+      "target": "hitomi-groove-heaven",
+      "label": "Heaven)",
+      "category": "Collaboration",
+      "x": 427.5,
+      "y": 494.8557158514987
+    },
+    {
+      "target": "miwaku-sorana",
+      "label": "Sorana",
+      "category": "Mentorat artistique",
+      "x": 310.00000000000006,
+      "y": 525
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Amitié",
+      "x": 192.50000000000006,
+      "y": 494.85571585149876
+    },
+    {
+      "target": "miwaku-kagero",
+      "label": "Kagero",
+      "category": "Collaboration",
+      "x": 106.48403011065699,
+      "y": 412.5000000000001
+    },
+    {
+      "target": "miwaku-raiko",
+      "label": "Raiko",
+      "category": "Mécénat",
+      "x": 75,
+      "y": 300.00000000000006
+    },
+    {
+      "target": "mami-groove-heaven",
+      "label": "Mami",
+      "category": "Collaboration",
+      "x": 106.48403011065693,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "hattori-kuraso",
+      "label": "Kuraso",
+      "category": "Admiration à distance",
+      "x": 192.4999999999999,
+      "y": 105.14428414850136
+    }
+  ]
+}

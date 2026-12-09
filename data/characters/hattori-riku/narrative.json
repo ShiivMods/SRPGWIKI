@@ -1,0 +1,144 @@
+{
+  "scores": {
+    "Construction du personnage": 8.6,
+    "Cohérence psychologique": 8.7,
+    "Évolution idéologique": 7.8,
+    "Profondeur psychologique": 8.4,
+    "Qualité des relations": 8.8,
+    "Complexité morale": 7.9,
+    "Originalité": 9.2,
+    "Symbolisme": 8.9,
+    "Qualité d’écriture": 7.6,
+    "Intégration au lore": 8.7,
+    "Impact narratif": 8.2,
+    "Construction de l’arc narratif à ce jour": 8.5
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Être utile autrement",
+      "period": "Vers l'an -25, enfance",
+      "description": "La vocation militaire se heurte à l'absence de maîtrise du chakra. La rencontre avec Yūhei met en question la définition de la valeur individuelle au sein de Kumo.",
+      "rps": 1
+    },
+    {
+      "id": "II",
+      "label": "Une reconnaissance conquise par les arts",
+      "period": "Vers l'an -6",
+      "description": "La réussite du groupe et la réconciliation partielle avec Hidemi offrent à Riku une identité propre. Son ouverture aux Miwaku prend une forme concrète dans les relations et le travail.",
+      "rps": 2
+    },
+    {
+      "id": "III",
+      "label": "Faire briller les autres",
+      "period": "Vers l'an -5",
+      "description": "Les collaborations avec Kagero et Sorana culminent dans la fête impériale. La carrière devient un moyen de reconnaissance collective tout en exposant Riku aux contraintes de la célébrité.",
+      "rps": 3
+    },
+    {
+      "id": "IV",
+      "label": "Quand l'admiration devient possession",
+      "period": "Vers l'an -5",
+      "description": "Les agressions puis l'enlèvement mettent en péril la liberté que Riku a construite. Sa résistance et l'intervention de ses proches réactivent le thème de la valeur d'une civile.",
+      "rps": 3
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -25,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 10,
+        "Autonomie": 4,
+        "Confiance sociale": 7,
+        "Persévérance": 9,
+        "Attachement": 9,
+        "Vulnérabilité ressentie": 7
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -6,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 8,
+        "Autonomie": 8,
+        "Confiance sociale": 9,
+        "Persévérance": 8,
+        "Attachement": 8,
+        "Vulnérabilité ressentie": 4
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 8,
+        "Autonomie": 8,
+        "Confiance sociale": 9,
+        "Persévérance": 9,
+        "Attachement": 9,
+        "Vulnérabilité ressentie": 5
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 8,
+        "Autonomie": 9,
+        "Confiance sociale": 7,
+        "Persévérance": 10,
+        "Attachement": 9,
+        "Vulnérabilité ressentie": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "voix": {
+      "type": "flow",
+      "items": [
+        [
+          "Vocation contrariée",
+          "Le chakra ne permet pas la voie militaire."
+        ],
+        [
+          "Voix retrouvée",
+          "La musique devient une identité et une revanche."
+        ],
+        [
+          "Reconnaissance partagée",
+          "Collaboration avec les artistes de Kumo."
+        ],
+        [
+          "Liberté menacée",
+          "Résistance et secours, suite inconnue."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Liberté",
+          "Choisir sa carrière, son style et ses relations."
+        ],
+        [
+          "Célébrité",
+          "Regard du public et contraintes privées."
+        ],
+        [
+          "Égalité quotidienne",
+          "Reconnaître le talent au-delà du clan."
+        ],
+        [
+          "Patriotisme",
+          "Servir la culture de l'ancien Empire."
+        ]
+      ]
+    }
+  }
+}

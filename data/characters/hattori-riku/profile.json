@@ -1,0 +1,36 @@
+{
+  "id": "hattori-riku",
+  "name": "Hattori Riku",
+  "aliases": [
+    "Kumo Idol"
+  ],
+  "sex": "Féminin",
+  "age": "26 ans lors de sa dernière période connue",
+  "height": "163 cm",
+  "weight": "54 kg",
+  "clan": "Hattori",
+  "affiliation": "Kumo · Civil · Groove Heaven",
+  "preKakuseiCamp": "Kumo",
+  "postKakuseiCamp": "Inconnu",
+  "affiliationNote": "Civile kumojine, artiste de Groove Heaven ; aucun devenir post-Kakusei attesté.",
+  "role": "Chanteuse, rappeuse, compositrice et danseuse",
+  "lifeStatus": "Vivante lors du secours ; devenir ultérieur inconnu.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 9,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/948/Hattori_Riku",
+  "capabilities": [
+    [
+      "Arts",
+      "Chant, rap, composition, danse, chorégraphie."
+    ],
+    [
+      "Organisation",
+      "Collaborations, auditions, prestations et promotion artistique."
+    ],
+    [
+      "Limites",
+      "Civile, absence de maîtrise du chakra et du don Hattori dans les scènes ; aucun jutsu personnel déclaré."
+    ]
+  ]
+}

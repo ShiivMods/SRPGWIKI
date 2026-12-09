@@ -493,6 +493,23 @@
       "addedOwn": 66,
       "newTechniques": 2,
       "parseErrors": []
+    },
+    {
+      "name": "Hattori Riku",
+      "mode": "Archive RP JSON fournie - déclarations du compte 948 uniquement",
+      "exportedAt": "2026-12-09T16:38:29.433Z",
+      "topics": 9,
+      "pages": 11,
+      "messages": 87,
+      "ownMessages": 27,
+      "indexAnchorsMissing": [],
+      "exportErrors": 2,
+      "exportComplete": false,
+      "ownDeclarations": 0,
+      "distinctTechniques": 0,
+      "addedOwn": 0,
+      "newTechniques": 0,
+      "parseErrors": []
     }
   ],
   "techniques": [
