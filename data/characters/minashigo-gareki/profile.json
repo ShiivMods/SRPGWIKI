@@ -6,7 +6,7 @@
     "Le prodige"
   ],
   "sex": "Masculin",
-  "age": "47 ans lors de sa dernière apparition",
+  "age": "47 ans (an 8)",
   "height": "173 cm",
   "weight": "62 kg",
   "clan": "Hattori",
@@ -14,7 +14,7 @@
   "preKakuseiCamp": "Kumo",
   "postKakuseiCamp": "Indépendant",
   "affiliationNote": "Ancien Hattori de Kumo, devenu Hametsu Minashigo. Errance autonome attestée, aucune faction politique post-Kakusei identifiée.",
-  "role": "Ancien jōnin, maître de Shin et Rin, maître du Hebijutsu ; Hametsu Minashigo",
+  "role": "Ancien jōnin, colonel, maître de Shin et Rin, maître du Hebijutsu ; Hametsu Minashigo",
   "lifeStatus": "Présent en tant que Hametsu Minashigo lors de sa dernière apparition.",
   "nindo": "Non renseigné",
   "status": "review",
@@ -22,8 +22,8 @@
   "profileUrl": "https://shinobi-rpg.ovh/profil/181/Minashigo_Gareki",
   "capabilities": [
     [
-      "Futon et combat",
-      "Taijutsu, Kenjutsu, projectiles, Futon et poison Hattori."
+      "Futon, Raiton et combat",
+      "Taijutsu, Kenjutsu, projectiles, Futon, Raiton et poison Hattori."
     ],
     [
       "Hebijutsu",
@@ -31,7 +31,7 @@
     ],
     [
       "Renseignement",
-      "Infiltration, traque, instruction et analyse tactique."
+      "Infiltration, instruction et analyse tactique ; lacunes en pistage reconnues."
     ],
     [
       "Hametsu Minashigo",

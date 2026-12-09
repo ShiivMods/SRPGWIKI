@@ -16,13 +16,13 @@
       "target": "hattori-shin",
       "name": "Hattori Shin (Yin)",
       "importance": 9.9,
-      "description": "Premier élève, proche dans les entraînements et les moments de relâchement. Gareki ne le protège pas de Buichi, refuse de croire à sa désertion, le recherche durant des années puis lui présente ses excuses. Sa mémoire marque la formation de Rin."
+      "description": "Premier élève, proche dans les entraînements et les moments de relâchement. Gareki ne le protège pas de Buichi, refuse de croire à sa désertion, le recherche durant des années puis lui présente ses excuses. Sa mémoire marque la formation de Rin. Rin le vainc et Shin meurt dans les bras de Gareki, qui regrette de n'avoir pu réunir ses deux élèves."
     },
     {
       "target": "hattori-masashi",
       "name": "Hattori Masashi",
       "importance": 9.8,
-      "description": "Raikage puis empereur de l'ancien Kumo. Gareki lui voue un service presque identitaire malgré sa dissimulation lors du rapport. Masashi lui renouvelle sa confiance en lui confiant Rin ; Gareki s'interroge plus tard sur le rôle réel du souverain face à Shizuka."
+      "description": "Raikage puis empereur de l'ancien Kumo. Gareki lui voue un service presque identitaire malgré sa dissimulation lors du rapport. Masashi lui renouvelle sa confiance en lui confiant Rin ; Gareki s'interroge plus tard sur le rôle réel du souverain face à Shizuka. Après la mort de Hashi, sa narration critique le Raikage ; lors de la mission de protection de Rin, il distingue ensuite la demande d'un père de l'ordre d'un souverain."
     },
     {
       "target": "hattori-hidemi",
@@ -100,7 +100,7 @@
       "target": "tanuki-tiny",
       "name": "Tanuki Tiny",
       "importance": 8,
-      "description": "Compagnon de Rin, initialement traité comme un fardeau. Gareki accepte de tester le duo plutôt que d'imposer simplement la séparation ; Tiny veille sur Rin lors de sa dernière traque connue."
+      "description": "Compagnon de Rin, initialement traité comme un fardeau. Gareki accepte de tester le duo plutôt que d'imposer simplement la séparation ; Tiny veille sur Rin lors de sa dernière traque connue. Dans la grotte, Gareki reconnaît que l'amitié et le soin d'autrui sont nécessaires à l'éducation de Rin."
     },
     {
       "target": "kuromoku-kalia",
@@ -190,7 +190,7 @@
       "target": "hattori-raika",
       "name": "Hattori Raika",
       "importance": 7.4,
-      "description": "Partenaire sur la plage Lumineuse ; ils coordonnent leurs forces malgré les blessures et discutent des risques de la progression."
+      "description": "Partenaire sur la plage Lumineuse ; ils coordonnent leurs forces malgré les blessures et discutent des risques de la progression. C'est Raika qui exprime son plaisir de la guerre et qui reproche à Gareki son arrogance au sujet des masques rouges."
     },
     {
       "target": "kaguya-nowaki",
@@ -203,6 +203,24 @@
       "name": "Kaguya Hayate",
       "importance": 6,
       "description": "Soutient Gareki au corps-à-corps durant la confrontation sur l'île ; pas de fidélité personnelle durable attestée."
+    },
+    {
+      "target": "hattori-usagi",
+      "name": "Hattori Usagi (Rabbit)",
+      "importance": 6.5,
+      "description": "Médecin assigné par Masashi. Ses provocations et son comportement imprévisible suscitent la méfiance de Gareki lors de l'enquête à la scierie ; le rapport ultérieur le présente comme ayant abandonné son poste."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 6.4,
+      "description": "Mandaté par Masashi pour surveiller et protéger le champion lors du déplacement au tournoi. Il observe discrètement Gareki après sa défaite et lors des retrouvailles avec Buichi ; cette surveillance ne démontre pas une amitié personnelle."
+    },
+    {
+      "target": "hattori-hiroo",
+      "name": "Hattori Hiroo",
+      "importance": 4.5,
+      "description": "Spécialiste du pistage dont Gareki reconnaît la compétence et regrette l'absence lors de la traque des Shinayaka. Relation professionnelle indirecte dans ce passage."
     }
   ],
   "groups": [
@@ -233,7 +251,10 @@
         "tanuki-tiny",
         "kuromoku-kalia",
         "kirishitan-seth",
-        "kirishitan-kuma"
+        "kirishitan-kuma",
+        "hattori-usagi",
+        "miwaku-genichi",
+        "hattori-hiroo"
       ]
     },
     {
@@ -268,7 +289,8 @@
         "Hana": 7.6,
         "Hattori Kurome": 6.9,
         "Miwaku Asae": 6.2,
-        "Hattori Kazuna": 6.5
+        "Hattori Kazuna": 6.5,
+        "Hattori Usagi (Rabbit)": 6.5
       }
     },
     {
@@ -286,7 +308,8 @@
         "Hattori Shinichi": 6.7,
         "Hattori Nimue": 5.5,
         "Hattori Fumi": 6.7,
-        "Uzumaki Kazami": 6.2
+        "Uzumaki Kazami": 6.2,
+        "Miwaku Genichi": 6.4
       }
     },
     {
@@ -321,7 +344,8 @@
         "Hattori Fusamune": 6.9,
         "Hattori Miyu": 6.5,
         "Shinayaka Kaemon": 6.3,
-        "Shinayaka Maeda": 5.8
+        "Shinayaka Maeda": 5.8,
+        "Hattori Hiroo": 4.5
       }
     },
     {
