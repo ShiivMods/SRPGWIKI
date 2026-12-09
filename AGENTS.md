@@ -80,7 +80,7 @@ Notes sur 10, moyenne arithmétique non pondérée sur douze, arrondie au dixiè
 - [ ] Profil, références, coverage, narrative, ideology, relations et encyclopédie cohérents entre eux.
 - [ ] Ères, années, graphiques et scores contrôlés ; douze justifications individuelles.
 - [ ] Identités, liens, avatars et relations vérifiés.
-- [ ] Appartenances pré et post-Kakusei renseignées et attestées pour chaque personnage principal et secondaire ; valeurs conformes aux listes de la section 4 bis, ordre chronologique respecté, absence d'inférence fondée uniquement sur le clan. Inconnu admis uniquement pour le post-Kakusei. Toute valeur pré-Kakusei manquante bloque la validation et la mise en ligne de la fiche en tant que validée.
+- [ ] Appartenances pré et post-Kakusei renseignées et attestées pour chaque personnage principal et secondaire ; valeurs conformes aux listes de la section 4 bis, ordre chronologique respecté, absence d'inférence fondée uniquement sur le clan. Inconnu admis uniquement pour le post-Kakusei. Toute valeur pré-Kakusei manquante bloque la validation. Ne pas approuver la mise en ligne d'une nouvelle fiche ou d'une fiche corrigée tant que ces deux champs ne sont pas conformes ; inscrire les cas historiques non résolus parmi les anomalies bloquant la validation éditoriale de la mise en ligne.
 - [ ] Comparaison qualitative avec une fiche originale validée, pas seulement validation de schéma.
 - [ ] npm run build, npm test et npm run techniques:test exécutés ; contrôler les pages générées et les régressions visuelles sur les fonctionnalités touchées.
 - [ ] Diff relu : aucune suppression injustifiée, aucune modification hors périmètre, aucune donnée privée ou session d'authentification publiée.

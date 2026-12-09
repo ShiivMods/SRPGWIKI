@@ -12,15 +12,13 @@ Elle annonce trois années d'abstinence au départ de cette mission. Sa progress
 
 Vers les ans -14 à -13. L'éducation Hattori, la relation avec Ashura et la double vie d'Aïko. Shina et le sabre font apparaître une autre possibilité d'existence.
 
-#### Rencontre avec la décadence
+#### Une amitié née de deux vies contraintes
 
 Aïko fréquente les lieux de plaisir pour échapper au foyer et aux infidélités d'Ashura. Elle rencontre Shina, une Hattori de dix-sept ans qui tente de s'affranchir de son éducation. Elle lui raconte ses propres désillusions familiales, lui fait découvrir les bars et l'alcool, puis l'entraîne dans une sortie nocturne jusque sur les hauteurs du village. Lorsque Shina se confie et manque de tomber, Aïko s'inquiète et la réconforte ; la jeune fille s'endort dans ses bras avant d'être confiée à son protecteur. Aïko se reconnaît dans sa solitude et son enfermement, tout en ayant contribué à une prise de risque. Elle ne constitue donc pas un modèle d'émancipation sans ambiguïté. Elle rapporte avoir été chassée du foyer parental après qu'Ashura, surpris dans une relation incestueuse avec leur mère, l'a accusée d'y avoir participé ; elle nie cette accusation. Cette version est répétée dans son entretien avec Kazuko, sans témoignage parental indépendant. Elle nomme elle-même le « syndrome de Stockholm » pour expliquer son attachement, sans qu'il s'agisse d'un diagnostic établi. Elle reconnaît que ses excès ont remplacé une prison par une autre et conseille à Shina de trouver un équilibre. Elle lui offre un réconfort explicitement fraternel et refuse de profiter de son ivresse. [Rencontre avec la décadence](#rp-3066)
 
-#### Une journée à Kumo ~
-
 Le lendemain de leur rencontre, Aïko retrouve Shina au marché et l'invite à faire des achats. Elle joue sur les souvenirs incomplets de son amie pour la taquiner et se venger de remarques qu'elle juge condescendantes, avant de rétablir les faits : il ne s'est rien passé d'autre qu'un moment de tendresse. Elle l'invite chez elle, lui offre une infusion et affirme qu'il ne faut pas se rendre esclave d'un homme, tout en reconnaissant intérieurement qu'elle reproduit ce schéma. Elle confie son ambition de devenir conseillère de l'empereur, voire ministre, et estime que la réputation d'Ashura l'en empêchera même si elle le quitte. Elle dit être amoureuse de lui, possiblement par conditionnement. La scène fonde une amitié et dévoile la contradiction entre ambition, autonomie et attachement. Elle souligne que le nom de son frère compromettrait sa carrière même en cas de séparation. Elle distingue aussi l'affection et la contrainte : elle refuse de profiter d'une personne incapable de consentir et oppose sa conduite à celle d'Ashura. [Une journée à Kumo ~](#rp-3088)
 
-#### Devenir meilleur
+#### Le sabre comme espace personnel
 
 Aïko quitte son frère pour quelques jours et s'entraîne seule au sabre près de la source de Yuma. Elle apprécie la fluidité et l'élégance des katas, en accord avec l'image qu'elle a d'elle-même. Le paysage et l'activité solitaire lui procurent du bien-être sans dépendre de la vie nocturne. Son commentaire rétrospectif indique qu'elle ne percevait pas encore à quel point un avenir commun avec Ashura était irréaliste. Aucun combat ni progrès technique mesurable n'est montré. [Devenir meilleur](#rp-3162)
 
@@ -28,23 +26,19 @@ Aïko quitte son frère pour quelques jours et s'entraîne seule au sabre près 
 
 Vers l'an -4. L'arrestation d'Ashura déclenche une émancipation ambivalente : excès, refus de sa libération et engagement auprès de Kazuko.
 
-#### La douce chaleur du foyer
+#### Le foyer et le renversement du rapport de force
 
 La routine matinale d'Aïko associe soin du corps, méditation et opium. Ashura revient après une nuit d'excès ; elle lui reproche ses infidélités et obtient une sortie dans les boutiques, où elle achète notamment un fourreau luxueux. Leur discussion porte sur le mariage envisagé, l'argent et les commerces qu'il voudrait lui faire gérer. Elle rejette ce rôle de vendeuse et aspire à être respectée plutôt que traitée comme une possession. Elle apprécie Oshi, qu'elle juge plus aimable que son frère. Les dépenses servent à la fois de compensation, de moyen de pression et de signe de dépendance. Les deux se disputent à nouveau ; aucun mariage effectif n'est attesté. Elle soutient encore publiquement son frère lorsque les passants le regardent, tout en réprouvant ses comportements privés. Lors d'une provocation, elle le menace avec son ninjato. Son refus de tenir un commerce ne relève pas seulement de l'orgueil social : elle affirme vouloir servir l'Empire et son clan afin de voir les Hattori dominer le Yuukan. [La douce chaleur du foyer](#rp-3055)
 
-#### La rage en cage !
-
 Après l'arrestation d'Ashura, Aïko lui rend visite en prison. Elle redoute d'abord la perte de son train de vie et le discrédit de sa famille, qui pourrait bloquer sa carrière. Elle lui reproche son mépris de l'Okasan et exige qu'il change d'attitude. Il tente de la convaincre de faire intervenir Kazuko et met en avant sa dépendance financière. Elle accepte de voir l'Okasan, mais lui administre un poison au moment de leur séparation, et il s'effondre. Cette sanction, distincte d'une tentative de meurtre attestée, manifeste la rupture progressive de leur rapport de force. Elle formule déjà une autre possibilité : travailler et ne plus dépendre financièrement de lui. Sa promesse d'intervenir auprès de l'Okasan contraste avec la requête qu'elle lui présentera ensuite. [La rage en cage !](#rp-3118)
 
-#### Une halte mérité
+#### De la fuite à une décision politique
 
 Sur le chemin de son rendez-vous avec Kazuko, Aïko réalise que la prison de son frère lui procure une liberté inédite. Elle passe trois jours dans un établissement de plaisirs et y rencontre Hattori Satoko, sa dirigeante. Leur échange révèle qu'Aïko recherche aussi le contact humain pour répondre à sa solitude. Elle confie son ambition politique et le poids de la réputation d'Ashura. Après cette parenthèse d'excès, elle quitte l'établissement avec l'intention de reprendre sa vie en main. La scène marque une prise de conscience, non un sevrage déjà accompli. [Une halte mérité](#rp-3134)
 
-#### Demande de liberté
-
 Aïko se présente devant Kazuko avec une requête inattendue : ne pas libérer Ashura. Elle décrit une vie devenue plus supportable en son absence et lui rapporte ses crimes, des abus et du chantage dont elle dit avoir été victime, ainsi que des actes familiaux qu'elle condamne. Elle envisage aussi de bénéficier de ses biens s'il disparaissait et laisse entendre qu'elle pourrait le tuer si nécessaire. Kazuko ne dispose pas du pouvoir de décider seule de sa peine, mais lui propose de l'accompagner dans une prochaine affaire. Aïko accepte avec enthousiasme : sa liberté personnelle rejoint une première occasion professionnelle. Les accusations sont rapportées comme ses déclarations, et la menace de meurtre n'est pas réalisée dans ce RP. Elle précise que les Hattori se marient entre frères et sœurs selon leur tradition, mais condamne les actes d'Ashura avec leur mère. Elle rapporte également des actes imposés par chantage. Son espoir de recevoir les biens d'Ashura est une anticipation personnelle, non une succession établie. [Demande de liberté](#rp-3175)
 
-#### Prise de contact
+#### La solidarité à l'épreuve de l'affaire des enfants
 
 Au O Bar'Hike, Hiroo révèle à Kazuko des éléments sur les captifs Miwaku et cherche à négocier autour de la détention d'Ashura. Aïko, présente auprès de l'Okasan, condamne la démarche de Hiroo et apprend l'implication attribuée à son frère dans l'enlèvement d'enfants. Son dégoût s'accroît ; elle propose d'aider à leur récupération, aussi pour montrer qu'elle n'est pas assimilable à Ashura et gagner la confiance des dirigeants. Kazuko lui demande de réfléchir calmement. Aïko ne participe pas à la mission de secours annoncée mais souhaite obtenir un entretien avec son frère. Ni cet interrogatoire ni un sauvetage accompli par elle ne sont montrés. [Prise de contact](#rp-3167)
 
@@ -52,11 +46,11 @@ Au O Bar'Hike, Hiroo révèle à Kazuko des éléments sur les captifs Miwaku et
 
 Vers les ans -1 à 0. Après trois ans d'abstinence déclarée, Aïko accompagne l'Okasan en mission. Son progrès personnel ne supprime pas sa morgue clanique.
 
-#### Il est temps de partir
+#### Une nouvelle place dans le village
 
 Aïko part en mission diplomatique vers Konoha avec Kazuko, Shina et Genichi afin de retrouver Kohana. Elle annonce trois années d'abstinence de ses vices et attribue à l'Okasan une grande part de son sevrage et de sa progression professionnelle. Elle se réjouit de voyager, mais conteste le choix de Genichi, dont elle craint la réputation et le passé violent ; elle le compare à Ashura. Elle promet de se tenir correctement pendant la mission, tout en multipliant les remarques provocantes. Son appartenance clanique demeure un argument de supériorité, mais elle reconnaît l'existence de shinobi puissants hors du clan Hattori. [Il est temps de partir](#rp-3213)
 
-#### Nous y sommes presque !
+#### La diplomatie face aux préjugés
 
 À l'orée de Hi, Aïko admire les paysages et doute que Kohana ait été enlevée, ce que Kazuko confirme. Elle désapprouve intérieurement le traitement privilégié de la déserteuse mais s'abstient de blesser l'Okasan. Elle juge les Konohajins faibles et accueille avec dérision Nami et Jiken, malgré les consignes diplomatiques. Tensaï intervient, Kazuko poursuit seule et l'escorte attend ; Manjiro agresse Jiken, tandis que Yushiro s'intéresse à Genichi. Aïko éclate de rire, présente des excuses à Genichi pour sa méfiance antérieure et repousse verbalement Yushiro ; elle refuse de rester auprès de Manjiro, jugeant déshonorante l'agression d'un coéquipier devant des représentants étrangers. Sa solidarité soudaine avec Genichi ne démontre ni amitié durable ni disparition de ses préjugés. Aucun retour de Kohana ou résultat de la négociation n'est attesté dans sa contribution. Elle va jusqu'à envisager que la conquête du Yuukan par Shizuka puisse être une formalité, et son rire final est explicitement interprété par elle comme une possible retombée de l'anxiété. Cette détente momentanée explique mieux son rapprochement avec Genichi qu'une révision idéologique durable. [Nous y sommes presque !](#rp-3281)
 
