@@ -4,7 +4,7 @@
       "target": "miwaku-kagero",
       "name": "Miwaku Kagero",
       "importance": 9.6,
-      "description": "Intimité réciproque attestée, née d'une méfiance politique et d'une confiance croissante. Elle oppose à ses purges la reconstruction du clan, lui confie les écrits de Shun et le pousse à reconsidérer les vies qu'il prétend négliger. Il lui confie ses crimes, sollicite son aide pour Law et souhaite revenir auprès d'elle. Aucun avenir commun n'est attesté."
+      "description": "Intimité réciproque, née d'une méfiance politique et d'une confiance croissante. Elle oppose à ses purges la reconstruction du clan, lui confie les écrits de Shun et devient directrice d'un hôpital. Elle se dit prête à le tuer pour sauver son clan ; le désir ne vaut pas adhésion à ses méthodes ni amour romantique déclaré. Il lui confie ses crimes et sollicite son aide pour Law. Aucun avenir commun n'est attesté."
     },
     {
       "target": "uzumaki-akuma",
@@ -34,7 +34,7 @@
       "target": "hattori-masashi",
       "name": "Hattori Masashi",
       "importance": 8.5,
-      "description": "Empereur auquel le sujet 4 voue initialement son existence. Il dispose auprès de lui d'une liberté inhabituelle et lui rend compte des menaces internes. Son abandon de Kumo rompt finalement cet engagement."
+      "description": "Empereur auquel le sujet 4 voue initialement son existence. Azamuku reconnaît avoir besoin de lui pour canaliser ses actions. Il distingue encore sa fidélité personnelle à Masashi de son appartenance à Kumo avant de jeter son bandeau à Matsumoto."
     },
     {
       "target": "miwaku-raiko",
@@ -203,9 +203,9 @@
       "era": "I",
       "historicalYear": -5,
       "values": {
-        "Miwaku Kagero": 9.6,
-        "Hattori Masashi": 8.5,
-        "Miwaku Raiko": 8,
+        "Miwaku Kagero": 5.8,
+        "Hattori Masashi": 9.4,
+        "Miwaku Raiko": 6.7,
         "Miwaku Kazuko": 6.9,
         "Hattori Kuraso": 5
       }
@@ -214,9 +214,9 @@
       "era": "II",
       "historicalYear": -5,
       "values": {
-        "Miwaku Nobuhisa": 9.1,
-        "Miwaku Soshi": 8.6,
-        "Hattori Masashi": 8.5,
+        "Miwaku Nobuhisa": 6.8,
+        "Miwaku Soshi": 6.4,
+        "Hattori Masashi": 9.3,
         "Hattori Takai": 7.8,
         "Hattori Yūhei": 7.6,
         "Hattori Yomei": 7.4,
@@ -224,18 +224,20 @@
         "Kaguya Kyōta": 6.1,
         "Gaikotsu Kioko": 6,
         "Hattori Hidemi": 6,
-        "Shinayaka Ayaki": 5.2
+        "Shinayaka Ayaki": 5.2,
+        "Miwaku Kagero": 6.1,
+        "Miwaku Raiko": 6.7
       }
     },
     {
       "era": "III",
       "historicalYear": -5,
       "values": {
-        "Miwaku Kagero": 9.6,
-        "Miwaku Nobuhisa": 9.1,
-        "Miwaku Law": 8.8,
-        "Miwaku Soshi": 8.6,
-        "Hattori Masashi": 8.5,
+        "Miwaku Kagero": 7.8,
+        "Miwaku Nobuhisa": 8.1,
+        "Miwaku Law": 6.7,
+        "Miwaku Soshi": 7.5,
+        "Hattori Masashi": 9.2,
         "Hattori Takai": 7.8,
         "Hattori Yomei": 7.4,
         "Miwaku Kazuko": 6.9,
@@ -243,7 +245,8 @@
         "Kaguya Kyōta": 6.1,
         "Gaikotsu Kioko": 6,
         "Hattori Hidemi": 6,
-        "Hattori Saikopasu": 4.8
+        "Hattori Saikopasu": 4.8,
+        "Miwaku Raiko": 7
       }
     },
     {
@@ -253,32 +256,37 @@
         "Miwaku Kagero": 9.6,
         "Miwaku Nobuhisa": 9.1,
         "Miwaku Law": 8.8,
-        "Hattori Masashi": 8.5,
+        "Hattori Masashi": 8.8,
         "Miwaku Raiko": 8,
         "Hattori Yūhei": 7.6,
         "Hattori Hotaru": 7.3,
         "Gaikotsu Kioko": 6,
         "Hattori Hidemi": 6,
-        "Miwaku Iwata": 5.3
+        "Miwaku Iwata": 5.3,
+        "Miwaku Soshi": 8
       }
     },
     {
       "era": "V",
       "historicalYear": -5,
       "values": {
-        "Uzumaki Akuma": 9.5,
+        "Uzumaki Akuma": 7.8,
         "Miwaku Soshi": 8.6,
-        "Miwaku Raiko": 8,
+        "Miwaku Raiko": 7.1,
         "Hattori Shizuka": 7.9,
         "Kenketsu Miyamoto": 7.7,
-        "Kenketsu Sekushi": 4.1
+        "Kenketsu Sekushi": 4.1,
+        "Miwaku Kagero": 8.5,
+        "Hattori Masashi": 8.5,
+        "Miwaku Nobuhisa": 6.5,
+        "Miwaku Law": 7.7
       }
     },
     {
       "era": "VI",
       "values": {
         "Uzumaki Akuma": 9.5,
-        "Hattori Masashi": 8.5,
+        "Hattori Masashi": 7.5,
         "Sekken Ran": 6.6
       }
     }

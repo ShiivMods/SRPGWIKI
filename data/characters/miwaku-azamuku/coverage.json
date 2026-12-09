@@ -8,7 +8,7 @@
   "exportErrors": 18,
   "indexAnchorsMissing": [],
   "exportedAt": "2026-12-08T19:30:22.338Z",
-  "scope": "Les 37 sujets des quatre pages de l'index individuel inclus dans le JSON sont présents ; aucune ancre d'index manquante. 65 pages, 627 entrées dont 562 interventions attribuées, 258 d'Azamuku. 18 erreurs sur les pages suivantes demandées ; toutes les dernières ancres d'index sont présentes, mais la complétude de pagination reste à confirmer. Lecture ciblée des dialogues, ouvertures et conclusions des 37 sujets ; pas de lecture intégrale des 234906 mots. Index live et topic 1337 non vérifiés. Datation vers l'an -5 par recoupement avec les fiches de Nobuhisa, Raiko et Soshi ; dernière phase relative, année exacte inconnue. Âge FB 25 ans, 179 cm, 71 kg ; âge au décès et Nindō à confirmer. Mort explicitement narrée par Akuma dans msg25338.",
+  "scope": "Les 37 sujets des quatre pages de l'index individuel inclus dans le JSON sont présents ; aucune ancre d'index manquante. 65 pages, 627 entrées dont 562 interventions attribuées, 258 d'Azamuku. 18 erreurs sur les pages suivantes demandées ; toutes les dernières ancres d'index sont présentes, mais la complétude de pagination reste à confirmer. Lecture ciblée des dialogues, ouvertures et conclusions des 37 sujets ; pas de lecture intégrale des 234906 mots. Index live et topic 1337 non vérifiés. Datation vers l'an -5 par recoupement avec les fiches de Nobuhisa, Raiko et Soshi ; dernière phase relative, année exacte inconnue. Âge FB 25 ans dans les 258 messages d'Azamuku, y compris à Matsumoto ; capture de profil du 9 décembre 2026 : mort à 38 ans, 179 cm, 71 kg. Écart de 13 ans non résolu : ne pas déduire une date absolue de décès, une résurrection ni une ellipse fictive. Nindō inconnu. Mort explicitement narrée par Akuma dans msg25338. Relecture complémentaire : vérification de tous les âges affichés, des 70 déclarations techniques dans 24 messages et des 18 erreurs portant sur la page qui suit la dernière page récupérée ; nouvelle lecture ciblée de la fin de 2323 et 2329 et des passages relatifs à Kagero, Masashi et Nobuhisa. Tentative d'accès direct aux index 1075 et 1337 et à la page 3 du sujet 2329 : inaccessible. L'exhaustivité de lecture des 234906 mots n'est pas revendiquée.",
   "audit": [
     {
       "id": "1890",
@@ -293,7 +293,7 @@
       "authoredMessages": 16,
       "ownMessages": 8,
       "exportErrors": 1,
-      "contribution": "Azamuku revient vers Kagero avec un projet de réhabilitation hospitalière financé par l'Empire. Il lui propose la responsabilité de l'organisation, lui montre les locaux et leur matériel, et affirme que les soins doivent bénéficier à tous. Kagero obtient une marge de choix sur le personnel et les moyens. L'ambition d'un établissement ouvert aux différents clans contredit en partie son discours sur les faibles, mais elle correspond à sa conception utilitaire d'une société plus solide. Le projet est lancé ; son achèvement ne saurait être déduit de cette seule rencontre."
+      "contribution": "Azamuku revient vers Kagero avec un projet de réhabilitation hospitalière financé par l'Empire. Il lui propose la responsabilité de l'organisation, lui montre les locaux et leur matériel, et affirme que les soins doivent bénéficier à tous. Kagero obtient une marge de choix sur le personnel et les moyens. L'ambition d'un établissement ouvert aux différents clans contredit en partie son discours sur les faibles, mais elle correspond à sa conception utilitaire d'une société plus solide. Le projet est lancé ; son achèvement ne saurait être déduit de cette seule rencontre. L'intention de surveiller Kagero est explicite ; sa direction d'un hôpital est confirmée dans 2178 (msg23261 et msg23451)."
     },
     {
       "id": "2059",
@@ -458,7 +458,7 @@
       "authoredMessages": 44,
       "ownMessages": 22,
       "exportErrors": 1,
-      "contribution": "Kagero et Azamuku confrontent leurs visions du danger qui menace Kumo et du devenir du clan. Il refuse de l'exposer inutilement, l'encourage à peser politiquement et lui confie ses purges de dignitaires Hattori. Elle s'oppose à son fatalisme et à sa manière de faire de Law un survivant de l'épreuve ; il lui demande de veiller sur l'adolescent dans les montagnes, signe que sa prétendue indifférence n'est pas absolue. Il se décrit comme celui qui détruit face à celle qui construit. Leur échange se prolonge au-delà de la politique : il découvre dans sa danse une expression authentique de sa culture, reconnaît son désir et passe la nuit avec elle. Avant de partir, il affirme vouloir revenir et préserver ce qui compte désormais pour lui. La relation est intime et réciproque dans cette scène ; aucune vie de couple durable ni retrouvailles ultérieures ne sont établies."
+      "contribution": "Kagero et Azamuku confrontent leurs visions du danger qui menace Kumo et du devenir du clan. Il refuse de l'exposer inutilement, l'encourage à peser politiquement et lui confie ses purges de dignitaires Hattori. Elle s'oppose à son fatalisme et à sa manière de faire de Law un survivant de l'épreuve ; il lui demande de veiller sur l'adolescent dans les montagnes, signe que sa prétendue indifférence n'est pas absolue. Il se décrit comme celui qui détruit face à celle qui construit. Leur échange se prolonge au-delà de la politique : il découvre dans sa danse une expression authentique de sa culture, reconnaît son désir et passe la nuit avec elle. Avant de partir, il affirme vouloir revenir et préserver ce qui compte désormais pour lui. La relation est intime et réciproque dans cette scène ; aucune vie de couple durable ni retrouvailles ultérieures ne sont établies. Kagero envisage de tuer Azamuku si le salut du clan l'exige (msg23719), et distingue le désir éprouvé de l'amour de conte (msg23806)."
     },
     {
       "id": "2125",
@@ -548,7 +548,7 @@
       "authoredMessages": 7,
       "ownMessages": 4,
       "exportErrors": 0,
-      "contribution": "Après sa rééducation, il retrouve Akuma, remercie son sauveur et lui demande la fonction du sceau posé sur lui. Il envisage encore de retourner à Kumo, où certaines affaires lui restent à régler. Akuma lui propose une liberté hors des villages et une alliance contre ceux-ci. Azamuku critique la haine qui gouverne l'Uzumaki, refuse de se croire naïvement libre et estime qu'ils pourront s'aider mutuellement si le vieil homme lui permet de devenir plus puissant. Il reconnaît les limites de sa force face aux Kenketsu. Ils partent vers Matsumoto ; l'accord reste conditionné à leurs intérêts distincts."
+      "contribution": "Après sa rééducation, il retrouve Akuma, remercie son sauveur et lui demande la fonction du sceau posé sur lui. Il envisage encore de retourner à Kumo, où certaines affaires lui restent à régler. Akuma lui propose une liberté hors des villages et une alliance contre ceux-ci. Azamuku critique la haine qui gouverne l'Uzumaki, refuse de se croire naïvement libre et estime qu'ils pourront s'aider mutuellement si le vieil homme lui permet de devenir plus puissant. Il reconnaît les limites de sa force face aux Kenketsu. Ils partent vers Matsumoto ; l'accord reste conditionné à leurs intérêts distincts. Azamuku distingue Masashi de Kumo, revendique l'égalité avec un dieu pour incarner une impartialité absolue et reconnaît le risque de guerre avec les Kenketsu (msg24825, msg24888, msg24890)."
     },
     {
       "id": "2329",
@@ -563,7 +563,117 @@
       "authoredMessages": 14,
       "ownMessages": 6,
       "exportErrors": 1,
-      "contribution": "À Matsumoto, il rencontre Sekken Ran, troisième sujet d'expérience d'Akuma, sous le nom de Valek. Elle met en cause son libre arbitre ; il lui oppose sa propre dépendance envers son maître et dit ne garder que trois années de souvenirs. Face à Akuma, il se déclare prêt à perdre son humanité pour la puissance, retire son masque et abandonne son bandeau de Kumo. Il exige des explications sur le sceau, dont Akuma démontre l'emprise. Azamuku admet la nécessité d'alliés, mais annonce qu'il n'aura plus besoin de lui une fois son but atteint ; il ne partage pas son idéal d'un monde meilleur. Ran quitte et verrouille le laboratoire sur ordre de son maître. Dans le dernier message, Akuma juge le candidat trop dangereux, raconte l'avoir tué en utilisant l'emprise du sceau et avoir scellé son corps dans un parchemin. Le récit présente donc une mort, non un simple projet de meurtre ; aucune apparition ultérieure ne vient ici la contredire."
+      "contribution": "À Matsumoto, il rencontre Sekken Ran, troisième sujet d'expérience d'Akuma, sous le nom de Valek. Elle met en cause son libre arbitre ; il lui oppose sa propre dépendance envers son maître et dit ne garder que trois années de souvenirs. Face à Akuma, il se déclare prêt à perdre son humanité pour la puissance, retire son masque et abandonne son bandeau de Kumo. Il exige des explications sur le sceau, dont Akuma démontre l'emprise. Azamuku admet la nécessité d'alliés, mais annonce qu'il n'aura plus besoin de lui une fois son but atteint ; il ne partage pas son idéal d'un monde meilleur. Ran quitte et verrouille le laboratoire sur ordre de son maître. Dans le dernier message, Akuma juge le candidat trop dangereux, raconte l'avoir tué en utilisant l'emprise du sceau et avoir scellé son corps dans un parchemin. Le récit présente donc une mort, non un simple projet de meurtre ; aucune apparition ultérieure ne vient ici la contredire. Âge FB 25 ans jusqu'à la dernière intervention ; âge au décès 38 ans sur la capture de profil, date absolue non résolue."
+    }
+  ],
+  "paginationErrors": [
+    {
+      "id": "2329",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2329/p3/l-emergence-d-une-menace.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "2178",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2178/p3/acquisition-forcee.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "2113",
+      "page": 5,
+      "url": "https://shinobi-rpg.ovh/2113/p5/j-ai-fait-un-reve.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "2222",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2222/p3/recherche-incessante-suite.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "2151",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2151/p3/la-cours-des-comptes.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "2148",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/2148/p4/visite-de-courtoisie.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "2121",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2121/p3/fugue-distractive.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "2057",
+      "page": 5,
+      "url": "https://shinobi-rpg.ovh/2057/p5/nettoyage-nocturne.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "2066",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2066/p3/a-la-recherche-du-miwaku.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "2056",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2056/p3/projet-et-soutien.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "2022",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2022/p3/un-drole-de-pari.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "2001",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2001/p3/la-boite-a-secret.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "1979",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/1979/p3/seconde-entrevue.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "1947",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/1947/p3/un-echange-instructif.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "1905",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/1905/p3/en-quete-d-informateurs.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "1964",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/1964/p4/l-importance-des-facades.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "1948",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/1948/p3/une-vue-imprenable-feat-miwaku-azamuku.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "1910",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/1910/p4/la-fierte-miwaku-ft-azamuku.html",
+      "error": "La page reçue ne correspond pas à la demande."
     }
   ]
 }
