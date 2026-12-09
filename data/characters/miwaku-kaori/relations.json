@@ -10,19 +10,19 @@
       "target": "miwaku-kazuko",
       "name": "Miwaku Kazuko",
       "importance": 9.6,
-      "description": "Fille aînée et Okasan. Kaori affirme l'avoir conditionnée durant l'enfance et la considère comme porteuse de lumière. Elle la surveille à distance, tente de l'approcher à Konoha, puis demande à Hegi de la protéger. Rien ne garantit que Kazuko partage l'ensemble des intentions maternelles."
+      "description": "Fille aînée, Okasan, que Kaori dit avoir conditionnée durant l'enfance. Elle la surveille par l'intermédiaire d'une autre espionne, échoue à l'approcher à Konoha et demande à Hegi de la protéger. Leur échange direct n'a pas lieu lors de cette tentative."
     },
     {
       "target": "uzumaki-eikichi",
       "name": "Uzumaki Eikichi",
       "importance": 9.5,
-      "description": "Ancien compagnon, père de ses deux filles d'après ses confidences et ancien coéquipier sous l'identité Kitto Kaori. Elle conserve des sentiments pour lui, se souvient de sa jalousie envers Hinae et tente de lui parler sous un autre visage. Il la reconnaît lors de la disparition de Kimino, conduit Kohana auprès d'elle et refuse qu'elle lui impose une illusion. Leur confiance est gravement compromise."
+      "description": "Ancien compagnon et père de ses deux filles d'après leurs révélations ; ancien coéquipier sous l'identité Kitto Kaori. Elle garde des sentiments pour lui, mais comprend que leur relation passée ne renaîtra pas. Eikichi la reconnaît, conduit Kohana auprès d'elle, s'oppose à l'illusion imposée et protège l'adolescente comme Konohajin, sans prétendre avoir déjà noué une relation paternelle."
     },
     {
       "target": "kitto-hegi",
       "name": "Kitto Hegi",
       "importance": 9.4,
-      "description": "D'abord interrogatrice sceptique, elle devient la destinataire de ses secrets. Les deux mères se reconnaissent dans leurs sacrifices et leurs inquiétudes. Hegi cherche une autre issue que la mort de leurs filles et lui offre des soins et une sortie au soleil ; Kaori la remercie et promet de préserver Eiko."
+      "description": "Interrogatrice sceptique devenue alliée de circonstance ; elle recoupe les informations, cherche une autre issue pour leurs filles et tente de protéger Kaori du jugement. La Miwaku reconnaît auprès d'elle un rare désir de rester avec quelqu'un et promet de préserver Eiko."
     },
     {
       "target": "miwaku-genichi",
@@ -95,6 +95,18 @@
       "name": "Abura Yoru",
       "importance": 4.9,
       "description": "Blessé qu'elle fait récupérer sous le nom d'Ito pour le Gouverneur. Elle agit comme intermédiaire plutôt que comme partenaire régulier."
+    },
+    {
+      "target": "miwaku-asae",
+      "name": "Miwaku Asae",
+      "importance": 4.7,
+      "description": "Kaori la cite comme une autre Miwaku ayant enfreint les idéaux du clan. Aucun échange direct entre elles n'est montré dans ses récits."
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "importance": 5.8,
+      "description": "Selon Hegi, il souhaite la mise à mort de Kaori ; elle craint donc de ne pouvoir compter sur lui pour convaincre Konoha de la menace. Cette position est rapportée par Hegi."
     }
   ],
   "groups": [
@@ -115,18 +127,25 @@
         "miwaku-genichi",
         "uzumaki-kimino",
         "uzumaki-kenshin",
-        "uzumaki-jin",
         "kitto-kyoko",
-        "kitto-eiko"
+        "kitto-eiko",
+        "uzumaki-shimazu"
       ]
     },
     {
-      "label": "Ancien Empire Hattori et Gouverneur",
+      "label": "Ancien Empire Hattori",
       "targets": [
-        "hidetakadan-borodari",
         "hattori-shizuka",
         "hattori-masashi",
-        "abura-yoru"
+        "miwaku-asae"
+      ]
+    },
+    {
+      "label": "Gouverneur de Tsuyo et ses associés",
+      "targets": [
+        "hidetakadan-borodari",
+        "abura-yoru",
+        "uzumaki-jin"
       ]
     }
   ],
@@ -174,7 +193,9 @@
         "Hattori Shizuka": 7.1,
         "Hattori Masashi": 6.4,
         "Kitto Kyoko": 6.3,
-        "Kitto Eiko": 5.5
+        "Kitto Eiko": 5.5,
+        "Uzumaki Shimazu": 5.8,
+        "Miwaku Asae": 4.7
       }
     }
   ],
