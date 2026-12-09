@@ -56,9 +56,9 @@ Convoqué par Kazami, Kimino découvre le projet de génocide. Il s'oppose à Ji
 
 Lors du rassemblement public, Kimino assure la sécurité et relève les noms des personnes présentes, dont Qazea. Il ne prend pas publiquement la parole. La collecte et sa connaissance du projet interdisent de le présenter comme entièrement étranger à sa préparation ; ce seul passage ne démontre pas qu'il ait exécuté des victimes. [Rétablir l'équilibre des clans](#rp-731).
 
-Il confronte Kazami à son refus d'exterminer les Chikara. Leur échange devient violent puis intime : elle prend le risque de l'écarter de l'opération et il lui promet le secret. Son soulagement et son affection n'effacent pas la complicité de silence. L'âge affiché diffère de celui de la réunion dont le récit constitue la suite. [Explications violentes](#rp-854).
+Il confronte Kazami à son refus d'exterminer les Chikara. Leur échange devient violent puis intime : elle prend le risque de l'écarter de l'opération et il lui promet le secret. Son soulagement et son affection n'effacent pas la complicité de silence. Cette confrontation prolonge directement la réunion préparatoire, même si sa datation précise demeure incertaine. [Explications violentes](#rp-854).
 
-Dans une scène située après leur mission dans les marécages, Kimino poursuit son entraînement avec Kazami et l'invite chez lui en l'absence de Taram. La proximité entre maître et élève acquiert une ambiguïté affective. L'âge affiché ne suffit pas à la placer après la rupture politique avec Kazami ; le contexte la rattache à la formation antérieure. [Entrainement intensif.](#rp-1036).
+Dans une scène située après leur mission dans les marécages, Kimino poursuit son entraînement avec Kazami et l'invite chez lui en l'absence de Taram. La proximité entre maître et élève acquiert une ambiguïté affective. Le contexte la rattache à sa formation auprès de Kazami, sans établir de date précise. [Entrainement intensif.](#rp-1036).
 
 Kimino rencontre Kibō dans le quartier Chikara et s'interroge sur les divisions du village. Il refuse de considérer les habitants de ce quartier comme nécessairement hostiles, tout en exprimant une préférence pour les Kitto et un jugement sévère sur son propre clan. [Triste retour à la réalité](#rp-1040).
 
@@ -252,13 +252,13 @@ Il observe l'affrontement entre Seitô et Seiji, reconnaît les progrès de son 
 
 #### Le deuil et la réparation
 
-Une dispute avec Risako au sujet de sa conduite précède une urgence obstétricale. Kimino intervient comme médecin mais ne parvient pas à empêcher la mort de son épouse et de leur enfant. Ses adieux font de Risako l'amour auquel il associe désormais sa vie entière. Le texte ne doit pas être interprété comme une preuve que sa dispute aurait médicalement causé les décès. [Une tempête arrive](#rp-1552).
+Une dispute avec Risako au sujet de sa conduite précède une urgence obstétricale. Kimino comprend que leur enfant est déjà mort et tente de sauver son épouse, qui subit une hémorragie et ne souhaite plus survivre à la perte de son fils. Malgré ses efforts, il doit faire ses adieux à Risako. Le médecin, le père et l'époux se retrouvent simultanément confrontés à leur impuissance ; rien ne permet d'établir que la dispute a causé les décès. [Une tempête arrive](#rp-1552).
 
 Mako vient auprès du Hokage endeuillé. Leur réconciliation permet de parler de la création des forces spéciales sous l'autorité des Hokage. Kimino accepte qu'elle organise l'ANBU ; la reconstruction politique commence dans une situation de grande vulnérabilité. [Être Parent](#rp-1589).
 
 Après la mort de Risako et de son fils, Kimino va voir Kazami de nuit. Il lui confie ses regrets, repense à leur relation de maître à élève et reconnaît n'avoir pu l'arrêter autrefois. Leur proximité retrouvée ne signifie pas qu'il oublie Gekido ni qu'il remplace Risako par Kazami. [Besoin de toi](#rp-1630).
 
-Les funérailles de Risako et de leur enfant rendent publique la perte qui transforme son règne. Kimino doit assumer le deuil devant le village et les personnes dont il demeure responsable. La cérémonie prépare sa démarche envers Seitô et Kano. [Funérailles royales](#rp-1632).
+Les funérailles de Risako et de leur fils suivent les croyances kirishitanes. Deux arbres poussent sur leur sépulture ; Kimino grave le symbole Uzumaki sur le plus petit, représentant les deux clans auxquels appartenait son enfant. Il retient ses larmes devant le village par devoir de Hokage, se réfugie dans le travail pour ne pas replonger dans l'alcool et souhaite encore présenter ses excuses à Seitô. La scène oppose l'expression publique du devoir à la douleur privée, tout en préservant le symbole de l'union des clans. [Funérailles royales](#rp-1632).
 
 À la suite des funérailles, Kimino présente ses excuses à Seitô pour les blessures qu'il lui a infligées. Il lui propose une rééducation et l'invite à canaliser sa haine pour se reconstruire. L'excuse est réelle mais ne supprime pas la violence passée ni le déséquilibre d'autorité. [Rédemption](#rp-1647).
 
@@ -390,7 +390,7 @@ Kimino rassemble ses camarades et annonce la nécessité de libérer Miyuka et T
 
 Kimino mène une partie de l'opération de libération avec Ichihime. Il retrouve Miyuka, apprend la mort de Teko et affronte les conséquences de la présence d'anciens camarades dans les rangs ennemis. L'usage des flammes vertes lui inflige un contrecoup douloureux. Hikaru contribue finalement à leur sortie malgré son attitude hostile ; Kimino reconnaît à Ichihime le droit de quitter la Rébellion, mais refuse de la laisser exposée dans la capitale. [Libération de Miyuka](#rp-3619).
 
-Au retour de la capitale, Kimino discute avec Miyuka et Ichihime de la puissance réelle de l'Empire et des divergences de leurs visions. Il reconnaît avoir demandé trop à Ichihime et s'en excuse. Il espère que les autres équipes ont évité de lourdes pertes, sans pouvoir encore en être certain. [Un monde de nuances](#rp-3653).
+Au retour de la capitale, Miyuka aborde le Kakusei, que Kimino considère désormais comme un échec personnel plus grave encore que le génocide. Il lui témoigne explicitement sa confiance pour la première fois, notamment au sujet de l'aide apportée par Tan. Il estime que la disparition de Kyoko et de l'empereur pourrait provoquer l'effondrement de Teikoku par des luttes internes : il s'agit de son analyse stratégique, non d'une certitude. Il reconnaît avoir demandé trop à Ichihime et s'en excuse. Il espère que les autres équipes ont évité de lourdes pertes, sans pouvoir encore en être certain. [Un monde de nuances](#rp-3653).
 
 De retour au camp, Kimino annonce le sauvetage de Miyuka, le décès de Teko et la nécessité de déplacer les survivants. Il refuse de présenter l'objectif atteint comme une victoire. Il décharge Eiko de la responsabilité exclusive des pertes, refuse de mobiliser les soins pour sa douleur fantôme et demande de recenser les anciens shinobis ralliés à l'Empire. Il soupçonne la mort de Kuro sans pouvoir la confirmer et conserve un doute sur l'allégeance de Hikaru. [Une réussite sans victoire](#rp-3660).
 
@@ -573,7 +573,7 @@ Le paradoxe de Kimino est celui du protecteur qui devient l'un des agents du sys
 
 ### Médecine et Fuinjutsu
 
-La médecine est une vocation fondatrice. Kazami transmet à Kimino les premiers soins et la maîtrise du chakra ; il développe ensuite des compétences de traitement, de transfert et de maintien des fonctions vitales. Les scènes avec Sawako, Risako, Seitô et Moji montrent aussi les limites de ces pouvoirs : il ne sauve pas tous ceux qu'il prend en charge. Les déclarations de Irou Jutsu incluent Iroukizu, Irousaku, Kankaku, Horobosu, Iroukizuni, Konsui et d'autres techniques de traitement ou d'altération du corps. Le Fuinjutsu lui permet notamment de stocker et restituer du chakra à un allié grâce au Katsuryoku No Shiru. Le sceau de surveillance mentionné pendant la capture de Kazami illustre aussi l'usage politique de ses connaissances. [[Hôpital] - Un nouvel élève ?](#rp-641) · [L'effondrement](#rp-1375) · [Moment de vérité](#rp-1429) · [Ultime chance](#rp-1482) · [Une tempête arrive](#rp-1552)
+La médecine est une vocation fondatrice. Kazami transmet à Kimino les premiers soins et la maîtrise du chakra ; il développe ensuite des compétences de traitement, de transfert et de maintien des fonctions vitales. Les scènes avec Sawako, Risako, Seitô et Moji montrent aussi les limites de ces pouvoirs : il ne sauve pas tous ceux qu'il prend en charge. Ses techniques de Irou Jutsu comprennent Iroukizu, Irousaku, Kankaku, Horobosu, Iroukizuni, Konsui et d'autres techniques de traitement ou d'altération du corps. Le Fuinjutsu lui permet notamment de stocker et restituer du chakra à un allié grâce au Katsuryoku No Shiru. Le sceau de surveillance mentionné pendant la capture de Kazami illustre aussi l'usage politique de ses connaissances. [[Hôpital] - Un nouvel élève ?](#rp-641) · [L'effondrement](#rp-1375) · [Moment de vérité](#rp-1429) · [Ultime chance](#rp-1482) · [Une tempête arrive](#rp-1552)
 
 ### Combat rapproché, Katon et Doton
 
@@ -581,7 +581,7 @@ Kimino privilégie les capacités d'un médecin autonome sur le champ de bataill
 
 ### Katon Hito, Deiton et énergie spirituelle
 
-Les déclarations tardives attestent HitoHogo, HitoTate, HitoSupra, HitoKushi et Midori no honō, ainsi que Doro no chissoku (Deiton). La pratique de la méditation et les connaissances médicales accrues sont également attestées. Après le Kakusei, le chakra disponible n'est plus comparable à celui du monde ancien. Lors de la libération de Miyuka, l'usage des flammes vertes provoque une douleur fantôme qui affecte son visage malgré l'absence d'une brûlure visible ; il la dissimule et refuse de détourner le chakra des soignants. Il ne faut pas assimiler toute technique antérieure à une capacité encore utilisable avec la même efficacité. [Retour de flammes](#rp-2656) · [Nouvelle année, nouveaux problèmes](#rp-3606) · [Libération de Miyuka](#rp-3619) · [Une réussite sans victoire](#rp-3660)
+Ses combats tardifs attestent HitoHogo, HitoTate, HitoSupra, HitoKushi et Midori no honō, ainsi que Doro no chissoku (Deiton). La pratique de la méditation et les connaissances médicales accrues sont également attestées. Après le Kakusei, le chakra disponible n'est plus comparable à celui du monde ancien. Lors de la libération de Miyuka, l'usage des flammes vertes provoque une douleur fantôme qui affecte son visage malgré l'absence d'une brûlure visible ; il la dissimule et refuse de détourner le chakra des soignants. Il ne faut pas assimiler toute technique antérieure à une capacité encore utilisable avec la même efficacité. [Retour de flammes](#rp-2656) · [Nouvelle année, nouveaux problèmes](#rp-3606) · [Libération de Miyuka](#rp-3619) · [Une réussite sans victoire](#rp-3660)
 
 ### Commandement, diplomatie et transmission
 
@@ -613,7 +613,7 @@ Le génocide et le projet du Kakusei ne sont pas identiques. Leur écho réside 
 
 ### Les variations de la voix narrative
 
-Les premières scènes alternent l'enthousiasme, le ton familier, les confrontations physiques et les confidences. Les récits de deuil et de captivité donnent davantage de place à l'intériorité et au retour sur les relations anciennes. Le second mandat utilise notamment une narration à la première personne, qui expose la proximité entre le lecteur et le jugement du dirigeant. Les scènes rebelles reviennent à un registre collectif, avec discours, échanges de commandement et reconnaissance de l'échec. Les variations orthographiques et les incertitudes chronologiques limitent parfois la lisibilité ; les récurrences thématiques donnent néanmoins une continuité à des périodes très éloignées.
+Les premières scènes alternent l'enthousiasme, le ton familier, les confrontations physiques et les confidences. Les récits de deuil et de captivité donnent davantage de place à l'intériorité et au retour sur les relations anciennes. Le second mandat utilise notamment une narration à la première personne, qui expose la proximité entre le lecteur et le jugement du dirigeant. Les scènes rebelles reviennent à un registre collectif, avec discours, échanges de commandement et reconnaissance de l'échec. Les variations orthographiques limitent parfois la lisibilité ; les récurrences thématiques donnent néanmoins une continuité à des périodes très éloignées.
 
 ## Place dans le lore
 
@@ -632,9 +632,9 @@ Kimino n'est ni un protecteur irréprochable ni un homme défini uniquement par 
 [[viz:scores]]
 
 - **Construction du personnage (9,5/10).** La vocation médicale, la responsabilité politique et les pertes personnelles forment une identité qui traverse ses changements de camp.
-- **Cohérence psychologique (9,2/10).** L'oscillation entre protection, besoin de puissance et impulsivité demeure lisible ; plusieurs transitions nécessitent néanmoins un recoupement chronologique approfondi.
+- **Cohérence psychologique (9,2/10).** L'oscillation entre protection, besoin de puissance et impulsivité demeure lisible ; certaines transitions restent moins nettement articulées.
 - **Évolution idéologique (9,6/10).** De la fidélité au village au projet d'abolition du règne du chakra, puis à la Rébellion, les ruptures sont explicites et ne constituent pas de simples changements d'étiquette.
-- **Profondeur psychologique (9,3/10).** Le deuil, la culpabilité, les regrets amoureux et la méditation sont développés dans la narration ; certaines réactions restent difficiles à concilier sans revenir aux scènes complètes.
+- **Profondeur psychologique (9,3/10).** Le deuil, la culpabilité, les regrets amoureux et la méditation sont développés dans la narration ; certaines réactions restent plus abruptes que les longues périodes d'introspection.
 - **Qualité des relations (9,5/10).** Les relations avec Kazami, Gekido, Risako, Gokoro, Imawara et Seijuro changent avec les étapes de son parcours ; Eiko et les jeunes rebelles prolongent la transmission.
 - **Complexité morale (9,7/10).** La complicité initiale, la violence envers Seitô et l'alliance avec Borodari empêchent une lecture manichéenne de son idéal protecteur.
 - **Originalité (9/10).** Le médecin devenu chef politique puis opposant au monde né d'un projet auquel il a participé constitue une trajectoire singulière.

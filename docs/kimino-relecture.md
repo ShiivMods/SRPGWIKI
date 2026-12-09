@@ -16,3 +16,10 @@ Branche dev. Première fiche de travail, **non validée pour mise en ligne**.
 - Build, npm test et npm run techniques:test réussis sur le commit 365b9d269068c78b9c3f73f2b09faf362164494e (workflow 48433157838).
 - Les 52 erreurs concernent toutes la page immédiatement suivante à la dernière page récupérée. Cela suggère une détection incorrecte de la fin de sujet ; la présence de pages manquantes reste à vérifier, pas à affirmer.
 - Contrôle des cibles relationnelles : les personnages non encore intégrés restent des relations textuelles ; ne pas créer de fiches secondaires sans preuves suffisantes.
+
+## Relecture partielle du 10 décembre 2026
+
+- Profil : 36 ans, 186 cm, 85 kg confirmés par captures de l'auteur ; avatar 150 × 350 et mini-avatar 100 × 100 ajoutés sans modification des images originales. Nindō toujours inconnu.
+- Contrôle par identifiants : 155 références uniques, 155 entrées de couverture et 155 ancres distinctes dans la biographie, ensembles identiques. Répartition 14/19/35/49/17/13/8, total 155. Douze sections présentes ; moyenne 111,9/120 = 9,325/10. 53 liens relationnels ; aucune cible de groupe absente de la liste des liens.
+- Retours ciblés au JSON indexé : RP 1552 (mort de Risako et de son fils, choix médical), 1632 (deux arbres funéraires et symbole Uzumaki, deuil public), 3653 (confiance envers Miyuka, jugement du Kakusei et analyse politique). Contributions et relation de Miyuka enrichies ; formulations de datation et de technique harmonisées. Les scores ne sont pas modifiés.
+- L'accès brut au JSON de 27,6 Mo a échoué ; seuls des extraits indexés ont pu être consultés. Lecture intégrale, index officiel en direct, pagination et contrôle de toutes les attributions NON VÉRIFIÉS. Fiche maintenue en review ; aucun merge main. Les tests de la nouvelle version doivent être distingués des tests de la première version.
