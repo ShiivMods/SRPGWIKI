@@ -9,7 +9,7 @@ import {loadSecondary,renderSecondary} from './secondary.mjs';
 import {readButton} from './reading.mjs';
 import {LOCAL,loadTechniques,techniquePages} from './techniques.mjs';
 import {harmonizeReferences,referenceDate} from './chronology.mjs';
-import {originClan,postCamp,catalogNavigation} from './character-catalog.mjs';
+import {preCamp,postCamp,affiliationDisplay,validateAffiliations,catalogNavigation} from './character-catalog.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const dir=path.join(root,'data','characters'), dist=path.join(root,'dist');
 const read=async p=>JSON.parse(await fs.readFile(p,'utf8'));
@@ -32,6 +32,7 @@ for(const entry of await fs.readdir(dir,{withFileTypes:true})){
  if(p.id!==entry.name)throw new Error('Dossier incohérent : '+entry.name);
  const n=await read(path.join(folder,'narrative.json')),i=await read(path.join(folder,'ideology.json')),r=await read(path.join(folder,'relations.json')),refs=await read(path.join(folder,'references.json'));
  validateData(p,n,i,r,refs,method);
+ validateAffiliations(p);
  const content=path.join(root,'content','characters',p.id+'.md'), hasContent=await exists(content);
  if(p.status==='validated'&&(!hasContent||mean(n.scores,method.criteria)===null||p.rpsStudied===null))throw new Error(p.name+': validation incomplète');
  let avatar=null;for(const ext of ['webp','png','jpg','jpeg'])if(await exists(path.join(root,'assets','avatars',p.id+'.'+ext))){avatar='/assets/avatars/'+p.id+'.'+ext;break;}
@@ -40,18 +41,19 @@ for(const entry of await fs.readdir(dir,{withFileTypes:true})){
 harmonizeReferences(characters);
 characters.sort((a,b)=>a.name.localeCompare(b.name,'fr'));
 const secondary=await loadSecondary(root,characters,miniAvatars);
+for(const p of secondary)validateAffiliations(p);
 const allCharacters=[...characters,...secondary];
 const techniqueEvidence=await loadTechniques(root);
 const statuses={pending:'Analyse à intégrer',review:'Analyse en cours de validation',validated:'Analyse validée'};
 const nav=[['/','Accueil'],['/personnages/','Personnages'],...(LOCAL?[['/techniques/','Encyclopédie']]:[]),['/systeme-imperial/','Système Impérial'],['/calendrier/','Calendrier']];
 const layout=(title,body,current='')=>'<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+esc(title)+' | Wiki SRPG</title><link rel="stylesheet" href="/assets/style.css"><script defer src="/assets/charts.js"></script><script defer src="/assets/site.js"></script><script defer src="/assets/reading.js"></script></head><body><a class="skip" href="#main">Aller au contenu</a><header><div class="masthead"><a class="brand" href="/">SRPG <span>•</span> WIKI</a><span class="subtitle">Encyclopédie narrative</span></div><nav aria-label="Navigation principale">'+nav.map(([url,label])=>'<a href="'+url+'"'+(current===url?' aria-current="page"':'')+'>'+label+'</a>').join('')+'</nav></header><main id="main">'+body+'</main></body></html>';
 const avatar=p=>p.avatar?'<img class="portrait" src="'+p.avatar+'" width="150" height="350" alt="Portrait de '+esc(p.name)+'">':'<div class="portrait missing" role="img" aria-label="Portrait indisponible">Portrait<br>à ajouter</div>';
-const identityFields=p=>[['Sexe',p.sex],['Âge',p.age],['Taille',p.height],['Poids',p.weight],['Clan',p.clan],['Naissance',p.birth],['Statut',p.lifeStatus],['Appartenance',p.affiliation],['Fonction',p.role],['Nindo',p.nindo]].filter(([,v])=>typeof v==='string'&&v.trim()).map(([label,v])=>'<dt>'+esc(label)+'</dt><dd>'+esc(v)+'</dd>').join('');
+const identityFields=p=>[['Sexe',p.sex],['Âge',p.age],['Taille',p.height],['Poids',p.weight],['Clan',p.clan],['Naissance',p.birth],['Statut',p.lifeStatus],['Appartenance',affiliationDisplay(p)],['Fonction',p.role],['Nindo',p.nindo]].filter(([,v])=>typeof v==='string'&&v.trim()).map(([label,v])=>'<dt>'+esc(label)+'</dt><dd>'+esc(v)+'</dd>').join('');
 const score=p=>p.score===null?'Non renseignée':p.score.toLocaleString('fr-FR',{minimumFractionDigits:1,maximumFractionDigits:1})+' / 10';
 const ageValue=p=>typeof p.age==='string'&&/^\s*\d+\s*ans\b/i.test(p.age)?parseInt(p.age,10):null;
 const technicalLink=p=>LOCAL&&!p.secondary?'<p><a class="action" href="/personnages/'+p.id+'/techniques/">Fiche technique individuelle</a></p>':'';
 const capabilities=p=>'<section id="capacites-connues"><h2>Capacités connues</h2>'+(p.capabilities?.length?'<dl class="capabilities">'+p.capabilities.map(([category,detail])=>'<dt>'+esc(category)+'</dt><dd>'+esc(detail)+'</dd>').join('')+'</dl><p class="capability-note">Inventaire non exhaustif établi à partir des RPs et de la biographie. Les capacités non documentées ne sont pas présumées absentes.</p>':'<p class="capability-note">Capacités non renseignées à ce jour.</p>')+'</section>';
-const index=characters.map(p=>'<li class="index-entry" data-name="'+esc([p.name,...p.aliases].join(' ').toLowerCase())+'" data-sort-name="'+esc(p.name)+'" data-age="'+(ageValue(p)??'')+'" data-score="'+(p.scoreTotal??'')+'" data-origin="'+esc(originClan(p))+'" data-camp="'+esc(postCamp(p))+'"'+(p.status==='pending'?'':' data-reading-entry="'+esc(p.id)+'"')+'><div class="index-name"><a href="/personnages/'+p.id+'/">'+esc(p.name)+'</a><span class="read-indicator" hidden></span></div><span>'+esc(p.status==='pending'?'À venir':[p.hasContent?(p.affiliation||''):'À découvrir',p.age||'Âge inconnu',p.score===null?'Note non renseignée':score(p)].filter(Boolean).join(' · '))+'</span></li>').join('');
+const index=characters.map(p=>'<li class="index-entry" data-name="'+esc([p.name,...p.aliases].join(' ').toLowerCase())+'" data-sort-name="'+esc(p.name)+'" data-age="'+(ageValue(p)??'')+'" data-score="'+(p.scoreTotal??'')+'" data-origin="'+esc(preCamp(p))+'" data-camp="'+esc(postCamp(p))+'"'+(p.status==='pending'?'':' data-reading-entry="'+esc(p.id)+'"')+'><div class="index-name"><a href="/personnages/'+p.id+'/">'+esc(p.name)+'</a><span class="read-indicator" hidden></span></div><span>'+esc(p.status==='pending'?'À venir':[p.hasContent?affiliationDisplay(p):'À découvrir',p.age||'Âge inconnu',p.score===null?'Note non renseignée':score(p)].filter(Boolean).join(' · '))+'</span></li>').join('');
 const pages=new Map();
 if(LOCAL)techniquePages(techniqueEvidence,allCharacters,layout,pages);
 const calendar=await fs.readFile(path.join(root,'content','calendrier.md'),'utf8');
