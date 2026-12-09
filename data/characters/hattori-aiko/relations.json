@@ -4,13 +4,13 @@
       "target": "hattori-ashura",
       "name": "Hattori Ashura",
       "importance": 9.8,
-      "description": "Frère et compagnon dont Aïko dénonce les infidélités, les abus et la violence. Attachement conditionné, dépendance financière, désir de mariage puis volonté de le maintenir détenu ; elle envisage de le tuer sans le faire dans le corpus."
+      "description": "Frère et compagnon dont Aïko dénonce les infidélités, les abus et la violence. Attachement conditionné, dépendance financière, désir de mariage puis volonté de le maintenir détenu ; elle envisage de le tuer sans le faire dans le corpus. Elle lui attribue la fausse accusation qui aurait conduit leur père à les chasser du foyer. Ses déclarations ne constituent pas une preuve indépendante de l'ensemble des actes rapportés."
     },
     {
       "target": "hattori-shina",
       "name": "Hattori Shina",
       "importance": 9,
-      "description": "Amie rencontrée de nuit, puis compagne de shopping et de mission. Leur éducation similaire et leurs aspirations divergentes permettent à Aïko de réfléchir à sa propre dépendance ; Shina tente de tempérer ses provocations."
+      "description": "Amie rencontrée de nuit, puis compagne de shopping et de mission. Leur éducation similaire et leurs aspirations divergentes permettent à Aïko de réfléchir à sa propre dépendance ; Shina tente de tempérer ses provocations. Lors de leur première rencontre, Aïko lui offre un réconfort qu'elle qualifie de fraternel et lui conseille de trouver un juste milieu entre son éducation et ses propres excès."
     },
     {
       "target": "miwaku-kazuko",
@@ -82,7 +82,7 @@
       "target": "miwaku-law",
       "name": "Miwaku Law",
       "importance": 4.4,
-      "description": "La réunion concerne les captifs Miwaku ; les premières interventions du compte Law mettent en scène le patron Tomi-san, pas nécessairement Law lui-même. Pas de relation personnelle attestée."
+      "description": "La réunion concerne les captifs Miwaku et notamment Law, alors absent. Le compte de Law interprète le patron Tomi-san dans ce RP. Il s'agit d'un lien indirect par l'affaire des enfants et non d'une rencontre personnelle établie."
     }
   ],
   "groups": [

@@ -5,9 +5,9 @@
     "Ordre": 7,
     "Loyauté": 8,
     "Pragmatisme": 7,
-    "Radicalisme": 6,
+    "Radicalisme": 8,
     "Transcendance": 2,
-    "Collectivisme": 7
+    "Collectivisme": 8
   },
   "timeline": [
     {
@@ -35,9 +35,9 @@
         "Ordre": 6,
         "Loyauté": 6,
         "Pragmatisme": 7,
-        "Radicalisme": 6,
+        "Radicalisme": 8,
         "Transcendance": 2,
-        "Collectivisme": 6
+        "Collectivisme": 7
       }
     },
     {
@@ -50,9 +50,9 @@
         "Ordre": 7,
         "Loyauté": 8,
         "Pragmatisme": 7,
-        "Radicalisme": 6,
+        "Radicalisme": 8,
         "Transcendance": 2,
-        "Collectivisme": 7
+        "Collectivisme": 8
       }
     }
   ]
