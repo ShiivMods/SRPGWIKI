@@ -395,3 +395,24 @@ test('le Système Impérial est accessible et ses schémas sont rendus',()=>{
  assert.match(html,/Proposition à soumettre à l&#39;Empereur/);
  assert.doesNotMatch(html,/Institutions et informations à compléter|Ministère non identifié|Étude de cas/);
 });
+
+import {renderNews} from './news.mjs';
+test('les nouveautés affichent cinq annonces au plus, triées par date, avec liens sûrs',()=>{
+ const entries=Array.from({length:7},(_,i)=>({date:'2026-12-0'+(i+1),title:'Annonce '+(i+1),description:'<script>test</script>',href:'/personnages/'}));
+ const html=renderNews(entries);
+ assert.equal((html.match(/class="home-news-item"/g)||[]).length,5);
+ assert.ok(html.indexOf('Annonce 7')<html.indexOf('Annonce 3'));
+ assert.doesNotMatch(html,/Annonce 1|Annonce 2/);
+ assert.match(html,/&lt;script&gt;/);
+ assert.throws(()=>renderNews([{...entries[0],href:'//example.com/'}]));
+ assert.throws(()=>renderNews([{...entries[0],date:'2026-02-31'}]));
+ assert.match(renderNews([]),/Aucune nouveauté/);
+});
+test('l’accueil contient le panneau nouveautés et conserve ses liens éditoriaux',()=>{
+ const html=readFileSync(new URL('../dist/index.html',import.meta.url),'utf8');
+ assert.match(html,/class="home-layout"[^]*class="intro"[^]*class="home-news"/);
+ const count=(html.match(/class="home-news-item"/g)||[]).length;
+ const news=JSON.parse(readFileSync(new URL('../data/news.json',import.meta.url),'utf8'));
+ assert.equal(count,Math.min(5,news.length));
+ assert.match(html,/href="\/systeme-imperial\//);
+});

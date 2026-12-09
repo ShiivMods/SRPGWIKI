@@ -90,3 +90,9 @@ Si un contrôle ne peut être effectué, le marquer NON VÉRIFIÉ et ne pas anno
 
 ## 8. État de référence de l'audit du 7 décembre 2026
 Sur dev, avant ce fichier : trois commits d'avance sur main. Contrôle structurel de 16 fiches récentes (Sayuri, Kuro, Yuna, Hidemi, Kenshin, Akiko, Nowaki, Shizuka, Rin, Chizue, Okasan, Usagi, Soma, Ayaki, Soshi, Asae) : 446 références RP distinctes par fiche au total, nombres concordants avec les profils. Cela ne prouve pas l'exhaustivité par rapport aux sources originales ni la justesse des analyses. Les cinq dernières fiches ont les douze clés de notation correctes ; les justifications individuelles restent à étoffer notamment pour Usagi, Soshi, Soma et Ayaki. Le lien Kazuko vers Chihiro est corrigé vers miwaku-okasan. Le validateur éditorial existant contrôle sections vides et titres dupliqués, pas la qualité du texte. Exécution locale des tests non vérifiée lors de ce contrôle (clonage réseau indisponible). Ne pas considérer ces points comme une validation finale.
+
+## 9. Nouveautés de l'accueil
+- Les annonces sont éditoriales et destinées aux lecteurs, jamais produites automatiquement à partir des commits.
+- Avant chaque merge vers main, proposer à l'auteur les annonces nouvelles ou modifiées, et obtenir sa validation explicite de la sélection et des formulations. Ne pas annoncer une fiche comme validée si elle ne l'est pas.
+- Alimenter manuellement `data/news.json` sur dev (date réelle de modification, titre, description courte et lien interne facultatif). Pour une même date, placer les plus récentes en premier. Le site affiche au maximum les cinq dernières entrées. Conserver les annonces précédentes tant qu'elles sont pertinentes ; aucune obligation d'en ajouter à chaque merge.
+- Les annonces préparées sur dev sont des propositions tant qu'elles n'ont pas été approuvées pour main.
