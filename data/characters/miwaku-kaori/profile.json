@@ -1,0 +1,49 @@
+{
+  "id": "miwaku-kaori",
+  "name": "Miwaku Kaori",
+  "aliases": [
+    "Papillon noir",
+    "Hanako",
+    "Kitanai",
+    "Kitto Kaori",
+    "Chikara Akari",
+    "Eri",
+    "Ito"
+  ],
+  "sex": "Féminin",
+  "age": "45 ans lors de ses derniers RPs",
+  "height": "168 cm",
+  "weight": "53 kg",
+  "clan": "Miwaku",
+  "affiliation": "Kumo · Konoha (sous couverture) · Captive",
+  "postKakuseiCamp": "Inconnu",
+  "affiliationNote": "Espionne kumojin, infiltrée à Konoha sous plusieurs identités ; détenue après la disparition de Kimino.",
+  "role": "Espionne, visionnaire",
+  "lifeStatus": "En vie lors de sa dernière apparition ; état grave, devenir inconnu.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 14,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1520/Miwaku_Kaori",
+  "capabilities": [
+    [
+      "Miwaku Henge",
+      "Copie d'apparence et de chakra, infiltration."
+    ],
+    [
+      "Genjutsu",
+      "Détection, rupture et transmission d'images mentales."
+    ],
+    [
+      "Visions Miwaku",
+      "Don héréditaire ; prédictions non nécessairement infaillibles."
+    ],
+    [
+      "Kuchikamizake et bokken",
+      "Savoir clanique et entraînement martial."
+    ],
+    [
+      "Renseignement",
+      "Couvertures, contacts, observation et transmission d'informations."
+    ]
+  ]
+}
