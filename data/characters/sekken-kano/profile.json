@@ -25,5 +25,7 @@
       "Compétences civiles",
       "Agriculture, construction, organisation de convoi, négociation, gestion collective, survie, formation au sabre et recherche de nourriture."
     ]
-  ]
+  ],
+  "preKakuseiCamp": "Civil",
+  "postKakuseiCamp": "Indépendant"
 }
