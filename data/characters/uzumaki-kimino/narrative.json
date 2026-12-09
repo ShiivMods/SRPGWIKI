@@ -1,0 +1,208 @@
+{
+  "scores": {
+    "Construction du personnage": 9.5,
+    "Cohérence psychologique": 9.2,
+    "Évolution idéologique": 9.6,
+    "Profondeur psychologique": 9.3,
+    "Qualité des relations": 9.5,
+    "Complexité morale": 9.7,
+    "Originalité": 9,
+    "Symbolisme": 9.4,
+    "Qualité d’écriture": 8,
+    "Intégration au lore": 9.7,
+    "Impact narratif": 9.5,
+    "Construction de l’arc narratif à ce jour": 9.5
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Les racines de la force",
+      "period": "Vers les ans -24 à -12",
+      "description": "Le meurtre de sa mère, l'éducation brutale de Gokoro et la perte d'une première équipe orientent Kimino vers un idéal de protection. Son retour à Konoha le conduit à nouer des liens qui ne se réduisent pas à son clan.",
+      "rps": 14
+    },
+    {
+      "id": "II",
+      "label": "La fracture du génocide et la quête de justice",
+      "period": "Vers les ans -12 à -8",
+      "description": "La réunion organisée par Gekido place Kimino entre l'ordre du Hokage, le jugement moral et ses attachements. Il désapprouve la purge, mais son obéissance proclamée et son silence durable font partie de sa responsabilité. La période suivante est traversée par la haine et l'effort de redevenir utile.",
+      "rps": 19
+    },
+    {
+      "id": "III",
+      "label": "Le premier Hokage : unir et transmettre",
+      "period": "Vers l'an -7",
+      "description": "La prise de pouvoir donne à Kimino la possibilité de transformer ses convictions en institutions. Il cherche à réunir les clans, nomme des personnes de confiance et fait de la médecine et de la formation des piliers de la sécurité. Son rapprochement avec Risako associe construction politique et reconstruction intime.",
+      "rps": 35
+    },
+    {
+      "id": "IV",
+      "label": "Le règne menacé : l'autorité, la haine et le deuil",
+      "period": "Vers les ans -6 à -5",
+      "description": "La menace de Gekido, les crises diplomatiques et les pertes intimes transforment le jeune dirigeant. La violence exercée sur Seitô constitue une fracture morale, suivie d'un effort de réparation. La mort de Risako et de leur enfant rend son rapport au pouvoir profondément différent.",
+      "rps": 49
+    },
+    {
+      "id": "V",
+      "label": "La captivité : la mort de la haine et le départ",
+      "period": "Vers les ans -5 à -4",
+      "description": "L'expédition vers Tekunoroji débouche sur la capture de Kimino. L'isolement lui donne le temps de réfléchir à ses pertes, à ses responsabilités et à ses relations. Sa libération ne rétablit pas automatiquement sa place dans l'ordre de Konoha.",
+      "rps": 17
+    },
+    {
+      "id": "VI",
+      "label": "Le second Hokage et la trahison des idéaux",
+      "period": "Vers l'an 0",
+      "description": "Kimino retrouve le pouvoir et tente de consolider Konoha tout en s'engageant dans le projet de Borodari. La question n'est plus seulement de protéger un village : il souhaite mettre fin à un système qui reproduit les guerres, mais risque de traiter à son tour des vies comme des sacrifices.",
+      "rps": 13
+    },
+    {
+      "id": "VII",
+      "label": "Les survivants de l'ancien monde",
+      "period": "Vers les ans 2 et 8",
+      "description": "Le résultat du Kakusei contredit les espoirs de Kimino. Il organise une résistance contre l'Empire de Teikoku, accepte de reconnaître son erreur devant Eiko et recherche des moyens de préserver les survivants. L'échec du sauvetage collectif impose de nouveaux choix.",
+      "rps": 8
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -12,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 5,
+        "Besoin de puissance": 9,
+        "Culpabilité": 6,
+        "Attachement": 8,
+        "Haine": 4,
+        "Responsabilité": 7
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -8,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 4,
+        "Besoin de puissance": 9,
+        "Culpabilité": 8,
+        "Attachement": 9,
+        "Haine": 8,
+        "Responsabilité": 7
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -7,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 7,
+        "Besoin de puissance": 8,
+        "Culpabilité": 6,
+        "Attachement": 10,
+        "Haine": 5,
+        "Responsabilité": 9
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 3,
+        "Besoin de puissance": 9,
+        "Culpabilité": 10,
+        "Attachement": 10,
+        "Haine": 9,
+        "Responsabilité": 9
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Besoin de puissance": 7,
+        "Culpabilité": 9,
+        "Attachement": 9,
+        "Haine": 3,
+        "Responsabilité": 7
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 6,
+        "Besoin de puissance": 8,
+        "Culpabilité": 8,
+        "Attachement": 8,
+        "Haine": 5,
+        "Responsabilité": 8
+      }
+    },
+    {
+      "era": "VII",
+      "historicalYear": 8,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 7,
+        "Besoin de puissance": 7,
+        "Culpabilité": 10,
+        "Attachement": 9,
+        "Haine": 5,
+        "Responsabilité": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "cycle": {
+      "type": "flow",
+      "items": [
+        [
+          "Impuissance",
+          "Perdre ceux qu'il voulait sauver."
+        ],
+        [
+          "Puissance et autorité",
+          "Médecine, combat, gouvernement."
+        ],
+        [
+          "Le prix de l'ordre",
+          "Génocide, violence punitive, sacrifices."
+        ],
+        [
+          "La faute reconnue",
+          "Captivité, Kakusei et responsabilité."
+        ],
+        [
+          "Protéger autrement",
+          "Préserver les survivants sans confondre succès et victoire."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Protéger",
+          "Soigner, transmettre et unir les clans."
+        ],
+        [
+          "Obéir",
+          "Accepter des ordres malgré le désaccord."
+        ],
+        [
+          "Transformer",
+          "Soutenir un projet qui dépasse les villages."
+        ],
+        [
+          "Réparer",
+          "Reconnaître les pertes et protéger les survivants."
+        ]
+      ]
+    }
+  }
+}

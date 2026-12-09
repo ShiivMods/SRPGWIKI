@@ -1,0 +1,119 @@
+{
+  "current": {
+    "Humanisme": 8,
+    "Liberté": 9,
+    "Ordre": 7,
+    "Loyauté": 9,
+    "Pragmatisme": 8,
+    "Radicalisme": 7,
+    "Transcendance": 6,
+    "Collectivisme": 9
+  },
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -12,
+      "dateStatus": "probable",
+      "values": {
+        "Humanisme": 8,
+        "Liberté": 4,
+        "Ordre": 8,
+        "Loyauté": 9,
+        "Pragmatisme": 6,
+        "Radicalisme": 4,
+        "Transcendance": 6,
+        "Collectivisme": 8
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -8,
+      "dateStatus": "probable",
+      "values": {
+        "Humanisme": 6,
+        "Liberté": 4,
+        "Ordre": 8,
+        "Loyauté": 8,
+        "Pragmatisme": 6,
+        "Radicalisme": 7,
+        "Transcendance": 5,
+        "Collectivisme": 8
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -7,
+      "dateStatus": "probable",
+      "values": {
+        "Humanisme": 8,
+        "Liberté": 6,
+        "Ordre": 9,
+        "Loyauté": 9,
+        "Pragmatisme": 8,
+        "Radicalisme": 5,
+        "Transcendance": 4,
+        "Collectivisme": 9
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Humanisme": 5,
+        "Liberté": 4,
+        "Ordre": 9,
+        "Loyauté": 8,
+        "Pragmatisme": 6,
+        "Radicalisme": 8,
+        "Transcendance": 4,
+        "Collectivisme": 8
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Humanisme": 8,
+        "Liberté": 9,
+        "Ordre": 6,
+        "Loyauté": 7,
+        "Pragmatisme": 7,
+        "Radicalisme": 4,
+        "Transcendance": 6,
+        "Collectivisme": 7
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Humanisme": 6,
+        "Liberté": 8,
+        "Ordre": 7,
+        "Loyauté": 6,
+        "Pragmatisme": 7,
+        "Radicalisme": 9,
+        "Transcendance": 7,
+        "Collectivisme": 9
+      }
+    },
+    {
+      "era": "VII",
+      "historicalYear": 8,
+      "dateStatus": "probable",
+      "values": {
+        "Humanisme": 8,
+        "Liberté": 9,
+        "Ordre": 7,
+        "Loyauté": 9,
+        "Pragmatisme": 8,
+        "Radicalisme": 7,
+        "Transcendance": 6,
+        "Collectivisme": 9
+      }
+    }
+  ]
+}

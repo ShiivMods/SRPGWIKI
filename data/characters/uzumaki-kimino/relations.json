@@ -1,0 +1,640 @@
+{
+  "links": [
+    {
+      "target": "uzumaki-gekido",
+      "name": "Uzumaki Gekido",
+      "importance": 10,
+      "description": "Premier Hokage auquel Kimino renouvelle sa fidélité, puis concepteur du génocide qu'il désapprouve sans oser désobéir ouvertement. Il devient la cible de sa haine et une référence négative durable. Kimino se compare à lui lorsqu'il doute du projet de Borodari, puis se demande si Gekido aurait mieux protégé le village."
+    },
+    {
+      "target": "uzumaki-kazami",
+      "name": "Uzumaki Kazami",
+      "importance": 10,
+      "description": "Maître en médecine, figure familiale et objet d'une attirance ambiguë. Elle l'écarte de la purge ; il garde le secret. Les retrouvailles alternent protection, interrogation, chantage et coopération médicale. Après la mort de Risako, il recherche sa présence, sans pour autant prétendre que leur ancienne relation soit restaurée."
+    },
+    {
+      "target": "kirishitan-risako",
+      "name": "Kirishitan Risako",
+      "importance": 10,
+      "description": "Dirigeante d'Iwa, partenaire de la fusion, Hokage et épouse. Leur union réunit le projet politique et l'espoir familial. Sa mort et celle de leur enfant détruisent cette perspective. Kimino présente leur amour comme irremplaçable et continue de leur parler en pensée ou sur leur tombe."
+    },
+    {
+      "target": "uzumaki-gokoro",
+      "name": "Uzumaki Gokoro",
+      "importance": 9.6,
+      "description": "Oncle et éducateur. Les violences de son alcoolisme marquent l'enfance de Kimino, qui lui attribue aussi une part de sa force et reproduit plusieurs de ses méthodes. Il lui confie des élèves et conserve un lien familial, sans que cela annule la maltraitance."
+    },
+    {
+      "target": "borodari",
+      "name": "Hidetakadan Borodari",
+      "importance": 10,
+      "description": "Gouverneur qui fait de Kimino un prisonnier puis un partenaire. Leur projet vise à dépasser le règne des shinobis, malgré les doutes de Kimino et sa répugnance pour certaines méthodes. Le Kakusei conduit Kimino à reconnaître l'erreur de cette association et à combattre l'Empire qui en résulte."
+    },
+    {
+      "target": "chikara-tsubasa",
+      "name": "Chikara Tsubasa",
+      "importance": 9.1,
+      "description": "Première relation amoureuse attestée, contraire aux frontières claniques. La menace du génocide rend ce lien dangereux. Leur proximité persiste après son union avec Shimazu et lors de leur accession au pouvoir, mais Kimino finit par renoncer à leur avenir commun et lui pardonne en prison."
+    },
+    {
+      "target": "kitto-seijuro",
+      "name": "Kitto Seijuro",
+      "importance": 9.6,
+      "description": "Ami rencontré au temple, partenaire d'entraînement et référence martiale. Le retour de Seijuro ne rétablit pas entièrement leur confiance, notamment au sujet de Kazami et du gouvernement. Leurs conceptions de la paix divergent avant le Kakusei ; leur dernière conversation pré-Kakusei constitue un adieu."
+    },
+    {
+      "target": "uzumaki-imawara",
+      "name": "Uzumaki Imawara",
+      "importance": 9.2,
+      "description": "Ami, compagnon de combat et premier bras droit de son règne. Kimino l'aide à chercher ses origines, le promeut et reconnaît sa progression jusqu'à accepter une défaite. Il souffre de son absence et de son sort incertain, mais refuse de sacrifier une nouvelle équipe pour une recherche qu'il juge trop risquée."
+    },
+    {
+      "target": "uzumaki-kara",
+      "name": "Uzumaki Kara",
+      "importance": 8.6,
+      "description": "Amie ancienne avec laquelle il partage proximité et intimité. Il ne répond pas à l'ensemble de ses attentes amoureuses. Sa mort le bouleverse ; il revient sur ses regrets en captivité."
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "importance": 9.7,
+      "description": "Connue de Konoha, fille de Hegi, elle devient un pilier de la Rébellion. Kimino lui confie sa responsabilité dans le projet antérieur au Kakusei, accepte son initiative et la nomme à ses côtés. Il lui fait confiance pour diriger les opérations et refuse qu'elle porte seule le poids des pertes."
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "name": "Uzumaki Miyuka",
+      "importance": 9,
+      "description": "Ancienne déserteuse dont il se méfie d'abord. Il lui confie la mission de mettre en scène sa mort, puis conduit une opération pour la libérer de l'Empire. Le retour de Miyuka constitue un objectif atteint, mais non une victoire compte tenu des pertes."
+    },
+    {
+      "target": "kitto-ichihime",
+      "name": "Kitto Ichihime",
+      "importance": 8.6,
+      "description": "Jeune médecin impliquée dans la libération de Miyuka. Kimino lui reconnaît la possibilité de partir, puis s'excuse d'avoir exigé davantage qu'elle ne pouvait supporter. L'épisode interroge son rapport à la liberté des plus jeunes."
+    },
+    {
+      "target": "chikara-heiwa",
+      "name": "Chikara Heiwa",
+      "importance": 8.9,
+      "description": "Hokage choisie en son absence, elle incarne un mode de gouvernement qu'il juge trop rigide. Après le Kakusei, leurs jugements divergent sur les risques militaires. Il lui confie néanmoins la direction du camp en son absence, reconnaissant son expérience malgré leur antipathie."
+    },
+    {
+      "target": "kitto-hegi",
+      "name": "Kitto Hegi",
+      "importance": 9,
+      "description": "Intendante à laquelle il confie la réorganisation de la sécurité et la préparation de l'accueil de Kazuko. Son souvenir contribue à sa confiance ultérieure envers Eiko. La relation institutionnelle ne doit pas être réduite à la filiation de ses filles."
+    },
+    {
+      "target": "uzumaki-seito",
+      "name": "Uzumaki Seitô",
+      "importance": 9.3,
+      "description": "Victime d'une sanction physique de Kimino qui lui inflige des blessures critiques. Kimino sollicite Kazami pour le sauver, lui présente ses excuses et participe ensuite à sa formation. Le lien expose les contradictions de son idéal de protection."
+    },
+    {
+      "target": "chikara-kano",
+      "name": "Chikara Kano",
+      "importance": 8.6,
+      "description": "Jeune médecin qui participe au sauvetage de Seitô et reçoit l'enseignement de Kimino. Le maître reconnaît son potentiel mais s'irrite de sa sensibilité ; leur travail commun révèle les limites et l'évolution de sa pédagogie."
+    },
+    {
+      "target": "uzumaki-mako",
+      "name": "Uzumaki Mako",
+      "importance": 9.2,
+      "description": "Mère de Seitô, elle affronte Kimino au sujet de ses violences. Le Hokage la rétrograde, puis leur rapprochement après la mort de Risako permet la création de l'ANBU et une coopération autour de Kazami et de la sécurité."
+    },
+    {
+      "target": "kitto-kotaro",
+      "name": "Kitto Kotaro",
+      "importance": 8.8,
+      "description": "Ancien compagnon, chef de la police nommé par Kimino. Leurs échanges mêlent confiance, désaccords politiques et entraînement. Le retour de captivité permet une conversation plus personnelle ; après l'opération rebelle, il apparaît parmi les personnes recherchées, ce que Kimino regrette."
+    },
+    {
+      "target": "chikara-azukiyo",
+      "name": "Chikara Azukiyo",
+      "importance": 8.7,
+      "description": "Combattant d'abord difficile à approcher, puis collègue Hokage. Ils dépassent certains préjugés claniques par le combat, les missions et les confidences. Kimino reconnaît sa valeur, tout en lui cachant initialement certains éléments concernant Kazami."
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "importance": 8.8,
+      "description": "Compagnon de clan et de mission, lié à Tsubasa. Kimino le respecte profondément malgré ses propres sentiments et sa frustration. Il lui confie des missions, le soutient après un retour meurtrier et intervient dans le secret entourant la fille de Gekido et Kazami."
+    },
+    {
+      "target": "kitto-keisan",
+      "name": "Kitto Keisan",
+      "importance": 8.5,
+      "description": "Interlocuteur politique et enquêteur. Il désapprouve les risques pris par l'aveu public de Kimino, échange avec lui sur les menaces extérieures et reçoit des responsabilités. Leur relation illustre la différence entre soulagement moral personnel et intérêt de la République."
+    },
+    {
+      "target": "kitto-shinji",
+      "name": "Kitto Shinji",
+      "importance": 8.4,
+      "description": "Successeur de Gekido, il accueille Kimino, échange avec lui sur la justice et lui confie finalement la charge de Hokage Uzumaki. Kimino hérite du pouvoir sans se croire initialement plus légitime."
+    },
+    {
+      "target": "uzumaki-taram",
+      "name": "Uzumaki Taram",
+      "importance": 7.5,
+      "description": "Cousine et responsable de l'Eda, auprès de laquelle Kimino vit et s'entraîne. L'affection initiale et la fierté du service coexistent avec la distance qu'il décrit plus tard."
+    },
+    {
+      "target": "uzumaki-jin",
+      "name": "Uzumaki Jin",
+      "importance": 9.2,
+      "description": "Partisan du génocide auquel Kimino s'oppose verbalement. Il le soupçonne après la chute de Gekido, puis accepte malgré son aversion de travailler à ses côtés dans le projet de Borodari. Le rapprochement politique ne constitue pas une réconciliation personnelle."
+    },
+    {
+      "target": "uzumaki-seiji",
+      "name": "Uzumaki Seiji",
+      "importance": 8.4,
+      "description": "Élève choisi et formé au Taijutsu et aux arts Uzumaki. Kimino le conduit auprès de Gokoro et admire ses progrès. Lors de son départ, il lui assure que leur lien ne sera pas remplacé par une hostilité politique."
+    },
+    {
+      "target": "chikara-korosu",
+      "name": "Chikara Korosu",
+      "importance": 8.1,
+      "description": "Élève auquel il refuse d'attribuer la culpabilité de ses parents. Ils s'entraînent puis partent en mission contre un tueur. Leur relation montre la possibilité d'une transmission dépassant le conflit entre clans."
+    },
+    {
+      "target": "chikara-matsuo",
+      "name": "Chikara Matsuo",
+      "importance": 8.1,
+      "description": "Kimino discerne chez lui la colère et le potentiel de la jeune génération. Il l'encourage à progresser, mais le reprend lorsqu'il menace un supérieur. Il le promeut dans le contexte des besoins de la défense."
+    },
+    {
+      "target": "chikara-norio",
+      "name": "Chikara Norio",
+      "importance": 7.1,
+      "description": "Élève qu'il confronte violemment à son hostilité clanique et qu'il confie ensuite à Gokoro. La relation illustre les limites de son modèle éducatif."
+    },
+    {
+      "target": "chikara-shirona",
+      "name": "Chikara Shirona",
+      "importance": 8.2,
+      "description": "Confidente et agente qui cherche à le sortir de son isolement pendant la crise. Il lui confie des tâches liées à Kazami et accepte son soutien."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 8.5,
+      "description": "Interlocutrice durant la captivité, elle partage un moment de liberté avec lui à sa sortie. Ils se retrouvent lors du second mandat dans un cadre diplomatique tendu. Le respect personnel ne supprime pas les intérêts opposés."
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "importance": 7.8,
+      "description": "Élève occasionnelle après sa captivité, elle partage avec lui des interrogations sur le sens des obligations shinobis. Kimino lui transmet des conseils sur la haine et les choix, sans que leur relation devienne l'axe principal de sa trajectoire."
+    },
+    {
+      "target": "chikara-hikaru",
+      "name": "Chikara Hikaru",
+      "importance": 8,
+      "description": "Jeune interlocutrice avant le Kakusei, puis ancienne camarade rencontrée dans la capitale. Kimino reconnaît qu'elle contribue à leur fuite malgré l'hostilité initiale. Il ne considère pas son ralliement impérial comme certain."
+    },
+    {
+      "target": "chikara-seishiro",
+      "name": "Chikara Seishiro",
+      "importance": 7.9,
+      "description": "Partenaire des institutions de Konoha et de la Rébellion. Il participe aux opérations de sauvetage et porte le poids des pertes du train. Kimino compte sur ses capacités sans lui attribuer les choix des autres chefs."
+    },
+    {
+      "target": "kitto-jiken",
+      "name": "Kitto Jiken",
+      "importance": 7.9,
+      "description": "Membre de la Rébellion et acteur de l'opération du train, il revient blessé. Kimino le maintient auprès du camp durant l'expédition envisagée vers l'archipel."
+    },
+    {
+      "target": "hattori-reika",
+      "name": "Hattori Reika",
+      "importance": 7.6,
+      "description": "Ancienne Hattori rencontrée après la mise en scène de sa mort. Kimino se méfie de sa violence mais considère son potentiel ; il lui confie ensuite un rôle dans la protection du camp."
+    },
+    {
+      "target": "kirishitan-seth",
+      "name": "Kirishitan Seth",
+      "importance": 8,
+      "description": "Chargé de missions de sécurité et associé aux forestiers avant leur dissolution. Kimino lui confie des responsabilités, prend parfois des décisions sans le consulter et intervient lors des conséquences de la mission du désert."
+    },
+    {
+      "target": "kirishitan-sawako",
+      "name": "Kirishitan Sawako",
+      "importance": 8.2,
+      "description": "Médecin à laquelle il propose la direction de l'hôpital. Incapable de la sauver d'un poison, il répond à sa demande d'abréger ses souffrances. Cette impuissance marque aussi Risako."
+    },
+    {
+      "target": "kuromoku-tomohiko",
+      "name": "Kuromoku Tomohiko",
+      "importance": 7.1,
+      "description": "Soldat de l'Éden rencontré lors du rapprochement avec Iwa. Kimino éprouve ses capacités puis lui transmet des techniques. La relation matérialise la coopération avec les Kirishitan."
+    },
+    {
+      "target": "uzumaki-sayuri",
+      "name": "Uzumaki Sayuri",
+      "importance": 7.3,
+      "description": "Accueillie comme Uzumaki à Konoha, elle participe au tournoi. Leur échange sur la religion et les marques laissées sur Kimino révèle une confrontation entre croyance et autorité politique."
+    },
+    {
+      "target": "mitsuna-same",
+      "name": "Mitsuna Same",
+      "importance": 7.2,
+      "description": "Kimino lui offre une place à Konoha et le défend face aux préjugés de Zackley durant la mission vers Tekunoroji."
+    },
+    {
+      "target": "kirishitan-zackley",
+      "name": "Kirishitan Zackley",
+      "importance": 7,
+      "description": "Partenaire de mission à Tekunoroji. Kimino conteste ses préjugés envers Same, puis renvoie son escorte à Konoha. Leur échange souligne la persistance des antagonismes malgré la fusion."
+    },
+    {
+      "target": "uzumaki-tetsuko",
+      "name": "Uzumaki Tetsuko",
+      "importance": 7.3,
+      "description": "Jeune shinobi promue durant le second mandat, présente lors des événements du désert. Kimino reconnaît son talent et se retrouve face aux conséquences de ses choix sur ceux qu'il voulait protéger."
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "importance": 6.9,
+      "description": "Interrogé sur Akiko pendant le second mandat. Son absence et la nécessité de le retrouver figurent parmi les nouvelles priorités de la Rébellion."
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "importance": 7,
+      "description": "Kimino organise sa rencontre avec Kazuko et cherche à éviter une crise entre les délégations. Sa protection de Konoha s'accompagne d'une surveillance imposée."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 8,
+      "description": "Intervient durant les événements du désert. Kimino le considère comme l'exemple d'une puissance excessive et instable, tout en étant lui-même engagé dans un projet qui menace l'ensemble du monde shinobi."
+    },
+    {
+      "target": "chikara-kuro",
+      "name": "Chikara Kuro",
+      "importance": 7.8,
+      "description": "Ancien shinobi affronté pendant la libération de Miyuka. Kimino l'estime probablement neutralisé par ses flammes vertes mais ne confirme pas son décès."
+    },
+    {
+      "target": "gaikotsu-konton",
+      "name": "Gaikotsu Konton",
+      "importance": 6.8,
+      "description": "Voisin de cellule qui provoque Kimino, révèle sa colère persistante et constitue un contrepoint à sa méditation ultérieure."
+    },
+    {
+      "target": "kirishitan-moji",
+      "name": "Kirishitan Moji",
+      "importance": 7.5,
+      "description": "Intervient dans les affaires de Konoha et dans le désert, où Kimino cherche à le maintenir en vie malgré de très graves blessures. Ce secours est confronté à son sentiment de responsabilité dans le désastre."
+    },
+    {
+      "target": "chikara-nagisa",
+      "name": "Chikara Nagisa",
+      "importance": 6.8,
+      "description": "Rencontre qui mêle soins, discussion sur la religion, intimité et violence. Elle révèle la contradiction entre la vocation médicale et les réactions agressives de Kimino."
+    },
+    {
+      "target": "chikara-oni",
+      "name": "Chikara Oni",
+      "importance": 7.1,
+      "description": "Interlocuteur et partenaire d'entraînement durant la période du Hokage ; également présent dans les événements du désert. Les relations politiques ne garantissent pas la permanence d'une alliance."
+    },
+    {
+      "target": "uzumaki-kanashisa",
+      "name": "Uzumaki Kanashisa",
+      "importance": 6.8,
+      "description": "Kimino organise des examens et un suivi à son retour, cherche à comprendre la marque qu'elle porte, sans réduire la jeune fille à un danger abstrait."
+    },
+    {
+      "target": "chikara-hinae",
+      "name": "Chikara Hinae",
+      "importance": 6.8,
+      "description": "Accueillie à Konoha après son exil, elle rencontre le Hokage dans plusieurs contextes. Il reconnaît la possibilité d'une nouvelle place dans le village."
+    },
+    {
+      "target": "chikara-takehiko",
+      "name": "Chikara Takehiko",
+      "importance": 6.6,
+      "description": "Propose de participer à un projet de colonisation d'Iwa. Kimino reconnaît les motivations économiques et organise une reconnaissance avant de s'engager."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille, amours et mentors",
+      "targets": [
+        "uzumaki-gekido",
+        "uzumaki-kazami",
+        "kirishitan-risako",
+        "uzumaki-gokoro",
+        "chikara-tsubasa",
+        "uzumaki-kara",
+        "uzumaki-shimazu",
+        "uzumaki-taram"
+      ]
+    },
+    {
+      "label": "Élèves et médecine",
+      "targets": [
+        "uzumaki-seito",
+        "chikara-kano",
+        "uzumaki-mako",
+        "uzumaki-seiji",
+        "chikara-korosu",
+        "chikara-matsuo",
+        "chikara-norio",
+        "kitto-kyoko",
+        "kirishitan-sawako",
+        "kuromoku-tomohiko",
+        "uzumaki-tetsuko",
+        "uzumaki-kanashisa"
+      ]
+    },
+    {
+      "label": "Alliances, institutions et oppositions",
+      "targets": [
+        "borodari",
+        "kitto-seijuro",
+        "uzumaki-imawara",
+        "kitto-eiko",
+        "uzumaki-miyuka",
+        "kitto-ichihime",
+        "chikara-heiwa",
+        "kitto-hegi",
+        "kitto-kotaro",
+        "chikara-azukiyo",
+        "kitto-keisan",
+        "kitto-shinji",
+        "uzumaki-jin",
+        "chikara-shirona",
+        "miwaku-kazuko",
+        "chikara-hikaru",
+        "chikara-seishiro",
+        "kitto-jiken",
+        "hattori-reika",
+        "kirishitan-seth",
+        "uzumaki-sayuri",
+        "mitsuna-same",
+        "kirishitan-zackley",
+        "kitto-daiki",
+        "miwaku-kohana",
+        "miwaku-genichi",
+        "chikara-kuro",
+        "gaikotsu-konton",
+        "kirishitan-moji",
+        "chikara-nagisa",
+        "chikara-oni",
+        "chikara-hinae",
+        "chikara-takehiko"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -12,
+      "values": {
+        "Uzumaki Gekido": 10,
+        "Uzumaki Kazami": 10,
+        "Uzumaki Gokoro": 9.6,
+        "Chikara Tsubasa": 9.1,
+        "Kitto Seijuro": 9.6,
+        "Kitto Kotaro": 8.8,
+        "Uzumaki Shimazu": 8.8,
+        "Uzumaki Taram": 7.5
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -8,
+      "values": {
+        "Uzumaki Gekido": 10,
+        "Uzumaki Kazami": 10,
+        "Chikara Tsubasa": 9.1,
+        "Kitto Seijuro": 9.6,
+        "Uzumaki Imawara": 9.2,
+        "Kitto Kotaro": 8.8,
+        "Uzumaki Shimazu": 8.8,
+        "Kitto Keisan": 8.5,
+        "Kitto Shinji": 8.4,
+        "Uzumaki Taram": 7.5,
+        "Uzumaki Jin": 9.2,
+        "Chikara Korosu": 8.1,
+        "Chikara Norio": 7.1,
+        "Chikara Nagisa": 6.8
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -7,
+      "values": {
+        "Kirishitan Risako": 10,
+        "Uzumaki Gokoro": 9.6,
+        "Chikara Tsubasa": 9.1,
+        "Uzumaki Imawara": 9.2,
+        "Uzumaki Kara": 8.6,
+        "Kitto Kotaro": 8.8,
+        "Chikara Azukiyo": 8.7,
+        "Uzumaki Shimazu": 8.8,
+        "Kitto Shinji": 8.4,
+        "Uzumaki Seiji": 8.4,
+        "Chikara Norio": 7.1,
+        "Kirishitan Sawako": 8.2,
+        "Kuromoku Tomohiko": 7.1,
+        "Uzumaki Sayuri": 7.3,
+        "Kirishitan Moji": 7.5,
+        "Chikara Hinae": 6.8
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -5,
+      "values": {
+        "Uzumaki Gekido": 10,
+        "Uzumaki Kazami": 10,
+        "Kirishitan Risako": 10,
+        "Uzumaki Gokoro": 9.6,
+        "Kitto Seijuro": 9.6,
+        "Uzumaki Imawara": 9.2,
+        "Uzumaki Kara": 8.6,
+        "Uzumaki Seitô": 9.3,
+        "Chikara Kano": 8.6,
+        "Uzumaki Mako": 9.2,
+        "Kitto Kotaro": 8.8,
+        "Chikara Azukiyo": 8.7,
+        "Uzumaki Shimazu": 8.8,
+        "Kitto Keisan": 8.5,
+        "Uzumaki Taram": 7.5,
+        "Uzumaki Jin": 9.2,
+        "Uzumaki Seiji": 8.4,
+        "Chikara Matsuo": 8.1,
+        "Chikara Shirona": 8.2,
+        "Chikara Seishiro": 7.9,
+        "Kirishitan Seth": 8,
+        "Kirishitan Sawako": 8.2,
+        "Kuromoku Tomohiko": 7.1,
+        "Mitsuna Same": 7.2,
+        "Kirishitan Zackley": 7,
+        "Chikara Oni": 7.1,
+        "Uzumaki Kanashisa": 6.8,
+        "Chikara Hinae": 6.8
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": -4,
+      "values": {
+        "Uzumaki Gekido": 10,
+        "Uzumaki Kazami": 10,
+        "Kirishitan Risako": 10,
+        "Uzumaki Gokoro": 9.6,
+        "Hidetakadan Borodari": 10,
+        "Chikara Tsubasa": 9.1,
+        "Uzumaki Kara": 8.6,
+        "Chikara Heiwa": 8.9,
+        "Kitto Hegi": 9,
+        "Kitto Kotaro": 8.8,
+        "Uzumaki Shimazu": 8.8,
+        "Uzumaki Seiji": 8.4,
+        "Miwaku Kazuko": 8.5,
+        "Kitto Kyoko": 7.8,
+        "Chikara Hikaru": 8,
+        "Mitsuna Same": 7.2,
+        "Kirishitan Zackley": 7,
+        "Gaikotsu Konton": 6.8,
+        "Kirishitan Moji": 7.5
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": 0,
+      "values": {
+        "Uzumaki Gekido": 10,
+        "Hidetakadan Borodari": 10,
+        "Kitto Seijuro": 9.6,
+        "Kitto Eiko": 9.7,
+        "Kitto Hegi": 9,
+        "Uzumaki Jin": 9.2,
+        "Miwaku Kazuko": 8.5,
+        "Kitto Kyoko": 7.8,
+        "Chikara Hikaru": 8,
+        "Chikara Seishiro": 7.9,
+        "Kirishitan Seth": 8,
+        "Uzumaki Tetsuko": 7.3,
+        "Kitto Daiki": 6.9,
+        "Miwaku Kohana": 7,
+        "Miwaku Genichi": 8,
+        "Kirishitan Moji": 7.5,
+        "Chikara Oni": 7.1,
+        "Chikara Takehiko": 6.6
+      }
+    },
+    {
+      "era": "VII",
+      "historicalYear": 8,
+      "values": {
+        "Uzumaki Gekido": 10,
+        "Hidetakadan Borodari": 10,
+        "Kitto Eiko": 9.7,
+        "Uzumaki Miyuka": 9,
+        "Kitto Ichihime": 8.6,
+        "Chikara Heiwa": 8.9,
+        "Kitto Hegi": 9,
+        "Kitto Kotaro": 8.8,
+        "Uzumaki Shimazu": 8.8,
+        "Chikara Hikaru": 8,
+        "Chikara Seishiro": 7.9,
+        "Kitto Jiken": 7.9,
+        "Hattori Reika": 7.6,
+        "Kitto Daiki": 6.9,
+        "Chikara Kuro": 7.8
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "uzumaki-gekido",
+      "label": "Gekido",
+      "category": "Autorité et rupture",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "uzumaki-kazami",
+      "label": "Kazami",
+      "category": "Mentorat et sentiments",
+      "x": 427.5,
+      "y": 105.1442841485013
+    },
+    {
+      "target": "kirishitan-risako",
+      "label": "Risako",
+      "category": "Amour et politique",
+      "x": 513.5159698893431,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "uzumaki-gokoro",
+      "label": "Gokoro",
+      "category": "Famille et mentorat",
+      "x": 545,
+      "y": 300
+    },
+    {
+      "target": "borodari",
+      "label": "Borodari",
+      "category": "Alliance et rupture",
+      "x": 513.5159698893431,
+      "y": 412.49999999999994
+    },
+    {
+      "target": "chikara-tsubasa",
+      "label": "Tsubasa",
+      "category": "Amour passé",
+      "x": 427.5,
+      "y": 494.8557158514987
+    },
+    {
+      "target": "kitto-seijuro",
+      "label": "Seijuro",
+      "category": "Amitié et divergence",
+      "x": 310.00000000000006,
+      "y": 525
+    },
+    {
+      "target": "uzumaki-imawara",
+      "label": "Imawara",
+      "category": "Amitié et bras droit",
+      "x": 192.50000000000006,
+      "y": 494.85571585149876
+    },
+    {
+      "target": "uzumaki-kara",
+      "label": "Kara",
+      "category": "Amitié et sentiments",
+      "x": 106.48403011065699,
+      "y": 412.5000000000001
+    },
+    {
+      "target": "kitto-eiko",
+      "label": "Eiko",
+      "category": "Confiance et bras droit",
+      "x": 75,
+      "y": 300.00000000000006
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "label": "Miyuka",
+      "category": "Confiance éprouvée",
+      "x": 106.48403011065693,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "kitto-ichihime",
+      "label": "Ichihime",
+      "category": "Protection et commandement",
+      "x": 192.4999999999999,
+      "y": 105.14428414850136
+    }
+  ]
+}
