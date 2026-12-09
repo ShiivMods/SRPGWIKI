@@ -1,0 +1,243 @@
+{
+  "links": [
+    {
+      "target": "hattori-ashura",
+      "name": "Hattori Ashura",
+      "importance": 9.8,
+      "description": "Frère et compagnon dont Aïko dénonce les infidélités, les abus et la violence. Attachement conditionné, dépendance financière, désir de mariage puis volonté de le maintenir détenu ; elle envisage de le tuer sans le faire dans le corpus."
+    },
+    {
+      "target": "hattori-shina",
+      "name": "Hattori Shina",
+      "importance": 9,
+      "description": "Amie rencontrée de nuit, puis compagne de shopping et de mission. Leur éducation similaire et leurs aspirations divergentes permettent à Aïko de réfléchir à sa propre dépendance ; Shina tente de tempérer ses provocations."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9.5,
+      "description": "Okasan qui a fait arrêter Ashura. Confidente, interlocutrice politique et supérieure en mission ; Aïko lui attribue une part majeure de son sevrage et de sa progression."
+    },
+    {
+      "target": "oshi",
+      "name": "Oshi",
+      "importance": 6.4,
+      "description": "Parasite d'Ashura, qu'Aïko apprécie et plaint lors de l'incarcération de son hôte ; il représente un contraste avec le comportement de son frère."
+    },
+    {
+      "target": "hattori-satoko",
+      "name": "Hattori Satoko",
+      "importance": 6.8,
+      "description": "Dirigeante de l'établissement de plaisirs où Aïko prend conscience de sa liberté. Attirance et confidences, sans relation durable attestée."
+    },
+    {
+      "target": "hattori-hiroo",
+      "name": "Hattori Hiroo",
+      "importance": 6.7,
+      "description": "Interlocuteur lors de l'affaire des enfants Miwaku. Elle condamne son marchandage et souhaite qu'il soit lui aussi emprisonné."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 8.2,
+      "description": "Partenaire de mission qu'elle juge dangereux et dénigre, notamment en raison de ses antécédents. Elle s'excuse et se rapproche momentanément de lui après les incidents à Konoha."
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "importance": 5.5,
+      "description": "Sœur de Kazuko, dont la fuite motive le déplacement. Aïko désapprouve intérieurement son traitement de faveur ; aucune rencontre directe dans ces scènes."
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "importance": 5.4,
+      "description": "Accueille pacifiquement la délégation ; Aïko interprète sa courtoisie comme un signe de faiblesse et la raille."
+    },
+    {
+      "target": "kitto-jiken",
+      "name": "Kitto Jiken",
+      "importance": 5.5,
+      "description": "Membre de l'escorte konohajine, moqué avec Nami puis victime de Manjiro. Aïko condamne le déshonneur de l'agression."
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "importance": 6.1,
+      "description": "Agression de Jiken devant la délégation ; Aïko refuse sa présence à proximité du groupe."
+    },
+    {
+      "target": "kirishitan-yushiro",
+      "name": "Kirishitan Yushiro",
+      "importance": 5.8,
+      "description": "Intervient auprès de Genichi après l'incident ; Aïko lui ordonne de partir."
+    },
+    {
+      "target": "chikara-tensai",
+      "name": "Chikara Tensaï",
+      "importance": 4.8,
+      "description": "Intervient dans l'accueil et modifie les modalités d'accès de la délégation ; Aïko accepte de suivre le groupe sous réserve de ne pas côtoyer Manjiro."
+    },
+    {
+      "target": "miwaku-law",
+      "name": "Miwaku Law",
+      "importance": 4.4,
+      "description": "La réunion concerne les captifs Miwaku ; les premières interventions du compte Law mettent en scène le patron Tomi-san, pas nécessairement Law lui-même. Pas de relation personnelle attestée."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Foyer et amitié",
+      "targets": [
+        "hattori-ashura",
+        "oshi",
+        "hattori-shina",
+        "hattori-satoko"
+      ]
+    },
+    {
+      "label": "Kumo et mission",
+      "targets": [
+        "miwaku-kazuko",
+        "hattori-hiroo",
+        "miwaku-genichi",
+        "miwaku-kohana",
+        "miwaku-law"
+      ]
+    },
+    {
+      "label": "Konoha",
+      "targets": [
+        "kitto-nami",
+        "kitto-jiken",
+        "chikara-manjiro",
+        "kirishitan-yushiro",
+        "chikara-tensai"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "values": {
+        "Hattori Ashura": 9.8,
+        "Hattori Shina": 9
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -4,
+      "values": {
+        "Hattori Ashura": 9.8,
+        "Miwaku Kazuko": 9.5,
+        "Oshi": 6.4,
+        "Hattori Satoko": 6.8,
+        "Hattori Hiroo": 6.7,
+        "Miwaku Law": 4.4
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": 0,
+      "values": {
+        "Hattori Ashura": 9.8,
+        "Hattori Shina": 9,
+        "Miwaku Kazuko": 9.5,
+        "Miwaku Genichi": 8.2,
+        "Miwaku Kohana": 5.5,
+        "Kitto Nami": 5.4,
+        "Kitto Jiken": 5.5,
+        "Chikara Manjiro": 6.1,
+        "Kirishitan Yushiro": 5.8,
+        "Chikara Tensaï": 4.8
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "hattori-ashura",
+      "label": "Ashura",
+      "category": "Famille",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "hattori-shina",
+      "label": "Shina",
+      "category": "Amitié",
+      "x": 427.5,
+      "y": 105.1442841485013
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Autorité",
+      "x": 513.5159698893431,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "oshi",
+      "label": "Oshi",
+      "category": "Affection",
+      "x": 545,
+      "y": 300
+    },
+    {
+      "target": "hattori-satoko",
+      "label": "Satoko",
+      "category": "Affinité",
+      "x": 513.5159698893431,
+      "y": 412.49999999999994
+    },
+    {
+      "target": "hattori-hiroo",
+      "label": "Hiroo",
+      "category": "Antagonisme",
+      "x": 427.5,
+      "y": 494.8557158514987
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Rivalité",
+      "x": 310.00000000000006,
+      "y": 525
+    },
+    {
+      "target": "miwaku-kohana",
+      "label": "Kohana",
+      "category": "Mission",
+      "x": 192.50000000000006,
+      "y": 494.85571585149876
+    },
+    {
+      "target": "kitto-nami",
+      "label": "Nami",
+      "category": "Diplomatie",
+      "x": 106.48403011065699,
+      "y": 412.5000000000001
+    },
+    {
+      "target": "kitto-jiken",
+      "label": "Jiken",
+      "category": "Diplomatie",
+      "x": 75,
+      "y": 300.00000000000006
+    },
+    {
+      "target": "chikara-manjiro",
+      "label": "Manjiro",
+      "category": "Antagonisme",
+      "x": 106.48403011065693,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "kirishitan-yushiro",
+      "label": "Yushiro",
+      "category": "Antagonisme",
+      "x": 192.4999999999999,
+      "y": 105.14428414850136
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hattori-aiko",
+  "name": "Hattori Aïko",
+  "aliases": [],
+  "sex": "Féminin",
+  "age": "34 ans lors de sa dernière apparition",
+  "height": "174 cm",
+  "weight": "62 kg",
+  "clan": "Hattori",
+  "affiliation": "Kumo · Ancien Empire Hattori",
+  "postKakuseiCamp": "Inconnu",
+  "affiliationNote": "Ninja intermédiaire, délégation de Kazuko à Konoha ; devenir post-Kakusei inconnu.",
+  "role": "Kunoichi, aspirante conseillère impériale",
+  "lifeStatus": "En vie à sa dernière apparition ; devenir inconnu.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 10,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1515/Hattori_Aïko",
+  "capabilities": [
+    [
+      "Kenjutsu",
+      "Entraînement au sabre et katas."
+    ],
+    [
+      "Dokukisu no Jutsu",
+      "Technique Hattori de rang C, identifiant 351 ; usage attesté en prison."
+    ],
+    [
+      "Observation et sociabilité",
+      "Analyse des situations, contacts et codes sociaux."
+    ]
+  ]
+}
