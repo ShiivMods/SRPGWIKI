@@ -128,3 +128,7 @@ h1,h2,h3,h4,h5,h6{scroll-margin-top:0}
 .home-encyclopedia{margin-top:2rem;padding-top:1.3rem;border-top:1px solid var(--rule)}
 .home-encyclopedia h2{margin:0 0 .5rem;font-size:1.35rem}
 .home-encyclopedia p{margin:0 0 1rem}
+
+/* Bannières illustratives facultatives : conserver le cadrage original. */
+.character-banner{margin:1.5rem 0 0;width:100%;border:1px solid var(--rule);overflow:hidden}
+.character-banner img{display:block;width:100%;height:auto}

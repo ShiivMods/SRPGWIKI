@@ -13,20 +13,24 @@
   "nindo": "Il n'est rien que l'argent ne puisse acheter.",
   "capabilities": [
     [
-      "Kenjutsu",
-      "Katana et Kunai camouflé ; palier II (armes complexes). Maniement du sabre depuis l’enfance."
+      "Affinité",
+      "Aucune attestée"
     ],
     [
       "Genjutsu",
-      "Ai no Genjutsu, Mahi no Genjutsu et Nehan shoja no Jutsu."
+      "Oui"
     ],
     [
-      "Specialisation",
+      "Kenjutsu",
+      "Niveau intermédiaire. Utilise un katana."
+    ],
+    [
+      "Capacité unique",
       "Morsure de soin : transfert de chakra à une personne blessée au prix de sa propre intégrité physique."
     ],
     [
-      "Limite attestée",
-      "Incapacité à maîtriser le Fuinjutsu clanique Uzumaki."
+      "Capacité clanique",
+      "Incapacité"
     ]
   ],
   "preKakuseiCamp": "Nukenin",
