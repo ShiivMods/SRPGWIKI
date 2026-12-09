@@ -8,7 +8,7 @@
   "exportErrors": 13,
   "indexAnchorsMissing": [],
   "exportedAt": "2026-12-09T16:36:43.626Z",
-  "scope": "20/20 sujets et ancres de l'index transmis ; 39 pages, 386 entrées, 347 attribuées, 142 propres au compte (dont une narration du secours 3216 sans présence physique attestée). 13 erreurs de pagination. Index officiel en direct non vérifié. Âges FB 40/42/44, recoupements Law, Kazuko, Ashura, Shina et Hidemi. Âge actuel, Nindō et avatars à confirmer. 102 déclarations techniques, 18 distinctes.",
+  "scope": "20/20 sujets et ancres de l'index transmis ; 39 pages, 386 entrées, 347 attribuées, 142 propres au compte (dont une narration du secours 3216 sans présence physique attestée). Relecture des passages structurants, vérification systématique des âges FB et des déclarations techniques (102, 18 distinctes). 13 erreurs de pagination ; index officiel en direct non vérifié. Âges FB 40/42/44, âge actuel 52 ans (an 8) confirmé ; recoupements Law, Kazuko, Ashura, Shina et Hidemi. 190 cm, 120 kg, avatars fournis. Nindō non renseigné.",
   "paginationErrors": [
     {
       "id": "3391",
@@ -104,7 +104,7 @@
       "messages": 13,
       "authoredMessages": 12,
       "ownMessages": 6,
-      "contribution": "Après plusieurs semaines d'enquête et des témoignages relatifs à l'évasion de prisonniers Kaguya, Hiroo retrouve Rima. Il se présente comme exécutant de la justice impériale mais endommage sa porte, menace la jeune fille de son Raiton et la poursuit lorsqu'elle fuit. Il l'immobilise et découvre ses origines mixtes, qu'il traite comme une faute supplémentaire. Il s'en tient cependant au mandat de capture et la conduit vivante en prison. La scène expose sa brutalité autant que sa discipline contractuelle : il confond initialement fuite et culpabilité, tout en cherchant un aveu."
+      "contribution": "Après plusieurs semaines d'enquête et des témoignages relatifs à l'évasion de prisonniers Kaguya, Hiroo retrouve Rima. Il se présente comme exécutant de la justice impériale mais endommage sa porte, menace la jeune fille de son Raiton et la poursuit lorsqu'elle fuit. Il l'immobilise et découvre ses origines mixtes, qu'il traite comme une faute supplémentaire. Il s'en tient cependant au mandat de capture et la conduit vivante en prison. La scène expose sa brutalité autant que sa discipline contractuelle : il confond initialement fuite et culpabilité, tout en cherchant un aveu. Dès l'ouverture du RP, sa narration indique qu'il aurait préféré exécuter les captifs Kaguya et qu'il a pris plaisir à torturer certains prisonniers récalcitrants. Son discours selon lequel il ne se montre violent qu'en réponse à une provocation ne concorde donc pas avec l'ensemble de ses actes."
     },
     {
       "id": "3054",
@@ -120,7 +120,7 @@
       "messages": 15,
       "authoredMessages": 13,
       "ownMessages": 7,
-      "contribution": "L'interrogatoire de Rima fait apparaître une incohérence entre les témoignages et ses capacités. Hiroo envisage une usurpation par illusion et commence à douter de sa culpabilité, sans renoncer à sa prime. Il empêche un garde de la frapper, obtient un délai et négocie sa sortie contre la promesse de services futurs. Sa menace de représailles contre elle ou sa famille montre le caractère coercitif de ce marché. Le doute judiciaire n'est donc pas encore un principe d'égalité : son intervention se justifie aussi par le recrutement d'une auxiliaire rentable."
+      "contribution": "L'interrogatoire de Rima fait apparaître une incohérence entre les témoignages et ses capacités. Hiroo envisage une usurpation par illusion et commence à douter de sa culpabilité, sans renoncer à sa prime. Il empêche un garde de la frapper, obtient un délai et négocie sa sortie contre la promesse de services futurs. Sa menace de représailles contre elle ou sa famille montre le caractère coercitif de ce marché. Le doute judiciaire n'est donc pas encore un principe d'égalité : son intervention se justifie aussi par le recrutement d'une auxiliaire rentable. Il se persuade que Rima est innocente compte tenu de ses capacités, mais souhaite tout de même percevoir sa prime et tirer profit de ses futurs services. Il la dévalorise encore du fait de ses origines."
     },
     {
       "id": "2972",
@@ -200,7 +200,7 @@
       "messages": 28,
       "authoredMessages": 25,
       "ownMessages": 12,
-      "contribution": "Ashura, autre adepte du Hebijutsu, propose à Hiroo un contrat d'enlèvement de Miwaku dans le cadre de son projet de prise de contrôle du O Bar'Hike. Hiroo partage une partie de ses aspirations politiques mais juge sa précipitation dangereuse. Il accepte le marché. En repartant, il est attaqué par un inconnu masqué et le poursuit en employant serpents, Raiton et poison. Un Kaguya intervient ; le masque révèle Lewis. Hiroo l'emmène pour l'interroger puis le confie à un médecin lorsqu'il constate la gravité de l'empoisonnement. Il affirme éviter de tuer les enfants, mais il a lui-même créé le danger dont il sauve Law."
+      "contribution": "Ashura, autre adepte du Hebijutsu, propose à Hiroo un contrat d'enlèvement de Miwaku dans le cadre de son projet de prise de contrôle du O Bar'Hike. Hiroo partage une partie de ses aspirations politiques mais juge sa précipitation dangereuse. Il accepte le marché. En repartant, il est attaqué par un inconnu masqué et le poursuit en employant serpents, Raiton et poison. Un Kaguya intervient ; le masque révèle Lewis. Hiroo l'emmène pour l'interroger puis le confie à un médecin lorsqu'il constate la gravité de l'empoisonnement. Il affirme éviter de tuer les enfants, mais il a lui-même créé le danger dont il sauve Law. Horoïchi joue un rôle décisif dans le sauvetage : il reconnaît la gravité de l'empoisonnement et rappelle à Hiroo leur connaissance d'un guérisseur. Le Limier interrompt alors l'interrogatoire et fait soigner Law."
     },
     {
       "id": "3120",
@@ -232,7 +232,7 @@
       "messages": 26,
       "authoredMessages": 24,
       "ownMessages": 12,
-      "contribution": "Après plusieurs jours, Hiroo obtient la libération de Rima et l'héberge. Il lui propose une activité rémunérée de chasseuse de primes, des contrats autonomes et un entraînement en échange de son aide. Il évalue ses capacités liées au son, lui enseigne le combat rapproché et envisage des techniques plus dangereuses. Horoïchi intervient et la mord lors d'une confrontation ; Hiroo lui impose le secret du culte et l'avertit des risques de trahison. Il lui verse de l'argent, notamment pour des réparations. Le mentorat est réel mais fondé sur la dette, la menace et l'utilité économique autant que sur la transmission."
+      "contribution": "Après plusieurs jours, Hiroo obtient la libération de Rima et l'héberge. Il lui propose une activité rémunérée de chasseuse de primes, des contrats autonomes et un entraînement en échange de son aide. Il évalue ses capacités liées au son, lui enseigne le combat rapproché et envisage des techniques plus dangereuses. Horoïchi intervient et la mord lors d'une confrontation ; Hiroo lui impose le secret du culte et l'avertit des risques de trahison. Il lui verse de l'argent, notamment pour des réparations. Le mentorat est réel mais fondé sur la dette, la menace et l'utilité économique autant que sur la transmission. Lorsque Rima provoque Horoïchi, le parasite la mord de sa propre initiative. Hiroo le fait cesser et affirme que s'en prendre à lui revient à s'en prendre à son hôte. Il cherche à conserver une apparence humaine et à dissimuler sa spécialité ; les écailles trahissent progressivement cette transformation."
     },
     {
       "id": "3167",
@@ -248,7 +248,7 @@
       "messages": 23,
       "authoredMessages": 21,
       "ownMessages": 9,
-      "contribution": "Hiroo transmet au gérant Tomi-san, interprété par le compte de Law, le message du jeune captif. Il obtient un entretien avec Kazuko et Aïko, révèle le rôle d'Ashura et donne des renseignements sur le lieu de détention. Il veut surtout sauver Law et obtenir un accès à Ashura emprisonné, non faire libérer ce dernier à tout prix. Il affirme posséder des principes et décrit ses activités dans les hautes sphères comme dans les bas-fonds. Il refuse d'intervenir publiquement sans garanties, car son identité de complice serait révélée, et propose Rima pour le sauvetage. La démarche limite les conséquences d'un crime auquel il a lui-même contribué."
+      "contribution": "Hiroo transmet au gérant Tomi-san, interprété par le compte de Law, le message du jeune captif. Il obtient un entretien avec Kazuko et Aïko, révèle le rôle d'Ashura et donne des renseignements sur le lieu de détention. Il veut surtout sauver Law et obtenir un accès à Ashura emprisonné, non faire libérer ce dernier à tout prix. Il affirme posséder des principes et décrit ses activités dans les hautes sphères comme dans les bas-fonds. Il refuse d'intervenir publiquement sans garanties, car son identité de complice serait révélée, et propose Rima pour le sauvetage. La démarche limite les conséquences d'un crime auquel il a lui-même contribué. Hiroo a déjà laissé à Law des entraves peu serrées et un kunai dissimulé pour lui permettre de se défendre ou de s'échapper. Il précise que Law est le seul enfant parmi les sept captifs, ce qui nuance la désignation générale des captifs comme enfants. Il affirme ne pas avoir d'hostilité envers les Miwaku, une déclaration qui ne suffit pas à effacer les préjugés manifestés ailleurs."
     },
     {
       "id": "3178",
@@ -264,7 +264,7 @@
       "messages": 10,
       "authoredMessages": 9,
       "ownMessages": 5,
-      "contribution": "Hiroo rend visite à Fusamune dans un établissement de plaisirs et discute de l'état du culte de Yamata-no-Orochi, du rôle de Gareki et de l'incarcération d'Ashura. Il envisage une visite en prison pour recueillir des connaissances et juge Ashura plus utile détenu que libre de commettre de nouvelles imprudences. Il découvre le temple et exprime son admiration. Il défend la reprise des conquêtes et entend agir discrètement pour obtenir des avantages. Sa réaction lorsque Fusamune lui retire momentanément la parole montre que la solidarité religieuse n'annule ni sa méfiance ni son besoin de contrôle."
+      "contribution": "Hiroo rend visite à Fusamune dans un établissement de plaisirs et discute de l'état du culte de Yamata-no-Orochi, du rôle de Gareki et de l'incarcération d'Ashura. Il envisage une visite en prison pour recueillir des connaissances et juge Ashura plus utile détenu que libre de commettre de nouvelles imprudences. Il découvre le temple et exprime son admiration. Il défend la reprise des conquêtes et entend agir discrètement pour obtenir des avantages. Sa réaction lorsque Fusamune lui retire momentanément la parole montre que la solidarité religieuse n'annule ni sa méfiance ni son besoin de contrôle. Il souhaite étoffer le culte sans attirer les soupçons du pouvoir et solliciter l'avis de Gareki. Son jugement sur Ashura est aussi utilitaire : il estime celui-ci particulièrement savant dans le domaine religieux et souhaite exploiter son savoir plutôt que le tuer."
     },
     {
       "id": "3216",
@@ -312,7 +312,7 @@
       "messages": 4,
       "authoredMessages": 3,
       "ownMessages": 3,
-      "contribution": "Hiroo suit le commanditaire apparent jusqu'à une auberge où il identifie des intermédiaires, notamment Mitchi et un faussaire, tout en gardant un homme de confiance à distance. Il repère le commanditaire et envisage de faire arrêter le groupe à la frontière. Son comportement patient et son souci de conserver une couverture contrastent avec ses accès de rage lorsqu'il doit poursuivre une cible. L'arrestation n'est pas attestée dans la scène disponible."
+      "contribution": "Hiroo suit le commanditaire apparent jusqu'à une auberge où il identifie des intermédiaires, notamment Mitchi et un faussaire, tout en gardant un homme de confiance à distance. Il repère le commanditaire et envisage de faire arrêter le groupe à la frontière. Son comportement patient et son souci de conserver une couverture contrastent avec ses accès de rage lorsqu'il doit poursuivre une cible. L'arrestation n'est pas attestée dans la scène disponible. Mitchi prend les devants vers Tekunoroji avec ses hommes, compliquant le projet d'interception. Hiroo poursuit sa couverture ; aucune arrestation n'est montrée."
     },
     {
       "id": "3294",
@@ -392,7 +392,7 @@
       "messages": 25,
       "authoredMessages": 23,
       "ownMessages": 11,
-      "contribution": "En marche vers le front, Hiroo et Law anticipent un piège et envisagent une fuite commune. Hiroo rappelle qu'il a autrefois sauvé Law des conséquences de ses propres actes, et que leur alliance est désormais nécessaire. La confrontation avec les hommes de Nokutisu dégénère après que Law divulgue une information sur ses capacités. Hiroo affronte Hattori Hasuki, qu'il empoisonne et ampute d'une main, sans pouvoir confirmer sa mort. Il vient en aide au Miwaku gravement blessé et l'emporte pour le faire soigner. Leur rupture avec le commandement résulte à la fois de la méfiance préalable, du combat contre leurs propres troupes et de la nécessité de survivre. La responsabilité précise de chacun et le véritable objectif impérial demeurent discutés."
+      "contribution": "En marche vers le front, Hiroo et Law anticipent un piège et envisagent une fuite commune. Hiroo rappelle qu'il a autrefois sauvé Law des conséquences de ses propres actes, et que leur alliance est désormais nécessaire. La confrontation avec les hommes de Nokutisu dégénère après que Law divulgue une information sur ses capacités. Hiroo affronte Hattori Hasuki, qu'il empoisonne et ampute d'une main, sans pouvoir confirmer sa mort. Il vient en aide au Miwaku gravement blessé et l'emporte pour le faire soigner. Leur rupture avec le commandement résulte à la fois de la méfiance préalable, du combat contre leurs propres troupes et de la nécessité de survivre. La responsabilité précise de chacun et le véritable objectif impérial demeurent discutés. Sa dernière intervention le montre apportant les premiers secours à Law après l'affrontement, malgré sa propre blessure. Il ignore si Hasuki a survécu et ne peut en certifier la mort."
     },
     {
       "id": "3391",
@@ -408,7 +408,7 @@
       "messages": 51,
       "authoredMessages": 47,
       "ownMessages": 15,
-      "contribution": "Hiroo veille dix jours sur Law chez un médecin. Il admet intérieurement son affection tout en considérant les sentiments comme une faiblesse ; il propose au Miwaku de partir seul et d'imputer les actes à ses ordres. Il se dit Nukenin, mais refuse l'idée d'une trahison volontaire. Shina arrive avec Atsuro blessé, puis Hidemi et Gaikotsu Kioko interviennent. Hiroo tente de protéger Law et se retrouve blessé à l'épaule. Face à Hidemi, il explique l'embuscade et défend le potentiel de son élève. L'intendante, mandatée pour trouver un protecteur de l'Empire, le désigne comme Bouclier et place Shina sous ses ordres. Elle exige cependant une rencontre avec le Général de la Glaive concernant la mort des soldats. Hiroo accepte cette autorité de fait et ordonne la poursuite des soins. La nomination le ramène dans la hiérarchie impériale ; elle ne prouve pas que toutes les charges sont effacées ni que son devenir après le Kakusei est connu."
+      "contribution": "Hiroo veille dix jours sur Law chez un médecin. Il admet intérieurement son affection tout en considérant les sentiments comme une faiblesse ; il propose au Miwaku de partir seul et d'imputer les actes à ses ordres. Il se dit Nukenin, mais refuse l'idée d'une trahison volontaire. Shina arrive avec Atsuro blessé, puis Hidemi et Gaikotsu Kioko interviennent. Hiroo tente de protéger Law et se retrouve blessé à l'épaule. Face à Hidemi, il explique l'embuscade et défend le potentiel de son élève. L'intendante, mandatée pour trouver un protecteur de l'Empire, le désigne comme Bouclier et place Shina sous ses ordres. Elle exige cependant une rencontre avec le Général de la Glaive concernant la mort des soldats. Hiroo accepte cette autorité de fait et ordonne la poursuite des soins. La nomination le ramène dans la hiérarchie impériale ; elle ne prouve pas que toutes les charges sont effacées ni que son devenir après le Kakusei est connu. La narration d'Hidemi précise que Masashi avait déjà inscrit Hiroo parmi les candidats et que, sans cette nomination, elle aurait dû le tuer immédiatement. La garde de Hiroo est aussi sa successeure potentielle selon la tradition invoquée par Hidemi : la rivalité entre Shina et lui est donc délibérément entretenue. Lors du dernier échange, Hiroo affirme n'avoir pas empoisonné Shina avec ses serpents, contrairement à sa menace précédente ; ce dernier propos ne prouve pas l'absence de tout poison. Le médecin est retrouvé mort par Atsuro après l'effondrement de la maison, sans que Hiroo en soit explicitement informé. Il donne son premier ordre à Shina et salue Hidemi avec une déférence que sa narration qualifie d'hypocrite."
     }
   ]
 }

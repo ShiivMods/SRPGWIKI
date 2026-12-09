@@ -4,13 +4,13 @@
       "target": "miwaku-law",
       "name": "Miwaku Law",
       "importance": 10,
-      "description": "Rencontre fortuite au bar, affrontement, secours, collaboration clandestine puis relation de mentor et d'élève. Hiroo reconnaît intérieurement son affection ; Law refuse de l'abandonner. La protection mutuelle devient une priorité face aux troupes et à Hidemi."
+      "description": "Rencontre fortuite au bar, affrontement, secours, collaboration clandestine puis relation de mentor et d'élève. Hiroo reconnaît intérieurement son affection ; Law refuse de l'abandonner. La protection mutuelle devient une priorité face aux troupes et à Hidemi. Avant de le laisser auprès des captifs, Hiroo facilite discrètement sa possibilité de se défendre. Le sauvetage lors de la mission militaire prolonge cet engagement."
     },
     {
       "target": "horoichi",
       "name": "Horoïchi",
       "importance": 9.5,
-      "description": "Parasite Hebi parlant, conseiller sarcastique et compagnon permanent. Il avertit Hiroo, transmet des paroles et intervient dans ses décisions ; il peut aussi agir de façon menaçante envers Rima. Les variantes Horoïchi/Oroïchi désignent le même compagnon dans ces scènes."
+      "description": "Parasite Hebi parlant, conseiller sarcastique et compagnon permanent. Il avertit Hiroo, transmet des paroles et intervient dans ses décisions ; il peut aussi agir de façon menaçante envers Rima. Les variantes Horoïchi/Oroïchi désignent le même compagnon dans ces scènes. Il reconnaît la gravité de l'empoisonnement de Law et recommande le guérisseur ; il mord Rima de sa propre initiative. Hiroo présente une attaque contre le parasite comme une attaque contre lui-même."
     },
     {
       "target": "hattori-rima",
@@ -28,13 +28,13 @@
       "target": "hattori-hidemi",
       "name": "Hattori Hidemi",
       "importance": 9.1,
-      "description": "Intendante qui intervient alors qu'il est fugitif. Elle le choisit comme Bouclier et lui impose une garde avec laquelle il est en conflit. Son objectif politique est de maintenir le pouvoir en tension et de protéger l'Empire."
+      "description": "Intendante qui intervient alors qu'il est fugitif. Elle le choisit comme Bouclier et lui impose une garde avec laquelle il est en conflit. Son objectif politique est de maintenir le pouvoir en tension et de protéger l'Empire. Elle précise que sans cette nomination elle aurait dû le tuer immédiatement. Elle organise une rivalité durable, en rappelant que sa garde pourrait lui succéder."
     },
     {
       "target": "hattori-shina",
       "name": "Hattori Shina",
       "importance": 8.4,
-      "description": "Rencontrée chez le médecin, puis adversaire lors de la fuite. Hidemi la place sous ses ordres ; Shina lui reproche ses propos concernant son frère et le menace. La coopération future demeure incertaine."
+      "description": "Rencontrée chez le médecin, puis adversaire lors de la fuite. Hidemi la place sous ses ordres ; Shina lui reproche ses propos concernant son frère et le menace. La coopération future demeure incertaine. La tradition rappelée par Hidemi fait également de Shina une successeure potentielle au poste de Bouclier. Hiroo affirme finalement avoir bluffé sur le poison de ses serpents."
     },
     {
       "target": "hattori-shizuka",
@@ -46,13 +46,13 @@
       "target": "hattori-masashi",
       "name": "Hattori Masashi",
       "importance": 7.8,
-      "description": "Raikage et empereur dont Hiroo craint les sanctions mais revendique le service. Sa candidature au Bouclier s'inscrit dans les choix de Masashi, selon la narration d'Hidemi."
+      "description": "Raikage et empereur dont Hiroo craint les sanctions mais revendique le service. Sa candidature au Bouclier s'inscrit dans les choix de Masashi, selon la narration d'Hidemi. La narration d'Hidemi confirme que Hiroo figurait déjà parmi les candidats envisagés par Masashi."
     },
     {
       "target": "hattori-ashura",
       "name": "Hattori Ashura",
       "importance": 8.1,
-      "description": "Commanditaire de l'enlèvement des Miwaku, compagnon de spécialité et allié idéologique partiel. Hiroo juge ses excès nuisibles, cherche à lui parler en prison et aide à défaire les conséquences de son contrat."
+      "description": "Commanditaire de l'enlèvement des Miwaku, compagnon de spécialité et allié idéologique partiel. Hiroo juge ses excès nuisibles, cherche à lui parler en prison et aide à défaire les conséquences de son contrat. Hiroo souhaite exploiter ses connaissances religieuses sans lui rendre la liberté tant que ses excès menacent le culte."
     },
     {
       "target": "miwaku-genichi",
