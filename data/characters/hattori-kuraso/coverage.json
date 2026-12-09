@@ -8,7 +8,7 @@
   "exportErrors": 14,
   "indexAnchorsMissing": [],
   "exportedAt": "2026-12-09T11:28:05.789Z",
-  "scope": "23 sujets de l'index transmis ; 41 pages, 413 entrées, 372 messages attribués, 162 propres à Kuraso. 14 erreurs de pagination. Index officiel en direct non vérifié. Âges FB incohérents ; recoupement des scènes communes avec Genichi et Kazuko vers l'an -5. Taille et poids affichés dans les RP, âge actuel et Nindō non renseignés. 22 déclarations techniques (10 distinctes).",
+  "scope": "23/23 sujets et 23/23 ancres de l'index transmis ; 41 pages, 413 entrées, 372 messages attribués, 162 propres à Kuraso. Relecture : vérification des références, des déclarations techniques (22, 10 distinctes), des principaux passages biographiques et des contradictions du parricide. 14 erreurs de pagination ; index officiel en direct non vérifié. Âges FB incohérents ; recoupement des scènes communes avec Genichi et Kazuko vers l'an -5. Profil fourni : décédé à 27 ans, 178 cm, 80 kg ; Nindō non renseigné. Avatars originaux fournis.",
   "paginationErrors": [
     {
       "id": "2573",
@@ -292,7 +292,7 @@
       "messages": 25,
       "authoredMessages": 23,
       "ownMessages": 12,
-      "contribution": "En allant chercher Kohana, Kuraso découvre le dénuement des deux sœurs Miwaku. Il propose également de reloger Kazuko, conteste la soumission des femmes et la passivité de leurs anciens, et s'en prend physiquement à l'un d'eux lorsqu'ils tentent de s'opposer au départ. Il offre un repas, un logement au-dessus de son bar et des meubles, prend en compte les obligations carcérales de Kazuko et lui demande de jouer publiquement le rôle d'une employée soumise. Ce camouflage utilise les codes du système qu'il réprouve. Kazuko accepte avec gratitude ; Kohana le perçoit comme une figure paternelle, sans adoption officielle."
+      "contribution": "En allant chercher Kohana, Kuraso découvre le dénuement des deux sœurs Miwaku. Il propose également de reloger Kazuko, conteste la soumission des femmes et la passivité de leurs anciens, et s'en prend physiquement à l'un d'eux lorsqu'ils tentent de s'opposer au départ. Il offre un repas, un logement au-dessus de son bar et des meubles, prend en compte les obligations carcérales de Kazuko et lui demande de jouer publiquement le rôle d'une employée soumise. Ce camouflage utilise les codes du système qu'il réprouve. Kazuko accepte avec gratitude ; Kohana le perçoit comme une figure paternelle, sans adoption officielle. Il demande aux deux sœurs de le dénoncer si elles sont menacées, compte tenu de l'inégalité de leurs statuts. Il raconte avoir tué son père à l'épée et imputé l'acte aux Kirijins, version divergente de son souvenir dans le RP 1832."
     },
     {
       "id": "1694",
@@ -307,7 +307,7 @@
       "messages": 16,
       "authoredMessages": 14,
       "ownMessages": 4,
-      "contribution": "Nori présente son compagnon Miwaku Raiko à Kuraso, qui dirige le cartel de l'alcool. Le contraste entre le raffinement du Miwaku et la brutalité du Hattori nourrit leur négociation. Kuraso veut éradiquer la drogue et critique la décadence kumojine depuis la victoire sur Kiri, tout en reconnaissant son propre vide et ses profits. Avant son départ, il confie la gestion de ses établissements à Raiko, excepté son bar de prestige, et renonce à son titre de baron. La transition est concrète mais ne démontre ni l'éradication de la drogue ni une disparition immédiate de tous les liens commerciaux."
+      "contribution": "Nori présente son compagnon Miwaku Raiko à Kuraso, qui dirige le cartel de l'alcool. Le contraste entre le raffinement du Miwaku et la brutalité du Hattori nourrit leur négociation. Kuraso veut éradiquer la drogue et critique la décadence kumojine depuis la victoire sur Kiri, tout en reconnaissant son propre vide et ses profits. Avant son départ, il confie la gestion de ses établissements à Raiko, excepté son bar de prestige, et renonce à son titre de baron. La transition est concrète mais ne démontre ni l'éradication de la drogue ni une disparition immédiate de tous les liens commerciaux. Il soupçonne Raiko de viser le monopole des trafics et refuse que Nori le suive, pour le protéger."
     },
     {
       "id": "1751",
@@ -382,7 +382,7 @@
       "messages": 31,
       "authoredMessages": 28,
       "ownMessages": 9,
-      "contribution": "Dans les marécages, Kuraso explique à Genichi qu'une ancienne tentative d'aider un inconnu l'a presque tué et que Nori l'a secouru. Il reconnaît que sa méfiance est un problème personnel. Leur rencontre avec Minashigo Hakai, Gaikotsu Rei et Red Monkey dégénère lorsque le passé de Genichi et le statut de déserteur de Red entrent en jeu. Kuraso privilégie le devoir impérial, combat avec son épée très lourde, le Gouken et un clone Doton ; son arme est endommagée. Red se retire et la mission reprend. Kuraso ne comprend pas encore toute la portée affective de cet affrontement pour Genichi."
+      "contribution": "Dans les marécages, Kuraso explique à Genichi qu'une ancienne tentative d'aider un inconnu l'a presque tué et que Nori l'a secouru. Il reconnaît que sa méfiance est un problème personnel. Leur rencontre avec Minashigo Hakai, Gaikotsu Rei et Red Monkey dégénère lorsque le passé de Genichi et le statut de déserteur de Red entrent en jeu. Kuraso privilégie le devoir impérial, combat avec son épée très lourde, le Gouken et un clone Doton ; son arme est endommagée. Red se retire et la mission reprend. Kuraso ne comprend pas encore toute la portée affective de cet affrontement pour Genichi. Genichi lui fait reconnaître sa propre contribution à la dégradation de Kumo. Après avoir subi les attaques Suiton et Raiton, Kuraso abandonne sa lame endommagée."
     },
     {
       "id": "1832",
@@ -397,7 +397,7 @@
       "messages": 34,
       "authoredMessages": 31,
       "ownMessages": 13,
-      "contribution": "Genichi, bouleversé par la confrontation avec Red, reproche à Kuraso son passé et le brutalise. Celui-ci accepte sa colère avec empathie et lui explique vouloir changer au service de l'Empire. Ils débattent de la violence, de la répression et des limites d'un empire universel. Kuraso juge utopique l'éradication de la violence et refuse finalement de participer au projet de Genichi qu'il estime contraire à leur devoir. Genichi lui transperce la cuisse et l'abandonne. Blessé, Kuraso tente de retourner à Kumo, entend une voix qui prend les traits de son père et évoque Yamada, sans que sa nature soit certaine. Il réaffirme son attachement au grand-père, renonce verbalement aux trafics et refuse l'étiquette de traître. Kalia et Rakun le trouvent ; il demande leur aide, propose de les récompenser et promet de les protéger. Le corps qui devait lui garantir son autonomie le rend désormais dépendant d'inconnus."
+      "contribution": "Genichi, bouleversé par la confrontation avec Red, reproche à Kuraso son passé et le brutalise. Celui-ci accepte sa colère avec empathie et lui explique vouloir changer au service de l'Empire. Ils débattent de la violence, de la répression et des limites d'un empire universel. Kuraso juge utopique l'éradication de la violence et refuse finalement de participer au projet de Genichi qu'il estime contraire à leur devoir. Genichi lui transperce la cuisse et l'abandonne. Blessé, Kuraso tente de retourner à Kumo, entend une voix qui prend les traits de son père et évoque Yamada, sans que sa nature soit certaine. Il réaffirme son attachement au grand-père, renonce verbalement aux trafics et refuse l'étiquette de traître. Kalia et Rakun le trouvent ; il demande leur aide, propose de les récompenser et promet de les protéger. Le corps qui devait lui garantir son autonomie le rend désormais dépendant d'inconnus. Le parricide est raconté rétrospectivement à mains nues après l'école Gouken, en contradiction avec la version à l'épée dans le RP 1732. Le lézard et la voix associée à Yamada laissent ouverte la nature de l'expérience."
     },
     {
       "id": "2302",
@@ -425,7 +425,7 @@
       "messages": 22,
       "authoredMessages": 20,
       "ownMessages": 2,
-      "contribution": "La ferme est encerclée par les Kenketsu. Kuraso refuse que ses compagnons risquent leur vie pour lui et couvre leur fuite ; le vieillard remet sa lettre à Kalia. Malgré son discours de sacrifice, le narrateur précise qu'il ne veut pas se laisser tuer et combat avec le Taijutsu expert et le Gouken ultra offensif, sur une jambe. Kalia, Rakun et le vieillard s'éloignent et décident de remettre la lettre à ses proches. Rakun, malgré ses protestations, reconnaît sa dette et sa peine. Kuraso n'est plus directement montré après le combat : ni sa mort ni sa survie ne sont établies par ces scènes."
+      "contribution": "La ferme est encerclée par les Kenketsu. Kuraso refuse que ses compagnons risquent leur vie pour lui et couvre leur fuite ; le vieillard remet sa lettre à Kalia. Malgré son discours de sacrifice, le narrateur précise qu'il ne veut pas se laisser tuer et combat avec le Taijutsu expert et le Gouken ultra offensif, sur une jambe. Kalia, Rakun et le vieillard s'éloignent et décident de remettre la lettre à ses proches. Rakun, malgré ses protestations, reconnaît sa dette et sa peine. Kuraso n'est plus directement montré après le combat : les circonstances de sa mort ne sont pas établies par ces scènes. Décès à 27 ans confirmé par le profil communiqué ; le dernier combat ne suffit pas à en établir les circonstances."
     }
   ]
 }

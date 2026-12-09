@@ -2,7 +2,7 @@
 
 Hattori Kuraso, surnommé Maître Goukken, est un combattant et ancien baron du cartel de l'alcool de Kumo. Victime de maltraitances dans son enfance et privé du pouvoir héréditaire de son clan, il se construit par la force et l'apprentissage auprès de Nori, son frère de cœur. Il devient un homme de la pègre dont les méthodes violentes coexistent avec un désir sincère de justice pour les femmes Miwaku, notamment Kazuko et Kohana. La cession de ses affaires et sa mission pour Shizuka matérialisent une volonté de changer sans renier Kumo.
 
-La rupture avec Genichi met à l'épreuve cette loyauté : Kuraso refuse de suivre un projet qu'il juge incompatible avec leur devoir, puis est blessé et abandonné. Recueilli par Kalia, Rakun et un vieillard, il tente finalement de couvrir leur fuite devant les Kenketsu. Le récit le laisse engagé dans un combat dont l'issue n'est pas établie. Sa trajectoire interroge la différence entre force, dignité, protection et domination.
+La rupture avec Genichi met à l'épreuve cette loyauté : Kuraso refuse de suivre un projet qu'il juge incompatible avec leur devoir, puis est blessé et abandonné. Recueilli par Kalia, Rakun et un vieillard, il tente finalement de couvrir leur fuite devant les Kenketsu. Il meurt à 27 ans, selon les informations de son profil. Le dernier combat raconté ne permet cependant pas d'établir les circonstances exactes de son décès. Sa trajectoire interroge la différence entre force, dignité, protection et domination.
 
 ## Biographie
 
@@ -24,7 +24,7 @@ Un mois après son accueil, Kuraso s'entraîne au dojo et comble ses lacunes sco
 
 Trois ans d'entraînement ont transformé son endurance et sa force. Il déclare avoir dix ans. L'épreuve du maître associe l'épée lourde, une question morale et un combat ; Kuraso progresse dans la maîtrise physique mais sa réponse, encore liée à ses souffrances, déçoit le maître. Celui-ci distingue la puissance de la sagesse. La scène met ainsi en place la difficulté à dépasser la logique de survie héritée de l'enfance. [Les fruits de l’entraînement](#rp-1774).
 
-Après deux années supplémentaires de travail sur sa rage, la méditation quotidienne l'apaise. Il prépare l'examen d'accès à l'école Gouken, refuse l'avantage d'un examinateur ami et demande conseil à Nori. Il ne veut pas d'un succès sans mérite. Leur conversation associe plaisanteries, soutien et gratitude ; il affirme que Nori est sa seule famille. L'examen lui-même n'est pas raconté dans cette scène. [Un autre chemin...](#rp-1783).
+Après deux années supplémentaires de travail sur sa rage, la méditation quotidienne l'apaise. Il prépare l'examen d'accès à l'école Gouken, refuse l'avantage d'un examinateur ami et demande conseil à Nori. Il ne veut pas d'un succès sans mérite. Leur conversation associe plaisanteries, soutien et gratitude ; il affirme que Nori est sa seule famille. L'examen lui-même n'est pas raconté dans cette scène. Le récit rétrospectif du parricide situe une confrontation avec son père après sa sortie de l'école Gouken, sans permettre de dater précisément cet épisode. [Un autre chemin...](#rp-1783).
 
 ### II. La force comme droit et comme refuge
 
@@ -62,11 +62,11 @@ Vers l'an -5. La protection de Kazuko et Kohana, la cession de ses affaires et l
 
 Kohana, jeune Miwaku, le sollicite pour devenir son élève. Il se méfie de son comportement et refuse d'abord d'être une nourrice, puis la met à l'abri dans son établissement et propose un travail de spectacle compatible avec son entraînement. Il lui demande l'accord de sa sœur avant de poursuivre. Sa réaction à la condition des femmes Miwaku montre que son autorité de baron peut servir une protection concrète plutôt que la seule exploitation. [Embauche moi, Sensei ~](#rp-1730).
 
-En allant chercher Kohana, Kuraso découvre le dénuement des deux sœurs Miwaku. Il propose également de reloger Kazuko, conteste la soumission des femmes et la passivité de leurs anciens, et s'en prend physiquement à l'un d'eux lorsqu'ils tentent de s'opposer au départ. Il offre un repas, un logement au-dessus de son bar et des meubles, prend en compte les obligations carcérales de Kazuko et lui demande de jouer publiquement le rôle d'une employée soumise. Ce camouflage utilise les codes du système qu'il réprouve. Kazuko accepte avec gratitude ; Kohana le perçoit comme une figure paternelle, sans adoption officielle. [A la recherche de l’irresponsable!](#rp-1732).
+En allant chercher Kohana, Kuraso découvre le dénuement des deux sœurs Miwaku. Il propose également de reloger Kazuko, conteste la soumission des femmes et la passivité de leurs anciens, et s'en prend physiquement à l'un d'eux lorsqu'ils tentent de s'opposer au départ. Il offre un repas, un logement au-dessus de son bar et des meubles, prend en compte les obligations carcérales de Kazuko et lui demande de jouer publiquement le rôle d'une employée soumise. Ce camouflage utilise les codes du système qu'il réprouve. Il leur demande explicitement de le dénoncer si elles sont menacées, plaçant leur sécurité au-dessus du maintien de la couverture. Kazuko accepte avec gratitude ; Kohana le perçoit comme une figure paternelle, sans adoption officielle. [A la recherche de l’irresponsable!](#rp-1732).
 
 #### De la pègre au service impérial
 
-Nori présente son compagnon Miwaku Raiko à Kuraso, qui dirige le cartel de l'alcool. Le contraste entre le raffinement du Miwaku et la brutalité du Hattori nourrit leur négociation. Kuraso veut éradiquer la drogue et critique la décadence kumojine depuis la victoire sur Kiri, tout en reconnaissant son propre vide et ses profits. Avant son départ, il confie la gestion de ses établissements à Raiko, excepté son bar de prestige, et renonce à son titre de baron. La transition est concrète mais ne démontre ni l'éradication de la drogue ni une disparition immédiate de tous les liens commerciaux. [Une rencontre fructueuse.](#rp-1694).
+Nori présente son compagnon Miwaku Raiko à Kuraso, qui dirige le cartel de l'alcool. Le contraste entre le raffinement du Miwaku et la brutalité du Hattori nourrit leur négociation. Kuraso soupçonne Raiko de rechercher un monopole et condamne l'exploitation des membres de son propre clan. Il refuse aussi que Nori l'accompagne, précisément parce qu'il ne veut pas exposer son frère de cœur au danger. Kuraso veut éradiquer la drogue et critique la décadence kumojine depuis la victoire sur Kiri, tout en reconnaissant son propre vide et ses profits. Avant son départ, il confie la gestion de ses établissements à Raiko, excepté son bar de prestige, et renonce à son titre de baron. La transition est concrète mais ne démontre ni l'éradication de la drogue ni une disparition immédiate de tous les liens commerciaux. [Une rencontre fructueuse.](#rp-1694).
 
 Convoqué par Shizuka, Kuraso redoute initialement des poursuites liées à l'incendie. Il reçoit plutôt une mission vers Suna avec Genichi. Il reconnaît l'expérience et la puissance du Miwaku, décrit ses propres capacités et ses contacts commerciaux, et déclare vouloir combattre la prostitution forcée et mettre les clans sur un pied d'égalité. Ils discutent de l'itinéraire et des risques. Le service de l'ancien Empire devient une possibilité de quitter la pègre, non un ralliement à Teikoku. [L'impératrice nous convoque](#rp-1751).
 
@@ -84,17 +84,17 @@ En traversant des terres sans autorité centrale, Kuraso se sent paradoxalement 
 
 #### Les devoirs contradictoires
 
-Dans les marécages, Kuraso explique à Genichi qu'une ancienne tentative d'aider un inconnu l'a presque tué et que Nori l'a secouru. Il reconnaît que sa méfiance est un problème personnel. Leur rencontre avec Minashigo Hakai, Gaikotsu Rei et Red Monkey dégénère lorsque le passé de Genichi et le statut de déserteur de Red entrent en jeu. Kuraso privilégie le devoir impérial, combat avec son épée très lourde, le Gouken et un clone Doton ; son arme est endommagée. Red se retire et la mission reprend. Kuraso ne comprend pas encore toute la portée affective de cet affrontement pour Genichi. [De la boue, des armes et du sang...](#rp-1790).
+Dans les marécages, Kuraso explique à Genichi qu'une ancienne tentative d'aider un inconnu l'a presque tué et que Nori l'a secouru. Il reconnaît que sa méfiance est un problème personnel. Genichi lui fait comprendre qu'il a lui-même contribué à gangrener Kumo ; Kuraso accepte cette critique et le remercie de sa sincérité. Leur rencontre avec Minashigo Hakai, Gaikotsu Rei et Red Monkey dégénère lorsque le passé de Genichi et le statut de déserteur de Red entrent en jeu. Kuraso privilégie le devoir impérial, combat avec son épée très lourde, le Gouken et un clone Doton ; son arme est endommagée après l'attaque Suiton de Red et l'électrification de la zone par Genichi. Kuraso abandonne sa lame devenue inutilisable. Red se retire et la mission reprend. Kuraso ne comprend pas encore toute la portée affective de cet affrontement pour Genichi. [De la boue, des armes et du sang...](#rp-1790).
 
 #### Le désaccord qui brise la mission
 
-Genichi, bouleversé par la confrontation avec Red, reproche à Kuraso son passé et le brutalise. Celui-ci accepte sa colère avec empathie et lui explique vouloir changer au service de l'Empire. Ils débattent de la violence, de la répression et des limites d'un empire universel. Kuraso juge utopique l'éradication de la violence et refuse finalement de participer au projet de Genichi qu'il estime contraire à leur devoir. Genichi lui transperce la cuisse et l'abandonne. Blessé, Kuraso tente de retourner à Kumo, entend une voix qui prend les traits de son père et évoque Yamada, sans que sa nature soit certaine. Il réaffirme son attachement au grand-père, renonce verbalement aux trafics et refuse l'étiquette de traître. Kalia et Rakun le trouvent ; il demande leur aide, propose de les récompenser et promet de les protéger. Le corps qui devait lui garantir son autonomie le rend désormais dépendant d'inconnus. [Nous devons continuer](#rp-1832).
+Genichi, bouleversé par la confrontation avec Red, reproche à Kuraso son passé et le brutalise. Celui-ci accepte sa colère avec empathie et lui explique vouloir changer au service de l'Empire. Ils débattent de la violence, de la répression et des limites d'un empire universel. Kuraso juge utopique l'éradication de la violence et refuse finalement de participer au projet de Genichi qu'il estime contraire à leur devoir. Genichi lui transperce la cuisse et l'abandonne. Blessé, Kuraso tente de retourner à Kumo, entend une voix qui prend les traits de son père et évoque Yamada, sans que sa nature soit certaine. Il réaffirme son attachement au grand-père, renonce verbalement aux trafics et refuse l'étiquette de traître. Il se remémore en détail la confrontation avec son père après l'école Gouken : dans cette version, il le tue à mains nues et se débarrasse du corps. Une version antérieure, racontée lors du relogement des sœurs Miwaku, évoque au contraire un meurtre à l'épée imputé aux Kirijins. Le parricide est affirmé dans les deux récits, mais ses modalités sont contradictoires. Le lézard aperçu, les conseils de la voix et le souvenir du culte de Yamada nourrissent son hésitation entre croyance et hallucination. Kalia et Rakun le trouvent ; il demande leur aide, propose de les récompenser et promet de les protéger. Le corps qui devait lui garantir son autonomie le rend désormais dépendant d'inconnus. [Nous devons continuer](#rp-1832).
 
 #### La dépendance aux inconnus
 
 Recueilli dans une ferme, Kuraso souffre d'une infection, de fièvre et d'hallucinations. Il regrette de ne pouvoir prévenir l'Empereur de ce qu'il considère comme la trahison de Genichi. Son désir de retrouver les siens le maintient en vie, mais il exhorte les habitants et ses sauveteurs à partir devant la menace des Kenketsu. La convalescence n'est ni achevée ni synonyme de guérison. [Convalescence d'une salamandre](#rp-2302).
 
-La ferme est encerclée par les Kenketsu. Kuraso refuse que ses compagnons risquent leur vie pour lui et couvre leur fuite ; le vieillard remet sa lettre à Kalia. Malgré son discours de sacrifice, le narrateur précise qu'il ne veut pas se laisser tuer et combat avec le Taijutsu expert et le Gouken ultra offensif, sur une jambe. Kalia, Rakun et le vieillard s'éloignent et décident de remettre la lettre à ses proches. Rakun, malgré ses protestations, reconnaît sa dette et sa peine. Kuraso n'est plus directement montré après le combat : ni sa mort ni sa survie ne sont établies par ces scènes. [Un lézard au soleil...](#rp-2573).
+La ferme est encerclée par les Kenketsu. Kuraso refuse que ses compagnons risquent leur vie pour lui et couvre leur fuite ; le vieillard remet sa lettre à Kalia. Malgré son discours de sacrifice, le narrateur précise qu'il ne veut pas se laisser tuer et combat avec le Taijutsu expert et le Gouken ultra offensif, sur une jambe. Kalia, Rakun et le vieillard s'éloignent et décident de remettre la lettre à ses proches. Rakun, malgré ses protestations, reconnaît sa dette et sa peine. Kuraso n'est plus directement montré après le combat. Son décès à 27 ans est établi par son profil, mais ces scènes ne suffisent pas à déterminer si ce combat en est la cause. [Un lézard au soleil...](#rp-2573).
 
 ## Personnalité
 
@@ -114,7 +114,7 @@ Nori constitue son attachement le plus ancien. Il lui doit un foyer et une éduc
 
 ### La morale mise en situation
 
-L'aide aux Miwaku n'est pas une simple déclaration : il engage son argent, sa position sociale et sa sécurité. Pourtant, la même violence qui permet de forcer les anciens à céder peut reproduire la logique qu'il condamne. Il se sert aussi du prestige Hattori pour protéger Kazuko et lui demande de jouer la soumission. Il n'est donc pas passé d'un mal absolu à une bonté pure : ses outils demeurent ceux d'un homme qui a appris à survivre par la force. [Embauche moi, Sensei ~](#rp-1730) · [A la recherche de l’irresponsable!](#rp-1732) · [Au Pub O’Tari](#rp-1624)
+L'aide aux Miwaku n'est pas une simple déclaration : il engage son argent, sa position sociale et sa sécurité. Pourtant, la même violence qui permet de forcer les anciens à céder peut reproduire la logique qu'il condamne. Il se sert aussi du prestige Hattori pour protéger Kazuko et Kohana et leur demande de jouer la soumission. Il leur ordonne toutefois de le dénoncer si elles sont menacées : il accepte d'assumer les conséquences à leur place, sachant que son statut le protège davantage que le leur. Il n'est donc pas passé d'un mal absolu à une bonté pure : ses outils demeurent ceux d'un homme qui a appris à survivre par la force. [Embauche moi, Sensei ~](#rp-1730) · [A la recherche de l’irresponsable!](#rp-1732) · [Au Pub O’Tari](#rp-1624)
 
 ### Le choix de rester fidèle
 
@@ -156,7 +156,7 @@ Le paradoxe central est celui d'un homme qui veut combattre l'oppression avec le
 
 **Maître d'arts martiaux.** Formateur non nommé, transmet la discipline, la défense et la sagesse ; le jugement moral de Kuraso demeure en retrait de son progrès physique. [Triste enfance et amitié](#rp-1740) · [Frère d'arme, frère d'âme](#rp-1746) · [Les fruits de l’entraînement](#rp-1774) · [Un autre chemin...](#rp-1783)
 
-**Père de Kuraso.** Maltraitance, exclusion et culpabilisation concernant la mort maternelle. Kuraso affirme l'avoir tué ; l'acte n'est pas directement raconté dans ces sujets. Sa voix revient pendant l'errance blessée. [Triste enfance et amitié](#rp-1740) · [Perfectionnement](#rp-1734) · [En route pour Suna](#rp-1786) · [Nous devons continuer](#rp-1832)
+**Père de Kuraso.** Maltraitance, exclusion et culpabilisation concernant la mort maternelle. Kuraso affirme l'avoir tué et en raconte deux versions incompatibles : à l'épée dans le souvenir de la rencontre avec les Miwaku, à mains nues dans celui qui suit son abandon par Genichi. Sa voix revient pendant l'errance blessée. [Triste enfance et amitié](#rp-1740) · [Perfectionnement](#rp-1734) · [En route pour Suna](#rp-1786) · [Nous devons continuer](#rp-1832)
 
 **Grand-père de Kuraso.** Figure positive revendiquée, homme juste et adorateur de Yamada ; Kuraso invoque la promesse de fidélité à Kumo. [Nous devons continuer](#rp-1832)
 
@@ -176,7 +176,7 @@ Le paradoxe central est celui d'un homme qui veut combattre l'oppression avec le
 
 **Hattori Masashi.** Raikage respecté mais critiqué pour le relâchement du gouvernement et les conditions du village ; pas de relation personnelle durable démontrée. [Ouverture O Bar’hik [ouvert à tous]](#rp-1721) · [L'impératrice nous convoque](#rp-1751) · [De retour sur les routes](#rp-1761)
 
-**Kuromoku Kalia.** Sauveteuse utilisant le Mokuton, recueille sa lettre avec le vieillard puis organise sa remise aux proches. Il la remercie et cherche à protéger sa fuite. [Nous devons continuer](#rp-1832) · [Convalescence d'une salamandre](#rp-2302) · [Un lézard au soleil...](#rp-2573)
+**Kuromoku Kalia.** Sauveteuse utilisant le Mokuton, recueille sa lettre avec le vieillard puis envisage de la remettre aux proches. Il la remercie et cherche à protéger sa fuite. [Nous devons continuer](#rp-1832) · [Convalescence d'une salamandre](#rp-2302) · [Un lézard au soleil...](#rp-2573)
 
 **Tanuki Rakun.** Méfiance et insultes réciproques, puis reconnaissance de la dette liée au sacrifice de Kuraso. [Nous devons continuer](#rp-1832) · [Convalescence d'une salamandre](#rp-2302) · [Un lézard au soleil...](#rp-2573)
 
@@ -233,7 +233,7 @@ Les titres de la convalescence et du lézard associent le combattant blessé à 
 
 ### Les voix et la filiation
 
-Le père revient sous une forme incertaine, tandis que le grand-père représente le contre-modèle qu'il choisit de suivre. Nori offre une autre filiation, non biologique. Le récit ne tranche pas entre hallucination et influence surnaturelle : le sens de l'épreuve réside dans la réponse de Kuraso plutôt que dans une révélation théologique inventée.
+Le père revient sous une forme incertaine, tandis que le grand-père représente le contre-modèle qu'il choisit de suivre. Nori offre une autre filiation, non biologique. Le parricide, que Kuraso présente comme une délivrance, rend cette reconstruction moralement ambiguë : il échappe à la violence du père en employant à son tour la violence. Les deux versions divergentes de cet acte empêchent d'en fixer les circonstances. Le lézard de son errance et les titres des scènes de la ferme prolongent le motif de Yamada sans établir une intervention divine. [A la recherche de l’irresponsable!](#rp-1732) · [Nous devons continuer](#rp-1832) Le récit ne tranche pas entre hallucination et influence surnaturelle : le sens de l'épreuve réside dans la réponse de Kuraso plutôt que dans une révélation théologique inventée.
 
 ### Du registre comique au tragique
 
@@ -245,7 +245,7 @@ Kuraso apporte une perspective interne sur la hiérarchie Hattori, les cartels d
 
 ## Intrigues en cours
 
-Le destin de Kuraso après le combat dans la ferme, la remise effective de sa lettre, sa relation avec Reika, son éventuel retour à Kumo et les conséquences de la rupture avec Genichi ne sont pas établis. La nature de la voix entendue dans les marécages demeure indéterminée. La tentative de quitter la pègre est attestée, mais aucun bilan durable de cette réforme personnelle n'est disponible après sa dernière apparition.
+Kuraso est décédé à 27 ans ; la date et les circonstances de son décès, la remise effective de sa lettre, l'évolution de sa relation avec Reika, un éventuel retour à Kumo avant sa mort et les conséquences de sa rupture avec Genichi restent indéterminés. La nature de la voix entendue dans les marécages demeure indéterminée. La tentative de quitter la pègre est attestée, mais aucun bilan durable de cette réforme personnelle n'est disponible après sa dernière apparition.
 
 ## Conclusion
 
@@ -266,4 +266,4 @@ Kuraso illustre un passage de la force comme garantie de survie à la force comm
 - **Qualité d’écriture (7/10).** Voix expressive et contraste tonal réussis ; répétitions, nombreuses fautes et syntaxe parfois confuse.
 - **Intégration au lore (8,8/10).** L'économie de Kumo et la hiérarchie Miwaku/Hattori sont intégrées à ses décisions.
 - **Impact narratif (8,6/10).** La protection de Kohana et Kazuko et l'abandon par Genichi ont des effets interpersonnels attestés.
-- **Construction de l’arc narratif à ce jour (8,8/10).** Les étapes de la transformation sont articulées sans transformer l'issue inconnue en rédemption achevée.
+- **Construction de l’arc narratif à ce jour (8,8/10).** Les étapes de la transformation sont articulées sans faire du décès confirmé une preuve de rédemption achevée.
