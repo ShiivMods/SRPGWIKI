@@ -27186,39 +27186,6 @@
     {
       "kind": "usage-rp",
       "actor": {
-        "name": "Hattori Ashura",
-        "profileId": "1513"
-      },
-      "message": "33171",
-      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
-      "year": null,
-      "techniqueId": "1308"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
-        "name": "Hattori Ashura",
-        "profileId": "1513"
-      },
-      "message": "33171",
-      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
-      "year": null,
-      "techniqueId": "1309"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
-        "name": "Hattori Ashura",
-        "profileId": "1513"
-      },
-      "message": "33171",
-      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
-      "year": null,
-      "techniqueId": "1335"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
         "name": "Miwaku Kazuko",
         "profileId": "891"
       },
@@ -43385,6 +43352,138 @@
       "url": "https://shinobi-rpg.ovh/3074/p1/pousser-a-bout.html#Msg33168",
       "year": -29,
       "techniqueId": "1482"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "33171",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
+      "year": -4,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "33171",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "33171",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
+      "year": -4,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32906",
+      "url": "https://shinobi-rpg.ovh/3055/p1/la-douce-chaleur-du-foyer.html#Msg32906",
+      "year": -4,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32906",
+      "url": "https://shinobi-rpg.ovh/3055/p1/la-douce-chaleur-du-foyer.html#Msg32906",
+      "year": -4,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32860",
+      "url": "https://shinobi-rpg.ovh/3037/p2/trouver-des-allies.html#Msg32860",
+      "year": -4,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32860",
+      "url": "https://shinobi-rpg.ovh/3037/p2/trouver-des-allies.html#Msg32860",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32860",
+      "url": "https://shinobi-rpg.ovh/3037/p2/trouver-des-allies.html#Msg32860",
+      "year": -4,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32619",
+      "url": "https://shinobi-rpg.ovh/3038/p1/un-air-malsain.html#Msg32619",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32619",
+      "url": "https://shinobi-rpg.ovh/3038/p1/un-air-malsain.html#Msg32619",
+      "year": -4,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32691",
+      "url": "https://shinobi-rpg.ovh/3038/p1/un-air-malsain.html#Msg32691",
+      "year": -4,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32691",
+      "url": "https://shinobi-rpg.ovh/3038/p1/un-air-malsain.html#Msg32691",
+      "year": -4,
+      "techniqueId": "1309"
     }
   ],
   "review": []

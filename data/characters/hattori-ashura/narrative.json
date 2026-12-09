@@ -1,0 +1,144 @@
+{
+  "scores": {
+    "Construction du personnage": 8.5,
+    "Cohérence psychologique": 8.5,
+    "Évolution idéologique": 7.8,
+    "Profondeur psychologique": 7.8,
+    "Qualité des relations": 8.6,
+    "Complexité morale": 7.8,
+    "Originalité": 8,
+    "Symbolisme": 8.3,
+    "Qualité d’écriture": 7.1,
+    "Intégration au lore": 8.9,
+    "Impact narratif": 8.4,
+    "Construction de l’arc narratif à ce jour": 8.5
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Une suprématie contestée",
+      "period": "Vers l'an -4",
+      "description": "Ashura revient au premier plan de la vie kumojin avec une conception intransigeante de la hiérarchie. Les Miwaku et les Kaguya lui apparaissent comme des obstacles à la grandeur Hattori. Ses premières confrontations révèlent cependant que sa naissance et son appartenance au culte ne lui garantissent ni l'impunité ni l'obéissance des autres.",
+      "rps": 4
+    },
+    {
+      "id": "II",
+      "label": "L'ambition sans discipline",
+      "period": "Vers l'an -4, avant l'incarcération",
+      "description": "Ashura veut transformer ses ressources économiques et ses affiliations en pouvoir politique. Il cherche à intégrer la garde impériale, à étendre le culte et à recruter des alliés. L'écart entre sa volonté de stratégie et sa conduite compromet chacune de ces démarches.",
+      "rps": 6
+    },
+    {
+      "id": "III",
+      "label": "Le prédateur derrière les barreaux",
+      "period": "Vers l'an -4",
+      "description": "Les violences et les manœuvres d'Ashura finissent par mobiliser l'Okasan et ses alliés. Son emprisonnement change la nature de son conflit : il ne s'agit plus de gagner des soutiens, mais de survivre à la sanction de l'ordre impérial qu'il prétend défendre.",
+      "rps": 4
+    },
+    {
+      "id": "IV",
+      "label": "La rédemption sous condition",
+      "period": "Vers l'an -1",
+      "description": "La captivité prolongée transforme les moyens d'action d'Ashura, pas nécessairement ses convictions. Lorsque Shizuka revient chercher des combattants, il dispose d'une nouvelle occasion de sortir, à condition de se plier aux exigences impériales.",
+      "rps": 1
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Impulsivité": 9,
+        "Ambition": 8,
+        "Maîtrise de soi": 2,
+        "Méfiance": 7,
+        "Dépendance à Oshi": 7,
+        "Rancœur": 8
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Impulsivité": 10,
+        "Ambition": 10,
+        "Maîtrise de soi": 2,
+        "Méfiance": 8,
+        "Dépendance à Oshi": 7,
+        "Rancœur": 9
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Impulsivité": 8,
+        "Ambition": 7,
+        "Maîtrise de soi": 4,
+        "Méfiance": 9,
+        "Dépendance à Oshi": 9,
+        "Rancœur": 10
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -1,
+      "dateStatus": "probable",
+      "values": {
+        "Impulsivité": 5,
+        "Ambition": 7,
+        "Maîtrise de soi": 7,
+        "Méfiance": 9,
+        "Dépendance à Oshi": 9,
+        "Rancœur": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "serpent": {
+      "type": "flow",
+      "items": [
+        [
+          "Symbiose",
+          "Oshi : puissance et conscience critique."
+        ],
+        [
+          "Ambition",
+          "Culte, richesse et projet de domination."
+        ],
+        [
+          "Chute",
+          "Colère, arrestation et dépendance."
+        ],
+        [
+          "Rédemption",
+          "Retenue et service conditionnel."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Suprématie revendiquée",
+          "Clans dominés et ambition du titre."
+        ],
+        [
+          "Dépendance effective",
+          "Gareki, Oshi, Aïko et Shizuka."
+        ],
+        [
+          "Stratégie",
+          "Richesse, contrats, alliances."
+        ],
+        [
+          "Impulsivité",
+          "Menaces, ruptures et sanction."
+        ]
+      ]
+    }
+  }
+}

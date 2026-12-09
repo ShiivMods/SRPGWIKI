@@ -1,0 +1,37 @@
+{
+  "id": "hattori-ashura",
+  "name": "Hattori Ashura",
+  "aliases": [],
+  "sex": "Masculin",
+  "age": "38 ans lors de sa dernière apparition",
+  "height": "192 cm",
+  "weight": "118 kg",
+  "clan": "Hattori",
+  "affiliation": "Kumo · Ancien Empire Hattori",
+  "postKakuseiCamp": "Inconnu",
+  "affiliationNote": "Porteur de Hebi, membre du culte de Yamata-no-Orochi ; détenu puis libéré sous condition de servir dans l'unité 8.",
+  "role": "Membre du culte Hebi, investisseur, recrue de l'unité 8",
+  "lifeStatus": "En vie à sa dernière apparition ; devenir inconnu.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 15,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1513/Hattori_Ashura",
+  "capabilities": [
+    [
+      "Parasite Hebi",
+      "Symbiose avec Oshi, transformation corporelle progressive."
+    ],
+    [
+      "Communication avec parasite",
+      "Dialogue oral avec Oshi, conseil et soutien circonstanciel."
+    ],
+    [
+      "Bras écailleux",
+      "Protection passive des avant-bras contre certaines armes légères."
+    ],
+    [
+      "Force physique et ressources",
+      "Constitution imposante, investissements, contacts et contrats."
+    ]
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "links": [
+    {
+      "target": "oshi",
+      "name": "Oshi",
+      "importance": 9.8,
+      "description": "Parasite Hebi et compagnon constant. Il conseille la patience, réprouve certains débordements, défend néanmoins son hôte et l'aide à sortir d'une illusion. Leur dépendance est réciproque et sa conscience critique n'efface pas sa complicité."
+    },
+    {
+      "target": "hattori-aiko",
+      "name": "Hattori Aïko",
+      "importance": 9.2,
+      "description": "Sœur et compagne d'Ashura. Leur relation incestueuse associe attachement, jalousie, dépendance matérielle et contrôle. Elle lui reproche ses humiliations, souhaite le mariage, promet de l'aider en prison puis l'empoisonne pour lui donner une leçon. Son absence prolongée nourrit son désir de représailles."
+    },
+    {
+      "target": "minashigo-gareki",
+      "name": "Minashigo Gareki",
+      "importance": 9,
+      "description": "Maître du culte de Yamata-no-Orochi dont Ashura tient son pouvoir. Il protège Kazuko et lui ordonne d'approcher Shizuka. Il connaît son opportunisme et refuse de lui accorder une confiance entière ; Ashura se soumet faute de puissance suffisante."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9.1,
+      "description": "Okasan méprisée et menacée par Ashura. Elle mobilise les témoignages de son clan et d'autres habitants, déjoue ses pressions et ordonne son arrestation. Il lui attribue sa détention ; sa haine persiste, tandis que Kazuko renvoie son jugement aux autorités impériales."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 8.8,
+      "description": "Impératrice dont il recherche l'appui et qu'il juge d'abord plus ambitieuse que Masashi. Elle refuse sa candidature à la garde, défend Heiki et prévoit une mise sous tutelle. Elle finit par lui accorder une rédemption conditionnelle et l'affecte à l'unité 8."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 7.7,
+      "description": "Empereur qu'il juge absent et insuffisamment conquérant. Il convoite son titre sans disposer des moyens de le vaincre ; aucune confrontation directe n'est montrée."
+    },
+    {
+      "target": "hattori-satoko",
+      "name": "Hattori Satoko",
+      "importance": 8,
+      "description": "Gérante de l'Ahen et membre du culte. Elle refuse sa première demande de couveuse, puis lui propose un marché afin de retrouver des instruments volés et de permettre à ses cousins d'enquêter. Ashura lui administre une substance à son insu ; leur coopération demeure méfiante et intéressée."
+    },
+    {
+      "target": "hattori-hiroo",
+      "name": "Hattori Hiroo",
+      "importance": 7.5,
+      "description": "Limier et porteur de Hebi, engagé contre rémunération. Il accepte de traquer des Miwaku tout en critiquant l'imprudence d'Ashura et en exigeant une séparation publique. Il agit ensuite indépendamment face à Law."
+    },
+    {
+      "target": "miwaku-law",
+      "name": "Miwaku Law",
+      "importance": 7.8,
+      "description": "Jeune Miwaku qui surveille Ashura au O Bar'Hike, le suit jusqu'au rendez-vous avec Hiroo et participe à la résistance aux projets du Hattori. Il redoute sa libération plusieurs années plus tard. Ashura le reconnaît mais ne l'agresse pas à sa sortie."
+    },
+    {
+      "target": "miwaku-soshi",
+      "name": "Miwaku Soshi",
+      "importance": 6.4,
+      "description": "Miwaku qui l'aborde au bar, tente de cerner ses intentions et défend les siens. Après son départ, elle demande à Law de l'aider à recueillir des informations."
+    },
+    {
+      "target": "hattori-reika",
+      "name": "Hattori Reika",
+      "importance": 6.6,
+      "description": "Hattori qu'il espère rallier au culte. Elle refuse la religion et le renvoie à son manque de contribution au village, sans exclure d'exécuter des missions rémunérées pour un futur gouvernement."
+    },
+    {
+      "target": "shinayaka-heiki",
+      "name": "Shinayaka Heiki",
+      "importance": 6.5,
+      "description": "Garde de Shizuka dont la discipline met en relief ses propres carences. Ashura l'insulte et méprise son statut ; l'impératrice exige qu'il la respecte. Elle est un contre-exemple à sa conception de la valeur par le sang."
+    },
+    {
+      "target": "hattori-fusamune",
+      "name": "Hattori Fusamune",
+      "importance": 4.4,
+      "description": "Associé de Satoko, collectionneur de reliques. Ashura s'intéresse à ses objets lors de la visite de l'Ahen, sans savoir que les cousins de Satoko enquêtent en parallèle chez lui. Aucun entretien direct ne fonde un lien plus précis."
+    },
+    {
+      "target": "hattori-raika",
+      "name": "Hattori Raika",
+      "importance": 3.9,
+      "description": "Jumelle de Reika, comprise dans le projet de rapprochement avec les deux femmes ; aucune acceptation personnelle ni entrevue directe n'est montrée."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Foyer et symbiose",
+      "targets": [
+        "oshi",
+        "hattori-aiko"
+      ]
+    },
+    {
+      "label": "Culte et ancien Empire Hattori",
+      "targets": [
+        "minashigo-gareki",
+        "hattori-shizuka",
+        "hattori-masashi",
+        "hattori-satoko",
+        "hattori-hiroo",
+        "hattori-reika",
+        "shinayaka-heiki",
+        "hattori-fusamune",
+        "hattori-raika"
+      ]
+    },
+    {
+      "label": "Résistance Miwaku",
+      "targets": [
+        "miwaku-kazuko",
+        "miwaku-law",
+        "miwaku-soshi"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -4,
+      "values": {
+        "Oshi": 8.8,
+        "Hattori Aïko": 8.7,
+        "Minashigo Gareki": 9,
+        "Miwaku Kazuko": 7.8,
+        "Miwaku Soshi": 6.4,
+        "Miwaku Law": 4.8
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -4,
+      "values": {
+        "Oshi": 9,
+        "Minashigo Gareki": 8.3,
+        "Hattori Shizuka": 8.6,
+        "Hattori Masashi": 7.7,
+        "Hattori Satoko": 8,
+        "Hattori Hiroo": 7.5,
+        "Hattori Reika": 6.6,
+        "Shinayaka Heiki": 6.5,
+        "Miwaku Law": 6.7,
+        "Hattori Fusamune": 4.4,
+        "Hattori Raika": 3.9
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -4,
+      "values": {
+        "Oshi": 9.7,
+        "Hattori Aïko": 9.1,
+        "Miwaku Kazuko": 9.1,
+        "Miwaku Law": 7.6,
+        "Hattori Shizuka": 7.5
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -1,
+      "values": {
+        "Oshi": 9.8,
+        "Hattori Aïko": 9.2,
+        "Miwaku Kazuko": 8.8,
+        "Hattori Shizuka": 8.8,
+        "Miwaku Law": 7.8
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "oshi",
+      "label": "Oshi",
+      "category": "Symbiose",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "hattori-aiko",
+      "label": "Aïko",
+      "category": "Famille",
+      "x": 427.5,
+      "y": 105.1442841485013
+    },
+    {
+      "target": "minashigo-gareki",
+      "label": "Gareki",
+      "category": "Autorité",
+      "x": 513.5159698893431,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Antagonisme",
+      "x": 545,
+      "y": 300
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Autorité",
+      "x": 513.5159698893431,
+      "y": 412.49999999999994
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Rivalité",
+      "x": 427.5,
+      "y": 494.8557158514987
+    },
+    {
+      "target": "hattori-satoko",
+      "label": "Satoko",
+      "category": "Rivalité",
+      "x": 310.00000000000006,
+      "y": 525
+    },
+    {
+      "target": "hattori-hiroo",
+      "label": "Hiroo",
+      "category": "Alliance",
+      "x": 192.50000000000006,
+      "y": 494.85571585149876
+    },
+    {
+      "target": "miwaku-law",
+      "label": "Law",
+      "category": "Antagonisme",
+      "x": 106.48403011065699,
+      "y": 412.5000000000001
+    },
+    {
+      "target": "miwaku-soshi",
+      "label": "Soshi",
+      "category": "Antagonisme",
+      "x": 75,
+      "y": 300.00000000000006
+    },
+    {
+      "target": "hattori-reika",
+      "label": "Reika",
+      "category": "Recrutement",
+      "x": 106.48403011065693,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "shinayaka-heiki",
+      "label": "Heiki",
+      "category": "Rivalité",
+      "x": 192.4999999999999,
+      "y": 105.14428414850136
+    }
+  ]
+}
