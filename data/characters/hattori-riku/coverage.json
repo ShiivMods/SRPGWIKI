@@ -8,7 +8,7 @@
   "exportErrors": 2,
   "indexAnchorsMissing": [],
   "exportedAt": "2026-12-09T16:38:29.433Z",
-  "scope": "9/9 sujets et ancres de l'index transmis ; 11 pages, 87 entrées, 76 attribuées, 27 interventions de Riku. Deux erreurs de pagination (2389 et 2259, page 3). Index officiel en direct non vérifié. Âges FB 6, 25, 26 ans, repères croisés Kazuko, Hidemi, Raiko et Nobuhisa ; chronologie relative des scènes de 26 ans partiellement inconnue. Aucun jutsu déclaré par le compte 948. Âge actuel, Nindō et avatars à confirmer. Mai du groupe est présentée comme Miwaku ; ne pas confondre avec Gaikotsu Mai. Appartenance Kumo retenue du fait de son identité et de sa loyauté kumojines ; civil est son statut.",
+  "scope": "9/9 sujets et ancres de l'index transmis ; 11 pages, 87 entrées, 76 attribuées, 27 interventions de Riku. Relecture des passages structurants, vérification des âges FB, des relations et des déclarations techniques propres au compte 948 (aucune). Deux erreurs de pagination (2389 et 2259, page 3). Index officiel en direct non vérifié. Âge actuel 39 ans (an 8), 163 cm, 54 kg confirmés. Âges FB 6, 25, 26 ans, soit ans -25, -6, -5 ; recoupements Kazuko, Hidemi, Raiko et Nobuhisa. Chronologie relative des scènes de 26 ans partiellement inconnue. Nindō non renseigné. Avatars originaux fournis. Mai du groupe est présentée comme Miwaku ; ne pas confondre avec Gaikotsu Mai. Appartenance Kumo retenue du fait de son identité et de sa loyauté kumojines ; civil est son statut.",
   "paginationErrors": [
     {
       "id": "2389",
@@ -33,12 +33,12 @@
       "dateStatus": "probable",
       "flashbackAge": 6,
       "postsStudied": 1,
-      "dateNote": "Âge FB 6/25/26 ans ; repères croisés de Kazuko et Hidemi (2259, an -6), Raiko (1619, an -6 ; 2157, an -5) et Nobuhisa (2157 et 2389, an -5). Enfance estimée par différence d'âge ; ordre des RP de même âge partiellement indéterminé.",
+      "dateNote": "Âge FB 6 ans ; âge de 39 ans en l'an 8 confirmé, soit 31 ans en l'an 0. Année probable par différence d'âge, recoupée avec les scènes communes. Ordre des scènes de même âge partiellement indéterminé.",
       "pages": 1,
       "messages": 3,
       "authoredMessages": 2,
       "ownMessages": 1,
-      "contribution": "À six ans, Riku rêve de devenir kunoichi pour protéger son clan et être reconnue par Hidemi. Suivie par un médecin depuis ses quatre ans, elle ne parvient pas à contrôler son chakra ni à manifester le don Hattori. Ses parents la soutiennent et organisent un entraînement avec Yūhei. Plus expérimenté malgré sa jeunesse, il esquive ses attaques et l'encourage ; le médecin interrompt l'exercice devant sa fatigue. Riku pleure de frustration : sans devenir ninja, elle craint de ne servir à rien. Yūhei lui rappelle que les médecins et même les boulangers sont utiles, car rendre les gens heureux compte aussi. Elle découvre une définition possible de l'utilité qui ne dépend pas de la force. Le passage ne montre pas encore sa décision de devenir artiste."
+      "contribution": "À six ans, Riku rêve de devenir kunoichi pour protéger son clan et être reconnue par Hidemi. Suivie par un médecin depuis ses quatre ans, elle ne parvient pas à contrôler son chakra ni à manifester le don Hattori. Ses parents la soutiennent et organisent un entraînement avec Yūhei. Plus expérimenté malgré sa jeunesse, il esquive ses attaques et l'encourage ; le médecin interrompt l'exercice devant sa fatigue. Riku pleure de frustration : sans devenir ninja, elle craint de ne servir à rien. Yūhei lui rappelle que les médecins et même les boulangers sont utiles, car rendre les gens heureux compte aussi. Elle découvre une définition possible de l'utilité qui ne dépend pas de la force. Le passage ne montre pas encore sa décision de devenir artiste. Yūhei est également son cousin, comme il le précise rétrospectivement lors du secours. Le lien familial donne une portée supplémentaire à son encouragement, différent du jugement d'Hidemi."
     },
     {
       "id": "1619",
@@ -49,12 +49,12 @@
       "dateStatus": "probable",
       "flashbackAge": 25,
       "postsStudied": 4,
-      "dateNote": "Âge FB 6/25/26 ans ; repères croisés de Kazuko et Hidemi (2259, an -6), Raiko (1619, an -6 ; 2157, an -5) et Nobuhisa (2157 et 2389, an -5). Enfance estimée par différence d'âge ; ordre des RP de même âge partiellement indéterminé.",
+      "dateNote": "Âge FB 25 ans ; âge de 39 ans en l'an 8 confirmé, soit 31 ans en l'an 0. Année probable par différence d'âge, recoupée avec les scènes communes. Ordre des scènes de même âge partiellement indéterminé.",
       "pages": 1,
       "messages": 8,
       "authoredMessages": 7,
       "ownMessages": 4,
-      "contribution": "Riku et Mai assistent à une fête en invitées, tandis qu'Hitomi préfère ne pas venir hors du cadre professionnel. Riku laisse momentanément Mai auprès des fans pour tenir compagnie à une personne isolée : Miwaku Raiko, investisseur dont le groupe utilise les scènes depuis ses débuts et qu'elle rencontre enfin personnellement. Elle refuse les formalités et remercie son mécène. Elle évoque un nouvel album prévu pour le milieu de l'an 10 de l'ancien calendrier, une tournée impériale, des chansons individuelles et la promotion du voguing. Elle souhaite aussi se produire à Tekunoroji malgré les rivalités entre villages ; Raiko suggère une escorte, mais elle rappelle la nécessité d'obtenir l'accord impérial. Sa réussite constitue une revanche sur le rejet d'Hidemi, sans faire disparaître son besoin de reconnaissance. La tournée extérieure demeure un projet. Sa plaisanterie passée sur le père d'Hitomi et les excuses qui ont suivi nuancent son image de sociabilité toujours bienveillante."
+      "contribution": "Riku et Mai assistent à une fête en invitées, tandis qu'Hitomi préfère ne pas venir hors du cadre professionnel. Riku laisse momentanément Mai auprès des fans pour tenir compagnie à une personne isolée : Miwaku Raiko, investisseur dont le groupe utilise les scènes depuis ses débuts et qu'elle rencontre enfin personnellement. Elle refuse les formalités et remercie son mécène. Elle évoque un nouvel album prévu pour le milieu de l'an 10 de l'ancien calendrier, une tournée impériale, des chansons individuelles et la promotion du voguing. Elle souhaite aussi se produire à Tekunoroji malgré les rivalités entre villages ; Raiko suggère une escorte, mais elle rappelle la nécessité d'obtenir l'accord impérial. Sa réussite constitue une revanche sur le rejet d'Hidemi, sans faire disparaître son besoin de reconnaissance. La tournée extérieure demeure un projet. Sa plaisanterie passée sur le père d'Hitomi et les excuses qui ont suivi nuancent son image de sociabilité toujours bienveillante. Riku précise que les hauts gradés Hattori n'avaient pas cru à son projet et que l'appui de Raiko fut déterminant durant ses débuts. Son intérêt pour une tournée extérieure implique même de présenter le groupe comme un vecteur de rapprochement diplomatique."
     },
     {
       "id": "2259",
@@ -65,12 +65,12 @@
       "dateStatus": "probable",
       "flashbackAge": 25,
       "postsStudied": 9,
-      "dateNote": "Âge FB 6/25/26 ans ; repères croisés de Kazuko et Hidemi (2259, an -6), Raiko (1619, an -6 ; 2157, an -5) et Nobuhisa (2157 et 2389, an -5). Enfance estimée par différence d'âge ; ordre des RP de même âge partiellement indéterminé.",
+      "dateNote": "Âge FB 25 ans ; âge de 39 ans en l'an 8 confirmé, soit 31 ans en l'an 0. Année probable par différence d'âge, recoupée avec les scènes communes. Ordre des scènes de même âge partiellement indéterminé.",
       "pages": 2,
       "messages": 25,
       "authoredMessages": 23,
       "ownMessages": 9,
-      "contribution": "Riku prépare le repas de sa sœur Hidemi lorsque Kazuko vient remercier cette dernière de l'avoir prise comme élève. Elle raconte le rejet dont elle a souffert enfant, sa crise adolescente et sa première chanson, écrite en réaction à l'indifférence de sa sœur. Leur rapprochement à l'âge adulte lui permet de prendre soin d'Hidemi, même si leurs disputes persistent. Riku prend d'abord Kazuko pour une partenaire amoureuse de sa sœur, puis s'excuse et l'invite à partager le repas. Elle rejette la déférence excessive et affirme traiter les autres clans comme ses égaux, en tant que Kumojins. Elles échangent leurs styles de danse : éventails et tradition revisitée pour Kazuko, électro-pop pour Riku. Elle lui propose de rejoindre ses danseurs, ce que Kazuko décline en raison de ses obligations ; l'offre reste ouverte. Riku organise ensuite malicieusement un tête-à-tête entre l'élève et Hidemi et s'éclipse pour apporter des gâteaux à son cousin, dont le nom n'est pas donné dans ce passage. Hidemi retient Kazuko pour discuter autour du repas, tout en exprimant un jugement plus distant sur sa sœur. Le rapprochement familial est réel mais asymétrique ; aucun couple entre les deux autres femmes n'est établi."
+      "contribution": "Riku prépare le repas de sa sœur Hidemi lorsque Kazuko vient remercier cette dernière de l'avoir prise comme élève. Elle raconte le rejet dont elle a souffert enfant, sa crise adolescente et sa première chanson, écrite en réaction à l'indifférence de sa sœur. Leur rapprochement à l'âge adulte lui permet de prendre soin d'Hidemi, même si leurs disputes persistent. Riku prend d'abord Kazuko pour une partenaire amoureuse de sa sœur, puis s'excuse et l'invite à partager le repas. Elle rejette la déférence excessive et affirme traiter les autres clans comme ses égaux, en tant que Kumojins. Elles échangent leurs styles de danse : éventails et tradition revisitée pour Kazuko, électro-pop pour Riku. Elle lui propose de rejoindre ses danseurs, ce que Kazuko décline en raison de ses obligations ; l'offre reste ouverte. Riku organise ensuite malicieusement un tête-à-tête entre l'élève et Hidemi et s'éclipse pour apporter des gâteaux à son cousin, dont le nom n'est pas donné dans ce passage. Hidemi retient Kazuko pour discuter autour du repas, tout en exprimant un jugement plus distant sur sa sœur. Le rapprochement familial est réel mais asymétrique ; aucun couple entre les deux autres femmes n'est établi. Riku avance deux hypothèses sur le rejet de Hidemi : la honte liée à son absence de maîtrise du chakra et une possible jalousie envers l'attention que lui accordaient leurs parents. Elle ne prétend pas connaître avec certitude les motivations de sa sœur. Son double des clés et ses visites régulières attestent la confiance pratique qui s'est reconstruite. Le cousin auquel elle destine ses gâteaux n'est pas nommé dans cette scène ; sa parenté avec Yūhei est confirmée ailleurs."
     },
     {
       "id": "1918",
@@ -81,12 +81,12 @@
       "dateStatus": "probable",
       "flashbackAge": 26,
       "postsStudied": 4,
-      "dateNote": "Âge FB 6/25/26 ans ; repères croisés de Kazuko et Hidemi (2259, an -6), Raiko (1619, an -6 ; 2157, an -5) et Nobuhisa (2157 et 2389, an -5). Enfance estimée par différence d'âge ; ordre des RP de même âge partiellement indéterminé.",
+      "dateNote": "Âge FB 26 ans ; âge de 39 ans en l'an 8 confirmé, soit 31 ans en l'an 0. Année probable par différence d'âge, recoupée avec les scènes communes. Ordre des scènes de même âge partiellement indéterminé.",
       "pages": 1,
       "messages": 9,
       "authoredMessages": 8,
       "ownMessages": 4,
-      "contribution": "Lors d'une réception artistique, Riku accueille Miwaku Kagero, qui remplace Mami, blessée au genou. Elle s'informe de l'état de sa danseuse, envisage de lui rendre visite avec des fleurs et de lui proposer un autre métier dans la création de costumes ou d'albums si nécessaire. Elle présente son équipe comme une famille et affirme que le travail de chacun compte dans sa réussite. Kagero, initialement réservée, retrouve le plaisir d'une soirée partagée et accepte la perspective d'une collaboration pour la fête impériale. Riku exprime également son envie d'avoir des enfants, freinée par les exigences de son image publique. Kagero évoque sa fille Kyoko, qu'elle pourrait inviter à une future collaboration : aucune rencontre directe avec Riku n'est racontée. L'échange illustre une solidarité professionnelle qui dépasse le clan, sans transformer la star en militante politique."
+      "contribution": "Lors d'une réception artistique, Riku accueille Miwaku Kagero, qui remplace Mami, blessée au genou. Elle s'informe de l'état de sa danseuse, envisage de lui rendre visite avec des fleurs et de lui proposer un autre métier dans la création de costumes ou d'albums si nécessaire. Elle présente son équipe comme une famille et affirme que le travail de chacun compte dans sa réussite. Kagero, initialement réservée, retrouve le plaisir d'une soirée partagée et accepte la perspective d'une collaboration pour la fête impériale. Riku exprime également son envie d'avoir des enfants, freinée par les exigences de son image publique. Kagero évoque sa fille Kyoko, qu'elle pourrait inviter à une future collaboration : aucune rencontre directe avec Riku n'est racontée. L'échange illustre une solidarité professionnelle qui dépasse le clan, sans transformer la star en militante politique. Elle attribue une part de son ouverture envers les autres clans à sa propre expérience du rejet : elle dit s'être rapprochée de ceux qui l'acceptaient telle qu'elle était. Son désir de maternité se heurte aux règles informelles du public : elle estime devoir faire accepter une éventuelle relation par ses admirateurs. Elle évoque aussi avoir offert une place de concert à une jeune fan timide."
     },
     {
       "id": "1951",
@@ -97,7 +97,7 @@
       "dateStatus": "probable",
       "flashbackAge": 26,
       "postsStudied": 3,
-      "dateNote": "Âge FB 6/25/26 ans ; repères croisés de Kazuko et Hidemi (2259, an -6), Raiko (1619, an -6 ; 2157, an -5) et Nobuhisa (2157 et 2389, an -5). Enfance estimée par différence d'âge ; ordre des RP de même âge partiellement indéterminé.",
+      "dateNote": "Âge FB 26 ans ; âge de 39 ans en l'an 8 confirmé, soit 31 ans en l'an 0. Année probable par différence d'âge, recoupée avec les scènes communes. Ordre des scènes de même âge partiellement indéterminé.",
       "pages": 1,
       "messages": 7,
       "authoredMessages": 6,
@@ -113,12 +113,12 @@
       "dateStatus": "probable",
       "flashbackAge": 26,
       "postsStudied": 1,
-      "dateNote": "Âge FB 6/25/26 ans ; repères croisés de Kazuko et Hidemi (2259, an -6), Raiko (1619, an -6 ; 2157, an -5) et Nobuhisa (2157 et 2389, an -5). Enfance estimée par différence d'âge ; ordre des RP de même âge partiellement indéterminé.",
+      "dateNote": "Âge FB 26 ans ; âge de 39 ans en l'an 8 confirmé, soit 31 ans en l'an 0. Année probable par différence d'âge, recoupée avec les scènes communes. Ordre des scènes de même âge partiellement indéterminé.",
       "pages": 1,
       "messages": 11,
       "authoredMessages": 10,
       "ownMessages": 1,
-      "contribution": "Groove Heaven se produit devant la famille impériale et le public de Kumo. Riku participe à une mise en scène ambitieuse, intégrant costumes, chorégraphies, symboles Hattori et kumojins, prestations individuelles de Mai et Hitomi et révélation progressive de Sorana. Elle veut divertir le peuple, honorer l'empereur et accroître la notoriété du groupe sans s'approprier la fête. Les réactions de Raiko, Nobuhisa, Yūhei, Kagero et Sorana attestent le retentissement du spectacle ; le Raikage lui-même n'exprime pas ici de jugement personnel. Kagero voit dans l'expérience une inspiration pour renouveler la culture Miwaku et Sorana vit ses débuts sur scène. Le spectacle met en évidence l'influence civile de Riku et sa participation à la représentation impériale : l'ouverture aux autres clans coexiste avec le patriotisme."
+      "contribution": "Groove Heaven se produit devant la famille impériale et le public de Kumo. Riku participe à une mise en scène ambitieuse, intégrant costumes, chorégraphies, symboles Hattori et kumojins, prestations individuelles de Mai et Hitomi et révélation progressive de Sorana. Elle veut divertir le peuple, honorer l'empereur et accroître la notoriété du groupe sans s'approprier la fête. Les réactions de Raiko, Nobuhisa, Yūhei, Kagero et Sorana attestent le retentissement du spectacle ; le Raikage lui-même n'exprime pas ici de jugement personnel. Kagero voit dans l'expérience une inspiration pour renouveler la culture Miwaku et Sorana vit ses débuts sur scène. Le spectacle met en évidence l'influence civile de Riku et sa participation à la représentation impériale : l'ouverture aux autres clans coexiste avec le patriotisme. La compagnie mobilise plus d'une centaine de danseurs et danseuses. Le spectacle permet aussi à Riku de montrer son évolution du rap vers le chant, à travers une prestation individuelle consacrée au voguing. Elle accorde à Hitomi une mise en scène particulièrement travaillée afin de compenser sa moindre popularité. Azamuku, chargé de la sécurité, constate que les Hattori pratiquent désormais des arts autrefois associés aux Miwaku ; son observation donne à la réussite de Riku une signification culturelle qui dépasse ses propres intentions."
     },
     {
       "id": "1629",
@@ -129,7 +129,7 @@
       "dateStatus": "probable",
       "flashbackAge": 26,
       "postsStudied": 1,
-      "dateNote": "Âge FB 6/25/26 ans ; repères croisés de Kazuko et Hidemi (2259, an -6), Raiko (1619, an -6 ; 2157, an -5) et Nobuhisa (2157 et 2389, an -5). Enfance estimée par différence d'âge ; ordre des RP de même âge partiellement indéterminé.",
+      "dateNote": "Âge FB 26 ans ; âge de 39 ans en l'an 8 confirmé, soit 31 ans en l'an 0. Année probable par différence d'âge, recoupée avec les scènes communes. Ordre des scènes de même âge partiellement indéterminé.",
       "pages": 1,
       "messages": 4,
       "authoredMessages": 3,
@@ -145,7 +145,7 @@
       "dateStatus": "probable",
       "flashbackAge": 26,
       "postsStudied": 1,
-      "dateNote": "Âge FB 6/25/26 ans ; repères croisés de Kazuko et Hidemi (2259, an -6), Raiko (1619, an -6 ; 2157, an -5) et Nobuhisa (2157 et 2389, an -5). Enfance estimée par différence d'âge ; ordre des RP de même âge partiellement indéterminé.",
+      "dateNote": "Âge FB 26 ans ; âge de 39 ans en l'an 8 confirmé, soit 31 ans en l'an 0. Année probable par différence d'âge, recoupée avec les scènes communes. Ordre des scènes de même âge partiellement indéterminé.",
       "pages": 1,
       "messages": 2,
       "authoredMessages": 1,
@@ -161,12 +161,12 @@
       "dateStatus": "probable",
       "flashbackAge": 26,
       "postsStudied": 3,
-      "dateNote": "Âge FB 6/25/26 ans ; repères croisés de Kazuko et Hidemi (2259, an -6), Raiko (1619, an -6 ; 2157, an -5) et Nobuhisa (2157 et 2389, an -5). Enfance estimée par différence d'âge ; ordre des RP de même âge partiellement indéterminé.",
+      "dateNote": "Âge FB 26 ans ; âge de 39 ans en l'an 8 confirmé, soit 31 ans en l'an 0. Année probable par différence d'âge, recoupée avec les scènes communes. Ordre des scènes de même âge partiellement indéterminé.",
       "pages": 2,
       "messages": 18,
       "authoredMessages": 16,
       "ownMessages": 3,
-      "contribution": "Riku reprend conscience en captivité. Hosoroshi, qui lui reproche notamment son succès malgré l'absence de don Hattori, lui impose des sévices et tente de lui retirer son identité en la renommant Miso. Elle refuse de se soumettre, observe sa situation, résiste et tente de s'évader au cinquième jour ; elle est blessée et reprise. Son rêve artistique et l'espoir que ses proches la recherchent nourrissent sa volonté de survivre. Le sixième jour, Nobuhisa et Yūhei interviennent alors qu'elle est en danger de mort. Nobuhisa a mené les recherches ; Yūhei met Riku à l'écart et constate qu'elle respire encore, avant de rejoindre le combat. Les deux hommes neutralisent Hosoroshi, que Yūhei finit par tuer ; le décès de l'agresseur est confirmé dans son dernier message. Riku n'intervient plus personnellement après sa tentative d'évasion. Elle est vivante lors du secours, mais le texte ne documente pas ses soins ultérieurs, sa guérison ou son retour à la scène. Les âges affichés pour Hosoroshi et Yūhei présentent des incohérences avec la narration et ne permettent pas de fixer leur âge réel durant ces scènes."
+      "contribution": "Riku reprend conscience en captivité. Hosoroshi, qui lui reproche notamment son succès malgré l'absence de don Hattori, lui impose des sévices et tente de lui retirer son identité en la renommant Miso. Elle refuse de se soumettre, observe sa situation, résiste et tente de s'évader au cinquième jour ; elle est blessée et reprise. Son rêve artistique et l'espoir que ses proches la recherchent nourrissent sa volonté de survivre. Le sixième jour, Nobuhisa et Yūhei interviennent alors qu'elle est en danger de mort. Nobuhisa a mené les recherches ; Yūhei met Riku à l'écart et constate qu'elle respire encore, avant de rejoindre le combat. Les deux hommes neutralisent Hosoroshi, que Yūhei finit par tuer ; le décès de l'agresseur est confirmé dans son dernier message. Riku n'intervient plus personnellement après sa tentative d'évasion. Elle est vivante lors du secours, mais le texte ne documente pas ses soins ultérieurs, sa guérison ou son retour à la scène. Les âges affichés pour Hosoroshi et Yūhei présentent des incohérences avec la narration et ne permettent pas de fixer leur âge réel durant ces scènes. Yūhei qualifie explicitement Riku de cousine. Après l'intervention de Nobuhisa, qui soumet Hosoroshi à un genjutsu de torture, Yūhei choisit de l'exécuter, affirmant qu'il ne veut pas laisser Riku porter la responsabilité d'une mise à mort. Il s'agit de sa décision, non d'une demande formulée par Riku. La scène ne permet pas de savoir si elle a conscience de l'issue de l'affrontement."
     }
   ]
 }

@@ -10,7 +10,7 @@
       "target": "hattori-yuhei",
       "name": "Hattori Yūhei",
       "importance": 9.6,
-      "description": "Partenaire d'entraînement dans l'enfance, il lui explique que rendre heureux compte aussi. Plus tard, il assiste à la fête impériale comme garde et contribue à la sauver avec Nobuhisa. Le rapprochement entre les deux scènes donne une portée symbolique à son intervention, sans établir de relation amoureuse."
+      "description": "Cousin de Riku, partenaire d'entraînement dans l'enfance, il lui explique que rendre heureux compte aussi. Plus tard, il contribue à la sauver avec Nobuhisa et choisit de tuer Hosoroshi pour ne pas laisser sa cousine porter la responsabilité d'une mise à mort. Le rapprochement entre ces deux scènes donne une portée symbolique à son intervention, sans établir de relation amoureuse."
     },
     {
       "target": "miwaku-nobuhisa",
@@ -71,6 +71,12 @@
       "name": "Hattori Kuraso",
       "importance": 5.2,
       "description": "Admirateur venu incognito pour une rencontre annulée de fait par l'agression de Riku. Il quitte la salle sans connaître ce qui lui est arrivé. Ils ne se rencontrent pas dans la scène."
+    },
+    {
+      "target": "miwaku-azamuku",
+      "name": "Miwaku Azamuku",
+      "importance": 3.5,
+      "description": "Chargé de la sécurité lors de la fête impériale, il observe la popularité de Riku et le déplacement des pratiques artistiques des Miwaku vers les Hattori. Il ne converse pas avec elle dans ce RP ; lien indirect d'observation, sans relation personnelle attestée."
     }
   ],
   "groups": [
@@ -96,9 +102,10 @@
       ]
     },
     {
-      "label": "Admirateurs",
+      "label": "Public et regards extérieurs",
       "targets": [
-        "hattori-kuraso"
+        "hattori-kuraso",
+        "miwaku-azamuku"
       ]
     }
   ],
@@ -134,7 +141,8 @@
         "Miwaku Sorana": 8.6,
         "Miwaku Kagero": 8.5,
         "Miwaku Raiko": 8.2,
-        "Mami": 6.4
+        "Mami": 6.4,
+        "Miwaku Azamuku": 3.5
       }
     },
     {
@@ -161,7 +169,7 @@
     {
       "target": "hattori-yuhei",
       "label": "Yūhei",
-      "category": "Amitié et secours",
+      "category": "Famille et secours",
       "x": 427.5,
       "y": 105.1442841485013
     },
