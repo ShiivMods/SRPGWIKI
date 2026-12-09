@@ -233,18 +233,20 @@ test('tri des notes : ordre inverse exact des personnages notés, non notés tou
 
 import {originClan,preCamp,postCamp,preCamps,camps,affiliationDisplay,validateAffiliations} from './character-catalog.mjs';
 test('les appartenances sont explicites, distinctes du clan et normalisées',()=>{
- assert.deepEqual(preCamps,['Konoha','Kiri','Kumo','Nukenin','Civil']);
+ assert.deepEqual(preCamps,['Konoha','Kiri','Kumo','Nukenin','Civil','Rihatsu','Inconnu']);
  assert.deepEqual(camps,['Empire Teikoku','Rebellion','Royaume Hattori','Indépendant','Inconnu']);
  assert.equal(originClan({name:'Hattori Usagi',clan:'Uzumaki (origine) · Hattori (identité de couverture)'}),'Uzumaki');
  assert.equal(preCamp({name:'Hattori Usagi',preKakuseiCamp:'Kumo'}),'Kumo');
- assert.equal(preCamp({name:'Chikara Jundo'}),'Non renseigné');
+ assert.equal(preCamp({name:'Chikara Jundo'}),'Inconnu');
  assert.equal(postCamp({affiliation:'Kumo · Empire'}),'Inconnu');
  assert.equal(postCamp({postKakuseiCamp:'Royaume Hattori'}),'Royaume Hattori');
  assert.equal(affiliationDisplay({preKakuseiCamp:'Kumo',postKakuseiCamp:'Inconnu'}),'Kumo → Inconnu');
- assert.throws(()=>validateAffiliations({name:'Test',status:'validated',preKakuseiCamp:null,postKakuseiCamp:'Inconnu'}),/validation impossible/);
+ assert.throws(()=>validateAffiliations({name:'Test',status:'validated',preKakuseiCamp:null,postKakuseiCamp:'Inconnu'}),/pré-Kakusei/);
  assert.throws(()=>validateAffiliations({name:'Test',preKakuseiCamp:'Hattori',postKakuseiCamp:'Inconnu'}),/pré-Kakusei/);
  assert.throws(()=>validateAffiliations({name:'Test',preKakuseiCamp:'Kumo',postKakuseiCamp:'Empire'}),/post-Kakusei/);
- assert.doesNotThrow(()=>validateAffiliations({name:'Test',status:'review',preKakuseiCamp:null,postKakuseiCamp:'Inconnu'}));
+ assert.throws(()=>validateAffiliations({name:'Test',status:'review',preKakuseiCamp:null,postKakuseiCamp:'Inconnu'}),/pré-Kakusei/);
+ assert.doesNotThrow(()=>validateAffiliations({name:'Test',status:'validated',preKakuseiCamp:'Inconnu',postKakuseiCamp:'Empire Teikoku'}));
+ assert.doesNotThrow(()=>validateAffiliations({name:'Test',preKakuseiCamp:'Rihatsu',postKakuseiCamp:'Inconnu'}));
 });
 test('les deux modes et toutes les catégories figurent au catalogue sans duplication',()=>{
  const html=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');

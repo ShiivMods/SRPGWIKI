@@ -15,7 +15,7 @@ Ouvrir http://localhost:3000. Le serveur conserve une empreinte locale dans dist
 
 Créer ou compléter `data/characters/<slug>/`. Le catalogue et les URL sont automatiques. Le texte encyclopédique se trouve dans `content/characters/<slug>.md`, avec un résumé suivi d'une biographie exhaustive, structurée en périodes et événements, puis les autres dimensions pertinentes. Le modèle `content/character-template.md` est une base adaptable, jamais une obligation de créer des sections vides.
 
-- `profile.json` : id, name, aliases, rpsStudied, status (pending, review, validated), champs facultatifs clan, birth, lifeStatus, affiliation, role (chaînes historiques attestées). Les champs normalisés `preKakuseiCamp` et `postKakuseiCamp` sont obligatoires pour la validation : voir AGENTS.md, section 4 bis. Un camp pré-Kakusei non établi reste temporairement `null` et bloque la validation.
+- `profile.json` : id, name, aliases, rpsStudied, status (pending, review, validated), champs facultatifs clan, birth, lifeStatus, affiliation, role (chaînes historiques attestées). Les champs normalisés `preKakuseiCamp` et `postKakuseiCamp` sont obligatoires pour la validation : voir AGENTS.md, section 4 bis. Une appartenance inconnue est explicitement `Inconnu`, pour chacune des deux périodes. Toute valeur manquante ou hors liste bloque la validation.
 - `narrative.json` : scores, psychology, eras, diagrams, charts. Les ères ont id, label, period, description, rps facultatif. Les graphiques personnalisés ont une clé en lettres minuscules/tirets, title et rows.
 - `ideology.json` : current, currentYear, timeline ; huit axes communs.
 - `relations.json` : links (target, name, description, importance facultative), groups (label, targets), timeline, network facultatif.
