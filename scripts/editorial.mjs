@@ -12,24 +12,24 @@ export function relationsHeader(p,chars,miniAvatars=new Map()){
  return '<section class="relationship-header" aria-label="Relations du personnage"><h2>Relations</h2>'+groups.map(g=>'<div class="relationship-group"><h3>'+h(g.label)+'</h3><div class="relationship-row">'+g.targets.map(id=>{const x=p.r.links.find(x=>x.target===id);if(!x)return '';const name=x.name||id, initials=name.split(/\s+/).slice(0,2).map(s=>s[0]).join('').toUpperCase(),avatar=chars.find(c=>c.id===id)?.miniAvatar??miniAvatars.get(id);const picture=avatar?'<img src="'+h(avatar)+'" alt="" width="100" height="100">':'<span class="mini-missing" aria-hidden="true">'+h(initials)+'</span>';const inside=picture+'<span class="mini-name">'+h(name)+'</span>';return '<div class="relationship-person">'+link(id,inside,chars)+'</div>';}).join('')+'</div></div>').join('')+'</section>';
 }
 export function renderEditorial(html,p,chars){
- const color={Affectif:'#54708c',Compagnonnage:'#527a65',Idéologique:'#866798',Fondateur:'#82776a',Antagonisme:'#a46554'};
+ const color={Affectif:'#85a9cd',Compagnonnage:'#90b99e',Idéologique:'#bda0d3',Fondateur:'#b7a89b',Antagonisme:'#d99a87'};
  const svgText=(x,y,label,extra='')=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" '+extra+'>'+h(label)+'</text>';
- function box(x,y,w,hh,items,stroke='#9c8b73'){
-  return '<rect x="'+(x-w/2)+'" y="'+(y-hh/2)+'" width="'+w+'" height="'+hh+'" rx="10" fill="#faf7ef" stroke="'+stroke+'" stroke-width="1.7"/>'+items.map((v,j)=>svgText(x,y+(j-(items.length-1)/2)*21+5,v,j===0?'font-weight="600"':'font-size="13"')).join('');
+ function box(x,y,w,hh,items,stroke='#b49d86'){
+  return '<rect x="'+(x-w/2)+'" y="'+(y-hh/2)+'" width="'+w+'" height="'+hh+'" rx="10" fill="#303034" stroke="'+stroke+'" stroke-width="1.7"/>'+items.map((v,j)=>svgText(x,y+(j-(items.length-1)/2)*21+5,v,j===0?'font-weight="600"':'font-size="13"')).join('');
  }
- const svg=(content,view,label)=>'<svg class="diagram-svg" viewBox="'+view+'" role="img" aria-label="'+h(label)+'" xmlns="http://www.w3.org/2000/svg"><g font-family="system-ui,sans-serif" font-size="16" fill="#302c27">'+content+'</g></svg>';
- const arrow='<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#9c8b73"/></marker></defs>';
+ const svg=(content,view,label)=>'<svg class="diagram-svg" viewBox="'+view+'" role="img" aria-label="'+h(label)+'" xmlns="http://www.w3.org/2000/svg"><g font-family="system-ui,sans-serif" font-size="16" fill="#ded9d2">'+content+'</g></svg>';
+ const arrow='<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#b49d86"/></marker></defs>';
  function diagram(id){
   const d=p.n.diagrams?.[id];if(!d)return '';
   if(d.type==='flow')return '<figure class="editorial-diagram flow-diagram">'+d.items.map((it,j)=>(j?'<span class="flow-arrow" aria-hidden="true">↓</span>':'')+card(it)).join('')+'</figure>';
   if(d.type==='compare'||d.type==='branch')return '<figure class="editorial-diagram">'+(d.center?'<div class="diagram-origin">'+h(d.center)+' ↓</div>':'')+'<div class="diagram-columns">'+d.items.map(card).join('')+'</div></figure>';
   if(d.type==='cycle'){
    const pos=[[310,60],[485,175],[450,350],[170,350],[135,175]], edges=['M405 62 Q490 80 485 126','M495 222 Q518 278 466 302','M350 350 L278 350','M150 304 Q75 270 120 222','M135 128 Q130 63 210 60'];
-   return '<figure class="editorial-diagram">'+svg(arrow+edges.map(e=>'<path d="'+e+'" fill="none" stroke="#9c8b73" stroke-width="2.6" marker-end="url(#arrow)"/>').join('')+d.items.map((it,j)=>box(...pos[j],190,78,it)).join('')+(Array.isArray(d.center)?d.center:[d.center||'']).map((t,j)=>svgText(310,200+j*20,t,'font-size="15" font-weight="600"')).join(''),'0 0 620 405',d.title||'Diagramme cyclique')+'</figure>';
+   return '<figure class="editorial-diagram">'+svg(arrow+edges.map(e=>'<path d="'+e+'" fill="none" stroke="#b49d86" stroke-width="2.6" marker-end="url(#arrow)"/>').join('')+d.items.map((it,j)=>box(...pos[j],190,78,it)).join('')+(Array.isArray(d.center)?d.center:[d.center||'']).map((t,j)=>svgText(310,200+j*20,t,'font-size="15" font-weight="600"')).join(''),'0 0 620 405',d.title||'Diagramme cyclique')+'</figure>';
   }
   if(d.type==='triangle'){
    const pos=[[310,64],[125,320],[495,320]];
-   const inner='<path d="M310 106 L125 275 L495 275 Z" fill="none" stroke="#a39380" stroke-width="2"/>'+svgText(310,213,d.center,'font-weight="600"')+(d.edges||[]).slice(0,2).map((label,j)=>String(label).split(/\s+/).reduce((a,w)=>{if(!a.length||a.at(-1).length+w.length>19)a.push(w);else a[a.length-1]+=' '+w;return a;},[]).map((line,k)=>svgText(j?504:116,170+k*18,line,'font-size="13"')).join('')).join('')+d.items.map((it,j)=>{const markup=box(...pos[j],205,82,it.slice(0,2),['#866798','#a46554','#9a6385'][j]);return chars.some(c=>c.id===it[2])?'<a href="/personnages/'+h(it[2])+'/">'+markup+'</a>':markup;}).join('');
+   const inner='<path d="M310 106 L125 275 L495 275 Z" fill="none" stroke="#b8a494" stroke-width="2"/>'+svgText(310,213,d.center,'font-weight="600"')+(d.edges||[]).slice(0,2).map((label,j)=>String(label).split(/\s+/).reduce((a,w)=>{if(!a.length||a.at(-1).length+w.length>19)a.push(w);else a[a.length-1]+=' '+w;return a;},[]).map((line,k)=>svgText(j?504:116,170+k*18,line,'font-size="13"')).join('')).join('')+d.items.map((it,j)=>{const markup=box(...pos[j],205,82,it.slice(0,2),['#bda0d3','#d99a87','#cf9fbe'][j]);return chars.some(c=>c.id===it[2])?'<a href="/personnages/'+h(it[2])+'/">'+markup+'</a>':markup;}).join('');
    return '<figure class="editorial-diagram">'+svg(inner,'0 0 620 375',d.title||'Diagramme triangulaire')+'</figure>';
   }
   return '';
@@ -37,7 +37,7 @@ export function renderEditorial(html,p,chars){
  function network(){
   const nodes=p.r.network||[];if(!nodes.length)return '';
   const c=[310,315];
-  const inner=nodes.map(o=>'<line x1="'+c[0]+'" y1="'+c[1]+'" x2="'+o.x+'" y2="'+o.y+'" stroke="'+(color[o.category]||'#9c8b73')+'" stroke-width="3" opacity=".7"/>').join('')+'<circle cx="310" cy="315" r="63" fill="#ede5ef" stroke="#866798" stroke-width="2"/>'+svgText(310,310,p.name.split(' ')[0],'font-weight="600"')+svgText(310,332,p.name.split(' ').slice(1).join(' '),'font-weight="600"')+nodes.map(o=>{const b=box(o.x,o.y,132,46,[o.label],color[o.category]||'#9c8b73');return chars.some(c=>c.id===o.target)?'<a href="/personnages/'+h(o.target)+'/">'+b+'</a>':b;}).join('');
+  const inner=nodes.map(o=>'<line x1="'+c[0]+'" y1="'+c[1]+'" x2="'+o.x+'" y2="'+o.y+'" stroke="'+(color[o.category]||'#b49d86')+'" stroke-width="3" opacity=".7"/>').join('')+'<circle cx="310" cy="315" r="63" fill="#43364a" stroke="#bda0d3" stroke-width="2"/>'+svgText(310,310,p.name.split(' ')[0],'font-weight="600"')+svgText(310,332,p.name.split(' ').slice(1).join(' '),'font-weight="600"')+nodes.map(o=>{const b=box(o.x,o.y,132,46,[o.label],color[o.category]||'#b49d86');return chars.some(c=>c.id===o.target)?'<a href="/personnages/'+h(o.target)+'/">'+b+'</a>':b;}).join('');
   return '<figure class="editorial-diagram">'+svg(inner,'0 0 620 610','Cartographie des relations')+'<figcaption class="legend">'+Object.entries(color).map(([k,v])=>'<span style="--series:'+v+'">'+h(k)+'</span>').join('')+'</figcaption></figure>';
  }
  function eras(){if(!p.n.eras?.length)return '';return '<div class="era-timeline">'+(p.n.eras||[]).map(e=>'<div class="era-card"><span class="era-number">'+h(e.id)+'</span><div><span class="era-period">'+h(e.period)+(Number.isInteger(e.rps)?' · '+h(e.rps)+' RPs':'')+'</span><strong>'+h(e.label)+'</strong><p>'+h(e.description)+'</p></div></div>').join('')+'</div>';}
