@@ -442,6 +442,23 @@
       "correctedExisting": 6,
       "previousOutsideExport": 0,
       "parseErrors": []
+    },
+    {
+      "name": "Hattori Aïko",
+      "mode": "Archive RP JSON fournie - déclarations du compte 1515 uniquement",
+      "exportedAt": "2026-12-09T15:41:00.313Z",
+      "topics": 10,
+      "pages": 17,
+      "messages": 174,
+      "ownMessages": 55,
+      "indexAnchorsMissing": [],
+      "exportErrors": 5,
+      "exportComplete": false,
+      "ownDeclarations": 1,
+      "distinctTechniques": 1,
+      "addedOwn": 1,
+      "newTechniques": 1,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4784,6 +4801,13 @@
       "name": "Hebi no Jutsu",
       "rank": "Rang C",
       "description": "Après avoir absorbé de l'argile (précédemment préparée) et y avoir injecté un maximum de chakra, l'utilisateur crache une substance étrange et très collante. Ensuite, il forme des serpents. Il peut les contrôler à distante et les bestioles sont assez rapides et tentent de agripper aux jambes de l'adversaire. Les explosions sont moyennement puissantes. Sans le \"Katsu No Jutsu\" (technique de rang A), l'utilisateur ne peut pas faire exploser la substance."
+    },
+    {
+      "id": "351",
+      "category": "Hattori",
+      "name": "Dokukisu no Jutsu",
+      "rank": "Rang C",
+      "description": "Lors d'un langoureux baiser, l'utilisateur est capable d'injecter directement du poison dans le corps de l'adversaire. Nécessitant la soumission totale ou le consentement de la cible, cette technique est particulièrement dangereuse.\nLes sens de l'adversaire sont totalement bouleversés, le sud devient le nord et le nord devient le sud. En plus de cette désorientation, la cible s'affaiblit et son rythme cardiaque baisse.\nUne relation sexuelle est tout aussi délicate."
     }
   ],
   "observations": [
@@ -43484,6 +43508,17 @@
       "url": "https://shinobi-rpg.ovh/3038/p1/un-air-malsain.html#Msg32691",
       "year": -4,
       "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Aïko",
+        "profileId": "1515"
+      },
+      "message": "33736",
+      "url": "https://shinobi-rpg.ovh/3118/p1/la-rage-en-cage.html#Msg33736",
+      "year": -4,
+      "techniqueId": "351"
     }
   ],
   "review": []
