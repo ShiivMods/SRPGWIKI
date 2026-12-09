@@ -1,0 +1,144 @@
+{
+  "scores": {
+    "Construction du personnage": 8.6,
+    "Cohérence psychologique": 8.9,
+    "Évolution idéologique": 8.3,
+    "Profondeur psychologique": 8.5,
+    "Qualité des relations": 9,
+    "Complexité morale": 8.9,
+    "Originalité": 8.6,
+    "Symbolisme": 8.4,
+    "Qualité d’écriture": 7.5,
+    "Intégration au lore": 9,
+    "Impact narratif": 8.7,
+    "Construction de l’arc narratif à ce jour": 8.8
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Le Limier, entre justice et contrat",
+      "period": "Vers l'an -4",
+      "description": "La traque de Rima, la défaite face à Shinichi et le retour de Genichi exposent les règles du métier : réputation, parole donnée, force et intelligence du terrain.",
+      "rps": 6
+    },
+    {
+      "id": "II",
+      "label": "Les dettes de la parole donnée",
+      "period": "Vers l'an -4",
+      "description": "L'affaire des captifs Miwaku confronte Hiroo à ses propres complicités. Rima et Law deviennent des élèves de nature différente ; le culte Hebi demeure un cadre politique important.",
+      "rps": 6
+    },
+    {
+      "id": "III",
+      "label": "L'homme de l'ombre",
+      "period": "Vers les ans -4 à -2",
+      "description": "La lutte contre la contrebande et la traque avec les jumelles montrent sa méthode professionnelle, son expérience et la persistance de la coercition.",
+      "rps": 3
+    },
+    {
+      "id": "IV",
+      "label": "Du fugitif au Bouclier",
+      "period": "Vers l'an 0",
+      "description": "La mission contre les Kaguya conduit à une rupture avec le commandement, puis à une nomination paradoxale. La survie de Law devient un enjeu personnel autant que militaire.",
+      "rps": 5
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 6,
+        "Méfiance": 7,
+        "Fierté professionnelle": 9,
+        "Attachement": 3,
+        "Loyauté impériale": 9,
+        "Autonomie": 8
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 6,
+        "Méfiance": 8,
+        "Fierté professionnelle": 9,
+        "Attachement": 6,
+        "Loyauté impériale": 9,
+        "Autonomie": 8
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -2,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 7,
+        "Méfiance": 9,
+        "Fierté professionnelle": 9,
+        "Attachement": 6,
+        "Loyauté impériale": 9,
+        "Autonomie": 9
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 5,
+        "Méfiance": 10,
+        "Fierté professionnelle": 9,
+        "Attachement": 9,
+        "Loyauté impériale": 9,
+        "Autonomie": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "limier": {
+      "type": "flow",
+      "items": [
+        [
+          "Traque",
+          "Mandat et réputation."
+        ],
+        [
+          "Dette",
+          "Contrats, élèves et responsabilité."
+        ],
+        [
+          "Fugitif",
+          "Rupture avec la Glaive."
+        ],
+        [
+          "Bouclier",
+          "Protection officielle, rivalité imposée."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Justice impériale",
+          "Traquer les fugitifs et protéger l'ordre."
+        ],
+        [
+          "Loyauté personnelle",
+          "Tenir parole, sauver Law."
+        ],
+        [
+          "Autonomie",
+          "Agir dans l'ombre, refuser un ordre dangereux."
+        ],
+        [
+          "Institution",
+          "Devenir Bouclier sous l'autorité d'Hidemi."
+        ]
+      ]
+    }
+  }
+}

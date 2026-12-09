@@ -1,0 +1,327 @@
+{
+  "links": [
+    {
+      "target": "miwaku-law",
+      "name": "Miwaku Law",
+      "importance": 10,
+      "description": "Rencontre fortuite au bar, affrontement, secours, collaboration clandestine puis relation de mentor et d'élève. Hiroo reconnaît intérieurement son affection ; Law refuse de l'abandonner. La protection mutuelle devient une priorité face aux troupes et à Hidemi."
+    },
+    {
+      "target": "horoichi",
+      "name": "Horoïchi",
+      "importance": 9.5,
+      "description": "Parasite Hebi parlant, conseiller sarcastique et compagnon permanent. Il avertit Hiroo, transmet des paroles et intervient dans ses décisions ; il peut aussi agir de façon menaçante envers Rima. Les variantes Horoïchi/Oroïchi désignent le même compagnon dans ces scènes."
+    },
+    {
+      "target": "hattori-rima",
+      "name": "Hattori Rima",
+      "importance": 8.6,
+      "description": "Suspecte arrêtée, puis élève recrutée sous condition de services. Il la rémunère et la forme tout en lui imposant le secret ; sa blessure lors du sauvetage souligne le coût de ce rapport asymétrique."
+    },
+    {
+      "target": "hattori-nokutisu",
+      "name": "Hattori Nokutisu",
+      "importance": 9.2,
+      "description": "Général de la Glaive, frère de Shina. L'opacité de ses ordres et son attitude suscitent un rejet professionnel et personnel qui aboutit à l'affrontement avec ses troupes. La rencontre exigée par Hidemi reste à venir."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 9.1,
+      "description": "Intendante qui intervient alors qu'il est fugitif. Elle le choisit comme Bouclier et lui impose une garde avec laquelle il est en conflit. Son objectif politique est de maintenir le pouvoir en tension et de protéger l'Empire."
+    },
+    {
+      "target": "hattori-shina",
+      "name": "Hattori Shina",
+      "importance": 8.4,
+      "description": "Rencontrée chez le médecin, puis adversaire lors de la fuite. Hidemi la place sous ses ordres ; Shina lui reproche ses propos concernant son frère et le menace. La coopération future demeure incertaine."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 8.8,
+      "description": "Impératrice à laquelle il reconnaît une autorité directe. Elle reçoit Genichi et ordonne son enrôlement ; le véritable objectif de la mission reste inconnu de Hiroo."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 7.8,
+      "description": "Raikage et empereur dont Hiroo craint les sanctions mais revendique le service. Sa candidature au Bouclier s'inscrit dans les choix de Masashi, selon la narration d'Hidemi."
+    },
+    {
+      "target": "hattori-ashura",
+      "name": "Hattori Ashura",
+      "importance": 8.1,
+      "description": "Commanditaire de l'enlèvement des Miwaku, compagnon de spécialité et allié idéologique partiel. Hiroo juge ses excès nuisibles, cherche à lui parler en prison et aide à défaire les conséquences de son contrat."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 8.2,
+      "description": "Déserteur puissant qu'il convainc de revenir sous entraves. Leur accord évite un affrontement et repose sur une critique partagée de la décadence impériale."
+    },
+    {
+      "target": "hattori-shinichi",
+      "name": "Hattori Shinichi",
+      "importance": 7.2,
+      "description": "Ancien général que Hiroo tente d'arrêter et qui le défait. Il oppose plus tard sa compétence stratégique à celle de Nokutisu."
+    },
+    {
+      "target": "shinayaka-junko",
+      "name": "Shinayaka Junko",
+      "importance": 5.5,
+      "description": "Participe à la confrontation autour du passage de Shinichi ; Hiroo ne peut imposer son mandat. Pas de relation durable attestée."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 7.6,
+      "description": "Okasan à laquelle il fournit des informations sur les captifs en échange d'un accès à Ashura. Elle lui demande de participer au secours ; il propose une autre personne pour préserver sa couverture."
+    },
+    {
+      "target": "hattori-aiko",
+      "name": "Hattori Aïko",
+      "importance": 5.8,
+      "description": "Conteste ses méthodes et condamne le marchandage autour des captifs. Hiroo juge ses propositions naïves et défend sa propre utilité."
+    },
+    {
+      "target": "hattori-fusamune",
+      "name": "Hattori Fusamune",
+      "importance": 7.3,
+      "description": "Interlocuteur initié qui lui montre le temple. Leur dialogue porte sur Gareki, Ashura et les ambitions impériales ; Hiroo avertit qu'il ripostera si on l'attaque."
+    },
+    {
+      "target": "hattori-hasuki",
+      "name": "Hattori Hasuki",
+      "importance": 7.4,
+      "description": "Garde de l'impératrice affronté lors de la rupture avec les troupes. Il perd une main et s'enfuit ; Hiroo craint son rapport et ignore s'il a survécu."
+    },
+    {
+      "target": "hattori-reika",
+      "name": "Hattori Reika",
+      "importance": 5.8,
+      "description": "Partenaire de traque dont il désapprouve les excès et repousse les avances verbales en séparant travail et plaisir."
+    },
+    {
+      "target": "hattori-raika",
+      "name": "Hattori Raika",
+      "importance": 5.5,
+      "description": "Seconde jumelle chargée de la chasse ; il s'appuie sur leur force mais ne partage pas leur goût du carnage."
+    },
+    {
+      "target": "kaguya-shin",
+      "name": "Kaguya Shin",
+      "importance": 5.9,
+      "description": "Jeune Kaguya insolent qu'il menace puis contraint à suivre la mission. Sa jeunesse limite l'intention meurtrière du Limier, sans empêcher les violences."
+    },
+    {
+      "target": "gaikotsu-kioko",
+      "name": "Gaikotsu Kioko",
+      "importance": 6.2,
+      "description": "Accompagne Hidemi, retient Law et participe à la poursuite. Hiroo la menace pour éviter qu'elle ne tue son élève."
+    },
+    {
+      "target": "hattori-atsuro",
+      "name": "Hattori Atsuro",
+      "importance": 4.2,
+      "description": "Déserteur blessé conduit chez le même médecin par Shina. Hiroo propose de faciliter son transport par une mise à mort, sans agir ; Atsuro s'échappe après la destruction de la maison."
+    },
+    {
+      "target": "kaguya-izumi",
+      "name": "Kaguya Izumi",
+      "importance": 5,
+      "description": "L'interroge après le retour de Genichi ; il répond à ses questions et reçoit sa récompense dans cette séquence."
+    },
+    {
+      "target": "tomi-san",
+      "name": "Tomi-san",
+      "importance": 6.2,
+      "description": "Gérant du O Bar'Hike, interprété par le compte de Law. Hiroo respecte son établissement et le sollicite pour transmettre le message des captifs ; ne pas le confondre avec Law."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Mentorat et symbiose",
+      "targets": [
+        "miwaku-law",
+        "horoichi",
+        "hattori-rima"
+      ]
+    },
+    {
+      "label": "Autorités et rivalités impériales",
+      "targets": [
+        "hattori-nokutisu",
+        "hattori-hidemi",
+        "hattori-shina",
+        "hattori-shizuka",
+        "hattori-masashi",
+        "hattori-ashura",
+        "miwaku-genichi",
+        "hattori-shinichi",
+        "shinayaka-junko"
+      ]
+    },
+    {
+      "label": "Culte, contrats et rencontres",
+      "targets": [
+        "miwaku-kazuko",
+        "hattori-aiko",
+        "hattori-fusamune",
+        "hattori-hasuki",
+        "hattori-reika",
+        "hattori-raika",
+        "kaguya-shin",
+        "gaikotsu-kioko",
+        "hattori-atsuro",
+        "kaguya-izumi",
+        "tomi-san"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -4,
+      "values": {
+        "Miwaku Law": 10,
+        "Horoïchi": 9.5,
+        "Hattori Rima": 8.6,
+        "Hattori Shizuka": 8.8,
+        "Hattori Masashi": 7.8,
+        "Miwaku Genichi": 8.2,
+        "Hattori Shinichi": 7.2,
+        "Shinayaka Junko": 5.5,
+        "Kaguya Izumi": 5,
+        "Tomi-san": 6.2
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -4,
+      "values": {
+        "Miwaku Law": 10,
+        "Horoïchi": 9.5,
+        "Hattori Rima": 8.6,
+        "Hattori Ashura": 8.1,
+        "Miwaku Kazuko": 7.6,
+        "Hattori Aïko": 5.8,
+        "Hattori Fusamune": 7.3,
+        "Tomi-san": 6.2
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -2,
+      "values": {
+        "Horoïchi": 9.5,
+        "Hattori Reika": 5.8,
+        "Hattori Raika": 5.5
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": 0,
+      "values": {
+        "Miwaku Law": 10,
+        "Horoïchi": 9.5,
+        "Hattori Nokutisu": 9.2,
+        "Hattori Hidemi": 9.1,
+        "Hattori Shina": 8.4,
+        "Hattori Shizuka": 8.8,
+        "Hattori Masashi": 7.8,
+        "Hattori Shinichi": 7.2,
+        "Hattori Hasuki": 7.4,
+        "Kaguya Shin": 5.9,
+        "Gaikotsu Kioko": 6.2,
+        "Hattori Atsuro": 4.2
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "miwaku-law",
+      "label": "Law",
+      "category": "Mentorat",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "horoichi",
+      "label": "Horoïchi",
+      "category": "Symbiose",
+      "x": 427.5,
+      "y": 105.1442841485013
+    },
+    {
+      "target": "hattori-rima",
+      "label": "Rima",
+      "category": "Mentorat",
+      "x": 513.5159698893431,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "hattori-nokutisu",
+      "label": "Nokutisu",
+      "category": "Antagonisme",
+      "x": 545,
+      "y": 300
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Autorité",
+      "x": 513.5159698893431,
+      "y": 412.49999999999994
+    },
+    {
+      "target": "hattori-shina",
+      "label": "Shina",
+      "category": "Rivalité",
+      "x": 427.5,
+      "y": 494.8557158514987
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Autorité",
+      "x": 310.00000000000006,
+      "y": 525
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Autorité",
+      "x": 192.50000000000006,
+      "y": 494.85571585149876
+    },
+    {
+      "target": "hattori-ashura",
+      "label": "Ashura",
+      "category": "Affaires et culte",
+      "x": 106.48403011065699,
+      "y": 412.5000000000001
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Respect",
+      "x": 75,
+      "y": 300.00000000000006
+    },
+    {
+      "target": "hattori-shinichi",
+      "label": "Shinichi",
+      "category": "Respect adverse",
+      "x": 106.48403011065693,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "shinayaka-junko",
+      "label": "Junko",
+      "category": "Adversité",
+      "x": 192.4999999999999,
+      "y": 105.14428414850136
+    }
+  ]
+}

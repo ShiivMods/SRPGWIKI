@@ -476,6 +476,23 @@
       "addedOwn": 17,
       "newTechniques": 0,
       "parseErrors": []
+    },
+    {
+      "name": "Hattori Hiroo",
+      "mode": "Archive RP JSON fournie - déclarations du compte 1516 uniquement",
+      "exportedAt": "2026-12-09T16:36:43.626Z",
+      "topics": 20,
+      "pages": 39,
+      "messages": 386,
+      "ownMessages": 142,
+      "indexAnchorsMissing": [],
+      "exportErrors": 13,
+      "exportComplete": false,
+      "ownDeclarations": 102,
+      "distinctTechniques": 18,
+      "addedOwn": 66,
+      "newTechniques": 2,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4825,6 +4842,20 @@
       "name": "Dokukisu no Jutsu",
       "rank": "Rang C",
       "description": "Lors d'un langoureux baiser, l'utilisateur est capable d'injecter directement du poison dans le corps de l'adversaire. Nécessitant la soumission totale ou le consentement de la cible, cette technique est particulièrement dangereuse.\nLes sens de l'adversaire sont totalement bouleversés, le sud devient le nord et le nord devient le sud. En plus de cette désorientation, la cible s'affaiblit et son rythme cardiaque baisse.\nUne relation sexuelle est tout aussi délicate."
+    },
+    {
+      "id": "1313",
+      "category": "Hebijutsu",
+      "name": "Hebi no Kami",
+      "rank": "Rang C",
+      "description": "Le Shinobi est capable de demander à son parasite de pondre des œufs au niveau de son cuir chevelu. Ceux-ci sont particuliers, ils resteront en vie tant qu'ils ne seront pas coupés par l'ennemi. Ils peuvent mesurer jusqu'à 80 centimètres et serviront alors de coiffure au Ninja. Ils tenteront de mordre tout individu hostile approchant de l'utilisateur de l'Hebijutsu."
+    },
+    {
+      "id": "1331",
+      "category": "Hebijutsu",
+      "name": "Hebi no tejō",
+      "rank": "Rang C",
+      "description": "Le Shinobi est capable de menotter un individu à l'aide d'un serpent préalablement généré. Pour cela, un seul mudra est nécessaire. Ce serpent entoure les poignées de l'ennemi et le menace d'une morsure. Un adversaire de faible niveau pourrait bien se faire avoir. À moins qu'il soit consentant ou en incapacité de se défendre, il est difficile d'imaginer qu'un ninja expérimenté se fasse avoir."
     }
   ],
   "observations": [
@@ -43707,6 +43738,732 @@
       "message": "17744",
       "url": "https://shinobi-rpg.ovh/1624/p2/au-pub-o-tari.html#Msg17744",
       "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36653",
+      "url": "https://shinobi-rpg.ovh/3361/p1/allons-menons-nos-hommes-aux-bataillons.html#Msg36653",
+      "year": 0,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36653",
+      "url": "https://shinobi-rpg.ovh/3361/p1/allons-menons-nos-hommes-aux-bataillons.html#Msg36653",
+      "year": 0,
+      "techniqueId": "1323"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36653",
+      "url": "https://shinobi-rpg.ovh/3361/p1/allons-menons-nos-hommes-aux-bataillons.html#Msg36653",
+      "year": 0,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36669",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36669",
+      "year": 0,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36669",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36669",
+      "year": 0,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36669",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36669",
+      "year": 0,
+      "techniqueId": "1314"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36669",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36669",
+      "year": 0,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36676",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36676",
+      "year": 0,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36676",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36676",
+      "year": 0,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36676",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36676",
+      "year": 0,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36676",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36676",
+      "year": 0,
+      "techniqueId": "1313"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36676",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36676",
+      "year": 0,
+      "techniqueId": "1319"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36676",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36676",
+      "year": 0,
+      "techniqueId": "1328"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36676",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36676",
+      "year": 0,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36690",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36690",
+      "year": 0,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36690",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36690",
+      "year": 0,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36690",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36690",
+      "year": 0,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36690",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36690",
+      "year": 0,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36690",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36690",
+      "year": 0,
+      "techniqueId": "1314"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36690",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36690",
+      "year": 0,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36707",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36707",
+      "year": 0,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36707",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36707",
+      "year": 0,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36707",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36707",
+      "year": 0,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36707",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36707",
+      "year": 0,
+      "techniqueId": "1314"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36707",
+      "url": "https://shinobi-rpg.ovh/3361/p2/allons-menons-nos-hommes-aux-bataillons.html#Msg36707",
+      "year": 0,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36200",
+      "url": "https://shinobi-rpg.ovh/3328/p1/l-enfant-voleur.html#Msg36200",
+      "year": 0,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36214",
+      "url": "https://shinobi-rpg.ovh/3328/p1/l-enfant-voleur.html#Msg36214",
+      "year": 0,
+      "techniqueId": "1313"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36214",
+      "url": "https://shinobi-rpg.ovh/3328/p1/l-enfant-voleur.html#Msg36214",
+      "year": 0,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36240",
+      "url": "https://shinobi-rpg.ovh/3328/p1/l-enfant-voleur.html#Msg36240",
+      "year": 0,
+      "techniqueId": "106"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36240",
+      "url": "https://shinobi-rpg.ovh/3328/p1/l-enfant-voleur.html#Msg36240",
+      "year": 0,
+      "techniqueId": "1313"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "36240",
+      "url": "https://shinobi-rpg.ovh/3328/p1/l-enfant-voleur.html#Msg36240",
+      "year": 0,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "35748",
+      "url": "https://shinobi-rpg.ovh/3294/p1/un-deux-trois-trois-petits-chats.html#Msg35748",
+      "year": -2,
+      "techniqueId": "401"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "35748",
+      "url": "https://shinobi-rpg.ovh/3294/p1/un-deux-trois-trois-petits-chats.html#Msg35748",
+      "year": -2,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "35647",
+      "url": "https://shinobi-rpg.ovh/3280/p1/une-nouvelle-mission.html#Msg35647",
+      "year": -4,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "35647",
+      "url": "https://shinobi-rpg.ovh/3280/p1/une-nouvelle-mission.html#Msg35647",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "35647",
+      "url": "https://shinobi-rpg.ovh/3280/p1/une-nouvelle-mission.html#Msg35647",
+      "year": -4,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "34474",
+      "url": "https://shinobi-rpg.ovh/3178/p1/rencontre-entre-serpents.html#Msg34474",
+      "year": -4,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "34474",
+      "url": "https://shinobi-rpg.ovh/3178/p1/rencontre-entre-serpents.html#Msg34474",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "34190",
+      "url": "https://shinobi-rpg.ovh/3147/p1/un-pacte-avec-le-diable.html#Msg34190",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "34261",
+      "url": "https://shinobi-rpg.ovh/3147/p1/un-pacte-avec-le-diable.html#Msg34261",
+      "year": -4,
+      "techniqueId": "1319"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "34388",
+      "url": "https://shinobi-rpg.ovh/3147/p2/un-pacte-avec-le-diable.html#Msg34388",
+      "year": -4,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "34678",
+      "url": "https://shinobi-rpg.ovh/3147/p2/un-pacte-avec-le-diable.html#Msg34678",
+      "year": -4,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33394",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33394",
+      "year": -4,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33394",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33394",
+      "year": -4,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33394",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33394",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33394",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33394",
+      "year": -4,
+      "techniqueId": "1313"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33394",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33394",
+      "year": -4,
+      "techniqueId": "1319"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33394",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33394",
+      "year": -4,
+      "techniqueId": "1328"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33463",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33463",
+      "year": -4,
+      "techniqueId": "732"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33463",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33463",
+      "year": -4,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33492",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33492",
+      "year": -4,
+      "techniqueId": "345"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33492",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33492",
+      "year": -4,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33492",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33492",
+      "year": -4,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33562",
+      "url": "https://shinobi-rpg.ovh/3067/p2/nouvelle-acquisition.html#Msg33562",
+      "year": -4,
+      "techniqueId": "1331"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33688",
+      "url": "https://shinobi-rpg.ovh/3067/p3/nouvelle-acquisition.html#Msg33688",
+      "year": -4,
+      "techniqueId": "1172"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33101",
+      "url": "https://shinobi-rpg.ovh/3044/p1/pensees-et-attaques-millimetrees.html#Msg33101",
+      "year": -4,
+      "techniqueId": "475"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33101",
+      "url": "https://shinobi-rpg.ovh/3044/p1/pensees-et-attaques-millimetrees.html#Msg33101",
+      "year": -4,
+      "techniqueId": "1319"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "33101",
+      "url": "https://shinobi-rpg.ovh/3044/p1/pensees-et-attaques-millimetrees.html#Msg33101",
+      "year": -4,
+      "techniqueId": "1328"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "32685",
+      "url": "https://shinobi-rpg.ovh/2972/p1/je-ne-m-y-attendais-pas.html#Msg32685",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "32867",
+      "url": "https://shinobi-rpg.ovh/3054/p1/on-toque-a-la-porte-puis-on-interroge.html#Msg32867",
+      "year": -4,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "32867",
+      "url": "https://shinobi-rpg.ovh/3054/p1/on-toque-a-la-porte-puis-on-interroge.html#Msg32867",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "32719",
+      "url": "https://shinobi-rpg.ovh/3043/p1/on-toque-a-la-porte.html#Msg32719",
+      "year": -4,
+      "techniqueId": "732"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "32729",
+      "url": "https://shinobi-rpg.ovh/3043/p1/on-toque-a-la-porte.html#Msg32729",
+      "year": -4,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "32729",
+      "url": "https://shinobi-rpg.ovh/3043/p1/on-toque-a-la-porte.html#Msg32729",
+      "year": -4,
+      "techniqueId": "1328"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "32736",
+      "url": "https://shinobi-rpg.ovh/3043/p1/on-toque-a-la-porte.html#Msg32736",
+      "year": -4,
+      "techniqueId": "401"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Hiroo",
+        "profileId": "1516"
+      },
+      "message": "32736",
+      "url": "https://shinobi-rpg.ovh/3043/p1/on-toque-a-la-porte.html#Msg32736",
+      "year": -4,
+      "techniqueId": "576"
     }
   ],
   "review": []

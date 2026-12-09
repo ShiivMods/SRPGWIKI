@@ -1,0 +1,40 @@
+{
+  "id": "hattori-hiroo",
+  "name": "Hattori Hiroo",
+  "aliases": [
+    "Le Limier"
+  ],
+  "sex": "Masculin",
+  "age": "44 ans lors de sa dernière apparition",
+  "height": "190 cm",
+  "weight": "120 kg",
+  "clan": "Hattori",
+  "affiliation": "Kumo · Ancien Empire Hattori · Fuite déclarée · Bouclier de l'Empire",
+  "preKakuseiCamp": "Kumo",
+  "postKakuseiCamp": "Inconnu",
+  "affiliationNote": "Désertion déclarée au cours de la mission, puis nomination comme Bouclier dans le RP 3391 ; charges non définitivement réglées.",
+  "role": "Chasseur de primes, ninja expérimenté, Bouclier de l'Empire Hattori",
+  "lifeStatus": "Vivant à sa dernière apparition ; devenir inconnu.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 20,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1516/Hattori_Hiroo",
+  "capabilities": [
+    [
+      "Hebijutsu",
+      "Parasite Horoïchi, communication, serpents offensifs, entraves, poison, protection écailleuse."
+    ],
+    [
+      "Hattori et Raiton",
+      "Poisons héréditaires, lames et projectiles de chakra, immobilisation."
+    ],
+    [
+      "Taijutsu",
+      "Phase I et déplacement ninja ; force physique et expérience."
+    ],
+    [
+      "Renseignement",
+      "Enquêtes, traque, infiltration et négociation."
+    ]
+  ]
+}
