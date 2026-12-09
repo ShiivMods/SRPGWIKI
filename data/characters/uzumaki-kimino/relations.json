@@ -25,7 +25,7 @@
       "description": "Oncle et éducateur. Les violences de son alcoolisme marquent l'enfance de Kimino, qui lui attribue aussi une part de sa force et reproduit plusieurs de ses méthodes. Il lui confie des élèves et conserve un lien familial, sans que cela annule la maltraitance."
     },
     {
-      "target": "borodari",
+      "target": "hidetakadan-borodari",
       "name": "Hidetakadan Borodari",
       "importance": 10,
       "description": "Gouverneur qui fait de Kimino un prisonnier puis un partenaire. Leur projet vise à dépasser le règne des shinobis, malgré les doutes de Kimino et sa répugnance pour certaines méthodes. Le Kakusei conduit Kimino à reconnaître l'erreur de cette association et à combattre l'Empire qui en résulte."
@@ -353,7 +353,7 @@
     {
       "label": "Alliances, institutions et oppositions",
       "targets": [
-        "borodari",
+        "hidetakadan-borodari",
         "kitto-seijuro",
         "uzumaki-imawara",
         "kitto-eiko",
@@ -581,7 +581,7 @@
       "y": 300
     },
     {
-      "target": "borodari",
+      "target": "hidetakadan-borodari",
       "label": "Borodari",
       "category": "Alliance et rupture",
       "x": 513.5159698893431,
