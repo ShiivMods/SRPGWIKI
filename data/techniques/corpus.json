@@ -510,6 +510,23 @@
       "addedOwn": 0,
       "newTechniques": 0,
       "parseErrors": []
+    },
+    {
+      "name": "Hattori Gareki",
+      "mode": "Archive RP JSON fournie - déclarations du compte 181 uniquement (Hattori / Minashigo Gareki)",
+      "exportedAt": "2026-12-09T20:19:59.175Z",
+      "topics": 42,
+      "pages": 64,
+      "messages": 614,
+      "ownMessages": 178,
+      "indexAnchorsMissing": [],
+      "exportErrors": 13,
+      "exportComplete": false,
+      "ownDeclarations": 42,
+      "distinctTechniques": 18,
+      "addedOwn": 28,
+      "newTechniques": 2,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4873,6 +4890,20 @@
       "name": "Hebi no tejō",
       "rank": "Rang C",
       "description": "Le Shinobi est capable de menotter un individu à l'aide d'un serpent préalablement généré. Pour cela, un seul mudra est nécessaire. Ce serpent entoure les poignées de l'ennemi et le menace d'une morsure. Un adversaire de faible niveau pourrait bien se faire avoir. À moins qu'il soit consentant ou en incapacité de se défendre, il est difficile d'imaginer qu'un ninja expérimenté se fasse avoir."
+    },
+    {
+      "id": "153",
+      "category": "Futon",
+      "name": "Kazowari no Jutsu",
+      "rank": "Rang A",
+      "description": "L'utilisateur compose des mudras et met à cracher une balle de \n Chakra. Celle-ci explose à l'endroit souhaité et se matérialise en une masse ressemblant à une tornade comprimée. La pression du vent est élevée à sa limite la plus haute et une fois que la technique touche la cible, l'explosion en résultant balaie tout sur son passage.\nElle inflige des dégâts énormes à la fois à la cible et aux alentours. Il est difficile d'éviter ce jutsu, il faut donc prévoir l'attaque de l'adversaire ou trouver un moyen de se fixer en lieu sûr."
+    },
+    {
+      "id": "348",
+      "category": "Hattori",
+      "name": "Dokutsumumu no Jutsu",
+      "rank": "Rang B",
+      "description": "L'utilisateur est capable de concentrer le poison se trouvant dans son corps afin de le placer dans ses mains. Le moindre contact expose l'adversaire à un danger. Il se propage très vite, fatiguera sa victime et désorientera la cible."
     }
   ],
   "observations": [
@@ -44481,6 +44512,314 @@
       "url": "https://shinobi-rpg.ovh/3043/p1/on-toque-a-la-porte.html#Msg32736",
       "year": -4,
       "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "37620",
+      "url": "https://shinobi-rpg.ovh/3435/p1/front-de-la-plage-lumineuse.html#Msg37620",
+      "year": 0,
+      "techniqueId": "153"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "37652",
+      "url": "https://shinobi-rpg.ovh/3435/p1/front-de-la-plage-lumineuse.html#Msg37652",
+      "year": 0,
+      "techniqueId": "144"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "37652",
+      "url": "https://shinobi-rpg.ovh/3435/p1/front-de-la-plage-lumineuse.html#Msg37652",
+      "year": 0,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "32689",
+      "url": "https://shinobi-rpg.ovh/3038/p1/un-air-malsain.html#Msg32689",
+      "year": -4,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "32689",
+      "url": "https://shinobi-rpg.ovh/3038/p1/un-air-malsain.html#Msg32689",
+      "year": -4,
+      "techniqueId": "684"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "27329",
+      "url": "https://shinobi-rpg.ovh/2556/p1/la-veritable-initiation.html#Msg27329",
+      "year": -5,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "27357",
+      "url": "https://shinobi-rpg.ovh/2556/p1/la-veritable-initiation.html#Msg27357",
+      "year": -5,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "27357",
+      "url": "https://shinobi-rpg.ovh/2556/p1/la-veritable-initiation.html#Msg27357",
+      "year": -5,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "27357",
+      "url": "https://shinobi-rpg.ovh/2556/p1/la-veritable-initiation.html#Msg27357",
+      "year": -5,
+      "techniqueId": "684"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "5262",
+      "url": "https://shinobi-rpg.ovh/436/p1/tdc-qazea-vs-gareki.html#Msg5262",
+      "year": -13,
+      "techniqueId": "149"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "5262",
+      "url": "https://shinobi-rpg.ovh/436/p1/tdc-qazea-vs-gareki.html#Msg5262",
+      "year": -13,
+      "techniqueId": "346"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "5262",
+      "url": "https://shinobi-rpg.ovh/436/p1/tdc-qazea-vs-gareki.html#Msg5262",
+      "year": -13,
+      "techniqueId": "348"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "5301",
+      "url": "https://shinobi-rpg.ovh/436/p1/tdc-qazea-vs-gareki.html#Msg5301",
+      "year": -13,
+      "techniqueId": "139"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "5308",
+      "url": "https://shinobi-rpg.ovh/436/p1/tdc-qazea-vs-gareki.html#Msg5308",
+      "year": -13,
+      "techniqueId": "139"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "5308",
+      "url": "https://shinobi-rpg.ovh/436/p1/tdc-qazea-vs-gareki.html#Msg5308",
+      "year": -13,
+      "techniqueId": "153"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "5308",
+      "url": "https://shinobi-rpg.ovh/436/p1/tdc-qazea-vs-gareki.html#Msg5308",
+      "year": -13,
+      "techniqueId": "348"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "5318",
+      "url": "https://shinobi-rpg.ovh/436/p1/tdc-qazea-vs-gareki.html#Msg5318",
+      "year": -13,
+      "techniqueId": "149"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "5327",
+      "url": "https://shinobi-rpg.ovh/436/p2/tdc-qazea-vs-gareki.html#Msg5327",
+      "year": -13,
+      "techniqueId": "140"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "5327",
+      "url": "https://shinobi-rpg.ovh/436/p2/tdc-qazea-vs-gareki.html#Msg5327",
+      "year": -13,
+      "techniqueId": "149"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "5429",
+      "url": "https://shinobi-rpg.ovh/436/p2/tdc-qazea-vs-gareki.html#Msg5429",
+      "year": -13,
+      "techniqueId": "139"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "5452",
+      "url": "https://shinobi-rpg.ovh/436/p2/tdc-qazea-vs-gareki.html#Msg5452",
+      "year": -13,
+      "techniqueId": "349"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "1707",
+      "url": "https://shinobi-rpg.ovh/143/p2/la-verite.html#Msg1707",
+      "year": -14,
+      "techniqueId": "139"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "1707",
+      "url": "https://shinobi-rpg.ovh/143/p2/la-verite.html#Msg1707",
+      "year": -14,
+      "techniqueId": "149"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "796",
+      "url": "https://shinobi-rpg.ovh/95/p1/la-scierie.html#Msg796",
+      "year": -14,
+      "techniqueId": "144"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "806",
+      "url": "https://shinobi-rpg.ovh/95/p2/la-scierie.html#Msg806",
+      "year": -14,
+      "techniqueId": "149"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "829",
+      "url": "https://shinobi-rpg.ovh/95/p2/la-scierie.html#Msg829",
+      "year": -14,
+      "techniqueId": "147"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "870",
+      "url": "https://shinobi-rpg.ovh/95/p2/la-scierie.html#Msg870",
+      "year": -14,
+      "techniqueId": "139"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Gareki",
+        "profileId": "181"
+      },
+      "message": "867",
+      "url": "https://shinobi-rpg.ovh/99/p2/l-art-de-la-guerre-de-sun-tzu.html#Msg867",
+      "year": -14,
+      "techniqueId": "141"
     }
   ],
   "review": []

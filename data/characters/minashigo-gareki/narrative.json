@@ -1,0 +1,184 @@
+{
+  "scores": {
+    "Construction du personnage": 9.2,
+    "Cohérence psychologique": 9,
+    "Évolution idéologique": 8.8,
+    "Profondeur psychologique": 9.1,
+    "Qualité des relations": 9.4,
+    "Complexité morale": 9.4,
+    "Originalité": 9,
+    "Symbolisme": 9.3,
+    "Qualité d’écriture": 8.1,
+    "Intégration au lore": 9.5,
+    "Impact narratif": 9.3,
+    "Construction de l’arc narratif à ce jour": 9.2
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Le serviteur de Kumo et l'héritier de la Main",
+      "period": "Vers les ans -15 à -14",
+      "description": "Le jeune jōnin se définit par la discipline et la puissance de son clan. Ses missions et son apprentissage auprès de Buichi laissent pourtant apparaître une tension entre plaisir du combat, fidélité institutionnelle et attachement aux élèves.",
+      "rps": 11
+    },
+    {
+      "id": "II",
+      "label": "La trahison, la défaite et le retour",
+      "period": "Vers les ans -14 à -12",
+      "description": "Le face-à-face avec Buichi détruit l'image d'une loyauté sans hésitation. La disparition de Shin et la défaite au tournoi font de l'honneur une blessure personnelle. Le retour à Kumo passe par l'acceptation d'une nouvelle responsabilité.",
+      "rps": 13
+    },
+    {
+      "id": "III",
+      "label": "Le maître de Rin et la mémoire de Shin",
+      "period": "Vers les ans -7 à -5",
+      "description": "La formation de Rin transforme la seconde chance en lien durable. Gareki tente de concilier protection, héritage impérial et enseignement de l'autonomie, tandis que la question de Shin revient au premier plan.",
+      "rps": 8
+    },
+    {
+      "id": "IV",
+      "label": "Le maître des serpents au service de l'Empire",
+      "period": "Vers les ans -5 à -4",
+      "description": "Gareki hérite d'un culte dont il conteste les excès. Il cherche à le subordonner au pouvoir impérial, tout en conservant une part de l'idéal conquérant de Buichi. La reprise du service opérationnel expose à nouveau Rin au danger.",
+      "rps": 6
+    },
+    {
+      "id": "V",
+      "label": "La guerre et la rupture du monde shinobi",
+      "period": "Vers l'an 0",
+      "description": "Le vétéran met ses capacités au service de la guerre contre les Kaguya. Les anomalies de l'île et l'apparition de créatures nocturnes déplacent l'enjeu du conflit militaire vers la survie, avant la transformation constatée plus tard.",
+      "rps": 3
+    },
+    {
+      "id": "VI",
+      "label": "Le Hametsu Minashigo et le nom de Rin",
+      "period": "Vers l'an 8",
+      "description": "La dernière apparition ne présente plus le serviteur de l'Empire. La conscience de Gareki semble profondément altérée, mais un nom demeure : Rin. L'ancien maître devient lui-même un danger que d'autres cherchent à détourner.",
+      "rps": 1
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Besoin de reconnaissance": 9,
+        "Culpabilité": 3,
+        "Attachement aux élèves": 7,
+        "Orgueil": 9,
+        "Loyauté à Kumo": 10
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -12,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 4,
+        "Besoin de reconnaissance": 10,
+        "Culpabilité": 9,
+        "Attachement aux élèves": 9,
+        "Orgueil": 9,
+        "Loyauté à Kumo": 8
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Besoin de reconnaissance": 7,
+        "Culpabilité": 8,
+        "Attachement aux élèves": 10,
+        "Orgueil": 8,
+        "Loyauté à Kumo": 10
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Besoin de reconnaissance": 7,
+        "Culpabilité": 6,
+        "Attachement aux élèves": 9,
+        "Orgueil": 9,
+        "Loyauté à Kumo": 9
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 7,
+        "Besoin de reconnaissance": 7,
+        "Culpabilité": 6,
+        "Attachement aux élèves": 9,
+        "Orgueil": 9,
+        "Loyauté à Kumo": 9
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": 8,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 2,
+        "Besoin de reconnaissance": 3,
+        "Culpabilité": 7,
+        "Attachement aux élèves": 10,
+        "Orgueil": 3,
+        "Loyauté à Kumo": 2
+      }
+    }
+  ],
+  "diagrams": {
+    "heritage": {
+      "type": "flow",
+      "items": [
+        [
+          "Buichi",
+          "La Main, le devoir d'avancer."
+        ],
+        [
+          "Shin",
+          "La faute et la mémoire du premier élève."
+        ],
+        [
+          "Rin",
+          "La seconde chance et l'avenir de Kumo."
+        ],
+        [
+          "Hametsu Minashigo",
+          "Le nom de Rin survit au monde du service."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Devoir",
+          "Loyauté proclamée à Kumo et Masashi."
+        ],
+        [
+          "Survie",
+          "Trahison de Hashi et choix face à Buichi."
+        ],
+        [
+          "Protection",
+          "Responsabilité envers les élèves."
+        ],
+        [
+          "Héritage",
+          "Contrôle du culte, idéal conquérant et transformation."
+        ]
+      ]
+    }
+  }
+}

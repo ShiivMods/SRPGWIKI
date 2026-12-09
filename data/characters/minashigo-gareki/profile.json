@@ -1,0 +1,41 @@
+{
+  "id": "minashigo-gareki",
+  "name": "Hattori Gareki",
+  "aliases": [
+    "Minashigo Gareki",
+    "Le prodige"
+  ],
+  "sex": "Masculin",
+  "age": "47 ans lors de sa dernière apparition",
+  "height": "173 cm",
+  "weight": "62 kg",
+  "clan": "Hattori",
+  "affiliation": "Kumo · Ancien Empire Hattori · Hametsu Minashigo",
+  "preKakuseiCamp": "Kumo",
+  "postKakuseiCamp": "Indépendant",
+  "affiliationNote": "Ancien Hattori de Kumo, devenu Hametsu Minashigo. Errance autonome attestée, aucune faction politique post-Kakusei identifiée.",
+  "role": "Ancien jōnin, maître de Shin et Rin, maître du Hebijutsu ; Hametsu Minashigo",
+  "lifeStatus": "Présent en tant que Hametsu Minashigo lors de sa dernière apparition.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 42,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/181/Minashigo_Gareki",
+  "capabilities": [
+    [
+      "Futon et combat",
+      "Taijutsu, Kenjutsu, projectiles, Futon et poison Hattori."
+    ],
+    [
+      "Hebijutsu",
+      "Parasite Hebi, communication et commandement du culte."
+    ],
+    [
+      "Renseignement",
+      "Infiltration, traque, instruction et analyse tactique."
+    ],
+    [
+      "Hametsu Minashigo",
+      "Résistance au contrôle fongique selon Kalia ; conservation des pouvoirs antérieurs non établie."
+    ]
+  ]
+}

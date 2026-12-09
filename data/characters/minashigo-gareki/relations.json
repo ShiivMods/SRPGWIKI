@@ -1,0 +1,431 @@
+{
+  "links": [
+    {
+      "target": "hattori-buichi",
+      "name": "Hattori Buichi",
+      "importance": 10,
+      "description": "La Main est son maître et une figure quasi paternelle. Gareki choisit un temps la survie auprès de lui avant de réaffirmer sa fidélité à Masashi. La rupture n'efface jamais son idéal d'avancement ni ses méthodes éducatives."
+    },
+    {
+      "target": "hattori-rin",
+      "name": "Hattori Rin",
+      "importance": 10,
+      "description": "Fils de Masashi confié à Gareki. Le maître le forme, le rassure et lui transmet autant la prudence que le suprémacisme Hattori. Il tente de rester près de lui lors des combats ; après le Kakusei, son nom demeure l'objet de l'obsession du Hametsu Minashigo."
+    },
+    {
+      "target": "hattori-shin",
+      "name": "Hattori Shin (Yin)",
+      "importance": 9.9,
+      "description": "Premier élève, proche dans les entraînements et les moments de relâchement. Gareki ne le protège pas de Buichi, refuse de croire à sa désertion, le recherche durant des années puis lui présente ses excuses. Sa mémoire marque la formation de Rin."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 9.8,
+      "description": "Raikage puis empereur de l'ancien Kumo. Gareki lui voue un service presque identitaire malgré sa dissimulation lors du rapport. Masashi lui renouvelle sa confiance en lui confiant Rin ; Gareki s'interroge plus tard sur le rôle réel du souverain face à Shizuka."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 8.6,
+      "description": "Officière et accompagnatrice du tournoi, jalouse de sa sélection. Elle lui offre la possibilité de quitter l'isolement et de revenir auprès du Raikage. Leur relation illustre la rivalité entre élites autant que la solidarité de service."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 8.6,
+      "description": "Impératrice dont il juge la politique efficace et l'objectif de conquête conforme à une voie de Kumo, tout en ressentant quelque chose de malsain chez elle. Il soumet le culte à l'autorité de la famille impériale plutôt que de se rallier à une faction rivale."
+    },
+    {
+      "target": "chikara-qazea",
+      "name": "Chikara Qazea",
+      "importance": 8.3,
+      "description": "Vainqueur du tournoi ; respecte la valeur de Gareki malgré sa défaite. L'humiliation ressentie par ce dernier, plus que le jugement de Qazea, nourrit son isolement."
+    },
+    {
+      "target": "hashi",
+      "name": "Hashi",
+      "importance": 8.8,
+      "description": "Camarade blessé au centre de métallurgie puis tué par Gareki lors de sa soumission provisoire à Buichi. Sa mort est minimisée dans le rapport à Masashi."
+    },
+    {
+      "target": "hana",
+      "name": "Hana",
+      "importance": 7.6,
+      "description": "Partenaire de mission qui contribue au secours de Hashi. Gareki envisage sa mort pour protéger le secret de sa trahison, puis la ramène vivante."
+    },
+    {
+      "target": "hattori-kurome",
+      "name": "Hattori Kurome",
+      "importance": 6.9,
+      "description": "Ancienne élève retrouvée au village. La rencontre révèle un plaisir discret de revoir une disciple et la fierté de son rôle auprès de Shin."
+    },
+    {
+      "target": "miwaku-asae",
+      "name": "Miwaku Asae",
+      "importance": 6.2,
+      "description": "Civile suivie puis raccompagnée lors d'une promenade nocturne. Gareki l'aide, mais sa curiosité est aussi motivée par la sécurité du Raikage."
+    },
+    {
+      "target": "hattori-kazuna",
+      "name": "Hattori Kazuna",
+      "importance": 6.5,
+      "description": "Provocations liées à Masashi, rapprochement physique et dévalorisation. Ni couple ni amour durable attestés."
+    },
+    {
+      "target": "hattori-shinichi",
+      "name": "Hattori Shinichi",
+      "importance": 6.7,
+      "description": "Partenaire de recherche de Shin ; Gareki lui transmet les renseignements sur Iwa et les vampires."
+    },
+    {
+      "target": "hattori-nimue",
+      "name": "Hattori Nimue",
+      "importance": 5.5,
+      "description": "Partenaire de recherche ; elle est intimidée par la réputation de Gareki, sans relation personnelle développée."
+    },
+    {
+      "target": "hattori-fumi",
+      "name": "Hattori Fumi",
+      "importance": 6.7,
+      "description": "Interlocutrice de la recherche de Shin ; Gareki refuse l'hypothèse de désertion volontaire."
+    },
+    {
+      "target": "uzumaki-kazami",
+      "name": "Uzumaki Kazami",
+      "importance": 6.2,
+      "description": "Rencontrée après le tournoi, d'abord objet de curiosité puis d'insultes et de provocations suprémacistes."
+    },
+    {
+      "target": "tanuki-tiny",
+      "name": "Tanuki Tiny",
+      "importance": 8,
+      "description": "Compagnon de Rin, initialement traité comme un fardeau. Gareki accepte de tester le duo plutôt que d'imposer simplement la séparation ; Tiny veille sur Rin lors de sa dernière traque connue."
+    },
+    {
+      "target": "kuromoku-kalia",
+      "name": "Kuromoku Kalia",
+      "importance": 8.2,
+      "description": "Rencontre liée à Rin avant le Kakusei, puis observatrice du Hametsu Minashigo. Elle soupçonne son identité antérieure et souhaite orienter son comportement sans pouvoir le contrôler."
+    },
+    {
+      "target": "kirishitan-seth",
+      "name": "Kirishitan Seth",
+      "importance": 5.7,
+      "description": "Intervient après la mort de Shin ; le refus de Gareki de se soumettre aux ordres locaux entraîne une tension, sans nouveau combat."
+    },
+    {
+      "target": "kirishitan-kuma",
+      "name": "Kirishitan Kuma",
+      "importance": 5.5,
+      "description": "Présent dans le même échange, cherche à éviter la guerre ; Gareki garde de la rencontre un intérêt tactique pour contrer les plantes."
+    },
+    {
+      "target": "hebichi",
+      "name": "Hebichi",
+      "importance": 6.6,
+      "description": "Serpent reconnu dans la grotte, médiateur auprès de l'ancien maître. Ne pas l'assimiler automatiquement au parasite personnel de Gareki."
+    },
+    {
+      "target": "hattori-iesunaga",
+      "name": "Hattori Iesunaga",
+      "importance": 6.5,
+      "description": "Porteur d'un parasite de l'ancienne organisation, convoqué et menacé. Gareki revendique le monopole de l'initiation."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 6.5,
+      "description": "L'intervention d'un serpent au nom de Gareki révèle une surveillance présentée comme protection. Elle ne constitue pas un lien affectif."
+    },
+    {
+      "target": "hattori-ashura",
+      "name": "Hattori Ashura",
+      "importance": 8.2,
+      "description": "Fidèle dont il reconnaît le potentiel mais condamne les excès et la duplicité. Il veut l'utiliser pour comprendre l'entourage de Shizuka et contenir les oppositions."
+    },
+    {
+      "target": "hattori-kazuki",
+      "name": "Hattori Kazuki",
+      "importance": 6.4,
+      "description": "Jeune adepte des serpents, averti des dangers de son imprudence face à Izumi."
+    },
+    {
+      "target": "kaguya-izumi",
+      "name": "Kaguya Izumi",
+      "importance": 6.7,
+      "description": "Demande l'asile ; Gareki la juge suspecte puis l'attaque. Son interlocution avec Shizuka n'est pas une alliance conclue par Gareki."
+    },
+    {
+      "target": "hattori-satoko",
+      "name": "Hattori Satoko",
+      "importance": 7.1,
+      "description": "Adepte qui lui expose dix années d'attente et souhaite un maître capable de restaurer la conquête. Gareki la renvoie à la fidélité impériale."
+    },
+    {
+      "target": "hattori-fusamune",
+      "name": "Hattori Fusamune",
+      "importance": 6.9,
+      "description": "Présent à Ahen avec ses cousins, partage l'héritage de l'ancien maître et la recherche d'une orientation politique."
+    },
+    {
+      "target": "hattori-miyu",
+      "name": "Hattori Miyu",
+      "importance": 6.5,
+      "description": "Participe à l'accueil du nouveau maître et à la discussion sur l'avenir du culte."
+    },
+    {
+      "target": "shinayaka-kaemon",
+      "name": "Shinayaka Kaemon",
+      "importance": 6.3,
+      "description": "Cible de la dernière traque connue avec Rin ; Gareki le considère comme l'adversaire le plus dangereux."
+    },
+    {
+      "target": "shinayaka-maeda",
+      "name": "Shinayaka Maeda",
+      "importance": 5.8,
+      "description": "Seconde cible, confiée à Rin selon la répartition prévue par Gareki."
+    },
+    {
+      "target": "hattori-raika",
+      "name": "Hattori Raika",
+      "importance": 7.4,
+      "description": "Partenaire sur la plage Lumineuse ; ils coordonnent leurs forces malgré les blessures et discutent des risques de la progression."
+    },
+    {
+      "target": "kaguya-nowaki",
+      "name": "Kaguya Nowaki",
+      "importance": 7.2,
+      "description": "Chef de résistance dont Gareki reconnaît la puissance et qu'il affronte durant l'assaut de l'île."
+    },
+    {
+      "target": "kaguya-hayate",
+      "name": "Kaguya Hayate",
+      "importance": 6,
+      "description": "Soutient Gareki au corps-à-corps durant la confrontation sur l'île ; pas de fidélité personnelle durable attestée."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Maîtres, élèves et autorité impériale",
+      "targets": [
+        "hattori-buichi",
+        "hattori-rin",
+        "hattori-shin",
+        "hattori-masashi",
+        "hattori-hidemi",
+        "hattori-shizuka"
+      ]
+    },
+    {
+      "label": "Missions, formation et rencontres",
+      "targets": [
+        "chikara-qazea",
+        "hashi",
+        "hana",
+        "hattori-kurome",
+        "miwaku-asae",
+        "hattori-kazuna",
+        "hattori-shinichi",
+        "hattori-nimue",
+        "hattori-fumi",
+        "uzumaki-kazami",
+        "tanuki-tiny",
+        "kuromoku-kalia",
+        "kirishitan-seth",
+        "kirishitan-kuma"
+      ]
+    },
+    {
+      "label": "Hebijutsu et guerre",
+      "targets": [
+        "hebichi",
+        "hattori-iesunaga",
+        "miwaku-kazuko",
+        "hattori-ashura",
+        "hattori-kazuki",
+        "kaguya-izumi",
+        "hattori-satoko",
+        "hattori-fusamune",
+        "hattori-miyu",
+        "shinayaka-kaemon",
+        "shinayaka-maeda",
+        "hattori-raika",
+        "kaguya-nowaki",
+        "kaguya-hayate"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "values": {
+        "Hattori Buichi": 10,
+        "Hattori Shin (Yin)": 9.9,
+        "Hattori Masashi": 9.8,
+        "Hashi": 8.8,
+        "Hana": 7.6,
+        "Hattori Kurome": 6.9,
+        "Miwaku Asae": 6.2,
+        "Hattori Kazuna": 6.5
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -12,
+      "values": {
+        "Hattori Buichi": 10,
+        "Hattori Rin": 10,
+        "Hattori Shin (Yin)": 9.9,
+        "Hattori Masashi": 9.8,
+        "Hattori Hidemi": 8.6,
+        "Chikara Qazea": 8.3,
+        "Hashi": 8.8,
+        "Hana": 7.6,
+        "Hattori Shinichi": 6.7,
+        "Hattori Nimue": 5.5,
+        "Hattori Fumi": 6.7,
+        "Uzumaki Kazami": 6.2
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "values": {
+        "Hattori Rin": 10,
+        "Hattori Shin (Yin)": 9.9,
+        "Hattori Shizuka": 8.6,
+        "Tanuki Tiny": 8,
+        "Kuromoku Kalia": 8.2,
+        "Kirishitan Seth": 5.7,
+        "Kirishitan Kuma": 5.5,
+        "Hebichi": 6.6
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -4,
+      "values": {
+        "Hattori Buichi": 10,
+        "Hattori Rin": 10,
+        "Hattori Masashi": 9.8,
+        "Hattori Shizuka": 8.6,
+        "Tanuki Tiny": 8,
+        "Hattori Iesunaga": 6.5,
+        "Miwaku Kazuko": 6.5,
+        "Hattori Ashura": 8.2,
+        "Hattori Kazuki": 6.4,
+        "Kaguya Izumi": 6.7,
+        "Hattori Satoko": 7.1,
+        "Hattori Fusamune": 6.9,
+        "Hattori Miyu": 6.5,
+        "Shinayaka Kaemon": 6.3,
+        "Shinayaka Maeda": 5.8
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": 0,
+      "values": {
+        "Hattori Raika": 7.4,
+        "Kaguya Nowaki": 7.2,
+        "Kaguya Hayate": 6
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": 8,
+      "values": {
+        "Hattori Rin": 10,
+        "Kuromoku Kalia": 8.2
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "hattori-buichi",
+      "label": "Buichi",
+      "category": "Mentorat et rupture",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "hattori-rin",
+      "label": "Rin",
+      "category": "Mentorat et protection",
+      "x": 427.5,
+      "y": 105.1442841485013
+    },
+    {
+      "target": "hattori-shin",
+      "label": "(Yin)",
+      "category": "Mentorat et culpabilité",
+      "x": 513.5159698893431,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Loyauté et autorité",
+      "x": 545,
+      "y": 300
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Autorité et rivalité",
+      "x": 513.5159698893431,
+      "y": 412.49999999999994
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Autorité et méfiance",
+      "x": 427.5,
+      "y": 494.8557158514987
+    },
+    {
+      "target": "chikara-qazea",
+      "label": "Qazea",
+      "category": "Rivalité",
+      "x": 310.00000000000006,
+      "y": 525
+    },
+    {
+      "target": "hashi",
+      "label": "Hashi",
+      "category": "Compagnonnage et trahison",
+      "x": 192.50000000000006,
+      "y": 494.85571585149876
+    },
+    {
+      "target": "hana",
+      "label": "Hana",
+      "category": "Compagnonnage",
+      "x": 106.48403011065699,
+      "y": 412.5000000000001
+    },
+    {
+      "target": "hattori-kurome",
+      "label": "Kurome",
+      "category": "Mentorat",
+      "x": 75,
+      "y": 300.00000000000006
+    },
+    {
+      "target": "miwaku-asae",
+      "label": "Asae",
+      "category": "Rencontre",
+      "x": 106.48403011065693,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "hattori-kazuna",
+      "label": "Kazuna",
+      "category": "Rivalité intime",
+      "x": 192.4999999999999,
+      "y": 105.14428414850136
+    }
+  ]
+}
