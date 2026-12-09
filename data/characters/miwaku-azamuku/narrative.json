@@ -1,0 +1,183 @@
+{
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9.1,
+    "Évolution idéologique": 9.2,
+    "Profondeur psychologique": 9.2,
+    "Qualité des relations": 9.2,
+    "Complexité morale": 9.5,
+    "Originalité": 9.1,
+    "Symbolisme": 9.4,
+    "Qualité d’écriture": 8.5,
+    "Intégration au lore": 9.3,
+    "Impact narratif": 9,
+    "Construction de l’arc narratif à ce jour": 9.4
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Le sujet numéro quatre",
+      "period": "Vers l'an -5",
+      "description": "Trois années de conditionnement volontaire précèdent son réveil. Azamuku revient dans les quartiers Miwaku en espion de la couronne ; son désir d'assainissement du clan se heurte aux intérêts commerciaux et à la condition des siens.",
+      "rps": 4
+    },
+    {
+      "id": "II",
+      "label": "L'architecte de l'ombre",
+      "period": "Vers l'an -5",
+      "description": "De retour dans une ville qu'il connaît mal, Azamuku s'appuie sur les capacités et les ambitions de ses interlocuteurs. Il cherche à substituer des alliances transversales aux rivalités de caste, sans renoncer à la hiérarchie des forts et des faibles. Son logement, ses rapports et ses recrutements donnent une forme concrète à sa mission.",
+      "rps": 9
+    },
+    {
+      "id": "III",
+      "label": "Le maître et les purges",
+      "period": "Vers l'an -5",
+      "description": "La mission initiale se transforme en pouvoir d'agir sur les autres. Azamuku forme des disciples, construit un dispositif de renseignement et participe à la lutte contre les Masques rouges. Ses méthodes laissent apparaître une contradiction : il promet aux Miwaku une place plus digne tout en réservant la survie à ceux qu'il juge capables de s'élever.",
+      "rps": 9
+    },
+    {
+      "id": "IV",
+      "label": "Des liens au milieu de la violence",
+      "period": "Vers l'an -5",
+      "description": "Azamuku n'est plus uniquement le fantôme sorti du laboratoire. Nobuhisa l'oblige à s'interroger sur ses rapports humains, Kagero lui offre une autre vision du clan, et Law lui renvoie la violence de ses propres méthodes. Parallèlement, ses purges et ses affrontements avec des Hattori rendent toujours plus incertaine la frontière entre protection de Kumo et mise en danger de son équilibre.",
+      "rps": 8
+    },
+    {
+      "id": "V",
+      "label": "La mission au-delà des frontières",
+      "period": "Avant le Kakusei, vers l'an -5",
+      "description": "La confiance de la couronne se traduit par une mission extérieure. Azamuku part seul, malgré les avertissements de ceux qui souhaitent son retour. Il rencontre une force qu'il ne peut vaincre par sa seule puissance ; l'échec du combat ouvre la voie à une alliance dont il ne maîtrise pas les conditions.",
+      "rps": 5
+    },
+    {
+      "id": "VI",
+      "label": "Valek, la liberté sous condition",
+      "period": "Après la mission des plages noires, date de décès indéterminée",
+      "description": "Des semaines ou des mois de soins séparent Azamuku de sa défaite. Il souhaite désormais s'affranchir de l'autorité qui lui avait donné son identité. La dette envers Akuma et la perspective d'une puissance supérieure lui offrent un nouveau chemin, mais ce chemin repose sur un rapport de domination qu'il croit pouvoir négocier à son avantage.",
+      "rps": 2
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Quête de puissance": 9,
+        "Besoin de contrôle": 10,
+        "Ouverture affective": 3,
+        "Radicalité": 9,
+        "Confiance dans ses capacités": 9,
+        "Attachement": 1
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Quête de puissance": 9,
+        "Besoin de contrôle": 9,
+        "Ouverture affective": 4,
+        "Radicalité": 9,
+        "Confiance dans ses capacités": 9,
+        "Attachement": 2
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Quête de puissance": 9,
+        "Besoin de contrôle": 9,
+        "Ouverture affective": 5,
+        "Radicalité": 9,
+        "Confiance dans ses capacités": 9,
+        "Attachement": 3
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Quête de puissance": 8,
+        "Besoin de contrôle": 8,
+        "Ouverture affective": 7,
+        "Radicalité": 9,
+        "Confiance dans ses capacités": 8,
+        "Attachement": 6
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Quête de puissance": 9,
+        "Besoin de contrôle": 8,
+        "Ouverture affective": 5,
+        "Radicalité": 9,
+        "Confiance dans ses capacités": 7,
+        "Attachement": 5
+      }
+    },
+    {
+      "era": "VI",
+      "dateStatus": "relative",
+      "values": {
+        "Quête de puissance": 10,
+        "Besoin de contrôle": 9,
+        "Ouverture affective": 3,
+        "Radicalité": 10,
+        "Confiance dans ses capacités": 6,
+        "Attachement": 2
+      }
+    }
+  ],
+  "diagrams": {
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Liberté revendiquée",
+          "Choisir ses règles, abandonner le bandeau."
+        ],
+        [
+          "Domination reproduite",
+          "Épreuves imposées à Law, sélection des faibles."
+        ],
+        [
+          "Protection du clan",
+          "Lutter contre les cartels et ouvrir les soins."
+        ],
+        [
+          "Puissance personnelle",
+          "Alliance conditionnelle et rupture avec Kumo."
+        ]
+      ]
+    },
+    "masques": {
+      "type": "flow",
+      "items": [
+        [
+          "Sujet 4",
+          "Conditionné au service impérial."
+        ],
+        [
+          "L'espion",
+          "Identité dissimulée, réseau et purges."
+        ],
+        [
+          "L'homme",
+          "Attaches et découverte d'une autre perspective."
+        ],
+        [
+          "Valek",
+          "Nouveau nom et nouvelle dépendance."
+        ]
+      ]
+    }
+  }
+}

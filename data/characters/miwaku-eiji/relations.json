@@ -1,0 +1,72 @@
+{
+  "links": [
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9,
+      "description": "Okasan qui reconnaît son expertise, l'invite au conseil et lui demande de l'avertir de ses besoins et de ses doutes sur les membres du clan. Elle souhaite valoriser son savoir ; Eiji garde ses réserves privées et ne lui révèle pas toutes les confidences des malades."
+    },
+    {
+      "target": "miwaku-law",
+      "name": "Miwaku Law",
+      "importance": 7.6,
+      "description": "Patient gravement blessé dont il assure les soins ; le lien est médical, sans amitié attestée."
+    },
+    {
+      "target": "hattori-hiroo",
+      "name": "Hattori Hiroo",
+      "importance": 7.2,
+      "description": "Le Limier, qui lui confie Law et le presse de le remettre sur pied. Cette pression motive en partie son application."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Clan Miwaku",
+      "targets": [
+        "miwaku-kazuko",
+        "miwaku-law"
+      ]
+    },
+    {
+      "label": "Ancien Empire Hattori",
+      "targets": [
+        "hattori-hiroo"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "year": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Miwaku Kazuko": 9,
+        "Miwaku Law": 7.6,
+        "Hattori Hiroo": 7.2
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Idéologique",
+      "x": 310,
+      "y": 90
+    },
+    {
+      "target": "miwaku-law",
+      "label": "Law",
+      "category": "Compagnonnage",
+      "x": 125,
+      "y": 465
+    },
+    {
+      "target": "hattori-hiroo",
+      "label": "Le Limier",
+      "category": "Antagonisme",
+      "x": 495,
+      "y": 465
+    }
+  ]
+}

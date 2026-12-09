@@ -1,0 +1,288 @@
+{
+  "links": [
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "importance": 9.7,
+      "description": "Seconde fille, abandonnée après sa naissance pour une mission. Kaori désire la retrouver mais idéalise sa sœur aînée, supporte mal son rejet et lui impose une vision. Elle en vient à réclamer sa mort au nom du salut collectif, tout en admettant momentanément une possibilité de la sauver."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9.6,
+      "description": "Fille aînée, Okasan, que Kaori dit avoir conditionnée durant l'enfance. Elle la surveille par l'intermédiaire d'une autre espionne, échoue à l'approcher à Konoha et demande à Hegi de la protéger. Leur échange direct n'a pas lieu lors de cette tentative."
+    },
+    {
+      "target": "uzumaki-eikichi",
+      "name": "Uzumaki Eikichi",
+      "importance": 9.5,
+      "description": "Ancien compagnon et père de ses deux filles d'après leurs révélations ; ancien coéquipier sous l'identité Kitto Kaori. Elle garde des sentiments pour lui, mais comprend que leur relation passée ne renaîtra pas. Eikichi la reconnaît, conduit Kohana auprès d'elle, s'oppose à l'illusion imposée et protège l'adolescente comme Konohajin, sans prétendre avoir déjà noué une relation paternelle."
+    },
+    {
+      "target": "kitto-hegi",
+      "name": "Kitto Hegi",
+      "importance": 9.4,
+      "description": "Interrogatrice sceptique devenue alliée de circonstance ; elle recoupe les informations, cherche une autre issue pour leurs filles et tente de protéger Kaori du jugement. La Miwaku reconnaît auprès d'elle un rare désir de rester avec quelqu'un et promet de préserver Eiko."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 8,
+      "description": "Congénère dont elle reconnaît le déguisement et qu'elle guide vers Kimino, non sans avertir du danger. Elle ne parvient ni à l'empêcher d'attaquer ni à le soustraire à l'emprise du Gouverneur et de Jin."
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "name": "Hidetakadan Borodari",
+      "importance": 7.8,
+      "description": "Gouverneur pour lequel elle fait prendre en charge Yoru ; sa présence au bureau de Kimino l'inquiète. Elle dit à Hegi qu'il feint parfois la mort et collectionne des reliques. Cela ne démontre aucun ralliement à l'Empire de Teikoku."
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "importance": 7.6,
+      "description": "Hokage qu'elle a servi sous des couvertures. Elle cherche à accéder à son administration, assiste à sa disparition et lui reproche ses trahisons. Il envisage de se débarrasser d'elle."
+    },
+    {
+      "target": "uzumaki-kenshin",
+      "name": "Uzumaki Kenshin",
+      "importance": 7.3,
+      "description": "ANBU qui vérifie ses ordres auprès de Kazuko, puis l'immobilise et fait ordonner sa détention. Il agit pour protéger le Hokage et éclaircir la disparition de ce dernier."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 7.1,
+      "description": "Impératrice de Kumo dont Kaori dénonce le changement de comportement et redoute le jugement après son échec. La lueur rouge qu'elle rapporte ne permet pas à elle seule d'établir la nature du phénomène."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 6.4,
+      "description": "Ancien empereur dont elle situe le retrait quatre ans avant son entretien avec Hegi. Le Hattori anonyme qui l'a formée ne peut être identifié à Masashi sur la seule appartenance clanique."
+    },
+    {
+      "target": "uzumaki-jin",
+      "name": "Uzumaki Jin",
+      "importance": 6.5,
+      "description": "Associé du Gouverneur lors de la disparition de Genichi et de Kimino. Kaori connaît son nom mais reconnaît n'avoir jamais réussi à l'approcher suffisamment pour le comprendre."
+    },
+    {
+      "target": "kitto-kyoko",
+      "name": "Kitto Kyoko",
+      "importance": 6.3,
+      "description": "Fille aînée de Hegi, associée à Kohana dans une vision inquiétante que Kaori rapporte en prison. Il s'agit d'une prédiction et non d'une preuve d'événements déjà survenus."
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "importance": 5.5,
+      "description": "Cadette de Hegi, appelée pour examiner la prisonnière. Kaori promet de la laisser en dehors de la mission ; elle s'évanouit avant de voir son visage."
+    },
+    {
+      "target": "chikara-azukiyo",
+      "name": "Chikara Azukiyo",
+      "importance": 5.9,
+      "description": "Artisan des prothèses de bois selon Kaori ; le récit ne développe pas davantage les circonstances de leur relation."
+    },
+    {
+      "target": "chikara-hina",
+      "name": "Chikara Hina",
+      "importance": 6.2,
+      "description": "Ancienne coéquipière et épouse d'Eikichi que Kaori dit avoir essayé de sauver pendant l'attaque de Gekido. Ses sentiments pour Eikichi rendent cette protection d'autant plus significative."
+    },
+    {
+      "target": "abura-yoru",
+      "name": "Abura Yoru",
+      "importance": 4.9,
+      "description": "Blessé qu'elle fait récupérer sous le nom d'Ito pour le Gouverneur. Elle agit comme intermédiaire plutôt que comme partenaire régulier."
+    },
+    {
+      "target": "miwaku-asae",
+      "name": "Miwaku Asae",
+      "importance": 4.7,
+      "description": "Kaori la cite comme une autre Miwaku ayant enfreint les idéaux du clan. Aucun échange direct entre elles n'est montré dans ses récits."
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "importance": 5.8,
+      "description": "Selon Hegi, il souhaite la mise à mort de Kaori ; elle craint donc de ne pouvoir compter sur lui pour convaincre Konoha de la menace. Cette position est rapportée par Hegi."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille et ancienne équipe",
+      "targets": [
+        "miwaku-kohana",
+        "miwaku-kazuko",
+        "uzumaki-eikichi",
+        "chikara-hina",
+        "chikara-azukiyo"
+      ]
+    },
+    {
+      "label": "Renseignement et Konoha",
+      "targets": [
+        "kitto-hegi",
+        "miwaku-genichi",
+        "uzumaki-kimino",
+        "uzumaki-kenshin",
+        "kitto-kyoko",
+        "kitto-eiko",
+        "uzumaki-shimazu"
+      ]
+    },
+    {
+      "label": "Ancien Empire Hattori",
+      "targets": [
+        "hattori-shizuka",
+        "hattori-masashi",
+        "miwaku-asae"
+      ]
+    },
+    {
+      "label": "Gouverneur de Tsuyo et ses associés",
+      "targets": [
+        "hidetakadan-borodari",
+        "abura-yoru",
+        "uzumaki-jin"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -30,
+      "values": {}
+    },
+    {
+      "era": "II",
+      "historicalYear": -28,
+      "values": {}
+    },
+    {
+      "era": "III",
+      "historicalYear": -2,
+      "values": {
+        "Uzumaki Eikichi": 8.4,
+        "Hidetakadan Borodari": 6.2,
+        "Abura Yoru": 4.9
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": 0,
+      "values": {
+        "Uzumaki Eikichi": 9.2,
+        "Miwaku Kazuko": 8.8,
+        "Miwaku Genichi": 8,
+        "Hidetakadan Borodari": 7.8,
+        "Uzumaki Kimino": 7.6,
+        "Uzumaki Kenshin": 7.3,
+        "Uzumaki Jin": 6.5
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": 0,
+      "values": {
+        "Uzumaki Eikichi": 9.5,
+        "Miwaku Kazuko": 9.6,
+        "Miwaku Kohana": 9.7,
+        "Kitto Hegi": 9.4,
+        "Hattori Shizuka": 7.1,
+        "Hattori Masashi": 6.4,
+        "Kitto Kyoko": 6.3,
+        "Kitto Eiko": 5.5,
+        "Uzumaki Shimazu": 5.8,
+        "Miwaku Asae": 4.7
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "miwaku-kohana",
+      "label": "Kohana",
+      "category": "Famille",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Famille",
+      "x": 427.5,
+      "y": 105.1442841485013
+    },
+    {
+      "target": "uzumaki-eikichi",
+      "label": "Eikichi",
+      "category": "Amour",
+      "x": 513.5159698893431,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "kitto-hegi",
+      "label": "Hegi",
+      "category": "Alliance",
+      "x": 545,
+      "y": 300
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Alliance",
+      "x": 513.5159698893431,
+      "y": 412.49999999999994
+    },
+    {
+      "target": "hidetakadan-borodari",
+      "label": "Borodari",
+      "category": "Politique",
+      "x": 427.5,
+      "y": 494.8557158514987
+    },
+    {
+      "target": "uzumaki-kimino",
+      "label": "Kimino",
+      "category": "Antagonisme",
+      "x": 310.00000000000006,
+      "y": 525
+    },
+    {
+      "target": "uzumaki-kenshin",
+      "label": "Kenshin",
+      "category": "Rivalité",
+      "x": 192.50000000000006,
+      "y": 494.85571585149876
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Politique",
+      "x": 106.48403011065699,
+      "y": 412.5000000000001
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Politique",
+      "x": 75,
+      "y": 300.00000000000006
+    },
+    {
+      "target": "uzumaki-jin",
+      "label": "Jin",
+      "category": "Antagonisme",
+      "x": 106.48403011065693,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "kitto-kyoko",
+      "label": "Kyoko",
+      "category": "Antagonisme",
+      "x": 192.4999999999999,
+      "y": 105.14428414850136
+    }
+  ]
+}

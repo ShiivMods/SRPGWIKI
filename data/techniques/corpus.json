@@ -442,6 +442,23 @@
       "correctedExisting": 6,
       "previousOutsideExport": 0,
       "parseErrors": []
+    },
+    {
+      "name": "Hattori Aïko",
+      "mode": "Archive RP JSON fournie - déclarations du compte 1515 uniquement",
+      "exportedAt": "2026-12-09T15:41:00.313Z",
+      "topics": 10,
+      "pages": 17,
+      "messages": 174,
+      "ownMessages": 55,
+      "indexAnchorsMissing": [],
+      "exportErrors": 5,
+      "exportComplete": false,
+      "ownDeclarations": 1,
+      "distinctTechniques": 1,
+      "addedOwn": 1,
+      "newTechniques": 1,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4714,6 +4731,83 @@
       "name": "Jōka furasshu no Jutsu",
       "rank": "Rang A",
       "description": "Après de nombreux mudras, le Shinobi pose sa main droite sur le sol, il y injecte son énergie spirituelle afin d'attirer des éclairs. Il peut ensuite faire tomber de violents éclairs en tentant de cibler son adversaire.\nLe Shinobi doit garder sa main au sol pour injecter du Chakra et ainsi marquer la position de l'adversaire. Ce jutsu peut ne pas avoir de fin, ceci dépendra du Chakra restant."
+    },
+    {
+      "id": "409",
+      "category": "Irou Jutsu",
+      "name": "KuchikuDoku no Jutsu",
+      "rank": "Rang C",
+      "description": "Suite à des signes incantatoires et une canalisation de 45 secondes, le médecin est capable de déterminer si son patient est victime d'un empoisonnement."
+    },
+    {
+      "id": "1185",
+      "category": "Bakuton",
+      "name": "Katsu Fukurō no Jutsu",
+      "rank": "Rang B",
+      "description": "Après avoir absorbé de l'argile stocké et y avoir injecté un maximum de chakra, l'utilisateur crache une substance étrange et très collante. À partir de celle-ci, celui-ci peut créer un hibou géant. Bien que lent (30 km/h max), l'animal peut permettre de transporter un homme. Le ninja peut accessoirement en faire deux simultanément. L'hibou est malgré tout très résistant et ne s'écrase pas au premier Kunai... Bien qu'il soit techniquement possible de faire exploser l'hibou avec le Katsu no Jutsu, il est rarement utilisé pour cela."
+    },
+    {
+      "id": "1180",
+      "category": "Bakuton",
+      "name": "Stockage de niveau moyen",
+      "rank": "Stockage",
+      "description": "Le ninja stocke l'argile dans des pochettes adéquates. Chaque pochette permet de stocker l'équivalent de 6 boules d'argile, soit un total de 12. Chaque utilisation du Bakuton exige une dose d'argile. (Une dose pour un rang C, 2 pour un rang B, 3 pour un rang A et 4 pour un rang S). Vous pouvez cumuler ce stockage avec un autre existant. ATTENTION : Sans stockage d'argile, il est impensable d'utiliser le Bakuton !"
+    },
+    {
+      "id": "1190",
+      "category": "Bakuton",
+      "name": "Bakudan no Jutsu",
+      "rank": "Rang A",
+      "description": "Le ninja crache de l'argile précédemment mâchée et joint ses deux mains pendant 3 minutes pour y concentrer énormément d'énergie. Il fabrique une bombe en forme d'oiseau. Celle-ci ne peut bouger, mais peut créer une explosion détruisant tout dans les 2 kilomètres autour de la zone. Il est généralement conseillé d'avoir un moyen de transport avant d'utiliser cette arme de choc. Cette bombe exige plus de 12 doses d'argile et 3 minutes de concentration d'énergie (perceptible par tout senseur du secteur)."
+    },
+    {
+      "id": "296",
+      "category": "Bakuton",
+      "name": "Kurumu no Jutsu",
+      "rank": "Rang B",
+      "description": "L'utilisateur enveloppe son corps de son argile précédemment mâché. Il est capable de bouger les parties 'ajoutées' à son corps. Ce jutsu nécessite une quantité importante de chakra. Impossible de faire exploser l'argile en question."
+    },
+    {
+      "id": "298",
+      "category": "Bakuton",
+      "name": "Jirai no Jutsu",
+      "rank": "Rang C",
+      "description": "L'utilisateur est capable de créer des mines relativement lourdes mais, provoquant de terribles explosions. Cette technique est totalement inutile sans le \"Katsu no Jutsu\"."
+    },
+    {
+      "id": "301",
+      "category": "Bakuton",
+      "name": "Mi no Jutsu",
+      "rank": "Rang B",
+      "description": "Après avoir absorbé de l'argile (précédemment préparée) et y avoir injecté un maximum de chakra, l'utilisateur crache une substance étrange et très collante. Ensuite, il fabrique des êtres à forme humanoïdes (2 max.). La particularité des \"idiots d'argile\" et qu'ils sont indépendants et qu'ils ne possèdent qu'un seul et unique objectif ; s'écraser contre l'adversaire. Sans le \"Katsu No Jutsu\" (technique de rang A), l'utilisateur ne peut pas faire exploser la substance."
+    },
+    {
+      "id": "303",
+      "category": "Bakuton",
+      "name": "Katsu no Jutsu",
+      "rank": "Rang A",
+      "description": "Cette technique a pour particularité de faire exploser de l'argile précédemment mâché (voir les autres techniques Bakuton). L'exécuteur de la technique ninja doit se trouver relativement proche de l'explosion. De plus, pendant et après une explosion (pendant 1 heure), des marques noirâtres très visibles sont éparpillées sur la totalité de son corps. Attention, si de l'argile est touchée par du Raiton, celle-ci ne peut plus exploser !"
+    },
+    {
+      "id": "300",
+      "category": "Bakuton",
+      "name": "Baku Bunshin no Jutsu",
+      "rank": "Rang B",
+      "description": "L'utilisateur fabrique un clone d'argile (1 simultanément) de sa personne. Il le contrôle à distance. Il est particulièrement collant. À l'aide du Katsu no Jutsu, l'utilisateur peut le faire exploser. Mais attention, le clone n'est pas un ninja, il n'est qu'une copie d'argile et il ne peut donc attaquer qu'au corps à corps."
+    },
+    {
+      "id": "294",
+      "category": "Bakuton",
+      "name": "Hebi no Jutsu",
+      "rank": "Rang C",
+      "description": "Après avoir absorbé de l'argile (précédemment préparée) et y avoir injecté un maximum de chakra, l'utilisateur crache une substance étrange et très collante. Ensuite, il forme des serpents. Il peut les contrôler à distante et les bestioles sont assez rapides et tentent de agripper aux jambes de l'adversaire. Les explosions sont moyennement puissantes. Sans le \"Katsu No Jutsu\" (technique de rang A), l'utilisateur ne peut pas faire exploser la substance."
+    },
+    {
+      "id": "351",
+      "category": "Hattori",
+      "name": "Dokukisu no Jutsu",
+      "rank": "Rang C",
+      "description": "Lors d'un langoureux baiser, l'utilisateur est capable d'injecter directement du poison dans le corps de l'adversaire. Nécessitant la soumission totale ou le consentement de la cible, cette technique est particulièrement dangereuse.\nLes sens de l'adversaire sont totalement bouleversés, le sud devient le nord et le nord devient le sud. En plus de cette désorientation, la cible s'affaiblit et son rythme cardiaque baisse.\nUne relation sexuelle est tout aussi délicate."
     }
   ],
   "observations": [
@@ -14477,17 +14571,6 @@
     {
       "kind": "usage-rp",
       "actor": {
-        "name": "Miwaku Kaori",
-        "profileId": "1520"
-      },
-      "message": "37128",
-      "url": "https://shinobi-rpg.ovh/3368/p1/coincer-ici.html#Msg37128",
-      "year": null,
-      "techniqueId": "225"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
         "name": "Miwaku Kazuko",
         "profileId": "891"
       },
@@ -15815,17 +15898,6 @@
       "url": "https://shinobi-rpg.ovh/1442/p1/la-belle-et-le-rouquin.html#Msg16172",
       "year": null,
       "techniqueId": "862"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
-        "name": "Miwaku Kaori",
-        "profileId": "1520"
-      },
-      "message": "36352",
-      "url": "https://shinobi-rpg.ovh/3341/p1/la-rencontre-tant-attendue.html#Msg36352",
-      "year": null,
-      "techniqueId": "459"
     },
     {
       "kind": "usage-rp",
@@ -27138,39 +27210,6 @@
     {
       "kind": "usage-rp",
       "actor": {
-        "name": "Hattori Ashura",
-        "profileId": "1513"
-      },
-      "message": "33171",
-      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
-      "year": null,
-      "techniqueId": "1308"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
-        "name": "Hattori Ashura",
-        "profileId": "1513"
-      },
-      "message": "33171",
-      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
-      "year": null,
-      "techniqueId": "1309"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
-        "name": "Hattori Ashura",
-        "profileId": "1513"
-      },
-      "message": "33171",
-      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
-      "year": null,
-      "techniqueId": "1335"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
         "name": "Miwaku Kazuko",
         "profileId": "891"
       },
@@ -27402,17 +27441,6 @@
     {
       "kind": "usage-rp",
       "actor": {
-        "name": "Miwaku Kaori",
-        "profileId": "1520"
-      },
-      "message": "36213",
-      "url": "https://shinobi-rpg.ovh/3332/p1/une-nuit-a-konoha-ouvert.html#Msg36213",
-      "year": null,
-      "techniqueId": "459"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
         "name": "Uzumaki Kenshin",
         "profileId": "1510"
       },
@@ -27431,17 +27459,6 @@
       "url": "https://shinobi-rpg.ovh/3332/p1/une-nuit-a-konoha-ouvert.html#Msg36228",
       "year": null,
       "techniqueId": "1655"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
-        "name": "Miwaku Kaori",
-        "profileId": "1520"
-      },
-      "message": "36229",
-      "url": "https://shinobi-rpg.ovh/3332/p1/une-nuit-a-konoha-ouvert.html#Msg36229",
-      "year": null,
-      "techniqueId": "459"
     },
     {
       "kind": "usage-rp",
@@ -33479,7 +33496,7 @@
       },
       "message": "6984",
       "url": "https://shinobi-rpg.ovh/562/p1/ceremonie-d-adieu.html#Msg6984",
-      "year": null,
+      "year": -12,
       "techniqueId": "142"
     },
     {
@@ -37925,39 +37942,6 @@
       "url": "https://shinobi-rpg.ovh/2226/p1/rapport-imperial.html#Msg23812",
       "year": -5,
       "techniqueId": "459"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
-        "name": "Miwaku Azamuku",
-        "profileId": "1075"
-      },
-      "message": "22752",
-      "url": "https://shinobi-rpg.ovh/2125/p1/un-avenir-radieux.html#Msg22752",
-      "year": null,
-      "techniqueId": "1175"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
-        "name": "Miwaku Azamuku",
-        "profileId": "1075"
-      },
-      "message": "22752",
-      "url": "https://shinobi-rpg.ovh/2125/p1/un-avenir-radieux.html#Msg22752",
-      "year": null,
-      "techniqueId": "1179"
-    },
-    {
-      "kind": "usage-rp",
-      "actor": {
-        "name": "Miwaku Azamuku",
-        "profileId": "1075"
-      },
-      "message": "22752",
-      "url": "https://shinobi-rpg.ovh/2125/p1/un-avenir-radieux.html#Msg22752",
-      "year": null,
-      "techniqueId": "1188"
     },
     {
       "kind": "usage-rp",
@@ -42424,6 +42408,1117 @@
       "url": "https://shinobi-rpg.ovh/3115/p3/un-soupcon-de-danger.html#Msg34435",
       "year": -11,
       "techniqueId": "101"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Raiko",
+        "profileId": "199"
+      },
+      "message": "7920",
+      "url": "https://shinobi-rpg.ovh/617/p1/masque-rouge-masque-de-sang.html#Msg7920",
+      "year": -12,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Raiko",
+        "profileId": "199"
+      },
+      "message": "20368",
+      "url": "https://shinobi-rpg.ovh/1708/p1/une-touche-de-douceur.html#Msg20368",
+      "year": -5,
+      "techniqueId": "586"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Eiji",
+        "profileId": "1720"
+      },
+      "message": "37625",
+      "url": "https://shinobi-rpg.ovh/3484/p1/de-l-art-de-la-medecine-libre.html#Msg37625",
+      "year": 0,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Eiji",
+        "profileId": "1720"
+      },
+      "message": "37625",
+      "url": "https://shinobi-rpg.ovh/3484/p1/de-l-art-de-la-medecine-libre.html#Msg37625",
+      "year": 0,
+      "techniqueId": "409"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Eiji",
+        "profileId": "1720"
+      },
+      "message": "37625",
+      "url": "https://shinobi-rpg.ovh/3484/p1/de-l-art-de-la-medecine-libre.html#Msg37625",
+      "year": 0,
+      "techniqueId": "609"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "24890",
+      "url": "https://shinobi-rpg.ovh/2323/p1/la-renaissance.html#Msg24890",
+      "year": null,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "24890",
+      "url": "https://shinobi-rpg.ovh/2323/p1/la-renaissance.html#Msg24890",
+      "year": null,
+      "techniqueId": "1179"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "24890",
+      "url": "https://shinobi-rpg.ovh/2323/p1/la-renaissance.html#Msg24890",
+      "year": null,
+      "techniqueId": "1185"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23690",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23690",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23690",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23690",
+      "year": -5,
+      "techniqueId": "1179"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23690",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23690",
+      "year": -5,
+      "techniqueId": "1188"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23752",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23752",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23752",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23752",
+      "year": -5,
+      "techniqueId": "1180"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23752",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23752",
+      "year": -5,
+      "techniqueId": "1190"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23829",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23829",
+      "year": -5,
+      "techniqueId": "296"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23829",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23829",
+      "year": -5,
+      "techniqueId": "298"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23829",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23829",
+      "year": -5,
+      "techniqueId": "301"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23829",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23829",
+      "year": -5,
+      "techniqueId": "303"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23829",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23829",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23829",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23829",
+      "year": -5,
+      "techniqueId": "1179"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23838",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23838",
+      "year": -5,
+      "techniqueId": "227"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23838",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23838",
+      "year": -5,
+      "techniqueId": "298"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23838",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23838",
+      "year": -5,
+      "techniqueId": "303"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23838",
+      "url": "https://shinobi-rpg.ovh/2222/p1/recherche-incessante-suite.html#Msg23838",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23849",
+      "url": "https://shinobi-rpg.ovh/2222/p2/recherche-incessante-suite.html#Msg23849",
+      "year": -5,
+      "techniqueId": "139"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23849",
+      "url": "https://shinobi-rpg.ovh/2222/p2/recherche-incessante-suite.html#Msg23849",
+      "year": -5,
+      "techniqueId": "142"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23849",
+      "url": "https://shinobi-rpg.ovh/2222/p2/recherche-incessante-suite.html#Msg23849",
+      "year": -5,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23621",
+      "url": "https://shinobi-rpg.ovh/2213/p1/recherche-incessante.html#Msg23621",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23621",
+      "url": "https://shinobi-rpg.ovh/2213/p1/recherche-incessante.html#Msg23621",
+      "year": -5,
+      "techniqueId": "1185"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23008",
+      "url": "https://shinobi-rpg.ovh/2151/p1/la-cours-des-comptes.html#Msg23008",
+      "year": -5,
+      "techniqueId": "221"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23008",
+      "url": "https://shinobi-rpg.ovh/2151/p1/la-cours-des-comptes.html#Msg23008",
+      "year": -5,
+      "techniqueId": "229"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23027",
+      "url": "https://shinobi-rpg.ovh/2151/p1/la-cours-des-comptes.html#Msg23027",
+      "year": -5,
+      "techniqueId": "301"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22969",
+      "url": "https://shinobi-rpg.ovh/2148/p1/visite-de-courtoisie.html#Msg22969",
+      "year": -5,
+      "techniqueId": "300"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22969",
+      "url": "https://shinobi-rpg.ovh/2148/p1/visite-de-courtoisie.html#Msg22969",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22969",
+      "url": "https://shinobi-rpg.ovh/2148/p1/visite-de-courtoisie.html#Msg22969",
+      "year": -5,
+      "techniqueId": "1179"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23063",
+      "url": "https://shinobi-rpg.ovh/2148/p2/visite-de-courtoisie.html#Msg23063",
+      "year": -5,
+      "techniqueId": "298"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "23063",
+      "url": "https://shinobi-rpg.ovh/2148/p2/visite-de-courtoisie.html#Msg23063",
+      "year": -5,
+      "techniqueId": "301"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22767",
+      "url": "https://shinobi-rpg.ovh/2121/p1/fugue-distractive.html#Msg22767",
+      "year": -5,
+      "techniqueId": "227"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22789",
+      "url": "https://shinobi-rpg.ovh/2121/p1/fugue-distractive.html#Msg22789",
+      "year": -5,
+      "techniqueId": "294"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22789",
+      "url": "https://shinobi-rpg.ovh/2121/p1/fugue-distractive.html#Msg22789",
+      "year": -5,
+      "techniqueId": "298"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22789",
+      "url": "https://shinobi-rpg.ovh/2121/p1/fugue-distractive.html#Msg22789",
+      "year": -5,
+      "techniqueId": "300"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22789",
+      "url": "https://shinobi-rpg.ovh/2121/p1/fugue-distractive.html#Msg22789",
+      "year": -5,
+      "techniqueId": "303"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22789",
+      "url": "https://shinobi-rpg.ovh/2121/p1/fugue-distractive.html#Msg22789",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22789",
+      "url": "https://shinobi-rpg.ovh/2121/p1/fugue-distractive.html#Msg22789",
+      "year": -5,
+      "techniqueId": "1179"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22798",
+      "url": "https://shinobi-rpg.ovh/2121/p2/fugue-distractive.html#Msg22798",
+      "year": -5,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22752",
+      "url": "https://shinobi-rpg.ovh/2125/p1/un-avenir-radieux.html#Msg22752",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22752",
+      "url": "https://shinobi-rpg.ovh/2125/p1/un-avenir-radieux.html#Msg22752",
+      "year": -5,
+      "techniqueId": "1179"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22752",
+      "url": "https://shinobi-rpg.ovh/2125/p1/un-avenir-radieux.html#Msg22752",
+      "year": -5,
+      "techniqueId": "1188"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22173",
+      "url": "https://shinobi-rpg.ovh/2057/p1/nettoyage-nocturne.html#Msg22173",
+      "year": -5,
+      "techniqueId": "223"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22250",
+      "url": "https://shinobi-rpg.ovh/2057/p2/nettoyage-nocturne.html#Msg22250",
+      "year": -5,
+      "techniqueId": "298"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22250",
+      "url": "https://shinobi-rpg.ovh/2057/p2/nettoyage-nocturne.html#Msg22250",
+      "year": -5,
+      "techniqueId": "300"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22250",
+      "url": "https://shinobi-rpg.ovh/2057/p2/nettoyage-nocturne.html#Msg22250",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22250",
+      "url": "https://shinobi-rpg.ovh/2057/p2/nettoyage-nocturne.html#Msg22250",
+      "year": -5,
+      "techniqueId": "1179"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22564",
+      "url": "https://shinobi-rpg.ovh/2057/p3/nettoyage-nocturne.html#Msg22564",
+      "year": -5,
+      "techniqueId": "221"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "22087",
+      "url": "https://shinobi-rpg.ovh/2059/p1/l-equipe-de-la-nouvelle-lune.html#Msg22087",
+      "year": -5,
+      "techniqueId": "1188"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21459",
+      "url": "https://shinobi-rpg.ovh/2006/p1/tomber-le-masque.html#Msg21459",
+      "year": -5,
+      "techniqueId": "300"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21459",
+      "url": "https://shinobi-rpg.ovh/2006/p1/tomber-le-masque.html#Msg21459",
+      "year": -5,
+      "techniqueId": "303"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21459",
+      "url": "https://shinobi-rpg.ovh/2006/p1/tomber-le-masque.html#Msg21459",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21459",
+      "url": "https://shinobi-rpg.ovh/2006/p1/tomber-le-masque.html#Msg21459",
+      "year": -5,
+      "techniqueId": "1180"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21506",
+      "url": "https://shinobi-rpg.ovh/2006/p2/tomber-le-masque.html#Msg21506",
+      "year": -5,
+      "techniqueId": "298"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21506",
+      "url": "https://shinobi-rpg.ovh/2006/p2/tomber-le-masque.html#Msg21506",
+      "year": -5,
+      "techniqueId": "303"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21506",
+      "url": "https://shinobi-rpg.ovh/2006/p2/tomber-le-masque.html#Msg21506",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21506",
+      "url": "https://shinobi-rpg.ovh/2006/p2/tomber-le-masque.html#Msg21506",
+      "year": -5,
+      "techniqueId": "1179"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21794",
+      "url": "https://shinobi-rpg.ovh/2022/p1/un-drole-de-pari.html#Msg21794",
+      "year": -5,
+      "techniqueId": "228"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21794",
+      "url": "https://shinobi-rpg.ovh/2022/p1/un-drole-de-pari.html#Msg21794",
+      "year": -5,
+      "techniqueId": "294"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21794",
+      "url": "https://shinobi-rpg.ovh/2022/p1/un-drole-de-pari.html#Msg21794",
+      "year": -5,
+      "techniqueId": "298"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21794",
+      "url": "https://shinobi-rpg.ovh/2022/p1/un-drole-de-pari.html#Msg21794",
+      "year": -5,
+      "techniqueId": "303"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21794",
+      "url": "https://shinobi-rpg.ovh/2022/p1/un-drole-de-pari.html#Msg21794",
+      "year": -5,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21794",
+      "url": "https://shinobi-rpg.ovh/2022/p1/un-drole-de-pari.html#Msg21794",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21794",
+      "url": "https://shinobi-rpg.ovh/2022/p1/un-drole-de-pari.html#Msg21794",
+      "year": -5,
+      "techniqueId": "1179"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21806",
+      "url": "https://shinobi-rpg.ovh/2022/p1/un-drole-de-pari.html#Msg21806",
+      "year": -5,
+      "techniqueId": "296"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21806",
+      "url": "https://shinobi-rpg.ovh/2022/p1/un-drole-de-pari.html#Msg21806",
+      "year": -5,
+      "techniqueId": "1175"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21806",
+      "url": "https://shinobi-rpg.ovh/2022/p1/un-drole-de-pari.html#Msg21806",
+      "year": -5,
+      "techniqueId": "1179"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21221",
+      "url": "https://shinobi-rpg.ovh/1947/p1/un-echange-instructif.html#Msg21221",
+      "year": -5,
+      "techniqueId": "298"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Azamuku",
+        "profileId": "1075"
+      },
+      "message": "21221",
+      "url": "https://shinobi-rpg.ovh/1947/p1/un-echange-instructif.html#Msg21221",
+      "year": -5,
+      "techniqueId": "303"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "37128",
+      "url": "https://shinobi-rpg.ovh/3368/p1/coincer-ici.html#Msg37128",
+      "year": 0,
+      "techniqueId": "225"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "36352",
+      "url": "https://shinobi-rpg.ovh/3341/p1/la-rencontre-tant-attendue.html#Msg36352",
+      "year": 0,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "36213",
+      "url": "https://shinobi-rpg.ovh/3332/p1/une-nuit-a-konoha-ouvert.html#Msg36213",
+      "year": 0,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "36229",
+      "url": "https://shinobi-rpg.ovh/3332/p1/une-nuit-a-konoha-ouvert.html#Msg36229",
+      "year": 0,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "35784",
+      "url": "https://shinobi-rpg.ovh/3300/p1/qui-es-tu.html#Msg35784",
+      "year": -2,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "35812",
+      "url": "https://shinobi-rpg.ovh/3300/p1/qui-es-tu.html#Msg35812",
+      "year": -2,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "34570",
+      "url": "https://shinobi-rpg.ovh/3187/p1/il-est-l-heure.html#Msg34570",
+      "year": -4,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "34596",
+      "url": "https://shinobi-rpg.ovh/3187/p1/il-est-l-heure.html#Msg34596",
+      "year": -4,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "34057",
+      "url": "https://shinobi-rpg.ovh/3155/p1/ne-jamais-baisser-les-bras.html#Msg34057",
+      "year": -29,
+      "techniqueId": "608"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "34017",
+      "url": "https://shinobi-rpg.ovh/3041/p2/l-ancienne-terreur-de-konoha.html#Msg34017",
+      "year": -4,
+      "techniqueId": "459"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "33346",
+      "url": "https://shinobi-rpg.ovh/3077/p1/un-savoir-ancestral.html#Msg33346",
+      "year": -29,
+      "techniqueId": "1097"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "33082",
+      "url": "https://shinobi-rpg.ovh/3074/p1/pousser-a-bout.html#Msg33082",
+      "year": -29,
+      "techniqueId": "1482"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kaori",
+        "profileId": "1520"
+      },
+      "message": "33168",
+      "url": "https://shinobi-rpg.ovh/3074/p1/pousser-a-bout.html#Msg33168",
+      "year": -29,
+      "techniqueId": "1482"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "33171",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
+      "year": -4,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "33171",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "33171",
+      "url": "https://shinobi-rpg.ovh/3065/p1/negociation-ou-menaces.html#Msg33171",
+      "year": -4,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32906",
+      "url": "https://shinobi-rpg.ovh/3055/p1/la-douce-chaleur-du-foyer.html#Msg32906",
+      "year": -4,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32906",
+      "url": "https://shinobi-rpg.ovh/3055/p1/la-douce-chaleur-du-foyer.html#Msg32906",
+      "year": -4,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32860",
+      "url": "https://shinobi-rpg.ovh/3037/p2/trouver-des-allies.html#Msg32860",
+      "year": -4,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32860",
+      "url": "https://shinobi-rpg.ovh/3037/p2/trouver-des-allies.html#Msg32860",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32860",
+      "url": "https://shinobi-rpg.ovh/3037/p2/trouver-des-allies.html#Msg32860",
+      "year": -4,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32619",
+      "url": "https://shinobi-rpg.ovh/3038/p1/un-air-malsain.html#Msg32619",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32619",
+      "url": "https://shinobi-rpg.ovh/3038/p1/un-air-malsain.html#Msg32619",
+      "year": -4,
+      "techniqueId": "1335"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32691",
+      "url": "https://shinobi-rpg.ovh/3038/p1/un-air-malsain.html#Msg32691",
+      "year": -4,
+      "techniqueId": "1308"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Ashura",
+        "profileId": "1513"
+      },
+      "message": "32691",
+      "url": "https://shinobi-rpg.ovh/3038/p1/un-air-malsain.html#Msg32691",
+      "year": -4,
+      "techniqueId": "1309"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Aïko",
+        "profileId": "1515"
+      },
+      "message": "33736",
+      "url": "https://shinobi-rpg.ovh/3118/p1/la-rage-en-cage.html#Msg33736",
+      "year": -4,
+      "techniqueId": "351"
     }
   ],
   "review": []

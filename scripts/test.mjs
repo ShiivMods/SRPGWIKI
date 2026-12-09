@@ -231,38 +231,32 @@ test('tri des notes : ordre inverse exact des personnages notés, non notés tou
  assert.deepEqual(rated().map(r=>r.dataset.sortName),asc.map(r=>r.dataset.sortName));
 });
 
-import {originClan,postCamp,originGroups,camps} from './character-catalog.mjs';
-test('les origines et camps ne se confondent pas',()=>{
+import {originClan,preCamp,postCamp,preCamps,camps,affiliationDisplay,validateAffiliations} from './character-catalog.mjs';
+test('les appartenances sont explicites, distinctes du clan et normalisées',()=>{
+ assert.deepEqual(preCamps,['Konoha','Kiri','Kumo','Nukenin','Civil','Rihatsu','Inconnu']);
+ assert.deepEqual(camps,['Empire Teikoku','Rebellion','Royaume Hattori','Indépendant','Inconnu']);
  assert.equal(originClan({name:'Hattori Usagi',clan:'Uzumaki (origine) · Hattori (identité de couverture)'}),'Uzumaki');
- assert.equal(originClan({name:'Red Monkey',clan:'Gaikotsu'}),'Gaikotsu');
- assert.equal(originClan({name:'Chikara Jundo'}),'Chikara');
- assert.equal(originClan({name:'Byakuren Renzō'}),'Non renseigné');
- assert.equal(postCamp({affiliation:'Konoha · Indépendante · Empire'}),'Empire');
- assert.equal(postCamp({affiliation:'Kumo · Déserteuse · Konoha · Rébellion'}),'Rébellion');
- assert.equal(postCamp({affiliation:'Kiri · Inconnue'}),'Inconnu');
- assert.equal(postCamp({affiliation:'Kumo - Empire Hattori'}),'Inconnu');
+ assert.equal(preCamp({name:'Hattori Usagi',preKakuseiCamp:'Kumo'}),'Kumo');
+ assert.equal(preCamp({name:'Chikara Jundo'}),'Inconnu');
  assert.equal(postCamp({affiliation:'Kumo · Empire'}),'Inconnu');
- assert.equal(postCamp({affiliation:'Kumo · Teikoku'}),'Empire');
- assert.equal(postCamp({affiliation:'Kumo · Empire de Teikoku'}),'Empire');
- assert.equal(postCamp({affiliation:'Kumo · Déserteuse · Konoha · Déserteuse · Empire'}),'Empire');
- assert.equal(postCamp({id:'hattori-chizue',affiliation:'Kumo',postKakuseiCamp:'Kumo'}),'Kumo');
- assert.equal(postCamp({affiliation:'Kumo · Royaume de Kumo'}),'Kumo');
- assert.equal(postCamp({affiliation:'Kumo'}),'Inconnu');
- assert.equal(postCamp({affiliation:'Kumo · Empire',postKakuseiCamp:'Kumo'}),'Kumo');
- assert.equal(postCamp({affiliation:'Royaume de Kumo',postKakuseiCamp:'Inconnu'}),'Inconnu');
- assert.equal(postCamp({id:'sekken-kano'}),'Civil');
+ assert.equal(postCamp({postKakuseiCamp:'Royaume Hattori'}),'Royaume Hattori');
+ assert.equal(affiliationDisplay({preKakuseiCamp:'Kumo',postKakuseiCamp:'Inconnu'}),'Kumo → Inconnu');
+ assert.throws(()=>validateAffiliations({name:'Test',status:'validated',preKakuseiCamp:null,postKakuseiCamp:'Inconnu'}),/pré-Kakusei/);
+ assert.throws(()=>validateAffiliations({name:'Test',preKakuseiCamp:'Hattori',postKakuseiCamp:'Inconnu'}),/pré-Kakusei/);
+ assert.throws(()=>validateAffiliations({name:'Test',preKakuseiCamp:'Kumo',postKakuseiCamp:'Empire'}),/post-Kakusei/);
+ assert.throws(()=>validateAffiliations({name:'Test',status:'review',preKakuseiCamp:null,postKakuseiCamp:'Inconnu'}),/pré-Kakusei/);
+ assert.doesNotThrow(()=>validateAffiliations({name:'Test',status:'validated',preKakuseiCamp:'Inconnu',postKakuseiCamp:'Empire Teikoku'}));
+ assert.doesNotThrow(()=>validateAffiliations({name:'Test',preKakuseiCamp:'Rihatsu',postKakuseiCamp:'Inconnu'}));
 });
 test('les deux modes et toutes les catégories figurent au catalogue sans duplication',()=>{
  const html=readFileSync(new URL('../dist/personnages/index.html',import.meta.url),'utf8');
  for(const mode of ['pre','post'])assert.match(html,new RegExp('data-catalog-mode="'+mode+'"'));
  assert.doesNotMatch(html,/data-catalog-(?:mode|panel)="scores"/);
  assert.equal((html.match(/data-catalog-mode=/g)||[]).length,2);
- for(const name of ['Hattori Chizue','Hattori Hidemi','Hattori Masashi','Miwaku Kazuko','Miwaku Soshi'])assert.match(html,new RegExp('data-sort-name="'+name+'"[^>]*data-camp="Kumo"'));
- assert.match(html,/data-sort-name="Hattori Usagi"[^>]*data-camp="Inconnu"/);
- for(const label of [...originGroups.flatMap(([label,clans])=>[label,...clans]),...camps])assert.ok(html.includes(label),label);
- assert.ok(html.includes('Empire de Teikoku')&&html.includes('Royaume de Kumo'));
- assert.match(html,/data-sort-name="Hattori Usagi"[^>]*data-origin="Uzumaki" data-camp="Inconnu"/);
- assert.match(html,/data-sort-name="Gaikotsu Mai"[^>]*data-origin="Gaikotsu" data-camp="Empire"/);
+ for(const name of ['Hattori Chizue','Hattori Hidemi','Hattori Masashi','Miwaku Kazuko','Miwaku Soshi','Hattori Shina'])assert.match(html,new RegExp('data-sort-name="'+name+'"[^>]*data-camp="Royaume Hattori"'));
+ for(const label of [...preCamps,...camps])assert.ok(html.includes('data-catalog-filter="'+label+'"'),label);
+ assert.match(html,/data-sort-name="Hattori Usagi"[^>]*data-origin="Kumo" data-camp="Inconnu"/);
+ assert.match(html,/data-sort-name="Gaikotsu Mai"[^>]*data-origin="Konoha" data-camp="Empire Teikoku"/);
  const names=[...html.matchAll(/data-sort-name="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(names).size,names.length);
 });
 test('navigation par époque : filtres, recherche et tri narratif conservé',()=>{
@@ -271,7 +265,7 @@ test('navigation par époque : filtres, recherche et tri narratif conservé',()=
  assert.ok(entries.length>20);
  const button=dataset=>({dataset,setAttribute(k,v){this[k]=v},addEventListener(k,fn){this[k]=fn}});
  const modes=['pre','post'].map(catalogMode=>button({catalogMode}));
- const filters=[button({filterMode:'pre',catalogFilter:'Uzumaki'}),button({filterMode:'post',catalogFilter:'Empire'}),button({filterMode:'post',catalogFilter:'Kumo'})];
+ const filters=[button({filterMode:'pre',catalogFilter:'Kumo'}),button({filterMode:'post',catalogFilter:'Empire Teikoku'}),button({filterMode:'post',catalogFilter:'Royaume Hattori'})];
  const panels=['pre','post'].map(catalogPanel=>({dataset:{catalogPanel}}));
  const search=button({}),sort=button({});search.value='';sort.value='name-asc';
  const visible=[],list={append(row){const i=visible.indexOf(row);if(i>=0)visible.splice(i,1);visible.push(row)}};
@@ -280,10 +274,10 @@ test('navigation par époque : filtres, recherche et tri narratif conservé',()=
  const lists={'.index-entry':entries,'[data-catalog-mode]':modes,'[data-catalog-filter]':filters,'[data-catalog-panel]':panels};
  const document={querySelector:s=>selectors[s]??null,querySelectorAll:s=>lists[s]??[],documentElement:{style:{setProperty(){}}}};
  runInNewContext(readFileSync(new URL('../assets/site.js',import.meta.url),'utf8'),{document,window:{addEventListener(){}}});
- filters[0].click();assert.ok(entries.filter(x=>!x.hidden).every(x=>x.dataset.origin==='Uzumaki'));assert.ok(entries.some(x=>x.dataset.sortName==='Hattori Usagi'&&!x.hidden));
- modes[1].click();filters[1].click();assert.ok(entries.filter(x=>!x.hidden).every(x=>x.dataset.camp==='Empire'));
+ filters[0].click();assert.ok(entries.filter(x=>!x.hidden).every(x=>x.dataset.origin==='Kumo'));assert.ok(entries.some(x=>x.dataset.sortName==='Hattori Usagi'&&!x.hidden));
+ modes[1].click();filters[1].click();assert.ok(entries.filter(x=>!x.hidden).every(x=>x.dataset.camp==='Empire Teikoku'));
  search.value='zzz-absent';search.input();assert.equal(empty.hidden,false);
- search.value='';search.input();filters[2].click();const kumoExpected=entries.filter(x=>x.dataset.camp==='Kumo').map(x=>x.dataset.sortName).sort();
+ search.value='';search.input();filters[2].click();const kumoExpected=entries.filter(x=>x.dataset.camp==='Royaume Hattori').map(x=>x.dataset.sortName).sort();
  assert.deepEqual(entries.filter(x=>!x.hidden).map(x=>x.dataset.sortName).sort(),kumoExpected);
  for(const name of ['Hattori Chizue','Hattori Hidemi','Hattori Masashi','Miwaku Kazuko','Miwaku Soshi','Hattori Shina'])assert.ok(kumoExpected.includes(name),name+' : camp Kumo');
  sort.value='score-desc';sort.change();

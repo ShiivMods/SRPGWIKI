@@ -1,0 +1,226 @@
+{
+  "scores": {
+    "Construction du personnage": 9.5,
+    "Cohérence psychologique": 9.4,
+    "Évolution idéologique": 9.1,
+    "Profondeur psychologique": 9.5,
+    "Qualité des relations": 9.5,
+    "Complexité morale": 9.6,
+    "Originalité": 9.4,
+    "Symbolisme": 9.6,
+    "Qualité d’écriture": 9,
+    "Intégration au lore": 9.4,
+    "Impact narratif": 9.1,
+    "Construction de l’arc narratif à ce jour": 9.3
+  },
+  "scoreProvenance": "Évaluation interprétative propre au parcours de Raiko ; le dernier critère n'exige pas de conclusion définitive.",
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'héritier indigne",
+      "period": "Vers l'an -14",
+      "description": "De l'enfance auprès de Chihiro à la rivalité autour de sa succession ; le commerce et la séduction deviennent des moyens d'émancipation.",
+      "rps": 5
+    },
+    {
+      "id": "II",
+      "label": "L'émissaire de l'ombre",
+      "period": "Vers l'an -14",
+      "description": "Mission officieuse vers Konoha, découverte de l'extérieur, mise à l'épreuve du talent d'acteur et retour sans succès.",
+      "rps": 4
+    },
+    {
+      "id": "III",
+      "label": "Le deuil et les premiers jeux de pouvoir",
+      "period": "Vers l'an -12",
+      "description": "Mort de Chihiro, attaque des Masques rouges, marchandage avec Hidemi et Shinichi, manipulation de Genichi et violence contre Yuna.",
+      "rps": 7
+    },
+    {
+      "id": "IV",
+      "label": "Le maître sans liberté",
+      "period": "Vers l'an -8",
+      "description": "Reconstruction après l'incendie, possession de Nowaki, rencontre de Kokujo, isolement et mort simulée.",
+      "rps": 4
+    },
+    {
+      "id": "V",
+      "label": "Le retour du Maître des Plaisirs",
+      "period": "Vers l'an -6",
+      "description": "Reprise du commerce, réhabilitation du Palais des Plaisirs, mécénat et retrouvailles douloureuses avec Nori.",
+      "rps": 5
+    },
+    {
+      "id": "VI",
+      "label": "Le prince marchand et la couronne",
+      "period": "Vers l'an -5",
+      "description": "Retour de Shizuka, mandat impérial, expansion des affaires, rapprochement avec Nori et confrontation aux nouvelles aspirations Miwaku.",
+      "rps": 8
+    },
+    {
+      "id": "VII",
+      "label": "L'équilibre menacé",
+      "period": "Vers l'an -5",
+      "description": "Réunion rompue par les oppositions internes, abandon provisoire du projet de conquête de la pègre et ultime demande de protection à Shizuka.",
+      "rps": 2
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Maîtrise des apparences": 8,
+        "Ressentiment": 8,
+        "Vulnérabilité affective": 8,
+        "Ambition": 8,
+        "Besoin de contrôle": 7
+      }
+    },
+    {
+      "era": "II",
+      "year": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Maîtrise des apparences": 8,
+        "Ressentiment": 7,
+        "Vulnérabilité affective": 6,
+        "Ambition": 8,
+        "Besoin de contrôle": 6
+      }
+    },
+    {
+      "era": "III",
+      "year": -12,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Maîtrise des apparences": 8,
+        "Ressentiment": 9,
+        "Vulnérabilité affective": 8,
+        "Ambition": 9,
+        "Besoin de contrôle": 9
+      }
+    },
+    {
+      "era": "IV",
+      "year": -8,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Maîtrise des apparences": 7,
+        "Ressentiment": 9,
+        "Vulnérabilité affective": 10,
+        "Ambition": 7,
+        "Besoin de contrôle": 8
+      }
+    },
+    {
+      "era": "V",
+      "year": -6,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Maîtrise des apparences": 9,
+        "Ressentiment": 8,
+        "Vulnérabilité affective": 9,
+        "Ambition": 9,
+        "Besoin de contrôle": 9
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Maîtrise des apparences": 9,
+        "Ressentiment": 8,
+        "Vulnérabilité affective": 8,
+        "Ambition": 10,
+        "Besoin de contrôle": 10
+      }
+    },
+    {
+      "era": "VII",
+      "year": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 9,
+        "Maîtrise des apparences": 8,
+        "Ressentiment": 9,
+        "Vulnérabilité affective": 10,
+        "Ambition": 9,
+        "Besoin de contrôle": 8
+      }
+    }
+  ],
+  "diagrams": {
+    "masques": {
+      "type": "compare",
+      "items": [
+        [
+          "Le fils",
+          "Recherche de reconnaissance maternelle"
+        ],
+        [
+          "Le serviteur",
+          "Déférence devant les Hattori"
+        ],
+        [
+          "Le marchand",
+          "Prestige, utilité et contrôle des ressources"
+        ],
+        [
+          "L'amant",
+          "Vulnérabilité face à Nori"
+        ]
+      ]
+    },
+    "equilibre": {
+      "type": "flow",
+      "items": [
+        [
+          "Ordre et progrès",
+          "Richesse, pouvoir, travail"
+        ],
+        [
+          "Tensions",
+          "Inégalités et frustrations"
+        ],
+        [
+          "Plaisirs",
+          "Espaces de satisfaction et commerce"
+        ],
+        [
+          "Régulation",
+          "Projet de maîtrise des marges par la couronne"
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Liberté revendiquée",
+          "Refus d'être un pion, mort simulée, désir de choisir"
+        ],
+        [
+          "Domination reproduite",
+          "Dépendance des employés, esclavage, utilisation de Genichi"
+        ],
+        [
+          "Reconnaissance recherchée",
+          "Chihiro, Masashi, Nori"
+        ],
+        [
+          "Reconnaissance refusée",
+          "Succession, opposition des Miwaku, audience finale"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,460 @@
+{
+  "links": [
+    {
+      "target": "miwaku-okasan",
+      "name": "Miwaku Okasan",
+      "importance": 10,
+      "description": "Chihiro, sa mère. Modèle artistique et diplomatique, source d'affection, de honte et de ressentiment ; sa mort libère les ambitions de Raiko sans interrompre sa quête de reconnaissance."
+    },
+    {
+      "target": "hattori-nori",
+      "name": "Hattori Nori",
+      "importance": 10,
+      "description": "Amant de longue date. Relation passionnelle, clandestine et douloureuse en raison de l'inégalité des statuts ; Nori promet finalement de le protéger et de le suivre."
+    },
+    {
+      "target": "miwaku-asae",
+      "name": "Miwaku Asae",
+      "importance": 9.6,
+      "description": "Héritière de Chihiro. Il cherche à la former et à l'utiliser, puis conteste sa légitimité ; leur rapport ne constitue pas un amour réciproque établi."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 9.5,
+      "description": "Modèle de puissance, donneur de mission et souverain dont il recherche la reconnaissance ; lui accorde une fonction économique et diplomatique mais refuse une réforme clanique."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 9.5,
+      "description": "Connue depuis l'enfance, refuse son projet éducatif autour de Rin puis son appel à la protection. Le retour de l'impératrice est une occasion et une menace."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 9.1,
+      "description": "Agent de Hidemi, utilisé comme arme et chargé de la mission contre Yuna. Raiko envisage de l'employer de nouveau après le retour de Shizuka."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9,
+      "description": "Interlocutrice qui comprend la blessure de Raiko tout en refusant de se soumettre à son influence."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 8.8,
+      "description": "Intendante qui rejette son projet d'autonomie et critique son ambition personnelle."
+    },
+    {
+      "target": "la-pretresse",
+      "name": "La Prêtresse",
+      "importance": 8.8,
+      "description": "Figure dont Raiko redoute l'influence auprès de Shizuka. Elle juge sa manipulation utile mais refuse une protection sans condition et intervient sur Nori."
+    },
+    {
+      "target": "kaguya-nowaki",
+      "name": "Kaguya Nowaki",
+      "importance": 8.5,
+      "description": "Gladiateur attribué à Raiko ; reçoit nourriture et promesses de soutien sans être affranchi."
+    },
+    {
+      "target": "miwaku-yuna",
+      "name": "Miwaku Yuna",
+      "importance": 8.5,
+      "description": "Employée qui quitte son établissement avec Fumi ; Raiko commande son élimination."
+    },
+    {
+      "target": "miwaku-jun",
+      "name": "Miwaku Jun",
+      "importance": 8.2,
+      "description": "Recrutée dans sa maison de plaisirs ; chargée de protéger Asae et agressée par Genichi."
+    },
+    {
+      "target": "hattori-fumi",
+      "name": "Hattori Fumi",
+      "importance": 7.8,
+      "description": "Conteste les pratiques de Raiko et soustrait Yuna à son établissement."
+    },
+    {
+      "target": "hattori-kuraso",
+      "name": "Hattori Kuraso",
+      "importance": 8.5,
+      "description": "Frère adoptif de Nori ; cède l'essentiel de ses bars à Raiko contre des renseignements."
+    },
+    {
+      "target": "hattori-riku",
+      "name": "Hattori Riku",
+      "importance": 8,
+      "description": "Artiste de Groove Heaven soutenue par Raiko, qui encourage ses projets et finance le spectacle du Palais."
+    },
+    {
+      "target": "hattori-reika",
+      "name": "Hattori Reika",
+      "importance": 7.5,
+      "description": "Interlocutrice intéressée par les services personnalisés du Palais des Plaisirs."
+    },
+    {
+      "target": "hattori-reiko",
+      "name": "Hattori Reiko",
+      "importance": 7.4,
+      "description": "Conseiller sur la relation avec Nowaki et le statut des captifs."
+    },
+    {
+      "target": "hattori-kokujo",
+      "name": "Hattori Kokujo",
+      "importance": 7.7,
+      "description": "Conteste les inégalités entre clans ; Raiko lui confie sa solitude et lui propose d'entraîner Nowaki."
+    },
+    {
+      "target": "shinayaka-ayaki",
+      "name": "Shinayaka Ayaki",
+      "importance": 7.8,
+      "description": "Moine qui veut fermer son établissement ; Raiko oppose ses droits et la hiérarchie à son intervention."
+    },
+    {
+      "target": "miwaku-azamuku",
+      "name": "Miwaku Azamuku",
+      "importance": 8.7,
+      "description": "Propose d'abord ses services, puis conteste l'entreprise de Raiko et quitte l'assemblée."
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa",
+      "importance": 8.3,
+      "description": "Candidat au recrutement, puis opposant au projet de concentration de la pègre."
+    },
+    {
+      "target": "miwaku-soshi",
+      "name": "Miwaku Soshi",
+      "importance": 8,
+      "description": "Connaît le milieu clandestin ; refuse son projet et suit Azamuku."
+    },
+    {
+      "target": "miwaku-kagero",
+      "name": "Miwaku Kagero",
+      "importance": 7.8,
+      "description": "Médecin et artiste humiliée par Nori pendant la réunion ; refuse la situation créée par Raiko."
+    },
+    {
+      "target": "miwaku-iwata",
+      "name": "Miwaku Iwata",
+      "importance": 6.4,
+      "description": "Participe à la réunion puis quitte les lieux ; ses intentions dépassant cette réaction restent inconnues."
+    },
+    {
+      "target": "hattori-ryu",
+      "name": "Hattori Ryu",
+      "importance": 7.5,
+      "description": "Reste à la réunion et propose une protection, tout en questionnant le contrôle de Raiko."
+    },
+    {
+      "target": "hattori-shinichi",
+      "name": "Hattori Shinichi",
+      "importance": 7.4,
+      "description": "Main du Raikage, interlocuteur dans la crise des Masques rouges."
+    },
+    {
+      "target": "hattori-kazuna",
+      "name": "Hattori Kazuna",
+      "importance": 7.8,
+      "description": "Participe à l'approche des rebelles et à leur mise à l'épreuve de ses pouvoirs ; Raiko observe ensuite sa soumission à Shizuka."
+    },
+    {
+      "target": "hattori-misao",
+      "name": "Hattori Misao",
+      "importance": 5.5,
+      "description": "Responsable de l'escorte de Chihiro et Asae ; Raiko reçoit une mission séparée."
+    },
+    {
+      "target": "kitto-shinji",
+      "name": "Kitto Shinji",
+      "importance": 5.3,
+      "description": "Porte secours à Raiko sans connaître son identité réelle."
+    },
+    {
+      "target": "uzumaki-kazami",
+      "name": "Uzumaki Kazami",
+      "importance": 5.6,
+      "description": "Soigne sa blessure et se méfie du récit de brigands."
+    },
+    {
+      "target": "hattori-baoru",
+      "name": "Hattori Baoru",
+      "importance": 8.1,
+      "description": "Ami de longue date et fournisseur exclusif d'opium de sa première maison ; manifeste un chagrin sincère devant le faux décès. Sa connaissance du stratagème et leurs rapports ultérieurs demeurent inconnus."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille",
+      "targets": [
+        "miwaku-okasan"
+      ]
+    },
+    {
+      "label": "Amour",
+      "targets": [
+        "hattori-nori"
+      ]
+    },
+    {
+      "label": "Influence / rivalité",
+      "targets": [
+        "miwaku-asae"
+      ]
+    },
+    {
+      "label": "Ancien Empire Hattori",
+      "targets": [
+        "hattori-masashi",
+        "hattori-shizuka",
+        "hattori-hidemi",
+        "hattori-reiko",
+        "hattori-ryu",
+        "hattori-shinichi",
+        "hattori-misao"
+      ]
+    },
+    {
+      "label": "Instrumentalisation",
+      "targets": [
+        "miwaku-genichi"
+      ]
+    },
+    {
+      "label": "Influence / miroir",
+      "targets": [
+        "miwaku-kazuko"
+      ]
+    },
+    {
+      "label": "Antagonisme",
+      "targets": [
+        "la-pretresse",
+        "hattori-fumi",
+        "shinayaka-ayaki"
+      ]
+    },
+    {
+      "label": "Domination / protection",
+      "targets": [
+        "kaguya-nowaki",
+        "miwaku-jun"
+      ]
+    },
+    {
+      "label": "Domination / représailles",
+      "targets": [
+        "miwaku-yuna"
+      ]
+    },
+    {
+      "label": "Affaires",
+      "targets": [
+        "hattori-kuraso",
+        "hattori-reika",
+        "hattori-baoru"
+      ]
+    },
+    {
+      "label": "Affaires / arts",
+      "targets": [
+        "hattori-riku"
+      ]
+    },
+    {
+      "label": "Compagnonnage",
+      "targets": [
+        "hattori-kokujo"
+      ]
+    },
+    {
+      "label": "Opposition Miwaku",
+      "targets": [
+        "miwaku-azamuku",
+        "miwaku-nobuhisa",
+        "miwaku-soshi",
+        "miwaku-kagero",
+        "miwaku-iwata"
+      ]
+    },
+    {
+      "label": "Masques rouges",
+      "targets": [
+        "hattori-kazuna"
+      ]
+    },
+    {
+      "label": "Mission à Konoha",
+      "targets": [
+        "kitto-shinji",
+        "uzumaki-kazami"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Miwaku Okasan": 10,
+        "Miwaku Asae": 9.2,
+        "Hattori Masashi": 8.7,
+        "Hattori Shizuka": 8.8,
+        "Miwaku Jun": 7.6
+      }
+    },
+    {
+      "era": "II",
+      "year": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Miwaku Okasan": 10,
+        "Hattori Masashi": 9.2,
+        "Miwaku Asae": 9.2,
+        "Hattori Misao": 5.5
+      }
+    },
+    {
+      "era": "III",
+      "year": -12,
+      "dateStatus": "probable",
+      "values": {
+        "Miwaku Okasan": 10,
+        "Miwaku Genichi": 9.1,
+        "Miwaku Yuna": 8.5,
+        "Hattori Hidemi": 8.8,
+        "Hattori Shizuka": 8.8,
+        "Miwaku Jun": 8.2
+      }
+    },
+    {
+      "era": "IV",
+      "year": -8,
+      "dateStatus": "probable",
+      "values": {
+        "Kaguya Nowaki": 8.5,
+        "Hattori Kokujo": 7.7,
+        "Hattori Reiko": 7.4,
+        "Hattori Nori": 9.4,
+        "Miwaku Okasan": 9.8,
+        "Hattori Baoru": 8.1
+      }
+    },
+    {
+      "era": "V",
+      "year": -6,
+      "dateStatus": "probable",
+      "values": {
+        "Hattori Nori": 9.8,
+        "Hattori Riku": 8,
+        "Hattori Reika": 7.5,
+        "Shinayaka Ayaki": 7.8
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Hattori Nori": 10,
+        "Hattori Masashi": 9.5,
+        "Miwaku Asae": 9.6,
+        "Miwaku Kazuko": 9,
+        "Hattori Kuraso": 8.5,
+        "Hattori Shizuka": 9.2,
+        "Miwaku Okasan": 10
+      }
+    },
+    {
+      "era": "VII",
+      "year": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Hattori Nori": 10,
+        "Hattori Shizuka": 9.5,
+        "La Prêtresse": 8.8,
+        "Miwaku Azamuku": 8.7,
+        "Miwaku Nobuhisa": 8.3,
+        "Miwaku Soshi": 8,
+        "Hattori Ryu": 7.5
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "miwaku-okasan",
+      "label": "Chihiro",
+      "category": "Fondateur",
+      "x": 310,
+      "y": 80
+    },
+    {
+      "target": "hattori-nori",
+      "label": "Nori",
+      "category": "Affectif",
+      "x": 436,
+      "y": 122
+    },
+    {
+      "target": "miwaku-asae",
+      "label": "Asae",
+      "category": "Antagonisme",
+      "x": 514,
+      "y": 232
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Idéologique",
+      "x": 514,
+      "y": 368
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Antagonisme",
+      "x": 436,
+      "y": 478
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Compagnonnage",
+      "x": 310,
+      "y": 520
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Idéologique",
+      "x": 184,
+      "y": 478
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Antagonisme",
+      "x": 106,
+      "y": 368
+    },
+    {
+      "target": "la-pretresse",
+      "label": "Prêtresse",
+      "category": "Antagonisme",
+      "x": 106,
+      "y": 232
+    },
+    {
+      "target": "kaguya-nowaki",
+      "label": "Nowaki",
+      "category": "Compagnonnage",
+      "x": 184,
+      "y": 122
+    }
+  ]
+}

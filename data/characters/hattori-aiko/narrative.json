@@ -1,0 +1,124 @@
+{
+  "scores": {
+    "Construction du personnage": 8.4,
+    "Cohérence psychologique": 8.7,
+    "Évolution idéologique": 7.8,
+    "Profondeur psychologique": 8.6,
+    "Qualité des relations": 8.6,
+    "Complexité morale": 8.5,
+    "Originalité": 8.2,
+    "Symbolisme": 8.1,
+    "Qualité d’écriture": 7.2,
+    "Intégration au lore": 8.4,
+    "Impact narratif": 7.8,
+    "Construction de l’arc narratif à ce jour": 8.4
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Deux visages pour une même prison",
+      "period": "Vers les ans -14 à -13",
+      "description": "L'éducation Hattori, la relation avec Ashura et la double vie d'Aïko. Shina et le sabre font apparaître une autre possibilité d'existence.",
+      "rps": 3
+    },
+    {
+      "id": "II",
+      "label": "L'arrestation comme ouverture",
+      "period": "Vers l'an -4",
+      "description": "L'arrestation d'Ashura déclenche une émancipation ambivalente : excès, refus de sa libération et engagement auprès de Kazuko.",
+      "rps": 5
+    },
+    {
+      "id": "III",
+      "label": "Une liberté à l'épreuve du service",
+      "period": "Vers les ans -1 à 0",
+      "description": "Après trois ans d'abstinence déclarée, Aïko accompagne l'Okasan en mission. Son progrès personnel ne supprime pas sa morgue clanique.",
+      "rps": 2
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Ambition": 8,
+        "Autonomie": 4,
+        "Maîtrise de soi": 4,
+        "Rancœur": 6,
+        "Dépendance à Ashura": 9,
+        "Confiance en Kazuko": 0
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -4,
+      "dateStatus": "probable",
+      "values": {
+        "Ambition": 9,
+        "Autonomie": 8,
+        "Maîtrise de soi": 5,
+        "Rancœur": 9,
+        "Dépendance à Ashura": 5,
+        "Confiance en Kazuko": 8
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Ambition": 9,
+        "Autonomie": 9,
+        "Maîtrise de soi": 7,
+        "Rancœur": 8,
+        "Dépendance à Ashura": 2,
+        "Confiance en Kazuko": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "liberte": {
+      "type": "flow",
+      "items": [
+        [
+          "Double prison",
+          "Exclusion du foyer, dépendance puis excès."
+        ],
+        [
+          "Arrestation",
+          "La cage d'Ashura ouvre une possibilité."
+        ],
+        [
+          "Choix",
+          "Refus de sa libération, lien avec Kazuko."
+        ],
+        [
+          "Service",
+          "Abstinence déclarée et mission diplomatique."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Liberté personnelle",
+          "Refus du conditionnement et autonomie."
+        ],
+        [
+          "Ordre impérial",
+          "Conquête du Yuukan, sévérité envers Kohana."
+        ],
+        [
+          "Compassion",
+          "Shina et les enfants Miwaku."
+        ],
+        [
+          "Préjugés",
+          "Mépris envers Genichi et Konoha."
+        ]
+      ]
+    }
+  }
+}

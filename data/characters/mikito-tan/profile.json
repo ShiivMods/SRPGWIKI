@@ -10,7 +10,7 @@
   "weight": "65 kg",
   "clan": "Non renseigné sous cette identité",
   "affiliation": "Empire",
-  "postKakuseiCamp": "Empire",
+  "postKakuseiCamp": "Empire Teikoku",
   "role": "Ancienne magistrate, ministre des Sciences",
   "status": "review",
   "rpsStudied": 5,
@@ -34,5 +34,6 @@
       "Matériel",
       "Aiguilles fournies par Kyoko (supervision de l'emploi), lance-fusée impérial. Aucun pouvoir de fabrication ou de sensorialité déduit."
     ]
-  ]
+  ],
+  "preKakuseiCamp": "Inconnu"
 }

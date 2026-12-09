@@ -8,7 +8,7 @@
   "weight": "59 kg",
   "clan": "Hattori",
   "affiliation": "Kumo · Royaume Hattori",
-  "postKakuseiCamp": "Kumo",
+  "postKakuseiCamp": "Royaume Hattori",
   "role": "Diplomate, kunoïchi expérimentée, garde personnelle de la Reine",
   "status": "review",
   "rpsStudied": 21,
@@ -40,5 +40,6 @@
       "Diplomatie",
       "Négociation, analyse des documents, codes Hattori, kirijin et Kemuri."
     ]
-  ]
+  ],
+  "preKakuseiCamp": "Kumo"
 }

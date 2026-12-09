@@ -146,7 +146,7 @@ Par l'intermédiaire de Seishiro et sous surveillance, Kazuko retrouve sa sœur.
 
 #### La clé d'or et l'affaiblissement
 
-Au cours d'une nuit passée à Konoha, Kazuko rencontre notamment Miwaku Kaori, Kenshin et Utsuro. Une nouvelle vision l'amène à proposer de partager directement ce qu'elle a perçu, une explication ordinaire lui paraissant trop longue face à l'urgence. Elle aperçoit des figures dont elle ne comprend pas précisément le rôle. La possibilité de transmettre une vision ne lui donne pas pour autant la maîtrise de sa signification.
+Au cours d'une nuit passée à Konoha, Kazuko échange avec Kenshin et reçoit l'assistance des ANBU, dont Utsuro. Miwaku Kaori tente de rejoindre l'Okasan sous une autre apparence, mais un garde lui refuse l'accès sans autorisation écrite ; la rencontre directe n'a pas lieu. Une nouvelle vision l'amène à proposer de partager directement ce qu'elle a perçu, une explication ordinaire lui paraissant trop longue face à l'urgence. Elle aperçoit des figures dont elle ne comprend pas précisément le rôle. La possibilité de transmettre une vision ne lui donne pas pour autant la maîtrise de sa signification.
 
 Prise en charge à l'hôpital sous escorte des ANBU, elle reçoit la visite de Nami. La nourriture et leurs échanges sur leurs responsabilités respectives permettent d'établir une certaine proximité. Kazuko lui confie les avertissements qui l'inquiètent, et la Kitto souhaite retourner auprès de son clan. [Une nuit à Konoha [OUVERT]](#rp-3332) [Une nuit très agitée... [LIBRE]](#rp-3344)
 
@@ -291,7 +291,7 @@ Après le Kakusei, elle ne cherche pas simplement à reprendre sa fonction : ell
 
 **Miwaku Azamuku.** Échange sur les conditions de vie et la protection de Kohana.
 
-**Miwaku Kaori.** Rencontre à Konoha lors des visions.
+**Miwaku Kaori.** Mère biologique, espionne qui cherche à la protéger et la considère comme porteuse de lumière. Kaori tente de la rejoindre à Konoha sans parvenir à entrer dans sa chambre. Ses révélations ultérieures à Hegi montrent qu'elle affirme avoir conditionné Kazuko durant l'enfance et souhaite la préserver de Kohana. [Une nuit à Konoha](#rp-3332)
 
 ### Empire Hattori et royaume de Kumo
 

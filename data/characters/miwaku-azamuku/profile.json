@@ -1,0 +1,45 @@
+{
+  "id": "miwaku-azamuku",
+  "name": "Miwaku Azamuku",
+  "aliases": [
+    "Sujet numéro 4",
+    "Valek"
+  ],
+  "sex": "Masculin",
+  "age": "38 ans (au décès)",
+  "height": "179 cm",
+  "weight": "71 kg",
+  "clan": "Miwaku",
+  "affiliation": "Kumo · Empire Hattori · Déserteur",
+  "postKakuseiCamp": "Inconnu",
+  "affiliationNote": "Espion de l'ancien Empire Hattori ; abandon du bandeau de Kumo à Matsumoto.",
+  "role": "Espion, agent du renseignement",
+  "lifeStatus": "Décédé ; mort racontée par Akuma à Matsumoto.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 37,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1075/Miwaku_Azamuku",
+  "capabilities": [
+    [
+      "Genjutsu",
+      "Manipulation des perceptions, de la mémoire et de l'environnement illusoire."
+    ],
+    [
+      "Bakuton",
+      "Argile animée, clones, montures aériennes et puissance destructrice."
+    ],
+    [
+      "Futon et Taijutsu",
+      "Mobilité, repousser un adversaire et défense rapprochée."
+    ],
+    [
+      "Renseignement",
+      "Infiltration, observation, recrutement, transmission des compétences."
+    ],
+    [
+      "Limites",
+      "Ne se présente pas comme senseur ; vulnérable au Fuinjutsu d'Akuma."
+    ]
+  ],
+  "preKakuseiCamp": "Nukenin"
+}

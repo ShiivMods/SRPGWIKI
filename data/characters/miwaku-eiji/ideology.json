@@ -1,0 +1,30 @@
+{
+  "current": {
+    "Humanisme": 7,
+    "Liberté": 6,
+    "Ordre": 6,
+    "Loyauté": 6,
+    "Pragmatisme": 9,
+    "Radicalisme": 4,
+    "Transcendance": 2,
+    "Collectivisme": 7
+  },
+  "currentYear": 0,
+  "timeline": [
+    {
+      "era": "I",
+      "year": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Humanisme": 7,
+        "Liberté": 6,
+        "Ordre": 6,
+        "Loyauté": 6,
+        "Pragmatisme": 9,
+        "Radicalisme": 4,
+        "Transcendance": 2,
+        "Collectivisme": 7
+      }
+    }
+  ]
+}

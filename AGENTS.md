@@ -40,6 +40,13 @@ La note moyenne reste visible en haut de la fiche, l'évaluation détaillée en 
 - Maintenir les courbes psychologiques, schémas, répartition des RP et graphiques idéologiques. Huit axes sur 10 : humanisme, liberté, ordre, loyauté, pragmatisme, radicalisme, transcendance, collectivisme. Les scores sont des interprétations argumentées, pas des faits objectifs.
 - Distinguer strictement l'Empire Hattori (ou Empire Kumojin), puissance shinobi pré-Kakusei, et l'Empire de Teikoku fondé par Borodari après le Kakusei à partir de la population civile. Après le Kakusei, Kumo est un royaume, pas un empire. Une relation diplomatique, une dépendance ou une coopération ne constitue pas un ralliement à Teikoku. Aucune affiliation post-Kakusei ne doit être déduite automatiquement d'une affiliation passée ; préciser l'entité et la période dans les groupes relationnels, les profils et les récits.
 
+## 4 bis. Appartenances normalisées (obligatoire pour tous les personnages)
+- Pré-Kakusei : Konoha, Kiri, Kumo, Nukenin, Civil, Rihatsu, Inconnu. Valeurs exactes, aucune autre catégorie. Utiliser la dernière appartenance pré-Kakusei attestée ; conserver les transitions antérieures dans la biographie et les données historiques.
+- Post-Kakusei : Empire Teikoku, Rebellion, Royaume Hattori, Indépendant, Inconnu. Valeurs exactes. Inconnu correspond à une appartenance non renseignée, y compris si aucun devenir post-Kakusei n'est attesté.
+- Renseigner explicitement `preKakuseiCamp` et `postKakuseiCamp` dans chaque profil principal ou secondaire. Ne jamais déduire une affiliation politique du clan, du nom, d'une captivité, d'une mission ou d'une ancienne allégeance. Si une appartenance n'est pas renseignée, utiliser explicitement Inconnu pour la période concernée. Une valeur absente, null ou hors liste bloque la validation.
+- Affichage uniforme : une seule ligne Appartenance avec les deux valeurs dans l'ordre chronologique, sans répéter les mentions Pré-Kakusei et Post-Kakusei. Le catalogue filtre par appartenance politique et non par clan. Les anciennes chaînes d'affiliation et les nuances du parcours restent conservées dans les sources et les biographies.
+- Ne pas confondre Kumo avant le Kakusei et Royaume Hattori après celui-ci, ni l'ancien Empire Hattori avec Empire Teikoku. Un civil autonome après le Kakusei peut être classé Indépendant si son autonomie est attestée ; sinon Inconnu.
+
 ## 5. Évaluation narrative
 Utiliser exactement les douze clés de narrative.json :
 - Construction du personnage
@@ -72,7 +79,8 @@ Notes sur 10, moyenne arithmétique non pondérée sur douze, arrondie au dixiè
 - [ ] Aucune méthodologie, note de relecture, indication de JSON/export/HRP ou métadonnée technique dans les pages publiques, y compris les encadrés d'identité, les ères et leurs descriptions. Conserver les incertitudes diégétiques, capacités et références RP ; déplacer les notes de travail vers docs/.
 - [ ] Profil, références, coverage, narrative, ideology, relations et encyclopédie cohérents entre eux.
 - [ ] Ères, années, graphiques et scores contrôlés ; douze justifications individuelles.
-- [ ] Identités, liens, avatars, relations et camps vérifiés.
+- [ ] Identités, liens, avatars et relations vérifiés.
+- [ ] Appartenances pré et post-Kakusei renseignées et attestées pour chaque personnage principal et secondaire ; valeurs conformes aux listes de la section 4 bis, ordre chronologique respecté, absence d'inférence fondée uniquement sur le clan. Inconnu admis pour les deux périodes lorsqu'aucune appartenance n'est renseignée. Toute valeur absente, null ou hors liste bloque la validation. Ne pas approuver la mise en ligne d'une nouvelle fiche ou d'une fiche corrigée tant que ces deux champs ne sont pas conformes ; inscrire les cas historiques non résolus parmi les anomalies bloquant la validation éditoriale de la mise en ligne.
 - [ ] Comparaison qualitative avec une fiche originale validée, pas seulement validation de schéma.
 - [ ] npm run build, npm test et npm run techniques:test exécutés ; contrôler les pages générées et les régressions visuelles sur les fonctionnalités touchées.
 - [ ] Diff relu : aucune suppression injustifiée, aucune modification hors périmètre, aucune donnée privée ou session d'authentification publiée.

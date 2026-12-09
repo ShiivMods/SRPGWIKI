@@ -1,0 +1,168 @@
+{
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9,
+    "Évolution idéologique": 9.3,
+    "Profondeur psychologique": 9.3,
+    "Qualité des relations": 9.4,
+    "Complexité morale": 9.6,
+    "Originalité": 9.5,
+    "Symbolisme": 9.7,
+    "Qualité d’écriture": 8.5,
+    "Intégration au lore": 9.5,
+    "Impact narratif": 9,
+    "Construction de l’arc narratif à ce jour": 9.3
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Naître sans exister",
+      "period": "Vers les ans -45 à -30",
+      "description": "Le récit présente d'abord une conscience qui ne possède ni nom ni place reconnue. L'enfant grandit dans la précarité des quartiers Miwaku ; sa fascination pour le papillon lui offre un premier moyen de penser la liberté et la continuité d'une existence que personne ne semble reconnaître.",
+      "rps": 2
+    },
+    {
+      "id": "II",
+      "label": "Hanako, l'apprentissage de l'effacement",
+      "period": "Vers les ans -30 à -28",
+      "description": "Le sauvetage de l'adolescente par un Hattori change sa condition matérielle sans lui offrir une véritable autonomie. Les exercices de son mentor et l'enseignement des femmes du clan lui donnent des moyens d'action, mais aussi des habitudes d'obéissance et de dissimulation qui la suivront pendant des décennies.",
+      "rps": 5
+    },
+    {
+      "id": "III",
+      "label": "Le papillon aux multiples vies",
+      "period": "Vers les ans -4 à -2",
+      "description": "Kaori apparaît ensuite comme une espionne chevronnée. La métamorphose lui permet de travailler entre Kumo et Konoha, de faire circuler des informations et de survivre à la disparition de ses identités successives. Ses anciennes relations deviennent aussi des risques : elle ne peut renouer avec elles sans menacer sa couverture.",
+      "rps": 3
+    },
+    {
+      "id": "IV",
+      "label": "La chute des couvertures",
+      "period": "Autour de l'an 0",
+      "description": "Deux opérations parallèles font converger la famille de Kaori et les enjeux politiques de Konoha. Elle cherche à atteindre l'Okasan, puis accompagne Genichi jusqu'au bureau de Kimino. Son accès aux institutions ne garantit ni la réussite de ses missions ni sa propre sécurité.",
+      "rps": 2
+    },
+    {
+      "id": "V",
+      "label": "La vérité derrière les barreaux",
+      "period": "À la suite de la disparition de Kimino, autour de l'an 0",
+      "description": "La captivité prive l'espionne de sa mobilité et l'oblige à s'exprimer à visage découvert. Son ancien compagnon, sa seconde fille et la San'yo Hegi confrontent son désir de protéger le monde aux conséquences de ses mensonges. Le récit devient celui d'une transmission, mais la confiance et la paix qu'elle cherche demeurent profondément fragiles.",
+      "rps": 2
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -30,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 10,
+        "Autonomie": 2,
+        "Dissimulation": 2,
+        "Attachement familial": 8,
+        "Fatalisme": 6,
+        "Fatigue": 4
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -28,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 10,
+        "Autonomie": 3,
+        "Dissimulation": 6,
+        "Attachement familial": 4,
+        "Fatalisme": 7,
+        "Fatigue": 8
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -2,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 5,
+        "Autonomie": 7,
+        "Dissimulation": 10,
+        "Attachement familial": 8,
+        "Fatalisme": 7,
+        "Fatigue": 5
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 6,
+        "Autonomie": 5,
+        "Dissimulation": 8,
+        "Attachement familial": 9,
+        "Fatalisme": 8,
+        "Fatigue": 7
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Besoin de reconnaissance": 7,
+        "Autonomie": 3,
+        "Dissimulation": 4,
+        "Attachement familial": 10,
+        "Fatalisme": 9,
+        "Fatigue": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "papillon": {
+      "type": "flow",
+      "items": [
+        [
+          "Sans nom",
+          "Enfance et désir d'exister."
+        ],
+        [
+          "Hanako / Kitanai",
+          "Formation, noms imposés et sourire."
+        ],
+        [
+          "Les couvertures",
+          "Métamorphose, mission, vies successives."
+        ],
+        [
+          "La cage",
+          "Révélation familiale et perte de liberté."
+        ],
+        [
+          "La lumière",
+          "Confession, transmission et espoir incertain."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Liberté",
+          "Papillon, transformation et mobilité."
+        ],
+        [
+          "Dépendance",
+          "Mentor, serments, visions et destin."
+        ],
+        [
+          "Paix",
+          "Protection des populations et des proches."
+        ],
+        [
+          "Sacrifice",
+          "Mensonge, conditionnement et jugement de Kohana."
+        ]
+      ]
+    }
+  }
+}

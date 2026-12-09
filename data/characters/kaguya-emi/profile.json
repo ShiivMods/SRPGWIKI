@@ -24,5 +24,7 @@
       "Particularité physique",
       "Avant le Kakusei : chaleur corporelle anormalement élevée, contacts parfois brûlants. Après le Kakusei : sa peau ne brûle plus constamment ; la disparition permanente de toute contrainte thermique n'est pas établie. (Sombre Présage, an 8.)"
     ]
-  ]
+  ],
+  "preKakuseiCamp": "Nukenin",
+  "postKakuseiCamp": "Indépendant"
 }

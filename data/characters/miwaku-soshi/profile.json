@@ -13,7 +13,7 @@
   "clan": "Miwaku",
   "affiliation": "Kumo · Équipe clandestine · Clan Miwaku · Royaume de Kumo",
   "affiliationNote": "Empire Hattori avant le Kakusei, royaume de Kumo ensuite. S'oppose à l'appropriation par Teikoku d'une capacité susceptible de menacer le royaume.",
-  "postKakuseiCamp": "Kumo",
+  "postKakuseiCamp": "Royaume Hattori",
   "role": "Ninja intermédiaire, ancienne agente clandestine et Caméléon de Kumo",
   "lifeStatus": "Vivante, malade lors de son voyage avec Kazuko",
   "nindo": "Non renseigné",
@@ -61,5 +61,6 @@
       "Séquelles corporelles et mémorielles",
       "Stérilisation forcée par Kumo, faux souvenirs implantés, souvenirs authentiques bloqués et émotions inhibées par des sceaux d'Usagi, explicités dans Sans racines. Aucune guérison complète n'est attestée."
     ]
-  ]
+  ],
+  "preKakuseiCamp": "Kumo"
 }
