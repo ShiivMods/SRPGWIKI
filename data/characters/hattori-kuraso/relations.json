@@ -1,0 +1,311 @@
+{
+  "links": [
+    {
+      "target": "hattori-nori",
+      "name": "Hattori Nori",
+      "importance": 10,
+      "description": "Frère de cœur, sauveur, compagnon de dojo, rival et complice. Il donne à Kuraso un foyer, une instruction et un modèle d'émulation. Leur solidarité peut cependant les conduire à couvrir des actes dangereux."
+    },
+    {
+      "target": "maitre-gouken",
+      "name": "Maître d'arts martiaux",
+      "importance": 9,
+      "description": "Formateur non nommé, transmet la discipline, la défense et la sagesse ; le jugement moral de Kuraso demeure en retrait de son progrès physique."
+    },
+    {
+      "target": "pere-de-kuraso",
+      "name": "Père de Kuraso",
+      "importance": 9,
+      "description": "Maltraitance, exclusion et culpabilisation concernant la mort maternelle. Kuraso affirme l'avoir tué ; l'acte n'est pas directement raconté dans ces sujets. Sa voix revient pendant l'errance blessée."
+    },
+    {
+      "target": "grand-pere-de-kuraso",
+      "name": "Grand-père de Kuraso",
+      "importance": 8.5,
+      "description": "Figure positive revendiquée, homme juste et adorateur de Yamada ; Kuraso invoque la promesse de fidélité à Kumo."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 9.7,
+      "description": "Modèle de puissance et d'expérience, partenaire de mission puis interlocuteur idéologique. La compassion initiale ne survit pas à leur désaccord sur le devoir ; Genichi le blesse et l'abandonne."
+    },
+    {
+      "target": "miwaku-kohana",
+      "name": "Miwaku Kohana",
+      "importance": 8.8,
+      "description": "Il lui propose un emploi et un apprentissage, puis lui offre un logement avec sa sœur. Elle voit en lui une figure paternelle ; aucun lien de filiation officiel."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 8.5,
+      "description": "Leur rencontre transforme le projet d'embauche en intervention contre la précarité et les contraintes du clan. Elle lui exprime sa reconnaissance et accepte une couverture professionnelle."
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 7.5,
+      "description": "Compagnon de Nori et interlocuteur commercial ; reprend la gestion des bars. Kuraso critique par ailleurs son rôle dans le maintien de la précarité Miwaku."
+    },
+    {
+      "target": "hattori-yuhei",
+      "name": "Hattori Yūhei",
+      "importance": 7.5,
+      "description": "Client devenu interlocuteur apprécié, dont le calme contraste avec sa violence et lui inspire du respect."
+    },
+    {
+      "target": "hattori-reika",
+      "name": "Hattori Reika",
+      "importance": 8,
+      "description": "Intimité et intérêt affectif qui donnent à Kuraso une raison personnelle de revenir ; statut du couple non établi."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 7.5,
+      "description": "L'impératrice lui offre sa mission vers Suna. Son service donne une direction à sa recherche de changement."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 6.5,
+      "description": "Raikage respecté mais critiqué pour le relâchement du gouvernement et les conditions du village ; pas de relation personnelle durable démontrée."
+    },
+    {
+      "target": "kuromoku-kalia",
+      "name": "Kuromoku Kalia",
+      "importance": 8.4,
+      "description": "Sauveteuse utilisant le Mokuton, recueille sa lettre avec le vieillard puis organise sa remise aux proches. Il la remercie et cherche à protéger sa fuite."
+    },
+    {
+      "target": "tanuki-rakun",
+      "name": "Tanuki Rakun",
+      "importance": 7.6,
+      "description": "Méfiance et insultes réciproques, puis reconnaissance de la dette liée au sacrifice de Kuraso."
+    },
+    {
+      "target": "vieillard-de-la-ferme",
+      "name": "Vieillard de la ferme",
+      "importance": 7,
+      "description": "Offre un refuge et transmet sa lettre à Kalia. Kuraso refuse qu'il sacrifie sa vie pour lui."
+    },
+    {
+      "target": "red-monkey",
+      "name": "Red Monkey",
+      "importance": 6.8,
+      "description": "Déserteur dont le passé avec Genichi provoque une confrontation et catalyse indirectement la rupture des deux partenaires."
+    },
+    {
+      "target": "sekken-ran",
+      "name": "Sekken Ran",
+      "importance": 5.5,
+      "description": "Rencontre en route vers Suna ; sa provocation suscite une attaque de Kuraso, stoppée par Genichi."
+    },
+    {
+      "target": "minashigo-hakai",
+      "name": "Minashigo Hakai",
+      "importance": 4.8,
+      "description": "Interlocuteur dans les marécages ; Kuraso reste méfiant même lorsqu'il coopère."
+    },
+    {
+      "target": "gaikotsu-rei",
+      "name": "Gaikotsu Rei",
+      "importance": 4.8,
+      "description": "Présence dans la confrontation des marécages, sans lien durable établi."
+    },
+    {
+      "target": "hattori-riku",
+      "name": "Hattori Riku",
+      "importance": 4.8,
+      "description": "Univers musical qui permet à Kuraso d'échapper brièvement à son image de brute."
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa",
+      "importance": 4.5,
+      "description": "Présent dans les interactions de bar ; la bienveillance autour de ses excès ne constitue pas une amitié durable attestée."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille et formation",
+      "targets": [
+        "hattori-nori",
+        "maitre-gouken",
+        "pere-de-kuraso",
+        "grand-pere-de-kuraso"
+      ]
+    },
+    {
+      "label": "Kumo et les cartels",
+      "targets": [
+        "miwaku-genichi",
+        "miwaku-kohana",
+        "miwaku-kazuko",
+        "miwaku-raiko",
+        "hattori-yuhei",
+        "hattori-reika",
+        "hattori-shizuka",
+        "hattori-masashi"
+      ]
+    },
+    {
+      "label": "Rencontres et mission",
+      "targets": [
+        "kuromoku-kalia",
+        "tanuki-rakun",
+        "vieillard-de-la-ferme",
+        "red-monkey",
+        "sekken-ran",
+        "minashigo-hakai",
+        "gaikotsu-rei",
+        "hattori-riku",
+        "miwaku-nobuhisa"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "values": {
+        "Hattori Nori": 10,
+        "Maître d'arts martiaux": 9,
+        "Père de Kuraso": 9
+      }
+    },
+    {
+      "era": "II",
+      "values": {
+        "Hattori Nori": 10,
+        "Père de Kuraso": 9,
+        "Miwaku Kazuko": 8.5,
+        "Hattori Yūhei": 7.5,
+        "Hattori Reika": 8,
+        "Hattori Masashi": 6.5,
+        "Hattori Riku": 4.8,
+        "Miwaku Nobuhisa": 4.5
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "values": {
+        "Hattori Nori": 10,
+        "Miwaku Genichi": 9.7,
+        "Miwaku Kohana": 8.8,
+        "Miwaku Kazuko": 8.5,
+        "Miwaku Raiko": 7.5,
+        "Hattori Shizuka": 7.5,
+        "Hattori Masashi": 6.5
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -5,
+      "values": {
+        "Père de Kuraso": 9,
+        "Grand-père de Kuraso": 8.5,
+        "Miwaku Genichi": 9.7,
+        "Miwaku Kohana": 8.8,
+        "Miwaku Raiko": 7.5,
+        "Hattori Reika": 8,
+        "Hattori Shizuka": 7.5,
+        "Hattori Masashi": 6.5,
+        "Kuromoku Kalia": 8.4,
+        "Tanuki Rakun": 7.6,
+        "Vieillard de la ferme": 7,
+        "Red Monkey": 6.8,
+        "Sekken Ran": 5.5,
+        "Minashigo Hakai": 4.8,
+        "Gaikotsu Rei": 4.8
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "hattori-nori",
+      "label": "Nori",
+      "category": "Fraternité",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "maitre-gouken",
+      "label": "martiaux",
+      "category": "Mentorat",
+      "x": 427.5,
+      "y": 105.1442841485013
+    },
+    {
+      "target": "pere-de-kuraso",
+      "label": "Kuraso",
+      "category": "Famille",
+      "x": 513.5159698893431,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "grand-pere-de-kuraso",
+      "label": "Kuraso",
+      "category": "Famille",
+      "x": 545,
+      "y": 300
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Alliance puis rupture",
+      "x": 513.5159698893431,
+      "y": 412.49999999999994
+    },
+    {
+      "target": "miwaku-kohana",
+      "label": "Kohana",
+      "category": "Protection",
+      "x": 427.5,
+      "y": 494.8557158514987
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Protection",
+      "x": 310.00000000000006,
+      "y": 525
+    },
+    {
+      "target": "miwaku-raiko",
+      "label": "Raiko",
+      "category": "Affaires",
+      "x": 192.50000000000006,
+      "y": 494.85571585149876
+    },
+    {
+      "target": "hattori-yuhei",
+      "label": "Yūhei",
+      "category": "Amitié",
+      "x": 106.48403011065699,
+      "y": 412.5000000000001
+    },
+    {
+      "target": "hattori-reika",
+      "label": "Reika",
+      "category": "Attirance",
+      "x": 75,
+      "y": 300.00000000000006
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Autorité",
+      "x": 106.48403011065693,
+      "y": 187.49999999999997
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Masashi",
+      "category": "Autorité",
+      "x": 192.4999999999999,
+      "y": 105.14428414850136
+    }
+  ]
+}

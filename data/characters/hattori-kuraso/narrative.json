@@ -1,0 +1,140 @@
+{
+  "scores": {
+    "Construction du personnage": 8.7,
+    "Cohérence psychologique": 8.8,
+    "Évolution idéologique": 8.7,
+    "Profondeur psychologique": 8.6,
+    "Qualité des relations": 9,
+    "Complexité morale": 9,
+    "Originalité": 8.5,
+    "Symbolisme": 8.5,
+    "Qualité d’écriture": 7,
+    "Intégration au lore": 8.8,
+    "Impact narratif": 8.6,
+    "Construction de l’arc narratif à ce jour": 8.8
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Une famille choisie contre la fatalité",
+      "period": "Enfance, avant les cartels",
+      "description": "La maltraitance familiale et le défaut de pouvoir héréditaire font de l'apprentissage un moyen de reprendre possession de sa vie. Nori et le maître lui donnent une possibilité de devenir autrement.",
+      "rps": 4
+    },
+    {
+      "id": "II",
+      "label": "La force comme droit et comme refuge",
+      "period": "Avant l'an -5",
+      "description": "L'ascension dans les cartels et la réputation de combattant se nourrissent du même besoin de reconnaissance, malgré des liens amicaux et affectifs qui ouvrent d'autres horizons.",
+      "rps": 8
+    },
+    {
+      "id": "III",
+      "label": "Le baron qui veut changer Kumo",
+      "period": "Vers l'an -5",
+      "description": "La protection de Kazuko et Kohana, la cession de ses affaires et la convocation impériale font de sa volonté de changement un engagement concret.",
+      "rps": 4
+    },
+    {
+      "id": "IV",
+      "label": "La loyauté éprouvée par l'abandon",
+      "period": "Vers l'an -5 et suite de la mission",
+      "description": "Le voyage avec Genichi confronte ses principes à ses actes. Blessé et abandonné, Kuraso découvre que l'autonomie qu'il revendique dépend aussi de la solidarité d'autrui.",
+      "rps": 7
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "values": {
+        "Rage": 9,
+        "Maîtrise de soi": 3,
+        "Besoin de reconnaissance": 10,
+        "Empathie": 4,
+        "Confiance en autrui": 3,
+        "Loyauté à Kumo": 5
+      }
+    },
+    {
+      "era": "II",
+      "values": {
+        "Rage": 8,
+        "Maîtrise de soi": 5,
+        "Besoin de reconnaissance": 9,
+        "Empathie": 4,
+        "Confiance en autrui": 5,
+        "Loyauté à Kumo": 7
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Rage": 7,
+        "Maîtrise de soi": 6,
+        "Besoin de reconnaissance": 8,
+        "Empathie": 8,
+        "Confiance en autrui": 7,
+        "Loyauté à Kumo": 9
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Rage": 8,
+        "Maîtrise de soi": 6,
+        "Besoin de reconnaissance": 7,
+        "Empathie": 8,
+        "Confiance en autrui": 5,
+        "Loyauté à Kumo": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "force": {
+      "type": "flow",
+      "items": [
+        [
+          "Survivre",
+          "Maltraitance et absence de don."
+        ],
+        [
+          "Dominer",
+          "Force, réputation et cartel."
+        ],
+        [
+          "Protéger",
+          "Relogement des Miwaku, mission impériale."
+        ],
+        [
+          "Dépendre et protéger",
+          "Abandon, secours et défense des voyageurs."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Justice",
+          "Refus de l'exploitation des Miwaku."
+        ],
+        [
+          "Violence",
+          "Pègre, brutalité et représailles."
+        ],
+        [
+          "Liberté",
+          "Émancipation par le mérite."
+        ],
+        [
+          "Loyauté",
+          "Refus de trahir Kumo."
+        ]
+      ]
+    }
+  }
+}

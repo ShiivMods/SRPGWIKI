@@ -459,6 +459,23 @@
       "addedOwn": 1,
       "newTechniques": 1,
       "parseErrors": []
+    },
+    {
+      "name": "Hattori Kuraso",
+      "mode": "Archive RP JSON fournie - déclarations du compte 956 uniquement",
+      "exportedAt": "2026-12-09T11:28:05.789Z",
+      "topics": 23,
+      "pages": 41,
+      "messages": 413,
+      "ownMessages": 162,
+      "indexAnchorsMissing": [],
+      "exportErrors": 14,
+      "exportComplete": false,
+      "ownDeclarations": 22,
+      "distinctTechniques": 10,
+      "addedOwn": 17,
+      "newTechniques": 0,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -43519,6 +43536,177 @@
       "url": "https://shinobi-rpg.ovh/3118/p1/la-rage-en-cage.html#Msg33736",
       "year": -4,
       "techniqueId": "351"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "27544",
+      "url": "https://shinobi-rpg.ovh/2573/p1/un-lezard-au-soleil.html#Msg27544",
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "27544",
+      "url": "https://shinobi-rpg.ovh/2573/p1/un-lezard-au-soleil.html#Msg27544",
+      "techniqueId": "838"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "18578",
+      "url": "https://shinobi-rpg.ovh/1696/p1/le-premier-verre.html#Msg18578",
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "19413",
+      "url": "https://shinobi-rpg.ovh/1774/p1/les-fruits-de-l-entrainement.html#Msg19413",
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "19318",
+      "url": "https://shinobi-rpg.ovh/1769/p1/en-route-pour-suna.html#Msg19318",
+      "year": -5,
+      "techniqueId": "140"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "19270",
+      "url": "https://shinobi-rpg.ovh/1754/p1/controle-du-taijutsu-etape-1.html#Msg19270",
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "18829",
+      "url": "https://shinobi-rpg.ovh/1734/p1/perfectionnement.html#Msg18829",
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "18836",
+      "url": "https://shinobi-rpg.ovh/1734/p1/perfectionnement.html#Msg18836",
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "18854",
+      "url": "https://shinobi-rpg.ovh/1734/p1/perfectionnement.html#Msg18854",
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "18854",
+      "url": "https://shinobi-rpg.ovh/1734/p1/perfectionnement.html#Msg18854",
+      "techniqueId": "656"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "18479",
+      "url": "https://shinobi-rpg.ovh/1713/p1/frere-d-arme-frere-d-ame.html#Msg18479",
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "18484",
+      "url": "https://shinobi-rpg.ovh/1713/p1/frere-d-arme-frere-d-ame.html#Msg18484",
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "18502",
+      "url": "https://shinobi-rpg.ovh/1713/p1/frere-d-arme-frere-d-ame.html#Msg18502",
+      "techniqueId": "552"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "18502",
+      "url": "https://shinobi-rpg.ovh/1713/p1/frere-d-arme-frere-d-ame.html#Msg18502",
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "18502",
+      "url": "https://shinobi-rpg.ovh/1713/p1/frere-d-arme-frere-d-ame.html#Msg18502",
+      "techniqueId": "819"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "17736",
+      "url": "https://shinobi-rpg.ovh/1624/p2/au-pub-o-tari.html#Msg17736",
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Hattori Kuraso",
+        "profileId": "956"
+      },
+      "message": "17744",
+      "url": "https://shinobi-rpg.ovh/1624/p2/au-pub-o-tari.html#Msg17744",
+      "techniqueId": "578"
     }
   ],
   "review": []

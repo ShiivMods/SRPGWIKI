@@ -1,0 +1,39 @@
+{
+  "id": "hattori-kuraso",
+  "name": "Hattori Kuraso",
+  "aliases": [
+    "Maître Goukken"
+  ],
+  "sex": "Masculin",
+  "age": "Non renseigné",
+  "height": "178 cm",
+  "weight": "80 kg",
+  "clan": "Hattori",
+  "affiliation": "Kumo · Cartel de l'alcool · Service de l'Empire Hattori",
+  "preKakuseiCamp": "Kumo",
+  "postKakuseiCamp": "Inconnu",
+  "role": "Ancien baron du cartel de l'alcool, maître Gouken, shinobi de Kumo",
+  "lifeStatus": "Sort inconnu après le combat dans la ferme.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 23,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/956/Hattori_Kuraso",
+  "capabilities": [
+    [
+      "Taijutsu",
+      "Phases I à III ; Gouken offensif et ultra offensif."
+    ],
+    [
+      "Kenjutsu",
+      "Épée lourde, épée extrêmement lourde et poison Hattori appliqué à l'arme ; pas de don clanique attesté."
+    ],
+    [
+      "Affinités",
+      "Futon (Aoi no Jutsu) et Doton (Doton Bunshin no Jutsu)."
+    ],
+    [
+      "Gestion et discipline",
+      "Réseau commercial, gestion des bars, négociation, méditation."
+    ]
+  ]
+}
