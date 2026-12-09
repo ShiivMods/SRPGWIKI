@@ -28,5 +28,7 @@
       "Irou Jutsu",
       "Kit de soin déclaré en RP ; ne constitue pas à lui seul une maîtrise médicale."
     ]
-  ]
+  ],
+  "preKakuseiCamp": "Konoha",
+  "postKakuseiCamp": "Indépendant"
 }
