@@ -4,25 +4,25 @@
       "target": "hattori-shizuka",
       "name": "Hattori Shizuka",
       "importance": 10,
-      "description": "Alliée politique, instrument de la résurrection et objet d'une attirance explicite. La Prêtresse reconnaît en elle sa jeunesse, tente de l'épargner et admire sa détermination. Shizuka se méfie de son influence et poursuit ses propres objectifs."
+      "description": "Ancienne ennemie devenue alliée politique et plus fidèle confidente selon Shizuka. Leurs gestes intimes et l'attirance de la Prêtresse sont attestés, sans établir une relation amoureuse officielle. La Prêtresse veut l'épargner tout en la considérant comme un instrument de son projet. Shizuka craint d'être utilisée, refuse la manipulation et entend pacifier le monde sous une bannière Hattori. Toutes deux reconnaissent à l'an 0 le caractère irréversible de leurs sacrifices ; la mort du Prince met fin à l'immortalité de Shizuka."
     },
     {
       "target": "miwaku-kazuko",
       "name": "Miwaku Kazuko",
       "importance": 9.8,
-      "description": "Désignée comme élue, elle partage selon la Prêtresse une faculté liée à l'origine des Miwaku. Elle reçoit une mission vers le Temple de la Lumière ; la Prêtresse est prête à la voir se sacrifier, tout en lui offrant un espoir sincèrement accueilli."
+      "description": "Désignée comme élue, elle partage selon la Prêtresse une faculté liée à l'origine des Miwaku. Elle reçoit une mission vers le Temple de la Lumière ; la Prêtresse considère ses attaches comme un obstacle à son contrôle et accepte la possibilité de son sacrifice. Kazuko doit prendre un rôle spirituel que Shizuka, infectée, ne pourra durablement tenir selon la Prêtresse."
     },
     {
       "target": "prince-kenketsu",
       "name": "Prince Kenketsu",
       "importance": 10,
-      "description": "Adversaire pluriséculaire, dont la famille est identifiée comme faiblesse. La narration évoque un ancien amant dans ce contexte ; sa relation exacte avec Faust et l'identité de cet amant ne doivent pas être déduites au-delà des passages. Sa disparition et la condition de Shizuka sont liées selon la Prêtresse."
+      "description": "Adversaire pluriséculaire, dont la famille est identifiée comme faiblesse. Le rapprochement narratif avec l'ancien amant constitue un indice fort, mais l'identité exacte de cet amant reste à confirmer. L'échange avec le Prince contient l'appellation Kamiyonanayo. Sa mort est tenue pour acquise à l'an 0, et met fin à l'immortalité de Shizuka ; son mécanisme précis demeure inconnu."
     },
     {
       "target": "miwaku-genichi",
       "name": "Miwaku Genichi",
       "importance": 9.5,
-      "description": "Utilisateur du Hikariton mobilisé contre le Prince puis maillon de la nouvelle marche impériale. Son énergie accélère la récolte de trois années ; la Prêtresse et le gouverneur n'ont pas nécessairement les mêmes objectifs."
+      "description": "Utilisateur du Hikariton mobilisé contre le Prince puis maillon de la nouvelle marche impériale. Son énergie accélère la récolte de trois années par l'intervention du gouverneur. Une manifestation lui annonce son destin tout en laissant ouverte la possibilité d'une influence illusionniste. La Prêtresse et le gouverneur ne poursuivent pas le même objectif."
     },
     {
       "target": "uzumaki-gekido",
@@ -100,7 +100,7 @@
       "target": "hattori-masashi",
       "name": "Hattori Masashi",
       "importance": 7.5,
-      "description": "Frère de Shizuka dont elle propose l'éloignement afin de renforcer le contrôle de l'Impératrice. Aucun échange direct n'est attesté dans ce corpus."
+      "description": "Frère de Shizuka dont elle propose l'éloignement afin de renforcer le contrôle de l'Impératrice, en évoquant un homme menaçant la famille impériale. Shizuka accepte de l'écarter mais refuse de le mettre en danger. Aucun échange direct n'est attesté dans ce corpus."
     },
     {
       "target": "hattori-rin",
