@@ -4,25 +4,25 @@
       "target": "miwaku-soshi",
       "name": "Miwaku Soshi",
       "importance": 10,
-      "description": "Partenaire de la Nouvelle Lune et fausse épouse devenue véritable conjointe. La confiance et la tendresse naissent au cours de l'infiltration, malgré leur brutalité commune et une limite morale exprimée par Soshi. À l'an 0, elle attend leur premier enfant et prend part à la guerre malgré l'avis de Takai."
+      "description": "Partenaire de la Nouvelle Lune et fausse épouse devenue véritable conjointe. La tendresse s'affirme lorsqu'il la réconforte après sa vision, alors qu'il pense encore pouvoir justifier son affection par la mission. Soshi désapprouve la violence sexualisée de Takai envers l'épouse de l'aubergiste. À l'an 0, elle attend leur premier enfant et prend part à la guerre malgré ses objections."
     },
     {
       "target": "hattori-yuhei",
       "name": "Hattori Yūhei",
       "importance": 9.5,
-      "description": "Premier mentor attesté : il redonne espoir à l'enfant, corrige sa dépendance au poison, lui offre un sabre et l'accès à son dojo. Tous deux participent à la guerre de l'an 0, sur des fronts distincts."
+      "description": "Premier mentor attesté : il redonne espoir à l'enfant, corrige sa dépendance au poison, lui offre un sabre, des armes de jet et l'accès à son dojo. Il a lui-même connu le poids du jugement porté sur son père Buichi. Leur parallèle familial enrichit la transmission, sans établir de parenté précise entre eux."
     },
     {
       "target": "miwaku-azamuku",
       "name": "Miwaku Azamuku",
       "importance": 9.5,
-      "description": "Interlocuteur politique et recruteur. Il reconnaît son potentiel, l'incite à se méfier des menaces intérieures et lui confie une place dans l'équipe. Takai le respecte sans abandonner sa vision hiérarchique des clans."
+      "description": "Interlocuteur politique et recruteur. Il reconnaît son potentiel à moyen terme, valorise les acteurs de l'ombre et partage l'idée de Kumo comme famille. Il l'incite à se méfier des menaces intérieures et lui confie une place dans la Nouvelle Lune. Takai le respecte sans abandonner sa vision hiérarchique des clans."
     },
     {
       "target": "miwaku-kagero",
       "name": "Miwaku Kagero",
       "importance": 8.5,
-      "description": "Médecin et partenaire d'enquête. Takai reconnaît ses compétences mais la provoque et sous-estime ses mises en garde. Elle lui reproche sa précipitation et lui demande une escorte après l'interrogatoire de Kaemon."
+      "description": "Médecin et partenaire d'enquête. Takai reconnaît ses capacités d'analyse, s'interpose lorsque l'infirmière la gifle et admet ses propres limites en communication. Il la provoque cependant et sous-estime ses mises en garde ; elle lui reproche sa précipitation et lui demande une escorte après l'interrogatoire de Kaemon."
     },
     {
       "target": "hattori-reiko",
@@ -52,7 +52,7 @@
       "target": "hattori-sakurako",
       "name": "Hattori Sakurako",
       "importance": 7.5,
-      "description": "Aînée dont il respecte le statut et qu'il refuse d'exposer à un nouvel attentat. Elle apporte les connaissances historiques nécessaires à l'enquête et clôt la mission."
+      "description": "Mère de l'Empereur, aînée dont Takai respecte le statut et qu'il refuse d'exposer à un nouvel attentat. Elle apporte les connaissances historiques nécessaires à l'enquête et clôt la mission."
     },
     {
       "target": "hattori-nori",
