@@ -18,42 +18,42 @@
       "id": "I",
       "label": "Rebâtir et s'enraciner",
       "period": "Vers les ans -25 à -23",
-      "description": "Retour des Kitto, reconstruction, police et mariage.",
+      "description": "Le recensement et les premières années de police confrontent Hegi à la reconstruction d'une communauté divisée ; la rencontre de Shinsui et du couple Hina-Eikichi donne à cet engagement une dimension personnelle.",
       "rps": 2
     },
     {
       "id": "II",
       "label": "Les siens avant les fonctions",
       "period": "Vers les ans -9 à -5",
-      "description": "Retrait familial, défiance religieuse, accueil des jeunes et travail de dossiers.",
+      "description": "Hegi choisit sa famille plutôt qu'une carrière à laquelle elle demeure attachée. Ses échanges avec Kotaro, Tsubomi et Kaito montrent que ce retrait ne met fin ni à ses enquêtes ni à son engagement envers les Kitto.",
       "rps": 3
     },
     {
       "id": "III",
       "label": "Le retour de la policière",
       "period": "Vers les ans -5 à -4",
-      "description": "Enquêtes, prévention, formation, tensions hiérarchiques et premières transgressions au nom de Konoha.",
+      "description": "La policière cherche à rendre les institutions plus efficaces et à former les jeunes. Les difficultés de la police, le sort de Kohana et le départ de Kyoko l'amènent à faire passer la confiance personnelle avant certaines règles.",
       "rps": 18
     },
     {
       "id": "IV",
       "label": "Préparer la relève",
       "period": "Vers les ans -3 à -2",
-      "description": "Formation de Nami et Eiko, projet de remplacement de Kazumori, transmission institutionnelle.",
+      "description": "La défiance envers Kazumori se transforme en projet de renouvellement. Hegi forme Nami, soutient les dispositions d'Eiko et cherche à transmettre une conception des responsabilités différente de celle des anciens dirigeants.",
       "rps": 5
     },
     {
       "id": "V",
       "label": "La mère face à ses limites",
       "period": "Vers l'an -1",
-      "description": "Recherche de Kyoko, confrontation aux méthodes de la policière et menace sur le chakra.",
+      "description": "La recherche de Kyoko place Hegi devant les limites de son efficacité. La confrontation avec Uzume et sa fille révèle les contradictions entre son devoir, son affection et sa volonté de protéger.",
       "rps": 3
     },
     {
       "id": "VI",
       "label": "Sauver Konoha autrement",
       "period": "Vers l'an 0",
-      "description": "Intendance, crises militaires, reconnaissance d'Eiko, révélations de Kaori et projet de monarchie. Elle accepte la perspective d'une annexion négociée et conçoit son action comme un dernier acte avant la transmission du pouvoir.",
+      "description": "L'intendance et les révélations de Kaori convainquent Hegi que le régime ne suffit plus à protéger Konoha. Elle propose une annexion négociée et cherche à obtenir par la presse un soutien que la discussion politique ne lui garantit pas.",
       "rps": 11
     }
   ],

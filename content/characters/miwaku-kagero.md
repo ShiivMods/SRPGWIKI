@@ -8,119 +8,149 @@ Au Kakusei, elle soigne les combattants de Kumo tout en refusant le sacrifice av
 
 [[viz:eras]]
 
-### I. La perte et la vocation
+### La perte et la vocation (an -10)
 
-An -10. La mort de Shun et de Takeshi transforme son rapport au combat et au soin.
+Kagero partage avec son époux Shun le désir de rendre aux Miwaku une place digne au sein de Kumo. Leur histoire familiale est pourtant déjà marquée par la disparition de leur fille Kaya lorsque la guerre vient lui enlever une autre part de cette existence. La médecine prendra dans son parcours une signification qui dépasse largement la maîtrise d'une discipline shinobi.
 
-#### Le deuil et les exigences du soin
+#### La mort de Shun
 
-En mission de reconnaissance à Ta avec son époux Shun et Takeshi, Kagero subit une embuscade. Takeshi tombe, puis Shun reçoit une flèche alors que le couple combat ensemble. Seule survivante, elle perd celui avec lequel elle partageait un idéal de dignité Miwaku. Le deuil et sa maternité nourrissent sa décision de perfectionner l'Irou Jutsu : elle veut ne plus rester impuissante et honorer son sang. [Dis, quand reviendras-tu ? [Solo]](#rp-1903).
+Lors d'une mission de reconnaissance à Ta, Kagero, Shun et Takeshi sont pris dans une embuscade. Takeshi tombe, puis Shun est atteint par une flèche alors que les époux combattent ensemble. Kagero survit à la mission, mais cette survie devient pour elle une source de culpabilité. Elle perd celui avec lequel elle avait construit un foyer et partagé un idéal de dignité clanique.
 
-Dans le prolongement de la mission, elle rencontre Hattori Saikopasu et fait état des deux morts. Son interlocuteur masqué refuse de la ménager ; sa dureté réveille sa fierté. Elle reconnaît ses lacunes et décrit la médecine comme une vocation exigeante, dont la recherche peut éloigner de l'humanité et faire du soignant un expert de la mort. Elle craint qu'il exploite les corps à des fins d'expérimentation. Cette rencontre pose le problème éthique qui traversera son parcours. [Naissance d'une vocation : Eisenin](#rp-2087).
+La volonté de perfectionner l'irōjutsu naît notamment de cette expérience. Kagero cherche à acquérir les compétences qui lui auraient, pense-t-elle, permis de ne pas demeurer impuissante. Sa vocation associe dès lors le désir de protéger ses enfants à celui d'honorer la mémoire de Shun. [Dis, quand reviendras-tu ? [Solo]](#rp-1903)
 
-### II. Retrouver les siens, défendre son sang
+Le retour de mission la conduit à rencontrer Hattori Saikopasu. La manière dont ce dernier accueille les nouvelles de la mort de ses compagnons heurte sa sensibilité, mais réveille aussi sa fierté. Kagero mesure ce qu'il lui reste à apprendre et s'interroge sur le prix humain d'une connaissance médicale détachée de toute considération morale. L'inquiétude qu'elle éprouve à l'idée que les corps deviennent des objets d'expérimentation annonce une question qu'elle retrouvera lorsqu'elle disposera de ses propres responsabilités hospitalières. [Naissance d'une vocation : Eisenin](#rp-2087)
 
-An -5. Retrouvailles avec Soshi, confrontation aux hiérarchies et premières tentatives de réforme.
+### Retrouver les siens, défendre son sang (an -5)
 
-#### La dignité des Miwaku et Azamuku
+Cinq années après la mort de Shun, Kagero a acquis une expérience qui lui permet de contribuer à Kumo autrement que par le souvenir de ses pertes. Elle demeure toutefois confrontée aux hiérarchies qui limitent l'autonomie de son clan. La rencontre avec Azamuku lui offre une perspective de réforme ; le retour de Kaya lui impose, dans le même temps, de mesurer les limites de ce qu'elle peut réparer dans sa propre famille.
 
-Après une représentation, elle rencontre Azamuku, qu'elle soupçonne d'usurper le nom Miwaku. Elle défend le droit de tous à jouir des arts, le prestige du clan et une réforme par la coopération avec les Hattori plutôt que par une révolution sanglante. La discussion se déplace chez elle : sa fille et elle jouent à la Reine K-K, intégrant l'inconnu à leur jeu familial. Elle reconnaît symboliquement son appartenance au clan et lui confie les notes accumulées avec Shun, dans l'espoir que son influence serve leur rêve commun. La confiance reste conditionnelle. [La fierté Miwaku [Ft. Azamuku]](#rp-1910).
+#### L'art comme possibilité de reconnaissance
 
-#### La mission des aînés
+C'est après une représentation que Kagero rencontre Azamuku. Elle doute d'abord de la légitimité de son appartenance aux Miwaku, avant de découvrir chez lui des préoccupations qui rejoignent celles qu'elle partageait autrefois avec Shun. Elle défend le droit de tous à profiter des arts et souhaite que le prestige culturel du clan lui permette d'améliorer sa condition au sein de Kumo. Une révolution sanglante lui paraît alors susceptible de détruire davantage qu'elle ne pourrait reconstruire.
 
-Convoquée avec Nori, Takai et Kaemon, elle présente ses compétences de médecin de combat et d'adepte des arts martiaux. Elle s'incline dans un contexte où le statut des femmes Miwaku est particulièrement inférieur, mais insiste immédiatement sur l'urgence médicale du coma de la victime. [Touche pas aux n'Ainés !](#rp-1943).
+La discussion change de nature lorsqu'elle reçoit Azamuku chez elle. Le jeu de la Reine K-K, auquel participe sa fille Kyoko, introduit dans leurs rapports une forme de complicité familiale étrangère à leurs premiers échanges. Kagero reconnaît symboliquement Azamuku comme l'un des siens et lui confie les notes qu'elle avait constituées avec Shun. Elle espère que son influence donnera une portée concrète à leurs ambitions, tout en conservant des réserves sur les moyens qu'il serait prêt à employer. [La fierté Miwaku [Ft. Azamuku]](#rp-1910)
 
-Elle propose de répartir les tâches plutôt que de concentrer tous les shinobis auprès de la victime. Après la validation Hattori, elle se rend auprès de la patiente avec Takai. Elle rappelle sa vulnérabilité pendant les soins et la nécessité d'un partenaire ; son expertise ne lui permet pas de s'affranchir de la hiérarchie. [Touche Pas Aux N'ainés ! (Suite)](#rp-1955).
+#### La place d'une médecin dans une institution inégalitaire
 
-Elle enquête sur les blessures et l'intrusion auprès de Sakurako. Giflée par une infirmière, elle reçoit le soutien de Takai. Elle participe à l'enquête sur l'hypothèse Kemuri, puis neutralise et soigne Kaemon sous emprise ; elle refuse de le réduire à un traître et réprimande Takai pour sa précipitation. Les techniques médicales, l'examen du corps et l'extraction du poison rendent possible la prise en charge. La fin de la mission est décidée par Sakurako ; Kagero assume sa dernière responsabilité médicale. [Touche pas aux n'Ainés (Suite 2)](#rp-1980).
+La mission de protection des aînés la confronte directement au fonctionnement de Kumo. Convoquée avec Nori, Takai et Kaemon, Kagero présente ses compétences médicales et martiales. La déférence qui lui est imposée en tant que femme Miwaku ne lui fait pas oublier que la victime est dans le coma et que la priorité doit être donnée à son état.
 
-#### Le retour de Kaya et les tensions familiales
+Elle propose de répartir les tâches et obtient, après validation de ses partenaires Hattori, de se rendre auprès de la patiente avec Takai. Elle rappelle qu'elle ne peut pas garantir sa propre sécurité pendant un soin. Ce besoin de coopération est indépendant de la hiérarchie des clans, même si celle-ci détermine encore la manière dont ses décisions sont accueillies. [Touche pas aux n'Ainés !](#rp-1943) [Touche Pas Aux N'ainés ! (Suite)](#rp-1955)
 
-Elle reconnaît Kaya, sa fille enlevée, devenue Soshi. Submergée, elle s'excuse de ne pas l'avoir protégée, lui montre la chambre conservée et lui présente sa sœur Kyoko et leur grand-mère Kaede. Soshi révèle les séquelles des expériences, les souvenirs altérés et la stérilisation imposée. Kaede rappelle que Shun et Kagero sont restés loyalistes même après l'enlèvement : leur projet familial visait à réformer la condition des Miwaku pour préserver Kumo, non à renverser l'Empire. Elle remet à Soshi le tantō ancestral aux six jades, en expliquant que Kagero ne partage pas le sang de leur lignée. Cette déclaration ne suffit pas à déterminer le clan de naissance de Kagero, qui revendique l'identité Miwaku et connaît leurs visions. Kagero promet de libérer sa fille de ses chaînes ; la famille conserve pourtant son ancien attachement à Kumo. Kyoko exprime aussi le poids d'avoir dû consoler sa mère, son sentiment d'avoir grandi dans l'ombre de Kaya et son deuil de Shun. Elle s'est entraînée pour ne pas connaître le destin de sa sœur et prétend prendre la place de son père et de son aînée. Sa violence lors de leur confrontation privée est suivie d'un rapprochement avec Soshi. Kagero reconnaît avoir laissé transparaître son chagrin devant sa benjamine, malgré ses efforts pour lui offrir une place propre. Le retour ne restaure pas instantanément l'intimité perdue : Kagero finit par proposer des moments partagés et une transmission artistique, sans prétendre effacer le passé. [Sans racines](#rp-1934).
+L'enquête auprès de Sakurako rend cette contradiction particulièrement visible. Une infirmière gifle Kagero et Takai intervient en sa faveur, reconnaissant en elle une partenaire de mission. Leur coopération ne supprime pas pour autant leurs divergences. Lorsque Kaemon paraît agir sous une emprise, Kagero refuse de confondre son comportement et une trahison volontaire. Elle préfère chercher à comprendre ce qui lui arrive, puis emploie ses techniques pour prendre en charge ses blessures et retirer le poison utilisé par Takai.
 
-Azamuku revient au sujet des écrits de Shun et des menaces internes. Kagero croit encore au dialogue et redoute ses méthodes radicales ; elle avertit Soshi des risques liés au pouvoir de cet agent. Après leur désaccord, Kaede console sa belle-fille et lui conseille de ne pas chercher à refaire l'éducation de Soshi, mais de bâtir avec elle un lien nouveau. L'autorité maternelle cède ainsi devant la nécessité de comprendre une fille adulte. [La boîte à secret.](#rp-2001).
+La décision prématurée du Hattori de libérer le Shinayaka lui donne une nouvelle raison de contester son jugement. La scène oppose deux fonctions nécessaires à la mission : la neutralisation d'une menace et le soin de la personne qui en subit les effets. Sakurako met fin à l'affaire, mais la responsabilité médicale de Kagero se poursuit au-delà de la confrontation. [Touche pas aux n'Ainés (Suite 2)](#rp-1980)
 
-### III. Construire plutôt que subir
+#### L'enfant que le temps ne lui rend pas
 
-An -5. Hôpital, transmission artistique, médecine et protection des jeunes Miwaku.
+La rencontre avec Soshi survient alors que Kagero consacre encore une partie de son quotidien à des tâches qu'elle considère comme une forme d'expiation. Dans son esprit, sa faiblesse est responsable de la disparition de Kaya et de la mort de Shun. Lorsqu'elle reconnaît sa fille, la joie de la retrouver ne suffit donc pas à faire disparaître le sentiment d'avoir échoué à la protéger.
 
-#### La création de l'hôpital
+Elle lui montre la chambre qu'elle a conservée et lui présente sa sœur Kyoko ainsi que leur grand-mère Kaede. Soshi lui révèle les conséquences des expériences qu'elle a subies, notamment les altérations de ses souvenirs et la stérilisation imposée. L'attachement que Kagero avait maintenu pour l'enfant disparue doit désormais composer avec la personnalité et les choix d'une femme dont elle n'a pas connu l'éducation.
 
-Azamuku lui propose de développer un hôpital. Kagero définit les responsabilités, les aménagements, le recrutement et le calendrier du dispensaire. Elle découvre au sous-sol un ancien laboratoire d'expérimentations. Elle refuse les expérimentations forcées, affirme que le consentement est indispensable et souhaite inventorier le passé pour former les futurs médecins sans dissimuler ses dangers. Le projet est à la fois sanitaire, politique et intime : elle promet à Shun de restaurer la dignité Miwaku. [Projet et soutien.](#rp-2056).
+Kaede rappelle que Shun et Kagero avaient conservé leur loyauté envers Kumo malgré l'enlèvement. Leur projet de réforme du clan devait permettre de préserver le village, non de renverser l'Empire. Elle transmet à Soshi le tantō ancestral aux six jades, en précisant que Kagero ne partage pas le sang de leur lignée. Cette déclaration ne permet pas de déterminer à elle seule le clan de naissance de Kagero, dont l'identité Miwaku revendiquée et les manifestations de voyance sont bien établies.
 
-Elle invite Saikopasu par lettre à discuter d'une offre d'emploi liée à l'hôpital. Elle espère que ses connaissances et l'existence du sous-sol convaincront ce médecin atypique. L'invitation est attestée, pas son acceptation ; elle montre la volonté de mobiliser des compétences risquées sous un cadre médical. [Un dîner presque parfait](#rp-2090).
+La réaction de Kyoko donne à ces retrouvailles une signification que sa mère n'avait pas entièrement envisagée. La jeune fille a grandi avec le sentiment que l'absence de sa sœur occupait une place considérable dans leur foyer. Elle a dû consoler Kagero, faire face à son propre deuil et chercher à se rendre suffisamment forte pour ne pas connaître le sort de Kaya. La confrontation avec Soshi, puis leur rapprochement, lui offrent la possibilité de construire un lien qui ne repose plus exclusivement sur leur mère.
 
-Elle reçoit Kyuroji, cherche à comprendre son apparence et ses attentes professionnelles. Un manque de respect provoque chez elle une gifle et une réprimande. Elle propose néanmoins d'apprendre à le connaître avant de lui trouver un emploi. La scène oppose son désir d'intégration à sa sensibilité extrême à l'humiliation. [Des bras au service d'une Eisenin](#rp-2101).
+Kagero comprend qu'elle ne peut pas restituer à Soshi l'enfance qui lui a été retirée. Elle lui offre la possibilité de venir la trouver, de partager ses activités artistiques ou de lui demander de l'aide. Cette invitation paraît modeste au regard de la promesse de la libérer de ses chaînes, mais elle constitue une première tentative de construire quelque chose qui ne dépende pas du retour à une situation passée. [Sans racines](#rp-1934)
 
-#### Soigner et transmettre aux jeunes Miwaku
+Le retour d'Azamuku au sujet des écrits de Shun fait apparaître la fragilité de ce nouvel équilibre. Kagero souhaite préserver Soshi de l'influence d'un homme dont elle redoute le radicalisme, tandis que sa fille ne souhaite pas être replacée sous une autorité maternelle. Kaede lui rappelle alors qu'elle n'a plus à recommencer son éducation. La relation qu'elles peuvent construire sera nécessairement différente de celle que Kagero a perdue. [La boîte à secret.](#rp-2001)
 
-Elle rejoint Law, soumis à un entraînement solitaire organisé par Azamuku. Elle dénonce le risque de laisser la vengeance et la dureté du mentor détruire un enfant, le soigne et extrait le poison. Elle offre une écoute sans exiger de confession. L'image du lys, rappelée à travers les paroles de Shun, relie la guérison du jeune homme à son propre deuil. [Entrainement d'élite](#rp-2147).
+### Construire plutôt que subir (an -5)
 
-Elle prend en charge Nobuhisa, mêlant soins, discussion sur les traditions et jeu de séduction. Elle cherche à lui transmettre le respect de son héritage plutôt qu'une simple puissance et lui remet un tantō familial dont il doit découvrir les secrets. Elle lui révèle l'emprisonnement de l'Okasan et les pressentiments concernant les Kenketsu ; elle croit encore que l'Empire connaît le danger et que leur devoir consiste à attendre ses ordres. Rien n'établit que cette arme est le même tantō que celui transmis à Soshi par Kaede. Elle lui ouvre sa porte et espère lui offrir un cadre plus humain. Cette confiance initiale contraste avec leur antagonisme politique ultérieur. [911! What's your emergency?](#rp-2133).
+Les retrouvailles n'ont pas apporté à Kagero l'apaisement qu'elle espérait. Son engagement dans la construction d'un hôpital lui offre la possibilité d'employer ses compétences au profit d'autres personnes et de donner une dimension collective au projet qu'elle partageait avec Shun. Les arts, parallèlement, lui permettent d'envisager la dignité Miwaku autrement que par la reconnaissance de leur utilité militaire.
 
-#### Les arts et le droit au bonheur
+#### L'hôpital et la mémoire des expériences
 
-Après une représentation, Riku réussit à lui faire apprécier la convivialité qu'elle fuit habituellement. Kagero accepte de collaborer au prochain spectacle impérial et envisage de faire rencontrer sa fille à l'artiste. Le lien avec une Hattori se construit par la création, sans que la différence de clan disparaisse. [Après l'effort, la récompense!](#rp-1918).
+Azamuku lui propose de développer un établissement hospitalier. Kagero s'intéresse aux aménagements, au recrutement et aux conditions d'ouverture du dispensaire. La découverte d'un ancien laboratoire dans le sous-sol donne toutefois à ce projet une portée particulière. Le lieu porte la trace d'une manière de produire des connaissances médicales qui entre directement en conflit avec l'expérience de sa propre famille.
 
-Elle participe à Groove Heaven lors de la fête impériale. Après le spectacle, elle se retire parce que le plaisir ravive sa culpabilité envers Shun et Soshi, puis revient auprès de ses partenaires. La joie collective lui inspire une voie pour le renouveau Miwaku : les arts relient les individus plutôt que de les réduire à leur origine. [Fête de L'Empire](#rp-2157).
+Kagero refuse que des individus soient soumis à des expériences sans leur consentement. Elle ne souhaite pas pour autant faire disparaître les traces de ces recherches : la connaissance de leurs méthodes et de leurs conséquences doit, selon elle, permettre de mieux former les futurs médecins. L'hôpital devient ainsi un lieu où le passé peut être étudié sans être simplement reproduit. Il représente aussi la possibilité d'améliorer la condition des Miwaku par des compétences que le pouvoir ne pourrait ignorer. [Projet et soutien.](#rp-2056)
 
-Après un spectacle, Shindō la rejoint et la complimente. Elle insiste sur la réussite collective, l'invite à partager un moment dans une échoppe et évoque la pluralité de ses activités. Son hospitalité et son désir de faire vivre la culture offrent un contrepoint aux intrigues politiques. [Ode à l'Art Miwaku](#rp-2025).
+La lettre adressée à Saikopasu prolonge ce projet. Kagero souhaite lui proposer un emploi et pense que l'ancien laboratoire pourrait éveiller son intérêt. Elle reconnaît l'utilité de son savoir tout en se méfiant des usages qu'il serait susceptible d'en faire. L'invitation ne permet pas de conclure qu'il acceptera de travailler dans les conditions qu'elle entend imposer.
 
-### IV. Les limites de la conciliation
+Lorsqu'elle reçoit Kyuroji, une difficulté différente apparaît. Elle souhaite connaître ses aspirations avant de lui proposer une activité, mais réagit violemment à ce qu'elle perçoit comme un manque de respect. Sa volonté de donner une place à d'autres Miwaku coexiste avec une sensibilité à l'humiliation que son nouveau statut n'a pas fait disparaître. [Un dîner presque parfait](#rp-2090) [Des bras au service d'une Eisenin](#rp-2101)
 
-Ans -5 à -4. Intimité avec Azamuku, conflits politiques, doute maternel et rupture éthique face à Nobuhisa.
+#### Le soin comme transmission d'une autre manière de vivre
 
-#### L'attirance et les risques de l'engagement
+Le rôle de Kagero auprès de Law montre que son activité ne s'arrête pas aux limites de l'hôpital. Elle le retrouve soumis à un entraînement solitaire organisé par Azamuku et s'inquiète de la place que la vengeance pourrait prendre dans son existence. Après lui avoir apporté des soins et extrait le poison, elle lui offre la possibilité de parler sans lui imposer de confession. Le souvenir des paroles de Shun sur le lys associe cette attention à sa propre expérience du deuil. Elle souhaite que la souffrance du jeune homme ne devienne pas l'unique raison de sa progression. [Entrainement d'élite](#rp-2147)
 
-Un rêve familial paisible, inspiré par la peinture de Kyoko, est interrompu par une vision Miwaku. Kagero prévient Azamuku par lettre et entend d'abord se rapprocher de cet homme dangereux pour protéger sa famille : elle considère sa capacité de séduction comme une ressource. Au fil des échanges, elle se laisse réellement troubler et reconnaît une attirance mêlant défi, peur et curiosité, qu'elle distingue elle-même d'un amour romanesque. Leur proximité devient charnelle. Kagero s'inquiète du danger de ses missions, de son isolement et de la possibilité que l'Empire cherche à écarter un agent trop zélé. Elle lui demande de ne pas mourir et compte sur lui pour sauver leur clan. Elle s'engage à aider l'enfant évoqué par Azamuku et décide d'avertir Soshi. La peur de perdre cet homme ravive la frustration de ne pouvoir vaincre la mort par la médecine. Le désir de renouer avec la vie coexiste avec le calcul politique et la peur d'un nouveau deuil ; cette intimité n'établit ni une union durable ni un amour réciproque. [J'ai fait un rêve...](#rp-2113).
+Ses échanges avec Nobuhisa prennent eux aussi une dimension qui dépasse le soin immédiat. Elle le traite, l'entretient des traditions Miwaku et cherche à lui transmettre le respect de son héritage. Elle lui confie un tantō familial dont il devra découvrir les secrets. Rien ne permet d'établir que cet objet soit le même que celui confié à Soshi par Kaede. Kagero évoque également l'emprisonnement de l'Okasan et les pressentiments concernant les Kenketsu. Elle croit encore que l'Empire possède les informations nécessaires et qu'il convient d'attendre ses décisions.
 
-#### La désillusion politique et maternelle
+La proximité qui s'établit entre eux, avec sa part de séduction et d'hospitalité, rendra leurs divergences politiques ultérieures d'autant plus significatives. Nobuhisa n'est pas d'emblée à ses yeux l'homme qui menace l'avenir du clan : elle cherche d'abord à lui donner une raison de s'intéresser à cet avenir. [911! What's your emergency?](#rp-2133)
 
-Convoquée dans une assemblée autour de Raiko, elle se présente en tant que directrice d'hôpital et Eisenin, refusant de réduire sa valeur à sa condition de geisha. L'insulte et l'agression, puis les menaces d'Azamuku, la poussent à quitter les lieux. Sa colère affichée dissimule une terreur réelle ; elle choisit sa survie plutôt qu'une démonstration de bravoure. [Acquisition forcée](#rp-2178).
+#### La difficulté de s'autoriser le bonheur
 
-Elle explique à Soshi pourquoi elle a quitté la réunion, évoque les menaces pesant sur Kumo et doute de ses propres aptitudes. Elle estime sa fille plus forte qu'elle et lui demande de former Kyoko pour lui permettre un destin indépendant des chaînes claniques. Elle s'interroge sur le bonheur de Soshi et sur la valeur de sa propre présence dans sa vie. Soshi l'encourage à reconnaître ce qu'elle a déjà construit. Deux messages très proches (24306 et 24307) sont conservés comme deux entrées sources, sans doubler leur poids interprétatif. [Discussion sans langue de bois](#rp-2218).
+Les scènes artistiques donnent une autre image du quotidien de Kagero. Après une représentation, Riku l'amène à prolonger le moment auprès des autres au lieu de regagner immédiatement sa solitude. Kagero accepte de participer à un prochain spectacle et envisage de faire rencontrer sa fille à l'artiste Hattori. La création commune lui offre la possibilité d'établir une relation qui ne commence pas par le rang de chacun dans la société impériale. [Après l'effort, la récompense!](#rp-1918)
 
-Elle annonce l'ouverture de la deuxième section de sa clinique. Dans les échanges sur Raiko avec Soshi, Iwata et Nobuhisa, elle considère la mort de Raiko comme inéluctable, doute des manœuvres de Shizuka et souhaite une transformation profonde du quartier Miwaku. La réformatrice opposée à une révolution sanglante en vient à accepter une solution létale ciblée : son idéal de dignité collective ne disparaît pas, mais sa patience s'érode. [Une petite conversation](#rp-2256).
+Lors de la fête de l'Empire, sa participation à Groove Heaven lui apporte une joie dont elle éprouve pourtant des difficultés à profiter. Le plaisir fait renaître la culpabilité qu'elle associe à la mort de Shun et à la disparition de Soshi. Elle s'éloigne avant de rejoindre à nouveau ses partenaires. L'expérience donne à son projet culturel une portée plus intime : elle découvre que l'art peut réunir les individus sans leur demander d'oublier entièrement les circonstances de leur existence.
 
-#### Les limites du devoir médical
+La rencontre avec Shindō après un spectacle prolonge cette disposition. Elle insiste sur la part collective du travail accompli et lui propose de partager un moment dans une échoppe. Le quotidien d'une artiste, fait de rencontres, de préparation et de transmission, constitue une alternative à une conception du renouveau Miwaku qui ne reposerait que sur les luttes de pouvoir. [Fête de L'Empire](#rp-2157) [Ode à l'Art Miwaku](#rp-2025)
 
-Nobuhisa vient la solliciter pour une opération auprès des Kaguya, après l'avoir écartée des manœuvres contre Raiko. Elle le reçoit avec froideur, perçoit son influence sur l'avenir du clan et ne peut se permettre de lui nuire sans conséquence. Sa recommandation établit un pont avec Kyōta malgré leur conflit. [Un petit coup de main ?](#rp-2584).
+### Les limites de la conciliation (ans -5 à -4)
 
-Elle assiste Kaguya Kyōta lors de l'interruption de grossesse de Kaiya. Elle affirme que l'entraide entre médecins prime sur les préjugés et mobilise son savoir médical pour atténuer la douleur, sans promettre de la supprimer entièrement. Son expérience des femmes Miwaku rend la situation familière et douloureuse ; elle ne condamne pas la patiente. [Paix à l'âme en peine.](#rp-2714).
+L'hôpital et les représentations offrent à Kagero une possibilité d'agir en faveur du clan. Ils ne suffisent cependant pas à la soustraire aux luttes d'influence dont dépendent ses activités et la sécurité de sa famille. Sa proximité croissante avec Azamuku, puis l'affrontement avec Nobuhisa, révèlent combien ses convictions médicales et politiques peuvent entrer en conflit.
 
-Après l'opération de Kaiya, elle suggère à Kyōta de laisser mourir ou d'éliminer Nobuhisa, blessé, qu'elle voit comme un obstacle à la liberté du clan. Kyōta refuse au nom de son serment et de ses responsabilités envers les siens. Nobuhisa menace sa mère et sa fille ; Kagero juge sa famille trop précieuse pour vérifier s'il bluffe. Elle participe finalement au soin avec Yūhei présent, en stabilisant le blessé. Le récit précise que sa famille passe avant tout, même lorsque cela lui coûte sa place parmi les shinobi. Le soin est réel, mais il ne prouve pas qu'elle renonce à son hostilité. Ce RP contredit directement l'idéal médical de ses débuts et montre jusqu'où son ressentiment politique peut peser sur le soin. [Effacer l'ardoise](#rp-2777).
+#### Retrouver une intimité sans oublier Shun
 
-Après la fin du règne de Raiko, elle constate une amélioration de la condition des Miwaku, mais vit celle-ci comme une victoire confisquée. Elle soupçonne Nobuhisa et demeure frustrée du retrait de Kyōta. Urushi, recommandée par Iwata, vient demander un enseignement médical ; malgré sa méfiance envers les Hattori, Kagero l'accueille. Le RP ne montre pas encore la formation accomplie. [La connaissance d'une Amie](#rp-2973).
+Une peinture de Kyoko inspire à Kagero le rêve d'un foyer réuni, dont l'ambiance chaleureuse contraste avec le surgissement d'une nouvelle prémonition. Elle avertit Azamuku et cherche à se rapprocher de cet homme dont l'influence pourrait protéger sa famille. La séduction constitue d'abord pour elle une manière d'agir sur une situation dont elle ne maîtrise pas tous les enjeux.
 
-### V. Survivre à l'effondrement
+Leur entretien transforme néanmoins cette intention. Kagero se laisse troubler par un mélange de défi, de peur et de curiosité qu'elle distingue elle-même d'un amour romanesque. Elle découvre une intimité et des émotions auxquelles elle avait longtemps renoncé. Elle s'inquiète de la solitude d'Azamuku, de ses missions et de la possibilité qu'un agent devenu trop influent finisse par être écarté par l'Empire.
 
-An 0. À Ta, elle soigne et combat sans accepter un sacrifice aveugle au bénéfice du pouvoir.
+Leur rapprochement ne supprime pas ses préoccupations politiques. Elle lui demande de survivre, espère qu'il contribuera au renouveau des Miwaku, s'engage à aider l'enfant qu'il évoque et prévoit de prévenir Soshi. La crainte de perdre un nouvel être auquel elle s'attache ravive la frustration qui avait accompagné la mort de Shun. Le désir qu'elle éprouve ne permet pas d'établir une union durable ou des sentiments amoureux entièrement réciproques. Il montre en revanche qu'elle demeure capable d'imaginer une existence dont le deuil ne serait pas la seule composante. [J'ai fait un rêve...](#rp-2113)
 
-#### Les soins et le combat à Ta
+#### Le prix de la reconnaissance politique
 
-À Ta, elle rejoint Masashi et Rin, expose son expertise médicale et s'intéresse aux capacités du jeune Hattori. Elle perçoit le trouble de Masashi sans pouvoir établir un diagnostic et reconnaît Saikopasu parmi les ennemis liés aux Kenketsu. Son ancien interlocuteur médical est désormais une menace concrète : elle a déjà dû lui échapper alors qu'il infectait des Kumojins, selon le récit de la scène. [Les murmures de l’ombre protectrice](#rp-3573).
+L'assemblée réunie autour de Raiko confronte Kagero à la précarité du statut qu'elle a acquis. Elle revendique sa qualité de directrice d'hôpital et d'Eisenin plutôt que d'accepter d'être réduite à sa condition de geisha. L'insulte et l'agression, puis les menaces d'Azamuku, la conduisent pourtant à quitter la réunion. Derrière sa colère, le récit fait apparaître une peur qui ne correspond pas à l'image de fermeté qu'elle cherche à offrir à ses interlocuteurs. [Acquisition forcée](#rp-2178)
 
-Elle combat en soutien avec ses scalpels de chakra, tente de stopper l'hémorragie d'un soldat et rappelle le caractère temporaire du soulagement. Elle réprimande Rin au sujet de son conflit avec son père et insiste sur sa responsabilité envers les autres. Elle croit encore en la capacité de l'Empire à surmonter la crise, mais refuse de donner sa vie pour un souverain dont elle doute qu'il la sauverait en retour. [Les secrets de Ta](#rp-3585).
+La discussion avec Soshi donne à cet échec une portée familiale. Kagero estime sa fille plus forte qu'elle-même et lui demande de former Kyoko afin qu'elle puisse échapper aux chaînes qu'elle associe à leur condition. Elle s'interroge aussi sur le bonheur de Soshi et sur ce qu'elle est encore capable de lui apporter. Sa fille l'encourage à reconnaître la valeur de ce qu'elle a déjà accompli.
 
-### VI. Le lys épineux
+Le progrès de l'hôpital ne lui permet donc pas de se soustraire à toutes ses inquiétudes. Lorsqu'elle annonce l'ouverture de la deuxième section de sa clinique, les discussions avec Soshi, Iwata et Nobuhisa portent également sur l'avenir de Raiko. Kagero considère désormais sa mort comme inévitable et doute des manœuvres de Shizuka. La femme qui espérait améliorer la condition des Miwaku par le dialogue en vient à envisager que certains obstacles politiques ne pourront être écartés autrement que par la violence. [Discussion sans langue de bois](#rp-2218) [Une petite conversation](#rp-2256)
 
-An 8. Enseignement discret, quête de Kyoko et coopération avec Daiki contre l'appropriation impériale d'un pouvoir.
+#### Une médecine qui ne peut être séparée des choix politiques du soignant
 
-#### Les visions et la recherche de Kyoko
+Le désaccord avec Nobuhisa se prolonge lorsqu'il vient solliciter son aide pour une intervention auprès des Kaguya. Kagero n'oublie pas qu'il l'a écartée des manœuvres concernant Raiko. Elle reconnaît l'influence qu'il peut exercer sur le devenir du clan, ce qui l'empêche de le traiter comme un simple adversaire personnel. Sa recommandation lui permet néanmoins de rencontrer Kyōta. [Un petit coup de main ?](#rp-2584)
 
-Dans une petite ville du Royaume Hattori, elle enseigne secrètement l'Irou Jutsu à des jeunes. Une vision d'un œil multicolore et de perturbations célestes la pousse à écrire et à enquêter dans les archipels du Sud. Elle s'inquiète pour Soshi et obtient le concours d'un contact du port d'Unabara par pression. Le déplacement relève d'une initiative personnelle, non d'une mission officiellement mandatée. [Œil de Sang et Brume du Sud](#rp-3628).
+Auprès de celui-ci, elle participe à l'interruption de grossesse de Kaiya. Elle refuse que les préjugés entre clans constituent un obstacle à l'entraide entre médecins et cherche à diminuer la douleur de la patiente. La situation lui rappelle certaines expériences vécues par les femmes Miwaku. Elle ne prétend pas pouvoir supprimer toutes les souffrances de Kaiya, mais ne la condamne pas pour sa décision. [Paix à l'âme en peine.](#rp-2714)
 
-À Shinkiri-jima, elle expose les réflexions sur la voyance Miwaku et les ondes énergétiques évoquées jadis avec Masashi. Le récit rappelle une prémonition collective annonçant le Kakusei et distingue la création de la vision, qui ne dépend pas de l'énergie spirituelle selon la narration, de l'hypothèse de Masashi sur la transmission des informations par une onde énergétique. Elle a volontairement omis de sa lettre une partie de sa vision : elle y a aperçu sa fille Kyoko. Elle évoque la possibilité d'interroger un Hattori aux yeux de serpent mais souligne la persistance dans le Sud d'une hiérarchie défavorable aux Miwaku, plus encore aux femmes. Elle recueille des témoignages sur les éclipses et aide une ancienne Kirijin enceinte grâce à l'échographie médicale. Un pêcheur lui offre un bateau et rapporte des disparitions de médecins et de senseurs ; elle se demande si elles éclairent celle de sa fille. Les rumeurs et sa déduction ne constituent pas une preuve. [Hone-zake & débusquage](#rp-3629).
+La confrontation suivante avec Kyōta rend cette conception du soin beaucoup plus difficile à maintenir. Nobuhisa est blessé et Kagero voit dans cette situation la possibilité d'écarter un homme dont elle redoute les ambitions. Elle propose de ne pas le sauver ou de l'éliminer. Le Kaguya lui oppose son serment et sa responsabilité envers les siens. Il refuse de transformer leur compétence médicale en un moyen de résoudre un conflit politique.
 
-#### L'enquête dans les archipels
+Nobuhisa menace alors la famille de Kagero. Elle ne souhaite pas prendre le risque de découvrir s'il est capable de mettre sa menace à exécution et participe finalement à son traitement en présence de Yūhei. Le soin qu'elle lui apporte est réel, mais il ne résulte pas simplement d'un retour à ses convictions médicales. La sécurité de sa famille l'oblige à préserver la vie d'un homme qu'elle aurait voulu écarter. La médecine retrouve ainsi, sous une forme particulièrement douloureuse, la fonction de protection des siens qui avait motivé sa vocation. [Effacer l'ardoise](#rp-2777)
 
-Le bateau atteint un port où son contact lui indique les possibilités de déplacement entre îles. Elle poursuit l'enquête, attentive à la surveillance et au temps qui lui manque. Cette transition matérialise son autonomie logistique et le soutien obtenu auprès des habitants. [Brume sur pilotis](#rp-3636).
+La fin du règne de Raiko n'apporte pas à Kagero la satisfaction qu'elle aurait pu attendre de l'amélioration de la condition des Miwaku. Elle éprouve le sentiment que d'autres ont confisqué une partie de cette victoire et conserve sa méfiance envers Nobuhisa. Elle accueille pourtant Urushi, recommandée par Iwata pour apprendre la médecine, malgré sa défiance envers les Hattori. Le début de cette relation ne permet pas encore de connaître les résultats de leur enseignement. Il montre néanmoins que la frustration politique de Kagero ne l'a pas conduite à renoncer à toute transmission. [La connaissance d'une Amie](#rp-2973)
 
-#### La coopération avec Daiki et la prisonnière
+### Survivre à l'effondrement (an 0)
 
-Une maison qu'elle comptait inspecter a été vidée de ce qu'elle cherchait. Elle rencontre Daiki et, après une confrontation initiale, lui propose de coopérer. Elle se présente comme une Kumojin agissant pour des motifs personnels, affirme que l'Empire ne doit pas obtenir la capacité recherchée et ne révèle que les éléments nécessaires à leur entente. Le Kitto accepte une alliance prudente, sans affiliation commune. [Éclipses](#rp-3637).
+Le retour de Kagero à Ta donne une dimension particulière à sa participation au Kakusei. C'est dans cette région qu'elle avait perdu Shun. Elle y intervient désormais avec des compétences médicales acquises au prix de plusieurs années de travail, auprès de représentants d'un pouvoir dont elle ne partage plus sans réserve les décisions.
 
-Kagero et Daiki accèdent à Hinae détenue par les impériaux. Elle exploite son statut dans une zone cogérée, improvise face au déguisement peu convaincant du Kitto et détecte l'arrivée des généraux. Ils se retirent sans libérer Hinae. Daiki reçoit des visions au contact de la prisonnière ; Kagero reconnaît son état et lui demande de partager ce qu'il sait. Elle cherche une Gaikotsu et une enfant aux yeux multicolores avant l'Empire, soupçonne un lien avec une femme rencontrée ou reconnue et repart vers Shinkiri-jima. Les motivations de Daiki et les siennes convergent sans se confondre. Les derniers messages des partenaires ouvrent une intrigue parallèle : Soshi, malade et fiévreuse, cherche sa mère avec Kazuko, qui la porte et s'inquiète pour elle. Ce besoin de retrouver Kagero est attesté du côté de Soshi ; rien ne démontre que sa mère en soit déjà informée. Le récit ne montre pas leurs retrouvailles ni la résolution de la quête de Kyoko. [Clarté dérobée](#rp-3646).
+#### Soigner sans accepter l'idée d'un sacrifice inconditionnel
+
+Kagero rejoint Masashi et Rin, expose son expérience médicale et s'intéresse aux aptitudes du jeune Hattori. Elle perçoit le trouble de Masashi sans pouvoir en établir précisément la cause. La présence de Saikopasu parmi les ennemis liés aux Kenketsu prolonge les inquiétudes qu'elle avait autrefois exprimées devant le danger de certaines connaissances médicales. Elle a déjà dû lui échapper alors qu'il infectait des Kumojins. [Les murmures de l’ombre protectrice](#rp-3573)
+
+Pendant la confrontation, elle emploie ses scalpels de chakra pour soutenir les combattants et tente de stopper l'hémorragie d'un soldat. Elle rappelle que le soulagement qu'elle peut lui apporter n'a pas nécessairement un caractère définitif. Elle reproche aussi à Rin de laisser son désaccord avec son père compromettre la sécurité de ceux qui les accompagnent.
+
+Kagero ne souhaite pas que l'Empire s'effondre. Elle doute toutefois que l'autorité qu'elle sert accorde à sa propre existence une valeur comparable à celle qu'elle attend de ses sacrifices. Le devoir de protéger ses compagnons ne suffit plus à lui faire considérer sa mort au service du souverain comme une perspective acceptable. [Les secrets de Ta](#rp-3585)
+
+### Le lys épineux (an 8)
+
+Huit ans après le Kakusei, Kagero vit dans un monde où les conditions d'exercice de la médecine et du chakra ont profondément changé. Elle n'a pas renoncé à transmettre ce qu'elle sait. Son activité devient cependant plus discrète, et une vision liée à la disparition de sa fille Kyoko lui donne une raison de quitter le cadre dans lequel elle avait jusqu'alors cherché à reconstruire son existence.
+
+#### Une nouvelle enquête dont elle dissimule une partie des raisons
+
+Dans une petite ville du Royaume Hattori, Kagero enseigne secrètement l'irōjutsu à de jeunes personnes. Une vision associant un œil multicolore et des phénomènes célestes l'amène à écrire et à entreprendre des recherches dans les archipels du Sud. Elle s'inquiète également pour Soshi et obtient le concours d'un contact du port d'Unabara par la pression. Cette démarche relève de son initiative personnelle plutôt que d'une mission ordonnée par le pouvoir. [Œil de Sang et Brume du Sud](#rp-3628)
+
+À Shinkiri-jima, elle s'intéresse aux mécanismes de la voyance Miwaku. Le récit évoque une prémonition collective annonçant le Kakusei et distingue la production d'une vision de l'hypothèse, discutée autrefois avec Masashi, d'une transmission d'informations par des ondes énergétiques. Kagero ne partage cependant pas tous les éléments de ce qu'elle a perçu : elle a reconnu Kyoko dans sa vision et a omis cette information dans sa lettre.
+
+La possibilité d'interroger un Hattori aux yeux de serpent lui rappelle que les hiérarchies dont elle a souffert n'ont pas disparu dans le Sud. Elle cherche néanmoins à obtenir des renseignements auprès des habitants. L'aide médicale qu'elle apporte à une ancienne Kirijin enceinte, notamment par une échographie, lui permet de renouer avec une fonction qui ne dépend pas de son appartenance politique. Un pêcheur met un bateau à sa disposition et lui parle de disparitions de médecins et de senseurs. Kagero se demande si elles peuvent expliquer celle de Kyoko ; cette hypothèse ne constitue pas encore une preuve.
+
+Le trajet vers un autre port lui permet d'organiser la suite de ses déplacements entre les îles. Elle doit poursuivre ses recherches tout en tenant compte de la surveillance et du peu de temps dont elle pense disposer. [Hone-zake & débusquage](#rp-3629) [Brume sur pilotis](#rp-3636)
+
+#### L'alliance avec Daiki et les limites de la confiance
+
+Une maison que Kagero comptait examiner a déjà été vidée des éléments qu'elle recherchait. Elle y rencontre Daiki et, après une confrontation initiale, lui propose de coopérer. Elle se présente toujours comme Kumojin, mais insiste sur le caractère personnel de ses démarches. Elle ne souhaite pas que l'Empire s'empare du pouvoir auquel leurs recherches semblent les conduire. Daiki n'a pas nécessairement les mêmes raisons qu'elle de s'y intéresser ; leur entente repose sur la possibilité d'éviter une conséquence qu'ils jugent tous deux dangereuse. [Éclipses](#rp-3637)
+
+Leur accès à Hinae, prisonnière des impériaux, montre la complémentarité de leurs dispositions. Kagero exploite son statut dans une zone cogérée, improvise face aux difficultés du déguisement de Daiki et détecte l'arrivée des généraux. Ils se retirent sans avoir libéré Hinae. Lorsque Daiki reçoit des visions à son contact, Kagero reconnaît son trouble et cherche à comprendre ce qu'il a perçu.
+
+La recherche d'une Gaikotsu et d'une enfant aux yeux multicolores devient une nouvelle piste. Kagero veut les retrouver avant l'Empire et décide de reprendre le chemin de Shinkiri-jima. Les motivations de Daiki demeurent distinctes des siennes, et leur coopération ne constitue pas un changement d'affiliation politique pour la médecin.
+
+Une autre intrigue se développe parallèlement à leur enquête. Soshi, malade et fiévreuse, cherche sa mère avec Kazuko, qui la porte et s'inquiète de son état. Kagero ignore peut-être encore cette démarche. La mère qui espère retrouver Kyoko est ainsi recherchée par son autre fille, sans que les derniers événements établissent leurs retrouvailles. [Clarté dérobée](#rp-3646)
 
 ## Personnalité
 
@@ -156,26 +186,47 @@ Dans les derniers RP, elle maintient son identité kumojine mais ne se croit plu
 
 ## Idéologie et philosophie
 
+### La dignité du clan au sein d'un ordre qui le subordonne
+
+Le projet partagé par Kagero et Shun ne repose pas sur le refus de toute appartenance à Kumo. Malgré l'enlèvement de Kaya, ils ont conservé l'espoir que la condition des Miwaku puisse être améliorée à l'intérieur du village. Leur loyalisme doit donc être distingué d'une acceptation de chacune des pratiques de l'Empire.
+
+L'art et la médecine donnent à cette conviction une forme concrète. Kagero veut que les Miwaku puissent faire reconnaître leurs compétences autrement que par la soumission ou la seule force militaire. Elle accepte de travailler avec les Hattori et de transmettre son savoir à Urushi, parce qu'elle considère que l'appartenance clanique ne devrait pas déterminer entièrement les possibilités offertes à une personne.
+
+La multiplication des humiliations et des blocages politiques l'amène cependant à douter de la capacité du système à se transformer par la coopération. Les propos concernant Raiko, puis sa confrontation avec Nobuhisa, montrent qu'elle ne souhaite plus préserver l'ordre au prix du maintien de certaines dominations. Cette diminution de la valeur qu'elle accorde à l'ordre impérial ne constitue pas un abandon de sa loyauté envers les Miwaku ou Kumo. [La fierté Miwaku [Ft. Azamuku]](#rp-1910) [Sans racines](#rp-1934) [Acquisition forcée](#rp-2178) [Une petite conversation](#rp-2256) [Effacer l'ardoise](#rp-2777) [La connaissance d'une Amie](#rp-2973)
+
+### Soigner, préserver l'autonomie et reconnaître les limites de la bienveillance
+
+La médecine occupe chez Kagero une place particulière parce qu'elle associe la connaissance et la responsabilité envers ceux qui en subissent les effets. Son inquiétude face à Saikopasu, puis sa découverte de l'ancien laboratoire, la conduisent à défendre le consentement des personnes participant aux recherches. Le passé de Soshi donne à ce principe une portée qui ne se limite pas à une règle professionnelle.
+
+Ses rencontres avec Law et Kaiya illustrent deux autres aspects de cette conception du soin. Elle ne souhaite pas que Law se construise uniquement à travers la vengeance et ne lui impose pas de révéler ce qu'il préfère taire. Face à Kaiya, elle privilégie l'entraide médicale et la diminution de la souffrance plutôt que les préjugés ou la condamnation de sa décision. L'humanisme de Kagero s'exprime alors par la reconnaissance de la liberté individuelle.
+
+Nobuhisa met cette conception à l'épreuve. Kagero en vient à lui refuser intérieurement la protection qu'elle souhaitait garantir aux patients. La scène est particulièrement importante parce que son désaccord avec Kyōta ne porte pas sur la capacité à sauver le blessé, mais sur le fait de considérer ou non sa vie comme subordonnée à un objectif politique. L'augmentation du radicalisme de Kagero ne se traduit pas par une disparition de toutes ses convictions médicales ; elle révèle les circonstances dans lesquelles elle est prête à s'en écarter. [Naissance d'une vocation : Eisenin](#rp-2087) [Projet et soutien.](#rp-2056) [Entrainement d'élite](#rp-2147) [Paix à l'âme en peine.](#rp-2714) [Effacer l'ardoise](#rp-2777)
+
+### Le lien familial au cœur de la responsabilité collective
+
+L'attachement de Kagero aux Miwaku ne s'oppose pas nécessairement à celui qu'elle éprouve pour sa famille. Le projet de Shun, les expériences subies par Soshi et l'avenir de Kyoko donnent au renouveau clanique une signification intime. La transmission du savoir et de la culture constitue à ses yeux une possibilité d'éviter à d'autres enfants les souffrances qu'elle associe à son propre foyer.
+
+Cette volonté ne lui permet cependant pas d'ignorer les aspirations particulières de ses filles. Kaede lui rappelle que les retrouvailles avec Soshi n'impliquent pas le retour à l'autorité qu'elle exerçait autrefois. Le fait de demander à son aînée de former Kyoko témoigne à la fois de sa confiance envers elle et de la conscience de ses propres limites.
+
+Lorsque Nobuhisa menace ses proches, Kagero choisit de les préserver plutôt que de poursuivre son objectif politique immédiat. La loyauté familiale devient ainsi une limite au radicalisme qu'elle avait elle-même exprimé. Le collectivisme du personnage ne repose pas uniquement sur un principe abstrait : la valeur qu'elle accorde à la liberté du clan dépend de ce qu'elle souhaite rendre possible pour les personnes auxquelles elle tient. [Sans racines](#rp-1934) [La boîte à secret.](#rp-2001) [Discussion sans langue de bois](#rp-2218) [Effacer l'ardoise](#rp-2777)
+
+### La liberté d'agir dans le monde post-Kakusei
+
+Le dernier parcours de Kagero prolonge plusieurs dispositions anciennes dans un contexte différent. Elle conserve sa compétence médicale et sa volonté de transmettre, mais ne considère plus qu'elle doive attendre l'autorisation du pouvoir pour les exercer. Son enquête et sa coopération avec Daiki montrent qu'elle est disposée à agir auprès d'une personne dont l'engagement politique diffère du sien.
+
+Le pragmatisme de cette alliance ne signifie pas que Kagero renonce à son identité kumojine. Elle reconnaît un danger commun dans la possibilité que l'Empire obtienne le pouvoir qu'ils recherchent et ne révèle à Daiki que ce dont leur coopération a besoin. Sa liberté d'action s'est affirmée au prix d'une méfiance accrue envers les institutions.
+
+La voyance donne à cette période une dimension transcendante plus présente. Kagero ne prétend cependant pas maîtriser la signification de ses visions ni adhérer à une explication religieuse entièrement définie. Elle cherche à confronter son expérience aux hypothèses énergétiques, aux témoignages et aux événements qu'elle observe. L'espoir de retrouver Kyoko transforme une question de connaissance en une démarche qui engage toute son existence. [Les secrets de Ta](#rp-3585) [Œil de Sang et Brume du Sud](#rp-3628) [Hone-zake & débusquage](#rp-3629) [Éclipses](#rp-3637) [Clarté dérobée](#rp-3646)
+
 [[viz:radar]]
+
 [[viz:ideology-values]]
+
 [[viz:ideology-methods]]
+
 [[viz:paradoxe]]
 
-**Humanisme.** Elle défend le soin et l'accès aux arts indépendamment de l'origine, soutient Law et Kaiya, puis aide une ancienne Kirijin enceinte malgré la surveillance impériale. Son hostilité à Nobuhisa montre néanmoins que son humanisme peut devenir sélectif lorsque son clan est menacé. [La fierté Miwaku [Ft. Azamuku]](#rp-1910) · [Entrainement d'élite](#rp-2147) · [Paix à l'âme en peine.](#rp-2714) · [Effacer l'ardoise](#rp-2777) · [Hone-zake & débusquage](#rp-3629)
-
-**Liberté.** Elle rejette progressivement les chaînes imposées aux Miwaku, notamment aux femmes et à Soshi. D'abord réformatrice au sein du système, elle en vient à transmettre clandestinement l'Irou Jutsu et à refuser l'appropriation d'une faculté par Teikoku. Cette liberté est liée à la protection des siens, pas à une doctrine politique universelle explicitement formulée. [Sans racines](#rp-1934) · [Discussion sans langue de bois](#rp-2218) · [Œil de Sang et Brume du Sud](#rp-3628) · [Éclipses](#rp-3637)
-
-**Ordre.** L'ordre impérial paraît initialement une condition de stabilité et de réforme. Les humiliations, Raiko et les manipulations sapent cette confiance. Elle continue à reconnaître Kumo comme son foyer mais distingue sa sécurité des intérêts du pouvoir. [La fierté Miwaku [Ft. Azamuku]](#rp-1910) · [Une petite conversation](#rp-2256) · [Les secrets de Ta](#rp-3585)
-
-**Loyauté.** La fidélité à Shun et aux filles nourrit sa fidélité clanique. Elle n'abandonne pas ses compatriotes lors du Kakusei mais conteste l'idée que son devoir exige nécessairement sa mort. Son alliance avec Daiki est circonstancielle. [Projet et soutien.](#rp-2056) · [J'ai fait un rêve...](#rp-2113) · [Les secrets de Ta](#rp-3585) · [Éclipses](#rp-3637)
-
-**Pragmatisme.** L'hôpital, la coopération médicale et l'enquête montrent sa capacité à construire des solutions concrètes. Elle privilégie l'information et l'adaptation, sans être à l'abri des emportements ni des préjugés. [Projet et soutien.](#rp-2056) · [Touche pas aux n'Ainés (Suite 2)](#rp-1980) · [Clarté dérobée](#rp-3646)
-
-**Radicalisme.** Elle refuse d'abord la révolution sanglante d'Azamuku, puis accepte la mort de Raiko et envisage celle de Nobuhisa. La radicalisation est ciblée, liée aux blocages et à la peur d'une domination durable, non une volonté attestée de destruction indiscriminée. [La fierté Miwaku [Ft. Azamuku]](#rp-1910) · [Une petite conversation](#rp-2256) · [Effacer l'ardoise](#rp-2777)
-
-**Transcendance.** Les astres et la lumière sont d'abord des motifs poétiques. Sa voyance Miwaku et la vision de Kyoko acquièrent une fonction déterminante après le Kakusei. Elle cherche toutefois à comprendre le phénomène par l'observation énergétique ; ce n'est pas une adhésion démontrée à une doctrine divine. [La fierté Miwaku [Ft. Azamuku]](#rp-1910) · [Œil de Sang et Brume du Sud](#rp-3628) · [Hone-zake & débusquage](#rp-3629)
-
-**Collectivisme.** L'art partagé, le projet hospitalier et la dignité clanique constituent un idéal collectif. Sa quête personnelle tardive ne détruit pas cette orientation : elle montre que le bien du groupe ne peut plus exiger l'effacement systématique de ses attaches intimes. [Ode à l'Art Miwaku](#rp-2025) · [Projet et soutien.](#rp-2056) · [Hone-zake & débusquage](#rp-3629)
+*Évaluation interprétative des huit axes communs. La loyauté et le collectivisme sont durables, tandis que la confiance dans l'ordre impérial diminue. Le radicalisme culmine dans les conflits politiques de l'an -5 à -4 ; le pragmatisme et la liberté d'action deviennent ensuite déterminants. L'humanisme fluctue selon les conflits entre soin et protection clanique, et la transcendance gagne en importance à travers les visions de l'an 8.*
 
 ## Relations
 
@@ -306,7 +357,67 @@ Le sort de Kyoko, fille de Kagero, et l'origine exacte de l'œil multicolore res
 
 ## Conclusion
 
-Kagero ne se résume ni à son deuil ni à sa maternité. Elle tente de transformer la culpabilité en soin, la fierté blessée en institutions et la culture en lien collectif. Mais cette volonté de réparation se heurte à ses propres limites : le ressentiment peut l'amener à trahir ses principes, et sa quête de protection peut lui faire dissimuler ses intentions. L'intérêt de son arc tient à la continuité de ses attaches dans un monde qui change. Le dernier parcours connu n'est pas celui d'une femme ayant renoncé à Kumo, mais celui d'une Kumojin qui refuse que la loyauté efface sa liberté d'agir.
+*Analyse critique du personnage et de son parcours à ce jour.*
+
+### Une existence qui ne se construit pas uniquement autour de la perte
+
+La mort de Shun et la disparition de Kaya donnent une cohérence considérable aux décisions de Kagero. Mais l'une des qualités de son écriture réside précisément dans le fait que ces événements n'épuisent pas ce qu'elle est. La danse, les spectacles et les moments partagés avec les autres Miwaku permettent au personnage d'exister en dehors des seules situations où elle doit sauver quelqu'un.
+
+Le passage de la fête impériale est à ce titre important. Kagero éprouve de la joie, puis s'interroge sur son droit à la ressentir. Sa culpabilité ne se manifeste donc pas uniquement lorsque la vie de quelqu'un est menacée ; elle compromet également sa capacité à profiter d'une existence que Shun et Kaya ne partagent plus avec elle. Le plaisir devient momentanément une forme de trahison aux yeux de celle qui estime ne pas avoir accompli tout ce qu'elle leur devait.
+
+C'est pourquoi la création de l'hôpital ne constitue pas une simple progression professionnelle. Kagero y trouve une activité susceptible de transformer ce sentiment de responsabilité en quelque chose d'utile. Elle ne peut pas modifier les événements à l'origine de sa vocation, mais peut tenter d'en empêcher la répétition auprès d'autres personnes. La réussite de ce projet ne suffit pourtant pas à effacer les difficultés dont il est né.
+
+### Une mère à laquelle les retrouvailles ne restituent pas le passé
+
+Sans racines me paraît être l'un des récits les plus réussis de Kagero. Il aurait été facile de présenter le retour de Kaya comme l'accomplissement de l'un de ses principaux désirs et, par conséquent, comme une résolution immédiate du deuil. La confrontation avec Soshi montre au contraire que la personne retrouvée ne peut pas simplement reprendre la place que sa mère lui avait conservée.
+
+La chambre de Kaya matérialise particulièrement bien cette difficulté. Kagero a préservé un espace dans lequel l'enfant pouvait revenir, mais elle ne dispose pas d'un moyen équivalent de restituer les années qui ont transformé sa fille. Soshi possède une histoire que sa mère ne partage pas et des aspirations qu'elle ne peut pas déterminer pour elle.
+
+Le rôle de Kyoko donne une autre profondeur aux retrouvailles. La seconde fille n'a pas connu l'absence de Kaya de la même manière que Kagero : elle a grandi dans un foyer où cette absence continuait d'occuper une place. La douleur de sa mère est devenue une partie de sa propre histoire. Le rapprochement des deux sœurs ouvre une possibilité de reconstruction qui ne consiste pas simplement à rendre à Kagero la famille qu'elle souhaitait retrouver.
+
+L'intervention de Kaede me semble d'autant plus pertinente qu'elle propose une réponse relativement simple à ce problème. Kagero doit renoncer à refaire l'éducation de Soshi pour apprendre à connaître la personne qu'elle est devenue. Son rôle de mère ne disparaît pas ; il cesse progressivement de dépendre de la possibilité de réparer tout ce qui s'est produit durant leur séparation.
+
+### L'importance de la culture dans son engagement politique
+
+La volonté de rendre leur dignité aux Miwaku distingue Kagero d'autres personnages du clan dont le parcours s'articule davantage autour de la force, du renseignement ou de la prise de pouvoir. L'art et la médecine ne sont pas chez elle des activités ajoutées à une identité de shinobi. Ils constituent les moyens par lesquels elle imagine pouvoir transformer la société dans laquelle elle vit.
+
+Cette conception donne un sens particulier à ses échanges avec Riku et à ses rencontres avec d'autres artistes. Kagero ne considère pas que la dignité des Miwaku exige nécessairement de maintenir une séparation entre eux et les Hattori. La possibilité de créer ensemble peut précisément permettre de faire apparaître des relations qui ne dépendent pas entièrement de leur rang respectif.
+
+La limite de cette démarche se manifeste lorsque les décisions politiques déterminent les possibilités concrètes dont elle dispose. L'hôpital lui donne une responsabilité et une reconnaissance, mais ne lui garantit pas d'être traitée avec respect lors de l'assemblée de Raiko. Le progrès de ses compétences ne suffit pas à supprimer les structures qui subordonnent son clan. L'évolution de sa position à l'égard de la violence devient alors intelligible sans qu'il soit nécessaire de considérer sa conception initiale de la réforme comme une simple naïveté.
+
+### Une vocation médicale mise en cause par ses propres motivations
+
+L'ancien laboratoire représente probablement le meilleur point de départ pour comprendre la portée d'Effacer l'ardoise. Kagero y défendait l'idée que les personnes ne devaient pas être traitées comme de simples ressources au service de l'acquisition d'un savoir. L'histoire de Soshi donnait à cette conviction une signification très personnelle. La médecine pouvait lui permettre de contribuer à la protection des autres sans reproduire les pratiques dont sa fille avait été victime.
+
+Lorsqu'elle propose à Kyōta d'éliminer Nobuhisa, elle se heurte pourtant à une question comparable : la perspective d'améliorer la condition du clan peut-elle justifier de traiter la vie d'un patient comme un obstacle à écarter ? La force de la scène tient à ce que Kyōta ne partage pas simplement l'opinion politique de son interlocutrice. Il refuse que leur fonction de médecins leur donne le droit de résoudre ainsi ce désaccord.
+
+Kagero finit par soigner Nobuhisa, mais le fait sous la pression d'une menace concernant sa famille. Le récit ne lui offre donc pas la possibilité d'effacer la contradiction par un retour évident à ses principes. Sa peur de perdre les siens, qui avait en partie motivé son engagement dans la médecine, est également ce qui la pousse à préserver la vie d'un homme auquel elle souhaite nuire.
+
+Je trouve cette construction particulièrement réussie. La capacité de Kagero à protéger Law, Kaiya ou une ancienne Kirijin ne devient pas moins sincère parce qu'elle éprouve une hostilité profonde envers Nobuhisa. Mais cette hostilité empêche également de faire de sa bienveillance une qualité qui s'appliquerait nécessairement à toutes les personnes dont elle pourrait avoir la charge.
+
+### Shun et Azamuku : le désir de reprendre possession de son existence
+
+Le rapprochement avec Azamuku ne doit pas être interprété comme une simple substitution sentimentale à Shun. Leur relation naît d'un intérêt commun pour le devenir des Miwaku et d'une volonté, chez Kagero, de protéger les siens grâce à l'influence d'un homme qu'elle considère comme dangereux.
+
+L'attirance se développe au-delà de cette intention première. Elle rappelle à Kagero qu'elle peut encore désirer, se laisser surprendre et éprouver une forme de proximité qui ne se réduit pas aux obligations de sa vie quotidienne. Le fait que la narration distingue cette attirance d'un amour romanesque permet de conserver la complexité de leur lien. Il n'est pas nécessaire de faire d'Azamuku un nouvel époux pour reconnaître l'importance de ce qu'il représente dans son parcours.
+
+Sa demande qu'il ne meure pas rejoint également une difficulté ancienne : son savoir médical ne lui garantit pas de préserver les personnes auxquelles elle s'attache. Le retour de cette peur dans une scène d'intimité prolonge les conséquences de la mort de Shun, sans faire de toute relation nouvelle une simple répétition de son deuil.
+
+### Une loyauté qui cesse progressivement de justifier la soumission
+
+Les derniers récits ne donnent pas l'image d'une Kagero qui aurait abandonné ce qu'elle souhaitait autrefois construire. Elle enseigne encore la médecine et continue à venir en aide à d'autres personnes. La différence se situe davantage dans les conditions auxquelles elle accepte d'exercer ces activités. Elle n'entend plus nécessairement attendre que les représentants du pouvoir reconnaissent la légitimité de ses décisions.
+
+La coopération avec Daiki donne une expression particulièrement concrète à cette évolution. Kagero peut s'allier à une personne dont elle ne partage pas l'engagement politique, parce que leurs recherches les conduisent à se préoccuper d'une même menace. Elle n'a pas besoin de renoncer à son identité kumojine pour considérer que les ambitions de l'Empire ne correspondent pas aux intérêts qu'elle cherche à protéger.
+
+La quête de Kyoko et la recherche entreprise parallèlement par Soshi et Kazuko prolongent aussi les enjeux familiaux du personnage. Kagero a passé une partie considérable de sa vie à essayer de retrouver ou de protéger ses filles ; le récit la place désormais dans la situation d'être elle-même recherchée par l'une d'elles. Cette convergence est particulièrement intéressante, mais son aboutissement ne peut pas être déduit des événements connus.
+
+### Appréciation générale
+
+Kagero possède une identité narrative qui dépasse chacune de ses fonctions. La geisha, la mère, la médecin et l'enquêtrice donnent des formes différentes à une même volonté d'agir sur les conditions d'existence des siens. Le récit gagne en profondeur lorsqu'il montre que ces fonctions ne conduisent pas toujours aux mêmes décisions.
+
+La principale difficulté de son parcours tient à certaines ellipses, notamment entre l'engagement hospitalier et la situation de l'an 8. Le devenir de ses projets et de plusieurs relations demeure peu documenté. L'évolution de son rapport à Kumo reste cependant intelligible grâce à la continuité de ses attaches et à la manière dont ses désillusions successives transforment sa conception du devoir.
+
+Sa force narrative réside finalement moins dans la résolution de ses pertes que dans les tentatives, parfois contradictoires, qu'elle entreprend pour leur donner un autre sens. Kagero souhaite préserver les possibilités d'existence qui ont été refusées à ses proches. Elle doit néanmoins apprendre qu'elle ne peut pas toujours y parvenir en décidant elle-même de ce que ceux-ci doivent devenir.
 
 ## Évaluation narrative
 

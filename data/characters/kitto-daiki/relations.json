@@ -28,7 +28,7 @@
       "target": "gaikotsu-akiko",
       "name": "Gaikotsu Akiko",
       "importance": 9.5,
-      "description": "Partenaire de mission et amie qu'il cherche à protéger des conséquences de la mort de Maïko. Il l'écoute sans jugement et propose de l'aider dans sa recherche familiale."
+      "description": "Partenaire de mission et amie. Après la mort de Maïko, il regrette de ne pas avoir porté lui-même le coup fatal afin de lui épargner le poids psychologique du meurtre. Il reconnaît qu'elle lui a probablement sauvé la vie et tait provisoirement ses interrogations sur son comportement. Il l'écoute ensuite sans jugement et propose de l'aider dans sa recherche familiale."
     },
     {
       "target": "gaikotsu-mai",
@@ -208,7 +208,7 @@
       "target": "minashigo-maiko",
       "name": "Minashigo Maïko",
       "importance": 8,
-      "description": "Adversaire recherchée qu'il souhaite neutraliser sans la tuer. Sa mort et l'état d'Akiko font résonner le vécu psychiatrique du Kitto."
+      "description": "Adversaire recherchée qu'il souhaite initialement neutraliser sans la tuer. Après le coup fatal porté par Akiko, il regrette de ne pas avoir assumé lui-même cette violence pour protéger sa partenaire. La scène fait résonner son expérience psychiatrique et révèle les limites d'un humanisme non pacifiste."
     },
     {
       "target": "sekken-nasana",

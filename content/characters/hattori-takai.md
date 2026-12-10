@@ -8,51 +8,73 @@ Hattori Takai est un shinobi de Kumo dont la trajectoire révèle les contradict
 
 [[viz:eras]]
 
-### I. Devenir digne de son sang
+### Devenir digne de son sang (vers l'an -14)
 
-Vers l'an -14. La faiblesse de Takai est vécue comme une honte familiale. Yūhei lui offre une autre manière de progresser, sans que le garçon renonce à son idéal de devenir un véritable Hattori.
+La prospérité du quartier Hattori n'offre pas à tous ses enfants le même sentiment d'appartenance. Alors que les autres jouent dans les rues, Takai s'isole pour lancer inlassablement ses kunais sur une bûche. Il pleure de frustration : la valeur qu'il croit devoir prouver à sa famille lui paraît hors de portée. Son père refuse de consacrer du temps à son entraînement avant qu'il ne se montre digne de son sang.
 
 #### Le sabre et la reconnaissance de Yūhei
 
-À dix ans, Takai s'entraîne seul et pleure de honte devant son manque de talent. Son père refuse de l'entraîner tant qu'il ne se montre pas digne de son sang. Yūhei lui propose de devenir utile autrement, mais l'enfant veut apprendre à être shinobi. Il tente de compenser ses lacunes par son poison ; son aîné lui fait comprendre que cette faculté ne remplace ni la maîtrise technique ni la dissimulation des intentions. Takai parvient à le mordre, sans gagner l'exercice, puis s'excuse de l'avoir blessé. Yūhei lui offre un premier katana adapté à sa morphologie, des armes de jet supplémentaires et l'accès à son dojo. Il compte informer les parents de sa prise en charge, ainsi que de celle de son propre maître. L'armurier rappelle que Yūhei avait lui-même acheté son premier sabre en présence de Buichi et du Raikage ; l'aîné transmet ainsi à Takai un geste de reconnaissance dont il a bénéficié. Le nom Hana désigne le premier sabre de Yūhei, non celui de Takai. La reconnaissance de cet aîné transforme une honte intériorisée en possibilité concrète de progression. [Un vrai Hattori](#rp-1982).
+La rencontre avec Yūhei lui offre une première possibilité de sortir de cette situation. L'aîné lui propose de contribuer autrement à la vie de son clan, mais Takai tient à devenir shinobi. Il possède le poison des Hattori et tente de compenser ses lacunes par son usage. Yūhei lui apprend toutefois que cet héritage ne remplace ni la maîtrise d'une arme ni la capacité à dissimuler ses intentions. L'enfant parvient à le mordre sans remporter l'exercice et s'excuse de l'avoir blessé.
 
-### II. L'épreuve du devoir collectif
+L'importance du geste de Yūhei réside surtout dans ce qui suit l'entraînement. Il accompagne Takai chez un armurier, lui offre un sabre adapté à sa morphologie et de nouvelles armes de jet, puis lui donne accès à son dojo. Il envisage d'en informer sa famille et son propre maître. L'armurier se souvient du jour où Yūhei avait lui-même obtenu Hana, son premier sabre, en présence de Buichi et du Raikage. Le geste se répète ainsi auprès d'un enfant qui n'a pas encore acquis la valeur qu'il voudrait que les autres lui reconnaissent.
 
-Vers l'an -5. La protection des aînés confronte le jeune shinobi à la coopération entre clans, à la valeur de Kagero et aux limites de ses propres jugements. Cette mission montre déjà les contradictions entre son idéal de prudence et sa provocation.
+Takai demeure attaché à son ambition de faire honneur aux Hattori. Il ne remet pas en question les exigences de son père, mais possède désormais une personne disposée à l'aider à y répondre. [Un vrai Hattori](#rp-1982)
 
-#### La mission des aînés
+### L'épreuve du devoir collectif (vers l'an -5)
 
-À dix-neuf ans, Takai reçoit une convocation du Raikage pendant sa méditation. Il rejoint Nori, Kagero et Kaemon afin d'enquêter sur une attaque contre les aînés. Il accorde spontanément davantage de confiance aux Hattori et s'amuse du malaise de Kagero, mais reconnaît son courage et la valeur de sa médecine, ainsi que l'apport martial du Shinayaka. La mission prime sur ses préférences ; l'attaque lui apparaît toutefois comme une atteinte à l'honneur du clan, qu'il entend laver. [Touche pas aux n'Ainés !](#rp-1943).
+Neuf années plus tard, la discipline et l'observation sont devenues des éléments importants de la manière dont Takai se définit. La mission consacrée à la protection des aînés l'oblige à employer ces dispositions auprès de shinobis de clans différents. Il découvre que l'efficacité du groupe suppose parfois de reconnaître des compétences auxquelles l'ordre social de Kumo n'accorde pas la même valeur qu'aux siennes.
 
-En route vers la maison de repos, Takai préfère observer avant d'agir et se considère comme un combattant d'appui plutôt que comme le premier à frapper. Les tensions entre les membres du groupe révèlent cependant ses propres présupposés : il juge sévèrement l'initiative de Kaemon et reproche à Kagero de l'assimiler aux abus de son clan. Il accepte de l'accompagner pour enquêter auprès des résidents, tandis que Nori et Kaemon suivent une autre piste. Leur coopération n'abolit pas la méfiance mutuelle. [Touche Pas Aux N'ainés ! (Suite)](#rp-1955).
+#### La place des autres dans l'Empire
 
-#### L'emprise de Kaemon et les limites du jugement
+Convoqué par le Raikage pendant sa méditation, Takai rejoint Nori, Kaemon et Miwaku Kagero. L'attaque contre les aînés constitue à ses yeux une atteinte à l'honneur du clan. Il fait davantage confiance à Nori qu'aux autres membres du groupe et s'amuse du malaise de Kagero, mais ne méconnaît ni ses aptitudes médicales ni l'intérêt des compétences martiales de Kaemon.
 
-Takai s'incline devant Hattori Sakurako et enquête avec Kagero sur les traces de l'intrusion. Lorsque l'infirmière gifle Kagero, Takai s'interpose sans agressivité : elle est d'abord sa partenaire et une militaire de Kumo, malgré leur différence de clan. Sakurako se révèle être la mère de l'Empereur. Il refuse ensuite de l'exposer comme appât et propose de prendre sa place. Il reconnaît intérieurement les qualités d'analyse de Kagero ainsi que ses propres lacunes en communication et sa difficulté à sortir des schémas habituels. L'hypothèse Kemuri, clan capable de se changer en fumée, conduit à préparer une embuscade collective. Quand Kaemon semble agir sous une emprise étrangère, Takai l'atteint avec une fléchette empoisonnée, puis obéit à Kagero en mettant les résidents à l'abri : il affirme que la protection des civils relève du devoir permanent. Il menace ensuite le Shinayaka inconscient et provoque délibérément Kagero, laquelle rappelle l'intérêt d'étudier l'emprise plutôt que d'exécuter un camarade. Il participe aux préparatifs de l'interrogatoire. Lorsque la fumée s'échappe de Kaemon, il tranche prématurément ses liens ; Kagero lui reproche cette imprudence. Le récit de Sakurako établit la mort du Kemuri, mais les personnages n'en sont pas certains. La médecin demande à Takai d'aller chercher une escorte et entreprend de retirer son poison ; son retour en ville n'est pas raconté. Le RP oppose sa lucidité tactique à son manque de mesure, sans le réduire à son appartenance. [Touche pas aux n'Ainés (Suite 2)](#rp-1980).
+Le trajet vers la maison de repos fait apparaître leurs différences de tempérament. Takai préfère observer avant de prendre l'initiative et juge sévèrement l'attitude du Shinayaka. Il supporte mal que Kagero puisse l'associer aux abus commis par les Hattori. Pourtant, il accepte de l'accompagner dans l'examen des blessures et des lieux, tandis que Nori et Kaemon suivent une autre piste. Leur coopération se construit en dépit de leur méfiance plutôt que par sa disparition. [Touche pas aux n'Ainés !](#rp-1943) [Touche Pas Aux N'ainés ! (Suite)](#rp-1955)
 
-### III. Les ombres de l'Empire
+#### La différence entre neutraliser et comprendre
 
-Vers l'an -5. Les entretiens avec Azamuku, la formation de la Nouvelle Lune et l'infiltration de l'auberge donnent à Takai une fonction politique clandestine. Sa loyauté s'affirme dans la violence, tandis que sa relation avec Soshi contredit son choix initial de solitude.
+Takai s'incline devant Sakurako, dont il découvre qu'elle est la mère de l'Empereur. Lorsqu'une infirmière gifle Kagero, il s'interpose. La Miwaku est sa partenaire et une militaire de Kumo ; son appartenance au clan ne justifie pas, à ses yeux, le traitement qui lui est infligé. Il refuse également que Sakurako serve d'appât et propose de prendre sa place.
 
-#### Azamuku et le service dans l'ombre
+L'enquête conduit le groupe à envisager l'intervention d'un Kemuri. Takai reconnaît intérieurement les qualités d'analyse de Kagero, tandis que celle-ci met en évidence des lacunes dans la manière dont il communique et juge certaines situations. L'apparente trahison de Kaemon transforme leur divergence en un problème concret. Takai utilise son poison contre le Shinayaka sous emprise, puis accepte de mettre les résidents à l'abri : la protection des civils ne lui paraît pas dépendre de l'ordre reçu.
 
-Alors qu'il entretient la façade de sa maison, Takai rencontre Miwaku Azamuku. Leur longue promenade traverse les quartiers Hattori et Miwaku et révèle deux visions de l'Empire. Takai reconnaît les insuffisances de sa génération et des privilégiés, mais refuse le conflit ouvert avec les aînés ; il attend de mériter une voix politique. Il admet qu'Azamuku peut défendre les intérêts des siens, tout en estimant que le respect des Miwaku doit se gagner et que les Shinayaka sont utiles tant qu'ils restent loyaux. Il n'a jamais quitté les frontières impériales. Le Miwaku l'amène aussi à réfléchir aux acteurs invisibles de l'histoire, les racines qui permettent aux figures célèbres d'accomplir leurs actes. Takai commence à se reconnaître dans cette image. Azamuku lui propose de contribuer à la protection intérieure de Kumo par la collecte d'informations. Takai accepte et promet de faire ses preuves, quitte à mourir, avant d'entendre que gâcher sa vie serait inutile. Il insiste sur l'observation et la réflexion plutôt que sur l'accumulation de techniques. [L'importance des façades](#rp-1964).
+Mais il menace aussi son camarade inconscient et provoque Kagero, qui préfère comprendre l'origine de l'emprise plutôt que d'exécuter celui qui la subit. En libérant prématurément Kaemon de ses liens lorsque la fumée s'échappe de son corps, Takai reproduit une imprudence comparable à celle qu'il avait reprochée au Shinayaka. Sakurako met fin à l'affaire, tandis que la médecin entreprend d'extraire le poison et demande à Takai de chercher une escorte. La mort du Kemuri est relatée du côté de Sakurako, mais les personnages n'en disposent pas tous d'une certitude. Leur mission montre ainsi les limites de la discipline de Takai lorsqu'elle se heurte à son désir de punir une menace. [Touche pas aux n'Ainés (Suite 2)](#rp-1980)
 
-Takai retrouve Azamuku dans un établissement de Kumo et partage sa table, une égalité inhabituelle entre leurs clans. Il présente sa solitude comme une force : aucun proche ne doit l'empêcher de servir l'Empire. Face à Azamuku qui le compare à un faux orphelin, Takai répond qu'il est un enfant de Kumo : il a grandi entouré de proches sans former avec eux de liens privilégiés, et considère le peuple entier comme son véritable foyer. Azamuku reconnaît cette conception de la famille et lui rappelle l'importance d'une unité dépassant les clans. Le Miwaku lui propose une équipe officieuse, destinée à défendre les intérêts du pouvoir contre les menaces intérieures. Takai accepte sans rechercher la gloire et décrit franchement ses compétences : kenjutsu, poison, distance et Fūton, avec des lacunes en taijutsu et ninjutsu. Il prépare une double vie et perçoit l'absence d'attaches comme une protection contre les conflits de loyauté. Azamuku le choisit pour son potentiel à moyen terme plutôt que pour sa puissance immédiate, et souhaite une équipe complémentaire qui échappe aux rapports de force claniques. Cette conviction sera directement mise à l'épreuve par Soshi. [Seconde entrevue.](#rp-1979).
+### Les ombres de l'Empire (vers l'an -5)
 
-#### La Nouvelle Lune et l'attachement à Soshi
+Les relations que Takai entretient avec Kagero montrent déjà que ses convictions sur les clans ne l'empêchent pas de travailler avec les Miwaku. La rencontre avec Azamuku donne à cette possibilité une portée politique : l'aîné lui propose une manière de servir Kumo en dehors du prestige militaire traditionnel. Takai trouve dans cette perspective une fonction qui correspond à sa conception de la valeur individuelle.
 
-Takai rejoint Azamuku, Miwaku Soshi et le coordinateur Hattori Yomei dans un hangar, sous un masque destiné à protéger son identité. Il se sait probablement moins redoutable que ses partenaires mais revendique son sens tactique et met son poison à la disposition du groupe. Yomei charge Takai et Soshi de vérifier si un aubergiste a aidé des fugitifs kirijins, puis de le neutraliser si sa culpabilité est établie. Leur couverture est celle d'un couple Hattori-Miwaku persécuté par les traditions. Takai accepte avec enthousiasme et promet de punir le traître. Soshi, qui vit mal la perspective de devoir à nouveau séduire un Hattori après sa longue infiltration dans le milieu de la prostitution, l'embrasse en guise de préparation et raille sa surprise. Le texte ne dit pas qu'il s'agit de son premier baiser au cours de sa vie. La mission va transformer cette fiction en relation véritable. [L'équipe de la nouvelle lune](#rp-2059).
+#### L'envers des façades
 
-Takai et Soshi jouent les jeunes époux en fuite. Ils éliminent des bandits en chemin ; l'affection feinte devient progressivement naturelle. À l'auberge, Takai cherche d'abord à gagner la confiance du propriétaire. La nuit, Soshi est bouleversée par des visions impliquant des Kenketsu et Miwaku Asae ; il la réconforte et reconnaît intérieurement une affection sincère. Le lendemain, ils tuent deux intrus puis capturent l'aubergiste, dont la réaction trahit leur couverture. Takai participe à un interrogatoire violent et menace son épouse, y compris par des gestes à caractère sexuel non consentis. Soshi s'interroge sur la réalité de cette menace et juge la méthode indigne d'un Kumojin d'élite ; elle envisage de tuer Takai s'il la met à exécution. Le récit ne permet pas de confirmer qu'il bluffait. L'homme avoue avoir hébergé des Kirijin pour les sauver. Soshi tue les époux et ordonne à Takai de s'occuper des autres occupants. La dernière scène montre toutefois Soshi elle-même accomplissant le massacre puis détruisant l'auberge ; aucune intervention ultérieure de Takai n'atteste qu'il a exécuté cet ordre. La même mission révèle la tendresse naissante du couple et la brutalité de leur fidélité politique. [L'auberge de la dernière nuit](#rp-2092).
+Alors qu'il entretient la façade de sa maison, Takai rencontre Azamuku. Leur promenade dans les quartiers Hattori et Miwaku fait émerger des opinions différentes sur les possibilités de réforme de l'Empire. Takai reconnaît les insuffisances de certains privilégiés, mais considère que sa génération doit d'abord faire ses preuves avant de contester les décisions de ses aînés. Il estime également que les Miwaku doivent mériter le respect qu'ils réclament et que les Shinayaka conservent une place tant qu'ils restent utiles et fidèles. Il n'a jamais quitté les frontières impériales.
 
-### IV. Le devoir et les êtres aimés
+Azamuku évoque les acteurs qui, sans bénéficier de la reconnaissance des figures majeures de l'histoire, rendent leurs actions possibles. L'image des racines offre à Takai une manière de concevoir sa propre contribution à Kumo. Il accepte de recueillir des renseignements pour la protection intérieure du village et affirme être prêt à mourir pour accomplir cette fonction. Azamuku lui rappelle cependant que sa disparition ne serait pas nécessairement utile à l'Empire. [L'importance des façades](#rp-1964)
 
-An 0. À l'heure de la guerre, le jeune homme solitaire est devenu un compagnon et futur père. La sécurité de sa famille donne une dimension concrète à sa défense de l'Empire, sans effacer sa conviction de la suprématie Hattori.
+Leur seconde rencontre permet de comprendre pourquoi ce rôle convient à Takai. Il présente sa solitude comme une garantie de disponibilité : en ne privilégiant aucun lien intime, il pense ne pas avoir à choisir entre une personne et le village. Il refuse pourtant de se considérer comme orphelin. Bien qu'il ait grandi auprès de sa famille, il se définit plutôt comme un enfant de Kumo, dont les habitants constituent son véritable foyer.
 
-#### La guerre et la peur de perdre sa famille
+Azamuku lui propose de rejoindre une équipe officieuse et lui reconnaît un potentiel qui ne dépend pas de sa seule puissance immédiate. Takai lui présente sans détour ses dispositions pour le kenjutsu, le poison, le combat à distance et le Fūton, ainsi que ses lacunes en taijutsu et ninjutsu. Il accepte la perspective d'une double vie consacrée à la défense du pouvoir. Cette nouvelle fonction repose alors, dans son esprit, sur l'absence de liens susceptibles de détourner sa fidélité. [Seconde entrevue.](#rp-1979)
 
-À vingt-quatre ans, dans une scène racontée par Shizuka, Takai lui rapporte la sécurisation de la montagne de la Contemplation et le succès de la négociation menée par Hiroo. L'indifférence de l'Impératrice à sa propre survie l'inquiète. Il retrouve Reiko, supérieur et ami qu'il considère comme l'homme le plus fiable de l'Empire, et lui promet de le protéger. Soshi est désormais sa conjointe et attend leur premier enfant ; elle participe à la bataille en soutien à Hidemi malgré ses objections. Avant l'assaut, Takai tremble et rêve de fuir pour élever ses enfants. Il choisit pourtant de combattre, persuadé que la prospérité et la stabilité de Kumo garantissent leur sécurité. Il revendique encore la suprématie Hattori tout en reconnaissant la place des autres clans, et salue la solidarité d'un Shinayaka. Les combats de Reika, Emi et des autres intervenants se poursuivent sans établir son destin personnel. Rien ne confirme sa survie, sa mort ou son affiliation après le Kakusei. [L'Extinction et la renaissance](#rp-3578).
+#### Le mariage fictif et la naissance d'une relation
+
+Dans le hangar où se réunit la Nouvelle Lune, Takai découvre Soshi, retrouve Azamuku et reçoit ses instructions de Yomei. Il ne prétend pas disposer de la puissance de ses partenaires et souhaite rendre ses aptitudes tactiques et son poison utiles à l'équipe. Sa première mission avec Soshi consiste à établir la culpabilité d'un aubergiste soupçonné d'avoir aidé des fugitifs kirijins, puis à le neutraliser le cas échéant.
+
+Leur couverture repose sur les préjugés qui existent dans l'Empire : ils doivent se présenter comme un couple Hattori-Miwaku persécuté par les traditions. Pour Soshi, dont une précédente infiltration avait impliqué la prostitution, la perspective de séduire à nouveau un Hattori est loin d'être anodine. Elle embrasse néanmoins Takai pour le préparer à leur rôle et s'amuse de sa surprise. [L'équipe de la nouvelle lune](#rp-2059)
+
+Le voyage et leur arrivée à l'auberge transforment progressivement la nature de cette proximité. Ils éliminent des bandits en chemin et Takai cherche à gagner la confiance du propriétaire. Dans l'intimité, il découvre aussi la vulnérabilité de Soshi : les visions qui la bouleversent au sujet des Kenketsu et de Miwaku Asae lui donnent l'occasion de la réconforter. Le sentiment qu'il éprouve ne relève plus simplement de la crédibilité de leur couverture.
+
+Cette tendresse ne transforme cependant pas leur mission en une histoire de réconciliation entre les clans. Après avoir tué deux intrus, ils capturent l'aubergiste. Takai participe à son interrogatoire et s'en prend à son épouse, y compris par des menaces et des gestes à caractère sexuel non consentis. Soshi, malgré sa propre brutalité, considère ces méthodes comme indignes d'un Kumojin d'élite et envisage de tuer Takai s'il va jusqu'au bout de sa menace. Il n'est pas établi qu'il ne faisait que bluffer.
+
+L'homme reconnaît avoir accueilli les Kirijins pour les sauver. Soshi tue les époux, ordonne à Takai de s'occuper des autres occupants, puis accomplit elle-même le massacre et détruit l'auberge. La participation de Takai à ce dernier acte n'est pas établie. La naissance d'une relation intime coïncide ainsi avec des actes qui révèlent combien leur affection peut demeurer compatible avec une violence exercée au nom du village. [L'auberge de la dernière nuit](#rp-2092)
+
+### Le devoir et les êtres aimés (an 0)
+
+La guerre survient à un moment où Takai ne peut plus concevoir son existence comme il le faisait lorsqu'il rejoignit Azamuku. Soshi est devenue sa conjointe et attend leur premier enfant. Il dispose désormais de liens dont la disparition pourrait lui faire éprouver précisément la souffrance qu'il pensait pouvoir éviter en vivant seul.
+
+#### Une autre raison de combattre
+
+Après avoir rendu compte à Shizuka de la sécurisation de la montagne de la Contemplation et de la négociation menée par Hiroo, Takai demeure inquiet de ce qu'il a perçu chez l'Impératrice. Il retrouve Reiko, supérieur et ami dont il apprécie la fiabilité et qui ne considère pas ses fonctions administratives comme une raison de se soustraire à la guerre. Takai lui promet son soutien. Il s'inquiète également de voir Soshi participer à la bataille en soutien à Hidemi malgré sa grossesse et ses objections.
+
+Lorsque les tambours donnent le signal de l'assaut, Takai tremble et pense à la vie qu'il pourrait mener avec sa famille loin de la guerre. Il décide néanmoins de rester. L'Empire lui paraît être le seul lieu en mesure de garantir la sécurité et la prospérité qu'il souhaite offrir à ses enfants. Le signe de solidarité d'un Shinayaka donne alors une expression concrète à la place qu'il accorde aux autres clans : il revendique toujours la suprématie des Hattori, mais sait qu'il ne peut protéger Kumo sans ses compagnons.
+
+Il ne part plus au combat parce qu'il ne possède rien de plus précieux que le village. Il y part parce que ce village lui semble indispensable à l'existence des personnes qu'il aime. Les événements ultérieurs de la bataille n'établissent pas son destin personnel. [L'Extinction et la renaissance](#rp-3578)
 
 ## Personnalité
 
@@ -80,26 +102,43 @@ Lors de la bataille, Takai ne tremble pas par simple manque de courage. Il pense
 
 ## Idéologie et philosophie
 
+### L'ordre impérial comme condition de l'appartenance
+
+Takai ne considère pas la hiérarchie des Hattori comme une convention dont il faudrait simplement s'accommoder. Dès l'enfance, il cherche à prouver que son appartenance au clan possède une valeur. La dureté de son père ne lui fait pas rejeter cette norme ; elle le pousse à travailler pour y répondre. Sa conception de la loyauté et de l'ordre s'enracine ainsi dans un désir de reconnaissance autant que dans des convictions politiques.
+
+Ses échanges avec Azamuku introduisent une nuance importante. Takai peut reconnaître les insuffisances de certains Hattori et souhaiter un changement des pratiques sans considérer que les privilèges du clan doivent disparaître. Il préfère une progression de sa génération dans les structures existantes à une contestation ouverte de leurs fondements. Son pragmatisme ne doit pas être confondu avec une aspiration à l'égalité politique. [Un vrai Hattori](#rp-1982) [L'importance des façades](#rp-1964) [Seconde entrevue.](#rp-1979)
+
+### Une solidarité qui dépasse le clan sans abolir la hiérarchie
+
+La mission des aînés et la Nouvelle Lune montrent que l'origine d'un partenaire ne suffit pas à déterminer sa valeur pour Takai. Il protège Kagero face à l'infirmière, reconnaît sa compétence et accepte de travailler sous les instructions d'Azamuku. Son rapprochement avec Soshi donne à cette reconnaissance une dimension qui n'est plus seulement professionnelle.
+
+Il demeure néanmoins attaché à une distinction entre les clans et à la supériorité des Hattori. Le collectivisme dont il se réclame n'implique pas que chacun dispose des mêmes droits : il repose sur la possibilité que chacun contribue à l'ordre impérial depuis la place qui lui est attribuée. La liberté qu'il prend dans sa vie intime ne devient pas automatiquement une revendication de liberté pour l'ensemble des Miwaku.
+
+Ce rapport au collectif permet de comprendre les nuances de son humanisme. Takai se préoccupe de la sécurité des habitants et de ses compagnons, mais réserve cette attention aux personnes qu'il estime appartenir légitimement à la communauté qu'il défend. [Touche pas aux n'Ainés (Suite 2)](#rp-1980) [L'équipe de la nouvelle lune](#rp-2059) [L'auberge de la dernière nuit](#rp-2092) [L'Extinction et la renaissance](#rp-3578)
+
+### La préservation de l'ordre par des moyens radicaux
+
+Takai accorde une grande importance à la réflexion, à l'efficacité et à la dissimulation. Ces dispositions le conduisent vers le service clandestin plutôt que vers la recherche d'un prestige immédiat. Elles ne constituent cependant pas une garantie de modération. Lorsqu'il considère qu'un individu menace Kumo, sa volonté de défendre l'Empire peut lui faire accepter des moyens d'une grande brutalité.
+
+Le sort de l'aubergiste et la confrontation avec Kaemon sont à ce titre complémentaires. Dans les deux cas, la question est de savoir ce qui justifie de traiter un individu comme un ennemi. Kagero lui rappelle qu'une emprise peut expliquer un comportement apparemment hostile ; l'aubergiste invoque le désir de sauver des vies. Ces circonstances ne reçoivent pas chez Takai le même poids que la fidélité qu'il attend des membres de la communauté. Son radicalisme est donc essentiellement conservateur : il ne vise pas à renverser l'ordre, mais à éliminer ce qu'il considère comme susceptible de le compromettre.
+
+La méditation, la peur suscitée par l'état de Shizuka et les visions de Soshi ne suffisent pas à établir une doctrine transcendante chez lui. Son engagement demeure principalement lié à la réalité sociale et politique de Kumo. [Touche pas aux n'Ainés !](#rp-1943) [Touche pas aux n'Ainés (Suite 2)](#rp-1980) [L'auberge de la dernière nuit](#rp-2092)
+
+### De l'Empire comme famille à la famille dans l'Empire
+
+Le changement le plus significatif n'intervient pas dans les convictions que Takai exprime à propos des Hattori, mais dans la signification qu'il accorde à la stabilité impériale. Il ne se présente plus seulement comme quelqu'un qui a consacré son existence au village : il souhaite offrir à sa famille une existence dont le village constitue, selon lui, la condition.
+
+La fidélité à Reiko, l'amour de Soshi et la solidarité avec le Shinayaka font apparaître les personnes derrière les principes qu'il défend. Cette évolution augmente la portée affective de son engagement sans en modifier nécessairement les présupposés. [Seconde entrevue.](#rp-1979) [L'Extinction et la renaissance](#rp-3578)
+
 [[viz:radar]]
+
 [[viz:ideology-values]]
+
 [[viz:ideology-methods]]
+
 [[viz:paradoxe]]
 
-**Humanisme.** Il protège des aînés et des civils de Kumo, mais accepte la violence punitive contre les personnes qualifiées de traîtres. Son humanisme est sélectif, et l'amour de Soshi ne suffit pas à démontrer une ouverture universelle. [Touche pas aux n'Ainés (Suite 2)](#rp-1980) · [L'auberge de la dernière nuit](#rp-2092)
-
-**Liberté.** Il préfère la discrétion à la contestation de ses aînés et estime que sa génération devra attendre son tour. Sa relation avec une Miwaku transgresse néanmoins les conventions dont il exploite d'abord les préjugés comme couverture. [L'importance des façades](#rp-1964) · [L'auberge de la dernière nuit](#rp-2092)
-
-**Ordre.** L'ordre impérial demeure sa référence. Il perçoit les révoltes potentielles des clans subordonnés comme des menaces et considère la stabilité de Kumo comme une garantie de sécurité. [L'importance des façades](#rp-1964) · [L'Extinction et la renaissance](#rp-3578)
-
-**Loyauté.** Elle passe de la volonté d'être digne de son sang à un service actif de l'Empire. L'amitié pour Reiko et l'amour de Soshi la rendent plus personnelle sans annuler ses convictions. [Un vrai Hattori](#rp-1982) · [Seconde entrevue.](#rp-1979) · [L'Extinction et la renaissance](#rp-3578)
-
-**Pragmatisme.** Il privilégie la réflexion, accepte les compétences de clans différents et reconnaît ses limites. Sa tendance à provoquer et à tirer des conclusions rapides sur Kaemon montre cependant que sa rationalité peut être subordonnée à l'orgueil. [Touche pas aux n'Ainés (Suite 2)](#rp-1980) · [Seconde entrevue.](#rp-1979)
-
-**Radicalisme.** Il ne souhaite pas renverser l'ordre traditionnel mais accepte des moyens extrêmes pour le préserver. Son radicalisme est conservateur et punitif plutôt que révolutionnaire. [L'équipe de la nouvelle lune](#rp-2059) · [L'auberge de la dernière nuit](#rp-2092)
-
-**Transcendance.** La méditation et la discipline sont visibles, mais le corpus ne permet pas de lui attribuer une doctrine religieuse ou une quête métaphysique. Ses inquiétudes face à Shizuka et aux visions de Soshi restent des réactions individuelles. [Touche pas aux n'Ainés !](#rp-1943) · [L'auberge de la dernière nuit](#rp-2092) · [L'Extinction et la renaissance](#rp-3578)
-
-**Collectivisme.** Il valorise le service et la place de chaque clan dans un ordre rigide. Son respect des partenaires repose d'abord sur leur utilité et leur fidélité. Il définit également Kumo comme une famille de substitution, conception que partage Azamuku ; la solidarité en guerre et sa relation avec Soshi montrent que cette conception peut devenir affective. [Touche pas aux n'Ainés !](#rp-1943) · [L'importance des façades](#rp-1964) · [L'Extinction et la renaissance](#rp-3578)
+*Évaluation interprétative des huit axes communs. La fidélité, l'ordre et le collectivisme restent dominants ; les relations personnelles donnent davantage de place à l'attention envers certains individus, sans effacer la conception hiérarchique de Kumo ni la radicalité de ses moyens.*
 
 ## Relations
 
@@ -190,7 +229,51 @@ Le devenir de Takai, de Soshi et de leur enfant à naître au-delà de la batail
 
 ## Conclusion
 
-Takai ne devient pas un opposant à la suprématie Hattori. Il devient un homme qui éprouve les contradictions de cet ordre dans sa propre existence : rejeté dans son enfance par l'exigence clanique, il la défend ensuite, tout en aimant une femme que les conventions traditionnelles lui désigneraient comme inférieure. Son évolution la plus forte réside dans le passage du sacrifice abstrait à une loyauté liée à des personnes concrètes. Son humanité intime ne fait pas disparaître la brutalité de son engagement politique. Cette tension donne sa force au personnage, dont le dernier combat connu ne constitue pas une fin attestée.
+*Analyse critique du personnage et de son parcours à ce jour.*
+
+### Un enfant qui cherche à appartenir à un monde qui le rejette
+
+À mon sens, l'une des scènes les plus importantes de Takai est celle qui le présente enfant, à l'écart de la prospérité et des jeux du quartier Hattori. Son manque de talent n'a pas uniquement une portée militaire. Il compromet l'idée qu'il se fait de sa valeur au sein de sa propre famille. Le poison qu'il possède par naissance ne lui permet pas davantage d'obtenir la reconnaissance qu'il recherche.
+
+Yūhei joue un rôle particulièrement intéressant parce qu'il ne conteste pas l'ambition de l'enfant de devenir shinobi. Il lui donne simplement les moyens de poursuivre un apprentissage que son père lui refuse. L'achat du sabre prend alors une signification qui dépasse l'acquisition d'une arme. Takai reçoit d'un aîné la possibilité de devenir quelqu'un avant d'avoir démontré qu'il mérite cette possibilité.
+
+Cette distinction permet de comprendre une contradiction qui persiste dans les scènes ultérieures : Takai a souffert de l'exigence qu'il associe à son nom, mais ne rejette pas cette exigence. Il cherche à s'y conformer et finira par l'appliquer à d'autres personnes. La reconnaissance de Yūhei ne le conduit pas à remettre en question le système de valeurs qui l'a blessé ; elle lui permet d'y trouver une place.
+
+### L'importance de ne pas faire de Takai un simple symbole des Hattori
+
+La mission des aînés est particulièrement utile à la construction du personnage, parce qu'elle met à l'épreuve le jugement que Takai porte sur sa propre manière d'agir. Il se présente comme un shinobi réfléchi qui compense certaines lacunes par l'observation. Or, Kagero possède justement cette capacité à comprendre une situation au-delà de son apparence immédiate, et son appartenance aux Miwaku ne l'empêche pas de se montrer plus prudente que lui.
+
+La scène de l'infirmière mérite également d'être conservée. Le fait que Takai prenne la défense de Kagero ne signifie pas qu'il renonce à la suprématie de son clan. Il montre en revanche qu'une hiérarchie à laquelle il adhère ne lui paraît pas justifier n'importe quel comportement envers les personnes qui servent le village.
+
+Ce sont les limites de cette solidarité qui me semblent intéressantes. Elle se manifeste envers une partenaire de mission, puis disparaît presque entièrement envers des personnes que Takai soupçonne de trahir l'Empire. Le traitement de Kaemon et celui de l'aubergiste montrent à quel point la définition de l'ennemi peut restreindre le jugement moral d'un homme qui ne se considère pas comme dépourvu de principes.
+
+### Une conception de la solitude que le récit prend le temps de défaire
+
+L'entretien avec Azamuku donne une véritable profondeur à la décision de Takai de vivre seul. Il ne s'agit pas simplement d'une caractéristique destinée à lui donner une apparence mystérieuse. Il considère que l'absence de liens privilégiés lui permet de consacrer sa vie à une communauté dont il se sent profondément membre. Son refus de se définir comme orphelin révèle combien cette communauté tient lieu de famille.
+
+L'idée des racines, puis la fonction qu'il accepte au sein de la Nouvelle Lune, prolongent cette conviction. Il souhaite contribuer à la stabilité impériale sans réclamer la reconnaissance publique dont il avait autrefois éprouvé le manque. Le personnage gagne ici une autonomie par rapport à son point de départ : il ne cherche plus uniquement à recevoir l'approbation de son père.
+
+Le choix de Soshi comme partenaire de mission permet au récit de confronter ce mode de vie à une expérience inattendue. Leur couverture exploite une relation que les traditions Hattori rendent difficilement acceptable ; l'affection qui se développe finit pourtant par donner à cette fiction une réalité. Cette progression fonctionne parce que le rapprochement ne naît pas d'un discours abstrait sur la nécessité de dépasser les clans, mais de moments où chacun découvre les dispositions et les vulnérabilités de l'autre.
+
+### Une relation qui ne constitue pas une rédemption morale
+
+La mission de l'auberge donne à l'amour de Takai une dimension profondément ambiguë. La tendresse qu'il éprouve pour Soshi est réelle. Elle coexiste pourtant avec l'admiration qu'il éprouve devant certaines manifestations de sa violence et avec des actes auxquels il participe lui-même.
+
+Il serait donc réducteur de considérer cette relation comme le moment où Takai découvre la valeur des Miwaku et abandonne les convictions qui l'avaient conduit à servir l'Empire. Il se rapproche d'une personne dont le clan occupe une position subordonnée, mais ne s'oppose pas nécessairement à cette position. Soshi possède d'ailleurs ses propres limites morales : sa réaction aux menaces exercées envers la femme de l'aubergiste montre que leur complicité ne les conduit pas à partager entièrement les mêmes méthodes.
+
+Ce contraste empêche de donner une valeur morale positive à chaque manifestation d'amour ou de solidarité. Le récit présente des individus capables de s'aimer et de faire subir une violence considérable à d'autres personnes. C'est précisément cette coexistence qui donne de la force à leur relation, plutôt que l'idée selon laquelle l'un aurait automatiquement amélioré l'autre.
+
+### La transformation du sacrifice
+
+La dernière période connue reprend la question posée lors de la seconde rencontre avec Azamuku : que peut-on consacrer à Kumo lorsque l'on a quelque chose à perdre ? Le jeune homme qui estimait ne devoir privilégier personne tremble désormais à l'idée de laisser sa compagne et ses enfants.
+
+Je trouve particulièrement pertinent qu'il ne choisisse pas la fuite et qu'il ne se considère pas non plus comme libéré de sa fidélité. La prospérité du village, telle qu'il la perçoit, constitue pour lui une condition de la sécurité familiale. Le lien intime ne supprime pas le devoir : il en transforme les raisons. La présence d'un Shinayaka à ses côtés donne à cette vision de l'Empire une dimension humaine que ses premières réflexions sur la hiérarchie ne possédaient pas encore.
+
+### Appréciation générale
+
+Takai bénéficie d'une progression particulièrement lisible malgré un corpus resserré. Le récit ne lui attribue pas une succession de changements spectaculaires ; il transforme progressivement le sens de convictions qui demeurent en grande partie stables. La honte de l'enfant, l'identité de l'agent clandestin et la peur du futur père correspondent à des manières différentes de rechercher une place au sein d'un même ordre.
+
+La principale limite de cette construction réside dans l'ellipse entre la mission de la Nouvelle Lune et la guerre : la transformation du lien avec Soshi en une existence familiale apparaît dans ses conséquences, sans que toutes les étapes soient racontées. Il reste également difficile de mesurer jusqu'où la reconnaissance de ses compagnons pourrait lui faire remettre en question les principes de suprématie qu'il revendique encore. L'arc connu tire précisément sa force de cette absence de résolution facile : l'enfant qui voulait être digne des Hattori devient un homme qui veut protéger sa famille, sans que l'amour qu'il lui porte fasse disparaître les contradictions de l'ordre auquel il demeure fidèle.
 
 ## Évaluation narrative
 

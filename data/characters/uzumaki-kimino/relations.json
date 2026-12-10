@@ -321,24 +321,34 @@
   ],
   "groups": [
     {
-      "label": "Famille, amours et mentors",
+      "label": "Famille, amours et figures formatrices",
       "targets": [
-        "uzumaki-gekido",
+        "uzumaki-gokoro",
         "uzumaki-kazami",
         "kirishitan-risako",
-        "uzumaki-gokoro",
         "chikara-tsubasa",
         "uzumaki-kara",
-        "uzumaki-shimazu",
-        "uzumaki-taram"
+        "uzumaki-taram",
+        "uzumaki-shimazu"
       ]
     },
     {
-      "label": "Élèves et médecine",
+      "label": "Amitiés, compagnons et confidents",
+      "targets": [
+        "kitto-seijuro",
+        "uzumaki-imawara",
+        "kitto-kotaro",
+        "chikara-azukiyo",
+        "chikara-shirona",
+        "chikara-nagisa",
+        "chikara-oni"
+      ]
+    },
+    {
+      "label": "Élèves, transmission et médecine",
       "targets": [
         "uzumaki-seito",
         "chikara-kano",
-        "uzumaki-mako",
         "uzumaki-seiji",
         "chikara-korosu",
         "chikara-matsuo",
@@ -351,41 +361,41 @@
       ]
     },
     {
-      "label": "Alliances, institutions et oppositions",
+      "label": "Pouvoir, diplomatie et oppositions",
       "targets": [
+        "uzumaki-gekido",
         "hidetakadan-borodari",
-        "kitto-seijuro",
-        "uzumaki-imawara",
+        "kitto-keisan",
+        "kitto-shinji",
+        "uzumaki-jin",
+        "uzumaki-mako",
+        "kirishitan-seth",
+        "miwaku-kazuko",
+        "miwaku-kohana",
+        "miwaku-genichi",
+        "uzumaki-sayuri",
+        "mitsuna-same",
+        "kirishitan-zackley",
+        "gaikotsu-konton",
+        "kirishitan-moji",
+        "chikara-hinae",
+        "chikara-takehiko"
+      ]
+    },
+    {
+      "label": "Héritages de Konoha et Rébellion",
+      "targets": [
         "kitto-eiko",
         "uzumaki-miyuka",
         "kitto-ichihime",
         "chikara-heiwa",
         "kitto-hegi",
-        "kitto-kotaro",
-        "chikara-azukiyo",
-        "kitto-keisan",
-        "kitto-shinji",
-        "uzumaki-jin",
-        "chikara-shirona",
-        "miwaku-kazuko",
         "chikara-hikaru",
         "chikara-seishiro",
         "kitto-jiken",
         "hattori-reika",
-        "kirishitan-seth",
-        "uzumaki-sayuri",
-        "mitsuna-same",
-        "kirishitan-zackley",
         "kitto-daiki",
-        "miwaku-kohana",
-        "miwaku-genichi",
-        "chikara-kuro",
-        "gaikotsu-konton",
-        "kirishitan-moji",
-        "chikara-nagisa",
-        "chikara-oni",
-        "chikara-hinae",
-        "chikara-takehiko"
+        "chikara-kuro"
       ]
     }
   ],
