@@ -1,0 +1,42 @@
+{
+  "id": "hattori-takai",
+  "name": "Hattori Takai",
+  "aliases": [],
+  "sex": "Masculin",
+  "age": "24 ans (an 0 ; devenir inconnu)",
+  "height": "186 cm",
+  "weight": "75 kg",
+  "clan": "Hattori",
+  "affiliation": "Kumo · Équipe de la Nouvelle Lune",
+  "preKakuseiCamp": "Kumo",
+  "postKakuseiCamp": "Inconnu",
+  "affiliationNote": "Shinobi de l'Empire Hattori avant le Kakusei ; aucune appartenance ultérieure établie.",
+  "role": "Ninja intermédiaire, membre de la Nouvelle Lune, combattant impérial",
+  "lifeStatus": "Présent lors de la guerre de l'an 0 ; devenir inconnu.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 9,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1108/Hattori_Takai",
+  "capabilities": [
+    [
+      "Kenjutsu",
+      "Maniement du katana, ninjatō et kunaïs ; spécialiste autodéclaré du kenjutsu, niveau global non établi."
+    ],
+    [
+      "Hattori",
+      "Poison héréditaire, salive venimeuse ; armes empoisonnées."
+    ],
+    [
+      "Fūton",
+      "Affinité revendiquée, aucune technique Fūton nommée attestée dans les neuf sujets."
+    ],
+    [
+      "Combat à distance",
+      "Projectiles et sarbacane ; observation, discrétion et soutien tactique."
+    ],
+    [
+      "Limites",
+      "Lacunes en Taijutsu et Ninjutsu reconnues à dix-neuf ans."
+    ]
+  ]
+}

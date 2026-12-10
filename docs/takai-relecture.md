@@ -1,0 +1,5 @@
+# Hattori Takai : première analyse
+
+9/9 sujets et ancres de l'index transmis ; 21 pages, 224 entrées, 203 attribuées, 65 interventions propres. Les 7 erreurs touchent la page suivant la dernière page exportée ; l'absence réelle de pages manquantes n'est pas établie. Les index en direct 1108 et 1337 n'ont pas pu être ouverts. Lecture intégrale de toutes les interventions non validée ; relecture ciblée des scènes structurantes et des partenaires. Les années proposées recoupent les références de Soshi, Azamuku et Emi ; ordre des RP de 19 ans partiellement indéterminé. Âge FB 24 à l'an 0 ; âge actuel inconnu, taille et poids relevés dans 3578. Avatars et Nindō attendus. Ne pas inventer le devenir post-Kakusei.
+
+20 déclarations techniques propres, 11 identifiants distincts, 17 nouveaux usages et aucune nouvelle technique. Les talents, armes et actions doivent rester distincts. Vérifier les cibles des relations dans le registre canonique lors de la relecture. Note provisoire. Ne pas annoncer une validation éditoriale exhaustive ni merger main sans demande explicite.

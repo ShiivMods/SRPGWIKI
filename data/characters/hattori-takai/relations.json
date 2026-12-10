@@ -1,0 +1,236 @@
+{
+  "links": [
+    {
+      "target": "miwaku-soshi",
+      "name": "Miwaku Soshi",
+      "importance": 10,
+      "description": "Partenaire de la Nouvelle Lune et fausse épouse devenue véritable conjointe. La confiance et la tendresse naissent au cours de l'infiltration, malgré leur brutalité commune et une limite morale exprimée par Soshi. À l'an 0, elle attend leur premier enfant et prend part à la guerre malgré l'avis de Takai."
+    },
+    {
+      "target": "hattori-yuhei",
+      "name": "Hattori Yūhei",
+      "importance": 9.5,
+      "description": "Premier mentor attesté : il redonne espoir à l'enfant, corrige sa dépendance au poison, lui offre un sabre et l'accès à son dojo. Tous deux participent à la guerre de l'an 0, sur des fronts distincts."
+    },
+    {
+      "target": "miwaku-azamuku",
+      "name": "Miwaku Azamuku",
+      "importance": 9.5,
+      "description": "Interlocuteur politique et recruteur. Il reconnaît son potentiel, l'incite à se méfier des menaces intérieures et lui confie une place dans l'équipe. Takai le respecte sans abandonner sa vision hiérarchique des clans."
+    },
+    {
+      "target": "miwaku-kagero",
+      "name": "Miwaku Kagero",
+      "importance": 8.5,
+      "description": "Médecin et partenaire d'enquête. Takai reconnaît ses compétences mais la provoque et sous-estime ses mises en garde. Elle lui reproche sa précipitation et lui demande une escorte après l'interrogatoire de Kaemon."
+    },
+    {
+      "target": "hattori-reiko",
+      "name": "Hattori Reiko",
+      "importance": 8.8,
+      "description": "Très bon ami et supérieur, ancien Raikage intérimaire, responsable des comptes impériaux. Takai le considère comme particulièrement fiable et promet de le protéger ; Reiko lui rappelle sa responsabilité envers Soshi."
+    },
+    {
+      "target": "hattori-yomei",
+      "name": "Hattori Yomei",
+      "importance": 8,
+      "description": "Coordinateur de l'équipe de la Nouvelle Lune. Il interroge Takai sur ses compétences et lui confie avec Soshi la mission de l'auberge."
+    },
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 8,
+      "description": "Impératrice à laquelle il rend compte de la préparation de la bataille. Son apparent désintérêt pour sa sécurité déstabilise Takai, sans provoquer de désobéissance."
+    },
+    {
+      "target": "shinayaka-kaemon",
+      "name": "Shinayaka Kaemon",
+      "importance": 7.8,
+      "description": "Camarade dont il respecte la valeur guerrière mais dont il critique l'initiative. Sous emprise Kemuri, Kaemon devient à ses yeux une menace ; Takai l'empoisonne et envisage sa mort, avant de coopérer à l'interrogatoire."
+    },
+    {
+      "target": "hattori-sakurako",
+      "name": "Hattori Sakurako",
+      "importance": 7.5,
+      "description": "Aînée dont il respecte le statut et qu'il refuse d'exposer à un nouvel attentat. Elle apporte les connaissances historiques nécessaires à l'enquête et clôt la mission."
+    },
+    {
+      "target": "hattori-nori",
+      "name": "Hattori Nori",
+      "importance": 6.5,
+      "description": "Camarade Hattori dans l'enquête ; son tempérament plus frontal contraste avec la préférence affichée de Takai pour l'observation. Il affronte Kaemon sous emprise."
+    },
+    {
+      "target": "hattori-hiroo",
+      "name": "Hattori Hiroo",
+      "importance": 5.5,
+      "description": "Takai rapporte le succès de sa négociation pendant les préparatifs de guerre ; aucun lien personnel plus étroit n'est démontré."
+    },
+    {
+      "target": "hattori-hidemi",
+      "name": "Hattori Hidemi",
+      "importance": 5.5,
+      "description": "Soshi participe à la bataille en soutien à Hidemi malgré les objections de Takai ; relation directe non développée."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Proches",
+      "targets": [
+        "miwaku-soshi",
+        "hattori-reiko"
+      ]
+    },
+    {
+      "label": "Mentorat et clan",
+      "targets": [
+        "hattori-yuhei",
+        "hattori-shizuka",
+        "hattori-hiroo",
+        "hattori-hidemi"
+      ]
+    },
+    {
+      "label": "Nouvelle Lune",
+      "targets": [
+        "miwaku-azamuku",
+        "hattori-yomei"
+      ]
+    },
+    {
+      "label": "Mission des aînés",
+      "targets": [
+        "miwaku-kagero",
+        "shinayaka-kaemon",
+        "hattori-sakurako",
+        "hattori-nori"
+      ]
+    }
+  ],
+  "network": [
+    {
+      "target": "miwaku-soshi",
+      "label": "Soshi",
+      "category": "Proches",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "hattori-yuhei",
+      "label": "Yūhei",
+      "category": "Mentorat et clan",
+      "x": 427.5,
+      "y": 93.08657048910078
+    },
+    {
+      "target": "miwaku-azamuku",
+      "label": "Azamuku",
+      "category": "Nouvelle Lune",
+      "x": 513.5159698893431,
+      "y": 142.5
+    },
+    {
+      "target": "miwaku-kagero",
+      "label": "Kagero",
+      "category": "Mission des aînés",
+      "x": 545,
+      "y": 210
+    },
+    {
+      "target": "hattori-reiko",
+      "label": "Reiko",
+      "category": "Proches",
+      "x": 513.5159698893431,
+      "y": 277.5
+    },
+    {
+      "target": "hattori-yomei",
+      "label": "Yomei",
+      "category": "Nouvelle Lune",
+      "x": 427.5,
+      "y": 326.9134295108992
+    },
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Mentorat et clan",
+      "x": 310.00000000000006,
+      "y": 345
+    },
+    {
+      "target": "shinayaka-kaemon",
+      "label": "Kaemon",
+      "category": "Mission des aînés",
+      "x": 192.50000000000006,
+      "y": 326.9134295108992
+    },
+    {
+      "target": "hattori-sakurako",
+      "label": "Sakurako",
+      "category": "Mission des aînés",
+      "x": 106.48403011065699,
+      "y": 277.50000000000006
+    },
+    {
+      "target": "hattori-nori",
+      "label": "Nori",
+      "category": "Mission des aînés",
+      "x": 75,
+      "y": 210.00000000000003
+    },
+    {
+      "target": "hattori-hiroo",
+      "label": "Hiroo",
+      "category": "Mentorat et clan",
+      "x": 106.48403011065693,
+      "y": 142.5
+    },
+    {
+      "target": "hattori-hidemi",
+      "label": "Hidemi",
+      "category": "Mentorat et clan",
+      "x": 192.4999999999999,
+      "y": 93.08657048910082
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "values": {
+        "Hattori Yūhei": 9.5
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -5,
+      "values": {
+        "Miwaku Kagero": 8.5,
+        "Shinayaka Kaemon": 7.8,
+        "Hattori Sakurako": 7.5,
+        "Hattori Nori": 6.5
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "values": {
+        "Miwaku Soshi": 10,
+        "Miwaku Azamuku": 9.5,
+        "Hattori Yomei": 8
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": 0,
+      "values": {
+        "Miwaku Soshi": 10,
+        "Hattori Yūhei": 9.5,
+        "Hattori Reiko": 8.8,
+        "Hattori Shizuka": 8,
+        "Hattori Hiroo": 5.5,
+        "Hattori Hidemi": 5.5
+      }
+    }
+  ]
+}

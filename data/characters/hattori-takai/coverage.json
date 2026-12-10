@@ -1,0 +1,202 @@
+{
+  "topics": 9,
+  "pages": 21,
+  "messages": 224,
+  "authoredMessages": 203,
+  "ownMessages": 65,
+  "exportComplete": false,
+  "exportErrors": 7,
+  "indexAnchorsMissing": [],
+  "exportedAt": "2026-12-10T08:01:32.278Z",
+  "scope": "9/9 sujets et ancres de l'index individuel transmis ; 21 pages, 224 entrées, 203 attribuées, 65 de Takai. Première analyse fondée sur le corpus brut, les interventions de Takai et les passages structurants des partenaires ; lecture intégrale des 203 interventions non validée. Index individuel en direct et topic 1337 inaccessibles. Sept anomalies sur la page suivante de la dernière exportée. Âges FB 10, 19, 24 ; an 0 recoupé avec Emi, an -5 avec Soshi et Azamuku, an -14 estimé. Âge actuel inconnu ; 186 cm et 75 kg relevés dans le RP 3578. Nindō et avatars à confirmer.",
+  "paginationErrors": [
+    {
+      "id": "3578",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/3578/p4/l-extinction-et-la-renaissance.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "2092",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/2092/p3/l-auberge-de-la-derniere-nuit.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "1980",
+      "page": 6,
+      "url": "https://shinobi-rpg.ovh/1980/p6/touche-pas-aux-n-aines-suite-2.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "1982",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/1982/p3/un-vrai-hattori.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "1955",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/1955/p3/touche-pas-aux-n-aines-suite.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "1979",
+      "page": 3,
+      "url": "https://shinobi-rpg.ovh/1979/p3/seconde-entrevue.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    },
+    {
+      "id": "1964",
+      "page": 4,
+      "url": "https://shinobi-rpg.ovh/1964/p4/l-importance-des-facades.html",
+      "error": "La page reçue ne correspond pas à la demande."
+    }
+  ],
+  "audit": [
+    {
+      "id": "1982",
+      "title": "Un vrai Hattori",
+      "url": "https://shinobi-rpg.ovh/1982/p1/un-vrai-hattori.html",
+      "era": "Ère I",
+      "year": -14,
+      "flashbackAge": 10,
+      "dateStatus": "probable",
+      "postsStudied": 7,
+      "dateNote": "Âge FB et recoupements des scènes communes avec Emi, Soshi et Azamuku ; ordre relatif des missions à 19 ans partiellement incertain.",
+      "pages": 2,
+      "messages": 16,
+      "authoredMessages": 14,
+      "ownMessages": 7,
+      "contribution": "À dix ans, Takai s'entraîne seul et pleure de honte devant son manque de talent. Son père refuse de l'entraîner tant qu'il ne se montre pas digne de son sang. Yūhei lui propose de devenir utile autrement, mais l'enfant veut apprendre à être shinobi. Il tente de compenser ses lacunes par son poison ; son aîné lui fait comprendre que cette faculté ne remplace ni la maîtrise technique ni la dissimulation des intentions. Takai parvient à le mordre, sans gagner l'exercice, puis s'excuse de l'avoir blessé. Yūhei lui offre un premier katana adapté à sa morphologie et lui ouvre son dojo, en proposant d'informer ses parents de sa prise en charge. La reconnaissance de cet aîné transforme une honte intériorisée en possibilité concrète de progression."
+    },
+    {
+      "id": "1943",
+      "title": "Touche pas aux n'Ainés !",
+      "url": "https://shinobi-rpg.ovh/1943/p1/touche-pas-aux-n-aines.html",
+      "era": "Ère II",
+      "year": -5,
+      "flashbackAge": 19,
+      "dateStatus": "probable",
+      "postsStudied": 2,
+      "dateNote": "Âge FB et recoupements des scènes communes avec Emi, Soshi et Azamuku ; ordre relatif des missions à 19 ans partiellement incertain.",
+      "pages": 1,
+      "messages": 9,
+      "authoredMessages": 8,
+      "ownMessages": 2,
+      "contribution": "À dix-neuf ans, Takai reçoit une convocation du Raikage pendant sa méditation. Il rejoint Nori, Kagero et Kaemon afin d'enquêter sur une attaque contre les aînés. Il accorde spontanément davantage de confiance aux Hattori et s'amuse du malaise de Kagero, mais reconnaît son courage et la valeur de sa médecine, ainsi que l'apport martial du Shinayaka. La mission prime sur ses préférences ; l'attaque lui apparaît toutefois comme une atteinte à l'honneur du clan, qu'il entend laver."
+    },
+    {
+      "id": "1955",
+      "title": "Touche Pas Aux N'ainés ! (Suite)",
+      "url": "https://shinobi-rpg.ovh/1955/p1/touche-pas-aux-n-aines-suite.html",
+      "era": "Ère II",
+      "year": -5,
+      "flashbackAge": 19,
+      "dateStatus": "probable",
+      "postsStudied": 2,
+      "dateNote": "Âge FB et recoupements des scènes communes avec Emi, Soshi et Azamuku ; ordre relatif des missions à 19 ans partiellement incertain.",
+      "pages": 2,
+      "messages": 19,
+      "authoredMessages": 17,
+      "ownMessages": 2,
+      "contribution": "En route vers la maison de repos, Takai préfère observer avant d'agir et se considère comme un combattant d'appui plutôt que comme le premier à frapper. Les tensions entre les membres du groupe révèlent cependant ses propres présupposés : il juge sévèrement l'initiative de Kaemon et reproche à Kagero de l'assimiler aux abus de son clan. Il accepte de l'accompagner pour enquêter auprès des résidents, tandis que Nori et Kaemon suivent une autre piste. Leur coopération n'abolit pas la méfiance mutuelle."
+    },
+    {
+      "id": "1980",
+      "title": "Touche pas aux n'Ainés (Suite 2)",
+      "url": "https://shinobi-rpg.ovh/1980/p1/touche-pas-aux-n-aines-suite-2.html",
+      "era": "Ère II",
+      "year": -5,
+      "flashbackAge": 19,
+      "dateStatus": "probable",
+      "postsStudied": 15,
+      "dateNote": "Âge FB et recoupements des scènes communes avec Emi, Soshi et Azamuku ; ordre relatif des missions à 19 ans partiellement incertain.",
+      "pages": 5,
+      "messages": 62,
+      "authoredMessages": 57,
+      "ownMessages": 15,
+      "contribution": "Takai s'incline devant Hattori Sakurako et enquête avec Kagero sur les traces de l'intrusion. Il refuse d'exposer l'aînée comme appât et propose de prendre sa place. L'hypothèse Kemuri, clan capable de se changer en fumée, conduit à préparer une embuscade collective. Quand Kaemon semble agir sous une emprise étrangère, Takai l'atteint avec une fléchette empoisonnée, puis obéit à Kagero en mettant les résidents à l'abri : il affirme que la protection des civils relève du devoir permanent. Il menace ensuite le Shinayaka inconscient et provoque délibérément Kagero, laquelle rappelle l'intérêt d'étudier l'emprise plutôt que d'exécuter un camarade. Il participe aux préparatifs de l'interrogatoire. Lorsque la fumée s'échappe de Kaemon, il tranche prématurément ses liens ; Kagero lui reproche cette imprudence. Le récit de Sakurako établit la mort du Kemuri, mais les personnages n'en sont pas certains. La médecin demande à Takai d'aller chercher une escorte et entreprend de retirer son poison ; son retour en ville n'est pas raconté. Le RP oppose sa lucidité tactique à son manque de mesure, sans le réduire à son appartenance."
+    },
+    {
+      "id": "1964",
+      "title": "L'importance des façades",
+      "url": "https://shinobi-rpg.ovh/1964/p1/l-importance-des-facades.html",
+      "era": "Ère III",
+      "year": -5,
+      "flashbackAge": 19,
+      "dateStatus": "probable",
+      "postsStudied": 17,
+      "dateNote": "Âge FB et recoupements des scènes communes avec Emi, Soshi et Azamuku ; ordre relatif des missions à 19 ans partiellement incertain.",
+      "pages": 3,
+      "messages": 37,
+      "authoredMessages": 34,
+      "ownMessages": 17,
+      "contribution": "Alors qu'il entretient la façade de sa maison, Takai rencontre Miwaku Azamuku. Leur longue promenade traverse les quartiers Hattori et Miwaku et révèle deux visions de l'Empire. Takai reconnaît les insuffisances de sa génération et des privilégiés, mais refuse le conflit ouvert avec les aînés ; il attend de mériter une voix politique. Il admet qu'Azamuku peut défendre les intérêts des siens, tout en estimant que le respect des Miwaku doit se gagner et que les Shinayaka sont utiles tant qu'ils restent loyaux. Il n'a jamais quitté les frontières impériales. Azamuku lui propose de contribuer à la protection intérieure de Kumo par la collecte d'informations. Takai accepte et promet de faire ses preuves, quitte à mourir, avant d'entendre que gâcher sa vie serait inutile. Il insiste sur l'observation et la réflexion plutôt que sur l'accumulation de techniques."
+    },
+    {
+      "id": "1979",
+      "title": "Seconde entrevue.",
+      "url": "https://shinobi-rpg.ovh/1979/p1/seconde-entrevue.html",
+      "era": "Ère III",
+      "year": -5,
+      "flashbackAge": 19,
+      "dateStatus": "probable",
+      "postsStudied": 8,
+      "dateNote": "Âge FB et recoupements des scènes communes avec Emi, Soshi et Azamuku ; ordre relatif des missions à 19 ans partiellement incertain.",
+      "pages": 2,
+      "messages": 19,
+      "authoredMessages": 17,
+      "ownMessages": 8,
+      "contribution": "Takai retrouve Azamuku dans un établissement de Kumo et partage sa table, une égalité inhabituelle entre leurs clans. Il présente sa solitude comme une force : aucun proche ne doit l'empêcher de servir l'Empire. Le Miwaku lui propose une équipe officieuse, destinée à défendre les intérêts du pouvoir contre les menaces intérieures. Takai accepte sans rechercher la gloire et décrit franchement ses compétences : kenjutsu, poison, distance et Fūton, avec des lacunes en taijutsu et ninjutsu. Il prépare une double vie et perçoit l'absence d'attaches comme une protection contre la souffrance. Cette conviction sera directement mise à l'épreuve par Soshi."
+    },
+    {
+      "id": "2059",
+      "title": "L'équipe de la nouvelle lune",
+      "url": "https://shinobi-rpg.ovh/2059/p1/l-equipe-de-la-nouvelle-lune.html",
+      "era": "Ère III",
+      "year": -5,
+      "flashbackAge": 19,
+      "dateStatus": "probable",
+      "postsStudied": 4,
+      "dateNote": "Âge FB et recoupements des scènes communes avec Emi, Soshi et Azamuku ; ordre relatif des missions à 19 ans partiellement incertain.",
+      "pages": 1,
+      "messages": 12,
+      "authoredMessages": 11,
+      "ownMessages": 4,
+      "contribution": "Takai rejoint Azamuku, Miwaku Soshi et le coordinateur Hattori Yomei dans un hangar, sous un masque destiné à protéger son identité. Il se sait probablement moins redoutable que ses partenaires mais revendique son sens tactique et met son poison à la disposition du groupe. Yomei charge Takai et Soshi de vérifier si un aubergiste a aidé des fugitifs kirijins, puis de le neutraliser si sa culpabilité est établie. Leur couverture est celle d'un couple Hattori-Miwaku persécuté par les traditions. Takai accepte avec enthousiasme et promet de punir le traître. Soshi lui donne un premier baiser en guise de préparation, non sans railler son inexpérience. La mission va transformer cette fiction en relation véritable."
+    },
+    {
+      "id": "2092",
+      "title": "L'auberge de la dernière nuit",
+      "url": "https://shinobi-rpg.ovh/2092/p1/l-auberge-de-la-derniere-nuit.html",
+      "era": "Ère III",
+      "year": -5,
+      "flashbackAge": 19,
+      "dateStatus": "probable",
+      "postsStudied": 8,
+      "dateNote": "Âge FB et recoupements des scènes communes avec Emi, Soshi et Azamuku ; ordre relatif des missions à 19 ans partiellement incertain.",
+      "pages": 2,
+      "messages": 20,
+      "authoredMessages": 18,
+      "ownMessages": 8,
+      "contribution": "Takai et Soshi jouent les jeunes époux en fuite. Ils éliminent des bandits en chemin ; l'affection feinte devient progressivement naturelle. À l'auberge, Takai cherche d'abord à gagner la confiance du propriétaire. La nuit, Soshi est bouleversée par des visions impliquant des Kenketsu et Miwaku Asae ; il la réconforte et reconnaît intérieurement une affection sincère. Le lendemain, ils tuent deux intrus puis capturent l'aubergiste, dont la réaction trahit leur couverture. Takai participe à un interrogatoire violent et menace son épouse, y compris par des gestes à caractère sexuel non consentis. Il présente cette menace comme un bluff, mais Soshi juge cette méthode indigne et envisage de le tuer si elle est réelle. L'homme avoue avoir hébergé des Kirijin pour les sauver. Soshi tue les époux, puis le dernier message, rédigé par elle, lui attribue le massacre des personnes présentes et la destruction de l'auberge. Il ne faut pas attribuer à Takai les morts accomplies dans ce dernier passage. La même mission révèle la tendresse naissante du couple et la brutalité de leur fidélité politique."
+    },
+    {
+      "id": "3578",
+      "title": "L'Extinction et la renaissance",
+      "url": "https://shinobi-rpg.ovh/3578/p1/l-extinction-et-la-renaissance.html",
+      "era": "Ère IV",
+      "year": 0,
+      "flashbackAge": 24,
+      "dateStatus": "probable",
+      "postsStudied": 2,
+      "dateNote": "Âge FB et recoupements des scènes communes avec Emi, Soshi et Azamuku ; ordre relatif des missions à 19 ans partiellement incertain.",
+      "pages": 3,
+      "messages": 30,
+      "authoredMessages": 27,
+      "ownMessages": 2,
+      "contribution": "À vingt-quatre ans, Takai rapporte à Shizuka la sécurisation de la montagne de la Contemplation et le succès de la négociation menée par Hiroo. L'indifférence de l'Impératrice à sa propre survie l'inquiète. Il retrouve Reiko, supérieur et ami qu'il considère comme l'homme le plus fiable de l'Empire, et lui promet de le protéger. Soshi est désormais sa conjointe et attend leur premier enfant ; elle participe à la bataille en soutien à Hidemi malgré ses objections. Avant l'assaut, Takai tremble et rêve de fuir pour élever ses enfants. Il choisit pourtant de combattre, persuadé que la prospérité et la stabilité de Kumo garantissent leur sécurité. Il revendique encore la suprématie Hattori tout en reconnaissant la place des autres clans, et salue la solidarité d'un Shinayaka. Les combats de Reika, Emi et des autres intervenants se poursuivent sans établir son destin personnel. Rien ne confirme sa survie, sa mort ou son affiliation après le Kakusei."
+    }
+  ]
+}

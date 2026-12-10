@@ -1,0 +1,148 @@
+{
+  "scores": {
+    "Construction du personnage": 8.7,
+    "Cohérence psychologique": 8.6,
+    "Évolution idéologique": 8.3,
+    "Profondeur psychologique": 8.5,
+    "Qualité des relations": 8.8,
+    "Complexité morale": 9,
+    "Originalité": 8.1,
+    "Symbolisme": 8.8,
+    "Qualité d’écriture": 7.7,
+    "Intégration au lore": 8.8,
+    "Impact narratif": 7.8,
+    "Construction de l’arc narratif à ce jour": 8.6
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Devenir digne de son sang",
+      "period": "Vers l'an -14",
+      "description": "La faiblesse de Takai est vécue comme une honte familiale. Yūhei lui offre une autre manière de progresser, sans que le garçon renonce à son idéal de devenir un véritable Hattori.",
+      "rps": 1
+    },
+    {
+      "id": "II",
+      "label": "L'épreuve du devoir collectif",
+      "period": "Vers l'an -5",
+      "description": "La protection des aînés confronte le jeune shinobi à la coopération entre clans, à la valeur de Kagero et aux limites de ses propres jugements. Cette mission montre déjà les contradictions entre son idéal de prudence et sa provocation.",
+      "rps": 3
+    },
+    {
+      "id": "III",
+      "label": "Les ombres de l'Empire",
+      "period": "Vers l'an -5",
+      "description": "Les entretiens avec Azamuku, la formation de la Nouvelle Lune et l'infiltration de l'auberge donnent à Takai une fonction politique clandestine. Sa loyauté s'affirme dans la violence, tandis que sa relation avec Soshi contredit son choix initial de solitude.",
+      "rps": 4
+    },
+    {
+      "id": "IV",
+      "label": "Le devoir et les êtres aimés",
+      "period": "An 0",
+      "description": "À l'heure de la guerre, le jeune homme solitaire est devenu un compagnon et futur père. La sécurité de sa famille donne une dimension concrète à sa défense de l'Empire, sans effacer sa conviction de la suprématie Hattori.",
+      "rps": 1
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Confiance en soi": 2,
+        "Maîtrise de soi": 3,
+        "Besoin de reconnaissance": 10,
+        "Attachement": 4,
+        "Dévouement": 9,
+        "Vulnérabilité ressentie": 9
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Confiance en soi": 7,
+        "Maîtrise de soi": 7,
+        "Besoin de reconnaissance": 7,
+        "Attachement": 3,
+        "Dévouement": 10,
+        "Vulnérabilité ressentie": 4
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Confiance en soi": 8,
+        "Maîtrise de soi": 8,
+        "Besoin de reconnaissance": 7,
+        "Attachement": 7,
+        "Dévouement": 10,
+        "Vulnérabilité ressentie": 5
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Confiance en soi": 7,
+        "Maîtrise de soi": 6,
+        "Besoin de reconnaissance": 5,
+        "Attachement": 10,
+        "Dévouement": 10,
+        "Vulnérabilité ressentie": 8
+      }
+    }
+  ],
+  "diagrams": {
+    "cycle": {
+      "type": "flow",
+      "items": [
+        [
+          "Honte",
+          "Le père refuse de reconnaître sa valeur."
+        ],
+        [
+          "Transmission",
+          "Yūhei lui offre une voie d'apprentissage."
+        ],
+        [
+          "Service",
+          "L'Empire devient son horizon moral."
+        ],
+        [
+          "Masque",
+          "Le renseignement lui donne une double vie."
+        ],
+        [
+          "Attachement",
+          "Soshi et l'enfant à naître rendent le sacrifice concret."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Protéger",
+          "Civils et anciens considérés comme les siens."
+        ],
+        [
+          "Punir",
+          "Civils assimilés aux ennemis de l'Empire."
+        ],
+        [
+          "Suprématie",
+          "Primauté Hattori maintenue."
+        ],
+        [
+          "Affection",
+          "Amour pour une Miwaku et fraternité avec les alliés."
+        ]
+      ]
+    }
+  }
+}
