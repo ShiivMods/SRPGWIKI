@@ -1,10 +1,10 @@
 {
   "links": [
     {
-      "target": "kitto-shinsui",
-      "name": "Kitto Shinsui",
+      "target": "kitto-shizure",
+      "name": "Kitto Shizure",
       "importance": 9.2,
-      "description": "Époux rencontré à la police, issu d'une famille aisée. Son tempérament idéaliste et détendu contraste avec le pragmatisme calculateur de Hegi, qui reconnaît avoir été séduite par sa volonté d'aider les autres. Le couple considère Hina et Eikichi comme un symbole de réconciliation interclanique. Son souvenir demeure présent dans les échanges avec Eiko."
+      "description": "Époux rencontré à la police, père de Kyoko et d'Eiko, issu d'une famille aisée. Son tempérament idéaliste et détendu contraste avec le pragmatisme calculateur de Hegi, qui reconnaît avoir été séduite par sa volonté d'aider les autres. Le couple considère Hina et Eikichi comme un symbole de réconciliation interclanique. Son souvenir demeure présent dans les échanges avec Eiko."
     },
     {
       "target": "kitto-eiko",
@@ -197,7 +197,7 @@
     {
       "label": "Famille",
       "targets": [
-        "kitto-shinsui",
+        "kitto-shizure",
         "kitto-eiko",
         "kitto-kyoko"
       ]
@@ -310,8 +310,8 @@
       "y": 326.9134295108992
     },
     {
-      "target": "kitto-shinsui",
-      "label": "Kitto Shinsui",
+      "target": "kitto-shizure",
+      "label": "Kitto Shizure",
       "category": "Famille",
       "x": 106.48403011065699,
       "y": 277.50000000000006
@@ -345,7 +345,7 @@
       "values": {
         "Uzumaki Eikichi": 9.5,
         "Chikara Hinae (Hina)": 9.3,
-        "Kitto Shinsui": 9.2
+        "Kitto Shizure": 9.2
       }
     },
     {
@@ -406,7 +406,7 @@
         "Kitto Nami": 10,
         "Uzumaki Eikichi": 9.5,
         "Miwaku Kaori": 9.5,
-        "Kitto Shinsui": 9.2,
+        "Kitto Shizure": 9.2,
         "Uzumaki Kazuki": 9.2,
         "Kitto Kotaro": 9
       }
