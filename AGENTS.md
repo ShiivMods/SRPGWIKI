@@ -103,12 +103,13 @@ Les illustrations panoramiques (bannières) sont distinctes des avatars et mini-
 - Format de référence : panoramique 3:1, WebP de préférence, nommé selon l'identifiant canonique du personnage (`assets/banners/<slug>.webp`). Le générateur détecte automatiquement le fichier.
 - Mettre à jour ce registre à chaque nouvelle illustration validée. Distinguer une illustration validée en attente de dépôt d'un fichier effectivement présent dans le dépôt. La présence sur dev ne signifie pas que l'illustration est déjà en production.
 
-État constaté sur dev le 10 décembre 2026 : sept bannières présentes dans les assets et deux illustrations validées en attente de dépôt (Kitto Jiken et Uzumaki Kimino).
+État constaté sur dev le 10 décembre 2026 : sept bannières présentes dans les assets et trois illustrations validées en attente de dépôt (Kitto Daiki, Kitto Jiken et Uzumaki Kimino).
 
 | Personnage | Fichier | État |
 | --- | --- | --- |
 | Gaikotsu Akiko | `gaikotsu-akiko.webp` | Présente sur dev |
 | Hattori Masashi | `hattori-masashi.webp` | Présente sur dev |
+| Kitto Daiki | `kitto-daiki.webp` | Validée, en attente de dépôt |
 | Kitto Jiken | `kitto-jiken.webp` | Validée, en attente de dépôt |
 | Kitto Kyoko | `kitto-kyoko.webp` | Présente sur dev |
 | Miwaku Kazuko | `miwaku-kazuko.webp` | Présente sur dev |
