@@ -1,0 +1,491 @@
+{
+  "links": [
+    {
+      "target": "kitto-omozukai",
+      "name": "Kitto Omozukai",
+      "importance": 10,
+      "description": "Père, enseignant et modèle d'enfance ; sa fuite, son carnet et son comportement lors du massacre fissurent cette admiration. Daiki cherche à se distinguer de lui sans que toutes les circonstances de la mort de sa mère soient établies."
+    },
+    {
+      "target": "chikara-takumi",
+      "name": "Chikara Takumi",
+      "importance": 10,
+      "description": "Sensei et figure de référence presque paternelle. Il enseigne le chakra, accompagne l'autopsie puis suspend l'apprentissage et confie Daiki à Tsubomi ; le Kitto veut retrouver sa confiance."
+    },
+    {
+      "target": "uzumaki-kazami",
+      "name": "Uzumaki Kazami",
+      "importance": 9,
+      "description": "Première référence médicale ; il reconnaît sa compétence sans nier son histoire et la cite encore après le Kakusei."
+    },
+    {
+      "target": "chikara-tsubomi",
+      "name": "Chikara Tsubomi",
+      "importance": 9.5,
+      "description": "Enseignante de l'Irou Jutsu puis médecin chargée de son suivi. Son écoute et son respect du rythme de Daiki contribuent à sa reconstruction."
+    },
+    {
+      "target": "gaikotsu-akiko",
+      "name": "Gaikotsu Akiko",
+      "importance": 9.5,
+      "description": "Partenaire de mission et amie qu'il cherche à protéger des conséquences de la mort de Maïko. Il l'écoute sans jugement et propose de l'aider dans sa recherche familiale."
+    },
+    {
+      "target": "gaikotsu-mai",
+      "name": "Gaikotsu Mai",
+      "importance": 9,
+      "description": "Première rencontre autour de sa musique puis mission commune ; Daiki l'accompagne dans la cécité, assiste à une manifestation inhabituelle et sollicite Nami et Shimazu."
+    },
+    {
+      "target": "chikara-hikaru",
+      "name": "Chikara Hikaru",
+      "importance": 8,
+      "description": "Partenaire, rival et interlocuteur sur le racisme. Leur mésentente se transforme en discussion puis entraînement."
+    },
+    {
+      "target": "kitto-seika",
+      "name": "Kitto Seika",
+      "importance": 8,
+      "description": "Rencontre par le soin de son chien, puis partenaire expérimenté qui encourage Daiki à comprendre ses échecs."
+    },
+    {
+      "target": "chikara-oni",
+      "name": "Chikara Oni",
+      "importance": 7.5,
+      "description": "Interlocuteur cherché pour son expérience auprès d'Hikaru. Le combat et le dialogue font émerger les limites de l'autonomie revendiquée par Daiki."
+    },
+    {
+      "target": "uzumaki-tetsuko",
+      "name": "Uzumaki Tetsuko",
+      "importance": 7.5,
+      "description": "Patiente, partenaire d'entraînement puis cheffe de mission ; il soigne sa blessure et respecte sa spécialité."
+    },
+    {
+      "target": "gaikotsu-yuki",
+      "name": "Gaikotsu Yuki",
+      "importance": 7.5,
+      "description": "Jeune personne prise en charge avec Takumi, puis accompagnée dans sa recherche d'une occupation civile."
+    },
+    {
+      "target": "kitto-eiko",
+      "name": "Kitto Eiko",
+      "importance": 8,
+      "description": "Confrère médecin dans la recherche sur Mai et les plantes liées aux Gaikotsu ; coopération scientifique."
+    },
+    {
+      "target": "kitto-hegi",
+      "name": "Kitto Hegi",
+      "importance": 7.5,
+      "description": "Figure de respect clanique qui reconnaît sa réintégration et lui annonce la promotion chûnin."
+    },
+    {
+      "target": "uzumaki-kimino",
+      "name": "Uzumaki Kimino",
+      "importance": 8.5,
+      "description": "Ancien Hokage qui le questionne sur Akiko, puis chef suivi après la chute de Konoha. Daiki défend la cause anti-persécution sans partager toutes ses ambitions."
+    },
+    {
+      "target": "uzumaki-miyuka",
+      "name": "Uzumaki Miyuka",
+      "importance": 8,
+      "description": "Rebelle rencontrée lors d'une sortie ludique ; interlocutrice qui l'amène à expliciter les limites de sa loyauté à Kimino."
+    },
+    {
+      "target": "chikara-heiwa",
+      "name": "Chikara Heiwa",
+      "importance": 8,
+      "description": "Partenaire de voyage et de mission vers Hirui-shima ; ils évaluent une proposition politique et son danger."
+    },
+    {
+      "target": "miwaku-kagero",
+      "name": "Miwaku Kagero",
+      "importance": 8.5,
+      "description": "Alliée circonstancielle et médecin expérimentée, d'abord suspecte, avec laquelle il tente d'approcher Hinae et partage les indices reçus."
+    },
+    {
+      "target": "chikara-hinae",
+      "name": "Chikara Hinae",
+      "importance": 7.5,
+      "description": "Cible d'une mission de secours ; il la connaît imparfaitement, mais respecte sa volonté de protection et reçoit des visions lors d'un contact."
+    },
+    {
+      "target": "kitto-jiken",
+      "name": "Kitto Jiken",
+      "importance": 7,
+      "description": "Partenaire de reconstruction ; échanges sur le village, le pouvoir, le clan et la protection des civils."
+    },
+    {
+      "target": "kitto-nami",
+      "name": "Kitto Nami",
+      "importance": 7.5,
+      "description": "Hokage à laquelle il rapporte les manifestations inhabituelles de Mai ; elle accepte son témoignage et organise la suite."
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "importance": 7,
+      "description": "Spécialiste consulté au sujet de Mai ; leur coopération met en évidence les limites du savoir du jeune médecin."
+    },
+    {
+      "target": "kitto-kazumori",
+      "name": "Kitto Kazumori",
+      "importance": 6.5,
+      "description": "Kitto de retour au village, interlocuteur sur la vie hors de Konoha et les responsabilités de chef."
+    },
+    {
+      "target": "kitto-uzume",
+      "name": "Kitto Uzume",
+      "importance": 6.5,
+      "description": "Patient réveillé du coma ; leur discussion confronte deux vécus familiaux et deux perceptions du passé."
+    },
+    {
+      "target": "chikara-maka",
+      "name": "Chikara Maka",
+      "importance": 6.5,
+      "description": "Première aide à son retour dans la pauvreté ; elle lui offre accueil et nourriture."
+    },
+    {
+      "target": "chikara-sora",
+      "name": "Chikara Sora",
+      "importance": 6,
+      "description": "Rencontre amicale et échange sur les ambitions, les limites et la médecine."
+    },
+    {
+      "target": "chikara-shirona",
+      "name": "Chikara Shirona",
+      "importance": 6.5,
+      "description": "Autorité disciplinaire confrontée à ses provocations et à la reconnaissance partielle de ses fautes."
+    },
+    {
+      "target": "kitto-mamoru",
+      "name": "Kitto Mamoru",
+      "importance": 6,
+      "description": "Patient avec lequel il discute de la reconstruction du clan et du quartier Kitto."
+    },
+    {
+      "target": "kitto-tenshi",
+      "name": "Kitto Tenshi",
+      "importance": 5.5,
+      "description": "Consultation qui révèle son souci de prévention et d'explication."
+    },
+    {
+      "target": "kitto-zakuro",
+      "name": "Kitto Zakuro",
+      "importance": 6.5,
+      "description": "Patient isolé qu'il tente de rejoindre par ses croyances avant de proposer un suivi psychiatrique. L'orthographe Zaruko apparaît dans le rapport de Daiki."
+    },
+    {
+      "target": "chikara-seishiro",
+      "name": "Chikara Seishiro",
+      "importance": 6,
+      "description": "Partenaire de recherche botanique dont il découvre les compétences et avec lequel il doit mieux coopérer."
+    },
+    {
+      "target": "chikara-manjiro",
+      "name": "Chikara Manjiro",
+      "importance": 6.5,
+      "description": "Partenaire de recherche de survivants ; ils affrontent une situation dangereuse auprès de fugitives."
+    },
+    {
+      "target": "uzumaki-eikichi",
+      "name": "Uzumaki Eikichi",
+      "importance": 6.5,
+      "description": "Responsable de mission de recherche ; Daiki lui renvoie les décisions sur l'accueil des fugitives."
+    },
+    {
+      "target": "kaguya-kaiya",
+      "name": "Kaguya Kaiya",
+      "importance": 6.5,
+      "description": "Fugitive rencontrée lors de la mission ; malgré la confrontation, le médecin choisit de secourir sa compagne blessée."
+    },
+    {
+      "target": "hattori-rima",
+      "name": "Hattori Rima",
+      "importance": 6,
+      "description": "Blessée secourue lors de la mission ; sa survie impose une prise en charge dépassant les moyens disponibles en forêt."
+    },
+    {
+      "target": "minashigo-maiko",
+      "name": "Minashigo Maïko",
+      "importance": 8,
+      "description": "Adversaire recherchée qu'il souhaite neutraliser sans la tuer. Sa mort et l'état d'Akiko font résonner le vécu psychiatrique du Kitto."
+    },
+    {
+      "target": "sekken-nasana",
+      "name": "Sekken Nasana",
+      "importance": 5.5,
+      "description": "Visiteuse guidée à Konoha, avec laquelle il échange et s'entraîne durant sa reprise."
+    },
+    {
+      "target": "kirishitan-tsubame",
+      "name": "Kirishitan Tsubame",
+      "importance": 5.5,
+      "description": "Rencontre en forêt ; il respecte son choix de partir vers Kiri malgré leur affiliation commune initiale."
+    },
+    {
+      "target": "uzumaki-universa",
+      "name": "Uzumaki Universa",
+      "importance": 5.5,
+      "description": "Médecin qui lui propose une épreuve et suscite sa prudence face à des objectifs non explicités."
+    },
+    {
+      "target": "chikara-kuro",
+      "name": "Chikara Kuro",
+      "importance": 6,
+      "description": "Partenaire d'entraînement et d'intervention, avec lequel Daiki confronte ses stratégies."
+    },
+    {
+      "target": "chikara-shiroo",
+      "name": "Chikara Shiroo",
+      "importance": 6,
+      "description": "Jumeau de Kuro et interlocuteur sur les capacités et les erreurs tactiques."
+    },
+    {
+      "target": "gaikotsu-hiro",
+      "name": "Gaikotsu Hiro",
+      "importance": 5,
+      "description": "Partenaire de l'affrontement d'entraînement contre les jumeaux Chikara."
+    },
+    {
+      "target": "kirishitan-nomu",
+      "name": "Kirishitan Nomu",
+      "importance": 5,
+      "description": "Partenaire dans la mission de recherche d'une bête en forêt."
+    },
+    {
+      "target": "gaikotsu-kaito",
+      "name": "Gaikotsu Kaito",
+      "importance": 5.5,
+      "description": "Jeune Gaikotsu pris en charge dans la scène de retour à la maison."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille",
+      "targets": [
+        "kitto-omozukai"
+      ]
+    },
+    {
+      "label": "Mentorat et médecine",
+      "targets": [
+        "chikara-takumi",
+        "uzumaki-kazami",
+        "chikara-tsubomi",
+        "chikara-oni",
+        "kitto-eiko",
+        "uzumaki-shimazu",
+        "chikara-seishiro"
+      ]
+    },
+    {
+      "label": "Patients et amitiés",
+      "targets": [
+        "gaikotsu-akiko",
+        "gaikotsu-mai",
+        "chikara-hikaru",
+        "kitto-seika",
+        "uzumaki-tetsuko",
+        "gaikotsu-yuki",
+        "kitto-uzume",
+        "chikara-maka",
+        "chikara-sora",
+        "kitto-mamoru",
+        "kitto-tenshi",
+        "kitto-zakuro",
+        "kaguya-kaiya",
+        "hattori-rima",
+        "minashigo-maiko",
+        "sekken-nasana",
+        "chikara-kuro",
+        "chikara-shiroo",
+        "gaikotsu-hiro",
+        "gaikotsu-kaito"
+      ]
+    },
+    {
+      "label": "Institutions et alliances",
+      "targets": [
+        "kitto-hegi",
+        "uzumaki-kimino",
+        "uzumaki-miyuka",
+        "chikara-heiwa",
+        "miwaku-kagero",
+        "chikara-hinae",
+        "kitto-jiken",
+        "kitto-nami",
+        "kitto-kazumori",
+        "chikara-shirona",
+        "chikara-manjiro",
+        "uzumaki-eikichi",
+        "kirishitan-tsubame",
+        "uzumaki-universa",
+        "kirishitan-nomu"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "values": {
+        "Kitto Omozukai": 10
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -5,
+      "values": {
+        "Uzumaki Kazami": 9,
+        "Gaikotsu Mai": 9,
+        "Chikara Hikaru": 8,
+        "Chikara Oni": 7.5,
+        "Kitto Kazumori": 6.5,
+        "Chikara Maka": 6.5,
+        "Chikara Shirona": 6.5,
+        "Chikara Sora": 6
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -3,
+      "values": {
+        "Chikara Takumi": 10,
+        "Chikara Tsubomi": 9.5,
+        "Gaikotsu Akiko": 9.5,
+        "Uzumaki Kazami": 9,
+        "Gaikotsu Mai": 9,
+        "Chikara Hikaru": 8,
+        "Kitto Seika": 8,
+        "Chikara Heiwa": 8
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": null,
+      "values": {
+        "Kitto Omozukai": 10,
+        "Chikara Takumi": 10,
+        "Chikara Tsubomi": 9.5,
+        "Gaikotsu Akiko": 9.5,
+        "Uzumaki Kimino": 8.5,
+        "Minashigo Maïko": 8,
+        "Kitto Hegi": 7.5,
+        "Sekken Nasana": 5.5
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": 0,
+      "values": {
+        "Chikara Takumi": 10,
+        "Gaikotsu Akiko": 9.5,
+        "Gaikotsu Mai": 9,
+        "Kitto Eiko": 8,
+        "Gaikotsu Yuki": 7.5,
+        "Kitto Nami": 7.5,
+        "Kitto Jiken": 7,
+        "Uzumaki Shimazu": 7
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": 8,
+      "values": {
+        "Gaikotsu Akiko": 9.5,
+        "Uzumaki Kazami": 9,
+        "Uzumaki Kimino": 8.5,
+        "Miwaku Kagero": 8.5,
+        "Uzumaki Miyuka": 8,
+        "Chikara Heiwa": 8,
+        "Chikara Hinae": 7.5
+      }
+    }
+  ],
+  "network": [
+    {
+      "target": "kitto-omozukai",
+      "label": "Omozukai",
+      "category": "Famille",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "chikara-takumi",
+      "label": "Takumi",
+      "category": "Mentorat et médecine",
+      "x": 427.5,
+      "y": 93.08657048910078
+    },
+    {
+      "target": "uzumaki-kazami",
+      "label": "Kazami",
+      "category": "Mentorat et médecine",
+      "x": 513.5159698893431,
+      "y": 142.5
+    },
+    {
+      "target": "chikara-tsubomi",
+      "label": "Tsubomi",
+      "category": "Mentorat et médecine",
+      "x": 545,
+      "y": 210
+    },
+    {
+      "target": "gaikotsu-akiko",
+      "label": "Akiko",
+      "category": "Patients et amitiés",
+      "x": 513.5159698893431,
+      "y": 277.5
+    },
+    {
+      "target": "gaikotsu-mai",
+      "label": "Mai",
+      "category": "Patients et amitiés",
+      "x": 427.5,
+      "y": 326.9134295108992
+    },
+    {
+      "target": "chikara-hikaru",
+      "label": "Hikaru",
+      "category": "Patients et amitiés",
+      "x": 310.00000000000006,
+      "y": 345
+    },
+    {
+      "target": "kitto-seika",
+      "label": "Seika",
+      "category": "Patients et amitiés",
+      "x": 192.50000000000006,
+      "y": 326.9134295108992
+    },
+    {
+      "target": "chikara-oni",
+      "label": "Oni",
+      "category": "Mentorat et médecine",
+      "x": 106.48403011065699,
+      "y": 277.50000000000006
+    },
+    {
+      "target": "uzumaki-tetsuko",
+      "label": "Tetsuko",
+      "category": "Patients et amitiés",
+      "x": 75,
+      "y": 210.00000000000003
+    },
+    {
+      "target": "gaikotsu-yuki",
+      "label": "Yuki",
+      "category": "Patients et amitiés",
+      "x": 106.48403011065693,
+      "y": 142.5
+    },
+    {
+      "target": "kitto-eiko",
+      "label": "Eiko",
+      "category": "Mentorat et médecine",
+      "x": 192.4999999999999,
+      "y": 93.08657048910082
+    }
+  ]
+}

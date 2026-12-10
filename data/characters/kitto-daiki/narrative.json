@@ -1,0 +1,188 @@
+{
+  "scores": {
+    "Construction du personnage": 9,
+    "Cohérence psychologique": 8.6,
+    "Évolution idéologique": 8.8,
+    "Profondeur psychologique": 9,
+    "Qualité des relations": 8.8,
+    "Complexité morale": 8.7,
+    "Originalité": 8.7,
+    "Symbolisme": 8.8,
+    "Qualité d’écriture": 7.8,
+    "Intégration au lore": 8.8,
+    "Impact narratif": 8.4,
+    "Construction de l’arc narratif à ce jour": 9
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "L'héritage d'Omozukai",
+      "period": "Enfance, bien avant le Kakusei",
+      "description": "Le départ forcé de Konoha et le massacre des cousins fissurent une enfance construite autour de l'admiration du père. Daiki grandit entre la nécessité de survivre, le savoir acquis en solitaire et une histoire familiale dont il ne possède que des fragments.",
+      "rps": 2
+    },
+    {
+      "id": "II",
+      "label": "De l'autodidacte au genin",
+      "period": "Vers l'an -5",
+      "description": "Le retour à Konoha l'oblige à apprendre la vie collective. Son idéal de maîtrise personnelle rencontre les limites des missions, de la hiérarchie et de ses relations. Kazami et les autres shinobis contribuent à faire du savoir médical un projet de vie.",
+      "rps": 17
+    },
+    {
+      "id": "III",
+      "label": "Le médecin et ses limites",
+      "period": "Vers les ans -5 à -3",
+      "description": "Les consultations et les entraînements établissent progressivement une identité professionnelle. Takumi, Tsubomi et Seika jouent des rôles distincts dans l'apprentissage. Le jeune Kitto cherche à devenir utile sans abandonner sa volonté de comprendre le passé.",
+      "rps": 14
+    },
+    {
+      "id": "IV",
+      "label": "La vérité et la reconstruction",
+      "period": "Avant le Kakusei, datation incertaine",
+      "description": "L'enquête sur sa mère détruit l'image protectrice du père et déclenche une crise qui suspend son activité. L'hospitalisation, la reprise de l'entraînement et la promotion ne font pas disparaître le passé ; elles lui permettent d'agir autrement face à la souffrance d'autrui.",
+      "rps": 9
+    },
+    {
+      "id": "V",
+      "label": "Soigner au-delà du clan",
+      "period": "Dernière période pré-Kakusei",
+      "description": "Daiki associe davantage la médecine à la recherche, à l'accompagnement et au secours des individus indépendamment de leurs appartenances. Les cas d'Akiko et de Mai mettent en tension son désir de comprendre, son expérience psychiatrique et les phénomènes qui échappent à ses connaissances.",
+      "rps": 10
+    },
+    {
+      "id": "VI",
+      "label": "Le médecin de la Rébellion",
+      "period": "Après le Kakusei, vers l'an 8",
+      "description": "Privé du confort de son ancienne vie, Daiki apprend à soigner sans chakra et suit une cause dont il ne partage pas tous les objectifs. Son engagement repose sur le refus de la persécution, le désir d'être utile et le goût du risque. Les enquêtes sur l'archipel et les éclipses l'obligent à composer avec des alliances incertaines.",
+      "rps": 5
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 4,
+        "Confiance en soi": 7,
+        "Culpabilité": 5,
+        "Attachement": 9,
+        "Besoin d'autonomie": 5,
+        "Responsabilité": 3
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 6,
+        "Confiance en soi": 5,
+        "Culpabilité": 5,
+        "Attachement": 5,
+        "Besoin d'autonomie": 8,
+        "Responsabilité": 6
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -3,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 7,
+        "Confiance en soi": 5,
+        "Culpabilité": 5,
+        "Attachement": 8,
+        "Besoin d'autonomie": 6,
+        "Responsabilité": 8
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": null,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 3,
+        "Confiance en soi": 3,
+        "Culpabilité": 9,
+        "Attachement": 7,
+        "Besoin d'autonomie": 9,
+        "Responsabilité": 8
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Confiance en soi": 7,
+        "Culpabilité": 6,
+        "Attachement": 8,
+        "Besoin d'autonomie": 7,
+        "Responsabilité": 9
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": 8,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Confiance en soi": 8,
+        "Culpabilité": 5,
+        "Attachement": 7,
+        "Besoin d'autonomie": 9,
+        "Responsabilité": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "cycle": {
+      "type": "flow",
+      "items": [
+        [
+          "Perte",
+          "Enfance et secrets familiaux."
+        ],
+        [
+          "Contrôle",
+          "Savoir, médecine et autonomie."
+        ],
+        [
+          "Rupture",
+          "L'autopsie détruit le modèle paternel."
+        ],
+        [
+          "Reconstruction",
+          "Accepter l'aide et retrouver une fonction."
+        ],
+        [
+          "Transmission",
+          "Soigner et défendre sans reproduire la violence."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Soigner",
+          "Refus d'assister impuissant à la mort."
+        ],
+        [
+          "Combattre",
+          "Goût du risque et de la médecine offensive."
+        ],
+        [
+          "Servir",
+          "Engagement auprès du village puis de la Rébellion."
+        ],
+        [
+          "Choisir",
+          "Refus d'une loyauté politique inconditionnelle."
+        ]
+      ]
+    }
+  }
+}

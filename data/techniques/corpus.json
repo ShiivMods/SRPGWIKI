@@ -544,6 +544,23 @@
       "addedOwn": 206,
       "newTechniques": 4,
       "parseErrors": []
+    },
+    {
+      "name": "Kitto Daiki",
+      "mode": "Archive RP JSON fournie - déclarations du compte 1158 uniquement",
+      "exportedAt": "2026-12-09T23:31:09.153Z",
+      "topics": 57,
+      "pages": 91,
+      "messages": 882,
+      "ownMessages": 332,
+      "indexAnchorsMissing": [],
+      "exportErrors": 26,
+      "exportComplete": false,
+      "ownDeclarations": 98,
+      "distinctTechniques": 27,
+      "addedOwn": 69,
+      "newTechniques": 1,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4949,6 +4966,13 @@
       "name": "Dorô dômu no Jutsu",
       "rank": "Rang B",
       "description": "Cette technique permet à l'utilisateur de générer un dôme de pierre autour de son adversaire ou d'un camarade. Au sein de ce Doton, le ninja est capable d'absorber le Chakra des individus enfermés. Pour cela, il doit poser ses deux mains à l'extérieur du dôme. Il est difficile de sortir de cette prison de pierre, car elle est capable de se reconstituer. Avec une technique possédant un potentiel destructeur important, il est cependant imaginable de s'en sortir. Il est conseillé d'y enfermer un camarade et un adversaire pour que votre ami puisse empêcher votre ennemi de tenter de sortir."
+    },
+    {
+      "id": "416",
+      "category": "Irou Jutsu",
+      "name": "Sakaime no Jutsu",
+      "rank": "Rang B",
+      "description": "Après quelques signes incantatoires, le ninja médecin pose sa main sur le coeur d'un patient préalablement immobilisé. Son chakra entoure le coeur de sa victime et après 45 secondes de canalisation, et s'il le souhaite, il est en mesure de ralentir le ryhtme cardiaque ou de faire cesser tout battement. S'il est interrompu, il connait des difficultés respiratoires et le sort de son patient est aléatoire."
     }
   ],
   "observations": [
@@ -47131,6 +47155,761 @@
       "url": "https://shinobi-rpg.ovh/3621/p1/un-jour-parmi-tant-d-autre.html#Msg39128",
       "year": 2,
       "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35529",
+      "url": "https://shinobi-rpg.ovh/3205/p2/reconstruction.html#Msg35529",
+      "year": 0,
+      "techniqueId": "173"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "37488",
+      "url": "https://shinobi-rpg.ovh/3205/p3/reconstruction.html#Msg37488",
+      "year": 0,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "38625",
+      "url": "https://shinobi-rpg.ovh/3205/p3/reconstruction.html#Msg38625",
+      "year": 0,
+      "techniqueId": "663"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "37813",
+      "url": "https://shinobi-rpg.ovh/3497/p1/recherche-botanique.html#Msg37813",
+      "year": 0,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "37953",
+      "url": "https://shinobi-rpg.ovh/3497/p2/recherche-botanique.html#Msg37953",
+      "year": 0,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35583",
+      "url": "https://shinobi-rpg.ovh/3290/p1/aller-du-nerf.html#Msg35583",
+      "techniqueId": "170"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35583",
+      "url": "https://shinobi-rpg.ovh/3290/p1/aller-du-nerf.html#Msg35583",
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35583",
+      "url": "https://shinobi-rpg.ovh/3290/p1/aller-du-nerf.html#Msg35583",
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35583",
+      "url": "https://shinobi-rpg.ovh/3290/p1/aller-du-nerf.html#Msg35583",
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30135",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30135",
+      "year": -3,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30135",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30135",
+      "year": -3,
+      "techniqueId": "545"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30135",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30135",
+      "year": -3,
+      "techniqueId": "663"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30217",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30217",
+      "year": -3,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30217",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30217",
+      "year": -3,
+      "techniqueId": "160"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30217",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30217",
+      "year": -3,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30217",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30217",
+      "year": -3,
+      "techniqueId": "572"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "31489",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg31489",
+      "year": -3,
+      "techniqueId": "572"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "31489",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg31489",
+      "year": -3,
+      "techniqueId": "663"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "31489",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg31489",
+      "year": -3,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30360",
+      "url": "https://shinobi-rpg.ovh/2853/p1/arrivee-dans-la-medecine.html#Msg30360",
+      "year": -3,
+      "techniqueId": "609"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25593",
+      "url": "https://shinobi-rpg.ovh/2384/p1/un-gland-tombe-pres-d-un-chene.html#Msg25593",
+      "year": -3,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25593",
+      "url": "https://shinobi-rpg.ovh/2384/p1/un-gland-tombe-pres-d-un-chene.html#Msg25593",
+      "year": -3,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25593",
+      "url": "https://shinobi-rpg.ovh/2384/p1/un-gland-tombe-pres-d-un-chene.html#Msg25593",
+      "year": -3,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "26418",
+      "url": "https://shinobi-rpg.ovh/2408/p2/un-retour-a-la-maison-bien-merite.html#Msg26418",
+      "year": -3,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25294",
+      "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html#Msg25294",
+      "year": -3,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25374",
+      "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html#Msg25374",
+      "year": -3,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25374",
+      "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html#Msg25374",
+      "year": -3,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25498",
+      "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html#Msg25498",
+      "year": -3,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25498",
+      "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html#Msg25498",
+      "year": -3,
+      "techniqueId": "545"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25498",
+      "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html#Msg25498",
+      "year": -3,
+      "techniqueId": "572"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25039",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25039",
+      "year": -3,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25039",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25039",
+      "year": -3,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25039",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25039",
+      "year": -3,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25039",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25039",
+      "year": -3,
+      "techniqueId": "545"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25039",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25039",
+      "year": -3,
+      "techniqueId": "571"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25039",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25039",
+      "year": -3,
+      "techniqueId": "572"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25319",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25319",
+      "year": -3,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25319",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25319",
+      "year": -3,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25319",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25319",
+      "year": -3,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25319",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25319",
+      "year": -3,
+      "techniqueId": "545"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25319",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25319",
+      "year": -3,
+      "techniqueId": "663"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25392",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25392",
+      "year": -3,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25392",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25392",
+      "year": -3,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24509",
+      "url": "https://shinobi-rpg.ovh/2300/p1/le-medecin-malgre-lui.html#Msg24509",
+      "year": -3,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24509",
+      "url": "https://shinobi-rpg.ovh/2300/p1/le-medecin-malgre-lui.html#Msg24509",
+      "year": -3,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24104",
+      "url": "https://shinobi-rpg.ovh/2253/p1/une-journee-pas-de-tout-repos.html#Msg24104",
+      "year": -3,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24104",
+      "url": "https://shinobi-rpg.ovh/2253/p1/une-journee-pas-de-tout-repos.html#Msg24104",
+      "year": -3,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24104",
+      "url": "https://shinobi-rpg.ovh/2253/p1/une-journee-pas-de-tout-repos.html#Msg24104",
+      "year": -3,
+      "techniqueId": "416"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24104",
+      "url": "https://shinobi-rpg.ovh/2253/p1/une-journee-pas-de-tout-repos.html#Msg24104",
+      "year": -3,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23495",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23495",
+      "year": -5,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23495",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23495",
+      "year": -5,
+      "techniqueId": "541"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23495",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23495",
+      "year": -5,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23495",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23495",
+      "year": -5,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23513",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23513",
+      "year": -5,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23513",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23513",
+      "year": -5,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23561",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23561",
+      "year": -5,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24046",
+      "url": "https://shinobi-rpg.ovh/2208/p2/debut-d-un-echange.html#Msg24046",
+      "year": -5,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24046",
+      "url": "https://shinobi-rpg.ovh/2208/p2/debut-d-un-echange.html#Msg24046",
+      "year": -5,
+      "techniqueId": "571"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24046",
+      "url": "https://shinobi-rpg.ovh/2208/p2/debut-d-un-echange.html#Msg24046",
+      "year": -5,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22565",
+      "url": "https://shinobi-rpg.ovh/2094/p1/recherche-d-une-bete-en-foret-fini.html#Msg22565",
+      "year": -5,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22565",
+      "url": "https://shinobi-rpg.ovh/2094/p1/recherche-d-une-bete-en-foret-fini.html#Msg22565",
+      "year": -5,
+      "techniqueId": "541"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22565",
+      "url": "https://shinobi-rpg.ovh/2094/p1/recherche-d-une-bete-en-foret-fini.html#Msg22565",
+      "year": -5,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22598",
+      "url": "https://shinobi-rpg.ovh/2094/p2/recherche-d-une-bete-en-foret-fini.html#Msg22598",
+      "year": -5,
+      "techniqueId": "541"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22598",
+      "url": "https://shinobi-rpg.ovh/2094/p2/recherche-d-une-bete-en-foret-fini.html#Msg22598",
+      "year": -5,
+      "techniqueId": "609"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23326",
+      "url": "https://shinobi-rpg.ovh/2094/p2/recherche-d-une-bete-en-foret-fini.html#Msg23326",
+      "year": -5,
+      "techniqueId": "609"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22090",
+      "url": "https://shinobi-rpg.ovh/2062/p1/nouvelle-foret-pour-une-nouvelle-vie.html#Msg22090",
+      "year": -5,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22090",
+      "url": "https://shinobi-rpg.ovh/2062/p1/nouvelle-foret-pour-une-nouvelle-vie.html#Msg22090",
+      "year": -5,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22090",
+      "url": "https://shinobi-rpg.ovh/2062/p1/nouvelle-foret-pour-une-nouvelle-vie.html#Msg22090",
+      "year": -5,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22131",
+      "url": "https://shinobi-rpg.ovh/2062/p1/nouvelle-foret-pour-une-nouvelle-vie.html#Msg22131",
+      "year": -5,
+      "techniqueId": "841"
     }
   ],
   "review": []
