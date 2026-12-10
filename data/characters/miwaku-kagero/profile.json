@@ -1,0 +1,45 @@
+{
+  "id": "miwaku-kagero",
+  "name": "Miwaku Kagero",
+  "aliases": [
+    "Lys épineux",
+    "Reine K-K"
+  ],
+  "sex": "Féminin",
+  "age": "59 ans",
+  "height": "155 cm",
+  "weight": "53 kg",
+  "clan": "Miwaku",
+  "affiliation": "Kumo → Royaume Hattori",
+  "preKakuseiCamp": "Kumo",
+  "postKakuseiCamp": "Royaume Hattori",
+  "affiliationNote": "Ancienne kunoichi et directrice d'hôpital de Kumo ; Kumojin après le Kakusei, agit à titre personnel dans le Sud et refuse que Teikoku s'empare du pouvoir recherché. Aucun ralliement formel à la Rébellion.",
+  "role": "Eisenin, ancienne directrice d'hôpital, geisha, enseignante et enquêtrice",
+  "lifeStatus": "Vivante dans les derniers RP disponibles.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 31,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1077/Miwaku_Kagero",
+  "capabilities": [
+    [
+      "Irou Jutsu",
+      "Iroukizu, Oishasan, Kuchikukotsuu et Chōonpa (C) ; Meizuru, Irousaku et Sakaime (B) ; Dokuyaku (A)."
+    ],
+    [
+      "Talents médicaux",
+      "Connaissances accrues en Médecine et Résistance à l'alcool."
+    ],
+    [
+      "Taijutsu",
+      "Niveau intermédiaire attesté ; déplacement ninja."
+    ],
+    [
+      "Miwaku",
+      "Voyance involontaire, parfois partagée entre membres du clan ; expertise culturelle du déguisement. Les mécanismes de la voyance demeurent discutés."
+    ],
+    [
+      "Arts et renseignement",
+      "Danse, arts de la scène, transmission, organisation hospitalière, observation et lecture labiale ; aucune affinité élémentaire nommée confirmée par ses déclarations techniques."
+    ]
+  ]
+}

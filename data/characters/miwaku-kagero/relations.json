@@ -1,0 +1,382 @@
+{
+  "links": [
+    {
+      "target": "miwaku-shun",
+      "name": "Miwaku Shun",
+      "importance": 10,
+      "description": "Époux défunt, père de ses filles et partenaire de combat. Son idéal culturel et les notes communes structurent son projet d'hôpital et sa vocation. Son souvenir rend la joie difficile et éclaire la peur de perdre Azamuku."
+    },
+    {
+      "target": "miwaku-soshi",
+      "name": "Miwaku Soshi",
+      "importance": 10,
+      "description": "Fille aînée, née Kaya, arrachée à sa famille puis retrouvée adulte. Kagero promet de la libérer des expériences et des chaînes, mais reconnaît sa force et doute de sa valeur comme mère. Elle lui demande de transmettre à sa sœur une indépendance que sa propre vie n'a pas connue."
+    },
+    {
+      "target": "miwaku-kyoko",
+      "name": "Kyoko (fille de Kagero)",
+      "importance": 10,
+      "description": "Fille cadette de Kagero et Shun, distincte de Kitto Kyoko. Elle partage le jeu de la Reine K-K et a souffert de devoir consoler sa mère. Kagero confie sa formation à Soshi ; sa disparition motive la quête du Sud après une vision."
+    },
+    {
+      "target": "miwaku-kaede",
+      "name": "Miwaku Kaede",
+      "importance": 9,
+      "description": "Belle-mère et grand-mère des filles, confidente qui apaise Kagero et lui conseille de construire un nouveau lien avec Soshi plutôt que d'effacer le passé."
+    },
+    {
+      "target": "miwaku-azamuku",
+      "name": "Miwaku Azamuku",
+      "importance": 10,
+      "description": "Interlocuteur d'abord suspect, puis allié, soutien de l'hôpital et amant. Elle craint son radicalisme et son instrumentalisation par l'Empire, lui confie les écrits de Shun, lui demande de survivre. La réunion de Raiko révèle combien son jugement et son pouvoir l'effraient."
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa",
+      "importance": 9.5,
+      "description": "D'abord patient auquel elle transmet des traditions, puis agent dont elle juge les méthodes manipulatrices. Écartée des manœuvres contre Raiko, elle propose son élimination lorsqu'il est blessé ; il invoque le danger pour ses proches et elle le soigne finalement."
+    },
+    {
+      "target": "hattori-saikopasu",
+      "name": "Hattori Saikopasu",
+      "importance": 9,
+      "description": "Médecin rencontré après la mort de Shun, interlocuteur provocateur sur l'éthique et candidat à un poste hospitalier. À Ta, ses expérimentations sur les Kenketsu font de lui une menace dont elle doit se protéger."
+    },
+    {
+      "target": "kaguya-kyota",
+      "name": "Kaguya Kyōta",
+      "importance": 9,
+      "description": "Collègue lors de l'interruption de grossesse de Kaiya. Refuse de sacrifier Nobuhisa pour les griefs de Kagero et oppose son serment à son ressentiment ; la collaboration ne produit pas l'alliance politique espérée."
+    },
+    {
+      "target": "hattori-takai",
+      "name": "Hattori Takai",
+      "importance": 8,
+      "description": "Partenaire d'enquête et de combat, la défend contre une infirmière mais la provoque et agit imprudemment avec Kaemon. Elle corrige ses décisions et soigne le camarade empoisonné."
+    },
+    {
+      "target": "shinayaka-kaemon",
+      "name": "Shinayaka Kaemon",
+      "importance": 7.5,
+      "description": "Camarade soumis à une emprise, patient dont elle défend la prise en charge et étudie les symptômes."
+    },
+    {
+      "target": "hattori-nori",
+      "name": "Hattori Nori",
+      "importance": 6.5,
+      "description": "Partenaire dans l'enquête des aînés, présent aussi lors de la réunion de Raiko."
+    },
+    {
+      "target": "hattori-sakurako",
+      "name": "Hattori Sakurako",
+      "importance": 7,
+      "description": "Aînée protégée et interlocutrice de l'enquête ; son autorité clôt la mission."
+    },
+    {
+      "target": "miwaku-law",
+      "name": "Miwaku Law",
+      "importance": 8.5,
+      "description": "Jeune entraîné par Azamuku qu'elle soigne et protège, sans imposer de confession. Elle cherche à préserver son humanité."
+    },
+    {
+      "target": "miwaku-kyuroji",
+      "name": "Miwaku Kyuroji",
+      "importance": 6.5,
+      "description": "Candidat à un emploi qu'elle réprimande pour son manque de respect, tout en cherchant à l'aider."
+    },
+    {
+      "target": "hattori-riku",
+      "name": "Hattori Riku",
+      "importance": 8,
+      "description": "Artiste qui l'intègre à Groove Heaven et lui fait redécouvrir la convivialité après les représentations."
+    },
+    {
+      "target": "miwaku-shindo",
+      "name": "Miwaku Shindō",
+      "importance": 6.5,
+      "description": "Rencontre après un spectacle ; échange cordial et transmission de sa conception collective des arts."
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 8.5,
+      "description": "Figure qu'elle considère comme une menace pour le clan. La réunion et la fin de son règne accélèrent sa désillusion politique."
+    },
+    {
+      "target": "miwaku-iwata",
+      "name": "Miwaku Iwata",
+      "importance": 7,
+      "description": "Interlocutrice des réunions Miwaku, recommande Kagero à Urushi ; proximité personnelle limitée."
+    },
+    {
+      "target": "kaguya-kaiya",
+      "name": "Kaguya Kaiya",
+      "importance": 7.5,
+      "description": "Patiente lors d'une interruption de grossesse ; Kagero cherche à réduire sa souffrance malgré sa propre sensibilité maternelle."
+    },
+    {
+      "target": "hattori-yuhei",
+      "name": "Hattori Yūhei",
+      "importance": 7,
+      "description": "Présent à la fête et lors du soin de Nobuhisa ; sa vigilance et son approbation finale soulignent les enjeux politiques du traitement."
+    },
+    {
+      "target": "hattori-urushi",
+      "name": "Hattori Urushi",
+      "importance": 7,
+      "description": "Jeune Hattori venue apprendre la médecine grâce à Iwata. Kagero l'accueille malgré sa méfiance initiale ; la formation n'est pas encore attestée."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 8.5,
+      "description": "Supérieur rencontré à Ta ; elle perçoit son trouble et doute qu'il se sacrifie pour une Miwaku. Une ancienne discussion sur les variations énergétiques éclaire sa compréhension des visions."
+    },
+    {
+      "target": "hattori-rin",
+      "name": "Hattori Rin",
+      "importance": 7.5,
+      "description": "Jeune Hattori dont elle reconnaît le pouvoir et auquel elle demande de dépasser son conflit paternel pour protéger le groupe."
+    },
+    {
+      "target": "kitto-daiki",
+      "name": "Kitto Daiki",
+      "importance": 8.8,
+      "description": "Allié de circonstance, médecin rebelle. Elle négocie une confiance limitée, prend l'initiative de l'infiltration et interprète sa transe après le contact avec Hinae. Leurs intérêts divergent sans empêcher la coopération."
+    },
+    {
+      "target": "chikara-hinae",
+      "name": "Chikara Hinae",
+      "importance": 8,
+      "description": "Prisonnière dont elle cherche le sort et dont le contact provoque des visions chez Daiki ; Kagero soupçonne une faculté de transmission, sans certitude sur le mécanisme."
+    },
+    {
+      "target": "gaikotsu-akiko",
+      "name": "Gaikotsu Akiko",
+      "importance": 6.5,
+      "description": "Personne reconnue par Daiki dans les visions d'Hinae ; liée à l'enquête, sans relation personnelle directement attestée avec Kagero dans ces scènes."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Famille",
+      "targets": [
+        "miwaku-shun",
+        "miwaku-soshi",
+        "miwaku-kyoko",
+        "miwaku-kaede"
+      ]
+    },
+    {
+      "label": "Amour et politique",
+      "targets": [
+        "miwaku-azamuku"
+      ]
+    },
+    {
+      "label": "Conflits et politique",
+      "targets": [
+        "miwaku-nobuhisa",
+        "hattori-nori",
+        "miwaku-raiko",
+        "miwaku-iwata",
+        "hattori-yuhei",
+        "hattori-masashi"
+      ]
+    },
+    {
+      "label": "Médecine",
+      "targets": [
+        "hattori-saikopasu",
+        "kaguya-kyota",
+        "hattori-takai",
+        "shinayaka-kaemon",
+        "hattori-sakurako",
+        "kaguya-kaiya",
+        "hattori-rin"
+      ]
+    },
+    {
+      "label": "Transmission",
+      "targets": [
+        "miwaku-law",
+        "miwaku-kyuroji",
+        "hattori-urushi"
+      ]
+    },
+    {
+      "label": "Arts",
+      "targets": [
+        "hattori-riku",
+        "miwaku-shindo"
+      ]
+    },
+    {
+      "label": "Enquête du Sud",
+      "targets": [
+        "kitto-daiki",
+        "chikara-hinae",
+        "gaikotsu-akiko"
+      ]
+    }
+  ],
+  "network": [
+    {
+      "target": "miwaku-shun",
+      "label": "Miwaku Shun",
+      "category": "Famille",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "miwaku-soshi",
+      "label": "Miwaku Soshi",
+      "category": "Famille",
+      "x": 427.5,
+      "y": 93.08657048910078
+    },
+    {
+      "target": "miwaku-kyoko",
+      "label": "Kyoko (fille de Kagero)",
+      "category": "Famille",
+      "x": 513.5159698893431,
+      "y": 142.5
+    },
+    {
+      "target": "miwaku-azamuku",
+      "label": "Miwaku Azamuku",
+      "category": "Amour et politique",
+      "x": 545,
+      "y": 210
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "label": "Miwaku Nobuhisa",
+      "category": "Conflits et politique",
+      "x": 513.5159698893431,
+      "y": 277.5
+    },
+    {
+      "target": "miwaku-kaede",
+      "label": "Miwaku Kaede",
+      "category": "Famille",
+      "x": 427.5,
+      "y": 326.9134295108992
+    },
+    {
+      "target": "hattori-saikopasu",
+      "label": "Hattori Saikopasu",
+      "category": "Médecine",
+      "x": 310.00000000000006,
+      "y": 345
+    },
+    {
+      "target": "kaguya-kyota",
+      "label": "Kaguya Kyōta",
+      "category": "Médecine",
+      "x": 192.50000000000006,
+      "y": 326.9134295108992
+    },
+    {
+      "target": "kitto-daiki",
+      "label": "Kitto Daiki",
+      "category": "Enquête du Sud",
+      "x": 106.48403011065699,
+      "y": 277.50000000000006
+    },
+    {
+      "target": "miwaku-law",
+      "label": "Miwaku Law",
+      "category": "Transmission",
+      "x": 75,
+      "y": 210.00000000000003
+    },
+    {
+      "target": "miwaku-raiko",
+      "label": "Miwaku Raiko",
+      "category": "Conflits et politique",
+      "x": 106.48403011065693,
+      "y": 142.5
+    },
+    {
+      "target": "hattori-masashi",
+      "label": "Hattori Masashi",
+      "category": "Conflits et politique",
+      "x": 192.4999999999999,
+      "y": 93.08657048910082
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -10,
+      "values": {
+        "Miwaku Shun": 10,
+        "Hattori Saikopasu": 9
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -5,
+      "values": {
+        "Miwaku Shun": 10,
+        "Miwaku Soshi": 10,
+        "Kyoko (fille de Kagero)": 10,
+        "Miwaku Azamuku": 10,
+        "Miwaku Kaede": 9,
+        "Hattori Takai": 8,
+        "Shinayaka Kaemon": 7.5,
+        "Hattori Sakurako": 7
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "values": {
+        "Miwaku Shun": 10,
+        "Miwaku Azamuku": 10,
+        "Miwaku Nobuhisa": 9.5,
+        "Hattori Saikopasu": 9,
+        "Miwaku Law": 8.5,
+        "Hattori Riku": 8,
+        "Hattori Yūhei": 7,
+        "Miwaku Kyuroji": 6.5
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -5,
+      "values": {
+        "Miwaku Shun": 10,
+        "Miwaku Soshi": 10,
+        "Kyoko (fille de Kagero)": 10,
+        "Miwaku Azamuku": 10,
+        "Miwaku Nobuhisa": 9.5,
+        "Kaguya Kyōta": 9,
+        "Miwaku Raiko": 8.5,
+        "Kaguya Kaiya": 7.5
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": 0,
+      "values": {
+        "Hattori Saikopasu": 9,
+        "Hattori Masashi": 8.5,
+        "Hattori Rin": 7.5
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": 8,
+      "values": {
+        "Miwaku Soshi": 10,
+        "Kyoko (fille de Kagero)": 10,
+        "Kitto Daiki": 8.8,
+        "Hattori Masashi": 8.5,
+        "Chikara Hinae": 8,
+        "Gaikotsu Akiko": 6.5
+      }
+    }
+  ]
+}

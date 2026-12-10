@@ -595,6 +595,23 @@
       "addedOwn": 0,
       "newTechniques": 0,
       "parseErrors": []
+    },
+    {
+      "name": "Miwaku Kagero",
+      "mode": "Archive RP JSON fournie - déclarations du compte 1077 uniquement",
+      "exportedAt": "2026-12-10T08:26:24.894Z",
+      "topics": 31,
+      "pages": 53,
+      "messages": 491,
+      "ownMessages": 176,
+      "indexAnchorsMissing": [],
+      "exportErrors": 13,
+      "exportComplete": false,
+      "ownDeclarations": 30,
+      "distinctTechniques": 12,
+      "addedOwn": 29,
+      "newTechniques": 3,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -5007,6 +5024,27 @@
       "name": "Sakaime no Jutsu",
       "rank": "Rang B",
       "description": "Après quelques signes incantatoires, le ninja médecin pose sa main sur le coeur d'un patient préalablement immobilisé. Son chakra entoure le coeur de sa victime et après 45 secondes de canalisation, et s'il le souhaite, il est en mesure de ralentir le ryhtme cardiaque ou de faire cesser tout battement. S'il est interrompu, il connait des difficultés respiratoires et le sort de son patient est aléatoire."
+    },
+    {
+      "id": "1356",
+      "category": "Irou Jutsu",
+      "name": "Résistance à l'alcool",
+      "rank": "Talent",
+      "description": "Le ninja médecin utilise son chakra pour atténuer les effets de l'alcool sur son organisme, sans mûdra. Talent développé durant les études des Eisei-nin."
+    },
+    {
+      "id": "1131",
+      "category": "Irou Jutsu",
+      "name": "Chōonpa no Jutsu",
+      "rank": "Rang C",
+      "description": "Échographie avancée : par contact et sans mûdra, le médecin émet des ondes qui reviennent sous forme d'images et de sons, permettant d'examiner l'organisation interne, les particularités et malformations organiques, ou un bébé pendant la grossesse."
+    },
+    {
+      "id": "211",
+      "category": "Irou Jutsu",
+      "name": "Dokuyaku no Jutsu",
+      "rank": "Rang A",
+      "description": "Extraction du poison du corps du patient. La technique requiert une heure et une grande concentration ; une interruption ou une inattention peut empoisonner le médecin."
     }
   ],
   "observations": [
@@ -48131,6 +48169,325 @@
       "url": "https://shinobi-rpg.ovh/1955/p1/touche-pas-aux-n-aines-suite.html#Msg21069",
       "year": -5,
       "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "39123",
+      "url": "https://shinobi-rpg.ovh/3629/p1/hone-zake-debusquage.html#Msg39123",
+      "year": 8,
+      "techniqueId": "1356"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "39153",
+      "url": "https://shinobi-rpg.ovh/3629/p1/hone-zake-debusquage.html#Msg39153",
+      "year": 8,
+      "techniqueId": "1131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "29528",
+      "url": "https://shinobi-rpg.ovh/2777/p1/effacer-l-ardoise.html#Msg29528",
+      "year": -4,
+      "techniqueId": "1355"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "29537",
+      "url": "https://shinobi-rpg.ovh/2777/p1/effacer-l-ardoise.html#Msg29537",
+      "year": -4,
+      "techniqueId": "416"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "29537",
+      "url": "https://shinobi-rpg.ovh/2777/p1/effacer-l-ardoise.html#Msg29537",
+      "year": -4,
+      "techniqueId": "1355"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "29594",
+      "url": "https://shinobi-rpg.ovh/2777/p1/effacer-l-ardoise.html#Msg29594",
+      "year": -4,
+      "techniqueId": "416"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "29594",
+      "url": "https://shinobi-rpg.ovh/2777/p1/effacer-l-ardoise.html#Msg29594",
+      "year": -4,
+      "techniqueId": "1355"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "29013",
+      "url": "https://shinobi-rpg.ovh/2714/p1/paix-a-l-ame-en-peine.html#Msg29013",
+      "year": -5,
+      "techniqueId": "1355"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "29345",
+      "url": "https://shinobi-rpg.ovh/2714/p1/paix-a-l-ame-en-peine.html#Msg29345",
+      "year": -5,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "29345",
+      "url": "https://shinobi-rpg.ovh/2714/p1/paix-a-l-ame-en-peine.html#Msg29345",
+      "year": -5,
+      "techniqueId": "1355"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23593",
+      "url": "https://shinobi-rpg.ovh/2178/p1/acquisition-forcee.html#Msg23593",
+      "year": -5,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23046",
+      "url": "https://shinobi-rpg.ovh/2133/p1/911-what-s-your-emergency.html#Msg23046",
+      "year": -5,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23121",
+      "url": "https://shinobi-rpg.ovh/2133/p1/911-what-s-your-emergency.html#Msg23121",
+      "year": -5,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23586",
+      "url": "https://shinobi-rpg.ovh/2133/p2/911-what-s-your-emergency.html#Msg23586",
+      "year": -5,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23658",
+      "url": "https://shinobi-rpg.ovh/2133/p2/911-what-s-your-emergency.html#Msg23658",
+      "year": -5,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23711",
+      "url": "https://shinobi-rpg.ovh/2147/p1/entrainement-d-elite.html#Msg23711",
+      "year": -5,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23711",
+      "url": "https://shinobi-rpg.ovh/2147/p1/entrainement-d-elite.html#Msg23711",
+      "year": -5,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23773",
+      "url": "https://shinobi-rpg.ovh/2147/p1/entrainement-d-elite.html#Msg23773",
+      "year": -5,
+      "techniqueId": "211"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23815",
+      "url": "https://shinobi-rpg.ovh/2147/p2/entrainement-d-elite.html#Msg23815",
+      "year": -5,
+      "techniqueId": "211"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "21121",
+      "url": "https://shinobi-rpg.ovh/1980/p1/touche-pas-aux-n-aines-suite-2.html#Msg21121",
+      "year": -5,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "22633",
+      "url": "https://shinobi-rpg.ovh/1980/p4/touche-pas-aux-n-aines-suite-2.html#Msg22633",
+      "year": -5,
+      "techniqueId": "207"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "22633",
+      "url": "https://shinobi-rpg.ovh/1980/p4/touche-pas-aux-n-aines-suite-2.html#Msg22633",
+      "year": -5,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "22716",
+      "url": "https://shinobi-rpg.ovh/1980/p4/touche-pas-aux-n-aines-suite-2.html#Msg22716",
+      "year": -5,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "22825",
+      "url": "https://shinobi-rpg.ovh/1980/p5/touche-pas-aux-n-aines-suite-2.html#Msg22825",
+      "year": -5,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "22825",
+      "url": "https://shinobi-rpg.ovh/1980/p5/touche-pas-aux-n-aines-suite-2.html#Msg22825",
+      "year": -5,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23135",
+      "url": "https://shinobi-rpg.ovh/1980/p5/touche-pas-aux-n-aines-suite-2.html#Msg23135",
+      "year": -5,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23135",
+      "url": "https://shinobi-rpg.ovh/1980/p5/touche-pas-aux-n-aines-suite-2.html#Msg23135",
+      "year": -5,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23135",
+      "url": "https://shinobi-rpg.ovh/1980/p5/touche-pas-aux-n-aines-suite-2.html#Msg23135",
+      "year": -5,
+      "techniqueId": "1131"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Miwaku Kagero",
+        "profileId": "1077"
+      },
+      "message": "23579",
+      "url": "https://shinobi-rpg.ovh/1980/p5/touche-pas-aux-n-aines-suite-2.html#Msg23579",
+      "year": -5,
+      "techniqueId": "211"
     }
   ],
   "review": []

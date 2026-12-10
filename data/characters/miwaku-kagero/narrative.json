@@ -1,0 +1,188 @@
+{
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9.3,
+    "Évolution idéologique": 9.3,
+    "Profondeur psychologique": 9.5,
+    "Qualité des relations": 9.5,
+    "Complexité morale": 9.6,
+    "Originalité": 9.1,
+    "Symbolisme": 9.5,
+    "Qualité d’écriture": 8.6,
+    "Intégration au lore": 9.4,
+    "Impact narratif": 9,
+    "Construction de l’arc narratif à ce jour": 9.3
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "La perte et la vocation",
+      "period": "An -10",
+      "description": "La mort de Shun et de Takeshi transforme son rapport au combat et au soin.",
+      "rps": 2
+    },
+    {
+      "id": "II",
+      "label": "Retrouver les siens, défendre son sang",
+      "period": "An -5",
+      "description": "Retrouvailles avec Soshi, confrontation aux hiérarchies et premières tentatives de réforme.",
+      "rps": 6
+    },
+    {
+      "id": "III",
+      "label": "Construire plutôt que subir",
+      "period": "An -5",
+      "description": "Hôpital, transmission artistique, médecine et protection des jeunes Miwaku.",
+      "rps": 8
+    },
+    {
+      "id": "IV",
+      "label": "Les limites de la conciliation",
+      "period": "Ans -5 à -4",
+      "description": "Intimité avec Azamuku, conflits politiques, doute maternel et rupture éthique face à Nobuhisa.",
+      "rps": 8
+    },
+    {
+      "id": "V",
+      "label": "Survivre à l'effondrement",
+      "period": "An 0",
+      "description": "À Ta, elle soigne et combat sans accepter un sacrifice aveugle au bénéfice du pouvoir.",
+      "rps": 2
+    },
+    {
+      "id": "VI",
+      "label": "Le lys épineux",
+      "period": "An 8",
+      "description": "Enseignement discret, quête de Kyoko et coopération avec Daiki contre l'appropriation impériale d'un pouvoir.",
+      "rps": 5
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -10,
+      "dateStatus": "probable",
+      "values": {
+        "Culpabilité": 10,
+        "Confiance en soi": 4,
+        "Attachement familial": 9,
+        "Maîtrise de soi": 4,
+        "Méfiance": 5,
+        "Détermination": 8
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Culpabilité": 9,
+        "Confiance en soi": 6,
+        "Attachement familial": 10,
+        "Maîtrise de soi": 6,
+        "Méfiance": 7,
+        "Détermination": 9
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Culpabilité": 8,
+        "Confiance en soi": 8,
+        "Attachement familial": 9,
+        "Maîtrise de soi": 7,
+        "Méfiance": 6,
+        "Détermination": 10
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Culpabilité": 9,
+        "Confiance en soi": 5,
+        "Attachement familial": 10,
+        "Maîtrise de soi": 5,
+        "Méfiance": 9,
+        "Détermination": 9
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Culpabilité": 7,
+        "Confiance en soi": 7,
+        "Attachement familial": 9,
+        "Maîtrise de soi": 8,
+        "Méfiance": 9,
+        "Détermination": 9
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": 8,
+      "dateStatus": "probable",
+      "values": {
+        "Culpabilité": 8,
+        "Confiance en soi": 8,
+        "Attachement familial": 10,
+        "Maîtrise de soi": 9,
+        "Méfiance": 10,
+        "Détermination": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "cycle": {
+      "type": "flow",
+      "items": [
+        [
+          "Perte",
+          "Shun et la disparition de Kaya."
+        ],
+        [
+          "Réparation",
+          "Soigner, élever, transmettre."
+        ],
+        [
+          "Institution",
+          "Hôpital et projet clanique."
+        ],
+        [
+          "Fracture",
+          "L'humiliation et le ressentiment politique."
+        ],
+        [
+          "Autonomie",
+          "Protéger et enquêter sans obéir aveuglément."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Soin",
+          "Le consentement et l'entraide médicale."
+        ],
+        [
+          "Ressentiment",
+          "Envisage de tuer un patient."
+        ],
+        [
+          "Fidélité",
+          "Défend Kumo et le prestige Miwaku."
+        ],
+        [
+          "Liberté",
+          "Refuse les chaînes claniques et l'appropriation impériale."
+        ]
+      ]
+    }
+  }
+}
