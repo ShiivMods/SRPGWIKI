@@ -1,32 +1,86 @@
 [
   {
-    "date": "2026-12-09",
-    "title": "Nouvelle ambiance du Wiki",
-    "description": "Un thème sombre pour une lecture plus confortable et des illustrations mises en valeur.",
-    "href": "/"
+    "date": "2026-12-10",
+    "title": "Ajout de bannières aux personnages",
+    "links": [
+      {
+        "label": "Gaikotsu Akiko",
+        "href": "/personnages/gaikotsu-akiko/"
+      },
+      {
+        "label": "Gaikotsu Mai",
+        "href": "/personnages/gaikotsu-mai/"
+      },
+      {
+        "label": "Hattori Masashi",
+        "href": "/personnages/hattori-masashi/"
+      },
+      {
+        "label": "Kitto Daiki",
+        "href": "/personnages/kitto-daiki/"
+      },
+      {
+        "label": "Kitto Jiken",
+        "href": "/personnages/kitto-jiken/"
+      },
+      {
+        "label": "Kitto Kyoko",
+        "href": "/personnages/kitto-kyoko/"
+      },
+      {
+        "label": "Miwaku Kazuko",
+        "href": "/personnages/miwaku-kazuko/"
+      },
+      {
+        "label": "Miwaku Kohana",
+        "href": "/personnages/miwaku-kohana/"
+      },
+      {
+        "label": "Red Monkey",
+        "href": "/personnages/red-monkey/"
+      },
+      {
+        "label": "Uzumaki Kimino",
+        "href": "/personnages/uzumaki-kimino/"
+      },
+      {
+        "label": "Uzumaki Miyuka",
+        "href": "/personnages/uzumaki-miyuka/"
+      }
+    ]
   },
   {
-    "date": "2026-12-09",
-    "title": "Uzumaki Miyuka",
-    "description": "Nouvelle bannière illustrative et présentation simplifiée de ses capacités connues.",
-    "href": "/personnages/uzumaki-miyuka/"
+    "date": "2026-12-10",
+    "title": "Ajout des fiches de personnages",
+    "links": [
+      {
+        "label": "Hattori Hiroo",
+        "href": "/personnages/hattori-hiroo/"
+      },
+      {
+        "label": "Hattori Kuraso",
+        "href": "/personnages/hattori-kuraso/"
+      },
+      {
+        "label": "Hattori Riku",
+        "href": "/personnages/hattori-riku/"
+      },
+      {
+        "label": "Kitto Daiki",
+        "href": "/personnages/kitto-daiki/"
+      },
+      {
+        "label": "Minashigo Gareki",
+        "href": "/personnages/minashigo-gareki/"
+      },
+      {
+        "label": "Uzumaki Kimino",
+        "href": "/personnages/uzumaki-kimino/"
+      }
+    ]
   },
   {
-    "date": "2026-12-09",
-    "title": "Minashigo Gareki",
-    "description": "Ajout de son analyse narrative et de son parcours, de son appartenance aux Hattori à son identité Minashigo.",
-    "href": "/personnages/minashigo-gareki/"
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Hattori Riku",
-    "description": "Ajout de sa fiche et de son analyse narrative.",
-    "href": "/personnages/hattori-riku/"
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Hattori Hiroo et Hattori Kuraso",
-    "description": "Deux nouvelles fiches viennent enrichir les archives des Hattori.",
-    "href": "/personnages/"
+    "date": "2026-12-10",
+    "title": "Mise à jour du design pour vos beaux yeux"
   }
 ]

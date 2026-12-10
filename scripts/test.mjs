@@ -416,3 +416,16 @@ test('l’accueil contient le panneau nouveautés et conserve ses liens éditori
  assert.equal(count,Math.min(5,news.length));
  assert.match(html,/href="\/systeme-imperial\//);
 });
+
+
+test('les nouveautés acceptent des groupes de liens internes et les annonces sans description',()=>{
+ const date='2026-12-10';
+ const html=renderNews([{date,title:'Bannières',links:[{label:'Akiko',href:'/personnages/gaikotsu-akiko/'},{label:'Mai',href:'/personnages/gaikotsu-mai/'}]},{date,title:'Fiches',links:[{label:'Daiki',href:'/personnages/kitto-daiki/'}]},{date,title:'Design'}]);
+ assert.equal((html.match(/class="home-news-item"/g)||[]).length,3);
+ assert.ok(html.indexOf('Bannières')<html.indexOf('Fiches')&&html.indexOf('Fiches')<html.indexOf('Design'));
+ assert.match(html,/href="\/personnages\/gaikotsu-mai\/">Mai<\/a>/);
+ assert.doesNotMatch(html,/undefined/);
+ assert.throws(()=>renderNews([{date,title:'Test',links:[{label:'Unsafe',href:'//example.com/'}]}]));
+ assert.throws(()=>renderNews([{date,title:'Test',links:[]}]));
+ assert.match(renderNews([{date,title:'Test',links:[{label:'<script>',href:'/personnages/'}]}]),/&lt;script&gt;/);
+});
