@@ -1,0 +1,46 @@
+{
+  "id": "kitto-daiki",
+  "name": "Kitto Daiki",
+  "aliases": [],
+  "sex": "Masculin",
+  "age": "28 ans (période post-Kakusei)",
+  "height": "176 cm",
+  "weight": "64 kg",
+  "clan": "Kitto",
+  "affiliation": "Konoha · Rebellion",
+  "preKakuseiCamp": "Konoha",
+  "postKakuseiCamp": "Rebellion",
+  "affiliationNote": "Genin puis chûnin de Konoha ; rejoint Kimino et la Rébellion, sans adhésion inconditionnelle à sa stratégie.",
+  "role": "Médecin shinobi, ancien chûnin de Konoha, membre de la Rébellion",
+  "lifeStatus": "Vivant",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 57,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1158/Kitto_Daiki",
+  "capabilities": [
+    [
+      "Irou Jutsu",
+      "Soins, diagnostic, techniques médicales curatives et offensives ; botanique, réadaptation et soins sans chakra."
+    ],
+    [
+      "Kitto",
+      "Kyanserugan, neutralisation limitée des techniques claniques observées."
+    ],
+    [
+      "Kenjutsu",
+      "Maniement confirmé des aiguilles, kunaïs et fils ninja ; niveau global non établi."
+    ],
+    [
+      "Katon",
+      "Techniques de feu attestées avant le Kakusei."
+    ],
+    [
+      "Taijutsu",
+      "Connaissance des bases ; travail de l'endurance et du combat rapproché."
+    ],
+    [
+      "Recherche",
+      "Enquête médicale, observation et coopération scientifique."
+    ]
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "uzumaki-kimino",
+  "name": "Uzumaki Kimino",
+  "aliases": [],
+  "sex": "Masculin",
+  "age": "36 ans (an 8)",
+  "height": "186 cm",
+  "weight": "85 kg",
+  "clan": "Uzumaki",
+  "affiliation": "Konoha · Hokage · Nukenin · Konoha (second mandat) · Nukenin · Rebellion",
+  "preKakuseiCamp": "Nukenin",
+  "postKakuseiCamp": "Rebellion",
+  "affiliationNote": "Ancien Hokage de Konoha à deux reprises. Seconde désertion attestée avant le Kakusei ; chef de la Rébellion après celui-ci.",
+  "role": "Médecin combattant, ancien Hokage, chef de la Rébellion",
+  "lifeStatus": "Vivant ; mort mise en scène après le Kakusei.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 155,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/340/Uzumaki_Kimino",
+  "capabilities": [
+    [
+      "Irou Jutsu",
+      "Soins, transfert de chakra, techniques médicales et limites du soin."
+    ],
+    [
+      "Fuinjutsu",
+      "Sceaux, stockage et transmission du chakra."
+    ],
+    [
+      "Combat",
+      "Taijutsu, Kenjutsu, Katon, Doton, Katon Hito, Deiton."
+    ],
+    [
+      "Énergie spirituelle",
+      "Méditation et flammes vertes ; contrecoup douloureux."
+    ],
+    [
+      "Commandement",
+      "Gouvernement, instruction, diplomatie et organisation de la Rébellion."
+    ]
+  ]
+}

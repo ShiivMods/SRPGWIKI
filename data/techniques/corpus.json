@@ -527,6 +527,40 @@
       "addedOwn": 28,
       "newTechniques": 2,
       "parseErrors": []
+    },
+    {
+      "name": "Uzumaki Kimino",
+      "mode": "Archive RP JSON fournie - déclarations du compte 340 uniquement",
+      "exportedAt": "2026-12-09T23:26:16.964Z",
+      "topics": 155,
+      "pages": 248,
+      "messages": 2345,
+      "ownMessages": 797,
+      "indexAnchorsMissing": [],
+      "exportErrors": 52,
+      "exportComplete": false,
+      "ownDeclarations": 245,
+      "distinctTechniques": 47,
+      "addedOwn": 206,
+      "newTechniques": 4,
+      "parseErrors": []
+    },
+    {
+      "name": "Kitto Daiki",
+      "mode": "Archive RP JSON fournie - déclarations du compte 1158 uniquement",
+      "exportedAt": "2026-12-09T23:31:09.153Z",
+      "topics": 57,
+      "pages": 91,
+      "messages": 882,
+      "ownMessages": 332,
+      "indexAnchorsMissing": [],
+      "exportErrors": 26,
+      "exportComplete": false,
+      "ownDeclarations": 98,
+      "distinctTechniques": 27,
+      "addedOwn": 69,
+      "newTechniques": 1,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -4904,6 +4938,41 @@
       "name": "Dokutsumumu no Jutsu",
       "rank": "Rang B",
       "description": "L'utilisateur est capable de concentrer le poison se trouvant dans son corps afin de le placer dans ses mains. Le moindre contact expose l'adversaire à un danger. Il se propage très vite, fatiguera sa victime et désorientera la cible."
+    },
+    {
+      "id": "413",
+      "category": "Irou Jutsu",
+      "name": "Iroukizuni no Jutsu",
+      "rank": "Rang B",
+      "description": "Cette technique permet au ninja médecin de soigner des blessures superficielles sur sa propre personne. Son utilisation sur une plaie profonde ou une interruption forcée peut engendrer des infections, des lésions aggravées et des handicaps temporaires ou permanents. La technique nécessite une canalisation de 45 secondes, mais le soin en lui-même est plutôt rapide selon le nombre de zones à traiter."
+    },
+    {
+      "id": "674",
+      "category": "Doton",
+      "name": "Katamarimasu no Jutsu",
+      "rank": "Rang C",
+      "description": "Si jamais l'adversaire vient à détruire un clone de boue au corps à corps, celui-ci va automatiquement se solidifier pour tenter d'immobiliser l'ennemi."
+    },
+    {
+      "id": "433",
+      "category": "Fuinjutsu",
+      "name": "Katsuryoku No Shiru",
+      "rank": "Rang A",
+      "description": "Technique consistant à poser un sceau renfermant du chakra sur une personne. Le Fuinjutsu s'activera alors automatiquement lorsque les forces du porteur s'amoindriront. Il délivrera alors une quantité plus ou moins grande de Chakra, dépendant de la quantité scellée."
+    },
+    {
+      "id": "768",
+      "category": "Doton",
+      "name": "Dorô dômu no Jutsu",
+      "rank": "Rang B",
+      "description": "Cette technique permet à l'utilisateur de générer un dôme de pierre autour de son adversaire ou d'un camarade. Au sein de ce Doton, le ninja est capable d'absorber le Chakra des individus enfermés. Pour cela, il doit poser ses deux mains à l'extérieur du dôme. Il est difficile de sortir de cette prison de pierre, car elle est capable de se reconstituer. Avec une technique possédant un potentiel destructeur important, il est cependant imaginable de s'en sortir. Il est conseillé d'y enfermer un camarade et un adversaire pour que votre ami puisse empêcher votre ennemi de tenter de sortir."
+    },
+    {
+      "id": "416",
+      "category": "Irou Jutsu",
+      "name": "Sakaime no Jutsu",
+      "rank": "Rang B",
+      "description": "Après quelques signes incantatoires, le ninja médecin pose sa main sur le coeur d'un patient préalablement immobilisé. Son chakra entoure le coeur de sa victime et après 45 secondes de canalisation, et s'il le souhaite, il est en mesure de ralentir le ryhtme cardiaque ou de faire cesser tout battement. S'il est interrompu, il connait des difficultés respiratoires et le sort de son patient est aléatoire."
     }
   ],
   "observations": [
@@ -44820,6 +44889,3027 @@
       "url": "https://shinobi-rpg.ovh/99/p2/l-art-de-la-guerre-de-sun-tzu.html#Msg867",
       "year": -14,
       "techniqueId": "141"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "7907",
+      "url": "https://shinobi-rpg.ovh/641/p2/hopital-un-nouvel-eleve.html#Msg7907",
+      "year": -12,
+      "techniqueId": "170"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "8094",
+      "url": "https://shinobi-rpg.ovh/641/p4/hopital-un-nouvel-eleve.html#Msg8094",
+      "year": -12,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "8156",
+      "url": "https://shinobi-rpg.ovh/641/p4/hopital-un-nouvel-eleve.html#Msg8156",
+      "year": -12,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "8499",
+      "url": "https://shinobi-rpg.ovh/673/p1/sensei-et-eleve-en-mission.html#Msg8499",
+      "year": -12,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "8499",
+      "url": "https://shinobi-rpg.ovh/673/p1/sensei-et-eleve-en-mission.html#Msg8499",
+      "year": -12,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "8533",
+      "url": "https://shinobi-rpg.ovh/673/p2/sensei-et-eleve-en-mission.html#Msg8533",
+      "year": -12,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "8497",
+      "url": "https://shinobi-rpg.ovh/664/p1/les-cousins.html#Msg8497",
+      "year": -12,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "8512",
+      "url": "https://shinobi-rpg.ovh/664/p1/les-cousins.html#Msg8512",
+      "year": -12,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "8561",
+      "url": "https://shinobi-rpg.ovh/664/p1/les-cousins.html#Msg8561",
+      "year": -12,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "8595",
+      "url": "https://shinobi-rpg.ovh/664/p2/les-cousins.html#Msg8595",
+      "year": -12,
+      "techniqueId": "173"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "8603",
+      "url": "https://shinobi-rpg.ovh/664/p2/les-cousins.html#Msg8603",
+      "year": -12,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "9430",
+      "url": "https://shinobi-rpg.ovh/723/p1/entrainement-entre-amis.html#Msg9430",
+      "year": -12,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "9478",
+      "url": "https://shinobi-rpg.ovh/723/p1/entrainement-entre-amis.html#Msg9478",
+      "year": -12,
+      "techniqueId": "213"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "9500",
+      "url": "https://shinobi-rpg.ovh/723/p1/entrainement-entre-amis.html#Msg9500",
+      "year": -12,
+      "techniqueId": "415"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "9522",
+      "url": "https://shinobi-rpg.ovh/723/p1/entrainement-entre-amis.html#Msg9522",
+      "year": -12,
+      "techniqueId": "62"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "9587",
+      "url": "https://shinobi-rpg.ovh/723/p2/entrainement-entre-amis.html#Msg9587",
+      "year": -12,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "9621",
+      "url": "https://shinobi-rpg.ovh/702/p2/encore-un-kitto.html#Msg9621",
+      "year": -12,
+      "techniqueId": "173"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "9666",
+      "url": "https://shinobi-rpg.ovh/702/p2/encore-un-kitto.html#Msg9666",
+      "year": -12,
+      "techniqueId": "415"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "9668",
+      "url": "https://shinobi-rpg.ovh/702/p2/encore-un-kitto.html#Msg9668",
+      "year": -12,
+      "techniqueId": "213"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10791",
+      "url": "https://shinobi-rpg.ovh/854/p1/explications-violentes.html#Msg10791",
+      "year": -10,
+      "techniqueId": "67"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10791",
+      "url": "https://shinobi-rpg.ovh/854/p1/explications-violentes.html#Msg10791",
+      "year": -10,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10800",
+      "url": "https://shinobi-rpg.ovh/854/p1/explications-violentes.html#Msg10800",
+      "year": -10,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10784",
+      "url": "https://shinobi-rpg.ovh/842/p3/redemption.html#Msg10784",
+      "year": -8,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10789",
+      "url": "https://shinobi-rpg.ovh/842/p4/redemption.html#Msg10789",
+      "year": -8,
+      "techniqueId": "62"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10789",
+      "url": "https://shinobi-rpg.ovh/842/p4/redemption.html#Msg10789",
+      "year": -8,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10996",
+      "url": "https://shinobi-rpg.ovh/842/p5/redemption.html#Msg10996",
+      "year": -8,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11017",
+      "url": "https://shinobi-rpg.ovh/842/p6/redemption.html#Msg11017",
+      "year": -8,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11030",
+      "url": "https://shinobi-rpg.ovh/842/p6/redemption.html#Msg11030",
+      "year": -8,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10624",
+      "url": "https://shinobi-rpg.ovh/853/p1/match-retour.html#Msg10624",
+      "year": -8,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10629",
+      "url": "https://shinobi-rpg.ovh/853/p1/match-retour.html#Msg10629",
+      "year": -8,
+      "techniqueId": "67"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10629",
+      "url": "https://shinobi-rpg.ovh/853/p1/match-retour.html#Msg10629",
+      "year": -8,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10636",
+      "url": "https://shinobi-rpg.ovh/853/p1/match-retour.html#Msg10636",
+      "year": -8,
+      "techniqueId": "206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10636",
+      "url": "https://shinobi-rpg.ovh/853/p1/match-retour.html#Msg10636",
+      "year": -8,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10656",
+      "url": "https://shinobi-rpg.ovh/853/p1/match-retour.html#Msg10656",
+      "year": -8,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10656",
+      "url": "https://shinobi-rpg.ovh/853/p1/match-retour.html#Msg10656",
+      "year": -8,
+      "techniqueId": "413"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10656",
+      "url": "https://shinobi-rpg.ovh/853/p1/match-retour.html#Msg10656",
+      "year": -8,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10664",
+      "url": "https://shinobi-rpg.ovh/853/p1/match-retour.html#Msg10664",
+      "year": -8,
+      "techniqueId": "415"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10664",
+      "url": "https://shinobi-rpg.ovh/853/p1/match-retour.html#Msg10664",
+      "year": -8,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10670",
+      "url": "https://shinobi-rpg.ovh/853/p2/match-retour.html#Msg10670",
+      "year": -8,
+      "techniqueId": "206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "10837",
+      "url": "https://shinobi-rpg.ovh/853/p3/match-retour.html#Msg10837",
+      "year": -8,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11465",
+      "url": "https://shinobi-rpg.ovh/935/p2/les-traditions-c-est-important.html#Msg11465",
+      "year": -8,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11465",
+      "url": "https://shinobi-rpg.ovh/935/p2/les-traditions-c-est-important.html#Msg11465",
+      "year": -8,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11467",
+      "url": "https://shinobi-rpg.ovh/935/p2/les-traditions-c-est-important.html#Msg11467",
+      "year": -8,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11469",
+      "url": "https://shinobi-rpg.ovh/935/p2/les-traditions-c-est-important.html#Msg11469",
+      "year": -8,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11469",
+      "url": "https://shinobi-rpg.ovh/935/p2/les-traditions-c-est-important.html#Msg11469",
+      "year": -8,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11473",
+      "url": "https://shinobi-rpg.ovh/935/p2/les-traditions-c-est-important.html#Msg11473",
+      "year": -8,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11473",
+      "url": "https://shinobi-rpg.ovh/935/p2/les-traditions-c-est-important.html#Msg11473",
+      "year": -8,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11578",
+      "url": "https://shinobi-rpg.ovh/923/p2/premiere-mission-pour-korosu.html#Msg11578",
+      "year": -8,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11636",
+      "url": "https://shinobi-rpg.ovh/923/p2/premiere-mission-pour-korosu.html#Msg11636",
+      "year": -8,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11636",
+      "url": "https://shinobi-rpg.ovh/923/p2/premiere-mission-pour-korosu.html#Msg11636",
+      "year": -8,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11716",
+      "url": "https://shinobi-rpg.ovh/923/p3/premiere-mission-pour-korosu.html#Msg11716",
+      "year": -8,
+      "techniqueId": "206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11716",
+      "url": "https://shinobi-rpg.ovh/923/p3/premiere-mission-pour-korosu.html#Msg11716",
+      "year": -8,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11716",
+      "url": "https://shinobi-rpg.ovh/923/p3/premiere-mission-pour-korosu.html#Msg11716",
+      "year": -8,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "11746",
+      "url": "https://shinobi-rpg.ovh/923/p3/premiere-mission-pour-korosu.html#Msg11746",
+      "year": -8,
+      "techniqueId": "62"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "12306",
+      "url": "https://shinobi-rpg.ovh/929/p2/danger-de-mort.html#Msg12306",
+      "year": -12,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "12336",
+      "url": "https://shinobi-rpg.ovh/929/p2/danger-de-mort.html#Msg12336",
+      "year": -12,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "12336",
+      "url": "https://shinobi-rpg.ovh/929/p2/danger-de-mort.html#Msg12336",
+      "year": -12,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "12340",
+      "url": "https://shinobi-rpg.ovh/929/p2/danger-de-mort.html#Msg12340",
+      "year": -12,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "12405",
+      "url": "https://shinobi-rpg.ovh/929/p2/danger-de-mort.html#Msg12405",
+      "year": -12,
+      "techniqueId": "413"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "12323",
+      "url": "https://shinobi-rpg.ovh/967/p3/allons-retrouver-ta-famille.html#Msg12323",
+      "year": -8,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "12323",
+      "url": "https://shinobi-rpg.ovh/967/p3/allons-retrouver-ta-famille.html#Msg12323",
+      "year": -8,
+      "techniqueId": "420"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "12379",
+      "url": "https://shinobi-rpg.ovh/967/p4/allons-retrouver-ta-famille.html#Msg12379",
+      "year": -8,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "12464",
+      "url": "https://shinobi-rpg.ovh/967/p4/allons-retrouver-ta-famille.html#Msg12464",
+      "year": -8,
+      "techniqueId": "206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "12464",
+      "url": "https://shinobi-rpg.ovh/967/p4/allons-retrouver-ta-famille.html#Msg12464",
+      "year": -8,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "12594",
+      "url": "https://shinobi-rpg.ovh/1036/p1/entrainement-intensif.html#Msg12594",
+      "year": -10,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13875",
+      "url": "https://shinobi-rpg.ovh/1193/p1/fight.html#Msg13875",
+      "year": -7,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13897",
+      "url": "https://shinobi-rpg.ovh/1193/p1/fight.html#Msg13897",
+      "year": -7,
+      "techniqueId": "62"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13897",
+      "url": "https://shinobi-rpg.ovh/1193/p1/fight.html#Msg13897",
+      "year": -7,
+      "techniqueId": "170"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13897",
+      "url": "https://shinobi-rpg.ovh/1193/p1/fight.html#Msg13897",
+      "year": -7,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13910",
+      "url": "https://shinobi-rpg.ovh/1193/p1/fight.html#Msg13910",
+      "year": -7,
+      "techniqueId": "415"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13910",
+      "url": "https://shinobi-rpg.ovh/1193/p1/fight.html#Msg13910",
+      "year": -7,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13910",
+      "url": "https://shinobi-rpg.ovh/1193/p1/fight.html#Msg13910",
+      "year": -7,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13913",
+      "url": "https://shinobi-rpg.ovh/1193/p1/fight.html#Msg13913",
+      "year": -7,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13913",
+      "url": "https://shinobi-rpg.ovh/1193/p1/fight.html#Msg13913",
+      "year": -7,
+      "techniqueId": "163"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13913",
+      "url": "https://shinobi-rpg.ovh/1193/p1/fight.html#Msg13913",
+      "year": -7,
+      "techniqueId": "420"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13913",
+      "url": "https://shinobi-rpg.ovh/1193/p1/fight.html#Msg13913",
+      "year": -7,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13924",
+      "url": "https://shinobi-rpg.ovh/1193/p1/fight.html#Msg13924",
+      "year": -7,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13929",
+      "url": "https://shinobi-rpg.ovh/1193/p2/fight.html#Msg13929",
+      "year": -7,
+      "techniqueId": "543"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13929",
+      "url": "https://shinobi-rpg.ovh/1193/p2/fight.html#Msg13929",
+      "year": -7,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13929",
+      "url": "https://shinobi-rpg.ovh/1193/p2/fight.html#Msg13929",
+      "year": -7,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13273",
+      "url": "https://shinobi-rpg.ovh/1099/p1/la-haine-qui-ronge-pv-shinken-kimino.html#Msg13273",
+      "year": -8,
+      "techniqueId": "62"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13917",
+      "url": "https://shinobi-rpg.ovh/1099/p3/la-haine-qui-ronge-pv-shinken-kimino.html#Msg13917",
+      "year": -8,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13917",
+      "url": "https://shinobi-rpg.ovh/1099/p3/la-haine-qui-ronge-pv-shinken-kimino.html#Msg13917",
+      "year": -8,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13917",
+      "url": "https://shinobi-rpg.ovh/1099/p3/la-haine-qui-ronge-pv-shinken-kimino.html#Msg13917",
+      "year": -8,
+      "techniqueId": "663"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13964",
+      "url": "https://shinobi-rpg.ovh/1099/p3/la-haine-qui-ronge-pv-shinken-kimino.html#Msg13964",
+      "year": -8,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13964",
+      "url": "https://shinobi-rpg.ovh/1099/p3/la-haine-qui-ronge-pv-shinken-kimino.html#Msg13964",
+      "year": -8,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13964",
+      "url": "https://shinobi-rpg.ovh/1099/p3/la-haine-qui-ronge-pv-shinken-kimino.html#Msg13964",
+      "year": -8,
+      "techniqueId": "663"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14024",
+      "url": "https://shinobi-rpg.ovh/1099/p3/la-haine-qui-ronge-pv-shinken-kimino.html#Msg14024",
+      "year": -8,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14024",
+      "url": "https://shinobi-rpg.ovh/1099/p3/la-haine-qui-ronge-pv-shinken-kimino.html#Msg14024",
+      "year": -8,
+      "techniqueId": "420"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14024",
+      "url": "https://shinobi-rpg.ovh/1099/p3/la-haine-qui-ronge-pv-shinken-kimino.html#Msg14024",
+      "year": -8,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14024",
+      "url": "https://shinobi-rpg.ovh/1099/p3/la-haine-qui-ronge-pv-shinken-kimino.html#Msg14024",
+      "year": -8,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "13667",
+      "url": "https://shinobi-rpg.ovh/1103/p1/une-rencontre-troublante.html#Msg13667",
+      "year": -9,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14043",
+      "url": "https://shinobi-rpg.ovh/1103/p2/une-rencontre-troublante.html#Msg14043",
+      "year": -9,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14211",
+      "url": "https://shinobi-rpg.ovh/1238/p1/tourments-et-sentiments.html#Msg14211",
+      "year": -7,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14556",
+      "url": "https://shinobi-rpg.ovh/1271/p1/rencontre-avec-le-soldat-de-l-eden.html#Msg14556",
+      "year": -7,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14563",
+      "url": "https://shinobi-rpg.ovh/1271/p1/rencontre-avec-le-soldat-de-l-eden.html#Msg14563",
+      "year": -7,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14581",
+      "url": "https://shinobi-rpg.ovh/1271/p1/rencontre-avec-le-soldat-de-l-eden.html#Msg14581",
+      "year": -7,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14581",
+      "url": "https://shinobi-rpg.ovh/1271/p1/rencontre-avec-le-soldat-de-l-eden.html#Msg14581",
+      "year": -7,
+      "techniqueId": "420"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14989",
+      "url": "https://shinobi-rpg.ovh/1319/p1/duel-au-clair-de-lune.html#Msg14989",
+      "year": -7,
+      "techniqueId": "79"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14989",
+      "url": "https://shinobi-rpg.ovh/1319/p1/duel-au-clair-de-lune.html#Msg14989",
+      "year": -7,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14989",
+      "url": "https://shinobi-rpg.ovh/1319/p1/duel-au-clair-de-lune.html#Msg14989",
+      "year": -7,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15032",
+      "url": "https://shinobi-rpg.ovh/1319/p1/duel-au-clair-de-lune.html#Msg15032",
+      "year": -7,
+      "techniqueId": "163"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15032",
+      "url": "https://shinobi-rpg.ovh/1319/p1/duel-au-clair-de-lune.html#Msg15032",
+      "year": -7,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15032",
+      "url": "https://shinobi-rpg.ovh/1319/p1/duel-au-clair-de-lune.html#Msg15032",
+      "year": -7,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15058",
+      "url": "https://shinobi-rpg.ovh/1319/p1/duel-au-clair-de-lune.html#Msg15058",
+      "year": -7,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15058",
+      "url": "https://shinobi-rpg.ovh/1319/p1/duel-au-clair-de-lune.html#Msg15058",
+      "year": -7,
+      "techniqueId": "415"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15058",
+      "url": "https://shinobi-rpg.ovh/1319/p1/duel-au-clair-de-lune.html#Msg15058",
+      "year": -7,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15532",
+      "url": "https://shinobi-rpg.ovh/1374/p1/premier-entrainement.html#Msg15532",
+      "year": -7,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15553",
+      "url": "https://shinobi-rpg.ovh/1374/p1/premier-entrainement.html#Msg15553",
+      "year": -7,
+      "techniqueId": "70"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15553",
+      "url": "https://shinobi-rpg.ovh/1374/p1/premier-entrainement.html#Msg15553",
+      "year": -7,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15555",
+      "url": "https://shinobi-rpg.ovh/1374/p1/premier-entrainement.html#Msg15555",
+      "year": -7,
+      "techniqueId": "70"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15555",
+      "url": "https://shinobi-rpg.ovh/1374/p1/premier-entrainement.html#Msg15555",
+      "year": -7,
+      "techniqueId": "415"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15555",
+      "url": "https://shinobi-rpg.ovh/1374/p1/premier-entrainement.html#Msg15555",
+      "year": -7,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15555",
+      "url": "https://shinobi-rpg.ovh/1374/p1/premier-entrainement.html#Msg15555",
+      "year": -7,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15555",
+      "url": "https://shinobi-rpg.ovh/1374/p1/premier-entrainement.html#Msg15555",
+      "year": -7,
+      "techniqueId": "674"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15527",
+      "url": "https://shinobi-rpg.ovh/1375/p1/l-effondrement.html#Msg15527",
+      "year": -7,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15587",
+      "url": "https://shinobi-rpg.ovh/1375/p1/l-effondrement.html#Msg15587",
+      "year": -7,
+      "techniqueId": "412"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14446",
+      "url": "https://shinobi-rpg.ovh/1261/p1/invincibles-ensembles.html#Msg14446",
+      "year": -7,
+      "techniqueId": "576"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14552",
+      "url": "https://shinobi-rpg.ovh/1261/p1/invincibles-ensembles.html#Msg14552",
+      "year": -7,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14552",
+      "url": "https://shinobi-rpg.ovh/1261/p1/invincibles-ensembles.html#Msg14552",
+      "year": -7,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14608",
+      "url": "https://shinobi-rpg.ovh/1261/p1/invincibles-ensembles.html#Msg14608",
+      "year": -7,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "14608",
+      "url": "https://shinobi-rpg.ovh/1261/p1/invincibles-ensembles.html#Msg14608",
+      "year": -7,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15676",
+      "url": "https://shinobi-rpg.ovh/1393/p1/perfectionnement.html#Msg15676",
+      "year": -6,
+      "techniqueId": "62"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15676",
+      "url": "https://shinobi-rpg.ovh/1393/p1/perfectionnement.html#Msg15676",
+      "year": -6,
+      "techniqueId": "79"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15676",
+      "url": "https://shinobi-rpg.ovh/1393/p1/perfectionnement.html#Msg15676",
+      "year": -6,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15681",
+      "url": "https://shinobi-rpg.ovh/1393/p1/perfectionnement.html#Msg15681",
+      "year": -6,
+      "techniqueId": "70"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15684",
+      "url": "https://shinobi-rpg.ovh/1393/p1/perfectionnement.html#Msg15684",
+      "year": -6,
+      "techniqueId": "60"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15684",
+      "url": "https://shinobi-rpg.ovh/1393/p1/perfectionnement.html#Msg15684",
+      "year": -6,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15684",
+      "url": "https://shinobi-rpg.ovh/1393/p1/perfectionnement.html#Msg15684",
+      "year": -6,
+      "techniqueId": "551"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15691",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15691",
+      "year": -6,
+      "techniqueId": "70"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15697",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15697",
+      "year": -6,
+      "techniqueId": "173"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15697",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15697",
+      "year": -6,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15697",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15697",
+      "year": -6,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15701",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15701",
+      "year": -6,
+      "techniqueId": "92"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15701",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15701",
+      "year": -6,
+      "techniqueId": "206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15701",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15701",
+      "year": -6,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15701",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15701",
+      "year": -6,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15701",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15701",
+      "year": -6,
+      "techniqueId": "675"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15704",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15704",
+      "year": -6,
+      "techniqueId": "173"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15704",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15704",
+      "year": -6,
+      "techniqueId": "206"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15704",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15704",
+      "year": -6,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15717",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15717",
+      "year": -6,
+      "techniqueId": "62"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15717",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15717",
+      "year": -6,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15717",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15717",
+      "year": -6,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15717",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15717",
+      "year": -6,
+      "techniqueId": "420"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15717",
+      "url": "https://shinobi-rpg.ovh/1395/p1/match-amical.html#Msg15717",
+      "year": -6,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15726",
+      "url": "https://shinobi-rpg.ovh/1399/p1/mission-secrete.html#Msg15726",
+      "year": -6,
+      "techniqueId": "64"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "15894",
+      "url": "https://shinobi-rpg.ovh/1411/p1/rencontre-ermite-2.html#Msg15894",
+      "year": -7,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16015",
+      "url": "https://shinobi-rpg.ovh/1429/p1/moment-de-verite.html#Msg16015",
+      "year": -6,
+      "techniqueId": "433"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16060",
+      "url": "https://shinobi-rpg.ovh/1415/p1/pour-toujours.html#Msg16060",
+      "year": -10,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16086",
+      "url": "https://shinobi-rpg.ovh/1415/p1/pour-toujours.html#Msg16086",
+      "year": -10,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16401",
+      "url": "https://shinobi-rpg.ovh/1466/p1/tester-ces-limites.html#Msg16401",
+      "year": -6,
+      "techniqueId": "70"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16416",
+      "url": "https://shinobi-rpg.ovh/1466/p1/tester-ces-limites.html#Msg16416",
+      "year": -6,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16416",
+      "url": "https://shinobi-rpg.ovh/1466/p1/tester-ces-limites.html#Msg16416",
+      "year": -6,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16416",
+      "url": "https://shinobi-rpg.ovh/1466/p1/tester-ces-limites.html#Msg16416",
+      "year": -6,
+      "techniqueId": "674"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16416",
+      "url": "https://shinobi-rpg.ovh/1466/p1/tester-ces-limites.html#Msg16416",
+      "year": -6,
+      "techniqueId": "675"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16416",
+      "url": "https://shinobi-rpg.ovh/1466/p1/tester-ces-limites.html#Msg16416",
+      "year": -6,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16450",
+      "url": "https://shinobi-rpg.ovh/1466/p1/tester-ces-limites.html#Msg16450",
+      "year": -6,
+      "techniqueId": "92"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16450",
+      "url": "https://shinobi-rpg.ovh/1466/p1/tester-ces-limites.html#Msg16450",
+      "year": -6,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16450",
+      "url": "https://shinobi-rpg.ovh/1466/p1/tester-ces-limites.html#Msg16450",
+      "year": -6,
+      "techniqueId": "415"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16340",
+      "url": "https://shinobi-rpg.ovh/1440/p1/escorte-glaciale.html#Msg16340",
+      "year": -8,
+      "techniqueId": "415"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16340",
+      "url": "https://shinobi-rpg.ovh/1440/p1/escorte-glaciale.html#Msg16340",
+      "year": -8,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16553",
+      "url": "https://shinobi-rpg.ovh/1474/p1/bloom-by-light-libre-konohajin.html#Msg16553",
+      "year": -6,
+      "techniqueId": "408"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16590",
+      "url": "https://shinobi-rpg.ovh/1474/p1/bloom-by-light-libre-konohajin.html#Msg16590",
+      "year": -6,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "16604",
+      "url": "https://shinobi-rpg.ovh/1482/p1/ultime-chance.html#Msg16604",
+      "year": -6,
+      "techniqueId": "433"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "18520",
+      "url": "https://shinobi-rpg.ovh/1719/p1/la-silhouette-d-une-vieille-lame.html#Msg18520",
+      "year": -5,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "17964",
+      "url": "https://shinobi-rpg.ovh/1657/p1/apprentissage-et-violences.html#Msg17964",
+      "year": -15,
+      "techniqueId": "173"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "17970",
+      "url": "https://shinobi-rpg.ovh/1657/p1/apprentissage-et-violences.html#Msg17970",
+      "year": -15,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "17970",
+      "url": "https://shinobi-rpg.ovh/1657/p1/apprentissage-et-violences.html#Msg17970",
+      "year": -15,
+      "techniqueId": "565"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "18990",
+      "url": "https://shinobi-rpg.ovh/1718/p1/l-oubli-du-jugement.html#Msg18990",
+      "year": -5,
+      "techniqueId": "70"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "18990",
+      "url": "https://shinobi-rpg.ovh/1718/p1/l-oubli-du-jugement.html#Msg18990",
+      "year": -5,
+      "techniqueId": "675"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "18993",
+      "url": "https://shinobi-rpg.ovh/1718/p1/l-oubli-du-jugement.html#Msg18993",
+      "year": -5,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "18993",
+      "url": "https://shinobi-rpg.ovh/1718/p1/l-oubli-du-jugement.html#Msg18993",
+      "year": -5,
+      "techniqueId": "674"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "18264",
+      "url": "https://shinobi-rpg.ovh/1680/p1/demain-des-l-aube.html#Msg18264",
+      "year": -6,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "18341",
+      "url": "https://shinobi-rpg.ovh/1680/p1/demain-des-l-aube.html#Msg18341",
+      "year": -6,
+      "techniqueId": "415"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "18341",
+      "url": "https://shinobi-rpg.ovh/1680/p1/demain-des-l-aube.html#Msg18341",
+      "year": -6,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "18428",
+      "url": "https://shinobi-rpg.ovh/1680/p1/demain-des-l-aube.html#Msg18428",
+      "year": -6,
+      "techniqueId": "60"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "18428",
+      "url": "https://shinobi-rpg.ovh/1680/p1/demain-des-l-aube.html#Msg18428",
+      "year": -6,
+      "techniqueId": "67"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "18428",
+      "url": "https://shinobi-rpg.ovh/1680/p1/demain-des-l-aube.html#Msg18428",
+      "year": -6,
+      "techniqueId": "92"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "19408",
+      "url": "https://shinobi-rpg.ovh/1765/p1/en-direction-de-tekunoroji.html#Msg19408",
+      "year": -5,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "19279",
+      "url": "https://shinobi-rpg.ovh/1763/p1/les-galeres-du-lendemain.html#Msg19279",
+      "year": -6,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "19949",
+      "url": "https://shinobi-rpg.ovh/1763/p1/les-galeres-du-lendemain.html#Msg19949",
+      "year": -6,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "20626",
+      "url": "https://shinobi-rpg.ovh/1763/p2/les-galeres-du-lendemain.html#Msg20626",
+      "year": -6,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "20626",
+      "url": "https://shinobi-rpg.ovh/1763/p2/les-galeres-du-lendemain.html#Msg20626",
+      "year": -6,
+      "techniqueId": "550"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "21709",
+      "url": "https://shinobi-rpg.ovh/1763/p2/les-galeres-du-lendemain.html#Msg21709",
+      "year": -6,
+      "techniqueId": "70"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "21709",
+      "url": "https://shinobi-rpg.ovh/1763/p2/les-galeres-du-lendemain.html#Msg21709",
+      "year": -6,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "21709",
+      "url": "https://shinobi-rpg.ovh/1763/p2/les-galeres-du-lendemain.html#Msg21709",
+      "year": -6,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "21709",
+      "url": "https://shinobi-rpg.ovh/1763/p2/les-galeres-du-lendemain.html#Msg21709",
+      "year": -6,
+      "techniqueId": "674"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "21709",
+      "url": "https://shinobi-rpg.ovh/1763/p2/les-galeres-du-lendemain.html#Msg21709",
+      "year": -6,
+      "techniqueId": "675"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "21709",
+      "url": "https://shinobi-rpg.ovh/1763/p2/les-galeres-du-lendemain.html#Msg21709",
+      "year": -6,
+      "techniqueId": "768"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "21867",
+      "url": "https://shinobi-rpg.ovh/1763/p2/les-galeres-du-lendemain.html#Msg21867",
+      "year": -6,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "21867",
+      "url": "https://shinobi-rpg.ovh/1763/p2/les-galeres-du-lendemain.html#Msg21867",
+      "year": -6,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "22570",
+      "url": "https://shinobi-rpg.ovh/2061/p1/discussion-avec-un-ami-un-kage.html#Msg22570",
+      "year": -7,
+      "techniqueId": "415"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "23078",
+      "url": "https://shinobi-rpg.ovh/2061/p1/discussion-avec-un-ami-un-kage.html#Msg23078",
+      "year": -7,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "23207",
+      "url": "https://shinobi-rpg.ovh/2061/p1/discussion-avec-un-ami-un-kage.html#Msg23207",
+      "year": -7,
+      "techniqueId": "675"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "24232",
+      "url": "https://shinobi-rpg.ovh/2244/p1/l-ennui-des-detenus.html#Msg24232",
+      "year": -5,
+      "techniqueId": "543"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "30466",
+      "url": "https://shinobi-rpg.ovh/2832/p1/tete-a-tete.html#Msg30466",
+      "year": -4,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "30529",
+      "url": "https://shinobi-rpg.ovh/2832/p2/tete-a-tete.html#Msg30529",
+      "year": -4,
+      "techniqueId": "577"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "30529",
+      "url": "https://shinobi-rpg.ovh/2832/p2/tete-a-tete.html#Msg30529",
+      "year": -4,
+      "techniqueId": "768"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "30578",
+      "url": "https://shinobi-rpg.ovh/2832/p2/tete-a-tete.html#Msg30578",
+      "year": -4,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "30578",
+      "url": "https://shinobi-rpg.ovh/2832/p2/tete-a-tete.html#Msg30578",
+      "year": -4,
+      "techniqueId": "590"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "30617",
+      "url": "https://shinobi-rpg.ovh/2832/p2/tete-a-tete.html#Msg30617",
+      "year": -4,
+      "techniqueId": "62"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "30745",
+      "url": "https://shinobi-rpg.ovh/2832/p2/tete-a-tete.html#Msg30745",
+      "year": -4,
+      "techniqueId": "1401"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "39084",
+      "url": "https://shinobi-rpg.ovh/3621/p1/un-jour-parmi-tant-d-autre.html#Msg39084",
+      "year": 2,
+      "techniqueId": "768"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "39128",
+      "url": "https://shinobi-rpg.ovh/3621/p1/un-jour-parmi-tant-d-autre.html#Msg39128",
+      "year": 2,
+      "techniqueId": "173"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Uzumaki Kimino",
+        "profileId": "340"
+      },
+      "message": "39128",
+      "url": "https://shinobi-rpg.ovh/3621/p1/un-jour-parmi-tant-d-autre.html#Msg39128",
+      "year": 2,
+      "techniqueId": "578"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35529",
+      "url": "https://shinobi-rpg.ovh/3205/p2/reconstruction.html#Msg35529",
+      "year": 0,
+      "techniqueId": "173"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "37488",
+      "url": "https://shinobi-rpg.ovh/3205/p3/reconstruction.html#Msg37488",
+      "year": 0,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "38625",
+      "url": "https://shinobi-rpg.ovh/3205/p3/reconstruction.html#Msg38625",
+      "year": 0,
+      "techniqueId": "663"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "37813",
+      "url": "https://shinobi-rpg.ovh/3497/p1/recherche-botanique.html#Msg37813",
+      "year": 0,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "37953",
+      "url": "https://shinobi-rpg.ovh/3497/p2/recherche-botanique.html#Msg37953",
+      "year": 0,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35583",
+      "url": "https://shinobi-rpg.ovh/3290/p1/aller-du-nerf.html#Msg35583",
+      "techniqueId": "170"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35583",
+      "url": "https://shinobi-rpg.ovh/3290/p1/aller-du-nerf.html#Msg35583",
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35583",
+      "url": "https://shinobi-rpg.ovh/3290/p1/aller-du-nerf.html#Msg35583",
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "35583",
+      "url": "https://shinobi-rpg.ovh/3290/p1/aller-du-nerf.html#Msg35583",
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30135",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30135",
+      "year": -3,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30135",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30135",
+      "year": -3,
+      "techniqueId": "545"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30135",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30135",
+      "year": -3,
+      "techniqueId": "663"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30217",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30217",
+      "year": -3,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30217",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30217",
+      "year": -3,
+      "techniqueId": "160"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30217",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30217",
+      "year": -3,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30217",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg30217",
+      "year": -3,
+      "techniqueId": "572"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "31489",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg31489",
+      "year": -3,
+      "techniqueId": "572"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "31489",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg31489",
+      "year": -3,
+      "techniqueId": "663"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "31489",
+      "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html#Msg31489",
+      "year": -3,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "30360",
+      "url": "https://shinobi-rpg.ovh/2853/p1/arrivee-dans-la-medecine.html#Msg30360",
+      "year": -3,
+      "techniqueId": "609"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25593",
+      "url": "https://shinobi-rpg.ovh/2384/p1/un-gland-tombe-pres-d-un-chene.html#Msg25593",
+      "year": -3,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25593",
+      "url": "https://shinobi-rpg.ovh/2384/p1/un-gland-tombe-pres-d-un-chene.html#Msg25593",
+      "year": -3,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25593",
+      "url": "https://shinobi-rpg.ovh/2384/p1/un-gland-tombe-pres-d-un-chene.html#Msg25593",
+      "year": -3,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "26418",
+      "url": "https://shinobi-rpg.ovh/2408/p2/un-retour-a-la-maison-bien-merite.html#Msg26418",
+      "year": -3,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25294",
+      "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html#Msg25294",
+      "year": -3,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25374",
+      "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html#Msg25374",
+      "year": -3,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25374",
+      "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html#Msg25374",
+      "year": -3,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25498",
+      "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html#Msg25498",
+      "year": -3,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25498",
+      "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html#Msg25498",
+      "year": -3,
+      "techniqueId": "545"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25498",
+      "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html#Msg25498",
+      "year": -3,
+      "techniqueId": "572"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25039",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25039",
+      "year": -3,
+      "techniqueId": "158"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25039",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25039",
+      "year": -3,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25039",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25039",
+      "year": -3,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25039",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25039",
+      "year": -3,
+      "techniqueId": "545"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25039",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25039",
+      "year": -3,
+      "techniqueId": "571"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25039",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25039",
+      "year": -3,
+      "techniqueId": "572"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25319",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25319",
+      "year": -3,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25319",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25319",
+      "year": -3,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25319",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25319",
+      "year": -3,
+      "techniqueId": "544"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25319",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25319",
+      "year": -3,
+      "techniqueId": "545"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25319",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25319",
+      "year": -3,
+      "techniqueId": "663"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25392",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25392",
+      "year": -3,
+      "techniqueId": "212"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "25392",
+      "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html#Msg25392",
+      "year": -3,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24509",
+      "url": "https://shinobi-rpg.ovh/2300/p1/le-medecin-malgre-lui.html#Msg24509",
+      "year": -3,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24509",
+      "url": "https://shinobi-rpg.ovh/2300/p1/le-medecin-malgre-lui.html#Msg24509",
+      "year": -3,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24104",
+      "url": "https://shinobi-rpg.ovh/2253/p1/une-journee-pas-de-tout-repos.html#Msg24104",
+      "year": -3,
+      "techniqueId": "204"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24104",
+      "url": "https://shinobi-rpg.ovh/2253/p1/une-journee-pas-de-tout-repos.html#Msg24104",
+      "year": -3,
+      "techniqueId": "208"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24104",
+      "url": "https://shinobi-rpg.ovh/2253/p1/une-journee-pas-de-tout-repos.html#Msg24104",
+      "year": -3,
+      "techniqueId": "416"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24104",
+      "url": "https://shinobi-rpg.ovh/2253/p1/une-journee-pas-de-tout-repos.html#Msg24104",
+      "year": -3,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23495",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23495",
+      "year": -5,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23495",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23495",
+      "year": -5,
+      "techniqueId": "541"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23495",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23495",
+      "year": -5,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23495",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23495",
+      "year": -5,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23513",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23513",
+      "year": -5,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23513",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23513",
+      "year": -5,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23561",
+      "url": "https://shinobi-rpg.ovh/2208/p1/debut-d-un-echange.html#Msg23561",
+      "year": -5,
+      "techniqueId": "432"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24046",
+      "url": "https://shinobi-rpg.ovh/2208/p2/debut-d-un-echange.html#Msg24046",
+      "year": -5,
+      "techniqueId": "422"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24046",
+      "url": "https://shinobi-rpg.ovh/2208/p2/debut-d-un-echange.html#Msg24046",
+      "year": -5,
+      "techniqueId": "571"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "24046",
+      "url": "https://shinobi-rpg.ovh/2208/p2/debut-d-un-echange.html#Msg24046",
+      "year": -5,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22565",
+      "url": "https://shinobi-rpg.ovh/2094/p1/recherche-d-une-bete-en-foret-fini.html#Msg22565",
+      "year": -5,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22565",
+      "url": "https://shinobi-rpg.ovh/2094/p1/recherche-d-une-bete-en-foret-fini.html#Msg22565",
+      "year": -5,
+      "techniqueId": "541"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22565",
+      "url": "https://shinobi-rpg.ovh/2094/p1/recherche-d-une-bete-en-foret-fini.html#Msg22565",
+      "year": -5,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22598",
+      "url": "https://shinobi-rpg.ovh/2094/p2/recherche-d-une-bete-en-foret-fini.html#Msg22598",
+      "year": -5,
+      "techniqueId": "541"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22598",
+      "url": "https://shinobi-rpg.ovh/2094/p2/recherche-d-une-bete-en-foret-fini.html#Msg22598",
+      "year": -5,
+      "techniqueId": "609"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "23326",
+      "url": "https://shinobi-rpg.ovh/2094/p2/recherche-d-une-bete-en-foret-fini.html#Msg23326",
+      "year": -5,
+      "techniqueId": "609"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22090",
+      "url": "https://shinobi-rpg.ovh/2062/p1/nouvelle-foret-pour-une-nouvelle-vie.html#Msg22090",
+      "year": -5,
+      "techniqueId": "540"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22090",
+      "url": "https://shinobi-rpg.ovh/2062/p1/nouvelle-foret-pour-une-nouvelle-vie.html#Msg22090",
+      "year": -5,
+      "techniqueId": "821"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22090",
+      "url": "https://shinobi-rpg.ovh/2062/p1/nouvelle-foret-pour-une-nouvelle-vie.html#Msg22090",
+      "year": -5,
+      "techniqueId": "841"
+    },
+    {
+      "kind": "usage-rp",
+      "actor": {
+        "name": "Kitto Daiki",
+        "profileId": "1158"
+      },
+      "message": "22131",
+      "url": "https://shinobi-rpg.ovh/2062/p1/nouvelle-foret-pour-une-nouvelle-vie.html#Msg22131",
+      "year": -5,
+      "techniqueId": "841"
     }
   ],
   "review": []
