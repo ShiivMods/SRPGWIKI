@@ -393,7 +393,7 @@ Son projet de monarchie permet enfin d'appréhender la fragilité de Konoha à l
 
 La campagne de Kazuki, les réactions du conseil et la possibilité d'un accord dynastique avec l'Empire Hattori ne trouvent pas leur résolution dans les dernières scènes de Hegi. La rencontre avec l'Okasan qu'elle promet à Kaori et ses interrogations sur les visions, le chakra et le devenir de Kyoko demeurent également ouvertes.
 
-La portée de son héritage politique dépasse toutefois ces projets immédiats. Après le Kakusei, le parcours d'Eiko fait état de la perte de sa mère et d'une réflexion explicite sur les méthodes de manipulation de celle-ci. La nature exacte des circonstances de cette perte n'est pas établie dans les récits de Hegi. Voir [le parcours d'Eiko en l'an 2](/personnages/kitto-eiko/#rp-3592) et [ses responsabilités politiques en l'an 8](/personnages/kitto-eiko/#rp-3606).
+La portée de son héritage politique dépasse toutefois ces projets immédiats. Après le Kakusei, le parcours d'Eiko fait état de la perte de sa mère et d'une réflexion explicite sur les méthodes de manipulation de celle-ci. La nature exacte des circonstances de cette perte n'est pas établie dans les récits de Hegi. Voir [le parcours d'Eiko en l'an 2](https://shinobi-rpg.ovh/3592/p1/se-camoufler-dans-la-mort.html) et [ses responsabilités politiques en l'an 8](https://shinobi-rpg.ovh/3606/p1/nouvelle-annee-nouveaux-problemes.html).
 
 ## Conclusion
 
