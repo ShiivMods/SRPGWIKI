@@ -10,9 +10,9 @@ Elle prépare Nami à représenter les Kitto et encourage Eiko à devenir davant
 
 ### I. Rebâtir et s'enraciner
 
-Vers les ans -25 à -23. Retour des Kitto, reconstruction, police et mariage ; ancien calendrier non converti directement.
+Vers les ans -25 à -23. Retour des Kitto, reconstruction, police et mariage.
 
-Au retour des Kitto après la guerre civile, Hegi, qui n'a jamais vécu à Konoha auparavant, participe au recensement pour la reconstruction. Eikichi froisse puis brûle son formulaire. Elle répond avec sarcasme, mais rejette la perpétuation des rivalités entre Uzumaki et Chikara : le village doit être reconstruit ensemble. Il la surnomme la duchesse. Le texte mentionne l'an -10 selon le calendrier de rédaction, incompatible avec une conversion directe de l'âge FB au calendrier réformé. [Retour et reconstruction](#rp-2735).
+Au retour des Kitto après la guerre civile, Hegi, qui n'a jamais vécu à Konoha auparavant, participe au recensement pour la reconstruction. Eikichi froisse puis brûle son formulaire. Elle répond avec sarcasme, mais rejette la perpétuation des rivalités entre Uzumaki et Chikara : le village doit être reconstruit ensemble. Il la surnomme la duchesse. [Retour et reconstruction](#rp-2735).
 
 Entrée dans la police, elle a progressé au-delà du classement de dossiers et du service du café. Elle a rencontré Shinsui, son époux, issu d'une famille aisée, et quitte le foyer parental à vingt ans. Hina obtient les excuses d'Eikichi ; Hegi invite le couple à déjeuner. Elle propose à Hina un emploi et un moyen de déplacement adapté pour réduire sa dépendance, sans imposer son aide. L'hospitalité transforme une rencontre hostile en relation durable ; le couple Hegi-Shinsui est plus réservé dans ses démonstrations affectives. [Enterrer la hache de guerre](#rp-2742).
 
@@ -92,13 +92,13 @@ La confrontation avec Kyoko ébranle Hegi. Auprès de Mariko mourante, elle dema
 
 ### VI. Sauver Konoha autrement
 
-Vers l'an 0. Intendance, crises militaires, reconnaissance d'Eiko, révélations de Kaori et projet de monarchie ; l'ordre de certains RP est incertain.
+Vers l'an 0. Intendance, crises militaires, reconnaissance d'Eiko, révélations de Kaori et projet de monarchie.
 
-Kimino revenu au poste d'Hokage lui propose de devenir intendante. Elle accepte à condition d'une confiance mutuelle et d'être informée des décisions secrètes. Elle rappelle les difficultés de gouverner avec des informations partielles et questionne le projet de remplacer la surveillance des frontières par l'ANBU. L'âge FB de 43 ans est conservé, malgré la position plus ancienne de ce RP dans l'ordre de publication. [Récupérer sa place](#rp-3193).
+Kimino revenu au poste d'Hokage lui propose de devenir intendante. Elle accepte à condition d'une confiance mutuelle et d'être informée des décisions secrètes. Elle rappelle les difficultés de gouverner avec des informations partielles et questionne le projet de remplacer la surveillance des frontières par l'ANBU. [Récupérer sa place](#rp-3193).
 
-Elle informe Kimino que l'Okasan demande le retour de Kohana. Elle avait proposé cette solution autrefois, mais quatre années de présence ont créé un risque de renseignement et la volonté de Kohana demeure inconnue. Elle rappelle le plan d'amnésie d'Uzume et les risques humains et diplomatiques d'une telle mesure. Elle envisage une absence temporaire sous escorte plutôt qu'une fuite définitive. L'âge FB affiché est conservé, ordre exact à confirmer. [Une arrivée attendue.](#rp-3230).
+Elle informe Kimino que l'Okasan demande le retour de Kohana. Elle avait proposé cette solution autrefois, mais quatre années de présence ont créé un risque de renseignement et la volonté de Kohana demeure inconnue. Elle rappelle le plan d'amnésie d'Uzume et les risques humains et diplomatiques d'une telle mesure. Elle envisage une absence temporaire sous escorte plutôt qu'une fuite définitive. [Une arrivée attendue.](#rp-3230).
 
-Elle convoque Daiki pour une promotion, examine son passé puis choisit de ne pas rouvrir un dossier déjà réglé par sa réhabilitation comme shinobi et médecin. Elle valide son accession au rang de chûnin et lui expose les responsabilités nouvelles. La scène montre qu'elle sait renoncer à exploiter des informations lorsqu'une nouvelle enquête n'est pas nécessaire ; datation exacte à confirmer. [Mise au point.](#rp-3266).
+Elle convoque Daiki pour une promotion, examine son passé puis choisit de ne pas rouvrir un dossier déjà réglé par sa réhabilitation comme shinobi et médecin. Elle valide son accession au rang de chûnin et lui expose les responsabilités nouvelles. La scène montre qu'elle sait renoncer à exploiter des informations lorsqu'une nouvelle enquête n'est pas nécessaire. [Mise au point.](#rp-3266).
 
 Elle reçoit Universa, présumé mort, aux portes du village. Elle rappelle les crimes qui lui ont été attribués, refuse de traiter son ancien statut comme une autorité toujours valable et questionne la situation extérieure. Son scepticisme vise autant l'impunité des anciens dirigeants que les menaces géopolitiques. [Le retour à la civilisation.](#rp-3427).
 
@@ -266,7 +266,7 @@ Recensement, contrôle des frontières, interrogation, dossiers, répartition de
 
 ## Appartenances et fonctions
 
-Elle revient à Konoha avec les Kitto, entre dans la police, se retire du service actif pour sa famille puis revient sous Shirona. Kimino la nomme intendante. Elle demeure Konohajin à travers les crises, même lorsqu'elle propose une monarchie alliée à l'Empire Hattori. Ni l'instauration de ce régime, ni un ralliement effectif à Kumo, ni son devenir après le Kakusei ne sont attestés dans cet export. [Enterrer la hache de guerre](#rp-2742) · [Ceux qui restent](#rp-2810) · [Retour au boulot.](#rp-2718) · [Récupérer sa place](#rp-3193) · [Un retour peu enthousiasmant...](#rp-3569)
+Elle revient à Konoha avec les Kitto, entre dans la police, se retire du service actif pour sa famille puis revient sous Shirona. Kimino la nomme intendante. Elle demeure Konohajin à travers les crises, même lorsqu'elle propose une monarchie alliée à l'Empire Hattori. Ni l'instauration de ce régime, ni un ralliement effectif à Kumo, ni son devenir après le Kakusei ne sont attestés dans les récits connus. [Enterrer la hache de guerre](#rp-2742) · [Ceux qui restent](#rp-2810) · [Retour au boulot.](#rp-2718) · [Récupérer sa place](#rp-3193) · [Un retour peu enthousiasmant...](#rp-3569)
 
 ## Symbolisme et construction narrative
 
@@ -298,7 +298,7 @@ Hegi documente la reconstruction de Konoha, l'évolution du rôle des Kitto, la 
 
 ## Intrigues en cours
 
-La publication des documents par Kazuki, la réaction des dônos et de Nami, l'alliance envisagée avec l'Empire, la rencontre promise avec l'Okasan et le sort de Kaori restent ouverts. La trajectoire de Kyoko et Kohana, les anomalies du chakra et la possibilité de changer leur destin ne sont pas résolues dans ce corpus. Le sort de Hegi après le Kakusei n'est pas établi. L'âge de 43 ans correspond au repère des dernières scènes, non à une confirmation de l'âge actuel.
+La publication des documents par Kazuki, la réaction des dônos et de Nami, l'alliance envisagée avec l'Empire, la rencontre promise avec l'Okasan et le sort de Kaori restent ouverts. La trajectoire de Kyoko et Kohana, les anomalies du chakra et la possibilité de changer leur destin ne sont pas résolues dans ce corpus. Le sort de Hegi après le Kakusei n'est pas établi. 
 
 ## Conclusion
 
