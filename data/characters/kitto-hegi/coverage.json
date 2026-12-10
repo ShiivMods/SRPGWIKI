@@ -8,7 +8,7 @@
   "exportErrors": 8,
   "indexAnchorsMissing": [],
   "exportedAt": "2026-12-10T14:07:22.354Z",
-  "scope": "42/42 sujets et ancres exactes des quatre pages d'index transmis ; 56 pages, 517 entrées, 461 attribuées, 178 propres. Lecture ciblée des dialogues et scènes de chaque sujet, non certification de lecture intégrale des interventions propres et partenaires. Huit erreurs de pagination sur la page suivante. Contrôles de l'index individuel et du sujet 1337 en ligne non aboutis. Datation estimée à partir des âges FB et des recoupements ; les premières scènes emploient l'ancien calendrier. Dimensions 176 cm et 72 kg tirées du profil RP. Âge actuel non confirmé ; avatars et Nindō à fournir.",
+  "scope": "42/42 sujets et ancres exactes des quatre pages d'index transmis ; 56 pages, 517 entrées, 461 attribuées, 178 propres. Lecture ciblée des dialogues et scènes de chaque sujet, non certification de lecture intégrale des interventions propres et partenaires. Huit erreurs de pagination sur la page suivante. Contrôles de l'index individuel et du sujet 1337 en ligne non aboutis. Datation estimée à partir des âges FB et des recoupements ; les premières scènes emploient l'ancien calendrier. 51 ans en an 8, 176 cm et 72 kg confirmés par capture ; avatars intégrés. Nindō inconnu. Contrôle du JSON brut : 42 ancres exactes retrouvées, 4 déclarations techniques et âges de chaque RP vérifiés.",
   "paginationErrors": [
     {
       "id": "3569",
@@ -106,7 +106,7 @@
       "messages": 9,
       "authoredMessages": 8,
       "ownMessages": 4,
-      "contribution": "Kotaro vient au nom de Keisan lui proposer des responsabilités policières, notamment la section Eda. Elle refuse pour privilégier sa famille, mais promet d'aider à maintenir les Kitto à flot. Elle se méfie de la Prêtresse et de la manipulation religieuse : elle-même était revenue à Konoha avec elle, contrairement au reste de sa famille. Elle revendique la liberté de croire tout en refusant la confiance aveugle, même envers ses enfants. Le départ des Kitto fragilise le rôle du clan."
+      "contribution": "Kotaro vient au nom de Keisan lui proposer des responsabilités policières, notamment la section Eda. Elle refuse pour privilégier sa famille, mais promet d'aider à maintenir les Kitto à flot. La narration précise qu'elle n'avait jamais souhaité devenir mère et qu'elle a désormais trois enfants (29811) : Kyoko et Eiko sont identifiées, le troisième enfant ne l'est pas dans ce passage. Elle juge sa carrière et l'éducation incompatibles et choisit néanmoins les siens. Elle critique le laxisme de la police et la section Eda. Elle se méfie de la Prêtresse et de la manipulation religieuse : elle-même était revenue à Konoha avec elle, contrairement au reste de sa famille. Elle revendique la liberté de croire tout en refusant la confiance aveugle, même envers ses enfants. Le départ des Kitto fragilise le rôle du clan."
     },
     {
       "id": "2756",
@@ -554,7 +554,7 @@
       "messages": 15,
       "authoredMessages": 13,
       "ownMessages": 1,
-      "contribution": "La confrontation avec Kyoko ébranle Hegi. Auprès de Mariko mourante, elle demande ce que recherche sa fille et promet d'intervenir si celle-ci menace le monde. Mariko évoque la suppression du chakra. Hegi juge la situation trop grave pour ne rien faire, détecte encore Kyoko et Uzume et poursuit avec Itsuki. La seule intervention du compte Hegi ne permet pas de lui attribuer tous les événements racontés par les partenaires."
+      "contribution": "La confrontation avec Kyoko ébranle Hegi : sa propre fille s'en est prise à elle, alors que le voyage avec Uzume lui avait fait envisager qu'une vie hors de Konoha puisse mieux lui convenir. Elle est momentanément incapable de se concentrer. Auprès de Mariko mourante, elle demande ce que recherche sa fille et promet d'intervenir si celle-ci menace le monde. Mariko évoque la suppression du chakra. Hegi juge la situation trop grave pour ne rien faire, détecte encore Kyoko et Uzume et poursuit avec Itsuki. La seule intervention du compte Hegi ne permet pas de lui attribuer tous les événements racontés par les partenaires."
     },
     {
       "id": "3193",
@@ -698,7 +698,7 @@
       "messages": 21,
       "authoredMessages": 19,
       "ownMessages": 9,
-      "contribution": "Elle interroge Kaori après la dissolution de l'ANBU. Les révélations sur les Kuromoku, la marque, le gouverneur, l'Okasan et les variations du chakra l'amènent à reconsidérer plusieurs dossiers. Elle organise un examen médical et demande des preuves, envisage de rencontrer l'Okasan et questionne le sort de Kyoko. Face à l'autre mère, elle se demande si leurs filles ne sont pas le résultat de leurs erreurs et si le destin peut être changé. Elle admet avoir surestimé sa capacité à contrôler Nami, envisage d'agir sans son accord et exige qu'Eiko soit tenue à l'écart de cette entreprise. Les propos de Kaori ne sont pas tous établis indépendamment."
+      "contribution": "Elle interroge Kaori après la dissolution de l'ANBU. Les révélations sur les Kuromoku, la marque, le gouverneur, l'Okasan et les variations du chakra l'amènent à reconsidérer plusieurs dossiers. Elle organise un examen médical avec Eiko et demande les listes de ninjas envoyés dans les plaines de Hana. Elle aide ensuite Kaori à sortir de sa cellule pour prendre le soleil, reconnaît sa souffrance et lui promet de rencontrer l'Okasan. Elle demande si ses visions permettent de déterminer le rôle de Kyoko et si le destin peut être changé. Elle reconnaît une certaine admiration envers la Prêtresse, capable d'agir contre l'avis général, mais juge que celle-ci a instrumentalisé les Kitto. Face à l'autre mère, elle se demande si leurs filles ne sont pas le résultat de leurs erreurs et si le destin peut être changé. Elle admet avoir surestimé sa capacité à contrôler Nami et perdu des contacts et de l'influence. La transparence souhaitée par l'Hokage s'oppose à sa conception du secret. Elle envisage d'agir sans son accord et exige qu'Eiko soit tenue à l'écart de cette entreprise. Elle conçoit son action comme un dernier acte au service de l'avenir de Konoha, avant de laisser le flambeau à la génération suivante, plutôt qu'une revendication du pouvoir pour elle-même. Les propos de Kaori ne sont pas tous établis indépendamment."
     },
     {
       "id": "3569",
@@ -714,7 +714,7 @@
       "messages": 32,
       "authoredMessages": 29,
       "ownMessages": 4,
-      "contribution": "Face aux nouvelles sur les créatures et à l'instabilité du chakra, elle juge Konoha incapable de survivre isolé. Elle propose d'abolir la république, de faire de Nami une souveraine et de négocier une alliance dynastique avec l'Empire Hattori. Elle espère obtenir la paix et briser la pureté du sang impérial, tout en envisageant d'écarter les opposants. Les objections de Fumika, Kotaro et Nami montrent que le projet ne fait pas consensus. Il reste une proposition, pas une monarchie instaurée."
+      "contribution": "Face aux nouvelles sur les créatures et à l'instabilité du chakra, elle juge Konoha incapable de survivre isolé. Elle propose d'abolir la république, de faire de Nami une souveraine et de négocier une alliance dynastique avec l'Empire Hattori. Elle accepte explicitement la perspective d'une annexion, à condition de préserver le contrôle local, les cultures des quatre clans et de voir Nami siéger auprès de l'héritier impérial. Elle oppose les ressources économiques des Rihatsu au manque d'effectifs militaires que seule une alliance avec Kumo lui paraît pouvoir compenser. Elle espère obtenir la paix et briser la pureté du sang impérial par une descendance Hattori-Kitto, tout en envisageant d'écarter les opposants. Elle présente ce compromis comme une alternative à une conquête, non comme une alliance entre partenaires dont l'égalité serait assurée. Les objections de Fumika, Kotaro et Nami montrent que le projet ne fait pas consensus. Il reste une proposition, pas une monarchie instaurée."
     },
     {
       "id": "3580",
@@ -730,7 +730,7 @@
       "messages": 11,
       "authoredMessages": 10,
       "ownMessages": 5,
-      "contribution": "Hegi invite Kazuki et lui propose des documents secrets sur les exactions de Konoha, la Racine et la situation économique. Elle veut discréditer le conseil, valoriser Nami et faire pression pour son projet monarchique, en désignant Universa comme bouc émissaire et en protégeant les autres identités. Elle accepte même d'être publiquement présentée comme opposante à la dissolution de l'ANBU pour masquer son rôle. Kazuki accepte le marché, par intérêt journalistique et confiance personnelle. La publication et ses effets restent à venir."
+      "contribution": "Hegi invite Kazuki et lui propose des documents secrets sur les exactions de Konoha, la Racine et la situation économique. Elle veut discréditer le conseil, valoriser Nami et faire pression pour son projet monarchique, en désignant Universa comme bouc émissaire et en protégeant les autres identités. Elle accepte même d'être publiquement présentée comme opposante à la dissolution de l'ANBU pour masquer son rôle. Kazuki accepte le marché, par intérêt journalistique et confiance personnelle. La narration reconnaît que le portrait des dônos égoïstes est globalement faux ; l'objectif est de produire une pression politique à partir de faits réels sélectionnés et d'un cadrage délibérément trompeur. La Kitto prévoit aussi la possibilité d'un futur rôle officiel de Kazuki entre gouvernement et population. La publication et ses effets restent à venir."
     }
   ]
 }

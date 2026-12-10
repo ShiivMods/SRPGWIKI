@@ -4,13 +4,13 @@
       "target": "kitto-shinsui",
       "name": "Kitto Shinsui",
       "importance": 9.2,
-      "description": "Époux rencontré à la police, dont la famille aisée facilite l'installation commune. Leur affection est discrète ; son souvenir demeure présent dans les échanges avec Eiko."
+      "description": "Époux rencontré à la police, issu d'une famille aisée. Son tempérament idéaliste et détendu contraste avec le pragmatisme calculateur de Hegi, qui reconnaît avoir été séduite par sa volonté d'aider les autres. Le couple considère Hina et Eikichi comme un symbole de réconciliation interclanique. Son souvenir demeure présent dans les échanges avec Eiko."
     },
     {
       "target": "kitto-eiko",
       "name": "Kitto Eiko",
       "importance": 10,
-      "description": "Fille cadette, médecin et porteuse du Kijiton. Hegi veut préserver son adolescence, développer ses talents et lui confier un rôle auprès de Nami. La reconnaissance tardive de sa valeur répond au sentiment d'être l'éternelle seconde. Hegi veut la tenir à l'écart de son entreprise clandestine avec Kaori."
+      "description": "Fille cadette, médecin et porteuse du Kijiton. Hegi veut préserver son adolescence, développer ses talents et lui confier un rôle auprès de Nami. La reconnaissance tardive de sa valeur répond au sentiment d'être l'éternelle seconde. Hegi veut qu'elle incarne l'avenir auprès de l'Hokage, et non qu'elle participe à sa propre entreprise clandestine."
     },
     {
       "target": "kitto-kyoko",
@@ -22,7 +22,7 @@
       "target": "kitto-nami",
       "name": "Kitto Nami",
       "importance": 10,
-      "description": "Élève orientée puis formée pour représenter le clan, choisie pour sa réputation et ses qualités humaines. Devenue Hokage, elle agit indépendamment de Hegi, qui espérait conserver une influence. Hegi envisage de la placer à la tête d'une monarchie sans accord établi."
+      "description": "Élève orientée puis formée pour représenter le clan, choisie pour sa réputation et ses qualités humaines. Devenue Hokage, elle privilégie la transparence et agit indépendamment de Hegi, qui espérait conserver une influence. Hegi envisage de la placer à la tête d'une monarchie puis auprès de l'héritier impérial, sans accord établi. Elle ne revendique pas ce trône pour elle-même."
     },
     {
       "target": "uzumaki-eikichi",
@@ -58,7 +58,7 @@
       "target": "miwaku-kaori",
       "name": "Miwaku Kaori",
       "importance": 9.5,
-      "description": "Prisonnière dont les révélations éclairent les menaces du chakra. La discussion devient une rencontre entre deux mères confrontées au devenir de leurs filles. Hegi envisage de coopérer avec l'Okasan, mais demande de protéger Eiko."
+      "description": "Prisonnière dont les révélations éclairent les menaces du chakra. Hegi l'aide à sortir de sa cellule, lui promet de rencontrer l'Okasan et cherche une alternative au destin de leurs filles. Elle envisage une coopération secrète et souhaite écarter Eiko de cette entreprise. La compassion et la nécessité politique coexistent."
     },
     {
       "target": "uzumaki-kimino",
@@ -185,6 +185,12 @@
       "name": "Uzumaki Kenshin",
       "importance": 7.2,
       "description": "Membre du duo envoyé en mission hors des frontières avec Kotaro ; Hegi privilégie leur survie."
+    },
+    {
+      "target": "la-pretresse",
+      "name": "La Prêtresse",
+      "importance": 8.5,
+      "description": "Hegi accompagne le retour à Konoha mais refuse la foi aveugle et reste au village lors de l'exil des Kitto. Elle admire tardivement sa capacité à agir contre l'avis général tout en considérant qu'elle a utilisé les Kitto pour d'autres fins. Ce parallèle éclaire les propres méthodes clandestines de Hegi."
     }
   ],
   "groups": [
@@ -225,7 +231,8 @@
         "abura-yuko",
         "rihatsu-itsuki",
         "rihatsu-mariko",
-        "kitto-wattan"
+        "kitto-wattan",
+        "la-pretresse"
       ]
     },
     {
