@@ -112,7 +112,7 @@ Après sa période de crise, il guide Nasana dans Konoha, lui parle des voyages 
 
 #### Le retour à la vie active
 
-Avec Akiko, Daiki affronte Maïko, une Minashigo recherchée. Il cherche à l'arrêter sans la tuer et reconnaît dans son état un écho de ses propres difficultés et des patients qu'il soigne. Akiko porte le coup fatal ; Daiki craint les conséquences sur elle, soigne les blessures et regrette de n'avoir pu empêcher cette issue. [Du sang ou un sort !](#rp-3197).
+Lors de la mission avec Akiko, Daiki est confronté à Maïko, une Minashigo recherchée dont l'état résonne avec les difficultés qu'il connaît à travers la psychiatrie. La mort de l'adversaire sous le sabre d'Akiko ne soulève pas seulement chez lui la question du secours qu'il n'a pu apporter à Maïko : elle déplace son attention vers la jeune femme qui vient de tuer. Il regrette de ne pas avoir porté lui-même le coup décisif, persuadé que les conséquences psychologiques d'un meurtre peuvent profondément affecter celui qui le commet. Cette réflexion, qu'il associe à des discussions avec Takumi, explique pourquoi il encourage Akiko tout en taisant provisoirement certaines interrogations sur son comportement. Il reconnaît également qu'elle lui a probablement permis de survivre. La scène met ainsi en tension trois formes de protection : préserver l'adversaire, préserver sa partenaire et accepter une violence dont il préférerait assumer lui-même les conséquences. [Du sang ou un sort !](#rp-3197).
 
 Kimino l'interroge sur les changements observés chez Akiko pendant la mission. Daiki décrit la haine qu'il a perçue sans pouvoir définir exactement le phénomène. Sa préoccupation pour la jeune femme se heurte au manque d'informations du Hokage. [Des nouvelles inquietantes](#rp-3268).
 
@@ -190,6 +190,8 @@ La crise familiale ne porte pas uniquement sur la culpabilité du père : elle r
 
 Devant Maïko, il reconnaît une proximité entre la souffrance d'une adversaire et celle des patients qu'il côtoie. Il veut l'arrêter sans la tuer, mais doit aussi protéger Akiko. Plus tard, il écoute celle-ci et Mai, ainsi que des personnes venues de camps opposés. Son humanisme est pratique et faillible : sa méfiance, ses jugements rapides et sa capacité offensive ne disparaissent pas. [Du sang ou un sort !](#rp-3197) · [Le temps de se poser](#rp-3468) · [Rééducation physique et réadaptation](#rp-3513) · [Les fuyardes](#rp-3516)
 
+La réflexion de Daiki après la mort de Maïko montre que son empathie ne se traduit pas toujours par un refus de tuer. Il considère aussi le poids que l'acte peut laisser à celui qui le commet. Son expérience de médecin et ses échanges avec Takumi lui font craindre pour Akiko ; il estime rétrospectivement qu'il aurait dû porter le coup lui-même. Cette volonté de protéger une partenaire en prenant sur soi une violence irréversible ne résout pas la contradiction du soignant combattant. Elle la rend plus complexe, car l'individu que Daiki cherche à préserver change au cours de la scène. [Du sang ou un sort !](#rp-3197).
+
 ### Le risque et le plaisir d'agir
 
 Le médecin de la Rébellion ne recherche pas une paix immobile. Il dit à Miyuka que le combat lui plaît, que le risque donne du relief à son existence et qu'il veut être utile à une cause. Cette affirmation éclaire le contraste entre sa vocation de soin et son attrait pour les missions dangereuses. Elle ne suffit pas à lui attribuer une pulsion de mort durable. [Des méthodes Miyukienne](#rp-3634)
@@ -199,9 +201,17 @@ Le médecin de la Rébellion ne recherche pas une paix immobile. Il dit à Miyuk
 [[viz:radar]]
 [[viz:ideology-values]]
 [[viz:ideology-methods]]
+### Les déplacements idéologiques au fil du parcours
+
+Les premières ères distinguent l'autonomie matérielle de la liberté de jugement. Daiki peut vivre par ses propres moyens tout en restant fortement dépendant du modèle paternel. Son retour à Konoha élargit ses repères : la liberté qu'il accorde à Tsubame coexiste avec le besoin de trouver une place dans une structure collective. La formation médicale et le travail en équipe expliquent le renforcement de l'ordre, de la loyauté et du collectivisme au cours de son apprentissage. [Nouvelle forêt, pour une nouvelle vie](#rp-2062) · [Arrivée dans la médecine](#rp-2853).
+
+La crise familiale rend à nouveau ces valeurs instables. Le désir de se définir par lui-même s'affirme tandis qu'il accepte un encadrement médical qu'il n'aurait autrefois pas envisagé. Sa tentation de vengeance et son projet exprimé de chasser les déserteurs empêchent de présenter cette période comme une simple libération à l'égard de l'autorité. [Une nuit révélatrice.](#rp-2397) · [Début d'une odyssée psychologique](#rp-3073).
+
+La reprise des soins favorise une conception plus concrète de la responsabilité : aider une personne ne suppose pas de partager son origine ou ses convictions. Après le Kakusei, la loyauté au groupe devient plus explicitement conditionnelle, tandis que les compétences non dépendantes du chakra et l'analyse des conditions matérielles d'une alliance renforcent le pragmatisme. Les courbes traduisent ces déplacements interprétatifs, non une transformation achevée de toutes ses valeurs. [Les fuyardes](#rp-3516) · [Sōyaumei](#rp-3630) · [Des méthodes Miyukienne](#rp-3634).
+
 [[viz:paradoxe]]
 
-**Humanisme.** La médecine naît du refus de regarder les autres mourir. Le soin d'un chien, les consultations ordinaires et le secours de fugitives attestent une attention qui ne se limite pas à son clan. Le jugement moral de certains crimes et sa capacité à employer la force empêchent de le qualifier de pacifiste. [Apprentissage [Fini]](#rp-2071) · [Chien blessé !](#rp-2190) · [Du sang ou un sort !](#rp-3197) · [Les fuyardes](#rp-3516)
+**Humanisme.** La médecine naît du refus de regarder les autres mourir. Le soin d'un chien, les consultations ordinaires et le secours de fugitives attestent une attention qui ne se limite pas à son clan. Le jugement moral de certains crimes et sa capacité à employer la force empêchent de le qualifier de pacifiste. Le cas de Maïko montre que Daiki peut hiérarchiser les responsabilités et préférer assumer lui-même une violence irréversible pour préserver sa partenaire ; le soin n'est pas chez lui un principe absolu de non-violence. [Apprentissage [Fini]](#rp-2071) · [Chien blessé !](#rp-2190) · [Du sang ou un sort !](#rp-3197) · [Les fuyardes](#rp-3516)
 
 **Liberté.** Il respecte la désertion de Tsubame, puis refuse de s'engager pour des objectifs qu'il ignore. Après le Kakusei, il affirme que sa présence dans la Rébellion dépend de la lutte contre la persécution. La liberté n'est plus seulement autonomie personnelle, mais refus d'une appartenance imposée. L'ambition exprimée pendant son hospitalisation de rejoindre l'ANBU et de chasser les déserteurs contraste avec sa critique tardive de leur traque : l'évolution du rapport à l'autorité n'est donc pas linéaire. [Nouvelle forêt, pour une nouvelle vie](#rp-2062) · [Un Médecin Exotique.](#rp-2285) · [Des méthodes Miyukienne](#rp-3634)
 
@@ -243,7 +253,7 @@ Le médecin de la Rébellion ne recherche pas une paix immobile. Il dit à Miyuk
 
 ### Patients et amitiés
 
-**Gaikotsu Akiko.** Partenaire de mission et amie qu'il cherche à protéger des conséquences de la mort de Maïko. Il l'écoute sans jugement et propose de l'aider dans sa recherche familiale. [A la chasse aux Nyankees !](#rp-2422) · [Du sang ou un sort !](#rp-3197) · [Des nouvelles inquietantes](#rp-3268) · [Le temps de se poser](#rp-3468) · [Clarté dérobée](#rp-3646)
+**Gaikotsu Akiko.** Partenaire de mission et amie. Après la mort de Maïko, il regrette de ne pas avoir porté lui-même le coup fatal afin de lui épargner le poids psychologique du meurtre. Il reconnaît qu'elle lui a probablement sauvé la vie et tait provisoirement ses interrogations sur son comportement. Il l'écoute ensuite sans jugement et propose de l'aider dans sa recherche familiale. [A la chasse aux Nyankees !](#rp-2422) · [Du sang ou un sort !](#rp-3197) · [Des nouvelles inquietantes](#rp-3268) · [Le temps de se poser](#rp-3468) · [Clarté dérobée](#rp-3646)
 
 **Gaikotsu Mai.** Première rencontre autour de sa musique puis mission commune ; Daiki l'accompagne dans la cécité, assiste à une manifestation inhabituelle et sollicite Nami et Shimazu. [Une étrange mélodie [Fini]](#rp-2112) · [Le chat de la mère Michelle](#rp-2131) · [A la chasse aux Nyankees !](#rp-2422) · [Primum non nocere](#rp-3493) · [Rééducation physique et réadaptation](#rp-3513) · [Nouveau sujet de recherche : aveugle possédée](#rp-3540)
 
@@ -271,7 +281,7 @@ Le médecin de la Rébellion ne recherche pas une paix immobile. Il dit à Miyuk
 
 **Hattori Rima.** Blessée secourue lors de la mission ; sa survie impose une prise en charge dépassant les moyens disponibles en forêt. [Les fuyardes](#rp-3516)
 
-**Minashigo Maïko.** Adversaire recherchée qu'il souhaite neutraliser sans la tuer. Sa mort et l'état d'Akiko font résonner le vécu psychiatrique du Kitto. [Du sang ou un sort !](#rp-3197)
+**Minashigo Maïko.** Adversaire recherchée qu'il souhaite initialement neutraliser sans la tuer. Après le coup fatal porté par Akiko, il regrette de ne pas avoir assumé lui-même cette violence pour protéger sa partenaire. La scène fait résonner son expérience psychiatrique et révèle les limites d'un humanisme non pacifiste. [Du sang ou un sort !](#rp-3197)
 
 **Sekken Nasana.** Visiteuse guidée à Konoha, avec laquelle il échange et s'entraîne durant sa reprise. [Un autre blondinet](#rp-3121)
 
@@ -354,7 +364,9 @@ Le parcours inverse le rapport entre celui qui observe et celui qui est observé
 
 ### Le soin et le combat
 
-Le désir d'empêcher la mort et le plaisir de risquer sa vie coexistent. Le soin devient un motif récurrent, depuis le chien de Seika jusqu'à la captive Hinae, et révèle des contradictions plus intéressantes que la simple montée en puissance. La narration alterne scènes quotidiennes, humour, dialogues réflexifs et longues phases introspectives ; certaines répétitions et irrégularités du registre atténuent leur force.
+Le désir d'empêcher la mort et le plaisir de risquer sa vie coexistent. Le soin devient un motif récurrent, depuis le chien de Seika jusqu'à la captive Hinae, et révèle des contradictions plus intéressantes que la simple montée en puissance. La scène avec Akiko donne à ce motif une dimension supplémentaire : Daiki distingue la blessure physique de la personne tuée et le poids psychique que l'acte peut laisser à son auteur. Son souhait de porter lui-même le coup fatal n'abolit pas la violence, mais déplace la responsabilité qu'il voudrait assumer. [Du sang ou un sort !](#rp-3197).
+
+La narration alterne scènes quotidiennes, humour, dialogues réflexifs et longues phases introspectives ; certaines répétitions et irrégularités du registre atténuent leur force.
 
 ## Place dans le lore
 
@@ -366,21 +378,49 @@ L'identité de l'auteur des coups mortels, au-delà de la conviction de Daiki et
 
 ## Conclusion
 
-Daiki se construit moins comme un héros destiné à dominer ses adversaires que comme un homme qui cherche à conserver la maîtrise de sa propre histoire. L'enfant qui admirait Omozukai, le genin qui voulait s'élever par la connaissance, le patient qui découvre les limites de son autonomie et le médecin rebelle partagent une même question : comment agir pour autrui sans laisser le passé, le clan ou le pouvoir dicter entièrement ses choix ? Son arc demeure ouvert, particulièrement dans la tension entre le plaisir de combattre et le devoir de soigner.
+### Sortir d'une histoire écrite par le père
+
+Daiki commence son parcours à travers une histoire familiale dont il ne maîtrise ni les événements ni le récit. Omozukai lui enseigne les savoirs qui lui permettent de survivre et demeure longtemps son modèle. La disparition des cousins, puis les découvertes effectuées à Konoha, font de cet héritage un problème autant qu'une ressource. L'enjeu n'est pas seulement de connaître la vérité sur la mort de sa mère : il est aussi de comprendre ce qu'il peut conserver de l'homme qu'il a admiré sans accepter le destin que celui-ci lui avait préparé. [La fin d'une vie de rêve [Solo.]](#rp-2325) · [Une nuit révélatrice.](#rp-2397).
+
+La recherche du passé est ainsi à double tranchant. Daiki pense pouvoir se construire grâce au savoir, mais le savoir qu'il acquiert sur sa famille menace les fondements de son identité. L'exhumation et le carnet paternel n'apportent pas une résolution apaisée ; ils l'obligent à distinguer ce qu'il connaît, ce qu'il soupçonne et ce qu'il redoute de devenir. Sa volonté de choisir lui-même son apparence et son rapport aux normes imposées durant son enfance participe à la même reconquête de son autonomie. Le récit laisse ces interrogations ouvertes, sans permettre de leur assigner un aboutissement définitif. [Début d'une odyssée psychologique](#rp-3073) · [Aux grands changements](#rp-3106).
+
+### Apprendre à recevoir les soins qu'il veut dispenser
+
+La singularité de Daiki ne repose pas sur une médecine qui lui permettrait de triompher de toutes les blessures. Elle tient à la place que prend progressivement la vulnérabilité dans sa définition du métier. Au départ, ses connaissances botaniques et son autodidaxie sont à la fois un atout et une manière de limiter sa dépendance envers autrui. L'enseignement de Kazami, Takumi et Tsubomi lui révèle pourtant que devenir médecin implique d'accepter des compétences et des jugements différents des siens. [Apprentissage [Fini]](#rp-2071) · [Arrivée dans la médecine](#rp-2853).
+
+La suspension de son activité à la suite de l'autopsie fait basculer cette relation. Il cesse d'être uniquement celui qui doit comprendre la souffrance des autres et devient lui-même une personne dont la capacité à agir doit être protégée. La honte éprouvée devant Takumi montre combien son désir de réussir reste lié au regard d'une figure qu'il admire. Le dialogue avec Tsubomi lui offre une autre manière d'envisager la progression : prendre le temps nécessaire, reconnaître sa peur et ne pas assimiler l'aide reçue à un échec. La promotion qui suit ne signifie pas que toutes ses difficultés disparaissent ; elle reconnaît la possibilité de reprendre une fonction malgré un passé qui continue de le travailler. [Un réveil agité](#rp-2975) · [Aux grands changements](#rp-3106) · [Mise au point.](#rp-3266).
+
+### Le soignant qui ne renonce pas à combattre
+
+Les scènes de soin ordinaires donnent une consistance à sa vocation. L'aide apportée à un animal blessé, les consultations, les recherches sur Mai ou l'accompagnement de Yuki montrent une médecine dont la valeur ne dépend pas d'un exploit spectaculaire. Daiki cherche souvent à rendre une capacité d'agir à ceux qui s'adressent à lui. [Chien blessé !](#rp-2190) · [Primum non nocere](#rp-3493) · [Retrouvaille.. spontanée ?](#rp-3470).
+
+Cette attitude ne l'empêche pourtant pas d'envisager la violence. La mort de Maïko l'illustre avec une netteté particulière : il se reproche d'avoir laissé Akiko supporter les conséquences d'un acte qu'il pense qu'il aurait dû accomplir lui-même. La contradiction ne réside donc pas simplement dans le fait de soigner après avoir combattu. Elle tient à la possibilité de commettre une violence afin de protéger un autre individu de ses effets psychologiques. Daiki ne dispose pas d'une réponse universelle à ce dilemme et son point de vue sur la souffrance des combattants n'épuise pas celui de leurs victimes. [Du sang ou un sort !](#rp-3197).
+
+### Une loyauté choisie plutôt qu'héritée
+
+La rupture du Kakusei donne une portée politique à des tensions jusque-là principalement personnelles. Daiki a appris à se méfier de l'idée qu'une figure respectée puisse déterminer à sa place ce qui est juste. Son engagement dans la Rébellion n'est pourtant pas immédiatement le résultat d'une doctrine entièrement construite : il reconnaît avoir suivi Kimino sans avoir longuement réfléchi à cette décision. La discussion avec Miyuka explicite les conditions de son engagement et son désaccord avec l'idée que le chakra soit en lui-même la cause des guerres. [Des méthodes Miyukienne](#rp-3634).
+
+La possibilité de quitter la Rébellion si ses objectifs changent est une affirmation importante, mais le récit n'a pas encore mis cette promesse à l'épreuve d'une rupture effective. De même, ses questions sur l'alliance insulaire témoignent d'une prudence pratique sans faire de lui le principal décideur du groupe. Sa manière de s'engager reste celle d'un médecin combattant qui évalue les moyens et les risques à partir de sa place propre. [Sōyaumei](#rp-3630).
+
+### Appréciation générale
+
+L'arc de Daiki trouve sa cohérence dans le déplacement de son rapport à l'autonomie. D'abord défensive, construite sur la solitude et la maîtrise de soi, elle devient peu à peu compatible avec l'apprentissage, l'assistance reçue et la coopération. L'indépendance de jugement n'est plus assimilable à l'absence de liens. C'est cette distinction qui relie l'enfant d'Omozukai, l'élève de Takumi, le patient de Tsubomi et le rebelle qui refuse de suivre Kimino aveuglément.
+
+Le récit demeure cependant traversé par deux questions : la capacité de Daiki à protéger autrui sans s'arroger le droit de décider entièrement pour lui, et la compatibilité entre son goût pour le risque et les responsabilités médicales qu'il revendique. Son parcours est suffisamment construit pour rendre ces tensions intelligibles, mais rien n'autorise à présumer de leur résolution.
 
 ## Évaluation narrative
 
 [[viz:scores]]
 
-- **Construction du personnage (9/10).** L'identité du médecin autodidacte, du fils d'un homme accusé et du rebelle autonome se construit par étapes distinctes.
-- **Cohérence psychologique (8,6/10).** Le contrôle revendiqué contraste de manière féconde avec les crises et la honte ; quelques changements rapides restent à recouper.
-- **Évolution idéologique (8,8/10).** De l'attachement paternel et villageois à une loyauté conditionnelle, l'évolution est lisible jusque dans le discours sur la guerre.
-- **Profondeur psychologique (9/10).** Le carnet, l'autopsie, la culpabilité et l'hospitalisation sont traités de l'intérieur, sans réduire la crise à un obstacle martial.
-- **Qualité des relations (8,8/10).** Kazami, Takumi, Tsubomi, Akiko et Mai remplissent des fonctions distinctes ; les relations récentes restent encore en développement.
-- **Complexité morale (8,7/10).** Le pardon, la sévérité punitive, la médecine offensive et l'attrait pour les combats font coexister des convictions difficiles à concilier.
-- **Originalité (8,7/10).** La psychiatrie, le soin quotidien et le doute familial donnent une tonalité singulière à un parcours de shinobi.
-- **Symbolisme (8,8/10).** La maison, les cheveux, le regard et le corps du patient font écho à la reconstruction de l'identité.
-- **Qualité d’écriture (7,8/10).** Les dialogues sont vivants et l'intériorité soutenue, mais les répétitions, fautes et changements de registre affectent la fluidité.
-- **Intégration au lore (8,8/10).** La médecine, les institutions de Konoha, les Gaikotsu et la Rébellion relient l'arc personnel aux transformations du Yuukan.
-- **Impact narratif (8,4/10).** Ses interventions ont des effets concrets sur ses patients et ses partenaires ; il n'est pas le décideur central des grandes ruptures politiques.
-- **Construction de l’arc narratif à ce jour (9/10).** L'enfance, l'effondrement, le retour au soin et la résistance forment une progression identifiable, dont les enjeux tardifs demeurent ouverts.
+- **Construction du personnage (9/10).** Le savoir botanique, l'éducation paternelle et la médecine ont une origine commune dans l'enfance et la solitude. La crise de l'identité familiale transforme ces éléments sans les faire disparaître, ce qui donne au rebelle une continuité avec le jeune autodidacte. [La fin d'une vie de rêve [Solo.]](#rp-2325) · [Vision d'avenir](#rp-2029).
+- **Cohérence psychologique (8,6/10).** La maîtrise de soi revendiquée, la difficulté à demander de l'aide et la honte face au maître dessinent une personnalité dont les contradictions sont explicables. Certaines inflexions de son comportement et de ses ambitions demandent toutefois une articulation chronologique plus solide. [Un réveil agité](#rp-2975) · [Aux grands changements](#rp-3106).
+- **Évolution idéologique (8,8/10).** L'attachement au père et au village cède progressivement la place à un engagement plus personnel. La coexistence d'une tentation punitive et du respect de la liberté de choix rend l'évolution moins linéaire. La loyauté conditionnelle formulée auprès de Miyuka n'a pas encore été soumise à une rupture décisive. [Nouvelle forêt, pour une nouvelle vie](#rp-2062) · [Des méthodes Miyukienne](#rp-3634).
+- **Profondeur psychologique (9/10).** Les scènes d'autopsie, d'hospitalisation et de dialogue avec Tsubomi donnent une place centrale à la culpabilité, à la peur de reproduire le père et à la construction de l'identité. Le passage du médecin au patient permet de développer sa vulnérabilité sans la réduire à une faiblesse martiale. [Une nuit révélatrice.](#rp-2397) · [Aux grands changements](#rp-3106).
+- **Qualité des relations (8,8/10).** Takumi et Tsubomi remplissent des fonctions formatrices différentes, tandis qu'Akiko et Mai confrontent Daiki à la responsabilité du soin. Ces liens évoluent réellement ; les relations avec les partenaires de la Rébellion restent moins longuement développées. [Du sang ou un sort !](#rp-3197) · [Rééducation physique et réadaptation](#rp-3513).
+- **Complexité morale (8,7/10).** Daiki peut vouloir épargner une personne et regretter ensuite de ne pas avoir tué lui-même pour protéger quelqu'un d'autre. La réflexion autour de Maïko, sa sévérité punitive et son engagement conditionnel donnent à son humanisme des limites concrètes. [Du sang ou un sort !](#rp-3197) · [Des méthodes Miyukienne](#rp-3634).
+- **Originalité (8,7/10).** Le recours à la psychiatrie, la place des consultations ordinaires et la recherche d'une origine familiale produisent un arc médical plus personnel qu'une simple progression de compétences. Certains ressorts de quête identitaire restent classiques, mais leur traitement par le soin leur donne une tonalité distincte.
+- **Symbolisme (8,8/10).** La maison familiale abrite à la fois la recherche d'une origine et sa remise en question. Le corps exhumé, les cheveux coupés et le médecin devenu patient matérialisent les déplacements de son identité. [Une nuit révélatrice.](#rp-2397) · [Début d'une odyssée psychologique](#rp-3073).
+- **Qualité d’écriture (7,8/10).** Les scènes introspectives et les conversations de soin donnent de la matière au personnage, particulièrement lorsqu'il expose ses contradictions. Les répétitions, les irrégularités orthographiques et certains changements de registre affectent la fluidité de cette intériorité.
+- **Intégration au lore (8,8/10).** Les institutions médicales et disciplinaires, les particularités Gaikotsu et les missions rebelles font de son parcours un accès concret aux transformations du monde. Son intérêt vient de la perspective du soignant et de l'enquêteur plutôt que d'un rôle central dans toutes les crises. [Nouveau sujet de recherche : aveugle possédée](#rp-3540) · [Clarté dérobée](#rp-3646).
+- **Impact narratif (8,4/10).** Les conséquences de ses actes se mesurent notamment dans la prise en charge d'individus, la transmission et le soutien des partenaires de mission. Leur portée est réelle à l'échelle de ces relations, même lorsque Daiki ne contrôle pas les grandes décisions politiques. [Retrouvaille.. spontanée ?](#rp-3470) · [Sōyaumei](#rp-3630).
+- **Construction de l’arc narratif à ce jour (9/10).** Le passage de l'admiration du père à l'affirmation d'une autonomie compatible avec la coopération donne une progression identifiable. Les choix post-Kakusei prolongent les conflits de l'enfance et de la formation, sans que les dilemmes du médecin combattant soient résolus. [Aux grands changements](#rp-3106) · [Des méthodes Miyukienne](#rp-3634).
