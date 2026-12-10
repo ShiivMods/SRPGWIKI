@@ -146,6 +146,6 @@ h1,h2,h3,h4,h5,h6{scroll-margin-top:0}
 .home-news-item h3 a{text-decoration:none}
 .home-news-item h3 a:hover{text-decoration:underline}
 .home-news-item p,.home-news-empty{font-size:.94rem;line-height:1.55;margin:.2rem 0;color:var(--muted)}
-@media(max-width:850px){.home-layout{grid-template-columns:1fr;gap:0}.home-layout>.intro{padding-bottom:1rem}.home-news{margin:1rem 0 0;max-width:760px;padding:1rem 1.2rem}}
+@media(max-width:850px){.home-layout{grid-template-columns:1fr;grid-template-areas:"news" "intro";gap:0;reading-flow:grid-rows}.home-layout>.intro{grid-area:intro;padding-bottom:1rem}.home-layout>.home-news{grid-area:news;margin:0;max-width:760px;padding:1rem 1.2rem}}
 
 .home-news-links a{color:var(--text);text-decoration:underline;text-underline-offset:.16em}.home-news-links a:hover{color:var(--accent)}

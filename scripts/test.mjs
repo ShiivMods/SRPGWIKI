@@ -429,3 +429,14 @@ test('les nouveautés acceptent des groupes de liens internes et les annonces sa
  assert.throws(()=>renderNews([{date,title:'Test',links:[]}]));
  assert.match(renderNews([{date,title:'Test',links:[{label:'<script>',href:'/personnages/'}]}]),/&lt;script&gt;/);
 });
+
+
+test('sur mobile les nouveautés précèdent l’introduction, sans modifier la grille bureau',()=>{
+ const css=readFileSync(new URL('../assets/style.css',import.meta.url),'utf8');
+ assert.match(css,/\.home-layout\{display:grid;grid-template-columns:minmax\(0,760px\) minmax\(0,380px\)/);
+ const mobile=css.match(/@media\(max-width:850px\)\{\.home-layout\{[^}]*\}\.home-layout>\.intro\{[^}]*\}\.home-layout>\.home-news\{[^}]*\}\}/)?.[0];
+ assert.ok(mobile);
+ assert.match(mobile,/grid-template-areas:"news" "intro"/);
+ assert.match(mobile,/\.home-layout>\.intro\{grid-area:intro;/);
+ assert.match(mobile,/\.home-layout>\.home-news\{grid-area:news;margin:0;/);
+});
