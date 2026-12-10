@@ -13,6 +13,8 @@
     "techniques:import": "node scripts/import-techniques.mjs",
     "techniques:dev": "node scripts/serve.mjs",
     "techniques:test": "node --test scripts/techniques.test.mjs",
-    "dev:cache:test": "node --test scripts/dev-cache.test.mjs"
+    "dev:cache:test": "node --test scripts/dev-cache.test.mjs",
+    "audit:structure": "node scripts/audit-wiki.mjs",
+    "audit:browser": "node scripts/audit-browser.mjs"
   }
 }

@@ -63,7 +63,7 @@ if(d.inlineVisuals){
  timeline('Évolution psychologique',d.psychologyObserved,d.eras.psychology,'psychology');
  timeline('Valeurs fondamentales',pick(d.ideologyObserved,d.axes.slice(0,4)),pick(d.eras.ideology,d.axes.slice(0,4)),'ideology-values');
  timeline('Méthodes et ambitions',pick(d.ideologyObserved,d.axes.slice(4)),pick(d.eras.ideology,d.axes.slice(4)),'ideology-methods');
- if(document.querySelector('[data-viz="relations"]'))timeline('Évolution des relations',d.relations.filter(r=>!r.carried?.length),d.eras.relations,'relations');
+ if(document.querySelector('[data-viz="relations"]'))timeline('Évolution des relations',d.relationsObserved,d.eras.relations,'relations');
 }else{
  timeline('Évolution idéologique',d.ideology,d.eras.ideology,'ideology');
  timeline('Évolution psychologique',d.psychology,d.eras.psychology,'psychology');
