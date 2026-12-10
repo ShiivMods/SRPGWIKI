@@ -24,6 +24,7 @@ export function referenceDate(r){
  const bits=[];
  if(Number.isInteger(r.year))bits.push('An '+r.year+(r.dateStatus==='probable'?' (probable)':r.dateStatus==='recoupee'?' (recoupé)':''));
  if(r.era)bits.push(r.era);
+ if(Number.isInteger(r.indexYear)&&r.indexYear!==r.year)bits.push('Index : an '+r.indexYear);
  if(Number.isInteger(r.narratedYear)&&r.narratedYear!==r.year)bits.push('Récit : an '+r.narratedYear);
  return bits.length?' · '+bits.map(esc).join(' · '):'';
 }

@@ -452,7 +452,8 @@ test('la cartographie conserve ses catégories et ne superpose pas les nœuds',(
  for(let i=0;i<rects.length;i++)for(let j=i+1;j<rects.length;j++){const [x,y,w,h]=rects[i],[a,b,c,d]=rects[j];assert.ok(x+w<=a||a+c<=x||y+h<=b||b+d<=y,'superposition de nœuds');}
 });
 test('les notes de travail des références ne sont pas publiées',()=>{
- assert.doesNotMatch(referenceDate({year:0,era:'IV',dateNote:'Âge FB, export JSON',indexYear:-15}),/FB|JSON|Index/);
+ assert.doesNotMatch(referenceDate({year:0,era:'IV',dateNote:'Âge FB, export JSON',indexYear:-15}),/FB|JSON/);
+ assert.match(referenceDate({year:0,indexYear:-15}),/Index : an -15/);
 });
 test('les biographies restructurées conservent leurs sous-chapitres thématiques',()=>{
  for(const id of ["hattori-takai","la-pretresse","miwaku-kagero","kitto-hegi","chikara-sora","hattori-chizue","kirishitan-fumika","miwaku-genichi","miwaku-law","shinayaka-ayaki"]){
