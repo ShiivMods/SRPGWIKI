@@ -4,20 +4,20 @@
     "title": "La fuite d'un père [Solo]",
     "url": "https://shinobi-rpg.ovh/2376/p1/la-fuite-d-un-pere-solo.html",
     "era": "Ère I",
-    "year": -14,
+    "year": -20,
     "dateStatus": "probable",
     "postsStudied": 1,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Naissance estimée à partir des 28 ans en l'an 8 ; ancien repère moins 5 cohérent avec la réforme."
   },
   {
     "id": "2325",
     "title": "La fin d'une vie de rêve [Solo.]",
     "url": "https://shinobi-rpg.ovh/2325/p1/la-fin-d-une-vie-de-reve-solo.html",
     "era": "Ère I",
-    "year": -14,
+    "year": -15,
     "dateStatus": "probable",
     "postsStudied": 1,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Environ cinq ans, selon le récit de Daiki dans le RP 2397."
   },
   {
     "id": "2046",
@@ -47,7 +47,7 @@
     "year": -5,
     "dateStatus": "probable",
     "postsStudied": 1,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Âge de quinze ans explicitement indiqué ; estimation par rapport aux 28 ans en période post-Kakusei."
   },
   {
     "id": "2071",
@@ -87,7 +87,7 @@
     "year": -5,
     "dateStatus": "probable",
     "postsStudied": 7,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Âge de quinze ans explicitement indiqué ; estimation par rapport aux 28 ans en période post-Kakusei."
   },
   {
     "id": "2186",
@@ -117,7 +117,7 @@
     "year": -5,
     "dateStatus": "probable",
     "postsStudied": 8,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Âge de quinze ans explicitement indiqué ; estimation par rapport aux 28 ans en période post-Kakusei."
   },
   {
     "id": "2195",
@@ -147,7 +147,7 @@
     "year": -5,
     "dateStatus": "probable",
     "postsStudied": 6,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Âge de quinze ans explicitement indiqué ; estimation par rapport aux 28 ans en période post-Kakusei."
   },
   {
     "id": "2242",
@@ -194,150 +194,150 @@
     "title": "Une journée pas de tout repos",
     "url": "https://shinobi-rpg.ovh/2253/p1/une-journee-pas-de-tout-repos.html",
     "era": "Ère III",
-    "year": -3,
+    "year": null,
     "dateStatus": "probable",
     "postsStudied": 11,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Période médicale débutant vers quinze ans ; date du RP non établie."
   },
   {
     "id": "2300",
     "title": "Le médecin malgré lui",
     "url": "https://shinobi-rpg.ovh/2300/p1/le-medecin-malgre-lui.html",
     "era": "Ère III",
-    "year": -3,
+    "year": null,
     "dateStatus": "probable",
     "postsStudied": 3,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Période médicale débutant vers quinze ans ; date du RP non établie."
   },
   {
     "id": "2268",
     "title": "Douloureux Réveil",
     "url": "https://shinobi-rpg.ovh/2268/p1/douloureux-reveil.html",
     "era": "Ère III",
-    "year": -3,
+    "year": null,
     "dateStatus": "probable",
     "postsStudied": 8,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Période médicale débutant vers quinze ans ; date du RP non établie."
   },
   {
     "id": "2190",
     "title": "Chien blessé !",
     "url": "https://shinobi-rpg.ovh/2190/p1/chien-blesse.html",
     "era": "Ère III",
-    "year": -3,
+    "year": null,
     "dateStatus": "probable",
     "postsStudied": 6,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Période médicale débutant vers quinze ans ; date du RP non établie."
   },
   {
     "id": "2283",
     "title": "Discours du nouveau Kitto-dono",
     "url": "https://shinobi-rpg.ovh/2283/p1/discours-du-nouveau-kitto-dono.html",
     "era": "Ère III",
-    "year": -3,
+    "year": null,
     "dateStatus": "probable",
     "postsStudied": 1,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Période médicale débutant vers quinze ans ; date du RP non établie."
   },
   {
     "id": "2335",
     "title": "Pratique et réflexion",
     "url": "https://shinobi-rpg.ovh/2335/p1/pratique-et-reflexion.html",
     "era": "Ère III",
-    "year": -3,
+    "year": null,
     "dateStatus": "probable",
     "postsStudied": 6,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Période médicale débutant vers quinze ans ; date du RP non établie."
   },
   {
     "id": "2379",
     "title": "Entrainement aux sources chaudes",
     "url": "https://shinobi-rpg.ovh/2379/p1/entrainement-aux-sources-chaudes.html",
     "era": "Ère III",
-    "year": -3,
+    "year": null,
     "dateStatus": "probable",
     "postsStudied": 4,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Période médicale débutant vers quinze ans ; date du RP non établie."
   },
   {
     "id": "2364",
     "title": "Médecin versus patiente",
     "url": "https://shinobi-rpg.ovh/2364/p1/medecin-versus-patiente.html",
     "era": "Ère III",
-    "year": -3,
+    "year": null,
     "dateStatus": "probable",
     "postsStudied": 8,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Période médicale débutant vers quinze ans ; date du RP non établie."
   },
   {
     "id": "2408",
     "title": "Un retour à la maison bien mérité",
     "url": "https://shinobi-rpg.ovh/2408/p1/un-retour-a-la-maison-bien-merite.html",
     "era": "Ère III",
-    "year": -3,
+    "year": null,
     "dateStatus": "probable",
     "postsStudied": 3,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Période médicale débutant vers quinze ans ; date du RP non établie."
   },
   {
     "id": "2384",
     "title": "Un gland tombe près d'un chêne...",
     "url": "https://shinobi-rpg.ovh/2384/p1/un-gland-tombe-pres-d-un-chene.html",
     "era": "Ère III",
-    "year": -3,
+    "year": -5,
     "dateStatus": "probable",
     "postsStudied": 10,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Âge de quinze ans explicitement indiqué ; estimation par rapport aux 28 ans en période post-Kakusei."
   },
   {
     "id": "2422",
     "title": "A la chasse aux Nyankees !",
     "url": "https://shinobi-rpg.ovh/2422/p1/a-la-chasse-aux-nyankees.html",
     "era": "Ère III",
-    "year": -3,
+    "year": null,
     "dateStatus": "probable",
     "postsStudied": 7,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Période médicale débutant vers quinze ans ; date du RP non établie."
   },
   {
     "id": "2840",
     "title": "Consultation urgente mais pas trop",
     "url": "https://shinobi-rpg.ovh/2840/p1/consultation-urgente-mais-pas-trop.html",
     "era": "Ère III",
-    "year": -3,
+    "year": -5,
     "dateStatus": "probable",
     "postsStudied": 4,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Âge de quinze ans explicitement indiqué ; estimation par rapport aux 28 ans en période post-Kakusei."
   },
   {
     "id": "2853",
     "title": "Arrivée dans la médecine",
     "url": "https://shinobi-rpg.ovh/2853/p1/arrivee-dans-la-medecine.html",
     "era": "Ère III",
-    "year": -3,
+    "year": null,
     "dateStatus": "probable",
     "postsStudied": 7,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Période médicale débutant vers quinze ans ; date du RP non établie."
   },
   {
     "id": "2418",
     "title": "Retrouvailles sur le terrain d'entrainement",
     "url": "https://shinobi-rpg.ovh/2418/p1/retrouvailles-sur-le-terrain-d-entrainement.html",
     "era": "Ère III",
-    "year": -3,
+    "year": null,
     "dateStatus": "probable",
     "postsStudied": 7,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Période médicale débutant vers quinze ans ; date du RP non établie."
   },
   {
     "id": "2397",
     "title": "Une nuit révélatrice.",
     "url": "https://shinobi-rpg.ovh/2397/p1/une-nuit-revelatrice.html",
     "era": "Ère IV",
-    "year": null,
+    "year": -5,
     "dateStatus": "probable",
     "postsStudied": 5,
-    "dateNote": "Position narrative indicative ; la date exacte du sujet n'est pas établie."
+    "dateNote": "Âge de quinze ans explicitement indiqué ; estimation par rapport aux 28 ans en période post-Kakusei."
   },
   {
     "id": "2975",

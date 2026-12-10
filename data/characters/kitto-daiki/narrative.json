@@ -17,7 +17,7 @@
     {
       "id": "I",
       "label": "L'héritage d'Omozukai",
-      "period": "Enfance, bien avant le Kakusei",
+      "period": "Vers les ans -20 à -15",
       "description": "Le départ forcé de Konoha et le massacre des cousins fissurent une enfance construite autour de l'admiration du père. Daiki grandit entre la nécessité de survivre, le savoir acquis en solitaire et une histoire familiale dont il ne possède que des fragments.",
       "rps": 2
     },
@@ -31,15 +31,15 @@
     {
       "id": "III",
       "label": "Le médecin et ses limites",
-      "period": "Vers les ans -5 à -3",
+      "period": "À partir de l'an -5",
       "description": "Les consultations et les entraînements établissent progressivement une identité professionnelle. Takumi, Tsubomi et Seika jouent des rôles distincts dans l'apprentissage. Le jeune Kitto cherche à devenir utile sans abandonner sa volonté de comprendre le passé.",
       "rps": 14
     },
     {
       "id": "IV",
       "label": "La vérité et la reconstruction",
-      "period": "Avant le Kakusei, datation incertaine",
-      "description": "L'enquête sur sa mère détruit l'image protectrice du père et déclenche une crise qui suspend son activité. L'hospitalisation, la reprise de l'entraînement et la promotion ne font pas disparaître le passé ; elles lui permettent d'agir autrement face à la souffrance d'autrui.",
+      "period": "À partir de l'an -5, avant le Kakusei",
+      "description": "L'enquête sur sa mère détruit l'image protectrice du père et déclenche une crise qui suspend son activité. L'hospitalisation, la reprise de l'entraînement et la promotion ne font pas disparaître le passé ; elles lui permettent d'agir autrement face à la souffrance d'autrui. Il reconsidère sa filiation, son identité et la pression qu'il s'imposait pour progresser.",
       "rps": 9
     },
     {
@@ -60,7 +60,7 @@
   "psychology": [
     {
       "era": "I",
-      "historicalYear": -14,
+      "historicalYear": -15,
       "dateStatus": "probable",
       "values": {
         "Maîtrise de soi": 4,
@@ -86,7 +86,7 @@
     },
     {
       "era": "III",
-      "historicalYear": -3,
+      "historicalYear": -5,
       "dateStatus": "probable",
       "values": {
         "Maîtrise de soi": 7,

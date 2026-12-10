@@ -4,13 +4,13 @@
       "target": "kitto-omozukai",
       "name": "Kitto Omozukai",
       "importance": 10,
-      "description": "Père, enseignant et modèle d'enfance ; sa fuite, son carnet et son comportement lors du massacre fissurent cette admiration. Daiki cherche à se distinguer de lui sans que toutes les circonstances de la mort de sa mère soient établies."
+      "description": "Père, appelé Shin dans l'enfance, enseignant et modèle. Sa fuite, ses propos lors du massacre des cousins, ses écrits et le constat médical sur la mère brisent l'admiration de Daiki. Le fils cherche à ne pas reproduire son histoire ; l'autopsie ne désigne pas le meurtrier."
     },
     {
       "target": "chikara-takumi",
       "name": "Chikara Takumi",
       "importance": 10,
-      "description": "Sensei et figure de référence presque paternelle. Il enseigne le chakra, accompagne l'autopsie puis suspend l'apprentissage et confie Daiki à Tsubomi ; le Kitto veut retrouver sa confiance."
+      "description": "Sensei décrit comme un grand frère, dont l'autorité réactive aussi la mémoire paternelle. Il accompagne l'autopsie, suspend la formation et organise le suivi auprès de Tsubomi. Daiki redoute de le décevoir et veut retrouver sa confiance."
     },
     {
       "target": "uzumaki-kazami",
@@ -22,7 +22,7 @@
       "target": "chikara-tsubomi",
       "name": "Chikara Tsubomi",
       "importance": 9.5,
-      "description": "Enseignante de l'Irou Jutsu puis médecin chargée de son suivi. Son écoute et son respect du rythme de Daiki contribuent à sa reconstruction."
+      "description": "Enseignante de l'Irou Jutsu puis médecin chargée de son suivi. Elle lui rappelle que ses actes ne le définissent pas et qu'il peut choisir sa voie. Elle respecte son rythme, encourage le repos et lui procure l'accès à des livres."
     },
     {
       "target": "gaikotsu-akiko",
@@ -88,7 +88,7 @@
       "target": "uzumaki-miyuka",
       "name": "Uzumaki Miyuka",
       "importance": 8,
-      "description": "Rebelle rencontrée lors d'une sortie ludique ; interlocutrice qui l'amène à expliciter les limites de sa loyauté à Kimino."
+      "description": "Interlocutrice récente qui l'amène à expliciter les conditions de son soutien à Kimino et s'interroge sur sa responsabilité dans les actes futurs du groupe. Leur sortie ludique révèle une autre facette de Daiki sans établir de relation intime."
     },
     {
       "target": "chikara-heiwa",
@@ -327,7 +327,7 @@
   "timeline": [
     {
       "era": "I",
-      "historicalYear": -14,
+      "historicalYear": -15,
       "values": {
         "Kitto Omozukai": 10
       }
@@ -348,7 +348,7 @@
     },
     {
       "era": "III",
-      "historicalYear": -3,
+      "historicalYear": -5,
       "values": {
         "Chikara Takumi": 10,
         "Chikara Tsubomi": 9.5,

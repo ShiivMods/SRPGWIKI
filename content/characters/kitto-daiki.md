@@ -10,11 +10,11 @@ Son hospitalisation psychiatrique suspend sa formation et l'amène à éprouver 
 
 ### I. L'héritage d'Omozukai
 
-Enfance, bien avant le Kakusei. Le départ forcé de Konoha et le massacre des cousins fissurent une enfance construite autour de l'admiration du père. Daiki grandit entre la nécessité de survivre, le savoir acquis en solitaire et une histoire familiale dont il ne possède que des fragments.
+Vers les ans -20 à -15. Le départ forcé de Konoha et le massacre des cousins fissurent une enfance construite autour de l'admiration du père. Daiki grandit entre la nécessité de survivre, le savoir acquis en solitaire et une histoire familiale dont il ne possède que des fragments.
 
-Omozukai quitte Konoha avec son fils âgé de cinq jours après une accusation de féminicide et une condamnation prononcée en attendant l'élucidation de l'affaire. Il échappe aux poursuivants grâce à ses aptitudes cachées. Le récit maintient l'incertitude sur sa culpabilité ; Daiki hérite des conséquences d'une décision qu'il n'a pas prise. [La fuite d'un père [Solo]](#rp-2376).
+À cinq jours, Daiki quitte Konoha dans les bras d'Omozukai, un ancien shinobi dont un bras est paralysé. Accusé d'avoir tué son épouse, le père fuit avant l'exécution de sa condamnation à la prison à perpétuité ; il est ensuite déclaré coupable et déserteur. Ses capacités secrètes lui permettent d'échapper à l'ANBU. Il rejoint avec son fils les montagnes de Tetsu et la famille maternelle, après avoir passé l'automne et l'hiver dans la Toundra d'Ame. La narration laisse alors sa responsabilité réelle en suspens. [La fuite d'un père [Solo]](#rp-2376).
 
-Dans les montagnes de Tetsu, Daiki admire son père, qui lui enseigne lecture et survie, mais lui impose aussi des normes de masculinité. Caché dans une tente, il entend un créancier appeler son père Omozukai et celui-ci proposer des enfants en échange d'une dette. Il découvre ensuite ses trois cousins massacrés. L'écart entre l'image paternelle et cette scène nourrit la future quête de vérité. [La fin d'une vie de rêve [Solo.]](#rp-2325).
+Dans les montagnes de Tetsu, Daiki admire son père, qu'il connaît sous le nom de Shin, et apprend auprès de lui à lire, chasser et survivre. Il joue avec ses trois cousins, auxquels il est très attaché. Son père lui impose néanmoins une conception rigide de la masculinité. Caché dans une tente, l'enfant entend un créancier appeler son père Omozukai et celui-ci proposer de livrer des membres de la famille en échange de sa dette. Il interprète d'abord la scène comme une plaisanterie ; la découverte de ses cousins morts rompt brutalement cette représentation. Il rapporte plus tard avoir perdu son père et sa tante lors de ce drame, vers ses cinq ans. Cette rupture explique la décennie de solitude et de doutes qui précède son retour à Konoha. [La fin d'une vie de rêve [Solo.]](#rp-2325).
 
 ### II. De l'autodidacte au genin
 
@@ -32,7 +32,7 @@ Daiki sollicite Kazami pour apprendre la médecine afin de ne plus regarder mour
 
 La mélodie de Mai attire sa curiosité. Il se présente et évoque leur mission commune, tout en récusant l'idée qu'il doive la commander. Sa sensibilité à sa musique inaugure une relation qui évoluera vers des soins beaucoup plus graves. [Une étrange mélodie [Fini]](#rp-2112).
 
-Avec Hikaru et Nomu, Daiki affronte une créature dans un environnement familier de son enfance. Il cherche à secourir ses partenaires, découvre les limites de ses moyens et peine à trouver les mots justes dans les désaccords qui suivent. La survie solitaire ne suffit pas à faire de lui un équipier accompli. [Recherche d'une bête en forêt [Fini]](#rp-2094).
+Avec Hikaru et Nomu, Daiki affronte une créature dans un environnement familier de son enfance. Il cherche à secourir ses partenaires, découvre les limites de ses moyens et peine à trouver les mots justes dans les désaccords qui suivent. À la fin de la mission, il s'entraîne seul plusieurs heures et se promet de devenir un grand médecin, tout en constatant que depuis son arrivée à Konoha ses émotions deviennent plus difficiles à maîtriser. La vocation médicale s'affirme au moment même où son équilibre se fragilise. [Recherche d'une bête en forêt [Fini]](#rp-2094).
 
 Daiki partage un repas avec Sora et parle de ses objectifs, de ses arts et de ses doutes face aux shinobis plus talentueux. Son ambition de devenir le meilleur se heurte au sentiment de médiocrité ; la médecine offensive et curative lui offre une autre définition de l'utilité. [Une nouvelle cible de ragots ?](#rp-2171).
 
@@ -46,7 +46,7 @@ Oni met à l'épreuve le jeune Kitto et lui fait mesurer les limites de ses arme
 
 Après avoir acheté des projectiles, Daiki se joint à un entraînement opposant les jumeaux Chikara Kuro et Shiroo à Hiro et lui-même. Il analyse leurs spécialités et mobilise ses outils claniques, mais sa participation ne démontre pas une supériorité martiale. [Confrontation inattendu](#rp-2195).
 
-Sous le commandement de Mai, il cherche un chat disparu, improvise des pistes et prend vivement sa défense face à un interlocuteur insultant. Il reconnaît les risques de cette réaction et poursuit la mission ; leurs échanges sur la médecine et le respect des êtres vivants renforcent leur complicité. [Le chat de la mère Michelle](#rp-2131).
+Sous le commandement de Mai, il cherche un chat disparu, improvise des pistes et prend vivement sa défense face à un interlocuteur insultant. Il reconnaît les risques de cette réaction et poursuit la mission ; leurs échanges sur la médecine et le respect des êtres vivants renforcent leur complicité. Une fois séparés, il cherche en vain la tombe de sa mère au cimetière : cette scène apparemment légère prolonge sa quête familiale. [Le chat de la mère Michelle](#rp-2131).
 
 Daiki intervient contre un voleur et doit le soigner afin de permettre son interrogatoire. Il discute avec Kuro et Shiroo des limites de sa stratégie et du contrôle des pouvoirs. L'incident révèle l'écart entre la confiance qu'il accorde à ses projectiles et leurs effets réels. [Des évènements suspects](#rp-2084).
 
@@ -60,7 +60,7 @@ Daiki retrouve Hikaru en garde à vue et tente de réparer leur malentendu. Il c
 
 ### III. Le médecin et ses limites
 
-Vers les ans -5 à -3. Les consultations et les entraînements établissent progressivement une identité professionnelle. Takumi, Tsubomi et Seika jouent des rôles distincts dans l'apprentissage. Le jeune Kitto cherche à devenir utile sans abandonner sa volonté de comprendre le passé.
+À partir de l'an -5. Les consultations et les entraînements établissent progressivement une identité professionnelle. Takumi, Tsubomi et Seika jouent des rôles distincts dans l'apprentissage. Le jeune Kitto cherche à devenir utile sans abandonner sa volonté de comprendre le passé.
 
 #### Les soins et les liens
 
@@ -96,17 +96,17 @@ Face à Seika, Daiki veut compenser sa faiblesse en Taijutsu, notamment pour exp
 
 ### IV. La vérité et la reconstruction
 
-Avant le Kakusei, datation incertaine. L'enquête sur sa mère détruit l'image protectrice du père et déclenche une crise qui suspend son activité. L'hospitalisation, la reprise de l'entraînement et la promotion ne font pas disparaître le passé ; elles lui permettent d'agir autrement face à la souffrance d'autrui.
+À partir de l'an -5, puis au cours des années précédant le Kakusei. L'enquête sur sa mère détruit l'image protectrice du père et déclenche une crise qui suspend son activité. L'hospitalisation, la reprise de l'entraînement et la promotion ne font pas disparaître le passé ; elles lui permettent d'agir autrement face à la souffrance d'autrui.
 
 #### La fracture et l'hospitalisation
 
-Daiki demande à Takumi d'autopsier le corps de sa mère, enterré dans le jardin. Il redoute à la fois la culpabilité paternelle et la possibilité d'une injustice du village ; dans ce second cas, il envisage même une vengeance contre Konoha. L'exhumation et les constatations médicales ébranlent son identité. Il ne faut pas transformer ses conclusions personnelles en verdict judiciaire indépendant. [Une nuit révélatrice.](#rp-2397).
+À quinze ans, Daiki est régulièrement réveillé par des cauchemars au sujet de sa mère et sollicite Takumi au milieu de la nuit. Il redoute deux issues : découvrir que le père qu'il admirait était un meurtrier ou apprendre que Konoha l'a injustement privé de sa famille, auquel cas il envisage la vengeance. Il exhume le corps embaumé de sa mère dans son jardin. Takumi constate plusieurs plaies d'arme blanche sur des zones vitales, attribuées à une lame enflammée, et estime probable une hémorragie interne. Ce constat contredit le récit paternel d'une mort due à l'accouchement, sans identifier à lui seul l'auteur des coups. Daiki, lui, en conclut que son père l'a trompé ; il remet en cause les normes qu'il lui imposait et aspire à une identité qui ne soit pas définie par sa filiation. [Une nuit révélatrice.](#rp-2397).
 
-Takumi fait intervenir la police et suspend l'apprentissage de Daiki, dont il juge le manque de stabilité incompatible avec ses responsabilités. Honteux, le jeune Kitto reconnaît qu'il ne peut aider les autres sans se prendre en charge et accepte la surveillance de Tsubomi. [Un réveil agité](#rp-2975).
+Takumi fait intervenir la police et suspend l'apprentissage de Daiki, dont il juge l'état incompatible avec la responsabilité de soigner. Le jeune Kitto, honteux de l'avoir déçu, revit cette confrontation comme le retour d'une scène d'enfance avec son père. Il reconnaît pourtant qu'il ne peut aider les autres sans se prendre en charge et accepte la surveillance de Tsubomi. La rupture avec son maître est institutionnelle et provisoire, pas une disparition de leur attachement. [Un réveil agité](#rp-2975).
 
-L'isolement commence par un effondrement, une perte d'appétit et des pensées de mort. Daiki reconsidère le mépris qu'il portait aux patients psychiatriques, puis retrouve un rythme grâce à l'exercice et aux savoirs médicaux. Il choisit de donner une autre fin à l'histoire de son père ; sa coupe de cheveux matérialise ce changement. [Début d'une odyssée psychologique](#rp-3073).
+L'isolement commence par un effondrement, une perte d'appétit et des pensées de mort. Daiki reconsidère le mépris qu'il portait aux patients psychiatriques, puis retrouve un rythme grâce à l'exercice et aux savoirs médicaux. Il questionne également son identité de genre et le rapport aux catégories shinobi et kunoichi qu'il s'était construit ; le récit ne permet pas de trancher son identité actuelle à partir de cette seule réflexion. Il reconnaît surtout la pression qu'il s'imposait pour devenir rapidement le meilleur, repense sa place dans le clan et souhaite désormais servir Konoha. Il envisage l'ANBU et la chasse aux déserteurs, sans y avoir accès. Sa décision de couper lui-même ses cheveux matérialise sa volonté de donner une autre fin à l'histoire paternelle. [Début d'une odyssée psychologique](#rp-3073).
 
-Daiki raconte à Tsubomi la découverte du carnet de son père et sa peur de devenir comme lui. Il reconnaît le bénéfice de l'hospitalisation et refuse que la souffrance excuse tous les actes. Le lien avec la médecin l'aide à se distinguer de son histoire ; sa sévérité envers certains crimes demeure. [Aux grands changements](#rp-3106).
+Daiki raconte à Tsubomi qu'après six mois de recherche dans la maison, il a découvert un livre paternel évoquant des pulsions sombres et des intentions meurtrières. Il explique s'être reconnu dans certains aspects de ce récit et avoir craint de devenir comme Omozukai. Tsubomi l'écoute, distingue ses actes de son identité et lui rappelle qu'il peut choisir sa propre voie. Daiki reconnaît le bénéfice de l'hospitalisation, refuse de reprendre prématurément ses consultations et découvre que l'apprentissage n'est pas une compétition. Il demande des livres pour poursuivre sa réflexion. Sa sévérité punitive demeure : il ne considère pas la souffrance comme une justification automatique de tous les actes. [Aux grands changements](#rp-3106).
 
 Après sa période de crise, il guide Nasana dans Konoha, lui parle des voyages et lui montre ses capacités lors d'un entraînement. Il mesure la difficulté de retrouver son ancien niveau, mais recommence à rencontrer les autres sans réduire sa valeur au combat. [Un autre blondinet](#rp-3121).
 
@@ -158,7 +158,7 @@ Daiki voyage avec Heiwa vers l'archipel et choisit avec elle le ferry. Il interr
 
 Il accepte de se rendre à l'entretien proposé et questionne les conséquences d'un blocus, l'autonomie alimentaire, les contrats et les risques de guerre. Il reconnaît que les décisions d'alliance doivent revenir aux responsables de la Rébellion ; ses questions révèlent une prudence politique nouvelle. [Sōyaumei](#rp-3630).
 
-Daiki rencontre Miyuka et expose son choix de suivre Kimino : il veut combattre la traque des shinobis, pas adhérer à tous les objectifs du chef. Il pense que le pouvoir, plutôt que le chakra lui-même, engendre les guerres et que les médecins y sont nécessaires. La virée en taverne, le jeu et les déguisements révèlent aussi son goût du risque et de la plaisanterie. [Des méthodes Miyukienne](#rp-3634).
+Daiki rencontre Miyuka et explique avoir suivi Kimino initialement sans beaucoup réfléchir. Il a appris à soigner sans chakra grâce à ses savoirs botaniques et aux enseignements de Kazami et Takumi. S'il préfère le soin, la médecine offensive l'intéresse et il refuse une vie paisible qu'il juge ennuyeuse. Il précise que sa présence dans la Rébellion dépend du refus de la traque des shinobis : il quitterait le groupe si cet objectif changeait. Pour lui, le pouvoir, et non le chakra lui-même, engendre les guerres ; les médecins doivent donc être présents sur le terrain. Miyuka s'interroge sur sa future responsabilité dans les actes du groupe. Leur sortie à Minami, où elle lui propose de se travestir pour une partie de poker menteur, montre sa capacité à accepter une situation embarrassante et ludique sans que celle-ci définisse son identité. [Des méthodes Miyukienne](#rp-3634).
 
 #### Les éclipses et les choix
 
@@ -176,11 +176,15 @@ Daiki a appris très tôt à lire, chasser, observer les plantes et se débrouil
 
 ### Le regard du maître et la honte
 
-Le rapport avec Takumi est particulièrement révélateur. Daiki recherche chez lui la reconnaissance qu'il associait autrefois à son père. Au réveil après l'autopsie, le regard du maître lui paraît plus douloureux que la sanction elle-même. Il ne veut pas pleurer, présente des excuses et accepte la suspension de sa formation. Son idéal de force confond encore parfois expression émotionnelle et faiblesse. [Une nuit révélatrice.](#rp-2397) · [Un réveil agité](#rp-2975)
+Le rapport avec Takumi est particulièrement révélateur. Daiki le décrit comme un grand frère autant que comme son sensei, mais sa peur de le décevoir réactive aussi son rapport à la figure paternelle. Au réveil après l'autopsie, le regard du maître lui paraît plus douloureux que la sanction elle-même. Il ne veut pas pleurer, présente des excuses et accepte la suspension de sa formation. Son idéal de force confond encore parfois expression émotionnelle et faiblesse. [Une nuit révélatrice.](#rp-2397) · [Un réveil agité](#rp-2975)
 
 ### Reconnaître la vulnérabilité
 
 L'hospitalisation inverse sa position : le soignant devient patient. Il remet en cause ses jugements antérieurs sur les personnes internées, reprend peu à peu ses activités et raconte à Tsubomi sa peur de reproduire le destin paternel. Il ne considère pas pour autant la souffrance comme une justification automatique des actes. Sa reconstruction repose sur la distinction entre comprendre une conduite et l'excuser. [Début d'une odyssée psychologique](#rp-3073) · [Aux grands changements](#rp-3106)
+
+### Le droit de se définir
+
+La crise familiale ne porte pas uniquement sur la culpabilité du père : elle remet en cause les règles à travers lesquelles Daiki s'était défini. Omozukai associait la longueur de ses cheveux, sa masculinité et l'attirance à une conduite obligatoire ; après l'autopsie, le jeune Kitto rejette explicitement le droit de son père à décider pour lui. Pendant l'hospitalisation, il questionne ses propres repères de genre, ainsi que son rapport aux catégories shinobi et kunoichi. Ce questionnement est attesté, mais son aboutissement ne l'est pas. Le choix de sa coupe de cheveux et le refus de faire de sa filiation un destin participent d'une même réappropriation de soi. [La fin d'une vie de rêve [Solo.]](#rp-2325) · [Une nuit révélatrice.](#rp-2397) · [Début d'une odyssée psychologique](#rp-3073)
 
 ### L'empathie confrontée au danger
 
@@ -199,7 +203,7 @@ Le médecin de la Rébellion ne recherche pas une paix immobile. Il dit à Miyuk
 
 **Humanisme.** La médecine naît du refus de regarder les autres mourir. Le soin d'un chien, les consultations ordinaires et le secours de fugitives attestent une attention qui ne se limite pas à son clan. Le jugement moral de certains crimes et sa capacité à employer la force empêchent de le qualifier de pacifiste. [Apprentissage [Fini]](#rp-2071) · [Chien blessé !](#rp-2190) · [Du sang ou un sort !](#rp-3197) · [Les fuyardes](#rp-3516)
 
-**Liberté.** Il respecte la désertion de Tsubame, puis refuse de s'engager pour des objectifs qu'il ignore. Après le Kakusei, il affirme que sa présence dans la Rébellion dépend de la lutte contre la persécution. La liberté n'est plus seulement autonomie personnelle, mais refus d'une appartenance imposée. [Nouvelle forêt, pour une nouvelle vie](#rp-2062) · [Un Médecin Exotique.](#rp-2285) · [Des méthodes Miyukienne](#rp-3634)
+**Liberté.** Il respecte la désertion de Tsubame, puis refuse de s'engager pour des objectifs qu'il ignore. Après le Kakusei, il affirme que sa présence dans la Rébellion dépend de la lutte contre la persécution. La liberté n'est plus seulement autonomie personnelle, mais refus d'une appartenance imposée. L'ambition exprimée pendant son hospitalisation de rejoindre l'ANBU et de chasser les déserteurs contraste avec sa critique tardive de leur traque : l'évolution du rapport à l'autorité n'est donc pas linéaire. [Nouvelle forêt, pour une nouvelle vie](#rp-2062) · [Un Médecin Exotique.](#rp-2285) · [Des méthodes Miyukienne](#rp-3634)
 
 **Ordre.** Daiki reconnaît l'utilité du village et du cadre médical, mais conteste Shirona, critique l'organisation de l'hôpital et interroge les dirigeants. Lors de sa crise, il accepte une restriction de sa propre liberté au nom de la responsabilité du médecin. [Une punition méritée](#rp-2242) · [Le médecin malgré lui](#rp-2300) · [Un réveil agité](#rp-2975) · [Reconstruction](#rp-3205)
 
@@ -219,11 +223,11 @@ Le médecin de la Rébellion ne recherche pas une paix immobile. Il dit à Miyuk
 
 ### Famille
 
-**Kitto Omozukai.** Père, enseignant et modèle d'enfance ; sa fuite, son carnet et son comportement lors du massacre fissurent cette admiration. Daiki cherche à se distinguer de lui sans que toutes les circonstances de la mort de sa mère soient établies. [La fuite d'un père [Solo]](#rp-2376) · [La fin d'une vie de rêve [Solo.]](#rp-2325) · [Une nuit révélatrice.](#rp-2397) · [Aux grands changements](#rp-3106) · [Début d'une odyssée psychologique](#rp-3073)
+**Kitto Omozukai.** Père, enseignant et modèle d'enfance, appelé Shin par Daiki avant que le nom Omozukai ne soit révélé. Sa fuite, son carnet et son comportement lors du massacre fissurent cette admiration. Daiki cherche à se distinguer de lui sans que toutes les circonstances de la mort de sa mère soient établies. [La fuite d'un père [Solo]](#rp-2376) · [La fin d'une vie de rêve [Solo.]](#rp-2325) · [Une nuit révélatrice.](#rp-2397) · [Aux grands changements](#rp-3106) · [Début d'une odyssée psychologique](#rp-3073)
 
 ### Mentorat et médecine
 
-**Chikara Takumi.** Sensei et figure de référence presque paternelle. Il enseigne le chakra, accompagne l'autopsie puis suspend l'apprentissage et confie Daiki à Tsubomi ; le Kitto veut retrouver sa confiance. [Une journée pas de tout repos](#rp-2253) · [Entrainement aux sources chaudes](#rp-2379) · [Une nuit révélatrice.](#rp-2397) · [Un réveil agité](#rp-2975) · [Début d'une odyssée psychologique](#rp-3073) · [Retrouvaille.. spontanée ?](#rp-3470)
+**Chikara Takumi.** Sensei et figure fraternelle explicitement revendiquée, dont l'autorité réactive aussi la mémoire paternelle. Il enseigne le chakra, accompagne l'autopsie puis suspend l'apprentissage et confie Daiki à Tsubomi ; le Kitto veut retrouver sa confiance. [Une journée pas de tout repos](#rp-2253) · [Entrainement aux sources chaudes](#rp-2379) · [Une nuit révélatrice.](#rp-2397) · [Un réveil agité](#rp-2975) · [Début d'une odyssée psychologique](#rp-3073) · [Retrouvaille.. spontanée ?](#rp-3470)
 
 **Uzumaki Kazami.** Première référence médicale ; il reconnaît sa compétence sans nier son histoire et la cite encore après le Kakusei. [Apprentissage [Fini]](#rp-2071) · [Une journée pas de tout repos](#rp-2253) · [Des méthodes Miyukienne](#rp-3634)
 
@@ -285,7 +289,7 @@ Le médecin de la Rébellion ne recherche pas une paix immobile. Il dit à Miyuk
 
 **Uzumaki Kimino.** Ancien Hokage qui le questionne sur Akiko, puis chef suivi après la chute de Konoha. Daiki défend la cause anti-persécution sans partager toutes ses ambitions. [Des nouvelles inquietantes](#rp-3268) · [Des méthodes Miyukienne](#rp-3634)
 
-**Uzumaki Miyuka.** Rebelle rencontrée lors d'une sortie ludique ; interlocutrice qui l'amène à expliciter les limites de sa loyauté à Kimino. [Des méthodes Miyukienne](#rp-3634)
+**Uzumaki Miyuka.** Rebelle rencontrée lors d'une sortie ludique ; interlocutrice qui l'amène à expliciter les limites de sa loyauté à Kimino, puis s'interroge sur la responsabilité qu'il assumera si le groupe se radicalise. Leur relation demeure récente et ne permet pas de conclure à une intimité particulière. [Des méthodes Miyukienne](#rp-3634)
 
 **Chikara Heiwa.** Partenaire de voyage et de mission vers Hirui-shima ; ils évaluent une proposition politique et son danger. [Discours du nouveau Kitto-dono](#rp-2283) · [En route pour Hirui-Shima](#rp-3626) · [Sōyaumei](#rp-3630)
 
@@ -322,7 +326,7 @@ Daiki a étudié les plantes médicinales durant plusieurs années avant d'appre
 
 ### Kyanserugan et combat
 
-Le dojutsu Kitto est employé pour neutraliser certaines capacités claniques observées, avec les limites propres à cette faculté. Daiki recourt aux aiguilles, kunaïs, fils ninja et armes guidées : ces usages témoignent d'une maîtrise concrète des projectiles sans permettre de lui attribuer un niveau global arbitraire. Il utilise plusieurs techniques Katon et les bases du Taijutsu, dont il reconnaît les insuffisances. Les déclarations de talents ou d'équipement ne doivent pas être confondues avec des attaques. [Début d'un échange](#rp-2208) · [Pratique et réflexion](#rp-2335) · [Retrouvailles sur le terrain d'entrainement](#rp-2418) · [Du sang ou un sort !](#rp-3197)
+Le dojutsu Kitto est employé pour neutraliser certaines capacités claniques observées, avec les limites propres à cette faculté. Daiki recourt aux aiguilles, kunaïs, fils ninja et armes guidées : ces usages témoignent d'une maîtrise concrète des projectiles sans permettre de lui attribuer un niveau global arbitraire. Il utilise plusieurs techniques Katon et les bases du Taijutsu, dont il reconnaît les insuffisances. Ses talents de maniement et ses équipements ne constituent pas en eux-mêmes des attaques. [Début d'un échange](#rp-2208) · [Pratique et réflexion](#rp-2335) · [Retrouvailles sur le terrain d'entrainement](#rp-2418) · [Du sang ou un sort !](#rp-3197)
 
 ### Observation et recherche
 
@@ -338,7 +342,7 @@ Daiki associe lecture, observation clinique et raisonnement sur les indices. Il 
 
 ### La maison et le passé enfoui
 
-La demeure du quartier Kitto, supposée maudite, contient le corps de la mère et les traces du père. L'espace qui devait permettre à Daiki de retrouver une origine devient le lieu où son identité se désagrège. L'exhumation matérialise l'impossibilité de laisser le passé enterré, mais aussi le danger de croire qu'une vérité biologique ou judiciaire suffit à définir ce que l'on est.
+La demeure du quartier Kitto, supposée maudite, contient dans son jardin le corps embaumé de la mère et conserve les écrits du père. L'espace qui devait permettre à Daiki de retrouver une origine devient le lieu où son identité se désagrège. L'exhumation matérialise l'impossibilité de laisser le passé enterré, mais aussi le danger de croire qu'une vérité biologique ou judiciaire suffit à définir ce que l'on est.
 
 ### Les cheveux et le regard
 
@@ -358,7 +362,7 @@ Daiki offre une perspective sur la médecine de Konoha, ses institutions discipl
 
 ## Intrigues en cours
 
-La part exacte de responsabilité d'Omozukai dans la mort de la mère, les conséquences durables de cette histoire sur Daiki, la nature des phénomènes touchant Akiko et Mai, les pouvoirs associés aux éclipses et le sort des personnes protégées par Hinae demeurent des enjeux à suivre. L'alliance envisagée avec l'archipel n'est pas acquise. La coopération avec Kagero reste circonstancielle ; Daiki ne dispose pas de certitudes sur toutes ses intentions. Son engagement auprès de Kimino dépend de l'objectif qu'il a explicitement défini et ne préjuge pas de ses choix futurs.
+L'identité de l'auteur des coups mortels, au-delà de la conviction de Daiki et des éléments incriminants concernant Omozukai, les conséquences durables de cette histoire sur Daiki, la nature des phénomènes touchant Akiko et Mai, les pouvoirs associés aux éclipses et le sort des personnes protégées par Hinae demeurent des enjeux à suivre. L'alliance envisagée avec l'archipel n'est pas acquise. La coopération avec Kagero reste circonstancielle ; Daiki ne dispose pas de certitudes sur toutes ses intentions. Son engagement auprès de Kimino dépend de l'objectif qu'il a explicitement défini et ne préjuge pas de ses choix futurs.
 
 ## Conclusion
 
