@@ -1,0 +1,40 @@
+{
+  "id": "kitto-hegi",
+  "name": "Kitto Hegi",
+  "aliases": [
+    "La duchesse (appellation d'Eikichi)"
+  ],
+  "sex": "Féminin",
+  "age": "43 ans au Kakusei (âge actuel à confirmer)",
+  "height": "176 cm",
+  "weight": "72 kg",
+  "clan": "Kitto",
+  "affiliation": "Konoha",
+  "preKakuseiCamp": "Konoha",
+  "postKakuseiCamp": "Inconnu",
+  "affiliationNote": "Loyaliste de Konoha, propose une alliance dynastique avec Kumo et une monarchie, sans réalisation attestée. Devenir post-Kakusei non établi.",
+  "role": "Policière, intendante de Konoha, formatrice et conseillère politique",
+  "lifeStatus": "Présente à l'approche du Kakusei ; devenir ultérieur inconnu.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 42,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/1420/Kitto_Hegi",
+  "capabilities": [
+    [
+      "Senseur",
+      "Niveau II puis III (rangs B et A) : identification des signatures et dissimulation du chakra attestées par les déclarations."
+    ],
+    [
+      "Cartes informatives",
+      "Rang D, déclaration dans À l'aube d'un monde nouveau."
+    ],
+    [
+      "Ninjutsu et Genjutsu",
+      "Compétences d'enseignement revendiquées auprès de Kaito ; affinités et techniques nommées non établies par ses déclarations."
+    ],
+    [
+      "Renseignement et administration",
+      "Enquête policière, interrogation, archives, évaluation des risques, organisation des missions, mentorat et influence politique."
+    ]
+  ]
+}

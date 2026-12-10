@@ -1,0 +1,188 @@
+{
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9.3,
+    "Évolution idéologique": 9.6,
+    "Profondeur psychologique": 9.2,
+    "Qualité des relations": 9.5,
+    "Complexité morale": 9.7,
+    "Originalité": 9.2,
+    "Symbolisme": 8.7,
+    "Qualité d’écriture": 8.6,
+    "Intégration au lore": 9.5,
+    "Impact narratif": 9.4,
+    "Construction de l’arc narratif à ce jour": 9.4
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "Rebâtir et s'enraciner",
+      "period": "Vers les ans -25 à -23",
+      "description": "Retour des Kitto, reconstruction, police et mariage ; ancien calendrier non converti directement.",
+      "rps": 2
+    },
+    {
+      "id": "II",
+      "label": "Les siens avant les fonctions",
+      "period": "Vers les ans -9 à -5",
+      "description": "Retrait familial, défiance religieuse, accueil des jeunes et travail de dossiers.",
+      "rps": 3
+    },
+    {
+      "id": "III",
+      "label": "Le retour de la policière",
+      "period": "Vers les ans -5 à -4",
+      "description": "Enquêtes, prévention, formation, tensions hiérarchiques et premières transgressions au nom de Konoha.",
+      "rps": 18
+    },
+    {
+      "id": "IV",
+      "label": "Préparer la relève",
+      "period": "Vers les ans -3 à -2",
+      "description": "Formation de Nami et Eiko, projet de remplacement de Kazumori, transmission institutionnelle.",
+      "rps": 5
+    },
+    {
+      "id": "V",
+      "label": "La mère face à ses limites",
+      "period": "Vers l'an -1",
+      "description": "Recherche de Kyoko, confrontation aux méthodes de la policière et menace sur le chakra.",
+      "rps": 3
+    },
+    {
+      "id": "VI",
+      "label": "Sauver Konoha autrement",
+      "period": "Vers l'an 0",
+      "description": "Intendance, crises militaires, reconnaissance d'Eiko, révélations de Kaori et projet de monarchie ; l'ordre de certains RP est incertain.",
+      "rps": 11
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -25,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 7,
+        "Méfiance": 6,
+        "Attachement familial": 4,
+        "Besoin de contrôle": 7,
+        "Culpabilité": 2,
+        "Détermination": 8
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -9,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Méfiance": 8,
+        "Attachement familial": 10,
+        "Besoin de contrôle": 6,
+        "Culpabilité": 3,
+        "Détermination": 8
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Méfiance": 9,
+        "Attachement familial": 9,
+        "Besoin de contrôle": 8,
+        "Culpabilité": 4,
+        "Détermination": 9
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": -3,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Méfiance": 8,
+        "Attachement familial": 10,
+        "Besoin de contrôle": 9,
+        "Culpabilité": 6,
+        "Détermination": 9
+      }
+    },
+    {
+      "era": "V",
+      "historicalYear": -1,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 5,
+        "Méfiance": 9,
+        "Attachement familial": 10,
+        "Besoin de contrôle": 9,
+        "Culpabilité": 9,
+        "Détermination": 10
+      }
+    },
+    {
+      "era": "VI",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Méfiance": 9,
+        "Attachement familial": 9,
+        "Besoin de contrôle": 10,
+        "Culpabilité": 8,
+        "Détermination": 10
+      }
+    }
+  ],
+  "diagrams": {
+    "cycle": {
+      "type": "flow",
+      "items": [
+        [
+          "Reconstruire",
+          "Recensement et police."
+        ],
+        [
+          "Protéger",
+          "Famille, prévention et institutions."
+        ],
+        [
+          "Transmettre",
+          "Nami, Eiko et la nouvelle génération."
+        ],
+        [
+          "Échec du contrôle",
+          "Désertion, désaccords, crise du chakra."
+        ],
+        [
+          "Refonder",
+          "Projet de monarchie et pression sur le conseil."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Communauté",
+          "La loyauté envers des personnes plutôt qu'un régime."
+        ],
+        [
+          "Contrôle",
+          "L'information, la manipulation et la concentration du pouvoir."
+        ],
+        [
+          "Protection",
+          "Refus des discriminations et du sacrifice inutile."
+        ],
+        [
+          "Transgression",
+          "Accès illégaux, violence et pression politique."
+        ]
+      ]
+    }
+  }
+}

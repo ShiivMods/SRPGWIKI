@@ -612,6 +612,23 @@
       "addedOwn": 29,
       "newTechniques": 3,
       "parseErrors": []
+    },
+    {
+      "name": "Kitto Hegi",
+      "mode": "Archive RP JSON fournie - déclarations du compte 1420 uniquement",
+      "exportedAt": "2026-12-10T14:07:22.354Z",
+      "topics": 42,
+      "pages": 56,
+      "messages": 517,
+      "ownMessages": 178,
+      "indexAnchorsMissing": [],
+      "exportErrors": 8,
+      "exportComplete": false,
+      "ownDeclarations": 4,
+      "distinctTechniques": 3,
+      "addedOwn": 0,
+      "newTechniques": 0,
+      "parseErrors": []
     }
   ],
   "techniques": [
@@ -14989,7 +15006,7 @@
       },
       "message": "32300",
       "url": "https://shinobi-rpg.ovh/2997/p2/un-semblant-de-test.html#Msg32300",
-      "year": null,
+      "year": -4,
       "techniqueId": "581"
     },
     {
@@ -28651,7 +28668,7 @@
       },
       "message": "35673",
       "url": "https://shinobi-rpg.ovh/3285/p1/developper-son-potentiel.html#Msg35673",
-      "year": null,
+      "year": -2,
       "techniqueId": "582"
     },
     {
@@ -34338,7 +34355,7 @@
       },
       "message": "37347",
       "url": "https://shinobi-rpg.ovh/3441/p2/a-l-aube-d-un-monde-nouveau.html#Msg37347",
-      "year": null,
+      "year": 0,
       "techniqueId": "1540"
     },
     {
