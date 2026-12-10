@@ -8,15 +8,25 @@ Chikara Sora est une kunoïchi de Konoha qui construit très tôt son identité 
 
 ### I. L'image de la future kunoïchi
 
+Les premiers liens de Sora permettent de comprendre les attentes qu'elle nourrit envers elle-même et envers les autres.
+
+#### La famille et les premières rencontres
+
 À quatorze ans, Sora partage son quotidien entre sa sœur Ibuki, son frère Seishiro et son cousin Dai. Son journal révèle une adolescente attentive aux relations amoureuses, aux rumeurs et à sa réputation. Elle aime Ibuki mais redoute son indiscrétion ; elle tient à afficher une attitude plus adulte que son âge. Le déjeuner familial et la visite de Kano et Seitô montrent combien la politesse est chez elle une discipline consciente, susceptible de masquer l'agacement. [Bentô~Bentô](#rp-1455), [Les Mini-justiciers à la rescousse !](#rp-1468)
 
 À quinze ans, sa rencontre fortuite avec Kitto Daiki, un nouvel arrivant, mêle curiosité sociale et jugement rapide. Elle l'invite à dîner après avoir constaté sa courtoisie. Son admiration pour Shirona s'exprime jusque dans sa manière de marcher. Avec Dai, elle participe malgré ses réticences aux histoires et préparatifs familiaux, notamment une fête surprise ; elle reste attachée à cette famille dont elle raille les travers. Une collision avec Chikara Reona, dont les paroles lui semblent mettre en cause sa petite taille, illustre la sensibilité de son orgueil. [Une nouvelle cible de ragots ?](#rp-2171), [Les rumeurs familiales](#rp-2461), [Une journée avec Dai... 2](#rp-2814), [Ca passe ou sa casse !!!](#rp-2770)
 
 ### II. Une amitié construite par l'entraînement
 
+Son amitié avec Mai se forme au fil des entraînements et des occasions de remettre en cause ses jugements.
+
+#### La rencontre de Mai et la remise en question des préjugés
+
 Sora rencontre Gaikotsu Mai à l'occasion d'une recherche de terrain d'entraînement. Les deux jeunes femmes se distinguent par leur comportement et leurs armes. Sora questionne la spécialisation de Mai dans le tir à l'arc, sa capacité à neutraliser sans tuer et son manque d'assurance. Elle lui conseille de s'accepter plutôt que de rechercher uniquement l'approbation extérieure. Lorsque survient un inconnu ensanglanté (Minashigo Kyû), elles interrompent l'entraînement et rapportent ensemble les faits aux autorités. Sora souhaite que l'information soit transmise de manière fiable, sans panique ni rumeur. [Les opposées](#rp-2228), [Les opposées 2](#rp-2255), [Lancer l'alerte !](#rp-2319)
 
 Sa rencontre avec Chikara Mirai commence par un jugement injuste sur une jeune genin venue chercher un chat. Quand elle comprend que Mirai est malvoyante, elle reconnaît son erreur. Sa propre fragilité physique explique en partie son refus d'être réduite à une différence et la manière dont elle se forge une image de force. [colin maillard](#rp-2463)
+
+#### La confiance par l'entraînement
 
 Sora retrouve ensuite Mai en train de s'exercer malgré le froid et les blessures aux mains. Elle la conduit à interrompre son entraînement, l'accompagne aux bains puis à l'hôpital lorsque les symptômes empirent. Elle reconnaît implicitement qu'elle ne ferait pas le même effort pour n'importe qui. Mai lui confie notamment sa relation avec Kï. Le soutien de Sora n'est pas celui d'une personne naturellement tendre : il prend la forme d'injonctions, de conseils et d'une présence concrète. [Oh, tiens ? Mais ca faisait longtemps.](#rp-2513), [Une urgence pas trop urgente...](#rp-2590)
 
@@ -24,19 +34,33 @@ Trois semaines plus tard, elles reprennent l'entraînement prévu ensemble. Sora
 
 ### III. La formation et la chute des modèles
 
+La formation de Sora associe l'expérience de l'équipe à la recherche de modèles et de nouvelles méthodes.
+
+#### La formation en équipe et les confidences
+
 Chikara Ishizu devient sa sensei. Sora rencontre Kitto Kyoko à ses côtés lors d'un échange qui demeure bref. Lors de la constitution de l'équipe, elle retrouve Mai et fait connaissance avec Kitto Harunobu, dont elle méprise les manières. Pourtant, elle reconnaît l'intérêt tactique d'un spécialiste du taijutsu dans un groupe où les deux filles préfèrent combattre à distance. Le test d'Ishizu révèle ses capacités en ninjutsu, mais aussi les difficultés du trio à agir ensemble et le trouble de Mai. Une mission sur les traces de Salomon confirme les tensions avec Harunobu ; l'équipe ne retrouve pas la cible et la mission est annulée. [Après 6 ans](#rp-2788), [Une équipe ? Vreument ???](#rp-2767), [Sur les traces de Salomon](#rp-2902)
 
 Dans une conversation déterminante, Sora apprend de Mai des éléments douloureux de son passé. Elle renonce à forcer les confidences et accepte d'évoquer ses propres déceptions : l'absence croissante d'Ishizu et le scandale entourant Shirona, dont elle découvre les préjugés racistes. Le modèle féminin qu'elle avait voulu imiter cesse d'être incontestable. Le soutien qu'elle reçoit de Mai demeure cependant précieux. [Confidence à une amie](#rp-2971)
 
+#### Une nouvelle voie d'apprentissage
+
 Alors qu'elle se sent stagner, Takehiko la rencontre lors d'un entraînement matinal et lui propose de compléter sa formation sans abandonner son équipe. Elle accepte après avoir évalué ses compétences. Une scène située environ un an plus tard la montre étudiant les interactions entre le Katon et le Kijiton de Kitto Eiko. Ses questions portent sur les limites d'une technique et les possibilités de la retourner contre son utilisateur. [Un papillon sur un terrain d'entraînement](#rp-3177), [Retour aux terrains d'entraînements...](#rp-3253)
 
 ### IV. Le deuil et les limites de la rationalité
+
+La perte des parents et la cécité de Mai confrontent Sora aux limites de sa maîtrise.
+
+#### La perte des parents et la blessure de Mai
 
 Sora se rend sur la tombe de ses parents. La mort de ces derniers et la distance prise par Seishiro ont brisé l'équilibre de la fratrie. Lorsqu'elle retrouve Mai, elle constate les changements de son comportement et cherche des explications à ses manifestations inquiétantes. Elle envisage notamment un genjutsu persistant, sans pouvoir l'établir. Son désir de résoudre le problème se heurte à une souffrance que son raisonnement ne suffit pas à comprendre ; elle insiste cependant pour rester auprès de son amie. [Un pas de plus vers les morts](#rp-3207)
 
 Après une mission dont elle ne connaît pas les détails, Sora rend visite à Mai à l'hôpital avec Seishiro et des biscuits. La découverte de la cécité de son amie la déstabilise. Elle ne trouve pas immédiatement les mots adéquats. La scène prolonge sa confrontation avec les limites de ses compétences et du contrôle qu'elle recherchait. [Dégâts d'une bataille sans merci](#rp-3466)
 
 ### V. La survie après le Kakusei
+
+Après le Kakusei, la question de sa sécurité et de son avenir politique supplante les ambitions de sa jeunesse.
+
+#### La clandestinité et la confrontation à l'Empire
 
 Le dernier RP expose rétrospectivement la disparition d'Ishizu et de Takehiko, la chute de Konoha et la fuite de Sora. Six ans après le Kakusei, elle vit cachée dans un village autrefois lié au clan Chikara, aux côtés de Shirona. L'arrivée des troupes impériales de Kyoko met fin à cette relative sécurité. Shirona considère les habitants comme une diversion ; Sora est révoltée par leur traitement mais refuse un combat qu'elle estime perdu d'avance.
 

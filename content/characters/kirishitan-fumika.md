@@ -8,6 +8,10 @@ Kirishitan Fumika est une kunoïchi dont le parcours s'articule autour de l'int�
 
 ### I. Trouver sa place dans un nouveau village
 
+L'arrivée à Konoha ouvre une période d'intégration et de rencontres qui éclairent les choix ultérieurs de Fumika.
+
+#### Les premières alliances et le souvenir de la guerre
+
 Fumika travaille sur un chantier après son arrivée à Konoha, dans l'attente de ses qualifications de ninja. Un accident l'amène à consulter Chikara Takumi. Leurs échanges abordent la discrimination, leurs expériences personnelles et le rapport à la perception. La conversation lui rappelle également son frère cadet Kenji, décédé, dont elle évoque le caractère attaché aux procédures. Elle s'essaie à la sensorialité en portant un bandeau ; elle constate ses limites et se montre capable de rire d'elle-même. [Une consultation particulière.](#rp-2282)
 
 Par l'intermédiaire de son amie Chikara Amoritia, elle rencontre Uzumaki Universa et s'intéresse à la Racine. Elle admire sa présentation de la fraternité entre les clans et envisage de participer à une épreuve, sans que son recrutement définitif soit établi. Elle reconnaît le danger de l'avidité suscitée par certaines affinités et ne revendique pas de supériorité naturelle. [Le père des ténèbres et sa future fille.](#rp-2289)
@@ -16,11 +20,17 @@ Fumika rencontre Kirishitan Utsuro alors qu'elle porte encore la mémoire de tro
 
 ### II. Une cheffe de clan au service de l'intégration
 
+La direction du clan transforme son engagement personnel en responsabilité collective.
+
+#### La direction du clan et la cohésion
+
 Après la mort de Kaidokuzai, l'Hokage Chikara Heiwa propose à Fumika de prendre la direction du clan. Elle accepte malgré son inquiétude face aux responsabilités. Elle envisage des équipes mixtes et une sensibilisation des élèves à la discrimination. L'idée de l'unité n'est donc pas pour elle une simple injonction adressée aux Kirishitan : elle suppose aussi des changements dans le village d'accueil. [Nomination](#rp-2399)
 
 Dans son discours à la communauté, elle rend hommage à son prédécesseur et annonce une cérémonie. Elle encourage les membres du clan à ne pas rester seuls avec leurs difficultés, en associant solidarité humaine et protection de la Mère. Le discours, préparé avec soin malgré son trac, matérialise sa volonté d'exercer une autorité accessible. L'entretien avec Chikara Seiji montre également sa disponibilité envers les projets professionnels des habitants et sa méfiance envers l'argent lorsqu'il ne sert pas une cause utile. [Un second souffle](#rp-2413), [Entrevue.](#rp-2417)
 
 Elle conserve des liens personnels au-delà de son rôle. Lors d'une discussion avec Gaikotsu Mai, elle l'écoute, tente de la rassurer et intervient devant des hommes dont le comportement l'inquiète. Elle agit comme une figure protectrice sans réduire Mai à une simple élève. Elle lui confie avoir perdu son compagnon au combat deux ou trois ans auparavant ; il avait alors 27 ans. Leur relation avait duré six ans. Fumika imagine qu'ils auraient probablement été mariés et parents s'il avait survécu ; il s'agit d'un avenir qu'elle regrette, non d'un mariage ou d'une maternité attestés. Elle rattache une partie de sa timidité à cette perte et affirme vouloir avancer malgré une souffrance toujours présente. [Une discussion rassurante, intervention de Fumika](https://shinobi-rpg.ovh/2416/p1/une-discussion-rassurante.html#Msg26582) Une mission avec Universa et Utsuro, autour des tanuki, est interrompue par une convocation : son issue reste inconnue. [Une discussion rassurante.](#rp-2416), [Parler Tanuki](#rp-2390)
+
+#### Le débat clanique et l'ouverture aux autres
 
 Le débat avec Kirishitan Saïto précise son orientation. Elle considère le clan comme sa famille et le village comme un allié à qui celui-ci doit beaucoup. Elle défend l'ouverture culturelle, sociale et militaire, rappelant l'impuissance passée face aux Kenketsu. Elle croit alors que le continent est l'Eden recherché, s'appuyant notamment sur les voyages spirituels et le sacrifice de Salomon. La coexistence avec Konoha lui semble compatible avec la foi. [Une question de vision](#rp-2670)
 
@@ -30,19 +40,33 @@ Une rencontre avec Miwaku Genichi, en compagnie de Chikara Reona, met cependant 
 
 ### III. Se retirer sans renoncer à l'entraide
 
+Le retrait de ses fonctions la conduit à reconsidérer sa place sans abandonner les autres.
+
+#### La perte des fonctions et le retour sur soi
+
 Fumika perd son poste de forestière et se retire de ses responsabilités claniques, dont elle décrit le poids et la difficulté à fédérer certaines personnes. Elle n'abandonne pas pour autant son intérêt pour le bien collectif. Elle offre son aide à Kitto Nami, alors cheffe des Kitto, dans son projet de rénovation du quartier. Elle mobilise trois Kirishitan et propose le Mokuton comme moyen de contribuer aux travaux. Elle distingue toutefois sa maîtrise personnelle et les possibilités variables des autres membres du clan. [Pré-Bricolage](#rp-3269), [Reconstruction [ I ]](#rp-3320)
 
 La scène de sa nouvelle coupe constitue un moment de retour sur soi. Elle revient sur les années qui ont suivi son accession à la tête du clan, sur son rejet de cette fonction et sur les difficultés de la cohésion kirishitan. Le changement physique accompagne une volonté de reprendre en main son existence, sans que le RP suffise à expliquer l'ensemble de ses choix ultérieurs. [Nouvelle coupe, nouvelle femme](#rp-3477)
 
 ### IV. Le retour au devoir et le rapprochement avec Nami
 
+Les échanges avec Nami et les missions montrent une reprise de responsabilité malgré les difficultés politiques.
+
+#### Le dialogue avec Nami
+
 Nami, devenue Hokage, lui rend visite en compagnie de Hegi. Fumika découvre que sa lettre de démission n'est pas parvenue au conseil. Elle explique les tensions internes autour de la recherche de l'Eden et souhaite que de nouvelles élections aient lieu sans intervention de l'Hokage : elle acceptera de reprendre la fonction si le clan la choisit. Elle apporte également son soutien politique à Nami. La légitimité de son mandat compte désormais davantage que la seule nomination par le pouvoir central. [L'appel du devoir](#rp-3486)
 
 Lors d'un nouvel entretien, après une fête traditionnelle célébrant les naissances, Fumika et Nami discutent de Kirishitan Tomohiko et Kalia, déserteurs depuis plusieurs années. Fumika accepte une possibilité d'amnistie et privilégie la persuasion. Elle doute toutefois de l'acceptation de ces conditions. Elle propose également des forestiers fiables alors que les tensions s'apaisent dans le clan. [Traitement de faveur](#rp-3532)
 
+#### La recherche des déserteurs
+
 Fumika mène une mission de recherche avec Kirishitan Azami, Kitto Eiko et Gaikotsu Akiko. Elle formule une priorité explicite : discuter avec les déserteurs pour les ramener au village. Elle organise le déplacement vers Tsuyo, puis les activités de subsistance du groupe. Face aux difficultés des plus jeunes, elle favorise l'accompagnement plutôt que le reproche. L'issue de la mission demeure inconnue. [La chasse aux déserteurs !](#rp-3539)
 
 ### V. L'avenir du clan et la remise en question de l'Eden
+
+Les menaces contre le Yuukan et le débat sur le régime de Konoha placent l'avenir du clan au premier plan.
+
+#### Les menaces extérieures et l'avenir collectif
 
 Au retour de Tomohiko, Fumika écoute ses avertissements sur les créatures, les dangers extérieurs et la possibilité que le Yuukan ne soit pas l'Eden. Elle ne rejette pas son témoignage en raison de sa désertion, mais demande des éléments supplémentaires. Elle admet qu'il a pu voir davantage de choses que les membres restés à Konoha. Sa foi demeure intacte ; son interprétation du lieu où se trouve la terre promise devient conditionnelle.
 

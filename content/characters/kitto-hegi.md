@@ -12,6 +12,8 @@ Elle prépare Nami à représenter les Kitto et encourage Eiko à devenir davant
 
 Vers les ans -25 à -23. Retour des Kitto, reconstruction, police et mariage.
 
+#### Le retour à Konoha et la réconciliation
+
 Au retour des Kitto après la guerre civile, Hegi, qui n'a jamais vécu à Konoha auparavant, participe au recensement pour la reconstruction. Eikichi froisse puis brûle son formulaire. Elle répond avec sarcasme, mais rejette la perpétuation des rivalités entre Uzumaki et Chikara : le village doit être reconstruit ensemble. Il la surnomme la duchesse. [Retour et reconstruction](#rp-2735).
 
 Entrée dans la police, elle a progressé au-delà du classement de dossiers et du service du café. Elle a rencontré Shinsui, son époux, issu d'une famille aisée, et quitte le foyer parental à vingt ans. Hina obtient les excuses d'Eikichi ; Hegi invite le couple à déjeuner. Elle propose à Hina un emploi et un moyen de déplacement adapté pour réduire sa dépendance, sans imposer son aide. L'hospitalité transforme une rencontre hostile en relation durable ; le couple Hegi-Shinsui est plus réservé dans ses démonstrations affectives. [Enterrer la hache de guerre](#rp-2742).
@@ -20,7 +22,11 @@ Entrée dans la police, elle a progressé au-delà du classement de dossiers et 
 
 Vers les ans -9 à -5. Retrait familial, défiance religieuse, accueil des jeunes et travail de dossiers.
 
+#### Le choix de la famille
+
 Kotaro vient au nom de Keisan lui proposer des responsabilités policières, notamment la section Eda. Elle refuse pour privilégier sa famille, mais promet d'aider à maintenir les Kitto à flot. La narration précise qu'elle n'avait jamais souhaité devenir mère et qu'elle a désormais trois enfants (29811) : Kyoko et Eiko sont identifiées, le troisième enfant ne l'est pas dans ce passage. Elle juge sa carrière et l'éducation incompatibles et choisit néanmoins les siens. Elle critique le laxisme de la police et la section Eda. Elle se méfie de la Prêtresse et de la manipulation religieuse : elle-même était revenue à Konoha avec elle, contrairement au reste de sa famille. Elle revendique la liberté de croire tout en refusant la confiance aveugle, même envers ses enfants. Le départ des Kitto fragilise le rôle du clan. [Ceux qui restent](#rp-2810).
+
+#### Les dossiers et l'intégration de Kaito
 
 Elle sollicite Tsubomi pour retrouver un rapport médico-légal ancien dans les archives hospitalières. L'absence du dossier et les failles de contrôle des accès éveillent ses soupçons ; elle rappelle à la médecin de vérifier l'autorisation des visiteurs, alors qu'elle-même profite de cette souplesse. Sa connaissance de Heiwa et de ses proches, son travail de dossiers malgré le retrait familial et son exigence de rigueur apparaissent déjà. [Affaire classée.](#rp-2756).
 
@@ -30,9 +36,13 @@ Elle reçoit Kaito, jeune Gaikotsu proche de Kyoko, lui recommande Takumi et l'e
 
 Vers les ans -5 à -4. Enquêtes, prévention, formation, tensions hiérarchiques et premières transgressions au nom de Konoha.
 
+#### La reprise du service et la prévention
+
 Elle demande à Shirona de reprendre le service actif. Elle présente son expérience et propose de renforcer la sécurité intérieure, notamment aux portes. Elle explique que le poste de cheffe lui avait déjà été proposé mais qu'elle ne le recherche pas. Shirona apprécie son efficacité malgré leur désaccord sur l'immigration : Hegi ne confond pas accueil des étrangers et absence de contrôle. [Retour au boulot.](#rp-2718).
 
 Elle demande à Mamoru de mieux contrôler les passages, rappelle que les utilisateurs du chakra ne dépendent pas d'armes et envisage un système de reconnaissance des habitués. Elle privilégie la prévention et prévient avant de sanctionner. Leur discussion révèle les inquiétudes quant à Kyoko, aux Kitto et à Kazumori : soutenir le dôno élu ne signifie pas le suivre aveuglément. [Collègues d'aujourd'hui et de demain](#rp-2761).
+
+#### L'orientation et l'apprentissage des jeunes
 
 Cherchant sa fille, elle rencontre Seiji et s'intéresse à ses ambitions. Elle valorise la polyvalence du Doton plutôt que le prestige offensif du Katon et l'invite à réfléchir à un rôle utile qui corresponde à ses propres aspirations. L'entretien montre une pédagogie d'orientation, sans lui imposer le métier de pompier. [Rencontre aux aurores](#rp-2842).
 
@@ -40,9 +50,13 @@ De retour en service, elle propose à Kaito de devenir son assistant et de le fo
 
 Elle sollicite la jônin Ishizu au sujet d'une équipe de genins et d'une réorganisation de sa composition. Elle reconnaît la compétence de son interlocutrice et garantit qu'elle assumera sa part de responsabilité. Elle ne prétend pas pouvoir annuler les décisions de Heiwa par simple volonté personnelle. [Reprise](#rp-2781).
 
+#### Enquête sur les drogues et tensions avec le clan
+
 Une plainte de voisinage conduit Hegi et Kaito à découvrir un cadavre. Elle lui apprend à observer les indices sans tirer de conclusion d'un signe isolé, interroge le voisinage et exploite des renseignements sur la drogue auprès d'un revendeur détenu. Cette enquête illustre sa méthode inductive, l'improvisation et la formation pratique de son assistant ; les hypothèses médicales restent celles du RP. [Un voisin nauséabond](#rp-2779).
 
 Elle remet à Kazumori le compte rendu de son enquête sur la drogue et demande son appui. Le refus du dôno et l'intervention de Yami l'irritent : elle reproche à Kazumori son immobilisme et annonce qu'elle cherchera autrement ce qu'elle veut. La scène prépare sa volonté ultérieure de remplacer le responsable clanique. [Les bonnes relations.](#rp-2807).
+
+#### Les limites de l'autorité et la discrimination
 
 Elle obtient l'accès à Abura Yuko, enceinte, malgré la réticence du garde. Elle recueille sa version de la confrontation avec Shirona, condamne la discrimination et envisage de lui apporter des nouvelles. Derrière son impassibilité, elle est affectée par la situation. Elle n'apprécie pas que la prisonnière puisse être échangée contre quelqu'un d'autre, sans pouvoir annuler seule cette décision. [Un interrogatoire de plus.](#rp-2903).
 
@@ -52,11 +66,15 @@ Elle examine les factures du commerçant Takehiko et se renseigne sur son identi
 
 Elle demande conseil à Kotaro au sujet de Shirona, dont les actes envers Yuko risquent de ternir la police. Elle envisage une intervention si aucune destitution n'est décidée et recherche des informations utiles, sans qu'une destitution par Hegi soit attestée. Elle critique aussi l'image de faiblesse donnée par Heiwa en public, puis admet que son jugement peut être trop rapide. [Soucis hiérarchique](#rp-2915).
 
+#### Kohana et la formation de la relève
+
 Elle rencontre Kohana sous la surveillance de Tcheri. Intriguée par la jeune Kumojin, elle propose une sortie et un exercice avec un jeune Kitto, puis demande un rapport au surveillant. Le ton familier et l'usage de faveurs montrent comment elle obtient des informations tout en observant l'enfant. [Apprentissage de la vie](#rp-2969).
 
 Elle convoque Nami pour comprendre ses aspirations et lui propose de découvrir plusieurs fonctions du village. Elle rappelle les contraintes du métier militaire sans réduire l'avenir de la jeune fille à un poste précis. Elle prévoit notamment une rencontre avec Kyoko, ouvrant une relation de mentorat qui deviendra politique. [Bonjour, vous m'avez demandé ?](#rp-2986).
 
 Elle organise un exercice entre Jiken et Kohana : maîtriser sans blesser face à une adversaire imprévisible. Elle insiste sur l'observation plutôt que la réussite ou l'échec, critique l'enfermement de Kohana et rappelle qu'une enfant kumojine ne doit pas être jugée hors de tout cadre. Elle propose de la rendre aux siens si Konoha ne peut l'accueillir humainement. Elle détecte Uzume grâce à son aptitude de senseur ; le débat sur la Prêtresse révèle leur divergence de loyautés. [Un semblant de test](#rp-2997).
+
+#### La mort de Wattan et les voies clandestines
 
 Après la désertion de Kyoko, elle contourne les restrictions d'accès à la morgue avec Tsubomi pour examiner Wattan. Les blessures et l'épine végétale confortent son hypothèse que sa fille n'a pas causé sa mort. Elle demande de détruire le Kyanserugan de la défunte, plutôt que de récupérer ce patrimoine rare, pour préserver son corps du pillage. Elle consulte Tsubomi et ne présente pas la destruction comme déjà réalisée. Elle reconnaît sa frustration de ne pas comprendre les motivations de Kyoko. [Vérité, ô vérité](#rp-3022).
 
@@ -70,9 +88,13 @@ Eikichi et Hina enquêtent sur des suicides et des opposants au pouvoir. Hegi co
 
 Vers les ans -3 à -2. Formation de Nami et Eiko, projet de remplacement de Kazumori, transmission institutionnelle.
 
+#### Le renouvellement clanique et la formation d'Eiko
+
 Elle demande à Eikichi et Hina de soutenir une future réélection du dôno Kitto afin d'écarter Kazumori, qu'elle juge influencé par Yami. Nami est sa candidate : elle correspond à ses yeux aux valeurs des Kitto et jouit d'une bonne réputation. Hegi veut restaurer la confiance perdue après le départ de la Prêtresse. Elle demande aussi de garder un œil sur les jeunes étrangères et refuse de rester dîner pour consacrer du temps à Eiko et éviter de répéter ses erreurs avec Kyoko. [Ménage de printemps.](#rp-3200).
 
 Eiko manifeste le Kijiton, affinité du tissu. Hegi sollicite Takehiko, découvre son propre secret lié à cette capacité et accepte de ne pas le dénoncer. Elle négocie une formation compatible avec l'emploi hospitalier et l'adolescence de sa fille. Sa flexibilité légale sert ici une ambition pédagogique plutôt qu'un bénéfice personnel immédiat. [Affinité particulière, professeur particulier](#rp-3201).
+
+#### Le mentorat politique et les responsabilités de la relève
 
 Elle révèle à Nami son projet de former une future représentante du clan. Elle reproche à Kazumori de ne pas décider seul et mise sur la jeunesse, la réputation et le contact avec les civils. Elle propose deux cours par semaine, une formation politique et shinobi compatible avec l'hôpital, et laisse à Nami la décision d'accepter. Eiko est associée à ce foyer de transmission. [Nouvelle année, nouvelle ère.](#rp-3206).
 
@@ -84,6 +106,8 @@ Elle organise pour Nami un exercice de perception avec Kame et plusieurs shinobi
 
 Vers l'an -1. Recherche de Kyoko, confrontation aux méthodes de la policière et menace sur le chakra.
 
+#### La recherche de Kyoko hors de Konoha
+
 Elle demande à Uzume de rechercher Kyoko, non comme policière mais comme mère. Il conteste l'idée d'une vengeance pour Wattan ; elle reconnaît avoir pu manquer d'attention. Elle définit sa loyauté comme celle d'une communauté, non d'une doctrine. Leur enquête auprès d'un contact bascule dans la brutalité ; Uzume lui reproche d'agir comme ceux qu'elle combat. Elle admet avoir franchi les limites et vouloir ramener sa fille par tous les moyens. Uzume révèle avoir simplement endormi l'homme, non l'avoir tué. [Voyage à travers le continent - Partie I](#rp-3437).
 
 À Kusa, elle rencontre une femme qui recueille les orphelins et Itsuki, hostile aux shinobis de Konoha. Elle s'intéresse à la sécurité du refuge, mais leur échange révèle les stéréotypes réciproques. Après la discussion d'Uzume avec Itsuki, celui-ci accepte de les guider vers Kyoko et évoque son accord avec Mariko. Hegi le remercie et promet de lui rendre service. [Voyage à travers le continent - Partie II](#rp-3438).
@@ -94,11 +118,15 @@ La confrontation avec Kyoko ébranle Hegi : sa propre fille s'en est prise à el
 
 Vers l'an 0. Intendance, crises militaires, reconnaissance d'Eiko, révélations de Kaori et projet de monarchie.
 
+#### Les responsabilités de l'intendance
+
 Kimino revenu au poste d'Hokage lui propose de devenir intendante. Elle accepte à condition d'une confiance mutuelle et d'être informée des décisions secrètes. Elle rappelle les difficultés de gouverner avec des informations partielles et questionne le projet de remplacer la surveillance des frontières par l'ANBU. [Récupérer sa place](#rp-3193).
 
 Elle informe Kimino que l'Okasan demande le retour de Kohana. Elle avait proposé cette solution autrefois, mais quatre années de présence ont créé un risque de renseignement et la volonté de Kohana demeure inconnue. Elle rappelle le plan d'amnésie d'Uzume et les risques humains et diplomatiques d'une telle mesure. Elle envisage une absence temporaire sous escorte plutôt qu'une fuite définitive. [Une arrivée attendue.](#rp-3230).
 
 Elle convoque Daiki pour une promotion, examine son passé puis choisit de ne pas rouvrir un dossier déjà réglé par sa réhabilitation comme shinobi et médecin. Elle valide son accession au rang de chûnin et lui expose les responsabilités nouvelles. La scène montre qu'elle sait renoncer à exploiter des informations lorsqu'une nouvelle enquête n'est pas nécessaire. [Mise au point.](#rp-3266).
+
+#### Les menaces extérieures et le renseignement
 
 Elle reçoit Universa, présumé mort, aux portes du village. Elle rappelle les crimes qui lui ont été attribués, refuse de traiter son ancien statut comme une autorité toujours valable et questionne la situation extérieure. Son scepticisme vise autant l'impunité des anciens dirigeants que les menaces géopolitiques. [Le retour à la civilisation.](#rp-3427).
 
@@ -106,13 +134,19 @@ Elle charge Karasu et Shirokuma de vérifier les mouvements suspects près de la
 
 Elle confie à Kotaro et Kenshin une mission particulière au-delà des frontières, avec carte blanche attribuée à l'Hokage. Elle expose la situation fragile de Konoha, des objectifs d'enquête et la possibilité de découvrir des priorités nouvelles, notamment concernant Kyoko. Elle autorise le refus de la mission et privilégie leur retour vivant à un héroïsme inconsidéré. Elle déclare les Cartes informatives. [À l'aube d'un monde nouveau.](#rp-3441).
 
+#### La transmission à Eiko et la confiance politique
+
 Elle reconnaît les progrès médicaux et le Kijiton d'Eiko, puis lui explique que Konoha a besoin de dirigeants capables de comprendre les gens plutôt que de simples guerriers. Elle lui confie sa confiance et sa fierté, affirmant qu'elle a toujours pensé Eiko capable d'aller plus loin que Kyoko dans un autre domaine. Eiko, qui se croyait l'éternelle seconde, est bouleversée. Hegi souhaite la former pour épauler Nami et reconnaît les erreurs de sa génération. [La place de chacun](#rp-3467).
 
 Elle recommande d'étudier un objet avant de tirer des conclusions et demande à Shimazu des précisions sur Akiko et Kanashisa. Elle reconnaît les circonstances atténuantes des anciens Hokage mais souligne la régression liée à l'instabilité politique. Le dialogue avec Nami et Shimazu montre le poids des questions de confiance interne. [La réunion de la seconde chance](#rp-3474).
 
+#### Les révélations de Kaori et la rupture institutionnelle
+
 Elle interroge Kaori après la dissolution de l'ANBU. Les révélations sur les Kuromoku, la marque, le gouverneur, l'Okasan et les variations du chakra l'amènent à reconsidérer plusieurs dossiers. Elle organise un examen médical avec Eiko et demande les listes de ninjas envoyés dans les plaines de Hana. Elle aide ensuite Kaori à sortir de sa cellule pour prendre le soleil, reconnaît sa souffrance et lui promet de rencontrer l'Okasan. Elle demande si ses visions permettent de déterminer le rôle de Kyoko et si le destin peut être changé. Elle reconnaît une certaine admiration envers la Prêtresse, capable d'agir contre l'avis général, mais juge que celle-ci a instrumentalisé les Kitto. Face à l'autre mère, elle se demande si leurs filles ne sont pas le résultat de leurs erreurs et si le destin peut être changé. Elle admet avoir surestimé sa capacité à contrôler Nami et perdu des contacts et de l'influence. La transparence souhaitée par l'Hokage s'oppose à sa conception du secret. Elle envisage d'agir sans son accord et exige qu'Eiko soit tenue à l'écart de cette entreprise. Elle conçoit son action comme un dernier acte au service de l'avenir de Konoha, avant de laisser le flambeau à la génération suivante, plutôt qu'une revendication du pouvoir pour elle-même. Les propos de Kaori ne sont pas tous établis indépendamment. [Révélation et humanité](#rp-3558).
 
 Face aux nouvelles sur les créatures et à l'instabilité du chakra, elle juge Konoha incapable de survivre isolé. Elle propose d'abolir la république, de faire de Nami une souveraine et de négocier une alliance dynastique avec l'Empire Hattori. Elle accepte explicitement la perspective d'une annexion, à condition de préserver le contrôle local, les cultures des quatre clans et de voir Nami siéger auprès de l'héritier impérial. Elle oppose les ressources économiques des Rihatsu au manque d'effectifs militaires que seule une alliance avec Kumo lui paraît pouvoir compenser. Elle espère obtenir la paix et briser la pureté du sang impérial par une descendance Hattori-Kitto, tout en envisageant d'écarter les opposants. Elle présente ce compromis comme une alternative à une conquête, non comme une alliance entre partenaires dont l'égalité serait assurée. Les objections de Fumika, Kotaro et Nami montrent que le projet ne fait pas consensus. Il reste une proposition, pas une monarchie instaurée. [Un retour peu enthousiasmant...](#rp-3569).
+
+#### Le recours à la presse
 
 Hegi invite Kazuki et lui propose des documents secrets sur les exactions de Konoha, la Racine et la situation économique. Elle veut discréditer le conseil, valoriser Nami et faire pression pour son projet monarchique, en désignant Universa comme bouc émissaire et en protégeant les autres identités. Elle accepte même d'être publiquement présentée comme opposante à la dissolution de l'ANBU pour masquer son rôle. Kazuki accepte le marché, par intérêt journalistique et confiance personnelle. La narration reconnaît que le portrait des dônos égoïstes est globalement faux ; l'objectif est de produire une pression politique à partir de faits réels sélectionnés et d'un cadrage délibérément trompeur. La Kitto prévoit aussi la possibilité d'un futur rôle officiel de Kazuki entre gouvernement et population. La publication et ses effets restent à venir. [Une touche de journalisme](#rp-3580).
 

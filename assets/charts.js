@@ -18,7 +18,7 @@ function extraBars(title,items,max,caption){
  for(const item of items){const row=node('div',null,p);row.className='bar-row';node('span',item.label,row);const t=node('div',null,row);t.className='track';const b=node('i',null,t);b.style.width=(item.value/max*100)+'%';node('span',fmt(item.value)+(max===10?' / 10':''),row);if(item.detail){const sub=node('p',item.detail,row);sub.className='bar-description';}}
  node('small',caption,p);
 }
-extraBars('Importance narrative des relations',d.relationImportance?.map((o,j)=>({...o,detail:d.relationDetails[j]?.description})),10,'Importance dans la construction du personnage, non mesure de l’affection ou de la réciprocité.');
+extraBars('Importance narrative des relations',d.relationImportance?.map(o=>({...o,detail:d.relationDetails.find(r=>(r.name||r.target)===o.label)?.description})),10,'Importance dans la construction du personnage, non mesure de l’affection ou de la réciprocité.');
 const bars=panel('Notes narratives','scores');
 if(d.criteria.every(x=>valid(x.value))){const total=d.criteria.reduce((s,x)=>s+x.value,0);const overall=node('div',(Math.round(total/d.criteria.length*10)/10).toLocaleString('fr-FR',{minimumFractionDigits:1})+' / 10',bars);overall.className='chart-overall';node('small','Total : '+fmt(total)+' / '+(d.criteria.length*10),bars);}
 if(!d.criteria.some(x=>valid(x.value)))node('p','Aucune note renseignée.',bars);
@@ -49,12 +49,12 @@ function timeline(title,rows,eras,key){
  const first=rows[0].year,last=rows.at(-1).year;const X=y=>first===last?(left+right)/2:d.inlineVisuals?left+rows.findIndex(r=>r.year===y)/(rows.length-1)*(right-left):left+(y-first)/(last-first)*(right-left);const Y=v=>bottom-v/10*(bottom-top);
  for(let v=0;v<=10;v+=2){svg('line',{x1:left,y1:Y(v),x2:right,y2:Y(v),stroke:'#514d50'},s);text(s,left-8,Y(v)+4,String(v),{'text-anchor':'end'});}
  const step=Math.max(1,Math.ceil(rows.length/10));rows.forEach((r,j)=>{if(j%step===0||j===rows.length-1)text(s,X(r.year),bottom+18,label(r),{'text-anchor':'middle'});});
- for(const k of active){const color=palette[keys.indexOf(k)%palette.length];let prev=null;for(const r of rows){const v=r.values[k];if(!valid(v)){prev=null;continue;}const x=X(r.year),y=Y(v),carried=r.carried.includes(k);if(prev)svg('line',{x1:prev.x,y1:prev.y,x2:x,y2:y,stroke:color,'stroke-width':2.2,...(carried?{'stroke-dasharray':'5 4'}:{})},s);const c=svg('circle',{cx:x,cy:y,r:3.5,fill:carried?'#292a2e':color,stroke:color},s);const t=svg('title',{},c);t.textContent=k+' · '+(eraOnly?'ère '+r.era:'an '+r.year)+' : '+fmt(v)+(carried?' (reportée)':'');prev={x,y};}}
+ for(const k of active){const color=palette[keys.indexOf(k)%palette.length];let prev=null;for(const r of rows){const v=r.values[k];if(!valid(v)){prev=null;continue;}const x=X(r.year),y=Y(v),carried=r.carried.includes(k);if(prev)svg('line',{x1:prev.x,y1:prev.y,x2:x,y2:y,stroke:color,'stroke-width':2.2,...(carried?{'stroke-dasharray':'5 4'}:{})},s);const c=svg('circle',{cx:x,cy:y,r:3.5,fill:carried?'#292a2e':color,stroke:color},s);const t=svg('title',{},c);t.textContent=k+' · '+(eraOnly?'ère '+r.era+(Number.isInteger(r.historicalYear)?' (an '+r.historicalYear+(r.dateStatus==='probable'?', probable':'')+')':''):'an '+r.year)+' : '+fmt(v)+(carried?' (reportée)':'');prev={x,y};}}
  const legend=node('div',null,canvas);legend.className='legend';for(const k of active){const l=node('span',k,legend);l.style.setProperty('--series',palette[keys.indexOf(k)%palette.length]);}
- const details=node('details',null,canvas);node('summary','Données numériques',details);const wrap=node('div',null,details);wrap.className='table-wrap';const table=node('table',null,wrap),head=node('tr',null,node('thead',null,table));node('th',eraOnly?'Ère':'An',head);for(const k of active)node('th',k,head);const body=node('tbody',null,table);for(const r of rows){const tr=node('tr',null,body);node('td',label(r),tr);for(const k of active)node('td',fmt(r.values[k])+(r.carried.includes(k)?' *':''),tr);}
+ const details=node('details',null,canvas);node('summary','Données numériques',details);const wrap=node('div',null,details);wrap.className='table-wrap';const table=node('table',null,wrap),head=node('tr',null,node('thead',null,table));node('th',eraOnly?'Ère':'An',head);for(const k of active)node('th',k,head);const body=node('tbody',null,table);for(const r of rows){const tr=node('tr',null,body);node('td',label(r)+(eraOnly&&Number.isInteger(r.historicalYear)?' · an '+r.historicalYear+(r.dateStatus==='probable'?' (probable)':''):''),tr);for(const k of active)node('td',fmt(r.values[k])+(r.carried.includes(k)?' *':''),tr);}
  };sel.addEventListener('change',draw);draw();node('small',eraOnly?'Estimations interprétatives sur 10 · Ères successives, non proportionnelles au temps.':d.inlineVisuals?'Estimations interprétatives sur 10 · Années observées (≈ : année probable).':'Point creux et segment discontinu : valeur reportée. * : convention graphique, non observation narrative.',p);
  }
- if(eras.length){node('h4','Ères et phases complémentaires',p);const l=node('ul',null,p);for(const e of eras)node('li',e.era+' : '+Object.entries(e.values).map(([k,v])=>k+' '+fmt(v)).join(' · '),l);}
+ if(eras.length){node('h4','Ères et phases complémentaires',p);const l=node('ul',null,p);for(const e of eras)node('li',e.era+(Number.isInteger(e.historicalYear)?' · an '+e.historicalYear+(e.dateStatus==='probable'?' (probable)':''):'')+' : '+Object.entries(e.values).map(([k,v])=>k+' '+fmt(v)).join(' · '),l);}
 }
 const pick=(rows,keys)=>rows.map(r=>({...r,values:Object.fromEntries(keys.filter(k=>k in r.values).map(k=>[k,r.values[k]]))}));
 if(d.inlineVisuals){
@@ -63,6 +63,7 @@ if(d.inlineVisuals){
  timeline('Évolution psychologique',d.psychologyObserved,d.eras.psychology,'psychology');
  timeline('Valeurs fondamentales',pick(d.ideologyObserved,d.axes.slice(0,4)),pick(d.eras.ideology,d.axes.slice(0,4)),'ideology-values');
  timeline('Méthodes et ambitions',pick(d.ideologyObserved,d.axes.slice(4)),pick(d.eras.ideology,d.axes.slice(4)),'ideology-methods');
+ if(document.querySelector('[data-viz="relations"]'))timeline('Évolution des relations',d.relations.filter(r=>!r.carried?.length),d.eras.relations,'relations');
 }else{
  timeline('Évolution idéologique',d.ideology,d.eras.ideology,'ideology');
  timeline('Évolution psychologique',d.psychology,d.eras.psychology,'psychology');

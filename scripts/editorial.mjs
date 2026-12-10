@@ -36,9 +36,17 @@ export function renderEditorial(html,p,chars){
  }
  function network(){
   const nodes=p.r.network||[];if(!nodes.length)return '';
-  const c=[310,315];
-  const inner=nodes.map(o=>'<line x1="'+c[0]+'" y1="'+c[1]+'" x2="'+o.x+'" y2="'+o.y+'" stroke="'+(color[o.category]||'#b49d86')+'" stroke-width="3" opacity=".7"/>').join('')+'<circle cx="310" cy="315" r="63" fill="#43364a" stroke="#bda0d3" stroke-width="2"/>'+svgText(310,310,p.name.split(' ')[0],'font-weight="600"')+svgText(310,332,p.name.split(' ').slice(1).join(' '),'font-weight="600"')+nodes.map(o=>{const b=box(o.x,o.y,132,46,[o.label],color[o.category]||'#b49d86');return chars.some(c=>c.id===o.target)?'<a href="/personnages/'+h(o.target)+'/">'+b+'</a>':b;}).join('');
-  return '<figure class="editorial-diagram">'+svg(inner,'0 0 620 610','Cartographie des relations')+'<figcaption class="legend">'+Object.entries(color).map(([k,v])=>'<span style="--series:'+v+'">'+h(k)+'</span>').join('')+'</figcaption></figure>';
+  // Retain editorial labels and categories; use a collision-free, symmetric layout.
+  // The older coordinates were hand-authored on inconsistent canvases.
+  const W=720,boxW=218,boxH=54,gap=20,rows=Math.ceil(nodes.length/2),H=Math.max(300,rows*(boxH+gap)+44),c=[W/2,H/2];
+  const cats=[...new Set(nodes.map(o=>o.category).filter(Boolean))],fallback=['#84b2ed','#8ec99b','#e6a079','#c4a0d8','#e68d8a','#7bc6bd','#e0c46e','#c7b8a7'];
+  const colors=Object.fromEntries(cats.map((k,j)=>[k,color[k]||fallback[j%fallback.length]]));
+  const split=(s,max=23)=>String(s??'').split(/\s+/).reduce((a,w)=>{if(!a.length||a.at(-1).length+w.length+1>max)a.push(w);else a[a.length-1]+=' '+w;return a;},[]);
+  const laid=nodes.map((o,j)=>({...o,x:j%2?W-128:128,y:22+boxH/2+Math.floor(j/2)*(boxH+gap)}));
+  const lines=laid.map(o=>'<line x1="'+c[0]+'" y1="'+c[1]+'" x2="'+o.x+'" y2="'+o.y+'" stroke="'+(colors[o.category]||'#b49d86')+'" stroke-width="2" opacity=".65"/>').join('');
+  const central='<rect x="'+(c[0]-99)+'" y="'+(c[1]-43)+'" width="198" height="86" rx="18" fill="#43364a" stroke="#bda0d3" stroke-width="2"/>'+split(p.name,21).map((t,j,a)=>svgText(c[0],c[1]+(j-(a.length-1)/2)*20+5,t,'font-size="15" font-weight="600"')).join('');
+  const boxes=laid.map(o=>{const words=split(o.label||o.target);const markup=box(o.x,o.y,boxW,boxH,words,colors[o.category]||'#b49d86');return chars.some(c=>c.id===o.target)?'<a href="/personnages/'+h(o.target)+'/">'+markup+'</a>':markup;}).join('');
+  return '<figure class="editorial-diagram">'+svg(lines+central+boxes,'0 0 '+W+' '+H,'Cartographie des relations')+'<figcaption class="legend">'+cats.map(k=>'<span style="--series:'+colors[k]+'">'+h(k)+'</span>').join('')+'</figcaption></figure>';
  }
  function eras(){if(!p.n.eras?.length)return '';return '<div class="era-timeline">'+(p.n.eras||[]).map(e=>'<div class="era-card"><span class="era-number">'+h(e.id)+'</span><div><span class="era-period">'+h(e.period)+(Number.isInteger(e.rps)?' · '+h(e.rps)+' RPs':'')+'</span><strong>'+h(e.label)+'</strong><p>'+h(e.description)+'</p></div></div>').join('')+'</div>';}
  return html.replace(/<div data-viz="([a-z-]+)"><\/div>/g,(m,id)=>id==='eras'?eras():id==='network'?network():p.n.diagrams?.[id]?diagram(id):m);

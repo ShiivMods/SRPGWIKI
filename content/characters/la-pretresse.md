@@ -12,11 +12,15 @@ Sa longévité pluriséculaire, son pouvoir de transmettre des visions et son di
 
 Vers les ans -14 à -13. Conseil, médiation et libre arbitre au sein de Konoha ; la sécurité des Kitto reste une limite à son engagement.
 
+#### Conseiller les Hokage
+
 Au retour du temple du Feu, la Prêtresse reçoit secrètement le Hokage Chikara Yasuo dans sa demeure modeste. Elle refuse explicitement de diriger le village et se définit comme une conseillère. Elle soutient son projet diplomatique tout en lui rappelant les difficultés d'une retraite depuis Kiri et l'importance de consulter le second Hokage. La simplicité de son logement et son refus de s'enrichir de sa popularité constituent le premier portrait de son autorité. [Entrevue nocturne](#rp-61).
 
 Elle rencontre Chikara Tetsu, endeuillé, et l'invite à distinguer colère et haine. Elle refuse de juger seule Gekido pour la mort de son frère et avertit que les Kitto quitteront le village si une guerre menace les leurs. D'un geste, elle fait voir à Tetsu des enfants Uzumaki et Chikara vivant sans discrimination. Elle insiste sur sa liberté de choisir l'avenir plutôt que de transmettre la haine. [Pardonner](#rp-194).
 
 Gekido vient lui confier la manifestation du démon qui a pris le contrôle de son corps. Elle s'enquiert des circonstances, des influences exercées sur ses choix et des conséquences de la mort d'un Chikara. Elle estime qu'une détention aurait été préférable à une exécution précipitée, mais soutient l'annonce publique et promet d'aider à éviter une crise. Elle lui rappelle qu'il gouverne les trois clans, s'inquiète de la disparition de Yasuo et évoque le passé de trafic d'Uzumaki par les Hattori. Elle recommande la prudence face à leurs émissaires, sans transformer ses soupçons en preuves. Sa fidélité au village reste conditionnée à la protection des Kitto. [J'ignore mon destin](#rp-157).
+
+#### Transmettre une autre conception de la force
 
 Devant l'épée bénite par les dieux, elle accueille Uzumaki Shimazu et l'encourage à ne plus dissimuler ses inquiétudes. Konoha est présenté comme une nouvelle famille et Shimazu comme le seul maître de son parcours. Elle lui conseille de protéger sa sœur autrement que par la force. Cette scène montre une forme d'accompagnement fondée sur l'autonomie, très différente de ses interventions tardives. [Retrouver sa place](#rp-350).
 
@@ -24,7 +28,11 @@ Devant l'épée bénite par les dieux, elle accueille Uzumaki Shimazu et l'encou
 
 Vers l'an -7. Rupture avec Konoha, mobilisation des Kirijins et lutte contre le Prince Kenketsu. La promesse de paix s'accompagne de pertes volontairement acceptées.
 
+#### La coalition contre le Prince
+
 Déçue par Yasuo et Gekido, elle abandonne son rôle auprès de Konoha et affirme avoir organisé le départ des Kitto pour briser les cycles historiques. Devant les Kirijins, elle apparaît protégée par une barrière et dans une zone où les pouvoirs héréditaires ne fonctionnent plus. Elle parle directement dans les esprits et partage une vision de Gaikotsu Faust affrontant un Kenketsu pour ramener sa femme. Elle sollicite les Gaikotsu et Kaguya pour abattre le Prince Kenketsu, tout en récusant publiquement l'extermination d'un peuple pour ses gènes. Elle reconnaît chez un jeune Gaikotsu une filiation mêlée au sang Kenketsu et dissimule ce constat à l'assemblée. Elle révèle son corps marqué de blessures et de morsures pour signifier une haine partagée ; son apparence (cheveux noirs et blancs, un œil rouge, autre fermé) est explicitement incertaine. Elle promet des pertes minimes et annonce le concours d'un utilisateur du Hikariton et des Kitto. Elle considère aussi les Hattori comme responsables de nombreux maux et les place dans son collimateur. Son alliance ultérieure avec Shizuka ne signifie donc pas une adhésion originelle à la suprématie Hattori. La narration évoque la présence de son ancien amant et identifie la famille du Prince, notamment à travers Hatsuharu, comme sa faiblesse. Sa disparition dans les flammes laisse incertaine la nature physique de sa présence. [Les 3 lacs d'émeraude](#rp-1277).
+
+#### La confrontation et ses conséquences
 
 La Prêtresse laisse les Kirijins subir de lourdes pertes avant d'ordonner aux Kitto d'annuler les pouvoirs claniques des Kenketsu. La narration présente cette attente comme un choix conscient. Après le sacrifice de Kitto Masao, elle reçoit Kitai, porteur du Prince réduit à une sphère noire. La possibilité qu'un Gaikotsu associe les deux héritages la bouleverse ; elle pleure en prononçant Faust. Le Prince affirme qu'elle ne peut tuer quiconque et qu'elle est difficile à tuer, sans que ce témoignage établisse les limites exactes de ses pouvoirs. L'échange contient l'appellation « Kamiyonanayo », vraisemblablement adressée à la Prêtresse par le Prince, malgré des incohérences d'attribution des portraits de dialogue ; son statut de nom véritable reste à confirmer. La narration évoque des siècles de tentatives pour acheter son ancien amant, en présence du Prince réduit à une sphère : ce rapprochement est un indice fort, pas une identification entièrement certaine. Elle laisse Kitai choisir. Elle annonce ensuite à Genichi que le Kenketsu n'est plus, propose aux survivants une délivrance de leur faim par un jeune Gaikotsu et projette une vision d'immortalité pacifique. Un Kitto refuse cette promesse et veut revenir à Konoha ; plusieurs quittent la cause, seul son garde personnel choisit de la suivre parmi ceux décrits. Shizuka, sceptique, conserve son alliance par intérêt politique. Le destin définitif du Prince n'est pas établi par cette seule scène. Sa mort est cependant affirmée ultérieurement, en l'an 0, par la narration de 3473 et les deux protagonistes de 3560 ; les circonstances précises de cette mort demeurent inconnues. [Une bataille en approche](#rp-1382).
 
@@ -32,13 +40,19 @@ La Prêtresse laisse les Kirijins subir de lourdes pertes avant d'ordonner aux K
 
 Vers les ans -5 à -4. Alliance avec Shizuka, influence sur les esprits et recrutement de relais. L'attirance envers l'Impératrice complique une relation instrumentale.
 
+#### S'insérer dans la cour impériale
+
 À la cour, elle reconnaît le tanuki Tiny accompagnant Hattori Rin et évoque son énergie spirituelle. La narration indique qu'elle use de sa connaissance des peuples pour gagner les bonnes grâces des Hattori. Gareki se méfie d'elle, tandis que Rin réprimande Tiny. La scène montre son insertion dans l'entourage familial de Shizuka, sans établir un lien affectif profond avec Rin. [Le retour d'un Prince](#rp-2199).
 
 Dans les couloirs du ministère, elle croise Miwaku Nobuhisa et demande à le rencontrer ultérieurement, sans attendre sa réponse. Elle rejoint ensuite le bureau de l'Impératrice. Cette intervention brève annonce une intention de contact, non une mission accomplie ; l'indication hors RP précise qu'elle n'a pas d'incidence immédiate. [Rapport Impérial](#rp-2226).
 
+#### Influence politique et manifestations spirituelles
+
 Lors d'une audience de Miwaku Raiko auprès de Shizuka, elle questionne ses véritables ambitions puis annonce mentalement à Hattori Nori une inversion de ses perceptions des hommes et des femmes. Elle demande de se charger de ce Hattori et estime que la faculté de Raiko à influencer les foules pourrait servir l'Empire, sans s'intéresser à lui comme individu. Elle conditionne une entente à sa capacité à reprendre le contrôle des siens. Cette scène expose l'intrusion mentale et l'instrumentalisation politique ; la durée et les effets précis de l'altération ne sont pas établis par la seule déclaration. [Une audience en urgence](#rp-2270).
 
 Kitto Uzume perçoit une voix qui lui demande de trouver sa place à Konoha et de préparer la paix prochaine. Elle interprète son coma comme un destin, exige la disposition au sacrifice pour accéder au monde doré et lui annonce une arme, suivie d'une douleur oculaire. L'indication hors RP précise qu'il est impossible de déterminer si la Prêtresse lui parle réellement : la scène atteste une expérience vécue par Uzume, pas une intervention physique certaine ni une technique nommée. [Un Homme s'éveille](#rp-2330).
+
+#### L'intimité de Shizuka et les relais du projet
 
 Face aux soupçons de Shizuka, elle raconte une enfance de travail forcé, de violences et de rencontre avec un être lumineux qu'elle admire comme un dieu. Son intériorité révèle sa crainte d'avoir trahi les siens en conservant le Prince en vie, sa peur de la mort et une attirance envers Shizuka, dans laquelle elle reconnaît sa propre jeunesse. Elle la considère néanmoins comme un instrument de son projet et refuse de renier son maître. Elle promet d'écarter Masashi en exploitant une menace contre la famille impériale. Dans le récit de Shizuka, la scène se déroule dans sa chambre matrimoniale et comporte des gestes intimes. Elle qualifie la Prêtresse d'ancienne ennemie devenue sa plus fidèle confidente, mais déplore de se sentir utilisée et seule. Elle affirme que son esprit reste fermé aux manipulations, doute de la sincérité du récit, puis accepte d'écarter Masashi tout en refusant de le mettre en danger. Leurs objectifs convergent sur la paix, mais Shizuka entend l'obtenir sous une bannière Hattori. La tendresse attestée ne permet pas de définir une relation amoureuse réciproque officielle. [Accusation aux chandelles](#rp-2698).
 
@@ -48,9 +62,15 @@ Une figure de Hattori apparaît devant Miwaku Genichi, lui annonce qu'il constit
 
 An 0. Kazuko reçoit une mission spirituelle ; le circuit énergétique est modifié et la guerre sert un projet de résurrection. La Prêtresse doute mais continue.
 
+#### La mission confiée à Kazuko
+
 Un corbeau transmet mentalement à Kazuko un appel au secours de la lumière. Au sanctuaire impérial, la Prêtresse la désigne comme élue et affirme partager une capacité avec les Miwaku depuis l'origine du clan. Elle évoque ses sœurs, le Créateur ou Dieu du Feu et de la Lumière, son emprisonnement attribué aux Kenketsu et l'affaiblissement de l'énergie mondiale. Les vitraux, la chaleur et les visions donnent corps à son discours. Elle désigne les Kitto et Miwaku comme visionnaires, invite Kazuko à dépasser ses attaches et à gagner les ruines dorées du désert, au Temple de la Lumière, inaccessible à elle seule. Son intériorité indique qu'elle est prête à voir Kazuko sacrifier sa vie et qu'elle a déjà manipulé de nombreux individus. Elle considère les attaches de Kazuko comme un obstacle à sa prise de contrôle, et affirme que Shizuka, infectée, ne pourra durablement représenter le Dieu de la Lumière. Le Dieu d'or n'accepterait pas une Kenketsu selon sa croyance. La transmission à Kazuko est donc également une substitution de relais spirituel. La narration affirme à ce stade que le Prince est mort. Kazuko adhère à l'espoir proposé, sans connaître toutes ses intentions. [Corbeau de destinée: Appel de la lumière](#rp-3473).
 
+#### La fin de l'immortalité de Shizuka
+
 Shizuka est confrontée à sa fin prochaine. Shizuka crache du sang mêlé de cendres et comprend que la mort du Prince met fin à son immortalité. Elle regrette ses sacrifices et l'état de sa famille ; la Prêtresse lui promet que ceux-ci ne seront pas inutiles, tout en reconnaissant intérieurement ses propres tromperies. La mort du Prince est ici explicitement tenue pour acquise par les deux femmes. Ses visions récurrentes de sa propre fin et ses doutes fragilisent sa certitude. Elle poursuit pourtant son plan parce que le mal déjà causé lui paraît impossible à justifier autrement que par le retour de son seigneur. Les goules se répandent et la récolte est déjà engagée. Cette scène rend explicite le coût moral irrécupérable qui enferme le personnage dans sa cause. [Dépit et abdication](#rp-3560).
+
+#### La circulation énergétique et la bataille
 
 À la veille de la bataille, elle considère la victoire militaire comme secondaire : la résurrection est déjà entamée. Elle constate une transformation du territoire différente des plans initiaux, mais une circulation énergétique satisfaisante. Le déplacement du circuit appauvrit Konoha en chakra et active Kumo ; l'énergie lumineuse de Genichi a économisé trois années d'accumulation grâce à l'intervention du gouverneur. Les civils vulnérables et fortunés sont cachés, Chizue doit survivre, Shizuka livre sa dernière bataille. La Prêtresse n'est pas maîtresse de tous les effets du processus. [L'Armée Kumojin](#rp-3571).
 

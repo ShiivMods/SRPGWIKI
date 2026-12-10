@@ -440,3 +440,22 @@ test('sur mobile les nouveautés précèdent l’introduction, sans modifier la 
  assert.match(mobile,/\.home-layout>\.intro\{grid-area:intro;/);
  assert.match(mobile,/\.home-layout>\.home-news\{grid-area:news;margin:0;/);
 });
+
+
+test('la cartographie conserve ses catégories et ne superpose pas les nœuds',()=>{
+ const p={name:'Kitto Hegi',n:{},r:{network:Array.from({length:12},(_,i)=>({target:'p'+i,label:'Nom de personnage '+i,category:i%2?'Famille':'Institutions',x:310,y:315}))}};
+ const html=renderEditorial('<div data-viz="network"></div>',p,[]);
+ assert.match(html,/viewBox="0 0 720 488"/);assert.match(html,/Famille/);assert.match(html,/Institutions/);
+ assert.doesNotMatch(html,/undefined|NaN/);
+ const rects=[...html.matchAll(/<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"/g)].map(m=>m.slice(1).map(Number));
+ assert.equal(rects.length,13);
+ for(let i=0;i<rects.length;i++)for(let j=i+1;j<rects.length;j++){const [x,y,w,h]=rects[i],[a,b,c,d]=rects[j];assert.ok(x+w<=a||a+c<=x||y+h<=b||b+d<=y,'superposition de nœuds');}
+});
+test('les notes de travail des références ne sont pas publiées',()=>{
+ assert.doesNotMatch(referenceDate({year:0,era:'IV',dateNote:'Âge FB, export JSON',indexYear:-15}),/FB|JSON|Index/);
+});
+test('les biographies restructurées conservent leurs sous-chapitres thématiques',()=>{
+ for(const id of ["hattori-takai","la-pretresse","miwaku-kagero","kitto-hegi","chikara-sora","hattori-chizue","kirishitan-fumika","miwaku-genichi","miwaku-law","shinayaka-ayaki"]){
+ const src=readFileSync(new URL('../content/characters/'+id+'.md',import.meta.url),'utf8');const bio=src.split(/^## Biographie\s*$/m)[1].split(/^## /m)[0];assert.match(bio,/^#### /m,id);
+ }
+});

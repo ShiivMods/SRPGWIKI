@@ -10,6 +10,10 @@ Son projet d'unification du Yuukan sous l'Empire Hattori naît du désir de réd
 
 ### I. Apprendre à devenir une ombre
 
+L'enfant isolé développe auprès des Hattori les aptitudes qui feront de lui un agent de l'ombre.
+
+#### L'enfance et la surveillance du tournoi
+
 Enfance et formation, vers l'an -13. Enfant élevé à l'écart de ses semblables, Genichi rencontre Shizuka dans un parc lors d'une rare permission de sortir. Il lui confie son prénom mais refuse de retirer son masque, même pour la princesse : le secret relève d'un ordre qu'il ne conçoit pas pouvoir transgresser. Leur jeu et sa peur d'être grondé lorsqu'elle pleure révèlent un enfant derrière l'identité d'assassin. L'âge FB négatif affiché par le forum ne permet pas de dater précisément cette scène. [Rencontre entre petits bouts](#rp-648)
 
 Masashi lui confie la surveillance discrète de l'équipe du tournoi, particulièrement de Gareki. Repris pour être parti sans en avoir reçu l'autorisation, Genichi renouvelle son serment d'obéissance. L'utilité pour le Raikage est déjà son principal critère de réussite. [Mission périeuse](#rp-472)
@@ -18,9 +22,13 @@ Il suit le groupe à distance et s'impose un voyage solitaire, fait de privation
 
 Témoin caché de la confrontation entre Gareki, Hidemi et Buichi, il évalue leurs réactions sans intervenir précipitamment. Lorsque Gareki repart, il choisit de suivre Buichi et son compagnon vers le tournoi, estimant son compatriote capable de se défendre. Le renseignement prime sur l'affrontement. [DTC - Entre Kumojins](#rp-460)
 
+#### Les enseignements de Chihiro et Hidemi
+
 L'Okasan Chihiro, qu'il appelle Mère sans parenté biologique, lui transmet l'histoire des clans et la valeur du savoir. Elle l'invite à distinguer le jugement personnel de l'obéissance. Il souhaite pourtant devenir un assassin et une arme politique, craint de perdre ce statut s'il pense par lui-même et avoue ne se sentir vivant qu'en mission. Il aspire au caméléon capable de s'adapter à tout et reconnaît le vide de sa vie hors service. Cette discussion fonde une contradiction qui persiste jusqu'au désert : les relations qu'il écarte comme des fardeaux sont aussi celles qui peuvent lui donner une raison de vivre. [Transmission du savoir](#rp-474)
 
 Hidemi et l'Okasan lui font découvrir les possibilités du polymorphisme Miwaku et du contrôle des bandelettes. Il comprend l'intérêt de l'imitation pour infiltrer l'ennemi, mais aussi la difficulté de reproduire une personne sans perdre son propre sens de l'identité. Ses premiers essais de manipulation des feuilles sont maladroits avant de gagner en finesse. Sa fierté clanique se construit autour de l'utilité militaire plutôt que du rang social. [Une étrange spécialité](#rp-495)
+
+#### Le renseignement et la progression technique
 
 Il rend compte à Hidemi de la présence de Buichi, de son compagnon et de vampires dans les gradins. Il observe le combat et mémorise les visages utiles à la mission. Sa méthode de conservation des souvenirs, des sculptures en terre gardées dans une pièce fermée, transforme le renseignement en archive personnelle. [TDC - Okami VS Qazea](#rp-452)
 
@@ -32,6 +40,10 @@ Il demande à Hidemi comment développer plusieurs affinités, considérant leur
 
 ### II. Le meurtre de Yuna et la naissance du Cafard
 
+La perte de Chihiro et le meurtre de Yuna provoquent une crise qui se prolonge dans les alliances et la maladie.
+
+#### Les dernières leçons de l'Okasan
+
 Vers l'an -12. Lors de leur nouvelle entrevue, l'Okasan lui demande de mieux comprendre ses émotions et sa place. Il lui offre d'abréger ses souffrances, pensant agir avec compassion ; elle l'invite à distinguer ses propres sentiments de ceux d'autrui. Il quitte la discussion troublé, avec l'intention de poursuivre ses recherches. La scène n'établit pas qu'il tue l'Okasan. [Deux partis. Une discussion](#rp-517)
 
 Il assiste en retrait à l'évaluation de jeunes genins par Hidemi et se montre peu convaincu par la relève. L'observation du niveau des autres confirme sa tendance à juger chacun selon son aptitude à servir. [Sélection Chuunin](#rp-544)
@@ -39,6 +51,8 @@ Il assiste en retrait à l'évaluation de jeunes genins par Hidemi et se montre 
 Il accompagne Hidemi lors d'une entrevue avec Korishou, restant assez loin pour demeurer invisible et assez près pour intervenir. Il n'accorde aucune confiance automatique au prisonnier au motif qu'il est Miwaku. [Le prisonnier et l'ombre](#rp-555)
 
 Aux funérailles de l'Okasan, il accomplit le devoir coutumier et s'éclipse sans faire de démonstration de deuil. Il repense pourtant à son offre de mettre fin à ses souffrances et à la larme qu'il avait vue. Le calme extérieur ne clôt pas ses interrogations. [Cérémonie d'adieu](#rp-562)
+
+#### Raiko, Yuna et la responsabilité du meurtre
 
 En quête de réponses après la mort de Chihiro, il rejoint Raiko. Il préfère devenir la pièce maîtresse d'un chef plutôt que défendre la position collective de son clan. Raiko lui propose une lecture de la peur et des ténèbres qui flatte cette disposition. Genichi accepte de lui rendre service : une fidélité parallèle, extérieure à sa hiérarchie, commence à se former. [Rencontre de deux Miwaku](#rp-573)
 
@@ -48,6 +62,8 @@ Hidemi vient le confronter au sujet de Yuna. Genichi avoue le meurtre, le plaisi
 
 À genoux devant Masashi, il reconnaît sa faute et accepte d'avance la mort. Sur demande de Hidemi, il révèle le Shoumetsu et son affinité lumineuse, y compris une limite de la disparition du corps. Masashi lui épargne la vie, l'oblige à se racheter et l'intègre à une équipe secrète. Genichi comprend cette décision comme une dette dont il ne peut se libérer ; la faute se transforme en dépendance accrue à Kumo. [Jugement pour meurtre](#rp-645)
 
+#### Reiko, Usagi et Saru
+
 Au restaurant, il invite Hattori Reiko à partager sa table et dévoile son nom, mais pas ses fonctions. Leur discussion sur les Hattori, les combats et le respect mutuel ouvre une relation distincte de la hiérarchie. Ils conviennent de se revoir. [Une table ! Je veux une table !](#rp-649)
 
 Conduit à l'organisation souterraine, il rencontre Usagi et Red Monkey, surnommé Saru, dont la sensibilité à la lumière devient un enjeu d'expérimentation et d'entraînement. Le Cafard, Gokiburi, découvre aussi la nature de son mal : la purification excessive de son chakra détruit progressivement son organisme. Il cherche comment conserver la puissance sans mourir ; la transformation en vampire est envisagée comme hypothèse et non comme guérison acquise. Le groupe lui offre un espace où son étrangeté n'est plus solitaire. [Sous-sol lugubre](#rp-652)
@@ -56,11 +72,15 @@ Reiko lui montre son organisation de combats et ils discutent du consentement de
 
 Avec Usagi et Saru, il participe à la mission contre Shinayaka Choichiro. Il coordonne ses attaques avec le vampire, au prix de blessures et d'une aggravation de ses taches. La mise à mort du vieil homme trouble Saru ; Genichi, lui, la justifie d'abord par l'ordre reçu. Le succès opérationnel ne signifie donc pas que tous partagent la même conception du devoir. [Equipe spéciale en action](#rp-672)
 
+#### La maladie et la recherche de survie
+
 Hidemi apprend l'état de sa maladie : plus son chakra devient pur et plus son organisme souffre, notamment lorsqu'il l'utilise. Genichi s'interroge sur ce qu'il transmettrait s'il mourait et demande s'il n'est qu'un pion même à ses yeux. Il réaffirme néanmoins son souhait d'être utile à Kumo jusqu'au bout. Cette conversation révèle simultanément sa peur de disparaître et son besoin d'une fonction. [Séjour à l'hôpital](#rp-700)
 
 Il tire les leçons du combat précédent et propose à Saru d'apprendre à agir en symbiose. Il accepte l'entraînement prévu par Usagi et l'idée de tenter ultérieurement une transformation vampirique, malgré l'incertitude. Il veut enseigner au Singe sans gaspiller le chakra dont dépend sa durée de vie. [Dans la pénombre](#rp-699)
 
 Hattori Kazuna, sous son masque rouge, le sollicite alors qu'il est hospitalisé. La promesse d'éternité l'intéresse mais il demande une garantie préalable de survie et refuse d'ouvrir la boîte déposée devant lui. Sa curiosité ne se transforme pas ici en allégeance aux Masques rouges. [Personne n'est à l'abri](#rp-728)
+
+#### La confiance et les expériences
 
 Il confie sa maladie à Reiko et envisage les ressources que sa fortune pourrait mobiliser. Il révèle son visage à cet ami et lui parle de la mort ainsi que des sculptures qu'il conserve. Son souhait qu'une personne connaisse son visage après sa disparition montre une aspiration à être reconnu comme individu, au-delà de son rôle secret. [Un ami fortuné](#rp-671)
 
@@ -72,11 +92,17 @@ Il sollicite Saru pour essayer de survivre à la maladie, qui couvre déjà une 
 
 ### III. L'arme accomplie et la transmission du masque
 
+Ses progrès militaires s'accompagnent de missions de renseignement et de la transmission de ses méthodes à d'autres agents.
+
+#### Les combats et la relation avec Saru
+
 Vers les ans -9 à -8. Genichi retrouve Reiko et constate que les taches ne progressent plus, même lorsqu'il pousse son chakra très loin. Il en conclut à tort qu'il n'a jamais été atteint de la maladie du chakra ; dans le désert il reconnaîtra qu'Usagi avait seulement ralenti sa progression, tandis que ses organes étaient atteints et que l'usage du ninjutsu lui causait une douleur extrême. Reiko l'encourage à vivre en dehors des missions. Il reconnaît la pauvreté de sa vie sociale et sa dette envers ceux qui lui ont épargné la mort, tout en réaffirmant son désir de servir. [Erreur de diagnostic](#rp-861)
 
 Le duel d'entraînement avec Saru met en évidence leurs progrès respectifs et les dangers de la lumière. Genichi arrête avant de mettre son ami en danger, le félicite et lui parle de leur éducation différente. Le dialogue de Red fait aussi intervenir Kitaï : cette voix ne doit pas être confondue avec les paroles consciemment assumées par Genichi. [Un singe et un Cafard](#rp-959)
 
 Il revient couvert de sang et raconte à Saru le massacre des Kirijins, y compris de très jeunes combattants. Le plaisir du combat cohabite avec une réflexion sur la différence entre les victimes et Gochiro, cible de la haine de Red. Il ne présente pas alors la mort de ces enfants comme un motif de rupture avec Kumo. [La guerre est fini](#rp-1339)
+
+#### La proximité avec Hidemi et les missions du clan
 
 Il retrouve Hidemi pour une nouvelle mission et attribue son ascension à la décision d'une Hattori de former un Miwaku. Leur familiarité contraste avec le respect formel qu'il conserve envers ses ordres. [Départ en mission](#rp-832)
 
@@ -88,6 +114,8 @@ Il revient à Kumo avec Chizue, puis suit les indications d'Hidemi pour la condu
 
 Il remet Chizue à Masashi et rapporte la rencontre avec Borodari. Le Raikage lui confie ensuite l'enquête sur les hommes à la peau sombre signalés près de Suna et lui demande de constituer un duo discret. Genichi accepte les restrictions de contact et de combat. [Le retour d'une fille](#rp-930)
 
+#### L'enquête avec Kokujo
+
 Il choisit Hattori Kokujo pour l'enquête et lui explique les rumeurs concordant avec une ancienne vision Miwaku. Il impose la discrétion, la collecte d'informations et l'interdiction d'affrontement sauf nécessité extrême. [Prépares toi... Nous partons](#rp-943)
 
 Sur la route, il expose son expérience de l'extérieur, interroge Kokujo sur ses compétences et choisit un itinéraire exigeant mais adapté à la mission. Il prend le rôle de chef et de formateur de terrain. [Le départ](#rp-952)
@@ -97,6 +125,8 @@ Le duo établit un campement, chasse et répartit les tâches. Genichi insiste s
 Il interroge des commerçants sur les justiciers qui s'attaquent aux bandits et constate que des civils peuvent se passer des villages militaires. Il y voit un danger pour la place sociale de Kumo et discute avec Kokujo des divisions claniques. [Des Kumojin à Suna](#rp-961)
 
 La présence de Kirishitan Risako et l'imprudence de son partenaire l'amènent à improviser. Il endosse le rôle de Noriko, une enfant égarée, afin d'entrer dans le lieu recherché pendant que Kokujo reste caché. [Des Kumojin en terre inconnue](#rp-975)
+
+#### L'infiltration et ses conséquences
 
 Sous les traits de Noriko, il obtient des informations de Risako en exploitant sa bienveillance. Il la neutralise, la rend aveugle et la marque avant de partir, sans la tuer. Sa couverture démontre la puissance du polymorphisme et la violence à laquelle il consent pour préserver le renseignement. [Un ennemi sous bonne couverture](#rp-984)
 
@@ -110,6 +140,8 @@ Ils rentrent épuisés après environ deux semaines de mission. Genichi rappelle
 
 Il confirme à Masashi l'existence du peuple aperçu près du désert et les informations recueillies sur ses activités. Il refuse la gloire et demande seulement à continuer de servir. Le Raikage lui offre une autre mission à proximité de Konoha, qu'il accueille avec enthousiasme. [Rapport d'une mission top-secrète](#rp-1000)
 
+#### La mission secrète vers Konoha
+
 Il se présente au Raikage avant son départ et découvre que Masashi compte agir comme son ombre. Il estime ne pas mériter une telle protection, mais se soumet à la décision et part en mission. [Prêt pour la grande aventure](#rp-1045)
 
 Il quitte Kumo officiellement pour la mission approuvée par Masashi et envisage le risque de ne jamais revenir. La contemplation du soleil et de la lune donne une dimension introspective à ce départ. [En route pour un nouveau visage](#rp-1062)
@@ -120,11 +152,17 @@ Il traverse les plaines de Kusa en chassant et en évitant les regards. La trans
 
 Il se présente sous les traits de Kaguya Isao, prétendu survivant de la guerre de Kiri, à la recherche d'un refuge. Il use de son don Miwaku pour faire de l'identité de l'ennemi un instrument d'infiltration. Le sujet n'établit pas à lui seul l'acceptation définitive de sa couverture. [Un Kumojin sous bonne couverture](#rp-1165)
 
+#### La formation de Soshi
+
 Chargé par Usagi de former la Caméléon, Soshi, il lui impose une pédagogie brutale faite de corrections physiques, d'humiliation et d'exercices destinés à lui apprendre à résister. Il lui retire le droit de décider des conditions de son entraînement et prétend détruire pour reconstruire. Ses explications sur les erreurs de défense sont réelles, mais ne justifient pas la violence infligée. Il reproduit la logique de fabrication des armes qui a marqué sa propre enfance. [Apprentissage et cafard](#rp-1458)
 
 Il prépare un repas pour Soshi et lui offre une journée hors entraînement. Il distingue le Cafard de Genichi, cite l'enseignement de l'Okasan et invite son élève à ne pas se perdre dans ses masques, tout en la menaçant si elle sombre dans la folie. En découvrant son visage, il est troublé et quitte précipitamment le repas. Le sujet ultérieur Plus une élève relie ce départ à ses interrogations sur ses origines. [Aujourd'hui, ca sera plus doux](#rp-1745)
 
 ### IV. Les guerres de Kumo et le choix de Shizuka
+
+Les conflits de Kumo et la lutte contre les Kenketsu mettent à l'épreuve ses fidélités.
+
+#### Les tensions de Kumo et les Kenketsu
 
 Vers les ans -7 à -6. Il croise Saru accompagné de Kaguya Inoiya, découvre les changements de son ancien partenaire et s'étonne qu'il sorte sans masque. Il se montre hostile envers la Renarde, mais laisse les deux poursuivre leur route et retourne vers Kumo, qui pourrait avoir besoin de lui. [Nouveau départ](#rp-1250)
 
@@ -134,11 +172,15 @@ Il rend compte de son échec à retrouver Gareki et Rin, malgré des traces de l
 
 Sur ordre de Hidemi, il affronte les Kenketsu, notamment Hatsuharu, et utilise l'Hikariton et ses armes. L'épuisement et ses blessures le font perdre connaissance après avoir reconnu Shizuka, qu'il croyait absente ou morte. Il ignore à cet instant si sa mission est accomplie. Hidemi constate l'échec de l'opération et la perte d'une arme importante. [Représaille](#rp-1289)
 
+#### Shizuka et le Prince Kenketsu
+
 Il reprend conscience auprès de Shizuka après le combat, retenu et affaibli. Elle expose la situation qui l'empêche de rentrer sans danger et ses ambitions de conquête. Genichi hésite à agir contre la volonté de Masashi, à qui il doit la vie, tout en refusant d'abandonner la princesse seule. Il reste profondément attaché à Kumo, mais commence à devoir choisir entre deux incarnations de son autorité. [Entrevue particulière](#rp-1324)
 
 Saru le surprend dans sa demeure ; Genichi interprète d'abord cette surveillance comme une menace. L'incident se transforme en échange moqueur entre anciens partenaires, qui retrouvent leur rivalité sportive et prévoient un autre duel. L'espace privé reste rare et défendu. [La vie secrète d'un cafard](#rp-1426)
 
 Il affronte le Prince Kenketsu lors d'une bataille collective, exalté par le contraste entre ses ténèbres et la lumière. Il se dépense jusqu'à l'épuisement, se croit mort sous les débris et reprend conscience après l'intervention de Shizuka, qui lui demande de survivre en utilisant Uzume. Il se juge vaincu, tandis que la Prêtresse annonce ensuite la fin du Kenketsu. L'issue collective ne doit pas être attribuée exclusivement à Genichi ; sa survie est en revanche attestée. [Une bataille en approche](#rp-1382)
+
+#### Les alliances et le choix de Shizuka
 
 Il rencontre Kazuko, critique ses appuis et sa défense et l'encourage à ne s'engager pour Kumo que si elle en partage réellement la cause. Il rappelle sa propre promesse à l'Okasan, déplore la division des Miwaku et lui montre ses capacités. Il envisage qu'elle puisse ressouder le clan, malgré son pessimisme initial. [Entre Miwaku](#rp-2449)
 
@@ -148,11 +190,17 @@ Shizuka lui annonce son ambition de régner sur Kumo. Genichi choisit de souteni
 
 ### V. La Marche de l'Empire et la rupture
 
+La mission confiée par Shizuka à Genichi et Kuraso confronte son service au souvenir de son ancien compagnon Saru.
+
+#### La nouvelle marche impériale
+
 Vers l'an -5, avant l'errance. Il revient avec Shizuka dans les rapports de force de Kumo et transmet ses demandes à Hidemi et Raiko. Sa présence relie le projet de l'Impératrice à l'ancienne équipe et à la noblesse locale, sans lui conférer la maîtrise des décisions du conseil. [Un Empire à conquérir](#rp-1681)
 
 Il retrouve Soshi désormais hors des tunnels et la félicite pour ses progrès. Il condamne la désertion de Saru, puis lui confie avoir reconnu quelque chose de familier dans son visage et soupçonner l'intervention d'Usagi dans les sceaux qui la concernent. Il n'a pas trouvé de preuve concluante et lui demande de ne pas se laisser ronger par cette hypothèse. La relation devient plus horizontale. [Plus une élève](#rp-1752)
 
 Shizuka lui confie une mission avec Hattori Kuraso. Genichi jauge les capacités du Hattori et élabore avec lui un itinéraire vers Suna. Leur relation commence dans une hiérarchie de mission plutôt que dans une confiance déjà acquise. [L'impératrice nous convoque](#rp-1751)
+
+#### Le voyage avec Kuraso
 
 Il conseille à Kuraso de se détacher des affaires douteuses de la pègre afin de soutenir le nouveau règne. Il lui laisse préparer une partie du plan et reconnaît ses propres difficultés relationnelles. L'échange montre sa confiance initiale dans la capacité de Shizuka à réformer Kumo. [De retour sur les routes](#rp-1761)
 
@@ -160,15 +208,23 @@ Il exige de Kuraso qu'il distingue vie personnelle et mission. Lors de leur renc
 
 Ils reprennent leur périple vers Kusa et Taki, organisent les tours de garde et profitent de la rivière pour récupérer. Le trajet met en évidence l'expérience de Genichi et la relation de commandement qu'il conserve. [En route pour Suna](#rp-1786)
 
+#### La confrontation avec Saru
+
 Dans les marécages, ils rencontrent Gaikotsu Rei, Saru et Minashigo Hakai. Genichi confronte son ancien ami à sa désertion et se trouve pris dans un affrontement provoqué par la méfiance mutuelle. Il renonce à achever Saru et choisit de poursuivre avec Kuraso. Red considère que sa liberté lui a coûté un ami. Ce choix déclenche une crise morale plus profonde que la simple réussite militaire. [De la boue, des armes et du sang](#rp-1790)
 
 Genichi reproche à Kuraso son attaque et défend la valeur des années de service de Saru, malgré sa désertion. Après réflexion il expose un plan : ramener la violence à un niveau acceptable en unifiant le Yuukan sous un Empire unique, idéalement Kumo. Kuraso oppose l'impossibilité d'abolir la violence et insiste sur la mission reçue. Genichi envisage également une stratégie de légitimation : faire de Kumo une puissance perçue comme salvatrice, dont les autres pays solliciteraient la protection face à des ennemis communs. Il croit Shizuka éternelle et voit dans cette longévité une réponse aux problèmes de succession ; cette croyance n'est pas une garantie de stabilité. La paix qu'il propose est donc aussi une politique d'hégémonie et de mise en scène du bien. Leur désaccord conduit à l'abandon de Kuraso blessé dans les marécages ; ses propres messages décrivent sa survie, alors que Genichi le croit condamné et porte ensuite la culpabilité de l'avoir laissé pour mort. C'est l'échec de sa conception du devoir, non un rejet immédiat de Kumo, qui ouvre son errance. [Nous devons continuer](#rp-1832)
 
 ### VI. Yaru, Nasana et le prix de la paix
 
+L'errance lui donne un rôle de père et d'enseignant qui modifie son rapport à la violence.
+
+#### L'errance et la rencontre de Nasana
+
 Vers l'an -5, pendant l'errance. Il rencontre Akaname, un vampire lui proposant une collaboration contre les siens. Il lui expose son projet et teste la confiance possible, mais la rencontre finit par un combat : Genichi tue Akaname après avoir estimé qu'il ne pouvait le laisser conserver une trace de lui. Il conclut qu'il devra désormais dissimuler ses plans plutôt que les exposer directement. [Rejoindre le nord](#rp-2375)
 
 Sous le nom de Yaru à Aisu, il recueille Nasana après l'avoir surprise en train de voler de la nourriture. Il lui offre à manger et un toit en échange d'un apprentissage exigeant. Il lui explique le chakra, les villages et les affinités, découvre son potentiel et décide de la former. Nasana lui demande de ne pas mourir inutilement ; l'enfant qu'il croit pouvoir utiliser devient une présence auprès de laquelle il s'engage. [L'errant et la voleuse](#rp-2407)
+
+#### La transmission et la protection
 
 Il lui impose une épreuve de survie dans un environnement hostile et envisage de revenir si elle ne rentre pas. Sa pédagogie exigeante conserve l'empreinte de sa formation, mais inclut une surveillance et une volonté de préserver ses chances de survivre. [Se découvrir soi-même](#rp-2419)
 
@@ -176,15 +232,21 @@ Il enseigne la malaxation du chakra et le contrôle de son flux à Nasana, puis 
 
 Il lui enseigne la garde, les appuis et la relation entre musculature, chakra et puissance. Lorsqu'il découvre un homme qui frappe sa fille, il le confronte avec violence et transforme la scène en leçon pour Nasana. Sa condamnation de la maltraitance contraste avec la brutalité qu'il a exercée sur Soshi et qu'il continue de considérer comme formatrice. [Apprendre à recevoir des coups](#rp-2445)
 
+#### Les légions Kenketsu et la foi
+
 Kenketsu Chiemi lui parle d'une légion de vampires. Genichi refuse de la suivre aveuglément mais considère l'information assez sérieuse pour l'étudier. Il décrit Nasana comme sa famille de substitution et reconnaît que l'attachement contredit sa théorie selon laquelle chacun devrait être sacrifiable. Il garde pour lui l'idée que sa propre mort serait nécessaire à l'aboutissement du projet. [Les vampires, ces sales monstres](#rp-2456)
 
 Il mobilise les capacités sensorielles de Nasana pour repérer les groupes recherchés. Il prend au sérieux la possibilité que les vampires disposent eux aussi de senseurs et modifie son approche en conséquence. [À la recherche d'une légion](#rp-2479)
 
 À Aisu, il rencontre Kaguya Shogo et la religieuse Chikara Nagisa. Il refuse de reconnaître immédiatement une origine divine à son Hikariton, qu'il présente comme le résultat d'un entraînement. Il s'intéresse cependant aux implications du récit de Nagisa sur le salut et la paix. Il demande que la lumière ne soit pas exposée publiquement, pour préserver leur sécurité. [Des rencontres du bout du monde](#rp-2366)
 
+#### La violence et le désaccord avec Nasana
+
 Il détruit une légion de Kenketsu et justifie cette violence par la protection des villages menacés. Nasana, qui avait auparavant souhaité leur mort, lui oppose l'horreur de la destruction de masse et l'interroge sur la cohérence de son projet. Il reconnaît le coût de son enfance sans liberté et s'interroge sur la formation qu'il imposerait à sa fille dans Kumo. Il admet finalement que les villages militaires ont un intérêt économique à la guerre, une remise en question profonde de son projet d'unification militaire. [Legion Zerstörungswitterung](#rp-2474)
 
 Après ces événements, il réfléchit avec Nasana à la possibilité d'entraîner les puissances sur une fausse piste et à l'absence de place des villages militaires dans une paix durable. Il accepte d'envisager la recherche de personnes de son passé et de modifier son apparence trop agressive. L'influence de sa fille dépasse désormais l'apprentissage martial. [La fin d'un Hiver](#rp-2534)
+
+#### La fuite d'Aisu
 
 À Aisu, Kitto Mira l'aborde en exploitant des renseignements sur sa présence. Lorsqu'elle révèle lui avoir menti et l'avoir retrouvé malgré son isolement, il la neutralise et fuit pour récupérer Nasana. La menace extérieure précipite le départ prévu au printemps. [Quand la guerre frappe à ta porte](#rp-2561)
 
@@ -192,11 +254,17 @@ Il rejoint l'auberge en urgence et demande à Nasana de préparer leurs affaires
 
 ### VII. Le père en quête et le retour du déserteur
 
+La recherche de Nasana le pousse à renouer avec des relations qu'il avait quittées.
+
+#### La famille menacée
+
 Vers l'an -4. Il interroge Nasana sur la manière dont Nagisa a appris son véritable nom. Il accepte l'explication de sa fille, affirme sa confiance envers elle, mais maintient sa méfiance envers la religieuse et la menace de mort s'il estime leur sécurité compromise. Nasana reste attachée à Nagisa, ce qui annonce un conflit entre ses deux figures protectrices. [Un sentiment de trahison](#rp-2856)
 
 La disparition de Nasana le plonge dans une colère dirigée contre le monde entier. Nagisa cherche à l'empêcher de céder au désespoir et à la violence ; il lui interdit de considérer l'enfant comme perdue. Sa raison de poursuivre s'est déplacée du projet abstrait de paix vers une personne singulière. [Nasana où es tu](#rp-2831)
 
 En cherchant Nasana avec Nagisa, il rencontre Hideaki, Kalia et Rakun au milieu d'une scène de violence. Le récit de la légende de Kuraso lui fait craindre que sa désertion soit révélée et que sa fille soit menacée. Il veut faire taire les témoins ; Nagisa refuse de l'aider à tuer des innocents. Il la tue, alors même qu'elle aimait Nasana, puis souhaite cacher ce meurtre à sa fille. Le dernier message de Nagisa confirme sa mort et son désenchantement religieux. L'amour paternel ne protège donc pas autrui contre la violence de Genichi : il peut même devenir sa justification. [À prendre ou à laisser](#rp-2847)
+
+#### Le retour vers les anciens alliés
 
 Après des mois de recherche, il se présente aux abords de Konoha sous son nom d'errance. Chikara Reona et Kirishitan Fumika l'amènent à reconnaître son identité. Il leur explique avoir adopté Nasana, dont les parents sont morts, et négocie une vérification des registres, acceptant d'attendre sous surveillance. Le départ sans avoir retrouvé sa fille l'amène à verser une larme. Il présente des informations sur Nagisa sans révéler son propre rôle dans sa mort. [Nasana, es-tu à Konoha](#rp-2925)
 
@@ -204,11 +272,17 @@ Il retrouve Red et lui reproche ses mensonges, la désertion et le coût de leur
 
 Sur les terres de Kumo, il rencontre Hattori Hiroo et négocie d'être conduit jusqu'à Shizuka. Il accepte les chaînes à l'arrivée, refuse de tuer un compatriote et prépare un bref rapport écrit pour le cas où il serait exécuté avant de parler. La possibilité de mourir de la main de son ancienne autorité lui paraît acceptable. [Un ennemi de rang S sur les terres Kumojin](#rp-3093)
 
+#### La réintégration à Kumo
+
 Il revient volontairement aux portes de Kumo, où Masashi le menace. Shizuka couvre son retour en présentant sa désertion comme une mission et assume la responsabilité de sa protection politique, sans pouvoir lui garantir la sécurité face à Masashi. Genichi reconnaît avoir fui par honte plutôt que par reniement de l'Empire et expose les informations de Red. Genichi dit avoir vu de ses yeux un homme redevenir humain grâce à un sceau créé par Usagi, tandis que la survie du Prince sous forme de chakra noir lui est rapportée. Il promet de reprendre la Marche sans discuter les ordres. Shizuka veut reprendre la Marche ; selon la Prêtresse, son chakra rare pourrait accélérer ses projets. Elle lui confie une demeure et prévoit de réunir le conseil. Genichi remercie l'Impératrice de lui offrir une nouvelle chance. Le retour constitue un choix assumé mais réactive son ancienne condition d'arme. [Le retour du Nukenin prodige](#rp-3113)
 
 Il retrouve Soshi et s'excuse de son absence, qu'il reconnaît comme sa propre faute. Il parle de son errance et accepte sa proposition de partager un lieu de vie, même si sa prochaine mission reste incertaine. Soshi éprouve un soulagement réel en entendant ses excuses. Le Cafard autrefois formateur brutal devient ici un ami capable de reconnaître le mal causé. [Abandonné](#rp-3123)
 
 ### VIII. Le dernier service et le désert
+
+Le retour au service de Shizuka rattache Genichi aux opérations de Kumo et au projet énergétique du désert.
+
+#### La mission de Shizuka et l'escorte
 
 Vers l'an -1 et l'an 0. Avant l'escorte vers Konoha, Shizuka lui confie une mission secrète sans en informer entièrement l'Okasan. Il doit renouer un lien de la Prêtresse avec les Kitto par l'intermédiaire d'un objet, un mouchoir rouge, remis à un membre susceptible de douter de Konoha. Il affirme que son corps appartient à l'Empire. La mission et ses moyens sont établis ; le fonctionnement du lien reste attribué à Shizuka. [Le plan de l'ombre](#rp-3299)
 
@@ -216,9 +290,13 @@ Il rejoint Kazuko, Shina et Aïko pour escorter l'Okasan vers Konoha afin qu'ell
 
 Le groupe rencontre des Konohajins, dont Nami, Jiken, Tensaï, Manjiro et Yushiro. Genichi observe les réactions, s'impatiente devant les discours et dissimule le véritable but de son voyage. Il pense à Nasana et à une force qui l'empêche de se laisser mourir. Le contrôle exercé sur lui l'empêche de remettre l'objet de la Prêtresse ; il songe alors à s'affranchir de son escorte. [Nous y sommes presque](#rp-3281)
 
+#### L'attentat contre le Hokage
+
 Désapprouvant la stratégie prévue, il choisit d'assassiner directement le Hokage. Il tue un Konohajin, fait disparaître le corps et prend son apparence, avec Shina et Aïko présentes ; le récit leur attribue des réactions différentes. Tensaï l'interroge sans le démasquer ouvertement et lui demande de prévenir le Hokage. Genichi se méfie mais poursuit son plan. Cette initiative ne doit pas être confondue avec l'ordre initial de Shizuka. [Accomplissement d'un Kumojin](#rp-3337)
 
 Sous son identité empruntée, il cherche l'accès au Hokage avec l'aide de Miwaku Kaori, dont il exige des garanties. Il attaque Kimino, qui est prêt à le recevoir et n'est que blessé. Borodari apparaît, Eikichi immobilise les personnes présentes et Jin se téléporte avec Genichi avant que celui-ci puisse réagir. L'assassinat échoue. Le départ de Kimino avec Borodari et les révélations autour de Kaori dépassent ce que Genichi contrôle. [La rencontre tant attendue](#rp-3341)
+
+#### Le désert et les retrouvailles
 
 Dans le désert, auprès d'un réseau antique alimenté par l'Hikariton, il affronte les équipes de Konoha et retrouve Nasana. Il participe au projet secret du gouverneur Borodari, dont il partage les objectifs au point de vouloir supprimer l'énergie spirituelle hors de Kumo ; il envisage néanmoins de trahir Borodari et Kimino. Son adhésion est donc tactique et sélective : seul le règne de Shizuka lui paraît légitime. Il provoque Nasana en évoquant sa nouvelle famille, tout en reconnaissant intérieurement qu'il l'aime et que leurs chemins ne sont plus compatibles. Il revendique avoir dépensé une quantité immense de chakra pour le mécanisme et cherche moins à exécuter un ordre qu'à éprouver les progrès de sa fille. Sa narration admet que son propre idéal ne lui suffit plus : il veut sauver Shizuka et reconnaît aimer Nasana. Il demande à celle-ci de le faire disparaître, puis poursuit le combat contre Kimino et les autres. La narration précise que le Chakrasme n'a jamais disparu : les marques extérieures se sont stabilisées, mais la maladie atteint désormais ses organes et l'usage du ninjutsu lui coûte une douleur extrême. L'épuisement l'emporte ; il remercie intérieurement Usagi pour le fūinjutsu qui lui a offert quelques années de vie normale et regrette son amitié avec le Lapin et le Singe. Kimino reconnaît sa supériorité au combat tout en dénonçant son absence de raison de vivre. Nasana l'immobilise par ses papiers et déclenche une série d'explosions, au prix de sa propre intégrité. Dans sa dernière intervention, Genichi comprend qu'elle est prête à s'effacer avec lui. La narration le présente comme un gardien de l'énergie, et non un simple manipulateur, et affirme que le monde serait voué à la destruction sans lui. Cette révélation narrative ouvre une question cosmologique ; elle ne suffit pas à préciser les conséquences exactes de sa disparition. La dernière scène ne tranche pas clairement la question de son consentement initial au geste de Nasana. Il comprend néanmoins ce que sa présence signifie pour lui : « Je comprends. J'ai finalement tout. » Leur interaction aboutit à une sphère de lumière où il anéantit leurs corps, puis à la disparition de leurs cadavres. Cette destruction corporelle est racontée explicitement ; le devenir spirituel et le sens de sa dernière phrase restent ouverts. [Énigmes du Désert](#rp-3426)
 
