@@ -4,6 +4,54 @@
     "title": "Ajout de bannières aux personnages",
     "links": [
       {
+        "label": "Chikara Kuro",
+        "href": "/personnages/chikara-kuro/"
+      },
+      {
+        "label": "Chikara Shirona",
+        "href": "/personnages/chikara-shirona/"
+      },
+      {
+        "label": "Kaguya Emi",
+        "href": "/personnages/kaguya-emi/"
+      },
+      {
+        "label": "Kaguya Nowaki",
+        "href": "/personnages/kaguya-nowaki/"
+      },
+      {
+        "label": "Mikito Tan",
+        "href": "/personnages/mikito-tan/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Ajout des fiches de personnages",
+    "links": [
+      {
+        "label": "Hattori Takai",
+        "href": "/personnages/hattori-takai/"
+      },
+      {
+        "label": "Kitto Hegi",
+        "href": "/personnages/kitto-hegi/"
+      },
+      {
+        "label": "La Prêtresse",
+        "href": "/personnages/la-pretresse/"
+      },
+      {
+        "label": "Miwaku Kagero",
+        "href": "/personnages/miwaku-kagero/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Ajout de bannières aux personnages",
+    "links": [
+      {
         "label": "Gaikotsu Akiko",
         "href": "/personnages/gaikotsu-akiko/"
       },
