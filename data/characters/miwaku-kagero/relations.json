@@ -10,31 +10,31 @@
       "target": "miwaku-soshi",
       "name": "Miwaku Soshi",
       "importance": 10,
-      "description": "Fille aînée, née Kaya, arrachée à sa famille puis retrouvée adulte. Kagero promet de la libérer des expériences et des chaînes, mais reconnaît sa force et doute de sa valeur comme mère. Elle lui demande de transmettre à sa sœur une indépendance que sa propre vie n'a pas connue."
+      "description": "Fille aînée, née Kaya, arrachée à sa famille puis retrouvée adulte. Kagero veut la libérer des chaînes de son passé, mais admire sa force et doute de sa valeur comme mère. Elle lui confie la formation de Kyoko ; le rapprochement des sœurs ouvre une autre voie de reconstruction. En an 8, Soshi malade cherche à retrouver sa mère avec Kazuko, sans retrouvailles attestées."
     },
     {
       "target": "miwaku-kyoko",
       "name": "Kyoko (fille de Kagero)",
       "importance": 10,
-      "description": "Fille cadette de Kagero et Shun, distincte de Kitto Kyoko. Elle partage le jeu de la Reine K-K et a souffert de devoir consoler sa mère. Kagero confie sa formation à Soshi ; sa disparition motive la quête du Sud après une vision."
+      "description": "Fille cadette de Kagero et Shun, distincte de Kitto Kyoko. Le jeu de la Reine K-K et la peinture manifestent sa complicité familiale ; elle a aussi souffert de l'ombre de Kaya et du deuil de Shun, s'entraînant pour ne pas subir le même destin. Sa confrontation puis son rapprochement avec Soshi éclairent les limites de la protection maternelle. Sa disparition motive la quête du Sud."
     },
     {
       "target": "miwaku-kaede",
       "name": "Miwaku Kaede",
       "importance": 9,
-      "description": "Belle-mère et grand-mère des filles, confidente qui apaise Kagero et lui conseille de construire un nouveau lien avec Soshi plutôt que d'effacer le passé."
+      "description": "Belle-mère et grand-mère des filles, confidente qui apaise Kagero et lui conseille de bâtir un lien nouveau avec Soshi. Elle rappelle le loyalisme familial et transmet le tantō ancestral à Soshi en précisant que Kagero ne partage pas le sang de leur lignée, sans établir son clan de naissance."
     },
     {
       "target": "miwaku-azamuku",
       "name": "Miwaku Azamuku",
       "importance": 10,
-      "description": "Interlocuteur d'abord suspect, puis allié, soutien de l'hôpital et amant. Elle craint son radicalisme et son instrumentalisation par l'Empire, lui confie les écrits de Shun, lui demande de survivre. La réunion de Raiko révèle combien son jugement et son pouvoir l'effraient."
+      "description": "Interlocuteur d'abord suspect, puis allié, soutien de l'hôpital et amant. La prémonition, les écrits de Shun et l'avenir du clan rapprochent Kagero de cet homme qu'elle juge dangereux. Sa narration distingue l'attirance mêlée de défi, peur et curiosité d'un amour romanesque. Elle craint son radicalisme et son instrumentalisation par l'Empire, lui demande de survivre. Aucune union durable ou réciprocité amoureuse n'est établie."
     },
     {
       "target": "miwaku-nobuhisa",
       "name": "Miwaku Nobuhisa",
       "importance": 9.5,
-      "description": "D'abord patient auquel elle transmet des traditions, puis agent dont elle juge les méthodes manipulatrices. Écartée des manœuvres contre Raiko, elle propose son élimination lorsqu'il est blessé ; il invoque le danger pour ses proches et elle le soigne finalement."
+      "description": "D'abord patient auquel elle transmet un tantō familial, des traditions et des informations sur les menaces contre Kumo ; il devient un agent dont elle juge les méthodes manipulatrices. Écartée des manœuvres contre Raiko, elle propose son élimination lorsqu'il est blessé. Il menace sa mère et sa fille ; elle assure les soins plutôt que de risquer leur vie."
     },
     {
       "target": "hattori-saikopasu",
@@ -155,6 +155,12 @@
       "name": "Gaikotsu Akiko",
       "importance": 6.5,
       "description": "Personne reconnue par Daiki dans les visions d'Hinae ; liée à l'enquête, sans relation personnelle directement attestée avec Kagero dans ces scènes."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 6.5,
+      "description": "Lien indirect dans les derniers messages de Clarté dérobée : l'Okasan accompagne Soshi malade à la recherche de Kagero. Rien n'établit dans ces scènes une rencontre effective entre Kazuko et Kagero ni une connaissance de cette démarche par cette dernière."
     }
   ],
   "groups": [
@@ -216,7 +222,8 @@
       "targets": [
         "kitto-daiki",
         "chikara-hinae",
-        "gaikotsu-akiko"
+        "gaikotsu-akiko",
+        "miwaku-kazuko"
       ]
     }
   ],

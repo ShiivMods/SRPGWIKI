@@ -8,7 +8,7 @@
   "exportErrors": 13,
   "indexAnchorsMissing": [],
   "exportedAt": "2026-12-10T08:26:24.894Z",
-  "scope": "31 sujets uniques et 31 ancres de l'index transmis retrouvés. 53 pages, 491 entrées dont 438 attribuées et 176 propres. Première analyse fondée sur le texte source, lecture ciblée de scènes et des dialogues de chaque sujet ; lecture intégrale de toutes les interventions non certifiée. Index individuel en direct et contrôle 1337 inaccessibles. Treize erreurs concernent les pages suivantes ; absence réelle de pages manquantes non garantie. Âges et dimensions tirés des profils HTML ; avatars et Nindō à confirmer. Kyoko, fille de Kagero, distincte de Kitto Kyoko.",
+  "scope": "31 sujets uniques et 31 ancres de l'index transmis retrouvés. 53 pages, 491 entrées dont 438 attribuées et 176 propres. Première analyse fondée sur le texte source, lecture ciblée de scènes et des dialogues de chaque sujet ; lecture intégrale de toutes les interventions non certifiée. Index individuel en direct et contrôle 1337 inaccessibles. Treize erreurs concernent les pages suivantes ; absence réelle de pages manquantes non garantie. Âges et dimensions tirés des profils HTML, 59 ans/155 cm/53 kg ; deux avatars intégrés. Capture supplémentaire non accessible ; Nindō non renseigné. Contrôle du JSON brut : 31 ancres exactes retrouvées ; 30 déclarations techniques et 12 identifiants vérifiés dans rawHtml. Kyoko, fille de Kagero, distincte de Kitto Kyoko.",
   "paginationErrors": [
     {
       "id": "3646",
@@ -200,7 +200,7 @@
       "messages": 49,
       "authoredMessages": 45,
       "ownMessages": 22,
-      "contribution": "Elle reconnaît Kaya, sa fille enlevée, devenue Soshi. Submergée, elle s'excuse de ne pas l'avoir protégée, lui montre la chambre conservée et lui présente sa sœur Kyoko et leur grand-mère Kaede. Soshi révèle les séquelles des expériences, les souvenirs altérés et la stérilisation imposée. Kagero promet de libérer sa fille de ses chaînes ; la famille conserve pourtant son ancien attachement à Kumo. Kyoko exprime aussi le poids d'avoir dû consoler sa mère et son propre deuil de Shun. Le retour ne restaure pas instantanément l'intimité perdue : Kagero finit par proposer des moments partagés et une transmission artistique, sans prétendre effacer le passé."
+      "contribution": "Elle reconnaît Kaya, sa fille enlevée, devenue Soshi. Submergée, elle s'excuse de ne pas l'avoir protégée, lui montre la chambre conservée et lui présente sa sœur Kyoko et leur grand-mère Kaede. Soshi révèle les séquelles des expériences, les souvenirs altérés et la stérilisation imposée. Kaede rappelle que Shun et Kagero sont restés loyalistes même après l'enlèvement : leur projet familial visait à réformer la condition des Miwaku pour préserver Kumo, non à renverser l'Empire. Elle remet à Soshi le tantō ancestral aux six jades, en expliquant que Kagero ne partage pas le sang de leur lignée. Cette déclaration ne suffit pas à déterminer le clan de naissance de Kagero, qui revendique l'identité Miwaku et connaît leurs visions. Kagero promet de libérer sa fille de ses chaînes ; la famille conserve pourtant son ancien attachement à Kumo. Kyoko exprime aussi le poids d'avoir dû consoler sa mère, son sentiment d'avoir grandi dans l'ombre de Kaya et son deuil de Shun. Elle s'est entraînée pour ne pas connaître le destin de sa sœur et prétend prendre la place de son père et de son aînée. Sa violence lors de leur confrontation privée est suivie d'un rapprochement avec Soshi. Kagero reconnaît avoir laissé transparaître son chagrin devant sa benjamine, malgré ses efforts pour lui offrir une place propre. Le retour ne restaure pas instantanément l'intimité perdue : Kagero finit par proposer des moments partagés et une transmission artistique, sans prétendre effacer le passé."
     },
     {
       "id": "2001",
@@ -296,7 +296,7 @@
       "messages": 33,
       "authoredMessages": 30,
       "ownMessages": 15,
-      "contribution": "Elle prend en charge Nobuhisa, mêlant soins, discussion sur les traditions et jeu de séduction. Elle cherche à lui transmettre le respect de son héritage plutôt qu'une simple puissance et lui remet un tantō associé à une énigme clanique. Elle lui ouvre sa porte et espère lui offrir un cadre plus humain. Cette confiance initiale contraste avec leur antagonisme politique ultérieur."
+      "contribution": "Elle prend en charge Nobuhisa, mêlant soins, discussion sur les traditions et jeu de séduction. Elle cherche à lui transmettre le respect de son héritage plutôt qu'une simple puissance et lui remet un tantō familial dont il doit découvrir les secrets. Elle lui révèle l'emprisonnement de l'Okasan et les pressentiments concernant les Kenketsu ; elle croit encore que l'Empire connaît le danger et que leur devoir consiste à attendre ses ordres. Rien n'établit que cette arme est le même tantō que celui transmis à Soshi par Kaede. Elle lui ouvre sa porte et espère lui offrir un cadre plus humain. Cette confiance initiale contraste avec leur antagonisme politique ultérieur."
     },
     {
       "id": "1918",
@@ -360,7 +360,7 @@
       "messages": 48,
       "authoredMessages": 44,
       "ownMessages": 22,
-      "contribution": "La relation avec Azamuku passe de la coopération et du désaccord à une proximité intime et une nuit d'amour. Kagero s'inquiète du danger de ses missions, de son isolement et de la possibilité que l'Empire cherche à écarter un agent trop zélé. Elle lui demande de ne pas mourir et compte sur lui pour sauver leur clan. Le désir de renouer avec la vie coexiste avec la peur d'un nouveau deuil ; cette intimité n'établit pas à elle seule une union durable."
+      "contribution": "Un rêve familial paisible, inspiré par la peinture de Kyoko, est interrompu par une vision Miwaku. Kagero prévient Azamuku par lettre et entend d'abord se rapprocher de cet homme dangereux pour protéger sa famille : elle considère sa capacité de séduction comme une ressource. Au fil des échanges, elle se laisse réellement troubler et reconnaît une attirance mêlant défi, peur et curiosité, qu'elle distingue elle-même d'un amour romanesque. Leur proximité devient charnelle. Kagero s'inquiète du danger de ses missions, de son isolement et de la possibilité que l'Empire cherche à écarter un agent trop zélé. Elle lui demande de ne pas mourir et compte sur lui pour sauver leur clan. Elle s'engage à aider l'enfant évoqué par Azamuku et décide d'avertir Soshi. La peur de perdre cet homme ravive la frustration de ne pouvoir vaincre la mort par la médecine. Le désir de renouer avec la vie coexiste avec le calcul politique et la peur d'un nouveau deuil ; cette intimité n'établit ni une union durable ni un amour réciproque."
     },
     {
       "id": "2178",
@@ -456,7 +456,7 @@
       "messages": 8,
       "authoredMessages": 7,
       "ownMessages": 3,
-      "contribution": "Après l'opération de Kaiya, elle suggère à Kyōta de laisser mourir ou d'éliminer Nobuhisa, blessé, qu'elle voit comme un obstacle à la liberté du clan. Kyōta refuse au nom de son serment et de ses responsabilités envers les siens. Nobuhisa fait pression en évoquant la mère et la fille de Kagero ; elle participe finalement au soin, avec Yūhei présent. Ce RP contredit directement l'idéal médical de ses débuts et montre jusqu'où son ressentiment politique peut peser sur le soin."
+      "contribution": "Après l'opération de Kaiya, elle suggère à Kyōta de laisser mourir ou d'éliminer Nobuhisa, blessé, qu'elle voit comme un obstacle à la liberté du clan. Kyōta refuse au nom de son serment et de ses responsabilités envers les siens. Nobuhisa menace sa mère et sa fille ; Kagero juge sa famille trop précieuse pour vérifier s'il bluffe. Elle participe finalement au soin avec Yūhei présent, en stabilisant le blessé. Le récit précise que sa famille passe avant tout, même lorsque cela lui coûte sa place parmi les shinobi. Le soin est réel, mais il ne prouve pas qu'elle renonce à son hostilité. Ce RP contredit directement l'idéal médical de ses débuts et montre jusqu'où son ressentiment politique peut peser sur le soin."
     },
     {
       "id": "2973",
@@ -536,7 +536,7 @@
       "messages": 6,
       "authoredMessages": 5,
       "ownMessages": 5,
-      "contribution": "À Shinkiri-jima, elle expose les réflexions sur la voyance Miwaku et les ondes énergétiques évoquées jadis avec Masashi. Elle a volontairement omis de sa lettre une partie de sa vision : elle y a aperçu sa fille Kyoko. Elle recueille des témoignages sur les éclipses et aide une ancienne Kirijin enceinte grâce à l'échographie médicale. Un pêcheur lui offre un bateau et rapporte des disparitions de médecins et de senseurs ; elle se demande si elles éclairent celle de sa fille. Les rumeurs et sa déduction ne constituent pas une preuve."
+      "contribution": "À Shinkiri-jima, elle expose les réflexions sur la voyance Miwaku et les ondes énergétiques évoquées jadis avec Masashi. Le récit rappelle une prémonition collective annonçant le Kakusei et distingue la création de la vision, qui ne dépend pas de l'énergie spirituelle selon la narration, de l'hypothèse de Masashi sur la transmission des informations par une onde énergétique. Elle a volontairement omis de sa lettre une partie de sa vision : elle y a aperçu sa fille Kyoko. Elle évoque la possibilité d'interroger un Hattori aux yeux de serpent mais souligne la persistance dans le Sud d'une hiérarchie défavorable aux Miwaku, plus encore aux femmes. Elle recueille des témoignages sur les éclipses et aide une ancienne Kirijin enceinte grâce à l'échographie médicale. Un pêcheur lui offre un bateau et rapporte des disparitions de médecins et de senseurs ; elle se demande si elles éclairent celle de sa fille. Les rumeurs et sa déduction ne constituent pas une preuve."
     },
     {
       "id": "3636",
@@ -584,7 +584,7 @@
       "messages": 19,
       "authoredMessages": 17,
       "ownMessages": 6,
-      "contribution": "Kagero et Daiki accèdent à Hinae détenue par les impériaux. Elle exploite son statut dans une zone cogérée, improvise face au déguisement peu convaincant du Kitto et détecte l'arrivée des généraux. Ils se retirent sans libérer Hinae. Daiki reçoit des visions au contact de la prisonnière ; Kagero reconnaît son état et lui demande de partager ce qu'il sait. Elle cherche une Gaikotsu et une enfant aux yeux multicolores avant l'Empire, soupçonne un lien avec une femme rencontrée ou reconnue et repart vers Shinkiri-jima. Les motivations de Daiki et les siennes convergent sans se confondre. Les messages ultérieurs de Soshi et Kazuko ne résolvent pas le sort de Kagero ni sa quête familiale."
+      "contribution": "Kagero et Daiki accèdent à Hinae détenue par les impériaux. Elle exploite son statut dans une zone cogérée, improvise face au déguisement peu convaincant du Kitto et détecte l'arrivée des généraux. Ils se retirent sans libérer Hinae. Daiki reçoit des visions au contact de la prisonnière ; Kagero reconnaît son état et lui demande de partager ce qu'il sait. Elle cherche une Gaikotsu et une enfant aux yeux multicolores avant l'Empire, soupçonne un lien avec une femme rencontrée ou reconnue et repart vers Shinkiri-jima. Les motivations de Daiki et les siennes convergent sans se confondre. Les derniers messages des partenaires ouvrent une intrigue parallèle : Soshi, malade et fiévreuse, cherche sa mère avec Kazuko, qui la porte et s'inquiète pour elle. Ce besoin de retrouver Kagero est attesté du côté de Soshi ; rien ne démontre que sa mère en soit déjà informée. Le récit ne montre pas leurs retrouvailles ni la résolution de la quête de Kyoko."
     }
   ]
 }
