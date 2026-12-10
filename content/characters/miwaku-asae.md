@@ -228,4 +228,15 @@ La dernière scène redonne une finalité à cette ambition sans annuler ses act
 
 [[viz:scores]]
 
-La construction du personnage (9,5) tient à l'ambition présente dès l'apprentissage, et non à un changement de personnalité sans préparation. La cohérence psychologique (9,3) et la profondeur (9,3) sont élevées, avec la réserve des années intermédiaires surtout racontées rétrospectivement. L'évolution idéologique (9,5) et la complexité morale (9,5) sont particulièrement fortes : le service devient vengeance puis responsabilité collective, sans effacer les actes commis. Les relations (9,5) structurent chaque phase ; Chihiro, Kazuna, Raiko, Misao et Kazuko ne sont pas interchangeables. L'originalité (9,1) provient de la fonction de geisha, de la diplomatie et de la transmission plutôt que du seul motif de la vengeance. Le symbolisme (9,6) est une force majeure, notamment lumière, masque, cécité et perle. La qualité d'écriture (9,1) associe introspection et scènes politiques, avec des irrégularités formelles et des ellipses. L'intégration au lore (9,5) et l'impact narratif (9,2) reposent sur les enjeux de Kumo, Tsuyo et la succession de Kazuko. La construction de l'arc narratif à ce jour (9,5) est particulièrement cohérente grâce au retour explicite sur les erreurs et la transmission, sans supposer la fin du personnage ni sanctionner son absence de RPs post-Kakusei.
+- **Construction du personnage (9,5/10).** Son ambition est présente dès l'apprentissage ; ses transformations ultérieures s'appuient donc sur des dispositions déjà établies.
+- **Cohérence psychologique (9,3/10).** Le service, la captivité et la vengeance s'articulent de façon cohérente, malgré des années intermédiaires principalement racontées rétrospectivement.
+- **Évolution idéologique (9,5/10).** Le service devient vengeance puis responsabilité collective, sans effacer les actes accomplis.
+- **Profondeur psychologique (9,3/10).** La volonté de reprendre possession de son histoire et la remise en question de la vengeance donnent du relief à son intériorité ; les ellipses limitent néanmoins l'observation de certaines transitions.
+- **Qualité des relations (9,5/10).** Chihiro, Kazuna, Raiko, Misao et Kazuko remplissent des fonctions distinctes dans son parcours et structurent chacune de ses phases.
+- **Complexité morale (9,5/10).** L'ambition d'améliorer le sort de son clan coexiste avec le recours à la vengeance et les actes qu'elle finit par remettre en question.
+- **Originalité (9,1/10).** La fonction de geisha, la diplomatie et la transmission individualisent son parcours au-delà du motif de la vengeance.
+- **Symbolisme (9,6/10).** La lumière, le masque, la cécité et la perle relient les étapes de son évolution.
+- **Qualité d’écriture (9,1/10).** L'introspection et les scènes politiques se complètent, malgré certaines irrégularités formelles et ellipses.
+- **Intégration au lore (9,5/10).** Son parcours éclaire l'histoire de Kumo, de Tsuyo et de la succession de Kazuko.
+- **Impact narratif (9,2/10).** Ses décisions et sa transmission à Kazuko contribuent à l'évolution collective des Miwaku.
+- **Construction de l’arc narratif à ce jour (9,5/10).** Le retour explicite sur ses erreurs et la transmission finale observée donnent une forte cohérence à la progression, sans préjuger de son devenir après le Kakusei.

@@ -51,5 +51,5 @@ try{
  console.log('AUDIT-BROWSER '+JSON.stringify({pages:rows.length,images:assets.length,decodeFailures:assets.filter(x=>!x.ok).length,formatAnomalies:badAssets.length,problemPages:problems.length}));
  for(const a of badAssets)console.log('AUDIT-ASSET '+JSON.stringify(a));for(const p of problems)console.log('AUDIT-PAGE '+JSON.stringify(p));
  // All actual decoding and script errors fail validation; dimensions and layout anomalies are reported for editorial review.
- if(assets.some(x=>!x.ok)||problems.some(x=>x.broken.length||x.errors.length))process.exitCode=1;
+ if(assets.some(x=>!x.ok)||problems.length)process.exitCode=1;
 }finally{ws?.close();proc.kill();server.close();await fs.rm(temp,{recursive:true,force:true}).catch(()=>{});}

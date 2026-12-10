@@ -77,3 +77,7 @@ const report={profiles:profiles.length,secondary:secondary.length,analyses:rows.
 await fs.mkdir(path.join(root,'audit-output'),{recursive:true});await fs.writeFile(path.join(root,'audit-output','structure.json'),JSON.stringify(report,null,2)+'\n');
 console.log('AUDIT-STRUCTURE '+JSON.stringify({profiles:report.profiles,secondary:report.secondary,analyses:report.analyses,assets:report.assets,pages:report.pages,counts}));
 for(const x of issues.filter(x=>!['relations-sans-miniature','relations-sans-fiche-ni-miniature-a-examiner'].includes(x.type)))console.log('AUDIT-ISSUE '+JSON.stringify(x));
+
+// Confirmed structural failures block integration; interpretative flags stay visible for human review.
+const blocking=new Set(['affiliation','sections-principales','references-comptage','references-ancrage','rp-hors-biographie','coverage-identifiants','notes-incompletes','repartition-eres','composants-dupliques','relations-dupliquees','relations-cibles-orphelines','image-entete-invalide','html-id-duplique','lien-local-casse','ancre-html-cassee']);
+const errors=issues.filter(x=>blocking.has(x.type));if(errors.length){console.error('AUDIT-BLOCKING '+JSON.stringify(errors));process.exitCode=1;}

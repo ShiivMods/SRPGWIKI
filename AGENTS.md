@@ -103,17 +103,30 @@ Les illustrations panoramiques (bannières) sont distinctes des avatars et mini-
 - Format de référence : panoramique 3:1, WebP de préférence, nommé selon l'identifiant canonique du personnage (`assets/banners/<slug>.webp`). Le générateur détecte automatiquement le fichier.
 - Mettre à jour ce registre à chaque nouvelle illustration validée. Distinguer une illustration validée en attente de dépôt d'un fichier effectivement présent dans le dépôt. La présence sur dev ne signifie pas que l'illustration est déjà en production.
 
-État constaté sur dev le 10 décembre 2026 : sept bannières présentes dans les assets et trois illustrations validées en attente de dépôt (Kitto Daiki, Kitto Jiken et Uzumaki Kimino).
+État constaté sur dev le 10 décembre 2026 après audit : 16 fichiers de bannière présents et décodés par Chromium. La bannière Nowaki est conservée à son format original : ne pas la recadrer, l'étirer ni compléter artificiellement les côtés sans validation de l'auteur.
 
 | Personnage | Fichier | État |
 | --- | --- | --- |
-| Gaikotsu Akiko | `gaikotsu-akiko.webp` | Présente sur dev |
-| Hattori Masashi | `hattori-masashi.webp` | Présente sur dev |
-| Kitto Daiki | `kitto-daiki.webp` | Validée, en attente de dépôt |
-| Kitto Jiken | `kitto-jiken.webp` | Validée, en attente de dépôt |
-| Kitto Kyoko | `kitto-kyoko.webp` | Présente sur dev |
-| Miwaku Kazuko | `miwaku-kazuko.webp` | Présente sur dev |
-| Miwaku Kohana | `miwaku-kohana.webp` | Présente sur dev |
-| Red Monkey | `red-monkey.webp` | Présente sur dev |
-| Uzumaki Kimino | `uzumaki-kimino.webp` | Validée, en attente de dépôt |
-| Uzumaki Miyuka | `uzumaki-miyuka.webp` | Présente sur dev |
+| Chikara Kuro | `chikara-kuro.webp` | Présente et décodable |
+| Chikara Shirona | `chikara-shirona.webp` | Présente et décodable |
+| Gaikotsu Akiko | `gaikotsu-akiko.webp` | Présente et décodable |
+| Gaikotsu Mai | `gaikotsu-mai.webp` | Présente et décodable |
+| Hattori Masashi | `hattori-masashi.webp` | Présente et décodable |
+| Kaguya Emi | `kaguya-emi.webp` | Présente et décodable |
+| Kaguya Nowaki | `kaguya-nowaki.webp` | Présente et décodable ; format non panoramique |
+| Kitto Daiki | `kitto-daiki.webp` | Présente et décodable |
+| Kitto Jiken | `kitto-jiken.webp` | Présente et décodable |
+| Kitto Kyoko | `kitto-kyoko.webp` | Présente et décodable |
+| Mikito Tan | `mikito-tan.webp` | Présente et décodable |
+| Miwaku Kazuko | `miwaku-kazuko.webp` | Présente et décodable |
+| Miwaku Kohana | `miwaku-kohana.webp` | Présente et décodable |
+| Red Monkey | `red-monkey.webp` | Présente et décodable |
+| Uzumaki Kimino | `uzumaki-kimino.webp` | Présente et décodable |
+| Uzumaki Miyuka | `uzumaki-miyuka.webp` | Présente et décodable |
+
+## 11. Contrôle du rendu après relecture
+
+- Exécuter également `npm run audit:structure` et `npm run audit:browser` sur les pages générées. Le navigateur vérifie le décodage de toutes les illustrations, les emplacements de graphiques, les erreurs JavaScript et les débordements en 1440 et 390 px.
+- Examiner les rapports et les captures de l'artefact `wiki-audit`. Un workflow vert ne certifie pas l'identité des portraits, le canon ou la qualité des analyses. Les anomalies de dimension, les mini-avatars non fournis et les lacunes de source doivent être traités explicitement.
+- Ne pas corriger mécaniquement une ère brève en ajoutant des titres artificiels. Préserver les compositions de réseau valides, les paragraphes, les références et les notes narratives existantes.
+- Avant d'annoncer une relecture terminée, comparer les pages générées à une référence validée et consigner les vérifications réelles. Toute étape non réalisée demeure NON VÉRIFIÉE.
