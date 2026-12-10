@@ -1,0 +1,148 @@
+{
+  "scores": {
+    "Construction du personnage": 9.4,
+    "Cohérence psychologique": 9,
+    "Évolution idéologique": 9.1,
+    "Profondeur psychologique": 9.4,
+    "Qualité des relations": 9,
+    "Complexité morale": 9.8,
+    "Originalité": 9.3,
+    "Symbolisme": 9.7,
+    "Qualité d’écriture": 8.5,
+    "Intégration au lore": 9.8,
+    "Impact narratif": 9.7,
+    "Construction de l’arc narratif à ce jour": 9.2
+  },
+  "eras": [
+    {
+      "id": "I",
+      "label": "La guide de Konoha",
+      "period": "Vers les ans -14 à -13",
+      "description": "Conseil, médiation et libre arbitre au sein de Konoha ; la sécurité des Kitto reste une limite à son engagement.",
+      "rps": 4
+    },
+    {
+      "id": "II",
+      "label": "Briser la roue",
+      "period": "Vers l'an -7",
+      "description": "Rupture avec Konoha, mobilisation des Kirijins et lutte contre le Prince Kenketsu. La promesse de paix s'accompagne de pertes volontairement acceptées.",
+      "rps": 2
+    },
+    {
+      "id": "III",
+      "label": "Le pouvoir derrière le trône",
+      "period": "Vers les ans -5 à -4",
+      "description": "Alliance avec Shizuka, influence sur les esprits et recrutement de relais. L'attirance envers l'Impératrice complique une relation instrumentale.",
+      "rps": 6
+    },
+    {
+      "id": "IV",
+      "label": "La récolte et le retour de la Lumière",
+      "period": "An 0",
+      "description": "Kazuko reçoit une mission spirituelle ; le circuit énergétique est modifié et la guerre sert un projet de résurrection. La Prêtresse doute mais continue.",
+      "rps": 4
+    }
+  ],
+  "psychology": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Certitude": 8,
+        "Attachement": 6,
+        "Culpabilité": 3,
+        "Obsession": 5,
+        "Besoin de contrôle": 6
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -7,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Certitude": 9,
+        "Attachement": 5,
+        "Culpabilité": 5,
+        "Obsession": 8,
+        "Besoin de contrôle": 9
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 9,
+        "Certitude": 8,
+        "Attachement": 8,
+        "Culpabilité": 6,
+        "Obsession": 9,
+        "Besoin de contrôle": 10
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": 0,
+      "dateStatus": "probable",
+      "values": {
+        "Maîtrise de soi": 8,
+        "Certitude": 6,
+        "Attachement": 8,
+        "Culpabilité": 9,
+        "Obsession": 10,
+        "Besoin de contrôle": 9
+      }
+    }
+  ],
+  "diagrams": {
+    "cycle": {
+      "type": "flow",
+      "items": [
+        [
+          "Blessure",
+          "Violences subies et rencontre lumineuse racontées à Shizuka."
+        ],
+        [
+          "Foi",
+          "Attente du retour du Créateur."
+        ],
+        [
+          "Médiation",
+          "Conseil et protection à Konoha."
+        ],
+        [
+          "Manipulation",
+          "Coalitions, sacrifice et influence des dirigeants."
+        ],
+        [
+          "Doute",
+          "Le mal déjà causé devient la raison de continuer."
+        ]
+      ]
+    },
+    "paradoxe": {
+      "type": "compare",
+      "items": [
+        [
+          "Libérer",
+          "Mettre fin à la haine, à la faim et aux cycles."
+        ],
+        [
+          "Contraindre",
+          "Altérer les choix et accepter les pertes."
+        ],
+        [
+          "Aimer",
+          "Attachement au maître et à Shizuka."
+        ],
+        [
+          "Sacrifier",
+          "Subordonner les êtres aimés au projet."
+        ]
+      ]
+    }
+  }
+}

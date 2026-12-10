@@ -1,0 +1,44 @@
+{
+  "id": "la-pretresse",
+  "name": "La Prêtresse",
+  "aliases": [
+    "Prêtresse de Konoha"
+  ],
+  "sex": "Féminin",
+  "age": "Plusieurs siècles (âge réel inconnu ; 44 ans affichés en an 0)",
+  "height": "176 cm",
+  "weight": "55 kg",
+  "clan": "Kitto",
+  "affiliation": "Konoha → Kumo (alliance avec Shizuka)",
+  "preKakuseiCamp": "Kumo",
+  "postKakuseiCamp": "Inconnu",
+  "affiliationNote": "Ancienne conseillère de Konoha, quitte le village avec des Kitto puis s'allie à l'ancien Empire Hattori. Son objectif dépasse celui de Kumo.",
+  "role": "Guide spirituelle, conseillère, instigatrice du projet de résurrection",
+  "lifeStatus": "Présente en l'an 0 ; devenir post-Kakusei inconnu.",
+  "nindo": "Non renseigné",
+  "status": "review",
+  "rpsStudied": 16,
+  "profileUrl": "https://shinobi-rpg.ovh/profil/85/La_Prêtresse",
+  "capabilities": [
+    [
+      "Influence mentale",
+      "Communication dans les esprits, projection de visions collectives, altération annoncée des perceptions ; mécanismes exacts non établis."
+    ],
+    [
+      "Illusion et manifestation",
+      "Apparitions, changement d'aspect, disparition et lévitation décrits ; nature physique parfois indéterminée."
+    ],
+    [
+      "Longévité",
+      "Plusieurs siècles de souvenirs et absence de vieillissement apparent ; limites de son immortalité inconnues."
+    ],
+    [
+      "Énergie et perception",
+      "Sensibilité au chakra, à la lumière et à des présences spirituelles ; compréhension des veines dorées et de leur fonction selon ses explications."
+    ],
+    [
+      "Stratégie",
+      "Coalitions, conseil politique, influence et coordination d'un projet de résurrection. Les pouvoirs de Genichi et des Kitto ne lui sont pas attribués."
+    ]
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "links": [
+    {
+      "target": "hattori-shizuka",
+      "name": "Hattori Shizuka",
+      "importance": 10,
+      "description": "Alliée politique, instrument de la résurrection et objet d'une attirance explicite. La Prêtresse reconnaît en elle sa jeunesse, tente de l'épargner et admire sa détermination. Shizuka se méfie de son influence et poursuit ses propres objectifs."
+    },
+    {
+      "target": "miwaku-kazuko",
+      "name": "Miwaku Kazuko",
+      "importance": 9.8,
+      "description": "Désignée comme élue, elle partage selon la Prêtresse une faculté liée à l'origine des Miwaku. Elle reçoit une mission vers le Temple de la Lumière ; la Prêtresse est prête à la voir se sacrifier, tout en lui offrant un espoir sincèrement accueilli."
+    },
+    {
+      "target": "prince-kenketsu",
+      "name": "Prince Kenketsu",
+      "importance": 10,
+      "description": "Adversaire pluriséculaire, dont la famille est identifiée comme faiblesse. La narration évoque un ancien amant dans ce contexte ; sa relation exacte avec Faust et l'identité de cet amant ne doivent pas être déduites au-delà des passages. Sa disparition et la condition de Shizuka sont liées selon la Prêtresse."
+    },
+    {
+      "target": "miwaku-genichi",
+      "name": "Miwaku Genichi",
+      "importance": 9.5,
+      "description": "Utilisateur du Hikariton mobilisé contre le Prince puis maillon de la nouvelle marche impériale. Son énergie accélère la récolte de trois années ; la Prêtresse et le gouverneur n'ont pas nécessairement les mêmes objectifs."
+    },
+    {
+      "target": "uzumaki-gekido",
+      "name": "Uzumaki Gekido",
+      "importance": 8.8,
+      "description": "Hokage qu'elle écoute et conseille face au démon, à la mort d'un Chikara et aux tensions du village. Elle le soutient tout en conditionnant son engagement à la sécurité des Kitto ; elle considère ensuite son action comme un échec."
+    },
+    {
+      "target": "chikara-yasuo",
+      "name": "Chikara Yasuo",
+      "importance": 8.5,
+      "description": "Hokage dont elle soutient le projet diplomatique et auquel elle rappelle les risques. Sa disparition l'inquiète ; elle lui reproche rétrospectivement, avec Gekido, l'échec de Konoha."
+    },
+    {
+      "target": "chikara-tetsu",
+      "name": "Chikara Tetsu",
+      "importance": 7.5,
+      "description": "Interlocuteur endeuillé qu'elle invite à ne pas transmettre sa haine aux enfants. Elle lui présente une vision d'un avenir interclanique pacifié."
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "name": "Uzumaki Shimazu",
+      "importance": 7,
+      "description": "Elle l'encourage à trouver sa place et à protéger sa sœur par d'autres moyens que la force."
+    },
+    {
+      "target": "kitto-uzume",
+      "name": "Kitto Uzume",
+      "importance": 8,
+      "description": "Reçoit dans un songe un appel à la foi, au sacrifice et au monde doré. L'origine réelle du songe demeure explicitement indéterminée."
+    },
+    {
+      "target": "gaikotsu-kitai",
+      "name": "Gaikotsu Kitai",
+      "importance": 9,
+      "description": "Gaikotsu capable d'associer les héritages, qui lui présente le Prince réduit à une sphère. Elle reconnaît en cette possibilité une solution inattendue et le laisse choisir."
+    },
+    {
+      "target": "gaikotsu-faust",
+      "name": "Gaikotsu Faust",
+      "importance": 8.8,
+      "description": "Figure ancienne dont elle montre la lutte pour ramener sa femme. Elle pleure en prononçant son nom face au Prince ; la nature exacte de leur lien reste obscure."
+    },
+    {
+      "target": "kitto-masao",
+      "name": "Kitto Masao",
+      "importance": 7.5,
+      "description": "Combattant Kitto dont le sacrifice permet de contenir le Prince. Son action relève de la coalition ; la Prêtresse n'est pas l'auteur de ce pouvoir."
+    },
+    {
+      "target": "kaguya-nowaki",
+      "name": "Kaguya Nowaki",
+      "importance": 7,
+      "description": "Kirijin sollicité dans la coalition contre le Prince ; son adhésion n'efface pas ses doutes sur la bienveillance de la cause."
+    },
+    {
+      "target": "kaguya-inoiya",
+      "name": "Kaguya Inoiya",
+      "importance": 7,
+      "description": "Partenaire de circonstance dans la mobilisation kirijine ; ses objections montrent que l'assemblée n'adhère pas unanimement à la promesse."
+    },
+    {
+      "target": "red-monkey",
+      "name": "Red Monkey",
+      "importance": 7,
+      "description": "Intervenant de la coalition kirijine ; la question des héritages Gaikotsu et Kenketsu traverse ces rencontres sans établir une intimité."
+    },
+    {
+      "target": "gaikotsu-bakura",
+      "name": "Gaikotsu Bakura",
+      "importance": 7,
+      "description": "La Prêtresse envisage de l'éliminer puis de la préserver pour contribuer à la disparition définitive du Prince."
+    },
+    {
+      "target": "hattori-masashi",
+      "name": "Hattori Masashi",
+      "importance": 7.5,
+      "description": "Frère de Shizuka dont elle propose l'éloignement afin de renforcer le contrôle de l'Impératrice. Aucun échange direct n'est attesté dans ce corpus."
+    },
+    {
+      "target": "hattori-rin",
+      "name": "Hattori Rin",
+      "importance": 6,
+      "description": "Prince rencontré à la cour ; la Prêtresse s'efforce de gagner ses bonnes grâces par sa connaissance de Tiny."
+    },
+    {
+      "target": "minashigo-gareki",
+      "name": "Minashigo Gareki",
+      "importance": 6,
+      "description": "Se méfie de la Prêtresse lors du retour de Rin ; le corpus ne montre pas de confrontation approfondie."
+    },
+    {
+      "target": "miwaku-nobuhisa",
+      "name": "Miwaku Nobuhisa",
+      "importance": 6.5,
+      "description": "Elle sollicite un entretien au ministère ; la rencontre ultérieure n'est pas attestée ici."
+    },
+    {
+      "target": "miwaku-raiko",
+      "name": "Miwaku Raiko",
+      "importance": 7.5,
+      "description": "Elle identifie sa capacité à manipuler les foules comme un possible atout, sans intérêt personnel pour lui."
+    },
+    {
+      "target": "hattori-nori",
+      "name": "Hattori Nori",
+      "importance": 7.5,
+      "description": "Cible de l'altération mentale annoncée pendant l'audience impériale ; elle souhaite se charger de lui."
+    },
+    {
+      "target": "kaguya-emi",
+      "name": "Kaguya Emi",
+      "importance": 8,
+      "description": "Adversaire militaire de Shizuka dont l'énergie de lave intéresse le projet de récolte. La Prêtresse attend son entrée en scène ; pas de duel direct attesté."
+    }
+  ],
+  "groups": [
+    {
+      "label": "Alliance et attachement",
+      "targets": [
+        "hattori-shizuka",
+        "miwaku-genichi",
+        "hattori-masashi",
+        "hattori-rin",
+        "minashigo-gareki",
+        "miwaku-nobuhisa",
+        "miwaku-raiko",
+        "hattori-nori"
+      ]
+    },
+    {
+      "label": "Lumière et transmission",
+      "targets": [
+        "miwaku-kazuko",
+        "kitto-uzume"
+      ]
+    },
+    {
+      "label": "Passé et opposition",
+      "targets": [
+        "prince-kenketsu",
+        "gaikotsu-kitai",
+        "gaikotsu-faust",
+        "kitto-masao",
+        "kaguya-nowaki",
+        "kaguya-inoiya",
+        "red-monkey",
+        "gaikotsu-bakura",
+        "kaguya-emi"
+      ]
+    },
+    {
+      "label": "Konoha",
+      "targets": [
+        "uzumaki-gekido",
+        "chikara-yasuo",
+        "chikara-tetsu",
+        "uzumaki-shimazu"
+      ]
+    }
+  ],
+  "network": [
+    {
+      "target": "hattori-shizuka",
+      "label": "Shizuka",
+      "category": "Alliance et attachement",
+      "x": 310,
+      "y": 75
+    },
+    {
+      "target": "miwaku-kazuko",
+      "label": "Kazuko",
+      "category": "Lumière et transmission",
+      "x": 427.5,
+      "y": 93.08657048910078
+    },
+    {
+      "target": "prince-kenketsu",
+      "label": "Kenketsu",
+      "category": "Passé et opposition",
+      "x": 513.5159698893431,
+      "y": 142.5
+    },
+    {
+      "target": "miwaku-genichi",
+      "label": "Genichi",
+      "category": "Alliance et attachement",
+      "x": 545,
+      "y": 210
+    },
+    {
+      "target": "uzumaki-gekido",
+      "label": "Gekido",
+      "category": "Konoha",
+      "x": 513.5159698893431,
+      "y": 277.5
+    },
+    {
+      "target": "chikara-yasuo",
+      "label": "Yasuo",
+      "category": "Konoha",
+      "x": 427.5,
+      "y": 326.9134295108992
+    },
+    {
+      "target": "chikara-tetsu",
+      "label": "Tetsu",
+      "category": "Konoha",
+      "x": 310.00000000000006,
+      "y": 345
+    },
+    {
+      "target": "uzumaki-shimazu",
+      "label": "Shimazu",
+      "category": "Konoha",
+      "x": 192.50000000000006,
+      "y": 326.9134295108992
+    },
+    {
+      "target": "kitto-uzume",
+      "label": "Uzume",
+      "category": "Lumière et transmission",
+      "x": 106.48403011065699,
+      "y": 277.50000000000006
+    },
+    {
+      "target": "gaikotsu-kitai",
+      "label": "Kitai",
+      "category": "Passé et opposition",
+      "x": 75,
+      "y": 210.00000000000003
+    },
+    {
+      "target": "gaikotsu-faust",
+      "label": "Faust",
+      "category": "Passé et opposition",
+      "x": 106.48403011065693,
+      "y": 142.5
+    },
+    {
+      "target": "kitto-masao",
+      "label": "Masao",
+      "category": "Passé et opposition",
+      "x": 192.4999999999999,
+      "y": 93.08657048910082
+    }
+  ],
+  "timeline": [
+    {
+      "era": "I",
+      "historicalYear": -14,
+      "values": {
+        "Uzumaki Gekido": 8.8,
+        "Chikara Yasuo": 8.5,
+        "Chikara Tetsu": 7.5,
+        "Uzumaki Shimazu": 7
+      }
+    },
+    {
+      "era": "II",
+      "historicalYear": -7,
+      "values": {
+        "Hattori Shizuka": 10,
+        "Prince Kenketsu": 10,
+        "Miwaku Genichi": 9.5,
+        "Gaikotsu Kitai": 9,
+        "Uzumaki Gekido": 8.8,
+        "Gaikotsu Faust": 8.8,
+        "Chikara Yasuo": 8.5,
+        "Kitto Masao": 7.5
+      }
+    },
+    {
+      "era": "III",
+      "historicalYear": -5,
+      "values": {
+        "Hattori Shizuka": 10,
+        "Prince Kenketsu": 10,
+        "Miwaku Genichi": 9.5,
+        "Kitto Uzume": 8,
+        "Hattori Masashi": 7.5,
+        "Miwaku Raiko": 7.5,
+        "Hattori Nori": 7.5,
+        "Miwaku Nobuhisa": 6.5
+      }
+    },
+    {
+      "era": "IV",
+      "historicalYear": 0,
+      "values": {
+        "Hattori Shizuka": 10,
+        "Prince Kenketsu": 10,
+        "Miwaku Kazuko": 9.8,
+        "Miwaku Genichi": 9.5,
+        "Kaguya Emi": 8
+      }
+    }
+  ]
+}

@@ -578,6 +578,23 @@
       "addedOwn": 17,
       "newTechniques": 0,
       "parseErrors": []
+    },
+    {
+      "name": "La Prêtresse",
+      "mode": "Archive RP JSON fournie - déclarations du compte 85 uniquement",
+      "exportedAt": "2026-12-10T08:05:02.620Z",
+      "topics": 16,
+      "pages": 26,
+      "messages": 248,
+      "ownMessages": 41,
+      "indexAnchorsMissing": [],
+      "exportErrors": 4,
+      "exportComplete": false,
+      "ownDeclarations": 0,
+      "distinctTechniques": 0,
+      "addedOwn": 0,
+      "newTechniques": 0,
+      "parseErrors": []
     }
   ],
   "techniques": [
