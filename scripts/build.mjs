@@ -94,7 +94,7 @@ const technicalLink=p=>LOCAL&&!p.secondary?'<p><a class="action" href="/personna
 const capabilities=p=>'<section id="capacites-connues"><h2>Capacités connues</h2>'+(p.capabilities?.length?'<dl class="capabilities">'+p.capabilities.map(([category,detail])=>'<dt>'+esc(category)+'</dt><dd>'+esc(detail)+'</dd>').join('')+'</dl><p class="capability-note">Inventaire non exhaustif établi à partir des RPs et de la biographie. Les capacités non documentées ne sont pas présumées absentes.</p>':'<p class="capability-note">Capacités non renseignées à ce jour.</p>')+'</section>';
 const index=characters.map(p=>'<li class="index-entry" data-name="'+esc([p.name,...p.aliases].join(' ').toLowerCase())+'" data-sort-name="'+esc(p.name)+'" data-age="'+(ageValue(p)??'')+'" data-score="'+(p.scoreTotal??'')+'" data-origin="'+esc(preCamp(p))+'" data-camp="'+esc(postCamp(p))+'"'+(p.status==='pending'?'':' data-reading-entry="'+esc(p.id)+'"')+'><div class="index-name"><a href="/personnages/'+p.id+'/">'+esc(p.name)+'</a><span class="read-indicator" hidden></span></div><span>'+esc(p.status==='pending'?'À venir':[p.hasContent?affiliationDisplay(p):'À découvrir',p.age||'Âge inconnu',p.score===null?'Note non renseignée':score(p)].filter(Boolean).join(' · '))+'</span></li>').join('');
 const pages=new Map();
-const gallery=await loadGallery(root,characters);
+const gallery=await loadGallery(root,characters,allCharacters);
 pages.set('galerie/index.html',layout('Galerie',renderGallery(gallery),'/galerie/'));
 if(LOCAL)techniquePages(techniqueEvidence,allCharacters,layout,pages);
 const calendar=await fs.readFile(path.join(root,'content','calendrier.md'),'utf8');
