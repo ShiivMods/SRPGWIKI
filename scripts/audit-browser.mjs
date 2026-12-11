@@ -28,7 +28,7 @@ try{
  await send('Page.enable');await send('Runtime.enable');
  await send('Page.addScriptToEvaluateOnNewDocument',{source:"window.__auditErrors=[];addEventListener('error',e=>{if(e.message)window.__auditErrors.push(e.message)});addEventListener('unhandledrejection',e=>window.__auditErrors.push(String(e.reason)));"});
  const dirs=(await fs.readdir(path.join(dist,'personnages'),{withFileTypes:true})).filter(x=>x.isDirectory()).map(x=>x.name);
- const paths=['/','/personnages/',...dirs.map(x=>'/personnages/'+x+'/')];
+ const paths=['/','/galerie/','/personnages/',...dirs.map(x=>'/personnages/'+x+'/')];
  const rows=[],assets=[],problems=[];
  const evaluate=async expression=>{const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value;};
  const nav=async url=>{const load=event('Page.loadEventFired');await send('Page.navigate',{url:base+url});await load;};
@@ -37,12 +37,16 @@ try{
   await send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false});
   for(const url of paths){
    await nav(url);let r;try{r=await evaluate(check);}catch(e){throw Error('Audit navigateur '+url+' ('+width+' px): '+e.message,{cause:e});}rows.push({url,width,...r});
+   if(url==='/galerie/'){
+    const gallery=await evaluate(`(async()=>{const links=[...document.querySelectorAll('.gallery-image')],d=document.querySelector('.gallery-dialog');if(!d||links.length<20)return false;const picture=d.querySelector('img'),pos=d.querySelector('[data-gallery-position]');links[0].click();await picture.decode();const first=d.open&&picture.src===links[0].href&&pos.textContent==='1 / '+links.length;d.querySelector('[data-gallery-next]').click();await picture.decode();const second=picture.src===links[1].href;d.dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowLeft',bubbles:true}));const back=picture.src===links[0].href;d.querySelector('[data-gallery-close]').click();return first&&second&&back&&!d.open&&document.documentElement.scrollWidth<=innerWidth+2;})()`);
+    if(!gallery)problems.push({url,width,gallery:'Visionneuse non conforme'});
+   }
    if(url==='/personnages/kitto-kyoko/'){
     const eraView=await evaluate(`(()=>{const b=document.querySelector('[data-era-toggle="kitto-kyoko"]'),t=b&&document.getElementById(b.getAttribute('aria-controls'));if(!t||b.hidden)return false;const images=[...t.querySelectorAll('.era-image')],desc=[...t.querySelectorAll('.era-description')],reading=[...document.querySelectorAll('.era-reading-image')];const original=b.getAttribute('aria-pressed')==='true';if(original)b.click();const textOk=images.length===8&&desc.length===8&&images.every(i=>i.hidden)&&desc.every(i=>!i.hidden);b.click();const visualOk=b.getAttribute('aria-pressed')==='true'&&images.every(i=>!i.hidden&&i.getBoundingClientRect().width>0)&&desc.every(i=>i.hidden)&&reading.length===8&&reading.every(i=>!i.hidden&&i.getBoundingClientRect().width>0)&&document.documentElement.scrollWidth<=innerWidth+2;b.click();const restored=b.getAttribute('aria-pressed')==='false'&&images.every(i=>i.hidden)&&desc.every(i=>!i.hidden);if(original)b.click();return textOk&&visualOk&&restored;})()`);
     if(!eraView)problems.push({url,width,eraView:'Bascule des ères non conforme'});
    }
    const broken=r.imgs.filter(x=>!x.ok);if(broken.length||r.errors.length||r.empty.length||r.overflow||r.outside.length||(url==='/'&&width===390&&!r.newsFirst))problems.push({url,width,broken:broken.map(x=>x.src),errors:r.errors,empty:r.empty,overflow:r.overflow,scrollWidth:r.scrollWidth,outside:r.outside,newsFirst:r.newsFirst});
-   if(['/','/personnages/kitto-eiko/','/personnages/kitto-hegi/','/personnages/miwaku-kagero/','/personnages/hattori-takai/','/personnages/la-pretresse/'].includes(url)){const shot=await send('Page.captureScreenshot',{format:'png'});await fs.writeFile(path.join(output,(url==='/'?'accueil':url.split('/').filter(Boolean).at(-1))+'-'+width+'.png'),Buffer.from(shot.data,'base64'));}
+   if(['/','/galerie/','/personnages/kitto-eiko/','/personnages/kitto-hegi/','/personnages/miwaku-kagero/','/personnages/hattori-takai/','/personnages/la-pretresse/'].includes(url)){const shot=await send('Page.captureScreenshot',{format:'png'});await fs.writeFile(path.join(output,(url==='/'?'accueil':url.split('/').filter(Boolean).at(-1))+'-'+width+'.png'),Buffer.from(shot.data,'base64'));}
   }
  }
  await nav('/');
