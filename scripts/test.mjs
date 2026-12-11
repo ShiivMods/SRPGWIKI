@@ -494,3 +494,16 @@ test('la bascule des ères est réversible et mémorisée sans masquer la biogra
  const b=mount();assert.equal(b.button['aria-pressed'],'true');b.button.click();assert.ok(b.images.every(x=>x.hidden));assert.ok(b.descriptions.every(x=>!x.hidden));assert.equal(mount().button['aria-pressed'],'false');
  const c=mount(true);c.button.click();assert.equal(c.button['aria-pressed'],'true');
 });
+
+test('la galerie affiche tous les originaux de Kyoko par ère et dans leur ordre',()=>{
+ const html=readFileSync(new URL('../dist/galerie/index.html',import.meta.url),'utf8');
+ const files=readdirSync(new URL('../assets/banners/galery/',import.meta.url)).filter(x=>/^\d+\.\d+\.webp$/.test(x)).sort((a,b)=>a.localeCompare(b,'fr',{numeric:true}));
+ assert.ok(files.length>=20);
+ const sources=[...html.matchAll(/class="gallery-image" href="(\/assets\/banners\/galery\/\d+\.\d+\.webp)"/g)].map(m=>m[1]);
+ assert.deepEqual(sources,files.map(x=>'/assets/banners/galery/'+x));
+ for(const name of files)assert.ok(readFileSync(new URL('../dist/assets/banners/galery/'+name,import.meta.url)).equals(readFileSync(new URL('../assets/banners/galery/'+name,import.meta.url))));
+ assert.match(html,/href="\/galerie\/" aria-current="page">Galerie/);
+ assert.match(html,/class="gallery-dialog"/);
+ assert.match(html,/Ère VIII/);assert.doesNotMatch(html,/Ère I ·/);
+ assert.match(readFileSync(new URL('../dist/index.html',import.meta.url),'utf8'),/href="\/galerie\/">Galerie/);
+});
