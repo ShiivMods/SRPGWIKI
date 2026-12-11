@@ -507,9 +507,9 @@ test('la galerie globale conserve les originaux, indexe les personnages et affic
  assert.deepEqual(metadata['8.2.webp'].characters,['Kitto Kyoko','Hattori Masashi','Miwaku Kazuko']);
  assert.match(html,/href="\/galerie\/" aria-current="page">Galerie/);
  assert.equal((html.match(/class="gallery-grid"/g)||[]).length,1);
- for(const sort of ['recent','old','rated'])assert.ok(html.includes('value="'+sort+'"'));
+ for(const sort of ['recent','old'])assert.ok(html.includes('value="'+sort+'"'));
  assert.match(html,/value="Hattori Masashi" data-gallery-filter/);
  assert.match(html,/class="gallery-dialog"/);
- assert.match(html,/data-gallery-rate="5"/);
+ assert.doesNotMatch(html,/data-gallery-rate=|value="rated"|gallery-rating/);
  assert.match(readFileSync(new URL('../dist/index.html',import.meta.url),'utf8'),/href="\/galerie\/">Galerie/);
 });
