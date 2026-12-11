@@ -3,12 +3,12 @@ import path from 'node:path';
 import {esc} from './markdown.mjs';
 
 export const newestFirst=(a,b)=>b.addedAt.localeCompare(a.addedAt)||b.era-a.era||b.scene-a.scene||a.src.localeCompare(b.src);
-export async function loadGallery(root,characters){
+export async function loadGallery(root,characters,allCharacters=characters){
  const dir=path.join(root,'assets','banners','galery');
  const list=async d=>{try{return await fs.readdir(d,{withFileTypes:true})}catch(e){if(e.code==='ENOENT')return [];throw e}};
  const metadata=JSON.parse(await fs.readFile(path.join(root,'data','gallery.json'),'utf8'));
  const entries=await list(dir),images=[],seen=new Set();
- const byName=new Map(characters.map(p=>[p.name,p.id]));
+ const byName=new Map(allCharacters.map(p=>[p.name,p.id]));
  for(const p of characters){
   const files=(p.id==='kitto-kyoko'?entries.filter(e=>e.isFile()).map(e=>e.name):[]).concat((await list(path.join(dir,p.id))).filter(e=>e.isFile()).map(e=>p.id+'/'+e.name));
   for(const key of files){
