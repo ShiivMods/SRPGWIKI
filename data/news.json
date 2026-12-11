@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-12-11",
+    "title": "Ajout de la galerie",
+    "description": "Retrouvez les illustrations dans leurs proportions originales et filtrez-les par personnage.",
+    "href": "/galerie/"
+  },
+  {
+    "date": "2026-12-11",
     "title": "Les ères de Kitto Kyoko en illustrations",
     "description": "Première illustration par ère. Disponible durant la lecture de la biographie ou via le nouveau bouton au dessus des ères.",
     "links": [

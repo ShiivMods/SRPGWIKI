@@ -494,3 +494,22 @@ test('la bascule des ères est réversible et mémorisée sans masquer la biogra
  const b=mount();assert.equal(b.button['aria-pressed'],'true');b.button.click();assert.ok(b.images.every(x=>x.hidden));assert.ok(b.descriptions.every(x=>!x.hidden));assert.equal(mount().button['aria-pressed'],'false');
  const c=mount(true);c.button.click();assert.equal(c.button['aria-pressed'],'true');
 });
+
+test('la galerie globale conserve les originaux, indexe les personnages et affiche les scènes récentes en premier',()=>{
+ const html=readFileSync(new URL('../dist/galerie/index.html',import.meta.url),'utf8');
+ const files=readdirSync(new URL('../assets/banners/galery/',import.meta.url)).filter(x=>/^\d+\.\d+\.webp$/.test(x)).sort((a,b)=>b.localeCompare(a,'fr',{numeric:true}));
+ assert.ok(files.length>=20);
+ const sources=[...html.matchAll(/class="gallery-image" href="(\/assets\/banners\/galery\/\d+\.\d+\.webp)"/g)].map(m=>m[1]);
+ assert.deepEqual(sources,files.map(x=>'/assets/banners/galery/'+x));
+ const metadata=JSON.parse(readFileSync(new URL('../data/gallery.json',import.meta.url),'utf8'));
+ for(const name of files){assert.ok(readFileSync(new URL('../dist/assets/banners/galery/'+name,import.meta.url)).equals(readFileSync(new URL('../assets/banners/galery/'+name,import.meta.url))));assert.ok(metadata[name].characters.includes('Kitto Kyoko'));}
+ assert.deepEqual(metadata['4.3.webp'].characters,['Kitto Kyoko','Uzumaki Sayuri','Kitto Seika','Kitto Kotaro','Kitto Sannae']);
+ assert.deepEqual(metadata['8.2.webp'].characters,['Kitto Kyoko','Hattori Masashi','Miwaku Kazuko']);
+ assert.match(html,/href="\/galerie\/" aria-current="page">Galerie/);
+ assert.equal((html.match(/class="gallery-grid"/g)||[]).length,1);
+ for(const sort of ['recent','old'])assert.ok(html.includes('value="'+sort+'"'));
+ assert.match(html,/value="Hattori Masashi" data-gallery-filter/);
+ assert.match(html,/class="gallery-dialog"/);
+ assert.doesNotMatch(html,/data-gallery-rate=|value="rated"|gallery-rating/);
+ assert.match(readFileSync(new URL('../dist/index.html',import.meta.url),'utf8'),/href="\/galerie\/">Galerie/);
+});
