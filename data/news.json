@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Les ères de Kitto Kyoko en illustrations",
+    "description": "Première illustration par ère. Disponible durant la lecture de la biographie ou via le nouveau bouton au dessus des ères.",
+    "links": [
+      {
+        "label": "Kitto Kyoko",
+        "href": "/personnages/kitto-kyoko/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Ajout de bannières aux personnages",
+    "links": [
+      {
+        "label": "Kitto Eiko",
+        "href": "/personnages/kitto-eiko/"
+      },
+      {
+        "label": "Kitto Hegi",
+        "href": "/personnages/kitto-hegi/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "title": "Ajout de bannières aux personnages",
     "links": [

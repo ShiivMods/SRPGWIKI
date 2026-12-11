@@ -460,3 +460,37 @@ test('les biographies restructurées conservent leurs sous-chapitres thématique
  const src=readFileSync(new URL('../content/characters/'+id+'.md',import.meta.url),'utf8');const bio=src.split(/^## Biographie\s*$/m)[1].split(/^## /m)[0];assert.match(bio,/^#### /m,id);
  }
 });
+
+test('Kyoko : huit triptyques dans la frise et sous les titres de la biographie',()=>{
+ const html=readFileSync(new URL('../dist/personnages/kitto-kyoko/index.html',import.meta.url),'utf8');
+ assert.match(html,/data-era-toggle="kitto-kyoko"[^>]*aria-controls="era-timeline-kitto-kyoko"/);
+ assert.equal((html.match(/class="era-card has-era-image"/g)||[]).length,8);
+ assert.equal((html.match(/class="era-image era-reading-image"/g)||[]).length,8);
+ const bio=html.slice(html.indexOf('id="biographie"'),html.indexOf('id="personnalite"'));
+ const headings=[...bio.matchAll(/<h3 id="[^"]+">.*?<\/h3><a class="era-image era-reading-image" href="([^"]+)"/g)];
+ assert.equal(headings.length,8);
+ for(let j=1;j<=8;j++){
+  const image='/assets/banners/era/kitto-kyoko-ere-'+j+'.webp';
+  assert.equal(headings[j-1][1],image);
+  assert.equal(bio.split('src="'+image+'"').length-1,2);
+  assert.ok(readFileSync(new URL('../dist'+image,import.meta.url)).length>0);
+ }
+ const other=readFileSync(new URL('../dist/personnages/kitto-eiko/index.html',import.meta.url),'utf8');
+ assert.doesNotMatch(other,/data-era-toggle=|era-reading-image/);
+});
+test('la bascule des ères est réversible et mémorisée sans masquer la biographie',()=>{
+ const source=readFileSync(new URL('../assets/site.js',import.meta.url),'utf8');
+ const storage=new Map();
+ function mount(disabled=false){
+  const button={dataset:{eraToggle:'kitto-kyoko'},hidden:true,setAttribute(k,v){this[k]=v},getAttribute(){return 'era-timeline-kitto-kyoko'},addEventListener(k,fn){this[k]=fn}};
+  const images=Array.from({length:8},()=>({hidden:true})),descriptions=Array.from({length:8},()=>({hidden:false}));
+  const timeline={classList:{toggle(){}},querySelectorAll:s=>s==='.era-image'?images:descriptions};
+  const document={querySelector:()=>null,querySelectorAll:s=>s==='[data-era-toggle]'?[button]:[],getElementById:()=>timeline,documentElement:{style:{setProperty(){}}}};
+  runInNewContext(source,{document,window:{addEventListener(){}},requestAnimationFrame:fn=>fn(),localStorage:{getItem:k=>{if(disabled)throw Error('disabled');return storage.get(k)},setItem:(k,v)=>{if(disabled)throw Error('disabled');storage.set(k,v)}}});
+  return {button,images,descriptions};
+ }
+ const a=mount();assert.equal(a.button.hidden,false);assert.equal(a.button.textContent,'Ères visuelles');assert.ok(a.images.every(x=>x.hidden));
+ a.button.click();assert.equal(a.button.textContent,'Vue textuelle');assert.equal(a.button['aria-pressed'],'true');assert.ok(a.images.every(x=>!x.hidden));assert.ok(a.descriptions.every(x=>x.hidden));
+ const b=mount();assert.equal(b.button['aria-pressed'],'true');b.button.click();assert.ok(b.images.every(x=>x.hidden));assert.ok(b.descriptions.every(x=>!x.hidden));assert.equal(mount().button['aria-pressed'],'false');
+ const c=mount(true);c.button.click();assert.equal(c.button['aria-pressed'],'true');
+});

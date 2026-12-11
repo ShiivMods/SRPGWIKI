@@ -59,3 +59,22 @@ function refresh(){
 function schedule(){if(!queued){queued=true;requestAnimationFrame(refresh);}}
 if(header&&'ResizeObserver' in window)new ResizeObserver(schedule).observe(header);
 window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('resize',schedule);window.addEventListener('hashchange',schedule);window.addEventListener('load',schedule);refresh();
+
+/* La vue de la frise est un choix local ; la biographie détaillée reste accessible. */
+for(const button of document.querySelectorAll('[data-era-toggle]')){
+ const timeline=document.getElementById(button.getAttribute('aria-controls'));
+ if(!timeline)continue;
+ const key='srpg-era-view:'+button.dataset.eraToggle;
+ let visual=false;
+ try{visual=localStorage.getItem(key)==='visual';}catch{}
+ function syncEraView(){
+  button.setAttribute('aria-pressed',String(visual));
+  button.textContent=visual?'Vue textuelle':'Ères visuelles';
+  timeline.classList.toggle('is-visual',visual);
+  for(const image of timeline.querySelectorAll('.era-image'))image.hidden=!visual;
+  for(const description of timeline.querySelectorAll('.has-era-image .era-description'))description.hidden=visual;
+  schedule();
+ }
+ button.addEventListener('click',()=>{visual=!visual;try{localStorage.setItem(key,visual?'visual':'text');}catch{}syncEraView();});
+ syncEraView();button.hidden=false;
+}
