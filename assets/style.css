@@ -149,3 +149,17 @@ h1,h2,h3,h4,h5,h6{scroll-margin-top:0}
 @media(max-width:850px){.home-layout{grid-template-columns:1fr;grid-template-areas:"news" "intro";gap:0;reading-flow:grid-rows}.home-layout>.intro{grid-area:intro;padding-bottom:1rem}.home-layout>.home-news{grid-area:news;margin:0;max-width:760px;padding:1rem 1.2rem}}
 
 .home-news-links a{color:var(--text);text-decoration:underline;text-underline-offset:.16em}.home-news-links a:hover{color:var(--accent)}
+
+/* Illustrations des ères : conserver le ratio de chaque triptyque. */
+.era-heading{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
+.era-view-toggle{font:600 .85rem/1.35 system-ui,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--accent);border-radius:4px;padding:.5rem .75rem;cursor:pointer;letter-spacing:normal}
+.era-view-toggle:hover,.era-view-toggle[aria-pressed="true"]{background:#403631}
+.era-view-toggle:focus-visible,.era-image:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.era-view-toggle[hidden],.era-image[hidden],.era-description[hidden]{display:none!important}
+.era-card>div{min-width:0}
+.era-image{display:block;width:100%;margin:.65rem 0 0;border:1px solid var(--rule);line-height:0}
+.era-image img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+.era-reading-image{margin:.65rem 0 1.25rem}
+.era-timeline.is-visual .era-card.has-era-image{grid-template-columns:1fr;gap:.3rem}
+.era-timeline.is-visual .era-card.has-era-image .era-number{text-align:left;font-size:1.15rem;line-height:1.25}
+@media(max-width:780px){.era-view-toggle{font-size:.76rem;padding:.45rem .6rem}.era-timeline.is-visual .era-card.has-era-image{padding:.6rem}}
